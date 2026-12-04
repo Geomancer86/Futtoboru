@@ -1,0 +1,231 @@
+{
+  "id": "1908-09",
+  "name": "1908-09 Season",
+  "description": "Staged pack for the 1908-09 season: First Division and Second Division of 20 clubs each, automatic promotion and relegation of two, re-election of the bottom three of the Second Division (start state stays 1888-89).",
+  "start": "1908-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+    "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1908-09",
+      "competition": "football-league",
+      "name": "1908-09 Football League First Division",
+      "participants": [
+        "newcastle-united",
+        "everton",
+        "sunderland",
+        "blackburn-rovers",
+        "sheffield-wednesday",
+        "royal-arsenal",
+        "aston-villa",
+        "bristol-city",
+        "middlesbrough",
+        "preston-north-end",
+        "chelsea",
+        "sheffield-united",
+        "newton-heath",
+        "nottingham-forest",
+        "notts-county",
+        "liverpool",
+        "bury",
+        "bradford-city",
+        "ardwick",
+        "leicester-fosse"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1908-09_first.csv, reproduced from the 380 results in code). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1908-09",
+      "competition": "football-league-second",
+      "name": "1908-09 Football League Second Division",
+      "participants": [
+        "bolton-wanderers",
+        "tottenham-hotspur",
+        "west-bromwich-albion",
+        "hull-city",
+        "derby-county",
+        "oldham-athletic",
+        "wolverhampton-wanderers",
+        "glossop-north-end",
+        "gainsborough-trinity",
+        "fulham",
+        "small-heath",
+        "leeds-city",
+        "grimsby-town",
+        "burnley",
+        "clapton-orient",
+        "bradford-park-avenue",
+        "barnsley",
+        "stockport-county",
+        "chesterfield-town",
+        "blackpool"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1908-09_second.csv, reproduced from the 380 results in code). Glossop is `glossop-north-end`, Chesterfield Town `chesterfield-town`, Birmingham `small-heath`, Bradford (Park Avenue) `bradford-park-avenue`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1908-09",
+      "competition": "fa-cup",
+      "name": "1908-09 FA Cup",
+      "participants": [
+        "small-heath",
+        "portsmouth",
+        "blackpool",
+        "hastings-and-st-leonards",
+        "chesterfield-town",
+        "glossop-north-end",
+        "bristol-city",
+        "southampton",
+        "bury",
+        "kettering",
+        "liverpool",
+        "lincoln-city",
+        "preston-north-end",
+        "middlesbrough",
+        "watford",
+        "leicester-fosse",
+        "notts-county",
+        "blackburn-rovers",
+        "nottingham-forest",
+        "aston-villa",
+        "sheffield-wednesday",
+        "stoke",
+        "grimsby-town",
+        "stockport-county",
+        "wolverhampton-wanderers",
+        "crystal-palace",
+        "west-bromwich-albion",
+        "bolton-wanderers",
+        "luton-town",
+        "millwall-athletic",
+        "everton",
+        "barnsley",
+        "wrexham",
+        "exeter-city",
+        "sheffield-united",
+        "sunderland",
+        "newcastle-united",
+        "clapton-orient",
+        "ardwick",
+        "tottenham-hotspur",
+        "queens-park-rangers",
+        "west-ham-united",
+        "fulham",
+        "carlisle-united",
+        "brentford",
+        "gainsborough-trinity",
+        "bristol-rovers",
+        "burnley",
+        "northampton-town",
+        "derby-county",
+        "newton-heath",
+        "brighton-and-hove-albion",
+        "norwich-city",
+        "reading",
+        "plymouth-argyle",
+        "swindon-town",
+        "bradford-city",
+        "workington",
+        "hull-city",
+        "chelsea",
+        "oldham-athletic",
+        "leeds-city",
+        "croydon-common",
+        "royal-arsenal"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "placeholder",
+          "notes": "Round 1 proper has 64 clubs; the qualifying rounds and the split of exempt League/Southern League clubs were not read in this lane, so the count 52 is carried from the 1907-08 pack (36 League clubs + 16 Southern League clubs) as a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
+        ],
+        "notes": "1908-09: Round 1 proper Sat 1909-01-16 (Bradford City v Workington 19 January after a blizzard abandonment); replays 20, 21 and 25 January; R2 02-06 (replays 9, 10 and 11 Feb), R3 02-20 (replay 02-24), R4 03-06 (Burnley v Manchester United 03-10 after abandonment, Derby v Forest 03-13; replays 03-10), SF 03-27 (replay 03-31), F 04-24. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1908-09.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+        "notes": "Placeholder opening rule carried from 1904-05. Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Tue 01 September 1908 and Fri 30 April 1909; the season opening and closing days are not printed on the pages read."
+      },
+      "closes": {
+        "onOrBefore": "04-30",
+        "weekday": "friday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+        "notes": "Last day: not printed; the date is the latest dated league match found (placeholder). Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Tue 01 September 1908 and Fri 30 April 1909; the season opening and closing days are not printed on the pages read."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+      ],
+      "notes": "R-537: both divisions on one calendar; midweek stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1904-05; real fixtures included 25 and 26 December matches, a reference fact only, D17). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup",
+          "notes": "Preliminary round date not read in this lane; the rule gives the first Saturday of September (placeholder)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-24",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup",
+          "notes": "1908-09 FA Cup final: Manchester United 1-0 Bristol City, Crystal Palace, Sat 24 April 1909 (71,401; S. Turnbull scored in the 22nd minute; the page notes conflicting reports about the referee, J. Mason the most commonly cited). Semi-finals Sat 27 March 1909 (Manchester United 1-0 Newcastle United at Bramall Lane; Bristol City 1-1 Derby County at Stamford Bridge, replay Wed 31 March 2-1 at St Andrew's). Round 4: the Burnley v Manchester United tie of 5 March was abandoned after 72 minutes with Burnley leading 1-0 and played again on 10 March (United won 3-2, a row of the CSV coded R4); Bradford City v Workington was abandoned at 0-0 on 16 January in a blizzard and played on 19 January."
+        },
+        "properFrom": "01-16",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
+        ],
+        "notes": "R-537: Round 1 proper Sat 1909-01-16 (Bradford City v Workington 19 January after a blizzard abandonment); replays 20, 21 and 25 January; R2 02-06 (replays 9, 10 and 11 Feb), R3 02-20 (replay 02-24), R4 03-06 (Burnley v Manchester United 03-10 after abandonment, Derby v Forest 03-13; replays 03-10), SF 03-27 (replay 03-31), F 04-24. Rounds run two weeks apart (kept as a placeholder; printed gaps were three weeks after round 1); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-537: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
+  }
+}

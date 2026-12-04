@@ -1,0 +1,102 @@
+[
+ {
+  "id": "history-league-table-1909-10-first",
+  "kind": "other",
+  "date": "1910",
+  "clubs": [
+   "aston-villa",
+   "liverpool",
+   "blackburn-rovers",
+   "newcastle-united",
+   "newton-heath",
+   "sheffield-united",
+   "bradford-city",
+   "sunderland",
+   "notts-county",
+   "everton",
+   "sheffield-wednesday",
+   "preston-north-end",
+   "bury",
+   "nottingham-forest",
+   "tottenham-hotspur",
+   "bristol-city",
+   "middlesbrough",
+   "royal-arsenal",
+   "chelsea",
+   "bolton-wanderers"
+  ],
+  "summary": "Final 1909-10 First Division table (position, club, points): 1 aston-villa 53; 2 liverpool 48; 3 blackburn-rovers 45; 4 newcastle-united 45; 5 newton-heath 45; 6 sheffield-united 42; 7 bradford-city 42; 8 sunderland 41; 9 notts-county 40; 10 everton 40; 11 sheffield-wednesday 39; 12 preston-north-end 35; 13 bury 33; 14 nottingham-forest 33; 15 tottenham-hotspur 32; 16 bristol-city 32; 17 middlesbrough 31; 18 royal-arsenal 31; 19 chelsea 29; 20 bolton-wanderers 24. Champions: Aston Villa (53; their sixth title). Relegated: Chelsea (19th, 29) and Bolton Wanderers (20th, 24). Birmingham is `small-heath`, Manchester City `ardwick`, Manchester United `newton-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League"
+  ],
+  "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1909-10_first.csv."
+ },
+ {
+  "id": "history-league-table-1909-10-second",
+  "kind": "other",
+  "date": "1910",
+  "clubs": [
+   "ardwick",
+   "oldham-athletic",
+   "hull-city",
+   "derby-county",
+   "leicester-fosse",
+   "glossop-north-end",
+   "fulham",
+   "wolverhampton-wanderers",
+   "barnsley",
+   "bradford-park-avenue",
+   "west-bromwich-albion",
+   "blackpool",
+   "stockport-county",
+   "burnley",
+   "lincoln-city",
+   "clapton-orient",
+   "leeds-city",
+   "gainsborough-trinity",
+   "grimsby-town",
+   "small-heath"
+  ],
+  "summary": "Final 1909-10 Second Division table (position, club, points): 1 ardwick 54; 2 oldham-athletic 53; 3 hull-city 53; 4 derby-county 53; 5 leicester-fosse 44; 6 glossop-north-end 43; 7 fulham 41; 8 wolverhampton-wanderers 40; 9 barnsley 39; 10 bradford-park-avenue 38; 11 west-bromwich-albion 37; 12 blackpool 36; 13 stockport-county 34; 14 burnley 34; 15 lincoln-city 31; 16 clapton-orient 30; 17 leeds-city 27; 18 gainsborough-trinity 26; 19 grimsby-town 24; 20 small-heath 23. Champions: Manchester City (54; their third Second Division title), promoted with Oldham Athletic (53); Hull City and Derby County also finished on 53 points. Lincoln City returned to the League after a year away (the one new club of 1909-10). Bottom three as printed: Gainsborough Trinity (18th, 26 points; second election, Pass), Grimsby Town (19th, 24; second election, Fail, replaced with Huddersfield Town) and Birmingham (20th, 23; first election, Pass).",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+   "https://thecityground.com/re_election.php"
+  ],
+  "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1909-10_second.csv."
+ },
+ {
+  "id": "history-fa-cup-final-1909-10",
+  "date": "1910-04-23",
+  "clubs": [
+   "barnsley",
+   "newcastle-united"
+  ],
+  "summary": "1909-10 FA Cup final: Barnsley 1-1 Newcastle United, Crystal Palace, Sat 23 April 1910 (77,747; Tufnell 37 for Barnsley, Rutherford 83 for Newcastle; referee J. T. Ibbotson); replay Thu 28 April 1910 at Goodison Park, Barnsley 0-2 Newcastle United (60,000; Shepherd twice, 52 and 62 penalty). Barnsley were a Second Division club. Semi-finals Sat 26 March 1910 (Newcastle United 2-0 Swindon Town at White Hart Lane; Barnsley 0-0 Everton at Elland Road, replay Thu 31 March 3-0 at Old Trafford). The first-round tie Leyton v New Brompton needed a second replay (24 January).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_FA_Cup"
+  ],
+  "kind": "other",
+  "confidence": "medium",
+  "notes": "Reference only (D17)."
+ },
+ {
+  "id": "history-agm-1910",
+  "kind": "agm",
+  "date": "1910",
+  "clubs": [
+   "gainsborough-trinity",
+   "grimsby-town",
+   "small-heath",
+   "huddersfield-town"
+  ],
+  "summary": "1910 annual meeting (year only here; the election of Huddersfield Town on 13 June 1910 is the staged event press-1910-huddersfield-town-elected-to-football-league, from the Huddersfield 1910-11 season page, not re-read in this lane). City Ground list of re-elections for 1909-10 (Second Division): Gainsborough Trinity 18th (second election) Pass; Grimsby Town 19th (second election) Fail, replaced with Huddersfield Town; Birmingham 20th (first election) Pass. No meeting day or vote count printed on the pages read here.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+   "https://thecityground.com/re_election.php"
+  ],
+  "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+ }
+]

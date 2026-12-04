@@ -1,0 +1,25 @@
+[
+ {
+  "id": "press-1909-fa-withdraws-recognition-players-union",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-01-01",
+  "effective": "1909-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-fa-withdraws-recognition-players-union",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association"
+  ],
+  "notes": "R-537: Wikipedia (Professional Footballers' Association), year only (no day or month printed): when the Players' Union made its aim of joining the General Federation of Trade Unions clear in 1909, the FA withdrew its recognition and banned affiliated players before 1909-10; the Union threatened to strike, Manchester United's players kept their membership (the 'Outcasts FC', with the home opener against Bradford City at risk), and the deadlock ended when Everton's Tim Coleman backed the Union and the FA gave it official recognition in return for allowing bonus payments on top of the maximum wage. The settlement day is not printed. The day here is a placeholder. News only."
+ }
+]

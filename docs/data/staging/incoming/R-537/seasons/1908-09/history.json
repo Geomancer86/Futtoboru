@@ -1,0 +1,102 @@
+[
+ {
+  "id": "history-league-table-1908-09-first",
+  "kind": "other",
+  "date": "1909",
+  "clubs": [
+   "newcastle-united",
+   "everton",
+   "sunderland",
+   "blackburn-rovers",
+   "sheffield-wednesday",
+   "royal-arsenal",
+   "aston-villa",
+   "bristol-city",
+   "middlesbrough",
+   "preston-north-end",
+   "chelsea",
+   "sheffield-united",
+   "newton-heath",
+   "nottingham-forest",
+   "notts-county",
+   "liverpool",
+   "bury",
+   "bradford-city",
+   "ardwick",
+   "leicester-fosse"
+  ],
+  "summary": "Final 1908-09 First Division table (position, club, points): 1 newcastle-united 53; 2 everton 46; 3 sunderland 44; 4 blackburn-rovers 41; 5 sheffield-wednesday 40; 6 royal-arsenal 38; 7 aston-villa 38; 8 bristol-city 38; 9 middlesbrough 37; 10 preston-north-end 37; 11 chelsea 37; 12 sheffield-united 37; 13 newton-heath 37; 14 nottingham-forest 36; 15 notts-county 36; 16 liverpool 36; 17 bury 36; 18 bradford-city 34; 19 ardwick 34; 20 leicester-fosse 25. Champions: Newcastle United (53; their third title). Relegated: Manchester City (19th, 34) and Leicester Fosse (20th, 25). Birmingham is `small-heath`, Manchester City `ardwick`, Manchester United `newton-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+  ],
+  "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1908-09_first.csv."
+ },
+ {
+  "id": "history-league-table-1908-09-second",
+  "kind": "other",
+  "date": "1909",
+  "clubs": [
+   "bolton-wanderers",
+   "tottenham-hotspur",
+   "west-bromwich-albion",
+   "hull-city",
+   "derby-county",
+   "oldham-athletic",
+   "wolverhampton-wanderers",
+   "glossop-north-end",
+   "gainsborough-trinity",
+   "fulham",
+   "small-heath",
+   "leeds-city",
+   "grimsby-town",
+   "burnley",
+   "clapton-orient",
+   "bradford-park-avenue",
+   "barnsley",
+   "stockport-county",
+   "chesterfield-town",
+   "blackpool"
+  ],
+  "summary": "Final 1908-09 Second Division table (position, club, points): 1 bolton-wanderers 52; 2 tottenham-hotspur 51; 3 west-bromwich-albion 51; 4 hull-city 44; 5 derby-county 43; 6 oldham-athletic 40; 7 wolverhampton-wanderers 39; 8 glossop-north-end 38; 9 gainsborough-trinity 38; 10 fulham 37; 11 small-heath 37; 12 leeds-city 35; 13 grimsby-town 35; 14 burnley 33; 15 clapton-orient 33; 16 bradford-park-avenue 32; 17 barnsley 32; 18 stockport-county 31; 19 chesterfield-town 30; 20 blackpool 29. Champions: Bolton Wanderers (52; their first Second Division title), promoted with Tottenham Hotspur (51; West Bromwich Albion also 51, third as printed). Tottenham Hotspur and Bradford Park Avenue were in their first League season (elected 1908). Bottom three as printed: Stockport County (18th, 31 points; fifth election, Pass), Chesterfield (19th, 30; fifth election, Fail) and Blackpool (20th, 29; second election, Pass); Lincoln City were re-admitted in place of Chesterfield (City Ground).",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+   "https://thecityground.com/re_election.php"
+  ],
+  "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1908-09_second.csv."
+ },
+ {
+  "id": "history-fa-cup-final-1908-09",
+  "date": "1909-04-24",
+  "clubs": [
+   "bristol-city",
+   "newton-heath"
+  ],
+  "summary": "1908-09 FA Cup final: Manchester United 1-0 Bristol City, Crystal Palace, Sat 24 April 1909 (71,401; S. Turnbull scored in the 22nd minute; the page notes conflicting reports about the referee, J. Mason the most commonly cited). Semi-finals Sat 27 March 1909 (Manchester United 1-0 Newcastle United at Bramall Lane; Bristol City 1-1 Derby County at Stamford Bridge, replay Wed 31 March 2-1 at St Andrew's). Round 4: the Burnley v Manchester United tie of 5 March was abandoned after 72 minutes with Burnley leading 1-0 and played again on 10 March (United won 3-2, a row of the CSV coded R4); Bradford City v Workington was abandoned at 0-0 on 16 January in a blizzard and played on 19 January.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_FA_Cup"
+  ],
+  "kind": "other",
+  "confidence": "medium",
+  "notes": "Reference only (D17)."
+ },
+ {
+  "id": "history-agm-1909",
+  "kind": "agm",
+  "date": "1909",
+  "clubs": [
+   "stockport-county",
+   "chesterfield-town",
+   "blackpool",
+   "lincoln-city"
+  ],
+  "summary": "1909 annual meeting (year only; no day, vote count, venue or proposer printed on any page read). City Ground list of re-elections for 1908-09 (Second Division): Stockport County 18th (fifth election) Pass; Chesterfield 19th (fifth election) Fail, replaced with Lincoln City (\"Lincoln City were re-admitted after one season away\"); Blackpool 20th (second election) Pass. The Wikipedia 1908-09 infobox lists Chesterfield as failing re-election and Lincoln City as the new club of 1909-10.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+   "https://thecityground.com/re_election.php"
+  ],
+  "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+ }
+]
