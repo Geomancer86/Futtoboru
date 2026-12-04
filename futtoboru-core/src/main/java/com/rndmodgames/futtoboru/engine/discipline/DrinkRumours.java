@@ -129,17 +129,24 @@ public final class DrinkRumours {
                 report(game, r, today, messages);
             }
         }
+        HealthRumours.weekly(game, today, root); // VH-6b: Mondays, hidden knocks and colds
         if (today.getDayOfWeek() != DayOfWeek.TUESDAY || root == null || game.getGameStartDate() == null
                 || today.isBefore(game.getGameStartDate().plusDays(28))) {
             return;
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
-            hear(game, club, today, root, messages);
+            hear(game, club, today, root, messages, true);
         }
     }
 
-    /** One club's Tuesday: maybe a rumour; returns it (or null). */
+    /** One club's Tuesday: maybe a rumour of drink; returns it (or null). */
     static DrinkRumour hear(SaveGame game, Club club, LocalDateTime today, RandomSource root, MessageManager messages) {
+        return hear(game, club, today, root, messages, false);
+    }
+
+    /** One club's Tuesday: maybe a rumour (VH-6b: of health when {@code mixed} and the draw says so); returns it (or null). */
+    static DrinkRumour hear(SaveGame game, Club club, LocalDateTime today, RandomSource root, MessageManager messages,
+            boolean mixed) {
         if (club == null || club.getId() == null || club.getPlayers() == null || club.getPlayers().isEmpty()) {
             return null;
         }
@@ -172,10 +179,13 @@ public final class DrinkRumours {
             name = o.name();
             reliability = reliability(source, Perception.skill(o.judgement(), Perception.Group.MENTAL));
         }
+        // VH-6b: a share of the rumours is about health (own streams: the drink draws below do not move)
+        boolean health = mixed && r.fork("kind").nextDouble() < HealthRumours.defaults().get("share");
+        boolean wet = health && HealthRumours.wetSpell(root, club, today.toLocalDate());
         // the man: a faithful source names a man by his habit; a poor one names any man
         List<Player> men = new ArrayList<>();
         for (Player p : club.getPlayers()) {
-            if (p != null && p.getId() != null && !DrinkHabits.pledged(p)
+            if (p != null && p.getId() != null && (health || !DrinkHabits.pledged(p))
                     && !tooSoon(game, club.getId(), p.getId(), today, rules.get("man-gap-days").longValue())) {
                 men.add(p);
             }
@@ -184,7 +194,9 @@ public final class DrinkRumours {
             return null;
         }
         Player man;
-        if (r.nextDouble() < reliability) {
+        if (health) {
+            man = HealthRumours.name(men, reliability, r.fork("health-man"), wet);
+        } else if (r.nextDouble() < reliability) {
             double total = 0;
             for (Player p : men) {
                 total += DrinkHabits.of(p) + 1;
@@ -211,10 +223,14 @@ public final class DrinkRumours {
         d.setReal(isReal(man) ? Boolean.TRUE : null);
         d.setSeenDay(1 + r.nextInt(7));
         d.setHeardOn(today);
+        if (health) {
+            HealthRumours.fill(d, man, wet, r.fork("health-symptom"));
+        }
         game.getDrinkRumours().add(d);
-        if (TeamSheets.isManaged(club, game) && !ViceWording.softened()) {
+        // health is no vice: the "softened" setting pauses only the drink letters
+        if (TeamSheets.isManaged(club, game) && (health || !ViceWording.softened())) {
             d.setReplyBy(today.toLocalDate().plusDays(rules.get("reply-days").longValue()).atTime(23, 59, 59));
-            Message letter = letter(d, man, today);
+            Message letter = health ? HealthRumours.letter(d, man, today) : letter(d, man, today);
             if (messages != null) {
                 messages.deliverMessage(letter);
             }
@@ -263,6 +279,9 @@ public final class DrinkRumours {
         if (p == null || club == null) {
             return null;
         }
+        if (d.isHealth()) {
+            return HealthRumours.answered(game, d, club, p, a, today, messages); // VH-6b
+        }
         Map<String, Double> r = defaults();
         switch (a) {
             case WORD -> {
@@ -305,6 +324,10 @@ public final class DrinkRumours {
         d.setWatchUntil(null);
         Club club = game.getClubById(d.getClubId());
         Player p = playerOf(game, d);
+        if (d.isHealth()) {
+            HealthRumours.report(game, d, club, p, today, messages); // VH-6b
+            return;
+        }
         if (p == null || club == null || !TeamSheets.isManaged(club, game) || messages == null
                 || ViceWording.softened()) {
             return; // VH-2a: softened, the drink reports pause too
@@ -386,7 +409,7 @@ public final class DrinkRumours {
         return m;
     }
 
-    private static Message base(String type, String title, String text, LocalDateTime today) {
+    static Message base(String type, String title, String text, LocalDateTime today) {
         Message m = new Message();
         m.setCategory(MessageCategory.MATCH);
         m.setMessageType(type);
