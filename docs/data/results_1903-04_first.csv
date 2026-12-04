@@ -237,7 +237,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackburn-rovers,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackburn-rovers,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,blackburn-rovers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-02-13,blackburn-rovers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
 ,blackburn-rovers,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackburn-rovers,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bury,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -246,14 +246,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bury,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bury,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bury,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-24,bury,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
 ,bury,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,sheffield-united,3,5,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-09-01,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
 ,derby-county,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,derby-county,west-bromwich-albion,4,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,liverpool,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -262,7 +262,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,middlesbrough,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,middlesbrough,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,middlesbrough,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-09-26,middlesbrough,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
 ,middlesbrough,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,middlesbrough,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,notts-county,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -278,30 +278,30 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,sheffield-united,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,sheffield-united,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,sheffield-united,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-01-02,sheffield-united,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1904-01-16,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
 ,sheffield-united,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,small-heath,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-17,small-heath,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1904-04-04,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1904-04-09,small-heath,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1904-01-23,small-heath,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1904-04-23,small-heath,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1903-09-05,small-heath,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
+1903-12-05,small-heath,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
 ,small-heath,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,blackburn-rovers,6,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-31,stoke,blackburn-rovers,6,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
+1903-09-01,stoke,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
+1904-04-23,stoke,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
 ,stoke,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,stoke,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,sheffield-united,3,4,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stoke,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-09-19,stoke,sheffield-united,3,4,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
+1904-04-02,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
+1903-11-28,stoke,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Stoke_F.C._season
 ,west-bromwich-albion,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,west-bromwich-albion,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,west-bromwich-albion,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,west-bromwich-albion,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,west-bromwich-albion,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,west-bromwich-albion,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,west-bromwich-albion,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-03-12,west-bromwich-albion,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Small_Heath_F.C._season
 ,west-bromwich-albion,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League

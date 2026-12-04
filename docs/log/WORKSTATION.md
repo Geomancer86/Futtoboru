@@ -1116,3 +1116,4 @@
 - 2026-12-04 · MERGE (research) · R-506 @ f4470722 · Pack B reference data 1900-02; branch deleted (D49). CLAIM R-508 Pack B newcomer squads.
 - 2026-12-04 · MERGE (research) · R-505 @ 1e34563e (1898-99 short clubs, 4 more to ≥ 11), R-507 @ d041ce5e (Pack B reference data 1902-05; validate.py 0 errors, pytest 49 passed); branches deleted (D49). New free source footballfacts → 1888-93 lane resumes. CLAIM R-509 1888-93 squads (footballfacts), R-510 Pack B short clubs + crowds.
 - 2026-12-04 · MERGE (research) · R-508 @ fac3532b (Pack B newcomers; Bach dedupe), R-509 @ f36e27ec (1888-93 footballfacts, 3 clubs to 11), R-510 @ d9ac257d (1898-99 short clubs); branches deleted (D49). CLAIM R-511/R-512 Pack B scorers, R-513 Scottish League 1898-1905.
+- 2026-12-04 · MERGE (research) · R-512 @ c90378f4 · 1,066 Pack B scorers 1902-05; 76 results dated from the pages (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-514 scorers check + extend.

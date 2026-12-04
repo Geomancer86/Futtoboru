@@ -231,7 +231,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackpool,doncaster-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,blackpool,lincoln-city,2,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,blackpool,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,blackpool,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-11-29,blackpool,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,blackpool,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burslem-port-vale,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burslem-port-vale,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -240,7 +240,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burslem-port-vale,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burslem-port-vale,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burslem-port-vale,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,burslem-port-vale,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-10-04,burslem-port-vale,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,burslem-port-vale,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bristol-city,barnsley,3,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bristol-city,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -249,7 +249,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-city,doncaster-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bristol-city,lincoln-city,0,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bristol-city,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,bristol-city,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-11-01,bristol-city,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,bristol-city,stockport-county,7,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burton-united,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burton-united,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -258,7 +258,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burton-united,doncaster-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burton-united,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,burton-united,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,burton-united,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-02-21,burton-united,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,burton-united,stockport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,doncaster-rovers,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,doncaster-rovers,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -276,7 +276,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,burton-united,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,lincoln-city,doncaster-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,lincoln-city,preston-north-end,2,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,lincoln-city,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-04-10,lincoln-city,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,lincoln-city,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,preston-north-end,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,preston-north-end,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -285,17 +285,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,burton-united,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,preston-north-end,doncaster-rovers,5,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,preston-north-end,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,preston-north-end,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-01-24,preston-north-end,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,preston-north-end,stockport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,burslem-port-vale,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,doncaster-rovers,12,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,small-heath,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-10-11,small-heath,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1903-03-28,small-heath,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1903-02-28,small-heath,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1903-01-31,small-heath,burslem-port-vale,5,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1902-10-25,small-heath,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1903-04-11,small-heath,doncaster-rovers,12,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1902-12-20,small-heath,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1902-09-27,small-heath,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
+1902-11-22,small-heath,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season
 ,stockport-county,barnsley,4,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stockport-county,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stockport-county,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -304,4 +304,4 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,doncaster-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stockport-county,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stockport-county,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stockport-county,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-03-21,stockport-county,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Small_Heath_F.C._season

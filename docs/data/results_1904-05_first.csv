@@ -221,7 +221,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-03-04,blackburn-rovers,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
 ,blackburn-rovers,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -230,8 +230,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,sheffield-united,7,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-01-02,bury,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1904-12-17,bury,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,bury,sheffield-wednesday,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -248,8 +248,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,notts-county,2,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-12-26,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-03-18,middlesbrough,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,middlesbrough,sheffield-wednesday,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -266,8 +266,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-10-01,preston-north-end,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-04-10,preston-north-end,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,preston-north-end,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -275,27 +275,27 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,stoke,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-09-17,sheffield-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1904-12-26,sheffield-united,stoke,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,sheffield-united,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,bury,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-11-05,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1904-10-22,small-heath,bury,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-04-08,small-heath,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1904-10-08,small-heath,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1904-09-10,small-heath,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-01-28,small-heath,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-01-14,small-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-04-22,small-heath,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1904-11-19,small-heath,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
+1905-01-14,stoke,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1905-04-15,stoke,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1904-09-01,stoke,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1904-11-19,stoke,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,stoke,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-11-05,stoke,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1904-10-08,stoke,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1905-04-29,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
+1905-02-11,stoke,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Stoke_F.C._season
 ,sheffield-wednesday,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -303,5 +303,5 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-wednesday,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-03-18,sheffield-wednesday,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Small_Heath_F.C._season
 ,sheffield-wednesday,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League

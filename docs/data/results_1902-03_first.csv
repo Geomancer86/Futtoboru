@@ -221,7 +221,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,blackburn-rovers,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,blackburn-rovers,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,blackburn-rovers,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-11-01,blackburn-rovers,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,blackburn-rovers,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bolton-wanderers,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bolton-wanderers,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -230,7 +230,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bolton-wanderers,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bolton-wanderers,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,bolton-wanderers,stoke,2,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-12-20,bolton-wanderers,stoke,2,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,bolton-wanderers,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bury,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bury,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -239,7 +239,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bury,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,bury,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,bury,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-12-25,bury,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,bury,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,derby-county,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,derby-county,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -257,9 +257,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,grimsby-town,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,grimsby-town,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,grimsby-town,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-10-04,grimsby-town,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,grimsby-town,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,liverpool,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-03-28,liverpool,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season
 ,middlesbrough,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,middlesbrough,bolton-wanderers,4,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,middlesbrough,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -267,7 +267,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,middlesbrough,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,middlesbrough,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,middlesbrough,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-04-25,middlesbrough,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,middlesbrough,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,notts-county,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,notts-county,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -285,17 +285,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,sheffield-united,middlesbrough,1,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,sheffield-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,sheffield-united,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-01-24,sheffield-united,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,sheffield-united,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stoke,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stoke,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stoke,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stoke,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stoke,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-04-18,stoke,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
+1902-10-25,stoke,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
+1902-11-15,stoke,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
+1903-01-31,stoke,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,stoke,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stoke,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,stoke,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,stoke,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1903-04-04,stoke,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
 ,west-bromwich-albion,blackburn-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,west-bromwich-albion,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,west-bromwich-albion,bury,1,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
@@ -304,4 +304,4 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,west-bromwich-albion,notts-county,3,2,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
 ,west-bromwich-albion,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
-,west-bromwich-albion,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-12-06,west-bromwich-albion,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season
