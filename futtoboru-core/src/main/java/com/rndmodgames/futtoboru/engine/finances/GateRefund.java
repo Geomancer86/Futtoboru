@@ -26,6 +26,10 @@ public final class GateRefund {
             return total;
         }
         for (Club club : clubs) {
+            // PRESS-01: a famous friendly called off hands the host's guarantee back too
+            com.rndmodgames.futtoboru.engine.committee.FamousFriendlies.refundGuarantee(match, club);
+        }
+        for (Club club : clubs) {
             if (club == null || club.getMatchIncomes() == null) {
                 continue;
             }

@@ -325,6 +325,18 @@ public final class CharityCups {
                 }
             }
         }
+        // later rounds (the final) are held by every entrant, as in the FA Cup (AuthorityManager): without them the
+        // bracket sees its first round as the last and calls the first semi-final's winner the champion
+        for (Match m : matches) {
+            if (m.getRound() != null && m.getRound() > 1) {
+                for (Long id : entrants) {
+                    Club c = game.getClubById(id);
+                    if (c != null && !c.getScheduledMatches().contains(m)) {
+                        c.getScheduledMatches().add(m);
+                    }
+                }
+            }
+        }
         Log.info(Log.ENGINE_CUP, "CharityCups", edition.getName() + " drawn: " + entrants.size() + " clubs, "
                 + matches.size() + " ties");
     }
