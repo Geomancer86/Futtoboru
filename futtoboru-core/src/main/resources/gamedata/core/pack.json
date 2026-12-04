@@ -12,6 +12,7 @@
   "files": [
     "aliases.json",
     "areas.json",
+    "club/stature.json",
     "clubs.json",
     "competitions.json",
     "committee/rules.json",

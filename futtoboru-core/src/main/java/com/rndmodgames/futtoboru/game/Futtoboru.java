@@ -675,6 +675,9 @@ public class Futtoboru extends Game {
         com.rndmodgames.futtoboru.engine.report.TacticLedger.backfill(loaded, randomOf(this));
         // TAC-11: an AI club without an identity (an older save) gets its usual way of playing (no dice)
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(loaded);
+        // D60 P6: an older save's clubs get the stature their standing signals give today (null in the save)
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(loaded,
+                DatabaseLoader.getInstance().getGameData());
         this.jobManager = null;
         this.clubStaffManager = null;
         initializeJobSystem();

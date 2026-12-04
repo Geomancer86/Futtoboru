@@ -492,6 +492,10 @@ SPECS = {
     "vice_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # D60 P6: one club-stature number for an era (ceiling points, yearly step cap)
+    "stature_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                       "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     # TR-1 (D30): one training tuning number for an era; `text` carries a name (a district) where the value is not a number
     "training_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "text": ("str", False), "from": ("int", True), "to": ("int", False),
@@ -533,6 +537,7 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
+    "club/stature.json": ("stature_tuning", None),
     "training/tuning.json": ("training_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
@@ -1068,6 +1073,14 @@ TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 
 TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
 
 
+STATURE_TUNING_GROUPS = ("ceiling", "mover")
+
+
+def check_stature_tuning(data, where: str, rep: Report):
+    """D60 P6: as check_vice_tuning, for the club-stature groups."""
+    check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
+
+
 def check_training_tuning(data, where: str, rep: Report):
     """TR-1: as check_vice_tuning, for the training groups."""
     check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
@@ -1364,6 +1377,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
+               "club/stature.json": check_stature_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,

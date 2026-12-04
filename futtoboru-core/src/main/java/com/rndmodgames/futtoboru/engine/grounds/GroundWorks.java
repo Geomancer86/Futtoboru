@@ -66,6 +66,11 @@ public final class GroundWorks {
     public static final int CLOSE_SEASON_TO = 8;
     /** a ground is not built past this many people (placeholder) */
     public static final int MAX_CAPACITY = 40000;
+
+    /** D60 P6: the most people the club's own ground may hold: {@link #MAX_CAPACITY} scaled by its stature (60% to 100%). */
+    public static int capacityCap(Club club) {
+        return (int) Math.round(MAX_CAPACITY * com.rndmodgames.futtoboru.engine.club.ClubStature.capacityFactor(club));
+    }
     /** an AI club builds only with this many times the cost in hand (the AI debt guard) */
     static final int AI_PURSE_TIMES = 5;
     static final double AI_CHANCE = 0.5;
@@ -131,7 +136,7 @@ public final class GroundWorks {
         if (w.places() == 0 && built(club, kind)) {
             return "motion_ground_have"; // GRD-02: turnstiles are fitted once
         }
-        if (ground.getCapacity() + w.places() > MAX_CAPACITY) {
+        if (ground.getCapacity() + w.places() > capacityCap(club)) { // D60 P6: the club's stature scales the cap
             return "motion_ground_full";
         }
         java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
