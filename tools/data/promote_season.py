@@ -12,7 +12,9 @@ Exit code 1 when the copy has validator errors or a needed record is missing fro
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -29,8 +31,21 @@ KIND_FILE = {"club": "clubs.json", "ground": "grounds.json", "person": "people.j
              "competition": "competitions.json"}
 
 
+# PROMO-01: seasons that are also start seasons (D61 Q-6 B): the copy's pack.json lists them in `startSeasons`, so the
+# start-season rule (every League member has an XI) is checked on them too.
+START_SEASONS = ("1893-94",)
+# Era parameters the copy needs that core lacks (proposed/league_1892_reference.json); baseline values are the 1888 ones.
+DRYRUN_BASELINE = {"league": {"secondDivisionClubs": 0}}
+# Staged era events applied to the copy: those with effects, not in core, effective by the end of the promoted season.
+DRYRUN_ERA_FILES = ("era/events.json", "era/promotion_events.json")
+PLACEHOLDER_ID = re.compile(r"^(?P<stem>.+?)-1865(?:-\d+)?$")
+MAP_FILE = "person_id_map.json"
+
+
 class Result:
     def __init__(self):
+        self.renamed: dict[str, str] = {}
+        self.era_events: list[str] = []
         self.added: dict[str, list[str]] = {k: [] for k in KIND_FILE}
         self.files: list[str] = []
         self.blockers: list[str] = []
@@ -98,6 +113,79 @@ def _strip_unknown_to_java(core: Path) -> None:
         _write(path, recs)
 
 
+def _season_end(season: str) -> datetime.date:
+    return datetime.date(int(season[:4]) + 1, 6, 30)
+
+
+def _apply_era(core: Path, staging: Path, season: str, res: Result) -> None:
+    """Add the staged era events (with effects) the season needs to the copy's era/events.json, and the baseline
+    parameters core lacks. The real core is not touched."""
+    base_path = core / "era" / "baseline.json"
+    base = _read(base_path)
+    changed = False
+    for group, table in DRYRUN_BASELINE.items():
+        for k, v in table.items():
+            if k not in base["parameters"].setdefault(group, {}):
+                base["parameters"][group][k] = v
+                changed = True
+    if changed:
+        _write(base_path, base)
+    ev_path = core / "era" / "events.json"
+    events = _read(ev_path)
+    have = _ids(events)
+    params = {f"{g}.{k}" for g, t in base["parameters"].items() for k in t}
+    end = _season_end(season)
+    added = []
+    for rel in DRYRUN_ERA_FILES:
+        sp = staging / rel
+        for ev in (_read(sp) if sp.exists() else []):
+            try:
+                eff = datetime.date.fromisoformat(ev.get("effective", ""))
+            except ValueError:
+                continue
+            effects = ev.get("effects") or []
+            if (ev.get("id") in have or eff > end or not effects
+                    or any(e.get("param") not in params for e in effects)):
+                continue
+            events.append(ev)
+            have.add(ev["id"])
+            added.append(ev["id"])
+    if added:
+        _write(ev_path, sorted(events, key=lambda e: e.get("effective", "")))
+        res.era_events += added
+
+
+def _rewrite_ids(node, mapping: dict):
+    if isinstance(node, str):
+        return mapping.get(node, node)
+    if isinstance(node, list):
+        return [_rewrite_ids(x, mapping) for x in node]
+    if isinstance(node, dict):
+        return {k: _rewrite_ids(v, mapping) for k, v in node.items()}
+    return node
+
+
+def _plan_renames(staged: dict, ids: list, taken: set) -> dict:
+    """Non-dated ids for staged men with a `-1865` placeholder id: `stem-u`, `stem-u2`...; a man with a sourced birth
+    year other than 1865 gets that year (`stem-1866`, then `-2`). Unique against `taken` (core + staging + new)."""
+    out = {}
+    for old in sorted(ids):
+        m = PLACEHOLDER_ID.match(old)
+        if not m:
+            continue
+        stem = m.group("stem")
+        born = str(staged.get(old, {}).get("born") or "")
+        yr = born[:4] if re.match(r"\d{4}", born) and born[:4] != "1865" else None
+        base = f"{stem}-{yr}" if yr else f"{stem}-u"
+        cand, n = base, 1
+        while cand in taken:
+            n += 1
+            cand = f"{base}{n}" if not yr else f"{base}-{n}"
+        taken.add(cand)
+        out[old] = cand
+    return out
+
+
 def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
                    fresh: bool = True) -> Result:
     """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
@@ -128,19 +216,42 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     _write(core / "pack.json", manifest)
 
     need = _needs(season_dir)
+    map_path = out / MAP_FILE
+    mapping: dict[str, str] = _read(map_path) if (not fresh and map_path.exists()) else {}
     for kind, fname in KIND_FILE.items():
         core_recs = _read(core / fname)
         have = _ids(core_recs)
         sp = staging / fname
         staged = {r["id"]: r for r in (_read(sp) if sp.exists() else []) if isinstance(r, dict) and r.get("id")}
-        for rid in sorted(need[kind] - have):
+        todo = sorted(r for r in need[kind] if mapping.get(r, r) not in have)
+        if kind == "person":
+            taken = have | set(staged) | set(mapping.values())
+            fresh_map = _plan_renames(staged, [r for r in todo if r in staged and r not in mapping], taken)
+            mapping.update(fresh_map)
+            res.renamed.update(fresh_map)
+        for rid in todo:
             if rid in staged:
-                core_recs.append(staged[rid])
+                rec = dict(staged[rid])
+                if kind == "person" and rid in mapping:
+                    rec["id"] = mapping[rid]
+                core_recs.append(rec)
                 res.added[kind].append(rid)
             else:
                 res.blockers.append(f"{kind} `{rid}` is used by seasons/{season} but is in neither core nor staging")
         if res.added[kind]:
             _write(core / fname, core_recs)
+    if mapping:
+        _write(map_path, dict(sorted(mapping.items())))
+        for name in SEASON_FILES:  # the copied season files point at the new ids; the staged ones are untouched
+            f = core / "seasons" / season / name
+            if f.exists():
+                _write(f, _rewrite_ids(_read(f), mapping))
+    _apply_era(core, staging, season, res)
+    if season in START_SEASONS:
+        manifest = _read(core / "pack.json")
+        if season not in manifest.setdefault("startSeasons", []):
+            manifest["startSeasons"].append(season)
+            _write(core / "pack.json", manifest)
     # staged English history text for the records just added
     tp = staging / "text" / "en" / "history.json"
     if tp.exists():
@@ -149,7 +260,7 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
             for rid in res.added[kind]:
                 body = staged_text.get(kind, {}).get(rid)
                 if body is not None:
-                    core_text.setdefault(kind, {})[rid] = body
+                    core_text.setdefault(kind, {})[mapping.get(rid, rid) if kind == "person" else rid] = body
         _write(core / "text" / "en" / "history.json", core_text)
 
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
@@ -167,6 +278,7 @@ def render(season: str, res: Result, out: Path) -> list[str]:
     lines = [f"PACK dry run {season} -> {out}",
              f"  season files copied: {', '.join(res.files) or 'none'}",
              "  records added from staging: " + ", ".join(f"{len(v)} {k}" for k, v in res.added.items()),
+             f"  placeholder person ids renamed: {len(res.renamed)}; era events applied: {', '.join(res.era_events) or 'none'}",
              f"  runtime numbers assigned on the copy: {res.numbered}"]
     lines += [f"BLOCKER {b}" for b in res.blockers]
     lines += [f"ERROR   {e}" for e in res.errors]
