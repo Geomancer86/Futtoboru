@@ -1,0 +1,205 @@
+# R-549: PACK C, squads 1912-13 and 1913-14 (plus Wikidata for the 1910-12 short clubs)
+
+Branch ws/R-R-549, 2026-12-04. Participants: the 40 League clubs (First + Second Division) of each staged season.json.
+
+## Sources (fetch tool, free)
+- lfchistory.net/games/3920-3957 (1912-13) and 3958-3995 (1913-14): Liverpool league games (found by probing from 3920; 3996 is 1914-15). Opposition XI of the First Division clubs.
+- bounder.friardale.co.uk Results/1912.htm (41 matches) and Results/1913.htm (44): both XIs; Chelsea men to chelsea, First Division opponents to their clubs. Southend, Millwall (non-League) and Liverpool men left out; David Calderhead (manager name, also printed as a player) left out.
+- Wikidata SPARQL (query.wikidata.org): full p:P54/ps:P54 statements whose club label is the club and whose start AND end years cover the season (start <= first year, end >= second year); birth from Wikidata, Wikipedia article cited. Clubs queried: Second Division clubs of the two seasons, Preston, Notts County, Arsenal, plus Sunderland and Chesterfield 1910-11 and Tottenham and Newcastle 1911-12. Rows with two different Wikidata births (Ralph Rodgerson, Albert Platts, Jack Goldsborough, Harry Chapman, Pat Burke, Gilbert Christie, Roddy McEachrane, George Raitt), a birth of 1801 (Harry Swift), no birth, or a label that differs from the line-up name (Charles Bellany Thomson) were not staged. Burnley/Barnsley/Huddersfield/Leeds rows past the first 100000 characters of the answer were read in full.
+- No Wikipedia club season page was found for any Second Division club of 1912-13/1913-14 (not fetched: 404 pattern of R-545).
+
+## Rules applied
+Method of R-545: nickname forenames (Jock, Ginger, Tiny, Lady, Wee, Fanny, Tot), names with an initial (P McGuire), single-word names and apparent typos (Rcihard Little) left out. A staged man is reused only when exactly one staged man of that exact name is in that club squads (any season) and, if his staged birth is real, it makes him 15-45 that season; for a Wikidata man his staged real birth must also be within a year of Wikidata. A short/long form of a name already staged at the club is listed, not added (list below); within this batch the longer form wins (Ron/Ronald Brebner, Jimmy/James Sharp). Different first names (Bert vs Tommy Lyons, Jim vs John Fleming) are different men. New men: placeholder birth 1865 (England default, unverified) or the Wikidata birth; ids first-last-year, club-suffixed when the base id is taken (also when it is a retired core id: evelyn-lintott-1883). Staged men who are the same man under another club in the same season were not checked against other clubs.
+
+## Sourced men per club-season, before -> after (the 40 League clubs)
+- 1910-11: ardwick 32->32; aston-villa 22->22; barnsley 13->13; blackburn-rovers 14->14; blackpool 11->11; bolton-wanderers 17->17; bradford-city 21->21; bradford-park-avenue 13->13; bristol-city 14->14; burnley 15->15; bury 15->15; chelsea 16->16; clapton-orient 12->12; derby-county 12->12; everton 12->12; fulham 12->12; gainsborough-trinity 11->11; glossop-north-end 12->12; huddersfield-town 30->30; hull-city 14->14; leeds-city 12->12; leicester-fosse 13->13; lincoln-city 14->14; liverpool 24->24; middlesbrough 14->14; newcastle-united 18->18; newton-heath 21->21; nottingham-forest 13->13; notts-county 14->14; oldham-athletic 12->12; preston-north-end 14->14; royal-arsenal 16->16; sheffield-united 14->14; sheffield-wednesday 12->12; small-heath 30->30; stockport-county 13->13; sunderland 10->16; tottenham-hotspur 13->13; west-bromwich-albion 11->11; wolverhampton-wanderers 14->14
+- 1910-11 short: 
+- 1911-12: ardwick 28->28; aston-villa 29->29; barnsley 14->14; blackburn-rovers 14->14; blackpool 15->15; bolton-wanderers 14->14; bradford-city 16->16; bradford-park-avenue 15->15; bristol-city 11->11; burnley 14->14; bury 14->14; chelsea 13->13; clapton-orient 13->13; derby-county 14->14; everton 14->14; fulham 13->13; gainsborough-trinity 15->15; glossop-north-end 11->11; grimsby-town 13->13; huddersfield-town 21->21; hull-city 17->17; leeds-city 15->15; leicester-fosse 17->17; liverpool 27->27; middlesbrough 12->12; newcastle-united 10->20; newton-heath 18->18; nottingham-forest 15->15; notts-county 14->14; oldham-athletic 13->13; preston-north-end 15->15; royal-arsenal 14->14; sheffield-united 15->15; sheffield-wednesday 12->12; small-heath 32->32; stockport-county 17->17; sunderland 12->12; tottenham-hotspur 10->16; west-bromwich-albion 14->14; wolverhampton-wanderers 13->13
+- 1911-12 short: 
+- 1912-13: ardwick 21->25; aston-villa 15->24; barnsley 0->12; blackburn-rovers 0->15; blackpool 0->9; bolton-wanderers 0->18; bradford-city 0->19; bradford-park-avenue 0->6; bristol-city 0->12; burnley 0->16; bury 0->5; chelsea 0->25; clapton-orient 0->7; derby-county 0->14; everton 0->19; fulham 0->4; glossop-north-end 0->7; grimsby-town 0->8; huddersfield-town 0->21; hull-city 0->7; leeds-city 0->9; leicester-fosse 0->7; lincoln-city 0->12; liverpool 26->26; middlesbrough 0->14; newcastle-united 0->21; newton-heath 14->23; nottingham-forest 0->4; notts-county 0->19; oldham-athletic 0->16; preston-north-end 0->7; royal-arsenal 0->24; sheffield-united 0->14; sheffield-wednesday 0->13; small-heath 25->25; stockport-county 0->4; sunderland 11->19; tottenham-hotspur 0->19; west-bromwich-albion 0->18; wolverhampton-wanderers 0->10
+- 1912-13 short: blackpool 9, bradford-park-avenue 6, bury 5, clapton-orient 7, fulham 4, glossop-north-end 7, grimsby-town 8, hull-city 7, leeds-city 9, leicester-fosse 7, nottingham-forest 4, preston-north-end 7, stockport-county 4, wolverhampton-wanderers 10
+- 1913-14: ardwick 25->28; aston-villa 18->23; barnsley 0->12; blackburn-rovers 0->15; blackpool 0->12; bolton-wanderers 0->17; bradford-city 0->19; bradford-park-avenue 0->7; bristol-city 0->17; burnley 11->25; bury 0->5; chelsea 1->23; clapton-orient 0->6; derby-county 0->19; everton 0->18; fulham 0->8; glossop-north-end 0->5; grimsby-town 0->11; huddersfield-town 21->23; hull-city 0->7; leeds-city 0->8; leicester-fosse 0->7; lincoln-city 0->12; liverpool 27->27; middlesbrough 0->19; newcastle-united 0->21; newton-heath 12->20; nottingham-forest 0->3; notts-county 0->8; oldham-athletic 0->16; preston-north-end 0->22; royal-arsenal 0->18; sheffield-united 0->14; sheffield-wednesday 0->18; small-heath 35->35; stockport-county 0->3; sunderland 0->15; tottenham-hotspur 0->20; west-bromwich-albion 0->15; wolverhampton-wanderers 0->10
+- 1913-14 short: bradford-park-avenue 7, bury 5, clapton-orient 6, fulham 8, glossop-north-end 5, hull-city 7, leeds-city 8, leicester-fosse 7, nottingham-forest 3, notts-county 8, stockport-county 3, wolverhampton-wanderers 10
+
+## Still short (< 11 sourced)
+See the "short:" lines above. Liverpool: own men not re-added (26 and 27 already staged).
+
+## Next
+1. Wikidata is the only source for Second Division clubs; its spans are thin (Fulham, Nottingham Forest, Stockport, Bury, Glossop, Clapton Orient, Leicester). Club history sites or Wikipedia club season pages for those clubs.
+2. Births for the 1865 placeholders (Wikidata p:P54 for the First Division men printed here).
+
+## Forms and pairs listed, not merged
+- 1912-13 chelsea: Bobby Thomson ~ staged Bob (bob-thomson-1865) at this club: not added
+- 1912-13 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1912-13 west-bromwich-albion: Henry Wright ~ staged Harry (harry-wright-1865) at this club: not added
+- 1912-13 sheffield-wednesday: Robert McSkimming ~ staged Bob (bob-mcskimming-1865) at this club: not added
+- 1912-13 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1912-13 sheffield-united: Jim Simmons ~ staged Jimmy (jimmy-simmons-1865) at this club: not added
+- 1912-13 derby-county: Jimmy Bagshaw ~ staged James (james-bagshaw-1865) at this club: not added
+- 1912-13 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1912-13 newton-heath: Tommy Nuttall ~ staged Tom (tom-nuttall-1865) at this club: not added
+- 1912-13 aston-villa: William Morris ~ staged Bill (bill-morris-1865) at this club: not added
+- 1912-13 sunderland: Frank Cuggy ~ staged Francis (francis-cuggy-1889) at this club: not added
+- 1912-13 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1912-13 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1912-13 sunderland: Harry Martin ~ staged Henry (henry-martin-1865-2) at this club: not added
+- 1912-13 bolton-wanderers: Jack Slater ~ staged John (john-slater-bolton-wanderers-1865) at this club: not added
+- 1912-13 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1912-13 newcastle-united: Anthony Whitson ~ staged Tony (tony-whitson-1865) at this club: not added
+- 1912-13 newcastle-united: Jimmy Stewart ~ staged James (tadger-stewart-1865) at this club: not added
+- 1912-13 royal-arsenal: John Graham ~ staged Jack (jack-graham-1873) at this club: not added
+- 1912-13 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1912-13 derby-county: Jimmy Bagshaw ~ staged James (james-bagshaw-1865) at this club: not added
+- 1912-13 newton-heath: Jimmy Turnbull ~ staged James (james-turnbull-1865) at this club: not added
+- 1912-13 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1912-13 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1912-13 sunderland: Harry Martin ~ staged Henry (henry-martin-1865-2) at this club: not added
+- 1913-14 derby-county: Jimmy Bagshaw ~ staged James (james-bagshaw-1865) at this club: not added
+- 1913-14 sunderland: Frank Cuggy ~ staged Francis (francis-cuggy-1889) at this club: not added
+- 1913-14 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1913-14 sunderland: Harry Martin ~ staged Henry (henry-martin-1865-2) at this club: not added
+- 1913-14 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1913-14 sheffield-wednesday: Robert McSkimming ~ staged Bob (bob-mcskimming-1865) at this club: not added
+- 1913-14 chelsea: Jimmy Molyneux ~ staged Jim (jim-molyneux-1865) at this club: not added
+- 1913-14 chelsea: Tom Logan ~ staged Thomas (thomas-logan-1865) at this club: not added
+- 1913-14 burnley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1913-14 burnley: Bertie Freeman ~ staged Bert (bert-freeman-1865) at this club: not added
+- 1913-14 preston-north-end: Joe McCall ~ staged Joseph (joe-mccall-1886) at this club: not added
+- 1913-14 newcastle-united: Anthony Whitson ~ staged Tony (tony-whitson-1865) at this club: not added
+- 1913-14 newcastle-united: Wilf Low ~ staged Wilfred (wilf-low-1884) at this club: not added
+- 1913-14 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1913-14 aston-villa: William Morris ~ staged Bill (bill-morris-1865) at this club: not added
+- 1913-14 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1913-14 sheffield-united: Frederick Hawley ~ staged Fred (fred-hawley-1865) at this club: not added
+- 1913-14 sheffield-united: Jim Simmons ~ staged Jimmy (jimmy-simmons-1865) at this club: not added
+- 1913-14 sunderland: Frank Cuggy ~ staged Francis (francis-cuggy-1889) at this club: not added
+- 1913-14 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1913-14 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1913-14 everton: Bob Thompson ~ staged Robert (robert-thompson-1865) at this club: not added
+- 1913-14 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1913-14 sheffield-wednesday: Robert McSkimming ~ staged Bob (bob-mcskimming-1865) at this club: not added
+- 1913-14 bolton-wanderers: Billy Jennings ~ staged William (william-jennings-1865) at this club: not added
+- 1913-14 burnley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1913-14 chelsea: Jimmy Molyneux ~ staged Jim (jim-molyneux-1865) at this club: not added
+- 1913-14 chelsea: Tom Logan ~ staged Thomas (thomas-logan-1865) at this club: not added
+- 1913-14 chelsea: Bobby Thomson ~ staged Bob (bob-thomson-1865) at this club: not added
+- 1913-14 preston-north-end: Joe McCall ~ staged Joseph (joe-mccall-1886) at this club: not added
+- 1913-14 newcastle-united: Wilf Low ~ staged Wilfred (wilf-low-1884) at this club: not added
+- 1913-14 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1913-14 aston-villa: William Morris ~ staged Bill (bill-morris-1865) at this club: not added
+- 1913-14 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1913-14 sheffield-united: Frederick Hawley ~ staged Fred (fred-hawley-1865) at this club: not added
+- 1912-13 chelsea: Wally Bettridge ~ staged Walter (walter-bettridge-1865) at this club: not added
+- 1912-13 chelsea: Andy Ormiston ~ staged Andrew (andrew-ormiston-1865) at this club: not added
+- 1912-13 chelsea: James Turnbull ~ Jimmy Turnbull same man in sources: kept Jimmy
+- 1912-13 chelsea: Robert Thomson ~ staged Bob (bob-thomson-1865) at this club: not added
+- 1912-13 chelsea: William Bridgeman ~ staged Billy (billy-bridgeman-1865) at this club: not added
+- 1912-13 chelsea: Frederick Taylor ~ staged Fred (fred-taylor-1865) at this club: not added
+- 1912-13 chelsea: James Molyneux ~ staged Jim (jim-molyneux-1865) at this club: not added
+- 1912-13 chelsea: James Sharp ~ Jimmy Sharp same man in sources: kept Jimmy
+- 1912-13 aston-villa: Charles Wallace ~ staged Charlie (charlie-wallace-1865) at this club: not added
+- 1912-13 aston-villa: Tommy Lyons ~ staged Tom (tom-lyons-1865) at this club: not added
+- 1912-13 bolton-wanderers: Alex Donaldson ~ Alec Donaldson same man in sources: kept Alec
+- 1912-13 sheffield-united: Jim Simmons ~ staged Jimmy (jimmy-simmons-1865) at this club: not added
+- 1912-13 sheffield-united: Bobby Evans ~ staged Robert (robert-evans-1865) at this club: not added
+- 1912-13 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1912-13 newcastle-united: Wilf Low ~ staged Wilfred (wilf-low-1884) at this club: not added
+- 1912-13 newcastle-united: Jimmy Stewart ~ staged James (tadger-stewart-1865) at this club: not added
+- 1912-13 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1912-13 sunderland: Billy Cringan is the short form of Willie Cringan: kept the longer form
+- 1912-13 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1912-13 sunderland: Harry Martin ~ staged Henry (henry-martin-1865-2) at this club: not added
+- 1912-13 sunderland: Frank Cuggy ~ staged Francis (francis-cuggy-1889) at this club: not added
+- 1912-13 sunderland: Jimmy Richardson ~ staged James (james-richardson-1865-2) at this club: not added
+- 1912-13 royal-arsenal: Matt Thomson ~ staged Matthew (matthew-thomson-1865) at this club: not added
+- 1912-13 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1912-13 everton: Jimmy Caldwell ~ James Caldwell same man in sources: kept James
+- 1912-13 everton: Tommy Fleetwood ~ staged Tom (tom-fleetwood-1865) at this club: not added
+- 1912-13 everton: Willie Davidson ~ staged William (william-davidson-everton-1865) at this club: not added
+- 1912-13 sheffield-wednesday: Teddy Glennon ~ staged Ted (ted-glennon-1865) at this club: not added
+- 1912-13 sheffield-wednesday: Andy Wilson ~ staged Andrew (andrew-wilson-1879) at this club: not added
+- 1912-13 sheffield-wednesday: Jimmy Miller ~ James Miller same man in sources: kept James
+- 1912-13 derby-county: Jimmy Bagshaw ~ staged James (james-bagshaw-1865) at this club: not added
+- 1912-13 tottenham-hotspur: Edward Lightfoot ~ staged Teddy (teddy-lightfoot-1865) at this club: not added
+- 1912-13 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1912-13 middlesbrough: Jimmy Weir ~ staged James (james-weir-1865) at this club: not added
+- 1912-13 middlesbrough: Teddy Verrill ~ staged Edward (edward-verrill-1865) at this club: not added
+- 1912-13 notts-county: Dick Allsebrook ~ Richard Allsebrook same man in sources: kept Richard
+- 1913-14 chelsea: James Molyneux ~ staged Jim (jim-molyneux-1865) at this club: not added
+- 1913-14 chelsea: Wally Bettridge ~ staged Walter (walter-bettridge-1865) at this club: not added
+- 1913-14 chelsea: James Sharp ~ Jimmy Sharp same man in sources: kept Jimmy
+- 1913-14 chelsea: Frederick Taylor ~ staged Fred (fred-taylor-1865) at this club: not added
+- 1913-14 chelsea: Tom Logan ~ staged Thomas (thomas-logan-1865) at this club: not added
+- 1913-14 chelsea: Andrew Walker ~ staged Andy (andy-walker-1865) at this club: not added
+- 1913-14 chelsea: James Turnbull ~ Jimmy Turnbull same man in sources: kept Jimmy
+- 1913-14 chelsea: William Bridgeman ~ staged Billy (billy-bridgeman-1865) at this club: not added
+- 1913-14 chelsea: Andy Ormiston ~ staged Andrew (andrew-ormiston-1865) at this club: not added
+- 1913-14 chelsea: Robert Thomson ~ staged Bob (bob-thomson-1865) at this club: not added
+- 1913-14 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1913-14 west-bromwich-albion: Bobby McNeal ~ staged Robert (bobby-mcneal-1891) at this club: not added
+- 1913-14 burnley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1913-14 preston-north-end: Joe McCall ~ staged Joseph (joe-mccall-1886) at this club: not added
+- 1913-14 preston-north-end: Jim MacAuley ~ James Macauley same man in sources: kept James
+- 1913-14 newcastle-united: James Hay ~ staged Jimmy (jimmy-hay-1865) at this club: not added
+- 1913-14 newcastle-united: Wilf Low ~ staged Wilfred (wilf-low-1884) at this club: not added
+- 1913-14 aston-villa: Tommy Lyons ~ staged Tom (tom-lyons-1865) at this club: not added
+- 1913-14 aston-villa: William Morris ~ staged Bill (bill-morris-1865) at this club: not added
+- 1913-14 aston-villa: Charles Wallace ~ staged Charlie (charlie-wallace-1865) at this club: not added
+- 1913-14 aston-villa: Harry Edgley ~ staged Harold (harold-edgley-1865) at this club: not added
+- 1913-14 middlesbrough: Jimmy Weir ~ staged James (james-weir-1865) at this club: not added
+- 1913-14 sheffield-united: Bill Cook ~ staged Billy (billy-cook-1890) at this club: not added
+- 1913-14 sheffield-united: Jim Simmons ~ staged Jimmy (jimmy-simmons-1865) at this club: not added
+- 1913-14 derby-county: Bob Waugh ~ Robert Waugh same man in sources: kept Robert
+- 1913-14 derby-county: Jimmy Bagshaw ~ staged James (james-bagshaw-1865) at this club: not added
+- 1913-14 derby-county: Reg Callendar ~ Reginald Callender same man in sources: kept Reginald
+- 1913-14 ardwick: Ted Hughes is the short form of Teddy Hughes: kept the longer form
+- 1913-14 sunderland: Frank Cuggy ~ staged Francis (francis-cuggy-1889) at this club: not added
+- 1913-14 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1913-14 sunderland: Charlie Buchan ~ staged Charles (charlie-buchan-1891) at this club: not added
+- 1913-14 sunderland: Jimmy Richardson ~ staged James (james-richardson-1865-2) at this club: not added
+- 1913-14 sunderland: Harry Martin ~ staged Henry (henry-martin-1865-2) at this club: not added
+- 1913-14 everton: Tom Fern ~ Tommy Fern same man in sources: kept Tommy
+- 1913-14 everton: Bob Thompson ~ staged Robert (robert-thompson-1865) at this club: not added
+- 1913-14 everton: Tommy Fleetwood ~ staged Tom (tom-fleetwood-1865) at this club: not added
+- 1913-14 sheffield-wednesday: Jimmy Miller ~ James Miller same man in sources: kept James
+- 1913-14 bolton-wanderers: Billy Jennings ~ staged William (william-jennings-1865) at this club: not added
+- 1913-14 bolton-wanderers: Alex Donaldson ~ Alec Donaldson same man in sources: kept Alec
+- 1912-13 barnsley: James Moore ~ staged Jimmy (jimmy-moore-1865) at this club: not added
+- 1913-14 barnsley: James Moore ~ staged Jimmy (jimmy-moore-1865) at this club: not added
+- 1912-13 barnsley: Herbert Leavey ~ staged Bert (bert-leavey-barnsley-1865) at this club: not added
+- 1912-13 burnley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1913-14 burnley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1912-13 burnley: William McLaren ~ staged Willie (willie-mclaren-burnley-1865) at this club: not added
+- 1912-13 huddersfield-town: Sandy Mutch ~ staged Alex (alex-mutch-1865) at this club: not added
+- 1913-14 huddersfield-town: Sandy Mutch ~ staged Alex (alex-mutch-1865) at this club: not added
+- 1912-13 wolverhampton-wanderers: Tom Yule ~ staged Tommy (tommy-yule-1865) at this club: not added
+- 1912-13 bradford-park-avenue: Bert Dainty ~ staged Herbert (herbert-dainty-bradford-park-avenue-1865) at this club: not added
+- 1912-13 clapton-orient: Richard McFadden ~ staged Dickie (dickie-mcfadden-1865) at this club: not added
+- 1913-14 clapton-orient: Richard McFadden ~ staged Dickie (dickie-mcfadden-1865) at this club: not added
+- 1912-13 clapton-orient: Robert Dalrymple ~ staged Bob (bob-dalrymple-1865) at this club: not added
+- 1913-14 clapton-orient: Robert Dalrymple ~ staged Bob (bob-dalrymple-1865) at this club: not added
+- 1912-13 leicester-fosse: Frederick Mearns ~ staged Fred (fred-mearns-leicester-fosse-1865) at this club: not added
+- 1912-13 leicester-fosse: Frederick Osborn ~ staged Freddie (freddie-osborn-1865) at this club: not added
+- 1912-13 bristol-city: Bob Young ~ staged Robert (robert-young-bristol-city-1865) at this club: not added
+- 1913-14 bristol-city: Bob Young ~ staged Robert (robert-young-bristol-city-1865) at this club: not added
+- 1912-13 nottingham-forest: Robert Firth ~ staged Bob (bob-firth-1865) at this club: not added
+- 1913-14 nottingham-forest: Robert Firth ~ staged Bob (bob-firth-1865) at this club: not added
+- 1912-13 nottingham-forest: Frederick Banks ~ staged Fred (fred-banks-1865) at this club: not added
+- 1913-14 nottingham-forest: Frederick Banks ~ staged Fred (fred-banks-1865) at this club: not added
+- 1912-13 glossop-north-end: Henry Littlewort ~ staged Harry (harry-littlewort-1865) at this club: not added
+- 1912-13 glossop-north-end: James Moore ~ staged Jim (jim-moore-1865) at this club: not added
+- 1912-13 notts-county: Bert Morley ~ staged Herbert (herbert-morley-1865) at this club: not added
+- 1913-14 notts-county: Bert Morley ~ staged Herbert (herbert-morley-1865) at this club: not added
+- 1912-13 notts-county: Fred Jones ~ staged Freddie (freddie-jones-1865) at this club: not added
+- 1912-13 royal-arsenal: Charles Lewis ~ staged Charlie (charlie-lewis-1865) at this club: not added
+- 1913-14 royal-arsenal: Charles Lewis ~ staged Charlie (charlie-lewis-1865) at this club: not added
+- 1912-13 royal-arsenal: Jack Peart ~ staged John (john-peart-1865) at this club: not added
+- 1913-14 royal-arsenal: Jack Peart ~ staged John (john-peart-1865) at this club: not added
+- 1912-13 royal-arsenal: Tommy Winship ~ Thomas Winship same man in sources: kept Thomas
+- 1913-14 royal-arsenal: Tommy Winship ~ Thomas Winship same man in sources: kept Thomas
+- 1910-11 sunderland: Tommy Hall ~ staged Tom (tom-hall-1865) at this club: not added
+- 1912-13 sunderland: Tommy Hall ~ staged Tom (tom-hall-1865) at this club: not added
+- 1910-11 sunderland: Tommy Tait ~ staged Thomas (tommy-tait-1865) at this club: not added
+- 1911-12 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1912-13 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1913-14 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added

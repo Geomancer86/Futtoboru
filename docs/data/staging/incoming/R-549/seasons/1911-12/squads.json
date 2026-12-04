@@ -1,0 +1,30 @@
+[
+ {
+  "club": "newcastle-united",
+  "players": [
+   "colin-veitch-1865",
+   "tadger-stewart-1865",
+   "tony-whitson-1865",
+   "jack-carr-1865",
+   "scott-duncan-newcastle-united-1865",
+   "albert-shepherd-1885",
+   "john-mctavish-1885",
+   "george-jobey-1865",
+   "arthur-metcalf-1889",
+   "bob-hewison-1889"
+  ],
+  "notes": "R-549: men a fetched page places at this club in 1911-12 (Wikidata P54 full statements with a span covering the season); not a full squad."
+ },
+ {
+  "club": "tottenham-hotspur",
+  "players": [
+   "fred-webster-tottenham-hotspur-1887",
+   "fred-wilkes-1865",
+   "jack-curtis-1865",
+   "john-joyce-1865",
+   "charlie-brittain-tottenham-hotspur-1887",
+   "charlie-rance-1889"
+  ],
+  "notes": "R-549: men a fetched page places at this club in 1911-12 (Wikidata P54 full statements with a span covering the season); not a full squad."
+ }
+]
