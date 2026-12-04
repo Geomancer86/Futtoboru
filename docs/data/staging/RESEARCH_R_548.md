@@ -22,3 +22,8 @@ Branch `ws/R-R-548`, 2026-12-04. Files in `docs/data/`: `irish_results_<s>.csv` 
 ## Next
 1. Irish League and Irish Cup dates (club season pages); 1911-12 junior-club first-round ties.
 2. A second source for the 1914-15 Glentoran/Linfield order and the 1911-12 Shelbourne/Cliftonville figures (Irish League Archive, RSSSF).
+
+## Fold (R-548, 2026-12-04)
+- `incoming/R-548/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
