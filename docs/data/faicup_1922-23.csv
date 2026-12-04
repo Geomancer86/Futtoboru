@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1a,1923-01-06,alton-united,midland-athletic,4,0,,,"https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; abandoned in the second half in bad light, refixed"
+R1r,1923-01-13,alton-united,midland-athletic,5,0,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; refixture of the abandoned tie
+R1,1923-01-06,athlone-town,shamrock-rovers,1,2,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1,1923-01-06,bohemians,shelbourne-united,1,2,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1,1923-01-06,fordsons,rathmines-athletic,,,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; walkover advanced: Fordsons (page prints W.O.)
+R1,1923-01-06,jacobs,pioneers,4,0,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1,1923-01-06,olympia,st-jamess-gate,0,1,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1,1923-01-06,shelbourne,bray-unknowns,9,0,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1,1923-01-07,dublin-united,sligo-celtic,3,3,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1r,1923-01-14,sligo-celtic,dublin-united,0,0,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R1r2,1923-01-28,dublin-united,sligo-celtic,3,1,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R2,1923-01-20,shelbourne-united,alton-united,1,1,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R2r,1923-01-27,alton-united,shelbourne-united,2,0,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R2,1923-01-20,st-jamess-gate,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R2,1923-01-21,shamrock-rovers,jacobs,1,2,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+R2,1923-02-04,dublin-united,fordsons,2,3,,,https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup
+SF,1923-02-17,alton-united,fordsons,4,2,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; page: Ward 3 and Brennan (penalty) for Alton, Buckle 2 for Fordsons"
+SF,1923-03-03,shelbourne,jacobs,2,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; page: Harvey and Williams
+F,1923-03-17,alton-united,shelbourne,1,0,14000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup; page: Ward (the Alton United page names McSherry); attendance estimated from gate receipts

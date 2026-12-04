@@ -1,0 +1,10 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+QF,,distillery,linfield,1,5,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+QF,,glenavon,glentoran,1,0,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+QF,,linfield-rangers,forth-river,3,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+QF,,queens-island,cliftonville,1,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+QFr,,cliftonville,queens-island,1,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+QFr2,,queens-island,cliftonville,2,0,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+SF,,glenavon,linfield-rangers,2,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+SF,,linfield,queens-island,1,0,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup
+F,1922-03-25,linfield,glenavon,2,1,5000,"The Oval, Belfast","https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup; page: Linfield Savage and McCracken, Glenavon Boyd, referee Sam Thompson; the Irish Cup list page gave 2-0 (R-125 note)"
