@@ -78,5 +78,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1930-31",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "tranmere-rovers",
+      "new-brighton"
+    ],
+    "reason": "The printed grid cell TRA v NWB 3-3 gives Tranmere Rovers 23-7-12 111:75 and New Brighton 13-8-21 50:76 against the printed table rows 24-6-12 111:74 and 13-7-22 49:76 (a 3-2 would reproduce them); the cell was read raw four times (bulk grid, row read, the match_TRA_NWB parameter quoted twice), always 3-3, kept as printed. The division total is 1,715 goals in the grid against the printed infobox 1,714.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ]
   }
 ]
