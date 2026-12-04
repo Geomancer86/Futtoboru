@@ -18511,5 +18511,16 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1900-07-24 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "peter-jackson-1905",
+    "drop": "peter-jackson-stoke-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7174913"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1905-08-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
