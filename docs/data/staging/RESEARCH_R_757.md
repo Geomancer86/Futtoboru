@@ -22,3 +22,10 @@ Branch `ws/R-R-757`, 2026-12-04. Output: `proposed/positions_R-757.json` (80 row
 
 ## Where I stopped
 About 120 of the 211 articles are unread. Read: all of derby-county, sunderland, bury, middlesbrough, leeds-city (named ones), nottingham-forest, wolverhampton-wanderers, burnley, west-bromwich-albion, bristol-city, lincoln-city, grimsby-town, notts-county, bradford-city, leicester-fosse, gainsborough-trinity, clapton-orient, glossop, burton-united, stockport, celtic, rangers, and Hibernian down to Breslin. Not started: rest of hibernian (Hagan, Main, Grieve), third-lanark, hearts, aberdeen, dundee, partick, queens-park, st-mirren, motherwell, airdrie, falkirk, morton, kilmarnock, port-glasgow, VfB Leipzig, Pforzheim, and the English article men of chelsea, blackpool, ardwick, aston-villa, everton, arsenal, sheffield-united, liverpool, newton-heath, blackburn. Rebuild the list by script as above, excluding the rows of R-754 and R-757.
+
+## Fold (R-757, 2026-12-04)
+- `incoming/R-757/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/positions_R-757.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'william-scott-1882', 'billy-scott-everton-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)

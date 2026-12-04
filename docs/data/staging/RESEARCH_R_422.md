@@ -14,3 +14,7 @@ Branch `ws/R-R-422`, 2026-12-03.
 ## Next
 1. Retry playupliverpool.com in a later run with a longer gap before the second page; start from the category URL above (list the posts).
 2. R-415 "Next" items 2 and 3 (Inglis vote phrases, Football in Sheffield 20 Apr 1891).
+
+## Fold (R-422, 2026-12-04)
+- `incoming/R-422/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

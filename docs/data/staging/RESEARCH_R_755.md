@@ -13,3 +13,8 @@ Branch `ws/R-R-755`, 2026-12-04. Output: `proposed/positions_R-755.json` (R-749 
 - Read and not written: defender / centre back / midfielder only; two groups in the infobox (Blyth, Bob John, Wake, Sid Binks, Elkes, Ashman, Hough, Woodhouse, Hughie Dickson, Armitage, Stephen Dearn); years not covering 1925-26 or not printed for the staged club (Devlin 1926-27, Alex Kane, Willie Wilson, Slicer, Walter Buckley, Skitt, Greaves, Liddell, Cringan); birth disagrees (Crosbie, Dale, Forster, George Carr, Jackie Carr, Joyce, Percy Whipp, Tom Watson, Clough); no infobox in the fetched text (Death, Bowen, Baron, Hannaford, Eric Sweeney, Harold Miller); wrong person (Mackie, Fred Hilton, Dickie Dale motorcyclist); redirect to a differently named page (Rawlings); the rest 404 or disambiguation without a matching entry.
 - Pairing note: for flattened infoboxes (years unlabelled) no row was written.
 - Gate (pack_gate.measure on a scratch copy, with the unmerged R-752 rows): 1925-26 men with a position 31.2% -> 35.6%.
+
+## Fold (R-755, 2026-12-04)
+- `incoming/R-755/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-755.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

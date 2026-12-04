@@ -25,3 +25,8 @@ Time box. Untried: Stoke George Smart; Sheffield Wednesday (Taylor, George Wilso
 
 ## Gate (pack_gate.measure on a scratch copy)
 - 1919-20 men with a position: 26.2% (origin/research) -> 31.8% with R-753 -> 41.4% with R-753 and R-756.
+
+## Fold (R-756, 2026-12-04)
+- `incoming/R-756/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-756.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

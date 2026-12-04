@@ -14000,12 +14000,19 @@
   {
     "keep": "william-scott-1882",
     "drop": "billy-scott-everton-1865",
-    "confidence": "probable",
+    "confidence": "certain",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4913288"
+      "https://www.wikidata.org/wiki/Q4913288",
+      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
     ],
-    "notes": "R-553: Wikidata item Q4913288 (P54 club Everton) has label \"Billy Scott\" and alias \"William Edward Scott\" for one man; both staged ids sit in the Everton squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms.",
-    "applied": false
+    "notes": "R-553: Wikidata item Q4913288 (P54 club Everton) has label \"Billy Scott\" and alias \"William Edward Scott\" for one man; both staged ids sit in the Everton squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms. R-757: one man. Billy Scott, goalkeeper, b. 17 May 1882, Everton 1904-1912 (article names no other Billy Scott); both ids carry birth 1882-05-17. Keep the better-sourced id.",
+    "squads": [
+      {
+        "season": "1905-06",
+        "club": "everton"
+      }
+    ],
+    "applied": true
   },
   {
     "keep": "jimmy-windridge-1865",

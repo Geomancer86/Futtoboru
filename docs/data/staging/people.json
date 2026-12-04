@@ -49867,9 +49867,10 @@
       "http://nifootball.blogspot.com/2010/11/075-16-february-1907.html",
       "https://www.londonhearts.com/scotland/games/19070316.html",
       "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players",
-      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
+      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)",
+      "https://www.lfchistory.net/games/4280"
     ],
-    "notes": "R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (6): 14 Feb 1903 v England (Molineux, Wolverhampton); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Linfield; 12 Mar 1904 v England (Solitude, Belfast); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Linfield; 25 Feb 1905 v England (Ayresome Park, Middlesbrough); 18 Mar 1905 v Scotland (Celtic Park, Glasgow) for Everton. Birth: 1882-05-17 per http://nifootball.blogspot.com/2007/09/billy-scott.html (William Edward Scott, born Belfast). Name variants in the sources: Billy Scott, William Edward Scott. | R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (15): 16 Feb 1907 v England (Goodison Park, Liverpool); 16 Mar 1907 v Scotland (Celtic Park, Glasgow) for Everton; 15 Feb 1908 v England (Solitude, Belfast) for Everton; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Everton; 13 Feb 1909 v England (Park Avenue, Bradford); 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Everton; 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Everton; 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Everton; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Everton; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Leeds City; 15 Feb 1913 v England (Windsor Park, Belfast) for Leeds City; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Leeds City. Merged duplicate billy-scott-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+    "notes": "R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (6): 14 Feb 1903 v England (Molineux, Wolverhampton); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Linfield; 12 Mar 1904 v England (Solitude, Belfast); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Linfield; 25 Feb 1905 v England (Ayresome Park, Middlesbrough); 18 Mar 1905 v Scotland (Celtic Park, Glasgow) for Everton. Birth: 1882-05-17 per http://nifootball.blogspot.com/2007/09/billy-scott.html (William Edward Scott, born Belfast). Name variants in the sources: Billy Scott, William Edward Scott. | R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (15): 16 Feb 1907 v England (Goodison Park, Liverpool); 16 Mar 1907 v Scotland (Celtic Park, Glasgow) for Everton; 15 Feb 1908 v England (Solitude, Belfast) for Everton; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Everton; 13 Feb 1909 v England (Park Avenue, Bradford); 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Everton; 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Everton; 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Everton; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Everton; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Leeds City; 15 Feb 1913 v England (Windsor Park, Belfast) for Leeds City; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Leeds City. Merged duplicate billy-scott-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate billy-scott-everton-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "william-wynn-1876",
@@ -464133,19 +464134,6 @@
       "https://www.wikidata.org/wiki/Q4913061"
     ],
     "notes": "R-534: Wikidata Q4913061 full P54 statement lists leicester-fosse with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "billy-scott-everton-1865",
-    "firstName": "Billy",
-    "lastName": "Scott",
-    "born": "1882-05-17",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4280",
-      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "bob-mcgeorge-clapton-orient-1865",
