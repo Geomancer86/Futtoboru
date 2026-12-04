@@ -382,6 +382,10 @@ public class MainGameScreen implements Screen {
         ended.dispose();
         show(); // the game screen's input again
         menuManager.matchWatched(session);
+        java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> link = ended.takePendingLink();
+        if (link != null) { // UX-D9a: a name clicked on the full-time panel opens its page over the result
+            link.accept(menuManager);
+        }
     }
 
     @Override
