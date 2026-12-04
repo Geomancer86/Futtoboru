@@ -26,3 +26,10 @@ Before by club: 1894-95 Bury 10, Ardwick 8, Newcastle 7, Burnley 4, Port Vale 4,
 ## Next
 - Burnley 1894-98 and Lincoln City/Loughborough/Rotherham squads from a free club-history source.
 - The remaining 31 placeholder men (Everton 1894-95, Lincoln, Loughborough, Burnley, Newton Heath, Rotherham).
+
+## Fold (R-468, 2026-12-03)
+- `incoming/R-468/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 73 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'george-adams-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

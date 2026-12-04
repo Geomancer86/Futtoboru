@@ -706,7 +706,7 @@
       "samuel-meston-1865",
       "willie-naughton-1870",
       "tom-nicol-1870",
-      "bob-petrie-1865",
+      "robert-petrie-1865",
       "jack-reynolds-1865",
       "victor-smith-1865",
       "david-steven-1878",
@@ -871,7 +871,7 @@
       "jim-cassidy-1865",
       "jocky-wright-1865",
       "john-somerville-1865",
-      "willie-tatham-bolton-wanderers-1865"
+      "willie-tatham-burnley-1865"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
@@ -1049,7 +1049,7 @@
   {
     "club": "preston-north-end",
     "players": [
-      "bob-blyth-1865",
+      "robert-f-blyth-1865",
       "bob-howarth-1865",
       "moses-sanders-1873",
       "james-trainer-1863",
