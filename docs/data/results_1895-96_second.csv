@@ -89,7 +89,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burton-swifts,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,loughborough,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-12-07,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,burton-swifts,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -101,7 +101,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burton-wanderers,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-wanderers,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-02-22,burton-wanderers,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,burton-wanderers,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -125,7 +125,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,darwen,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,loughborough,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,darwen,newcastle-united,4,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-11-09,darwen,newcastle-united,4,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,darwen,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,rotherham-town,10,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -137,7 +137,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,grimsby-town,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-12-26,grimsby-town,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,grimsby-town,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -149,7 +149,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leicester-fosse,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,loughborough,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,leicester-fosse,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-04-07,leicester-fosse,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,leicester-fosse,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,rotherham-town,8,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -172,7 +172,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,loughborough,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,leicester-fosse,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,loughborough,liverpool,2,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-09-21,loughborough,liverpool,2,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
 ,loughborough,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -186,22 +186,22 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,ardwick,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,loughborough,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,ardwick,newcastle-united,5,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-01-04,ardwick,newcastle-united,5,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,ardwick,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,burton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,crewe-alexandra,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,darwen,7,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,grimsby-town,1,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-04-04,newcastle-united,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-02-08,newcastle-united,burton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1895-12-25,newcastle-united,crewe-alexandra,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1895-11-16,newcastle-united,darwen,7,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-01-11,newcastle-united,grimsby-town,1,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-01-01,newcastle-united,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-01-02,newcastle-united,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1895-09-07,newcastle-united,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-03-21,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1895-09-21,newcastle-united,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1895-12-21,newcastle-united,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
+1896-01-18,newcastle-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,notts-county,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,burton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,crewe-alexandra,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -209,10 +209,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,grimsby-town,5,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,notts-county,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-09-07,notts-county,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
 ,notts-county,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,notts-county,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-03-14,notts-county,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,notts-county,rotherham-town,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,royal-arsenal,3,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,burton-swifts,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -224,7 +224,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,rotherham-town,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,rotherham-town,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-09-28,rotherham-town,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,rotherham-town,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -236,6 +236,6 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,royal-arsenal,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,loughborough,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League (printed 6-0; PM held R-414's derived 5-0 — Leicestershire archive home/away columns imply one goal fewer but no page prints 5-0; producer to decide)
 ,royal-arsenal,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,royal-arsenal,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-04-06,royal-arsenal,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season
 ,royal-arsenal,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,rotherham-town,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League

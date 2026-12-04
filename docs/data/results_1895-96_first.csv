@@ -104,7 +104,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1896-04-07,small-heath,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season
 1896-04-11,stoke,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season
 1896-04-11,small-heath,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season
-,everton,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-02-03,everton,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season
 ,blackburn-rovers,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,blackburn-rovers,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,blackburn-rovers,bury,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -145,7 +145,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,bury,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,bury,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,bury,small-heath,4,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-10-12,bury,small-heath,4,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season
 ,bury,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,bury,sheffield-wednesday,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,bury,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -177,7 +177,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,preston-north-end,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,preston-north-end,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1896-01-25,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League date:https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season
 ,preston-north-end,nottingham-forest,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,preston-north-end,sheffield-united,4,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,preston-north-end,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League

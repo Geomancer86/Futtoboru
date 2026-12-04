@@ -159,7 +159,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,west-bromwich-albion,8,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,wolverhampton-wanderers,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,preston-north-end,3,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+1897-02-06,everton,preston-north-end,3,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
 ,nottingham-forest,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,burnley,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
@@ -187,7 +187,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-united,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+1897-01-01,sheffield-united,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League date:https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
 ,sheffield-united,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League

@@ -225,17 +225,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,darwen,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,derby-county,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,derby-county,sunderland,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,everton,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newton-heath,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-06,everton,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season
+1894-03-12,newton-heath,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newton_Heath_F.C._season
 ,newton-heath,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newton-heath,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-13,newton-heath,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newton_Heath_F.C._season
 ,nottingham-forest,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,preston-north-end,everton,2,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-13,preston-north-end,everton,2,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season
 ,sheffield-united,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,sheffield-united,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,stoke,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-13,stoke,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season
 ,sunderland,preston-north-end,6,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,sheffield-wednesday,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-06,sheffield-wednesday,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Aston_Villa_F.C._season
 ,sheffield-wednesday,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,west-bromwich-albion,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-06,west-bromwich-albion,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_West_Bromwich_Albion_F.C._season
 ,wolverhampton-wanderers,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League

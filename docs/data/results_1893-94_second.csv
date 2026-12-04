@@ -152,7 +152,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-04-14,liverpool,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
 1894-04-14,royal-arsenal,burton-swifts,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
 1894-04-14,walsall,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
-,ardwick,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-10-23,ardwick,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
 ,burton-swifts,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
