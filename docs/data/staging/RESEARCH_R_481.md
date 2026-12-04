@@ -35,3 +35,8 @@ Irish:
 ## Next
 1. Wikipedia pass over the Scottish placeholders that reached the quarter-finals or later (1888-93), and the Irish/Welsh clubs of the semi-finals.
 2. `staging_corrections.json`: fix `buckley`/`flint` country, add the facts read here to `beith`, `clackmannan`, `galston`, `johnstone`, `dykehead`, `forfar-athletic` (founded years above) and nameHistory only where a year is printed.
+
+## Fold (R-481, 2026-12-03)
+- `incoming/R-481/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 271 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
