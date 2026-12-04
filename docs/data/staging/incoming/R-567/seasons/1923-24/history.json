@@ -1,0 +1,231 @@
+[
+  {
+    "id": "history-league-table-1923-24-first",
+    "kind": "other",
+    "date": "1924",
+    "clubs": [
+      "huddersfield-town",
+      "cardiff-city",
+      "sunderland",
+      "bolton-wanderers",
+      "sheffield-united",
+      "aston-villa",
+      "everton",
+      "blackburn-rovers",
+      "newcastle-united",
+      "notts-county",
+      "ardwick",
+      "liverpool",
+      "west-ham-united",
+      "small-heath",
+      "tottenham-hotspur",
+      "west-bromwich-albion",
+      "burnley",
+      "preston-north-end",
+      "royal-arsenal",
+      "nottingham-forest",
+      "chelsea",
+      "middlesbrough"
+    ],
+    "summary": "Final 1923-24 First Division table (position, club, points): 1 huddersfield-town 57; 2 cardiff-city 57; 3 sunderland 53; 4 bolton-wanderers 50; 5 sheffield-united 50; 6 aston-villa 49; 7 everton 49; 8 blackburn-rovers 45; 9 newcastle-united 44; 10 notts-county 42; 11 ardwick 42; 12 liverpool 41; 13 west-ham-united 41; 14 small-heath 39; 15 tottenham-hotspur 38; 16 west-bromwich-albion 38; 17 burnley 36; 18 preston-north-end 34; 19 royal-arsenal 33; 20 nottingham-forest 32; 21 chelsea 32; 22 middlesbrough 22.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1923-24_first.csv."
+  },
+  {
+    "id": "history-league-table-1923-24-second",
+    "kind": "other",
+    "date": "1924",
+    "clubs": [
+      "leeds-united",
+      "bury",
+      "derby-county",
+      "blackpool",
+      "southampton",
+      "stoke",
+      "oldham-athletic",
+      "sheffield-wednesday",
+      "south-shields",
+      "clapton-orient",
+      "barnsley",
+      "leicester-fosse",
+      "stockport-county",
+      "newton-heath",
+      "crystal-palace",
+      "burslem-port-vale",
+      "hull-city",
+      "bradford-city",
+      "coventry-city",
+      "fulham",
+      "nelson",
+      "bristol-city"
+    ],
+    "summary": "Final 1923-24 Second Division table (position, club, points): 1 leeds-united 54; 2 bury 51; 3 derby-county 51; 4 blackpool 49; 5 southampton 48; 6 stoke 46; 7 oldham-athletic 45; 8 sheffield-wednesday 44; 9 south-shields 44; 10 clapton-orient 43; 11 barnsley 43; 12 leicester-fosse 42; 13 stockport-county 42; 14 newton-heath 40; 15 crystal-palace 39; 16 burslem-port-vale 38; 17 hull-city 37; 18 bradford-city 37; 19 coventry-city 35; 20 fulham 34; 21 nelson 33; 22 bristol-city 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1923-24_second.csv."
+  },
+  {
+    "id": "history-league-table-1923-24-third-north",
+    "kind": "other",
+    "date": "1924",
+    "clubs": [
+      "wolverhampton-wanderers",
+      "rochdale",
+      "chesterfield-fc",
+      "rotherham-county",
+      "bradford-park-avenue",
+      "darlington",
+      "southport-central",
+      "ashington",
+      "doncaster-rovers",
+      "wigan-borough",
+      "grimsby-town",
+      "tranmere-rovers",
+      "accrington-stanley",
+      "halifax-town",
+      "durham-city",
+      "wrexham",
+      "walsall",
+      "new-brighton",
+      "lincoln-city",
+      "crewe-alexandra",
+      "hartlepools-united",
+      "barrow"
+    ],
+    "summary": "Final 1923-24 Third Division North table (position, club, points): 1 wolverhampton-wanderers 63; 2 rochdale 62; 3 chesterfield-fc 54; 4 rotherham-county 52; 5 bradford-park-avenue 52; 6 darlington 48; 7 southport-central 46; 8 ashington 44; 9 doncaster-rovers 42; 10 wigan-borough 42; 11 grimsby-town 41; 12 tranmere-rovers 41; 13 accrington-stanley 40; 14 halifax-town 40; 15 durham-city 39; 16 wrexham 38; 17 walsall 36; 18 new-brighton 35; 19 lincoln-city 32; 20 crewe-alexandra 27; 21 hartlepools-united 25; 22 barrow 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1923-24_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1923-24-third-south",
+    "kind": "other",
+    "date": "1924",
+    "clubs": [
+      "portsmouth",
+      "plymouth-argyle",
+      "millwall-athletic",
+      "swansea-town",
+      "brighton-and-hove-albion",
+      "swindon-town",
+      "luton-town",
+      "northampton-town",
+      "bristol-rovers",
+      "newport-county",
+      "norwich-city",
+      "aberdare-athletic",
+      "merthyr-town",
+      "charlton-athletic",
+      "new-brompton",
+      "exeter-city",
+      "brentford",
+      "reading",
+      "southend-united",
+      "watford",
+      "afc-bournemouth",
+      "queens-park-rangers"
+    ],
+    "summary": "Final 1923-24 Third Division South table (position, club, points): 1 portsmouth 59; 2 plymouth-argyle 55; 3 millwall-athletic 54; 4 swansea-town 52; 5 brighton-and-hove-albion 51; 6 swindon-town 47; 7 luton-town 46; 8 northampton-town 45; 9 bristol-rovers 43; 10 newport-county 43; 11 norwich-city 40; 12 aberdare-athletic 38; 13 merthyr-town 38; 14 charlton-athletic 37; 15 new-brompton 37; 16 exeter-city 37; 17 brentford 36; 18 reading 35; 19 southend-united 34; 20 watford 33; 21 afc-bournemouth 33; 22 queens-park-rangers 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1923-24_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1923-24",
+    "kind": "other",
+    "date": "1924-04-26",
+    "clubs": [
+      "newcastle-united",
+      "aston-villa"
+    ],
+    "summary": "1923-24 FA Cup final: Newcastle United 2-0 Aston Villa, Wembley Stadium, London, Sat 26 April 1924 (91,695 official); Harris 83, Seymour 85; referee W. E. Russell. Semi-finals Sat 29 March 1924: Aston Villa 3-0 Burnley at Bramall Lane, Sheffield; Newcastle United 2-0 Manchester City at St Andrew's, Birmingham. Second replays and later: Round 2 Derby County v Newcastle United (third replay Newcastle 5-3, 12 February 1924) and Crystal Palace v Notts County (third replay Palace 2-1, 18 February 1924).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1923-24.csv."
+  },
+  {
+    "id": "history-new-members-1923",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "doncaster-rovers",
+      "new-brighton",
+      "afc-bournemouth"
+    ],
+    "summary": "Doncaster Rovers, New Brighton (Third Division North) and Bournemouth & Boscombe Athletic (Third Division South) are listed as \"New Teams in League\" on the Wikipedia League page; Doncaster and Bournemouth withdrew from the 1923-24 FA Cup. Rotherham County and Wolverhampton Wanderers (relegated from the Second Division) joined the Third Division North, which grew from 20 to 22 clubs.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Year only: the election meeting day is not in the sources read (staged era event league-1923-new-members-third-north)."
+  },
+  {
+    "id": "history-promotion-relegation-1924",
+    "kind": "other",
+    "date": "1924",
+    "clubs": [
+      "chelsea",
+      "middlesbrough",
+      "leeds-united",
+      "bury",
+      "nelson",
+      "bristol-city",
+      "wolverhampton-wanderers",
+      "portsmouth",
+      "hartlepools-united",
+      "barrow",
+      "afc-bournemouth",
+      "queens-park-rangers"
+    ],
+    "summary": "End of 1923-24 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Chelsea, Middlesbrough); Second Division champions Leeds United and second Bury promoted, 21st and 22nd Nelson and Bristol City relegated (Nelson to the North, Bristol City to the South); Third Division North champions Wolverhampton Wanderers and Third Division South champions Portsmouth promoted; bottom two of the North (Hartlepools United, Barrow) and of the South (Bournemouth & Boscombe Athletic, Queens Park Rangers) in re-election places.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1924-third-north",
+    "kind": "re-election",
+    "date": "1924",
+    "clubs": [
+      "hartlepools-united",
+      "barrow"
+    ],
+    "summary": "1924 re-election, Third Division North, bottom two of 1923-24 (City Ground list): Hartlepool United (21st) and Barrow (22nd), first elections, Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  },
+  {
+    "id": "history-agm-1924-third-south",
+    "kind": "re-election",
+    "date": "1924",
+    "clubs": [
+      "afc-bournemouth",
+      "queens-park-rangers"
+    ],
+    "summary": "1924 re-election, Third Division South, bottom two of 1923-24 (City Ground list): Bournemouth and Boscombe Athletic (21st) and Queens Park Rangers (22nd), first elections, Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  }
+]
