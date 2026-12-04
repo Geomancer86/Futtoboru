@@ -1,0 +1,25 @@
+[
+  {
+    "id": "fa-1921-ban-women-football-members-grounds",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1921-12-05",
+    "effective": "1921-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1921-ban-women-football-members-grounds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick,_Kerr_Ladies_F.C."
+    ],
+    "notes": "R-565: the Football Association banned women's football at its members' grounds on 5 December 1921 (Dick, Kerr Ladies page). The page quotes the resolution: football 'is quite unsuitable for females and should not be encouraged' and the clubs belonging to the Association are to 'refuse the use of their grounds for such matches'. Context printed on the same page: Dick, Kerr Ladies drew 53,000 to Goodison Park on Boxing Day 1920 (the page's result is not in its text). The page does not say 'League grounds'; it speaks of the grounds of FA member clubs."
+  }
+]
