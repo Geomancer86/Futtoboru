@@ -624696,5 +624696,45 @@
       "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association"
     ],
     "notes": "R-537: Wikipedia (Professional Footballers' Association), year only (no day or month printed): when the Players' Union made its aim of joining the General Federation of Trade Unions clear in 1909, the FA withdrew its recognition and banned affiliated players before 1909-10; the Union threatened to strike, Manchester United's players kept their membership (the 'Outcasts FC', with the home opener against Bradford City at risk), and the deadlock ended when Everton's Tim Coleman backed the Union and the FA gave it official recognition in return for allowing bonus payments on top of the maximum wage. The settlement day is not printed. The day here is a placeholder. News only."
+  },
+  {
+    "id": "ifab-1912-goalkeeper-handling-penalty-area-only",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1912-06-01",
+    "effective": "1912-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1912-goalkeeper-handling-penalty-area-only"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "R-538: Wikipedia (Laws of the Game, history): 1912 - \"The goalkeeper may handle the ball only in the penalty area.\" Only the year is printed (no meeting date, no wording of the Law); the dates here are placeholders (announced mid-year, effective at the start of the season). Effects empty: the engine rule is not modelled by this lane."
+  },
+  {
+    "id": "press-1912-kingaby-retain-and-transfer-upheld",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-03-01",
+    "effective": "1912-03-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-kingaby-retain-and-transfer-upheld",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_in_English_football"
+    ],
+    "notes": "R-538: Wikipedia 1911-12 in English football: \"In March,\" Justice A. T. Lawrence \"established the legality of the football league's retain-and-transfer system\" (the Kingaby case; the page prints no day, and the year is the season page's March, 1912). The page names no club or fee. News only."
   }
 ]

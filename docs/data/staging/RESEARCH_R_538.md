@@ -40,3 +40,13 @@ No crowds except the finals. Qualifying rounds are not staged. 1910-11 R1 Grimsb
 1. Remaining dates from another free source for the clubs without a footballsite page.
 2. Pack C 1912-13 and 1913-14: same method.
 3. FA Cup qualifying rounds and crowds of the proper rounds.
+
+## Fold (R-538, 2026-12-04)
+- `incoming/R-538/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
