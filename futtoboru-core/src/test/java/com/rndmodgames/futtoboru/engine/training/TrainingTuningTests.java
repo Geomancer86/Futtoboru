@@ -40,6 +40,7 @@ class TrainingTuningTests extends BaseTest {
         case "venues" -> venueCode(key);
         case "methods" -> methodCode(key);
         case "arrivals" -> arrivalCode(key);
+        case "grid" -> gridCode(key);
         default -> throw new IllegalArgumentException(group);
         };
     }
@@ -54,7 +55,42 @@ class TrainingTuningTests extends BaseTest {
         case "venues" -> venueLive(key);
         case "methods" -> methodLive(key);
         case "arrivals" -> arrivalLive(key);
+        case "grid" -> gridLive(key);
         default -> throw new IllegalArgumentException(group);
+        };
+    }
+
+    // ------------------------------------------------------------------------------------------------- grid (TR-2)
+
+    private static double gridCode(String k) {
+        if (k.contains("-cut-")) {
+            String scale = k.substring(0, k.indexOf("-cut-"));
+            int i = Integer.parseInt(k.substring(k.lastIndexOf('-') + 1)) - 1;
+            return ("load".equals(scale) ? TrainingGrids.LOAD_CUTS : "risk".equals(scale) ? TrainingGrids.RISK_CUTS
+                    : TrainingGrids.SHARP_CUTS)[i];
+        }
+        return switch (k) {
+        case "pm-gain" -> TrainingGrids.PM_GAIN;
+        case "pm-drain" -> TrainingGrids.PM_DRAIN;
+        case "pm-strain" -> TrainingGrids.PM_STRAIN;
+        case "pm-knock" -> TrainingGrids.PM_KNOCK;
+        case "ai-hard-cup-afternoons" -> TrainingGrids.AI_HARD_CUP_AFTERNOONS;
+        default -> throw new IllegalArgumentException("grid/" + k);
+        };
+    }
+
+    private static double gridLive(String k) {
+        if (k.contains("-cut-")) {
+            String scale = k.substring(0, k.indexOf("-cut-"));
+            return TrainingGrids.cut(scale, Integer.parseInt(k.substring(k.lastIndexOf('-') + 1)) - 1);
+        }
+        return switch (k) {
+        case "pm-gain" -> TrainingGrids.pmGain();
+        case "pm-drain" -> TrainingGrids.pmDrain();
+        case "pm-strain" -> TrainingGrids.pmStrain();
+        case "pm-knock" -> TrainingGrids.pmKnock();
+        case "ai-hard-cup-afternoons" -> TrainingGrids.aiHardCupAfternoons();
+        default -> throw new IllegalArgumentException("grid/" + k);
         };
     }
 

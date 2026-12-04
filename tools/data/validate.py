@@ -1085,7 +1085,7 @@ TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 
 
 
 TRAVEL_TUNING_GROUPS = ("travel",)
-TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
+TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles", "grid")
 
 
 STATURE_TUNING_GROUPS = ("ceiling", "mover")

@@ -74,7 +74,7 @@ public final class TrainingDelegate {
             return null;
         }
         String id = Training.aiTemplate(club, day, rules);
-        Training.applyTemplate(club, id, rules);
+        Training.applyTemplate(club, id, rules); // TR-2: the grid becomes the template's (any afternoons dropped)
         return id;
     }
 }
