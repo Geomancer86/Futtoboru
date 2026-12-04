@@ -618995,5 +618995,2521 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
     ],
     "notes": "Irish League 1899-1900, table as printed by the season page (checked in code: it reproduces from the 27-match results grid in irish_results_1899-1900.csv, every row P = W+D+L and Pts = 2W+D; GF = GA = 95 over 27 matches). Champions Celtic (Belfast Celtic): 1 Celtic P9 W6 D1 L2 19-11 13 pts; 2 Linfield P9 W4 D4 L1 21-10 12 pts; 3 Distillery P10 W4 D4 L2 17-13 12 pts; 4 Cliftonville P10 W3 D4 L3 19-22 10 pts; 5 Royal Scots P7 W2 D1 L4 10-17 5 pts (withdrew; three home fixtures against Celtic, Glentoran and Linfield unplayed); 6 Glentoran P9 W0 D2 L7 9-22 2 pts. Linfield ahead of Distillery on goal difference on equal points. Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1899-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1898-99: Bury beat Bolton Wanderers, 3-1 (Bury). Venue as printed: Burnden Park, Bolton. Crowd as printed: 3,946. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Clubs: Bury [bury]; Bolton Wanderers [bolton-wanderers]."
+  },
+  {
+    "id": "press-1900-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1899-00: Preston North End beat Burnley, 1-0 (Preston North End). Venue as printed: Deepdale, Preston. Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: Preston North End [preston-north-end]; Burnley [burnley]."
+  },
+  {
+    "id": "press-1901-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1900-01: Blackburn Rovers beat Burnley, 4-0 (Blackburn Rovers). Venue as printed: Hyde Road, Manchester. Crowd as printed: 8,000. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Blackburn Rovers [blackburn-rovers]; Burnley [burnley]."
+  },
+  {
+    "id": "press-1902-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1901-02: Blackburn Rovers beat Burnley, 1-0 (Blackburn Rovers). Venue as printed: Hyde Road, Manchester. Crowd as printed: 4,000. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: Blackburn Rovers [blackburn-rovers]; Burnley [burnley]."
+  },
+  {
+    "id": "press-1903-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1902-03: Bury beat Everton, 1-0 (Bury). Venue as printed: Gigg Lane, Bury. Crowd as printed: 7,032. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: Bury [bury]; Everton [everton]."
+  },
+  {
+    "id": "press-1904-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1903-04: Blackburn Rovers beat Southport Central, 2-1 (Blackburn Rovers). Venue as printed: Deepdale, Preston. Crowd as printed: 1,500. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Blackburn Rovers [blackburn-rovers]; Southport Central [southport-central]."
+  },
+  {
+    "id": "press-1905-r518-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1904-05: Southport Central beat Everton, 2-1 (Southport Central). Venue as printed: Haig Avenue, Southport. Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Southport Central [southport-central]; Everton [everton]."
+  },
+  {
+    "id": "press-1899-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1898-99: Aston Villa beat Burslem Port Vale, 4-0 (Aston Villa). Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Clubs: Aston Villa [aston-villa]; Burslem Port Vale [burslem-port-vale]."
+  },
+  {
+    "id": "press-1900-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1899-00: Wolverhampton Wanderers beat Burslem Port Vale, 2-1 in the replay (the first match ended 1-1) (Wolverhampton Wanderers). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; Burslem Port Vale [burslem-port-vale]."
+  },
+  {
+    "id": "press-1901-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1900-01: Stoke beat Aston Villa, 4-3 in the replay (the first match ended 1-1) (Stoke). Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Stoke [stoke]; Aston Villa [aston-villa]."
+  },
+  {
+    "id": "press-1902-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1901-02: Wolverhampton Wanderers beat Aston Villa, 1-0 (Wolverhampton Wanderers). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; Aston Villa [aston-villa]."
+  },
+  {
+    "id": "press-1903-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1902-03: Aston Villa beat West Bromwich Albion, 3-0 (Aston Villa). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: Aston Villa [aston-villa]; West Bromwich Albion [west-bromwich-albion]."
+  },
+  {
+    "id": "press-1904-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1903-04: Aston Villa beat Wolverhampton Wanderers, 3-1 (Aston Villa). Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Aston Villa [aston-villa]; Wolverhampton Wanderers [wolverhampton-wanderers]."
+  },
+  {
+    "id": "press-1905-r518-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1904-05: Small Heath beat West Bromwich Albion, 7-2 (Small Heath). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Small Heath [small-heath]; West Bromwich Albion [west-bromwich-albion]."
+  },
+  {
+    "id": "press-1899-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1898-99: Aston Villa beat Walsall, 2-0 (Aston Villa). Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Clubs: Aston Villa [aston-villa]; Walsall [walsall]."
+  },
+  {
+    "id": "press-1900-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1899-00: West Bromwich Albion beat Burslem Port Vale, 5-0 (West Bromwich Albion). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: West Bromwich Albion [west-bromwich-albion]; Burslem Port Vale [burslem-port-vale]."
+  },
+  {
+    "id": "press-1901-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1900-01: Wolverhampton Wanderers beat Stoke, 3-1 (Wolverhampton Wanderers). Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1902-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1901-02: West Bromwich Albion beat Stoke, 3-0 (West Bromwich Albion). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: West Bromwich Albion [west-bromwich-albion]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1903-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1902-03: West Bromwich Albion beat Stoke, 2-0 (West Bromwich Albion). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: West Bromwich Albion [west-bromwich-albion]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1905-r518-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1904-05: Small Heath beat Wolverhampton Wanderers, 4-0 (Small Heath). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Small Heath [small-heath]; Wolverhampton Wanderers [wolverhampton-wanderers]."
+  },
+  {
+    "id": "press-1899-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1898-99: Sheffield United beat Attercliffe, 5-2 (Sheffield United). Venue as printed: Bramall Lane. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Winner printed \"Sheffield United reserves\"; the page notes \"Replayed final\". Clubs: Sheffield United [sheffield-united]; Attercliffe [attercliffe-fc]."
+  },
+  {
+    "id": "press-1900-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1899-00: The Wednesday beat Worksop Town, 2-0 (The Wednesday). Venue as printed: Carbrook. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Winner printed \"The Wednesday reserves\". Clubs: The Wednesday [sheffield-wednesday]; Worksop Town [worksop-town]."
+  },
+  {
+    "id": "press-1901-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1900-01: Sheffield United beat Channing Rovers, 6-1 (Sheffield United). Venue as printed: Bramall Lane. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Winner printed \"Sheffield United reserves\". Clubs: Sheffield United [sheffield-united]; Channing Rovers [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1902-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1901-02: The Wednesday beat Royston United, 1-0 (The Wednesday). Venue as printed: Millmoor. Crowd as printed: 3,000. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Winner printed \"The Wednesday reserves\". Clubs: The Wednesday [sheffield-wednesday]; Royston United [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1903-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1902-03: The Wednesday beat Roundel, 5-0 (The Wednesday). Venue as printed: Bramall Lane. Crowd as printed: 10,000. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Winner printed \"The Wednesday reserves\"; the page notes \"Replayed final\". Clubs: The Wednesday [sheffield-wednesday]; Roundel [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1904-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1903-04: Barnsley beat Hallam, 6-1 (Barnsley). Venue as printed: Bramall Lane. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Winner printed \"Barnsley reserves\". Clubs: Barnsley [barnsley]; Hallam [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1905-r518-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup page) final 1904-05: Sheffield United beat The Wednesday, 3-1 (Sheffield United). Venue as printed: Hillsborough. Crowd as printed: 6,000. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Both sides printed as reserves (\"Sheffield United reserves\", \"The Wednesday reserves\"). Clubs: Sheffield United [sheffield-united]; The Wednesday [sheffield-wednesday]."
+  },
+  {
+    "id": "press-1901-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1900-01: Monk Bretton beat Roundel, 2-1 (Monk Bretton). Venue as printed: Old Forge Ground. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Monk Bretton [no staged record, printed name kept]; Roundel [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1900-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1899-00: league format, no final played; table winner The Wednesday (runner-up Sheffield United). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). League format year: no score, venue or date printed; winner printed \"The Wednesday F.C. reserves\", runner-up \"Sheffield United reserves\". Clubs: The Wednesday [sheffield-wednesday]; Sheffield United [sheffield-united]."
+  },
+  {
+    "id": "press-1902-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1901-02: league format, no final played; table winner Sheffield United (runner-up The Wednesday). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). League format year: no score, venue or date printed; both sides reserves. Clubs: Sheffield United [sheffield-united]; The Wednesday [sheffield-wednesday]."
+  },
+  {
+    "id": "press-1903-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1902-03: league format, no final played; table winner The Wednesday (runner-up Sheffield United). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). League format year: no score, venue or date printed; both sides reserves. Clubs: The Wednesday [sheffield-wednesday]; Sheffield United [sheffield-united]."
+  },
+  {
+    "id": "press-1904-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1903-04: league format, no final played; table winner Sheffield United (runner-up Barnsley). Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). League format year: no score, venue or date printed; both sides reserves. Clubs: Sheffield United [sheffield-united]; Barnsley [barnsley]."
+  },
+  {
+    "id": "press-1905-r518-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1904-05: league format, no final played; table winner The Wednesday (runner-up Denaby United). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). League format year: no score, venue or date printed; winner printed \"The Wednesday reserves\". Clubs: The Wednesday [sheffield-wednesday]; Denaby United [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1899-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1898-99/april1899.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1898-99: Everton beat New Brighton Tower, 8-1 (Everton). Venue as printed: Goodison Park. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Liverpool Mercury (Everton Chronicles) report headed 28 April 1899, \"Everton Reserves 8 New Brighton Towers 1\", \"The Liverpool Senior Cup Final\", crowd text cut off at \"About 1,200 spectato\"; an earlier 27 April preview says the tie would be decided at Goodison Park. The report date is not turned into a match date. Clubs: Everton [everton]; New Brighton Tower [new-brighton-tower]."
+  },
+  {
+    "id": "press-1900-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1899-00: Everton beat New Brighton Tower, 2-0 in the replay (0-0 at Goodison Park) (Everton). Venue as printed: Tower Grounds. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: Everton [everton]; New Brighton Tower [new-brighton-tower]."
+  },
+  {
+    "id": "press-1901-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1900-01: Liverpool beat Everton, 1-0 (Liverpool). Venue as printed: Anfield. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Liverpool [liverpool]; Everton [everton]."
+  },
+  {
+    "id": "press-1902-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1901-02: Liverpool beat Skelmersdale, 1-0 (Liverpool). Venue as printed: Goodison Park. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: Liverpool [liverpool]; Skelmersdale [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1903-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1902-03: Liverpool beat Everton, 2-0 (Liverpool). Venue as printed: Goodison Park. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: Liverpool [liverpool]; Everton [everton]."
+  },
+  {
+    "id": "press-1904-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1903-04: Everton beat Liverpool, 3-2 (Everton). Venue as printed: Goodison Park. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Everton [everton]; Liverpool [liverpool]."
+  },
+  {
+    "id": "press-1905-r518-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1904-05: Liverpool beat Everton, 4-1 (Liverpool). Venue as printed: Anfield. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Liverpool [liverpool]; Everton [everton]."
+  },
+  {
+    "id": "press-1899-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-29",
+    "effective": "1899-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1898-99: Stockport County beat Bury, 2-1 in the replay (Stockport County). Venue as printed: Bank Street (Newton Heath), replay. Crowd as printed: around 3,000. Match date as printed: 1899-04-29 (ISO). First game 2-2 on Wednesday 12 April 1899 at Hyde Road, Manchester City ground, crowd around 2,000; replay on Saturday 29 April 1899 at Bank Street, Newton Heath ground, around 3,000 (all printed on the cup page). Staged date is the replay. Clubs: Stockport County [stockport-county]; Bury [bury]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1900-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-04",
+    "effective": "1900-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1899-00: Bury beat Bolton Wanderers, 2-0 (Bury). Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: around 4,000. Match date as printed: 1900-04-04 (ISO). Clubs: Bury [bury]; Bolton Wanderers [bolton-wanderers]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1901-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-29",
+    "effective": "1901-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1900-01: Manchester City beat Newton Heath, 4-0 (Manchester City). Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: around 5,000. Match date as printed: 1901-04-29 (ISO). Clubs: Manchester City [ardwick]; Newton Heath [newton-heath]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1902-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-26",
+    "effective": "1902-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1901-02: Newton Heath beat Manchester City, 2-1 (Newton Heath). Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: between 10,000 and 15,000. Match date as printed: 1902-04-26 (ISO). Clubs: Newton Heath [newton-heath]; Manchester City [ardwick]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1903-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-29",
+    "effective": "1903-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1902-03: Bury and Manchester City, 2-2 after extra time, cup shared / Bury listed as winner. Venue as printed: Bank Street (Manchester United FC). Crowd as printed: around 15,000. Match date as printed: 1903-04-29 (ISO). Printed: no replay, both clubs recorded as joint winners; staged with Bury as the listed winner and Manchester City as joint holder. Clubs: Bury [bury]; Manchester City [ardwick]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1904-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-30",
+    "effective": "1904-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1903-04: Bury and Manchester City, 0-0, cup shared / Bury listed as winner. Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: around 18,000. Match date as printed: 1904-04-30 (ISO). Replay postponed on 17 October 1904 and again on 28 November 1904 (fog); played at Bank Street (Manchester United FC) on Monday 5 December 1904, Bury 4-2, abandoned at 84 minutes in darkness, around 3,000; no further replay was arranged, so the cup was again shared. Staged date is the first game of 30 April 1904. Clubs: Bury [bury]; Manchester City [ardwick]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1905-r518-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-29",
+    "effective": "1905-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1904-05: Bury beat Manchester United, 3-1 (Bury). Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: around 5,000. Match date as printed: 1905-04-29 (ISO). Clubs: Bury [bury]; Manchester United [newton-heath]. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1899-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1898-99: Nottingham Forest beat Newark, 4-1 (Nottingham Forest). Venue as printed: City Ground. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Winner printed \"Nottingham Forest Reserves\". Clubs: Nottingham Forest [nottingham-forest]; Newark [newark-fc]."
+  },
+  {
+    "id": "press-1900-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1899-00: Notts County beat Sutton Town, 2-1 in the replay (the first match ended 2-2 at the City Ground) (Notts County). Venue as printed: Cinderhill Road, Bulwell. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Winner printed \"Notts County Reserves\"; replay \"after 2-2 draw at the City Ground\". Clubs: Notts County [notts-county]; Sutton Town [sutton-town-afc]."
+  },
+  {
+    "id": "press-1901-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1900-01: Notts County beat Newark, 2-0 (Notts County). Venue as printed: Cinderhill Road, Bulwell. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Winner printed \"Notts County Reserves\". Clubs: Notts County [notts-county]; Newark [newark-fc]."
+  },
+  {
+    "id": "press-1902-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1901-02: Nottingham Forest beat Notts County, 2-0 in the replay (the first match ended 2-2 at the City Ground) (Nottingham Forest). Venue as printed: City Ground. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Replay \"after 2-2 draw at the City Ground\". Clubs: Nottingham Forest [nottingham-forest]; Notts County [notts-county]."
+  },
+  {
+    "id": "press-1903-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1902-03: Notts County beat Arnold, 2-0 in the replay (the first match ended 1-1 at the City Ground) (Notts County). Venue as printed: City Ground. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Replay \"after 1-1 draw at the City Ground\". Clubs: Notts County [notts-county]; Arnold [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1904-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1903-04: Newark beat Arnold, 2-0 (Newark). Venue as printed: City Ground. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Newark [newark-fc]; Arnold [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1905-r518-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1904-05: Nottingham Forest beat Newark, 2-0 (Nottingham Forest). Venue as printed: City Ground. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Nottingham Forest [nottingham-forest]; Newark [newark-fc]."
+  },
+  {
+    "id": "press-1899-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1898-99: Crewe Alexandra awarded the cup against New Brighton Tower (no score printed). Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Score blank; the page notes the cup was awarded to Crewe Alexandra because New Brighton Tower did not appear. Clubs: Crewe Alexandra [crewe-alexandra]; New Brighton Tower [new-brighton-tower]."
+  },
+  {
+    "id": "press-1900-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1899-00: Crewe Alexandra beat New Brighton Tower, 1-0 in the replay (the first match ended 1-1) (Crewe Alexandra). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: Crewe Alexandra [crewe-alexandra]; New Brighton Tower [new-brighton-tower]."
+  },
+  {
+    "id": "press-1901-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1900-01: Crewe Alexandra beat Witton Albion, 4-1 (Crewe Alexandra). Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Crewe Alexandra [crewe-alexandra]; Witton Albion [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1902-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1901-02: Witton Albion beat Sale Holmfield, 2-1 (Witton Albion). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: Witton Albion [no staged record, printed name kept]; Sale Holmfield [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1903-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1902-03: Sale Holmfield beat Winsford United, 2-1 (Sale Holmfield). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: Sale Holmfield [no staged record, printed name kept]; Winsford United [winsford-united]."
+  },
+  {
+    "id": "press-1904-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1903-04: Chester beat Nantwich, 2-1 in the replay (the first match ended 1-1) (Chester). Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Chester [chester]; Nantwich [nantwich-town]."
+  },
+  {
+    "id": "press-1905-r518-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1904-05: Altrincham beat Chester, 2-1 (Altrincham). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Altrincham [no staged record, printed name kept]; Chester [chester]."
+  },
+  {
+    "id": "press-1899-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1898-99: won by Bishop Auckland (page prints winner only). Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Clubs: Bishop Auckland [bishop-auckland]."
+  },
+  {
+    "id": "press-1900-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1899-00: won by Jarrow (page prints winner only). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Winner printed \"Jarrow (1894)\". Clubs: Jarrow [jarrow]. Jarrow staged as `jarrow` (unchecked pairing with Jarrow (1894))."
+  },
+  {
+    "id": "press-1901-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1900-01: won by Sunderland (page prints winner only). Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Winner printed \"Sunderland 'A'\" (reserve side), staged under the parent club. Clubs: Sunderland [sunderland]."
+  },
+  {
+    "id": "press-1902-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1901-02: won by Sunderland (page prints winner only). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Winner printed \"Sunderland 'A'\" (reserve side), staged under the parent club. Clubs: Sunderland [sunderland]."
+  },
+  {
+    "id": "press-1903-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1902-03: won by Sunderland (page prints winner only). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Winner printed \"Sunderland 'A'\" (reserve side), staged under the parent club. Clubs: Sunderland [sunderland]."
+  },
+  {
+    "id": "press-1904-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1903-04: won by Sunderland (page prints winner only). Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Winner printed \"Sunderland 'A'\" (reserve side), staged under the parent club. Clubs: Sunderland [sunderland]."
+  },
+  {
+    "id": "press-1905-r518-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1904-05: won by Leadgate Park (page prints winner only). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Leadgate Park [leadgate-park]."
+  },
+  {
+    "id": "press-1899-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1899: won by Newcastle United (page prints winner only). Match date not printed (the staged date is 1 January 1899 only as a year marker). Winner printed \"Newcastle United 'A'\" (reserve side), staged under the parent club. The page lists single years (1899), not seasons, and winners only. Clubs: Newcastle United [newcastle-united]."
+  },
+  {
+    "id": "press-1900-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1900: won by Seghill (page prints winner only). Match date not printed (the staged date is 1 January 1900 only as a year marker). The page lists single years (1900), not seasons, and winners only. Clubs: Seghill [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1901-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1901: won by Newcastle United (page prints winner only). Match date not printed (the staged date is 1 January 1901 only as a year marker). Winner printed \"Newcastle United 'A'\" (reserve side), staged under the parent club. The page lists single years (1901), not seasons, and winners only. Clubs: Newcastle United [newcastle-united]."
+  },
+  {
+    "id": "press-1902-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1902: won by Wallsend Park Villa (page prints winner only). Match date not printed (the staged date is 1 January 1902 only as a year marker). The page lists single years (1902), not seasons, and winners only. Clubs: Wallsend Park Villa [wallsend-park-villa]."
+  },
+  {
+    "id": "press-1903-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1903: won by Morpeth Harriers (page prints winner only). Match date not printed (the staged date is 1 January 1903 only as a year marker). The page lists single years (1903), not seasons, and winners only. Clubs: Morpeth Harriers [morpeth-harriers]."
+  },
+  {
+    "id": "press-1904-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1904: won by Newcastle United (page prints winner only). Match date not printed (the staged date is 1 January 1904 only as a year marker). Winner printed \"Newcastle United 'A'\" (reserve side), staged under the parent club. The page lists single years (1904), not seasons, and winners only. Clubs: Newcastle United [newcastle-united]."
+  },
+  {
+    "id": "press-1905-r518-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1905: won by Newcastle United (page prints winner only). Match date not printed (the staged date is 1 January 1905 only as a year marker). Winner printed \"Newcastle United 'A'\" (reserve side), staged under the parent club. The page lists single years (1905), not seasons, and winners only. Clubs: Newcastle United [newcastle-united]."
+  },
+  {
+    "id": "press-1899-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-11-12",
+    "effective": "1898-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1898-99: Queen's Park beat Rangers, 1-0 (Queen's Park). Venue as printed: Cathkin Park. Crowd as printed: 16,000. Match date as printed: 1898-11-12 (ISO). Date from the Wikipedia citation title \"Queen's Park v Rangers, Saturday 12th November 1898\" (QPFC.com; the QPFC page itself was not fetched). Clubs: Queen's Park [queens-park]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1900-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-11-18",
+    "effective": "1899-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1899-00: Rangers beat Celtic, 1-0 in the replay (the first match ended 1-1 at Cathkin Park) (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 12,000. Match date as printed: 1899-11-18 (ISO). Replay date from the Wikipedia citation title \"Glasgow Rangers v Celtic 1-0 (Glasgow Cup Final: November 18, 1899)\" (a playupliverpool title; that site is dead and was not fetched). First match date not printed, crowd not printed. Clubs: Rangers [rangers]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1901-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1900-01: Rangers beat Partick Thistle, 3-1 (Rangers). Venue as printed: Celtic Park. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Rangers [rangers]; Partick Thistle [partick-thistle]."
+  },
+  {
+    "id": "press-1902-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1901-02: Rangers v Celtic drawn 2-2; Rangers listed as winner (replay walkover). Venue as printed: Ibrox Park. Crowd as printed: 40,000. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). The cup page prints the replay as \"Rangers W/O Celtic\": Celtic declined to replay at Ibrox Park (footnote), so Rangers are listed as winners by walkover. Clubs: Rangers [rangers]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1903-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-10-25",
+    "effective": "1902-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1902-03: Third Lanark beat Celtic, 3-0 (Third Lanark). Venue as printed: Ibrox Park. Crowd as printed: 20,000. Match date as printed: 1902-10-25 (ISO). Date from the Wikipedia citation title \"Third Lanark v Celtic 3-0 (Glasgow Cup Final: 25 October 1902)\" (a playupliverpool title; that site is dead and was not fetched). Clubs: Third Lanark [third-lanark]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1904-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1903-04: Third Lanark beat Celtic, 1-0 in the replay (the first match ended 1-1, crowd 20,000) (Third Lanark). Crowd as printed: 16,000. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Third Lanark [third-lanark]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1905-r518-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1904-05: Celtic beat Rangers, 2-1 (Celtic). Crowd as printed: 55,000. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Celtic [celtic]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1899-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Celtic_F.C._season"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1898-99: Celtic beat Rangers, 2-0 (Celtic). Venue as printed: 2nd Hampden Park. Crowd as printed: 20,000. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). The Celtic 1898-99 season page agrees (\"Celtic won the Glasgow Charity Cup, 2-0 against Rangers\") with no date. The dates printed with the references on the cup page are publication dates (29 May 1899) and are not staged as match dates. Clubs: Celtic [celtic]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1900-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1899-00: Rangers beat Celtic, 5-1 (Rangers). Crowd as printed: 15,000. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Reference publication date on the cup page 14 May 1900, not staged as the match date. Clubs: Rangers [rangers]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1901-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1900-01: Third Lanark beat Celtic, 3-0 in the replay (the first match ended 0-0 at Gilmorehill, crowd 12,000) (Third Lanark). Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Third Lanark [third-lanark]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1902-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1901-02: Hibernian beat Celtic, 6-2 (Hibernian). Venue as printed: 2nd Hampden Park. Crowd as printed: 8,000. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Reference publication date on the cup page 2 June 1902, not staged as the match date. Clubs: Hibernian [hibernian]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1903-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1902-03: Celtic beat St Mirren, 5-2 (Celtic). Venue as printed: 1st Cathkin Park. Crowd as printed: 14,000. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Reference publication date on the cup page 25 May 1903, not staged as the match date. Clubs: Celtic [celtic]; St Mirren [st-mirren]."
+  },
+  {
+    "id": "press-1904-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1903-04: Rangers beat Celtic, 5-2 (Rangers). Venue as printed: Hampden Park. Crowd as printed: 25,000. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Reference publication date on the cup page 16 May 1904, not staged as the match date. Clubs: Rangers [rangers]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1905-r518-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Merchants) final 1904-05: Celtic beat Partick Thistle, 2-0 (Celtic). Venue as printed: Ibrox Park. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Reference publication date on the cup page 29 May 1905, not staged as the match date. Clubs: Celtic [celtic]; Partick Thistle [partick-thistle]."
+  },
+  {
+    "id": "press-1899-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-03-18",
+    "effective": "1899-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1898-99: Heart of Midlothian beat Hibernian, 1-0 (Heart of Midlothian). Venue as printed: Easter Road. Match date as printed: 1899-03-18 (ISO). Date and venue from the Hearts 1898-99 season page (listed there as Hibernian 0-1 Hearts). Clubs: Heart of Midlothian [heart-of-midlothian]; Hibernian [hibernian]."
+  },
+  {
+    "id": "press-1900-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1899-00: Hibernian beat Heart of Midlothian, 3-0 (Hibernian). Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). CONFLICT: the cup page prints Hibernian 3-0 Hearts, but the Hearts 1899-1900 season page lists an East of Scotland Shield final on 5 May 1900 at Easter Road as a 3-0 win for Hearts (as read through a page summary); the day is not staged because the winner conflicts. Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1901-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-05-18",
+    "effective": "1901-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1900-01: Leith Athletic beat Heart of Midlothian, 3-2 (Leith Athletic). Venue as printed: Easter Road. Match date as printed: 1901-05-18 (ISO). Date and venue from the Hearts 1900-01 season page (listed as Hearts 2-3 Leith Athletic). Clubs: Leith Athletic [leith-athletic]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1902-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1901-02: Heart of Midlothian beat Hibernian, 2-1 (Heart of Midlothian). Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). CONFLICT: the cup page prints Hearts 2-1 Hibernian, but the Hearts 1901-02 season page lists the final on 29 March 1902 at Easter Road as Hibernian 2-1 Hearts; the day is not staged because the winner conflicts. Clubs: Heart of Midlothian [heart-of-midlothian]; Hibernian [hibernian]."
+  },
+  {
+    "id": "press-1903-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1902-03: Hibernian beat Leith Athletic, 4-3 (Hibernian). Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). The Hearts 1902-03 season page lists only a round 1 tie (4 April 1903, Leith Athletic 2-1 Hearts at Easter Road), not the final. Clubs: Hibernian [hibernian]; Leith Athletic [leith-athletic]."
+  },
+  {
+    "id": "press-1904-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-14",
+    "effective": "1904-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1903-04: Heart of Midlothian beat St Bernard's, 7-2 (Heart of Midlothian). Venue as printed: Old Logie Green. Match date as printed: 1904-05-14 (ISO). Date and venue from the Hearts 1903-04 season page (listed as St Bernard's 2-7 Hearts). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]."
+  },
+  {
+    "id": "press-1905-r518-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1904-05: Hibernian beat Heart of Midlothian, 1-0 after a second replay (Hibernian). Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). The cup page notes \"After 2nd replay\". The Hearts 1904-05 season page lists the final on 15 April 1905 at Tynecastle Park as 2-2 with Hibernian and the replay on 22 April 1905 at Tynecastle Park as a 0-1 Hearts defeat; the decisive game date is not printed, so none is staged. Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1899-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-05-27",
+    "effective": "1899-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1898-99: Leith Athletic beat Heart of Midlothian, 1-0 (Leith Athletic). Venue as printed: Bank Park. Match date as printed: 1899-05-27 (ISO). Hearts 1898-99 season page: Rosebery Charity Cup final, Leith Athletic 1-0 Hearts. Semi-final 8 May 1899 Hibernian 2-3 Hearts at Easter Road. Clubs: Leith Athletic [leith-athletic]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1900-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-05-23",
+    "effective": "1900-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1899-00: Heart of Midlothian beat Hibernian, 3-0 in the replay (Heart of Midlothian). Venue as printed: Old Powderhall. Match date as printed: 1900-05-23 (ISO). Hearts 1899-1900 season page: final 19 May 1900 Hearts 3-3 Hibernian at Tynecastle Park; replay 23 May 1900 Hearts 3-0 Hibernian at Old Powderhall (read through a page summary). Staged date is the replay. Clubs: Heart of Midlothian [heart-of-midlothian]; Hibernian [hibernian]."
+  },
+  {
+    "id": "press-1901-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-05-31",
+    "effective": "1901-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1900-01: Hibernian beat Heart of Midlothian, 4-0 (Hibernian). Venue as printed: Easter Road. Match date as printed: 1901-05-31 (ISO). Hearts 1900-01 season page. Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1902-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-05-24",
+    "effective": "1902-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1901-02: Hibernian beat Heart of Midlothian, 1-0 (Hibernian). Venue as printed: Easter Road. Match date as printed: 1902-05-24 (ISO). Hearts 1901-02 season page. Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]."
+  },
+  {
+    "id": "press-1904-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-30",
+    "effective": "1904-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1903-04: Heart of Midlothian beat Hibernian, 3-0 (Heart of Midlothian). Venue as printed: Tynecastle Park. Match date as printed: 1904-05-30 (ISO). Hearts 1903-04 season page. Clubs: Heart of Midlothian [heart-of-midlothian]; Hibernian [hibernian]."
+  },
+  {
+    "id": "press-1905-r518-rosebery-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-05-27",
+    "effective": "1905-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-rosebery-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "Rosebery Charity Cup final 1904-05: Heart of Midlothian beat Leith Athletic, 5-0 (Heart of Midlothian). Venue as printed: Tynecastle Park. Match date as printed: 1905-05-27 (ISO). Hearts 1904-05 season page. Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]."
+  },
+  {
+    "id": "press-1899-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1898-99: Linfield beat Linfield Swifts, 4-0 in the replay (the first match ended 1-1) (Linfield). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1899 only as a year marker for the season ending 1899). Winner printed \"Linfield (1)\". Clubs: Linfield [linfield]; Linfield Swifts [no staged record, printed name kept]."
+  },
+  {
+    "id": "press-1900-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1899-00: Distillery beat Linfield, 2-0 in the replay (the first match ended 0-0) (Distillery). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1900 only as a year marker for the season ending 1900). Clubs: Distillery [distillery]; Linfield [linfield]."
+  },
+  {
+    "id": "press-1901-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1900-01: Glentoran beat Cliftonville, 2-1 (Glentoran). Venue as printed: Myrtlefield, Belfast. Match date not printed (the staged date is 1 January 1901 only as a year marker for the season ending 1901). Clubs: Glentoran [glentoran]; Cliftonville [cliftonville]."
+  },
+  {
+    "id": "press-1902-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1901-02: Glentoran beat Distillery, 2-1 (Glentoran). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1902 only as a year marker for the season ending 1902). Clubs: Glentoran [glentoran]; Distillery [distillery]."
+  },
+  {
+    "id": "press-1903-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1902-03: Distillery beat Linfield, 4-1 in the replay (the first match ended 1-1) (Distillery). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1903 only as a year marker for the season ending 1903). Clubs: Distillery [distillery]; Linfield [linfield]."
+  },
+  {
+    "id": "press-1904-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1903-04: Linfield beat Belfast Celtic, 4-1 (Linfield). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1904 only as a year marker for the season ending 1904). Clubs: Linfield [linfield]; Belfast Celtic [belfast-celtic]."
+  },
+  {
+    "id": "press-1905-r518-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r518-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1904-05: Distillery beat Linfield, 2-0 (Distillery). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1905 only as a year marker for the season ending 1905). Clubs: Distillery [distillery]; Linfield [linfield]."
   }
 ]

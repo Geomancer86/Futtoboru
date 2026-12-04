@@ -54,3 +54,8 @@ Sale Holmfield, Altrincham, Arnold, Royston United, Roundel, Hallam, Channing Ro
 ## Next
 1. Rosebery Charity Cup 1903 final and 1905-1914 finals from londonhearts game pages (`scores/games/YYYYMMDDn.html`).
 2. Lancashire/Cheshire/Liverpool Cup days from Everton Chronicles May pages and Bury/Blackburn season pages.
+
+## Fold (R-518, 2026-12-04)
+- `incoming/R-518/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 109 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
