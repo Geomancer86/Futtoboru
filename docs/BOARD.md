@@ -17,6 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PITCH-01b feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 | FRIENDLY-MOTIVE (playtest QoL lever, pulled forward; RUNNING, PRICE-AI merged): give the friendly arranger (DELEG-EXT FriendlyArranger) a MOTIVE — earn money/gate (big-draw opponents) vs match-fitness (sensible strength) — player-set; coordinate with b3/G-13 (WIP AI friendlies) to avoid overlap | WORKSTATION | `ws/FRIENDLY-MOTIVE` | 2026-12-03 |
 | TAC-00: Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision | WORKSTATION | `ws/TAC-00` | 2026-12-03 |
+| TAC-CORE: Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save | WORKSTATION | `ws/TAC-CORE` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
