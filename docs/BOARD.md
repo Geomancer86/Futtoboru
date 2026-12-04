@@ -19,6 +19,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
 | GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
+| CAREER-D: design: the secretary as a career character (reputation/fame, skills learned by doing, languages, tactics knowledge, job offers and moves, AI parity) docs/design/SECRETARY_CAREER.md | WORKSTATION | `ws/CAREER-D` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
