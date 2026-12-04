@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933-34,1,norwich-city,42,25,11,6,88,49,61,champions; promoted,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,2,coventry-city,42,21,12,9,100,54,54,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,3,reading,42,21,12,9,82,50,54,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,4,queens-park-rangers,42,24,6,12,70,51,54,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,5,charlton-athletic,42,22,8,12,83,56,52,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,6,luton-town,42,21,10,11,83,61,52,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,7,bristol-rovers,42,20,11,11,77,47,51,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,8,swindon-town,42,17,11,14,64,68,45,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,9,exeter-city,42,16,11,15,68,57,43,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,10,brighton-and-hove-albion,42,15,13,14,68,60,43,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,11,clapton-orient,42,16,10,16,75,69,42,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,12,crystal-palace,42,16,9,17,71,67,41,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,13,northampton-town,42,14,12,16,71,78,40,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,14,aldershot,42,13,12,17,52,71,38,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,15,watford,42,15,7,20,71,63,37,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,16,southend-united,42,12,10,20,51,74,34,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,17,new-brompton,42,11,11,20,75,96,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,18,newport-county,42,8,17,17,49,70,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,19,bristol-city,42,10,13,19,58,85,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,20,torquay-united,42,13,7,22,53,93,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,21,afc-bournemouth,42,9,9,24,60,102,27,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,22,cardiff-city,42,9,6,27,57,105,24,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
