@@ -1690,3 +1690,499 @@ def test_r570_every_csv_id_has_a_club_record():
             d = json.loads(p.read_text(encoding="utf-8"))
             have |= {c["id"] for c in (d if isinstance(d, list) else d.get("clubs", []))}
     assert not (ids - have), sorted(ids - have)
+
+
+# ---- R-589 ----
+# Scottish League 1925-26 to 1931-32 (Wikipedia season pages: Division One grids, tables of both divisions), Scottish Cup 1925-26 to 1931-32 (RSSSF).
+SCOT_DIV1_R589 = {
+    "1925-26": """celtic 25 8 5 97 40
+airdrieonians 23 4 11 95 54
+heart-of-midlothian 21 8 9 87 56
+st-mirren 20 7 11 63 52
+motherwell 19 8 11 67 46
+rangers 19 6 13 79 55
+cowdenbeath 18 6 14 87 68
+falkirk 14 14 10 61 57
+kilmarnock 17 7 14 79 77
+dundee 14 9 15 47 59
+aberdeen 13 10 15 49 54
+hamilton-academical 13 9 16 68 79
+queens-park 15 4 19 70 81
+partick-thistle 10 13 15 64 73
+greenock-morton 12 7 19 57 84
+hibernian 12 6 20 72 77
+dundee-united 11 6 21 52 74
+st-johnstone 9 10 19 43 78
+raith-rovers 11 4 23 46 81
+clydebank 7 8 23 55 92""",
+    "1926-27": """rangers 23 10 5 85 41
+motherwell 23 5 10 81 52
+celtic 21 7 10 101 55
+airdrieonians 18 9 11 97 64
+dundee 17 9 12 77 51
+falkirk 15 12 11 77 60
+cowdenbeath 18 6 14 74 60
+aberdeen 13 14 11 73 72
+hibernian 16 7 15 62 71
+st-mirren 16 5 17 78 76
+partick-thistle 15 6 17 89 74
+queens-park 15 6 17 74 84
+heart-of-midlothian 12 11 15 65 64
+st-johnstone 13 9 16 55 69
+hamilton-academical 13 9 16 60 85
+kilmarnock 12 8 18 54 71
+clyde 10 9 19 54 85
+dunfermline-athletic 10 8 20 53 85
+greenock-morton 12 4 22 56 101
+dundee-united 7 8 23 56 101""",
+    "1927-28": """rangers 26 8 4 109 36
+celtic 23 9 6 93 39
+motherwell 23 9 6 92 46
+heart-of-midlothian 20 7 11 89 50
+st-mirren 18 8 12 77 76
+partick-thistle 18 7 13 85 67
+aberdeen 19 5 14 71 61
+kilmarnock 15 10 13 68 78
+cowdenbeath 16 7 15 66 68
+falkirk 16 5 17 76 69
+st-johnstone 14 8 16 66 67
+hibernian 13 9 16 73 75
+airdrieonians 12 11 15 59 69
+dundee 14 7 17 65 80
+clyde 10 11 17 46 72
+queens-park 12 6 20 69 80
+raith-rovers 11 7 20 60 89
+hamilton-academical 11 6 21 67 86
+boness 9 8 21 48 86
+dunfermline-athletic 4 4 30 41 126""",
+    "1928-29": """rangers 30 7 1 107 32
+celtic 22 7 9 67 44
+motherwell 20 10 8 85 66
+heart-of-midlothian 19 9 10 91 57
+queens-park 18 7 13 100 69
+partick-thistle 17 7 14 91 70
+aberdeen 16 8 14 81 68
+st-mirren 16 8 14 78 75
+st-johnstone 14 10 14 57 70
+kilmarnock 14 8 16 79 74
+falkirk 14 8 16 68 86
+hamilton-academical 13 9 16 58 83
+cowdenbeath 14 5 19 55 69
+hibernian 13 6 19 54 62
+airdrieonians 12 7 19 56 65
+ayr-united 12 7 19 65 84
+clyde 12 6 20 47 71
+dundee 9 11 18 59 59
+third-lanark 10 6 22 71 102
+raith-rovers 9 6 23 52 105""",
+    "1929-30": """rangers 28 4 6 94 32
+motherwell 25 5 8 104 48
+aberdeen 23 7 8 85 61
+celtic 22 5 11 88 46
+st-mirren 18 5 15 73 56
+partick-thistle 16 9 13 72 61
+falkirk 16 9 13 62 64
+kilmarnock 15 9 14 77 73
+ayr-united 16 6 16 70 92
+heart-of-midlothian 14 9 15 69 69
+clyde 13 11 14 64 69
+airdrieonians 16 4 18 60 66
+hamilton-academical 14 7 17 76 81
+dundee 14 6 18 51 58
+queens-park 15 4 19 67 80
+cowdenbeath 13 7 18 64 74
+hibernian 9 11 18 45 62
+greenock-morton 10 7 21 67 95
+dundee-united 7 8 23 56 109
+st-johnstone 6 7 25 48 96""",
+    "1930-31": """rangers 27 6 5 96 29
+celtic 24 10 4 101 34
+motherwell 24 8 6 102 42
+partick-thistle 24 5 9 76 43
+heart-of-midlothian 19 6 13 90 63
+aberdeen 17 7 14 79 63
+cowdenbeath 17 7 14 58 65
+dundee 17 5 16 65 63
+airdrieonians 17 5 16 59 66
+hamilton-academical 16 5 17 59 57
+kilmarnock 15 5 18 59 60
+clyde 15 4 19 60 87
+queens-park 13 7 18 71 72
+falkirk 14 4 20 77 87
+st-mirren 11 8 19 49 72
+greenock-morton 11 7 20 58 83
+leith-athletic 8 11 19 51 85
+ayr-united 8 11 19 53 92
+hibernian 9 7 22 49 81
+east-fife 8 4 26 45 113""",
+    "1931-32": """motherwell 30 6 2 119 31
+rangers 28 5 5 118 42
+celtic 20 8 10 94 50
+third-lanark 21 4 13 92 81
+st-mirren 20 4 14 77 56
+partick-thistle 19 4 15 58 59
+aberdeen 16 9 13 57 49
+heart-of-midlothian 17 5 16 63 61
+kilmarnock 16 7 15 68 70
+hamilton-academical 16 6 16 84 65
+dundee 14 10 14 61 72
+cowdenbeath 15 8 15 66 78
+clyde 13 9 16 58 70
+airdrieonians 13 6 19 74 81
+greenock-morton 12 7 19 78 87
+queens-park 13 5 20 59 79
+ayr-united 11 7 20 70 90
+falkirk 11 5 22 70 76
+dundee-united 6 7 25 40 118
+leith-athletic 6 4 28 46 137""",
+}
+# Printed rows the grid does not reproduce (club -> W D L GF GA from the grid): page inconsistencies, grid kept as read, table kept as printed.
+SCOT_DIV1_GAPS_R589 = {
+    "1925-26": {'st-mirren': (20, 8, 10, 62, 51), 'motherwell': (19, 9, 10, 67, 45), 'rangers': (19, 5, 14, 79, 56), 'cowdenbeath': (18, 7, 13, 87, 67), 'hamilton-academical': (13, 9, 16, 69, 79), 'hibernian': (12, 7, 19, 72, 76), 'st-johnstone': (8, 10, 20, 42, 79), 'clydebank': (7, 7, 24, 55, 94)},
+    "1926-27": {'falkirk': (16, 10, 12, 77, 60)},
+    "1928-29": {'dundee': (9, 11, 18, 59, 69)},
+    "1929-30": {'st-mirren': (18, 5, 15, 68, 55), 'ayr-united': (15, 6, 17, 69, 93), 'queens-park': (16, 4, 18, 67, 74)},
+}
+SCOT_DIV2_R589 = {  # Division Two: printed tables only (no grid on any page); the last field is the printed status marker
+    "1925-26": """dunfermline-athletic 26 7 5 109 43 promoted
+clyde 24 5 9 87 50 promoted
+ayr-united 20 12 6 77 39
+east-fife 20 9 9 98 73
+stenhousemuir 19 10 9 74 52
+third-lanark 19 8 11 72 47
+arthurlie 17 5 16 81 75
+boness 17 5 16 66 70
+albion-rovers 16 6 16 78 71
+arbroath 17 4 17 80 73
+dumbarton 14 10 14 54 78
+nithsdale-wanderers 15 7 16 78 82
+kings-park 14 9 15 67 73
+st-bernards 15 5 18 86 82
+armadale 14 5 19 82 101
+alloa-athletic 11 8 19 54 63
+queen-of-the-south 10 8 20 64 88
+east-stirlingshire 10 7 21 59 89
+bathgate 7 6 25 60 105
+broxburn-united 4 6 28 55 127 left-league""",
+    "1926-27": """boness 23 10 5 86 41 promoted
+raith-rovers 21 7 10 92 52 promoted
+clydebank 18 9 11 94 75
+third-lanark 17 10 11 67 48
+east-stirlingshire 18 8 12 93 75
+east-fife 19 3 16 103 91
+arthurlie 18 5 15 90 83
+ayr-united 13 15 10 67 68
+forfar-athletic 15 7 16 66 79
+stenhousemuir 12 12 14 69 76
+queen-of-the-south 16 4 18 72 80
+kings-park 13 9 16 76 75
+st-bernards 14 6 18 70 77
+alloa-athletic 12 10 16 70 77
+armadale 12 10 16 70 78
+albion-rovers 11 11 16 74 87
+bathgate 13 7 18 76 98
+dumbarton 13 6 19 69 84
+arbroath 13 6 19 64 83
+nithsdale-wanderers 7 9 22 59 100 left-league""",
+    "1927-28": """ayr-united 24 6 8 117 60 promoted
+third-lanark 18 9 11 101 66 promoted
+kings-park 16 12 10 84 68
+east-fife 18 7 13 87 73
+forfar-athletic 18 7 13 83 73
+dundee-united 17 9 12 81 73
+arthurlie 18 4 16 85 90
+albion-rovers 17 4 17 79 69
+east-stirlingshire 14 10 14 84 76
+arbroath 16 4 18 84 86
+dumbarton 16 4 18 66 72
+queen-of-the-south 15 6 17 92 106
+leith-athletic 13 9 16 76 71
+clydebank 16 3 19 78 80
+alloa-athletic 12 11 15 72 76
+stenhousemuir 15 5 18 75 82
+st-bernards 15 5 18 75 103
+greenock-morton 13 8 17 65 82
+bathgate 10 11 17 62 81
+armadale 8 8 22 53 112""",
+    "1928-29": """dundee-united 24 3 9 99 55 promoted
+greenock-morton 21 8 7 85 49 promoted
+arbroath 19 9 8 90 60
+albion-rovers 18 8 10 95 67
+leith-athletic 18 7 11 78 56
+st-bernards 16 9 11 77 55
+forfar-athletic 14 10 11 69 75
+east-fife 15 6 14 88 77
+queen-of-the-south 16 4 16 86 79
+boness 15 5 15 62 62
+dunfermline-athletic 13 7 16 66 72
+east-stirlingshire 14 4 18 71 75
+alloa-athletic 12 7 17 64 77
+dumbarton 11 9 16 59 78
+kings-park 8 13 15 60 84
+clydebank 11 5 20 70 85
+arthurlie 9 7 16 51 73 resigned-fixtures-stand
+stenhousemuir 9 6 20 51 90
+armadale 8 7 21 47 99
+bathgate 0 0 0 0 0 resigned-expunged""",
+    "1929-30": """leith-athletic 23 11 4 92 42 promoted
+east-fife 26 5 7 114 58 promoted
+albion-rovers 24 6 8 101 60
+third-lanark 23 6 9 92 53
+raith-rovers 18 8 12 94 67
+kings-park 17 8 13 109 80
+queen-of-the-south 18 6 14 65 63
+forfar-athletic 18 5 15 98 95
+arbroath 16 7 15 83 87
+dunfermline-athletic 16 6 16 99 85
+montrose 14 10 14 79 87
+east-stirlingshire 16 4 18 83 75
+boness 15 4 19 67 95
+st-bernards 13 6 19 65 65
+armadale 13 5 20 56 91
+dumbarton 14 2 22 77 95
+stenhousemuir 11 5 22 75 108
+clydebank 7 10 21 66 92
+alloa-athletic 9 6 23 55 104
+brechin-city 7 4 27 57 125 bottom""",
+    "1930-31": """third-lanark 27 7 4 107 42 promoted
+dundee-united 21 8 9 93 54 promoted
+dunfermline-athletic 20 7 11 83 50
+raith-rovers 20 6 12 93 72
+st-johnstone 19 6 13 76 61
+queen-of-the-south 18 6 14 83 66
+east-stirlingshire 17 7 14 85 74
+montrose 19 3 16 75 90
+albion-rovers 14 11 13 83 84
+dumbarton 15 8 15 73 72
+st-bernards 14 9 15 85 66
+forfar-athletic 15 6 17 80 84
+alloa-athletic 15 5 18 65 87
+kings-park 14 6 18 78 70
+arbroath 15 4 19 83 94
+brechin-city 13 7 18 52 84
+stenhousemuir 12 6 20 75 101
+armadale 13 2 23 74 99
+clydebank 10 2 26 61 108 left-league
+boness 9 4 25 54 100""",
+    "1931-32": """east-stirlingshire 26 3 9 111 55 promoted
+st-johnstone 24 7 7 102 52 promoted
+raith-rovers 20 6 12 83 65
+stenhousemuir 19 8 11 88 76
+st-bernards 19 7 12 81 62
+forfar-athletic 19 7 12 90 79
+hibernian 18 8 12 73 52
+east-fife 18 5 15 107 77
+queen-of-the-south 18 5 15 99 91
+dunfermline-athletic 17 6 15 78 73
+arbroath 17 5 16 82 78
+dumbarton 14 10 14 70 60
+alloa-athletic 14 7 17 73 74
+boness 15 4 19 70 103
+kings-park 14 5 19 97 93
+albion-rovers 13 2 23 81 104
+montrose 11 6 21 60 96
+armadale 10 5 23 68 102
+brechin-city 9 7 22 52 97
+edinburgh-city-1928 5 7 26 78 146 bottom""",
+}
+
+
+@pytest.mark.parametrize("season", list(SCOT_DIV1_R589))
+def test_r589_scottish_division_one_grid_reproduces_the_printed_table(season):
+    """R-589: 20 clubs, 380 matches; every printed row is rebuilt from the grid except the listed page inconsistencies."""
+    results = _rows(DATA / f"scottish_results_{season}.csv")
+    assert len(results) == 380 and len({(r["home_id"], r["away_id"]) for r in results}) == 380
+    calc = pack_ready.table_from_results(results)
+    table = SCOT_DIV1_R589[season].splitlines()
+    assert len(table) == 20 and set(calc) == {line.split()[0] for line in table}
+    gaps = SCOT_DIV1_GAPS_R589.get(season, {})
+    for line in table:
+        club, w, d, lo, gf, ga = line.split()
+        assert int(w) + int(d) + int(lo) == 38
+        if club in gaps:
+            assert calc[club][1:6] == list(gaps[club]), club
+        else:
+            assert calc[club] == [38, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+    assert sum(int(x.split()[1]) for x in table) == sum(int(x.split()[3]) for x in table)
+    assert sum(c[4] for c in calc.values()) == sum(int(r["home_goals"]) + int(r["away_goals"]) for r in results)
+
+
+def test_r589_scottish_division_one_printed_goal_totals():
+    """Printed goals for and against per season: equal except 1925-26 (1,338 v 1,337) and 1928-29 (1,421 v 1,411), kept as printed."""
+    want = {"1925-26": (1338, 1337), "1926-27": (1421, 1421), "1927-28": (1420, 1420), "1928-29": (1421, 1411),
+            "1929-30": (1392, 1392), "1930-31": (1357, 1357), "1931-32": (1452, 1452)}
+    for season, text in SCOT_DIV1_R589.items():
+        rows = [x.split() for x in text.splitlines()]
+        assert (sum(int(x[4]) for x in rows), sum(int(x[5]) for x in rows)) == want[season], season
+
+
+@pytest.mark.parametrize("season,champion,points", [("1925-26", "celtic", 58), ("1926-27", "rangers", 56), ("1927-28", "rangers", 60),
+                                                    ("1928-29", "rangers", 67), ("1929-30", "rangers", 60), ("1930-31", "rangers", 60),
+                                                    ("1931-32", "motherwell", 66)])
+def test_r589_scottish_division_one_champions_match_the_staged_events(season, champion, points):
+    calc = pack_ready.table_from_results(_rows(DATA / f"scottish_results_{season}.csv"))
+    best = max(calc, key=lambda c: calc[c][6])
+    assert best == champion and calc[champion][6] == points
+
+
+# Division Two 1925-26 to 1931-32: no results grid on any page; the printed tables are checked for balance.
+SCOT_DIV2_PLAYED_R589 = {"1928-29": {0, 32, 35, 36}}  # Bathgate expunged (0), Arthurlie resigned (32), Bo'ness 35, the rest 36
+SCOT_DIV2_GOALS_R589 = {"1931-32": (1643, 1635)}  # printed totals that do not balance (kept as printed)
+
+
+@pytest.mark.parametrize("season", list(SCOT_DIV2_R589))
+def test_r589_scottish_division_two_tables_balance(season):
+    rows = [x.split() for x in SCOT_DIV2_R589[season].splitlines()]
+    assert len(rows) == 20 and len({x[0] for x in rows}) == 20
+    assert {int(x[1]) + int(x[2]) + int(x[3]) for x in rows} == SCOT_DIV2_PLAYED_R589.get(season, {38})
+    assert sum(int(x[1]) for x in rows) == sum(int(x[3]) for x in rows)
+    gf, ga = sum(int(x[4]) for x in rows), sum(int(x[5]) for x in rows)
+    assert (gf, ga) == SCOT_DIV2_GOALS_R589.get(season, (gf, gf))
+    assert sum(1 for x in rows if len(x) > 6 and x[6] == "promoted") == 2
+
+
+def test_r589_scottish_division_two_champions_match_the_staged_events():
+    """Champions (first row) = the staged press-<year>-scottish-division-two-<club>-champions events of 1926-32."""
+    want = {"1925-26": "dunfermline-athletic", "1926-27": "boness", "1927-28": "ayr-united", "1928-29": "dundee-united",
+            "1929-30": "leith-athletic", "1930-31": "third-lanark", "1931-32": "east-stirlingshire"}
+    for season, club in want.items():
+        assert SCOT_DIV2_R589[season].splitlines()[0].split()[0] == club
+
+
+# Scottish Cup: (rows, champion, [(round, date)] of the final and its replay)
+CUP_R589 = {
+    "1925-26": (80, "st-mirren", [("F", "1926-04-10")]),
+    "1926-27": (74, "celtic", [("F", "1927-04-16")]),
+    "1927-28": (69, "rangers", [("F", "1928-04-14")]),
+    "1928-29": (76, "kilmarnock", [("F", "1929-04-06")]),
+    "1929-30": (79, "rangers", [("F", "1930-04-12"), ("Fr", "1930-04-16")]),
+    "1930-31": (77, "celtic", [("F", "1931-04-11"), ("Fr", "1931-04-15")]),
+    "1931-32": (55, "rangers", [("F", "1932-04-16"), ("Fr", "1932-04-20")]),
+}
+CUP_ORDER_R589 = ["R1", "R2", "R3", "QF", "SF", "F"]
+# 1931-32 third round: four clubs had byes (printed), so second-round winners may appear in the quarter-finals.
+CUP_BYE_NEXT_R589 = {"1931-32": {"R2"}}
+# Printed inconsistencies kept (kind, club or pair, round); every other winner is in the next round and every loser is out.
+CUP_BREAKS_R589: dict = {}
+
+
+def _cup_base_r589(rnd):
+    import re
+    return re.sub(r"(r\d?|rep)$", "", rnd)
+
+
+def _cup_breaks_r589(season, rows):
+    import re
+    ties = {}
+    for r in rows:
+        ties.setdefault((_cup_base_r589(r["round"]), frozenset((r["home_id"], r["away_id"]))), []).append(r)
+    win, lose, open_ties = {}, {}, []
+    for (base, pair), ms in ties.items():
+        last = ms[-1]
+        adv = re.search(r"; (\S+) advanced", last["source"])
+        if adv:
+            w = adv.group(1)
+        else:
+            if last["home_goals"] == "" or int(last["home_goals"]) == int(last["away_goals"]):
+                open_ties.append((base, tuple(sorted(pair))))
+                continue
+            w = last["home_id"] if int(last["home_goals"]) > int(last["away_goals"]) else last["away_id"]
+        win.setdefault(base, set()).add(w)
+        lose.setdefault(base, set()).add([c for c in pair if c != w][0])
+    present = {}
+    for (base, pair) in ties:
+        present.setdefault(base, set()).update(pair)
+    rounds = [b for b in CUP_ORDER_R589 if b in present]
+    out = [("undecided", p, b) for b, p in sorted(open_ties)]
+    for i, b in enumerate(rounds[:-1]):
+        later = set().union(*[present[x] for x in rounds[i + 1:]])
+        nxt = present[rounds[i + 1]]
+        if b in CUP_BYE_NEXT_R589.get(season, set()):
+            nxt = later
+        out += [("winner-absent-from-next", c, b) for c in sorted(win.get(b, ())) if c not in nxt]
+        out += [("loser-plays-later", c, b) for c in sorted(lose.get(b, ())) if c in later]
+    return out
+
+
+@pytest.mark.parametrize("season", list(CUP_R589))
+def test_r589_scottish_cup_progression_and_final(season):
+    """R-589: RSSSF list; every tie is decided, each winner is in the next printed round, no loser plays later (printed breaks listed)."""
+    nrows, champion, finals = CUP_R589[season]
+    rows = _rows(DATA / f"scottishcup_{season}.csv")
+    assert len(rows) == nrows
+    assert sorted(_cup_breaks_r589(season, rows), key=str) == sorted(CUP_BREAKS_R589.get(season, []), key=str)
+    bases = {}
+    for r in rows:
+        bases.setdefault(_cup_base_r589(r["round"]), set()).add(frozenset((r["home_id"], r["away_id"])))
+    assert len(bases["SF"]) == 2 and len(bases["F"]) == 1 and len(bases["QF"]) == 4 and len(bases["R3"]) <= 8
+    for rnd, date in finals:
+        row = next(r for r in rows if r["round"] == rnd)
+        assert row["date"] == date and row["venue"] == "Hampden Park"
+    last = next(r for r in rows if r["round"] == finals[-1][0])
+    hg, ag = int(last["home_goals"]), int(last["away_goals"])
+    assert (last["home_id"] if hg > ag else last["away_id"]) == champion
+
+
+def test_r589_scottish_cup_rows_are_sane():
+    import re
+    for season in CUP_R589:
+        y2 = int(season[:4]) + 1
+        for r in _rows(DATA / f"scottishcup_{season}.csv"):
+            assert r["home_id"] != r["away_id"]
+            if r["date"]:
+                assert f"{y2}-01-01" <= r["date"] <= f"{y2}-04-30", r
+            if r["home_goals"] == "":
+                assert re.search(r"printed 'wo' \(walkover\), no score; \S+ advanced", r["source"]), r
+            if "aband" in r["source"]:
+                assert "printed 'aband'" in r["source"]
+    # the tie-count shape of the first round: 32 ties (or 31 plus a bye in 1926-27 and 1928-29... as printed)
+    firsts = {s: len({frozenset((r["home_id"], r["away_id"])) for r in _rows(DATA / f"scottishcup_{s}.csv") if r["round"] == "R1"}) for s in CUP_R589}
+    assert firsts == {"1925-26": 32, "1926-27": 31, "1927-28": 32, "1928-29": 32, "1929-30": 32, "1930-31": 32, "1931-32": 24}
+
+
+def test_r589_scottish_cup_round_header_dates_are_not_used():
+    """Only a tie's own printed date (or a final's header date) is written; semi-finals carry no date."""
+    for season in CUP_R589:
+        for r in _rows(DATA / f"scottishcup_{season}.csv"):
+            if r["round"] in ("SF", "SFr", "QF", "R1", "R2", "R3") and "own date printed" not in r["source"]:
+                assert r["date"] == "", r
+
+
+def test_r589_pinned_printed_values():
+    """Values kept as printed on the pages (never picked to fit a table)."""
+    rows = {s: pack_ready.table_from_results(_rows(DATA / f"scottish_results_{s}.csv")) for s in ("1928-29", "1929-30")}
+    # 1928-29: the page prints Dundee GA 59 (grid 69; the printed Division One GA total is 1,411 against GF 1,421).
+    assert rows["1928-29"]["dundee"][1:6] == [9, 11, 18, 59, 69]
+    assert [x for x in SCOT_DIV1_R589["1928-29"].splitlines() if x.startswith("dundee ")] == ["dundee 9 11 18 59 59"]
+    # 1929-30: the grid's cell QPA v PAR read 4-1 in the full grid read and 1-0 in a second read of the row; the first read is kept.
+    qpa_par = next(r for r in _rows(DATA / "scottish_results_1929-30.csv") if r["home_id"] == "queens-park" and r["away_id"] == "partick-thistle")
+    assert (qpa_par["home_goals"], qpa_par["away_goals"]) == ("4", "1")
+
+
+def test_r589_scottish_table_events_are_staged():
+    """One table event per season, in the incoming folder until folded, then in the staged events."""
+    import json
+    ids = {f"press-{int(s[:4]) + 1}-scottish-tables-{s}" for s in CUP_R589}
+    have = set()
+    for p in (DATA / "staging" / "era" / "events.json", DATA / "staging" / "incoming" / "R-589" / "era" / "events.json"):
+        if p.exists():
+            have |= {e["id"] for e in json.loads(p.read_text(encoding="utf-8"))}
+    assert ids <= have, sorted(ids - have)
+
+
+def test_r589_every_csv_id_has_a_club_record():
+    """Each club id in the new CSVs has a record in staging, the R-589 incoming folder (until folded) or core."""
+    import json
+    ids = set()
+    for s in CUP_R589:
+        for name in (f"scottishcup_{s}.csv", f"scottish_results_{s}.csv"):
+            for r in _rows(DATA / name):
+                ids |= {r["home_id"], r["away_id"]}
+    for text in list(SCOT_DIV2_R589.values()):
+        ids |= {x.split()[0] for x in text.splitlines()}
+    have = set()
+    for p in (DATA / "staging" / "clubs.json", DATA / "staging" / "incoming" / "R-589" / "clubs.json", CORE_ROOT / "core" / "clubs.json"):
+        if p.exists():
+            d = json.loads(p.read_text(encoding="utf-8"))
+            have |= {c["id"] for c in (d if isinstance(d, list) else d.get("clubs", []))}
+    assert not (ids - have), sorted(ids - have)

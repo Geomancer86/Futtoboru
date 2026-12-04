@@ -1196,3 +1196,5 @@
 - 2026-12-04 · MERGE (research) · R-586 @ 481ff198 · Pack E 1936-38; merged/split ids applied (validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-589 Scottish 1925-32, R-590 new countries 1925-39.
 - 2026-12-04 · MERGE (research) · R-588 @ 08f26fd3 · Pack E 1938-39, all exact (validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). Pack E English seasons complete. CLAIM R-591 FA Cup ids 1934-39.
 - 2026-12-04 · MERGE (research) · R-590 @ 41105188 · 77 new-country events 1925-39 (validate 0 errors); branch deleted (D49). CLAIM R-592 Irish/FAI/Welsh 1925-39.
+- 2026-12-04 · MERGE (research) · R-591 @ 7729dc81 · FA Cup ids 1934-39 all settled (validate 0 errors, CSV-id check clean); branch deleted (D49). CLAIM R-593 Scottish 1932-39.
+- 2026-12-04 · MERGE (research) · R-589 @ ff79754a · Scottish 1925-32; 4 duplicate placeholders repointed (validate 0 errors, validate.py 0, pytest subset 258); branch deleted (D49). CLAIM R-594 1925-26 start-squad births.
