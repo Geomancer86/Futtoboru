@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| FIX-CUPBOT (D31 check, from TR-6b): the bot's club seems never to have an FA Cup tie in 1888-89 bot careers (NO_TIE on all 395 days for Bolton, none for Stoke): check entry, draw and calendar for the managed and AI clubs, fix if wrong; confirm Aston Villa's probe plays through after FIX-FR8 | BOOK3PRO | `b3/FIX-CUPBOT` | 2026-12-03 |
 | TR-7a (training audit, TR-7 / G-11): training methods unlock by era (decade lines in the training data, placeholder years D30) with an inbox note when a new method reaches the club's district; the Training screen names locked methods with their year; rival news line on a club's training name; AI clubs adopt by profile | BOOK3PRO | `b3/TR-7a` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
