@@ -81,6 +81,7 @@ public final class MenuEntries {
             Map.entry(GameScreenId.CUP_PLAYOFFS, GameScreenId.COMPETITIONS),
             Map.entry(GameScreenId.PLAYER_DETAIL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.RETAINED_LIST, GameScreenId.MAIN_SQUAD),
+            Map.entry(GameScreenId.TACTICS, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.SIGNING_PROPOSAL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.ANNUAL_MEETING, GameScreenId.INBOX),
             Map.entry(GameScreenId.SEASON_PAGE, GameScreenId.HISTORY),

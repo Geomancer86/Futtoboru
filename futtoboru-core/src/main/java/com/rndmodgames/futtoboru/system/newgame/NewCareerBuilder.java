@@ -531,6 +531,8 @@ public final class NewCareerBuilder {
                 if (club != null && startingClub.getId().equals(club.getId())) {
                     // only the id: the club is not written twice in the save
                     currentGame.getOwner().setCurrentClubId(club.getId());
+                    // TAC-04: the club's tactic library exists from the first day (the plain 2-3-5, in force)
+                    com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.ensure(club, currentGame.getGameDate());
                     assignedClub = startingClub;
                     break;
                 }

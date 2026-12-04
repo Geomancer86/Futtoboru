@@ -126,6 +126,10 @@ public class TeamSheetEditor extends VisTable {
     private void changed() {
         Runnable refresh = () -> {
             SecondEleven.dropFirstTeamMen(club); // RES-01: a man put in the first eleven leaves the second
+            if (editable) { // TAC-04: the shape and style boxes edit the tactic in force
+                com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.followSheet(club, sheet,
+                        game != null ? game.getGameDate() : null);
+            }
             rebuild();
             if (onChange != null) {
                 onChange.run();
@@ -184,6 +188,10 @@ public class TeamSheetEditor extends VisTable {
         }
         tactics.add(head).left();
         tactics.row();
+        if (editable) {
+            tactics.add(tacticLine()).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
         if (editable) {
             VisTextButton auto = new VisTextButton(LanguageModLoader.getValue("team_sheet_auto_pick"));
             UiTooltips.tip(auto, "tip_team_sheet_auto_pick");
@@ -634,6 +642,32 @@ public class TeamSheetEditor extends VisTable {
             }
         });
         return box;
+    }
+
+    /** Name of the button that opens the tactic sheet (TAC-04), for the headless tests. */
+    public static final String TACTIC_SHEET_BUTTON = "team-sheet-tactic-sheet";
+
+    /** TAC-04: the tactic in force by name, and the button to the tactic sheet (its settings, library and files). */
+    private VisTable tacticLine() {
+        VisTable line = new VisTable(true);
+        com.rndmodgames.futtoboru.data.Tactic active = com.rndmodgames.futtoboru.engine.tactics.TacticLibrary
+                .reconcile(club, sheet, game != null ? game.getGameDate() : null);
+        String name = active.getName() != null ? active.getName() : LanguageModLoader.getValue("tac_default_name");
+        line.add(new VisLabel(LanguageModLoader.getValue("team_sheet_tactic"))).left()
+                .width(UiTheme.size("col.number"));
+        VisTextButton open = new VisTextButton(name);
+        open.setName(TACTIC_SHEET_BUTTON);
+        UiTooltips.tip(open, "tip_team_sheet_tactic");
+        open.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (menu != null) {
+                    menu.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.TACTICS);
+                }
+            }
+        });
+        line.add(open).left().width(UiTheme.size("col.wide"));
+        return line;
     }
 
     private VisSelectBox<TeamShape> shapeBox() {

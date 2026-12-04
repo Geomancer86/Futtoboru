@@ -2167,6 +2167,85 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, "a counter between two default steps would change today's game")
 
 
+def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
+    """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
+    a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
+    `setting: step` pairs of tactics/options.json of the same pack (not the shape), notes naming real place notes for
+    a position they allow, and at least one source {tag: H|M|L, ref}. Same rules as TacticPresets.java/TacticFiles."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "presets"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    if not isinstance(options, dict):
+        rep.error(where, "needs tactics/options.json in the same pack")
+        return
+    settings = {s.get("id"): {p.get("id") for p in s.get("steps") or [] if isinstance(p, dict)}
+                for s in options.get("settings") or [] if isinstance(s, dict)}
+    notes = {n.get("id"): set(n.get("positions") or []) for n in options.get("placeNotes") or []
+             if isinstance(n, dict)}
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+    presets = data.get("presets")
+    if not isinstance(presets, list) or not presets:
+        rep.error(where, "`presets` must be a non-empty list")
+        return
+    seen = set()
+    for i, p in enumerate(presets):
+        w = f"{where}.presets[{i}]"
+        if not isinstance(p, dict) or not isinstance(p.get("id"), str) or not ID_RE.match(p["id"]):
+            rep.error(w, "a preset needs an `id` (lower-case slug)")
+            continue
+        w = f"{w} `{p['id']}`"
+        for k in p:
+            if k not in ("id", "nameKey", "descKey", "shape", "steps", "notes", "sources"):
+                rep.error(w, f"unknown field `{k}`")
+        if p["id"] in seen:
+            rep.error(w, "duplicate preset")
+        seen.add(p["id"])
+        for k in ("nameKey", "descKey"):
+            v = p.get(k)
+            if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
+                rep.error(w, f"`{k}` must be a text key `tac_...`")
+            elif english is not None and v not in english:
+                rep.error(w, f"`{k}` `{v}` is not in the language bundles")
+        if p.get("shape") not in settings.get("shape", set()):
+            rep.error(w, f"`shape` `{p.get('shape')}` is not a step of the `shape` setting")
+        steps = p.get("steps", {})
+        if not isinstance(steps, dict):
+            rep.error(w, "`steps` must be an object {setting: step}")
+            steps = {}
+        for sid, step in steps.items():
+            if sid == "shape":
+                rep.error(w, "the shape goes in `shape`, not in `steps`")
+            elif sid not in settings:
+                rep.error(w, f"unknown setting `{sid}`")
+            elif step not in settings[sid]:
+                rep.error(w, f"`{sid}`: unknown step `{step}`")
+        pn = p.get("notes", {})
+        if not isinstance(pn, dict):
+            rep.error(w, "`notes` must be an object {POSITION: note}")
+            pn = {}
+        for pos, note in pn.items():
+            if note not in notes:
+                rep.error(w, f"unknown place note `{note}`")
+            elif pos not in notes[note]:
+                rep.error(w, f"place note `{note}` is not for `{pos}`")
+        src = p.get("sources")
+        if not isinstance(src, list) or not src:
+            rep.error(w, "`sources` must list at least one {tag, ref}")
+            src = []
+        for j, x in enumerate(src):
+            if not isinstance(x, dict) or x.get("tag") not in TACTIC_SOURCE_TAGS \
+                    or not isinstance(x.get("ref"), str) or not x["ref"].strip():
+                rep.error(f"{w}.sources[{j}]", "a source is {tag: H|M|L, ref: text}")
+
+
 def check_engine_brains(data, where: str, rep: Report):
     """B-06H (docs/design/MATCH_AI_HYBRID.md 3.1, 4): engine/brains.json, the phase parameter sets and the brain
     profiles of the match AI: known phases, knobs, roles, plans and utility keys, numbers in range, and every slot line
@@ -2576,8 +2655,17 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
             if parts[0] == "tactics":
                 if f == "tactics/options.json":
                     check_tactics_options(data, where, rep, root)
+                elif f == "tactics/presets.json":
+                    options_file = pdir / "tactics" / "options.json"
+                    options = None
+                    if options_file.exists():
+                        try:
+                            options = json.loads(options_file.read_text(encoding="utf-8"))
+                        except json.JSONDecodeError:
+                            options = None
+                    check_tactics_presets(data, where, rep, options, root)
                 else:
-                    rep.error(where, "unknown tactics file (options.json)")
+                    rep.error(where, "unknown tactics file (options.json, presets.json)")
                 continue
             if parts[0] == "engine":
                 if f == "engine/ticks.json":
