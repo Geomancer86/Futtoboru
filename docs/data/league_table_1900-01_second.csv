@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1900-01,1,grimsby-town,34,20,9,5,60,33,49,champions; promoted,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,2,small-heath,34,19,10,5,57,24,48,promoted,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,3,burnley,34,20,4,10,53,29,44,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,4,new-brighton-tower,34,17,8,9,57,38,42,dissolved,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,5,glossop-north-end,34,15,8,11,51,33,38,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,6,middlesbrough,34,15,7,12,50,40,37,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,7,royal-arsenal,34,15,6,13,39,35,36,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,8,lincoln-city,34,13,7,14,43,39,33,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,9,burslem-port-vale,34,11,11,12,45,47,33,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,10,newton-heath,34,14,4,16,42,38,32,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,11,leicester-fosse,34,11,10,13,39,37,32,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,12,blackpool,34,12,7,15,33,58,31,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,13,gainsborough-trinity,34,10,10,14,45,60,30,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,14,chesterfield-town,34,9,10,15,46,58,28,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,15,barnsley,34,11,5,18,47,60,27,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,16,walsall,34,7,13,14,40,56,27,failed re-election,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,17,stockport-county,34,11,3,20,38,68,25,re-elected,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-01,18,burton-swifts,34,8,4,22,34,66,20,re-elected,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
