@@ -745,7 +745,7 @@
       "william-paul-st-mirren-1865",
       "alex-smith-st-mirren-1865"
     ],
-    "notes": "St Mirren line-ups on the London Hearts pages (22 Aug, 10 Oct 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189110101.html. R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1891-92/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "notes": "St Mirren line-ups on the London Hearts pages (22 Aug, 10 Oct 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189110101.html. R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1891-92/ (appearance table, full names as printed; nickname forms kept as printed). R-450 (Mullen pair decided): season page https://cairterscorner.com/2022/04/26/1891-92/ prints MULLEN, Johnny (1 app, 1 goal in the league row, 3 goals in all; goals on 7 and 10 May 1892); the club's A-Z page https://cairterscorner.com/2022/05/18/m/ prints one Mullen only for the era, MULLEN, Matthew 1891-1898 CF; same club and period start, so Johnny = Matthew (staged matthew-mullen-1865, St Mirren 1892-93, whose season page prints MULLEN, Johnny 6 apps 3 goals). PM: matthew-mullen-1865 removed — the season page prints 'MULLEN, Johnny', the A-Z page 'MULLEN, Matthew 1891-1898'; different first names, identity not printed (R-450 pair stays undecided).",
     "moves": []
   },
   {
@@ -1363,5 +1363,13 @@
       "ted-hadley-1865"
     ],
     "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin."
+  },
+  {
+    "club": "glentoran",
+    "players": [
+      "thomas-morrison-1874"
+    ],
+    "notes": "R-450: the blog prints that in 1891-92 Morrison scored 11 goals in 9 games. Not the full squad. Source: http://nifootball.blogspot.com/2007/09/glentoran-connection-part-1.html",
+    "moves": []
   }
 ]

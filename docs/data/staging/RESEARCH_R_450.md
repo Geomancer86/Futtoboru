@@ -13,3 +13,12 @@
 ## Next
 1. Wikipedia player articles for Cowlairs, Vale of Leven, Cambuslang, St Bernard's players (club articles name none).
 2. irishleaguearchive.org (cited by Wikipedia, untried) for Irish League club seasons.
+
+## Fold (R-450, 2026-12-03)
+- `incoming/R-450/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `glentoran` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
