@@ -36,3 +36,8 @@ Conflicts/warnings: the nufc page's three East End v Elswick lines are not label
 1. Durham FA or Sunderland/Darlington club histories (e.g. Darlington FC history books, Bishop Auckland "The Bishops" archive) to confirm the forum list and give venues.
 2. Northumberland 1893 final as a new event (Shankhouse walkover) and venues from newspaper transcriptions.
 3. Cheshire/Derbyshire/Notts: club-history pages for Long Eaton Rangers, Crewe "Alex" history, Northwich Victoria and the Football Club History Database for dates.
+
+## Fold (R-461, 2026-12-03)
+- `incoming/R-461/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

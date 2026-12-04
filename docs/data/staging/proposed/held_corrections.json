@@ -172,5 +172,205 @@
     "old": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen].",
     "new": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000.  Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen]. Match date: 1891-04-25 (Day derived from Athletic News of Monday 20 April 1891 (\"Next Saturday we shall have the final for the Lancashire Cup played at Everton\") and its report of 27 April 1891 (Wanderers won 3-1, crowd about 6,000, played in Liverpool); no printed day. Venue: Liverpool Courier 18 April 1891 says Anfield, Athletic News \"Everton's ground\" (the same ground in 1891). Crowd 6,000 (Athletic News) against 7,000 (Wikipedia).)",
     "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "announced",
+    "old": "1889-01-01",
+    "new": "1889-04-13",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "effective",
+    "old": "1889-01-01",
+    "new": "1889-04-13",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "notes",
+    "old": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+    "new": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1888-89. nufc.com page prints three East End v Elswick Rangers lines: 23 March 1889 0-0; 6 April 1889 East End 1 Elswick 2 marked 'void'; 13 April 1889 East End 3 Elswick Rangers 2 ('(?)'). Venue not printed. Runner-up [elswick-rangers]. The page does not say which line is the final; the winner row (bold) is the 13 April game, the last of the three.",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+      "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+    ],
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-03-14",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-03-14",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington].",
+    "new": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1890-91: Darlington beat Bishop Auckland 8-1, 14 March 1891 (nonleaguematters forum list, post by 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1892-03-12",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1892-03-12",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland].",
+    "new": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland]. R-461: Durham Challenge Cup 1891-92: Bishop Auckland beat Darlington 2-1, 12 March 1892 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [darlington].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-04-15",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-04-15",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington].",
+    "new": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1892-93: Darlington beat Bishop Auckland 2-1, 15 April 1893 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026, whose row label reads '1882-93', a typo for 1892-93; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
   }
 ]
