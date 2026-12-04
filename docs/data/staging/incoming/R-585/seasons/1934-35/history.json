@@ -1,0 +1,210 @@
+[
+  {
+    "id": "history-league-table-1934-35-first",
+    "kind": "other",
+    "date": "1935",
+    "clubs": [
+      "royal-arsenal",
+      "sunderland",
+      "sheffield-wednesday",
+      "ardwick",
+      "grimsby-town",
+      "derby-county",
+      "liverpool",
+      "everton",
+      "west-bromwich-albion",
+      "stoke",
+      "preston-north-end",
+      "chelsea",
+      "aston-villa",
+      "portsmouth",
+      "blackburn-rovers",
+      "huddersfield-town",
+      "wolverhampton-wanderers",
+      "leeds-united",
+      "small-heath",
+      "middlesbrough",
+      "leicester-fosse",
+      "tottenham-hotspur"
+    ],
+    "summary": "Final 1934-35 First Division table (position, club, points): 1 royal-arsenal 58; 2 sunderland 54; 3 sheffield-wednesday 49; 4 ardwick 48; 5 grimsby-town 45; 6 derby-county 45; 7 liverpool 45; 8 everton 44; 9 west-bromwich-albion 44; 10 stoke 42; 11 preston-north-end 42; 12 chelsea 41; 13 aston-villa 41; 14 portsmouth 40; 15 blackburn-rovers 39; 16 huddersfield-town 38; 17 wolverhampton-wanderers 38; 18 leeds-united 38; 19 small-heath 36; 20 middlesbrough 34; 21 leicester-fosse 33; 22 tottenham-hotspur 30.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1934-35_first.csv."
+  },
+  {
+    "id": "history-league-table-1934-35-second",
+    "kind": "other",
+    "date": "1935",
+    "clubs": [
+      "brentford",
+      "bolton-wanderers",
+      "west-ham-united",
+      "blackpool",
+      "newton-heath",
+      "newcastle-united",
+      "fulham",
+      "plymouth-argyle",
+      "nottingham-forest",
+      "bury",
+      "sheffield-united",
+      "burnley",
+      "hull-city",
+      "norwich-city",
+      "bradford-park-avenue",
+      "barnsley",
+      "swansea-town",
+      "burslem-port-vale",
+      "southampton",
+      "bradford-city",
+      "oldham-athletic",
+      "notts-county"
+    ],
+    "summary": "Final 1934-35 Second Division table (position, club, points): 1 brentford 61; 2 bolton-wanderers 56; 3 west-ham-united 56; 4 blackpool 53; 5 newton-heath 50; 6 newcastle-united 48; 7 fulham 46; 8 plymouth-argyle 46; 9 nottingham-forest 42; 10 bury 42; 11 sheffield-united 41; 12 burnley 41; 13 hull-city 40; 14 norwich-city 39; 15 bradford-park-avenue 38; 16 barnsley 38; 17 swansea-town 36; 18 burslem-port-vale 34; 19 southampton 34; 20 bradford-city 32; 21 oldham-athletic 26; 22 notts-county 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1934-35_second.csv."
+  },
+  {
+    "id": "history-league-table-1934-35-third-north",
+    "kind": "other",
+    "date": "1935",
+    "clubs": [
+      "doncaster-rovers",
+      "halifax-town",
+      "chester",
+      "lincoln-city",
+      "darlington",
+      "tranmere-rovers",
+      "stockport-county",
+      "mansfield-town",
+      "rotherham-united",
+      "chesterfield-fc",
+      "wrexham",
+      "hartlepools-united",
+      "crewe-alexandra",
+      "walsall",
+      "york-city",
+      "new-brighton",
+      "barrow",
+      "accrington-stanley",
+      "south-shields",
+      "rochdale",
+      "southport-central",
+      "carlisle-united"
+    ],
+    "summary": "Final 1934-35 Third Division North table (position, club, points): 1 doncaster-rovers 57; 2 halifax-town 55; 3 chester 54; 4 lincoln-city 51; 5 darlington 51; 6 tranmere-rovers 51; 7 stockport-county 47; 8 mansfield-town 47; 9 rotherham-united 45; 10 chesterfield-fc 44; 11 wrexham 43; 12 hartlepools-united 41; 13 crewe-alexandra 39; 14 walsall 36; 15 york-city 36; 16 new-brighton 36; 17 barrow 35; 18 accrington-stanley 34; 19 south-shields 34; 20 rochdale 33; 21 southport-central 32; 22 carlisle-united 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1934-35_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1934-35-third-south",
+    "kind": "other",
+    "date": "1935",
+    "clubs": [
+      "charlton-athletic",
+      "reading",
+      "coventry-city",
+      "luton-town",
+      "crystal-palace",
+      "watford",
+      "northampton-town",
+      "bristol-rovers",
+      "brighton-and-hove-albion",
+      "torquay-united",
+      "exeter-city",
+      "millwall-athletic",
+      "queens-park-rangers",
+      "clapton-orient",
+      "bristol-city",
+      "swindon-town",
+      "afc-bournemouth",
+      "aldershot",
+      "cardiff-city",
+      "new-brompton",
+      "southend-united",
+      "newport-county"
+    ],
+    "summary": "Final 1934-35 Third Division South table (position, club, points): 1 charlton-athletic 61; 2 reading 53; 3 coventry-city 51; 4 luton-town 50; 5 crystal-palace 48; 6 watford 47; 7 northampton-town 46; 8 bristol-rovers 44; 9 brighton-and-hove-albion 43; 10 torquay-united 42; 11 exeter-city 41; 12 millwall-athletic 41; 13 queens-park-rangers 41; 14 clapton-orient 40; 15 bristol-city 39; 16 swindon-town 38; 17 afc-bournemouth 37; 18 aldershot 36; 19 cardiff-city 35; 20 new-brompton 35; 21 southend-united 31; 22 newport-county 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1934-35_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1934-35",
+    "kind": "other",
+    "date": "1935-04-27",
+    "clubs": [
+      "sheffield-wednesday",
+      "west-bromwich-albion"
+    ],
+    "summary": "1934-35 FA Cup final: Sheffield Wednesday 4-2 West Bromwich Albion, Wembley Stadium, London, Sat 27 April 1935, attendance 93,204 as printed; Palethorpe 2', Hooper 70', Rimmer 85' and 89' for Sheffield Wednesday, Boyes 21' and Sandford 75' for West Bromwich Albion; referee Bert Fogg. Semi-finals (16 March 1935): Sheffield Wednesday 3-0 Burnley (Villa Park, Birmingham); West Bromwich Albion 1-1 Bolton Wanderers (Elland Road, Leeds, 52,605), replay 2-0 on 20 March (Victoria Ground, Stoke, 49,110).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1934-35.csv (141 rows). Round 1 proper ties and replays as printed; the non-League sides use the ids in that file (table-only records where no page ties name, town and era)."
+  },
+  {
+    "id": "history-promotion-relegation-1935",
+    "kind": "other",
+    "date": "1935",
+    "clubs": [
+      "leicester-fosse",
+      "tottenham-hotspur",
+      "brentford",
+      "bolton-wanderers",
+      "oldham-athletic",
+      "notts-county",
+      "doncaster-rovers",
+      "charlton-athletic"
+    ],
+    "summary": "End of 1934-35 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Leicester City, Tottenham Hotspur); Second Division champions Brentford and second Bolton Wanderers promoted, 21st Oldham Athletic and 22nd Notts County relegated; Third Division North champions Doncaster Rovers and Third Division South champions Charlton Athletic promoted; the bottom two of each Third Division (Southport, Carlisle United; Southend United, Newport County) sought re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1935-third-north",
+    "kind": "re-election",
+    "date": "1935",
+    "clubs": [
+      "southport-central",
+      "carlisle-united"
+    ],
+    "summary": "1935 re-election, Third Division North (City Ground list): Southport (21st, first election) and Carlisle United (22nd, first election) both Pass. The list prints the positions, the number of elections and the result; no replacement, vote counts or meeting day.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1935-third-south",
+    "kind": "re-election",
+    "date": "1935",
+    "clubs": [
+      "southend-united",
+      "newport-county"
+    ],
+    "summary": "1935 re-election, Third Division South (City Ground list): Southend United (21st, second election) and Newport County (22nd, fourth election) both Pass. The list prints the positions, the number of elections and the result; no replacement, vote counts or meeting day.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]
