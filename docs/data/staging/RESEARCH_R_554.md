@@ -103,3 +103,17 @@ Still short (< 11): none.
 1. footballandthefirstworldwar.org squad pages of the 20 First Division clubs for fuller 1914-15 squads (apps and positions printed).
 2. Births for the remaining 1865 placeholders of 1914-15 (Wikidata P54 where the label equals the printed name; player articles).
 3. 1912-14 Second Division short clubs need a different free source (club history sites; this site has no pre-1914 pages).
+
+## Fold (R-554, 2026-12-04)
+- `incoming/R-554/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 318 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 32 new, 0 identical, 8 differing, 8 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1914-15/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914-15/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)

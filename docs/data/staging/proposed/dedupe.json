@@ -15762,5 +15762,104 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1886-06-17 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "jack-parkinson-1883",
+    "drop": "jack-parkinson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-09-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-bradshaw-1884",
+    "drop": "frank-bradshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://en.wikipedia.org/wiki/Frank_Bradshaw"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-05-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-waddell-1888",
+    "drop": "george-waddell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191001081.html",
+      "https://en.wikipedia.org/wiki/George_Waddell_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-11-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "chris-buckley-1886",
+    "drop": "chris-buckley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Chris_Buckley_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-11-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-king-1886",
+    "drop": "harry-king-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q10379613"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-01-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-wolstenholme-1889",
+    "drop": "arthur-wolstenholme-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Oldham_Athletic_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Wolstenholme"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-05-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-pailor-1887",
+    "drop": "bob-pailor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4933580"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-07-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-troughear-1885",
+    "drop": "billy-troughear-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4429"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-03-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-chesser-1893",
+    "drop": "billy-chesser-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.wikidata.org/wiki/Q4912337"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-08-11 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
