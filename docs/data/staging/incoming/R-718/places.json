@@ -1,0 +1,27 @@
+[
+  {
+    "id": "everton",
+    "name": "Everton",
+    "kind": "district",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Everton,_Liverpool"],
+    "notes": "North Liverpool suburb, historically in Lancashire; the district Everton FC is named for. Coordinates 53.4188, -2.9661 as printed. No 1881 or 1891 population on the page (R-718).",
+    "lat": 53.4188,
+    "lon": -2.9661
+  },
+  {
+    "id": "ardwick",
+    "name": "Ardwick",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "population": {"count": 35021, "year": 1891},
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Ardwick"],
+    "notes": "District of Manchester, historically in Lancashire; Ardwick AFC (Hyde Road, later Manchester City). Population is the 1891 parish figure printed on the page. Coordinates 53.47222, -2.21611 as printed (R-718).",
+    "lat": 53.47222,
+    "lon": -2.21611
+  }
+]
