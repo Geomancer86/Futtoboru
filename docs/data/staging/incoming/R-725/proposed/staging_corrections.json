@@ -1,0 +1,73 @@
+[
+  {
+    "kind": "person",
+    "id": "bob-ramsay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)",
+      "https://www.mufcinfo.com/"
+    ],
+    "notes": "R-725: Wikipedia \"Bob Ramsay (footballer)\" (Daniel Robertson Ramsay, 1864 - before 1945) prints Northwich Victoria 1892-93 and Burslem Port Vale 1893-94; year only (cites mufcinfo and Joyce Football League Players Records)"
+  },
+  {
+    "kind": "person",
+    "id": "dave-riddoch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Riddoch"
+    ],
+    "notes": "R-725: Wikipedia \"Dave Riddoch\" (David Riddoch, 1864 - September 1926) prints Grimsby Town 1887-95; year only"
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865",
+    "field": "born",
+    "old": "1867-10",
+    "new": "1867-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell",
+      "https://www.lfchistory.net/Players/Player/Profile/675"
+    ],
+    "notes": "R-725: two printed sources agree on 12 Oct 1867 (Wikipedia lead; LFC History profile, Sheffield United 1890-98), refining the staged 1867-10; Wikipedia infobox 25 Oct 1867 and Spartacus/footballmakeshistory 1869 differ (R-471 rule: agreement of two). Same man as rab-howell-1869"
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1869",
+    "field": "born",
+    "old": "1869-10-12",
+    "new": "1867-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell",
+      "https://www.lfchistory.net/Players/Player/Profile/675"
+    ],
+    "notes": "R-725: staged 1869-10-12 (Wikidata) against 12 Oct 1867 printed by Wikipedia lead and LFC History profile (two sources agree, Sheffield United 1890-98); same man as rab-howell-1865"
+  },
+  {
+    "kind": "person",
+    "id": "bob-chatt-1869",
+    "field": "born",
+    "old": "1869-10-18",
+    "new": "1870-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Chatt",
+      "https://spartacus-educational.com/ASTONchatt.htm"
+    ],
+    "notes": "R-725: staged 1869-10-18 against August 1870 printed by Wikipedia lead (cites civil birth index) and Spartacus Educational (Barnard Castle, Aston Villa from Aug 1893); month precision; same man as bob-chatt-1865 (1870-08)"
+  },
+  {
+    "kind": "person",
+    "id": "jack-gordon-1863",
+    "field": "born",
+    "old": "1863-01-01",
+    "new": "1861-04-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Gordon_(footballer,_born_1863)",
+      "https://leicestershirefootballarchive.com/?p=7931"
+    ],
+    "notes": "R-725: staged 1863-01-01 is a Wikidata year fill; Wikipedia infobox 28 Apr 1861 (Bridge of Weir) and Leicestershire Football Archive 1861 (Preston 1884-94) agree with core jack-gordon-1861 1861-04-28; same man"
+  }
+]
