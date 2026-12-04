@@ -21,3 +21,7 @@ Result: 31 of 43 undated rows dated (Hibernian, Dundee, Partick Thistle games), 
 - Still undated (no source: Wikipedia season pages for St Mirren, St Bernard's, Third Lanark, Clyde, Partick return 404): Clyde-St Bernard's 4-2, Clyde-St Mirren 2-3, Clyde-Third Lanark 1-1, St Bernard's-Clyde 3-1, St Bernard's-St Mirren 1-2, St Bernard's-Third Lanark 1-3, St Mirren-Clyde 4-0, St Mirren-St Bernard's 7-2, St Mirren-Third Lanark 0-1, Third Lanark-Clyde 6-1, Third Lanark-St Bernard's 6-0, Third Lanark-St Mirren 2-0.
 - Crowd differences, CSV value kept (page figure in brackets): Hibernian-Partick 6000 (Thistle archive 5000), Partick-Hibernian 3000 (5000), Partick-Dundee 2500 (4000), Dundee-Partick 4000 (6000), Hearts-Dundee 4500 (Dundee page 7000), Celtic-Dundee 7000 (6000), Dundee-Rangers 11000 (10000), Hearts-Partick 2000 (6000), Celtic-Partick 4500 (6000). Dates agreed in all of them.
 - Score conflict: Wikipedia "1897-98 Rangers F.C. season" prints Rangers 7-1 Partick Thistle (3 Jan 1898, 4,000); the CSV (Wikipedia League page grid) and the Thistle spreadsheet both say 6-1. CSV kept at 6-1; date 1898-01-03 and crowd 4000 taken (Rangers page and Thistle archive agree on both).
+
+## Fold (R-487, 2026-12-03)
+- `incoming/R-487/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
