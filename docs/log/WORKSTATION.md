@@ -1044,3 +1044,4 @@
 - 2026-12-03 · MERGE (research) · R-450 @ 5c388d6c (Glentoran/St Mirren; Mullen placement held), R-451 @ 95102c61 (grounds 1888-93; 5 season-ground fixes applied by PM); branches deleted (D49). CLAIM R-453 Irish archive/Scottish players, R-454 Birmingham cup dates + Alliance grounds.
 - 2026-12-03 · MERGE (research) · R-452 @ 03f5d757 · 76 county cup finals 1893-98; branch deleted (D49). CLAIM R-455 Rosebery Cup + Scottish minor leagues.
 - 2026-12-03 · MERGE (research) · R-453 @ 9b4b17bd · 13 Scottish minor-club placements (3 copied grounds removed); branch deleted (D49). CLAIM R-456 club colours 1888-93.
+- 2026-12-03 · MERGE (research) · R-454 @ 37b41aea · Birmingham/Staffs scores confirmed, Wharncliffe 1890 three games, Alliance grounds' crowds; branch deleted (D49). CLAIM R-457 Welsh Newspapers Online.

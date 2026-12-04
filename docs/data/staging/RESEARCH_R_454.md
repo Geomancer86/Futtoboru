@@ -25,3 +25,9 @@ Decided by the Wikipedia Wharncliffe Charity Cup page: 3-0 is the second replay;
 1. A newspaper-text source for the 10 final dates (British Newspaper Archive is paywalled; Welsh Newspapers Online or Papers Past may report Villa/Wolves finals).
 2. Wolves Complete History again later (host may return); Villa avdb.co.uk season pages (login-free ones) for the 1888-93 cup finals.
 3. Heritage pages for Cape Hill, Clee Park, Long Eaton capacities; Inglis-based sources.
+
+## Fold (R-454, 2026-12-03)
+- `incoming/R-454/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_corrections.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
