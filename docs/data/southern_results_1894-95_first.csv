@@ -1,0 +1,39 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1894-09-22,swindon-town,reading,3,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1894-09-29,millwall-athletic,swindon-town,9,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1894-10-06,ilford,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1894-10-06,luton-town,millwall-athletic,3,4,,SRC:https://hattersheritage.co.uk/matches?season=10
+1894-10-06,southampton,chatham-town,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-10-20,southampton,royal-ordnance-factories,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-10-27,luton-town,southampton,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-11-10,reading,swindon-town,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1894-11-17,southampton,millwall-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-12-08,reading,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-12-22,southampton,luton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-12-22,swindon-town,chatham-town,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1894-12-29,ilford,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1894-12-29,swindon-town,royal-ordnance-factories,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-01-05,southampton,reading,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-01-12,clapton,southampton,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-01-12,millwall-athletic,luton-town,2,2,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-01-26,clapton,swindon-town,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-02-09,chatham-town,luton-town,2,2,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-02-09,swindon-town,millwall-athletic,1,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-02-23,luton-town,royal-ordnance-factories,3,0,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-02-23,swindon-town,southampton,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-03-02,luton-town,reading,5,2,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-03-02,swindon-town,ilford,7,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-03-09,chatham-town,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-03-09,luton-town,swindon-town,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season SRC:https://hattersheritage.co.uk/matches?season=10
+1895-03-14,royal-ordnance-factories,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-03-16,clapton,luton-town,1,1,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-03-18,luton-town,ilford,1,1,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-03-23,luton-town,clapton,2,0,,SRC:https://hattersheritage.co.uk/matches?season=10
+1895-03-23,millwall-athletic,southampton,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-03-23,royal-ordnance-factories,swindon-town,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-03-30,southampton,swindon-town,7,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-04-06,swindon-town,luton-town,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season SRC:https://hattersheritage.co.uk/matches?season=10
+1895-04-12,southampton,clapton,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-04-13,chatham-town,swindon-town,2,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season
+1895-04-13,southampton,ilford,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season
+1895-04-20,swindon-town,clapton,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season

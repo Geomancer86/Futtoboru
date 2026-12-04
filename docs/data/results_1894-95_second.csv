@@ -129,113 +129,113 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-04-20,leicester-fosse,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League ; date https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season
 1895-04-20,newton-heath,notts-county,3,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League ; date https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season
 1895-04-20,grimsby-town,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League ; date https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season
-,burton-swifts,burton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-02-16,burton-swifts,burton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
 ,burton-swifts,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-swifts,darwen,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-16,burton-swifts,darwen,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
 ,burton-swifts,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-swifts,leicester-fosse,0,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-02,burton-swifts,leicester-fosse,0,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
 ,burton-swifts,lincoln-city,6,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
 ,burton-swifts,notts-county,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-swifts,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-swifts,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-swifts,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,walsall,7,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burton-wanderers,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-30,burton-swifts,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-10-01,burton-swifts,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-09-15,burton-swifts,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-10-27,burton-wanderers,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-01-19,burton-wanderers,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-03-23,burton-wanderers,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-04-13,burton-wanderers,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-02-09,burton-wanderers,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-02-23,burton-wanderers,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1894-12-08,burton-wanderers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1894-10-06,burton-wanderers,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-01-12,burton-wanderers,walsall,7,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-04-20,burton-wanderers,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
 ,crewe-alexandra,burton-swifts,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-16,crewe-alexandra,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-02-23,crewe-alexandra,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
 ,crewe-alexandra,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-01-12,crewe-alexandra,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
 ,crewe-alexandra,lincoln-city,1,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
 ,crewe-alexandra,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,rotherham-town,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,walsall,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,crewe-alexandra,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,burton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,crewe-alexandra,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,leicester-fosse,8,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,lincoln-city,6,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,rotherham-town,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,darwen,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-09-22,crewe-alexandra,rotherham-town,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-09-29,crewe-alexandra,walsall,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-03-23,crewe-alexandra,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1895-04-20,darwen,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1894-09-22,darwen,burton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-02-16,darwen,crewe-alexandra,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1895-01-12,darwen,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1895-01-15,darwen,leicester-fosse,8,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1894-09-08,darwen,lincoln-city,6,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1895-01-26,darwen,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1895-03-09,darwen,rotherham-town,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-12-01,darwen,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-01-01,darwen,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
 ,grimsby-town,burton-swifts,7,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,burton-wanderers,7,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-09-29,grimsby-town,burton-wanderers,7,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
 ,grimsby-town,crewe-alexandra,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,leicester-fosse,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-30,grimsby-town,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1894-09-01,grimsby-town,leicester-fosse,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
 ,grimsby-town,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
 ,grimsby-town,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,rotherham-town,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,grimsby-town,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,burton-swifts,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,walsall,9,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,leicester-fosse,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-10-27,grimsby-town,rotherham-town,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-03-16,grimsby-town,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-12-26,grimsby-town,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-11-17,leicester-fosse,burton-swifts,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
+1894-09-15,leicester-fosse,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
+1895-02-18,leicester-fosse,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
+1894-11-10,leicester-fosse,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
+1895-04-15,leicester-fosse,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
+1895-03-04,leicester-fosse,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
+1894-12-01,leicester-fosse,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
+1894-09-08,leicester-fosse,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-01-05,leicester-fosse,walsall,9,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-01-07,leicester-fosse,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
 ,lincoln-city,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,burton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-30,lincoln-city,burton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
 ,lincoln-city,crewe-alexandra,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,darwen,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-01-05,lincoln-city,darwen,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
 ,lincoln-city,grimsby-town,1,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-06,lincoln-city,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
 ,lincoln-city,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,lincoln-city,royal-arsenal,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-12-25,lincoln-city,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-02-16,lincoln-city,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-09-01,lincoln-city,royal-arsenal,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
 ,notts-county,burton-swifts,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,burton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-01-05,notts-county,burton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html
 ,notts-county,crewe-alexandra,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-09-15,notts-county,darwen,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html
 ,notts-county,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-10-06,notts-county,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html
 ,notts-county,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,walsall,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,notts-county,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,burton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,darwen,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,walsall,6,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,rotherham-town,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,burton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,darwen,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,rotherham-town,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,walsall,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,burton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,crewe-alexandra,7,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,darwen,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,leicester-fosse,3,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,royal-arsenal,walsall,6,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-16,notts-county,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-12-25,notts-county,walsall,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-10-27,notts-county,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-12-29,rotherham-town,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-09-01,rotherham-town,burton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-04-15,rotherham-town,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-04-13,rotherham-town,darwen,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-01-07,rotherham-town,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-01-26,rotherham-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-09-15,rotherham-town,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-11-05,rotherham-town,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1894-11-17,rotherham-town,walsall,6,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-10-20,rotherham-town,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-03-23,walsall,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-04-16,walsall,burton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-01-26,walsall,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-04-15,walsall,darwen,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-09-08,walsall,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-12-08,walsall,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-04-20,walsall,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-03-25,walsall,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-09-24,walsall,rotherham-town,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1894-11-10,walsall,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html
+1895-02-23,royal-arsenal,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1895-01-26,royal-arsenal,burton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.BurtonWanderers.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1895-04-06,royal-arsenal,crewe-alexandra,7,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-12-08,royal-arsenal,darwen,4,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-09-10,royal-arsenal,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1895-03-09,royal-arsenal,leicester-fosse,3,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-10-06,royal-arsenal,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1894-11-03,royal-arsenal,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html
+1895-02-09,royal-arsenal,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.RotherhamTown.html
+1895-04-12,royal-arsenal,walsall,6,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.WoolwichArsenal.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Walsall.html

@@ -1,0 +1,37 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1890-11-08,bangor,colwyn-bay-fc,7,1,,Bangor,https://www.rsssf.org/tablesw/wal1891.html;annulled (Wikipedia prints 7-4 and a replay)
+R1,1890-11-08,carnarvon-athletic,rhyl,3,4,,Carnarvon,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,mold,holywell,3,2,,Mold,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,st-asaph,bangor-athletic,3,2,,St Asaph,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-01,brymbo-institute,gresford,2,2,,Brymbo,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,northwich-victoria,buckley,,,,Northwich,https://www.rsssf.org/tablesw/wal1891.html;walkover Buckley scratched
+R1,1890-11-08,westminster-rovers,nantwich-town,,,,Wrexham,https://www.rsssf.org/tablesw/wal1891.html;walkover Nantwich scratched
+R1,1890-11-08,wrexham,crewe-alexandra,,,,Wrexham,https://www.rsssf.org/tablesw/wal1891.html;walkover Crewe Alexandra scratched
+R1,1890-11-01,wrexham-hibernians,overton,2,2,,"Bradley Road, Wrexham",https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,chirk,druids,2,1,,Chirk,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,corwen,rhos,0,2,,Corwen,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,ruabon,rhostyllen-victoria,1,1,,Ruabon,https://www.rsssf.org/tablesw/wal1891.html
+R1,1890-11-08,oswestry,rhayader,4,3,,Oswestry,https://www.rsssf.org/tablesw/wal1891.html
+R1r,1890-11-22,colwyn-bay-fc,bangor,1,3,,Colwyn Bay,https://www.rsssf.org/tablesw/wal1891.html
+R1r,1890-11-08,gresford,brymbo-institute,1,1,,Gresford,"https://www.rsssf.org/tablesw/wal1891.html;after protest, originally 2-1 (RSSSF); Wikipedia prints Gresford 2-1"
+R1r,1890-11-08,overton,wrexham-hibernians,2,3,,Overton,https://www.rsssf.org/tablesw/wal1891.html
+R1r,1890-11-22,rhostyllen-victoria,ruabon,3,1,,Rhostyllen,https://www.rsssf.org/tablesw/wal1891.html
+R1r2,1890-11-15,gresford,brymbo-institute,3,4,,"Stansty Park, Wrexham","https://www.rsssf.org/tablesw/wal1891.html;Wikipedia has Gresford, not Brymbo Institute, reaching the second round (Gresford 3-4 Westminster Rovers); RSSSF has Brymbo Institute 3-4 Westminster Rovers"
+R2,1890-11-29,bangor,mold,4,1,,Bangor,https://www.rsssf.org/tablesw/wal1891.html;annulled: insufficient ground width
+R2,1890-11-29,rhyl,st-asaph,,,,Rhyl,https://www.rsssf.org/tablesw/wal1891.html;walkover St Asaph scratched
+R2,1890-11-29,brymbo-institute,westminster-rovers,3,4,,Brymbo,https://www.rsssf.org/tablesw/wal1891.html
+R2,1890-11-29,wrexham,northwich-victoria,,,,Wrexham,https://www.rsssf.org/tablesw/wal1891.html;walkover Northwich Victoria scratched
+R2,1890-11-29,rhos,chirk,1,2,,Johnstown,https://www.rsssf.org/tablesw/wal1891.html
+R2,1890-11-29,wrexham-hibernians,rhostyllen-victoria,3,5,,Wrexham,https://www.rsssf.org/tablesw/wal1891.html
+R2,1890-11-29,oswestry,wellington-st-georges,1,0,,Oswestry,https://www.rsssf.org/tablesw/wal1891.html
+R2,1890-11-29,shrewsbury-town,builth,4,1,,Shrewsbury,https://www.rsssf.org/tablesw/wal1891.html
+R2r,1890-12-22,mold,bangor,,,,Mold,https://www.rsssf.org/tablesw/wal1891.html;walkover Bangor scratched
+R3,1891-01-03,rhyl,mold,2,3,,"Highfield Ground, Rhyl","https://www.rsssf.org/tablesw/wal1891.html;after extra time (Wikipedia prints Rhyl 2-2 Mold, Mold won 3-2 after extra time)"
+R3,1891-01-03,westminster-rovers,wrexham,0,6,,"Stansty Park, Wrexham",https://www.rsssf.org/tablesw/wal1891.html;annulled: state of ground
+R3,1890-12-26,rhostyllen-victoria,chirk,1,2,,Rhostyllen,https://www.rsssf.org/tablesw/wal1891.html
+R3,1891-01-03,shrewsbury-town,oswestry,6,0,,Shrewsbury,https://www.rsssf.org/tablesw/wal1891.html;annulled: state of ground
+R3r,1891-01-19,westminster-rovers,wrexham,0,1,,"Stansty Park, Wrexham",https://www.rsssf.org/tablesw/wal1891.html
+R3r,1891-01-15,shrewsbury-town,oswestry,4,1,,Shrewsbury,https://www.rsssf.org/tablesw/wal1891.html
+SF,1891-01-31,shrewsbury-town,mold,5,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1891.html
+SF,1891-02-28,wrexham,chirk,4,3,,"Racecourse, Shrewsbury",https://www.rsssf.org/tablesw/wal1891.html
+F,1891-03-30,shrewsbury-town,wrexham,5,2,3000,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1891.html;Easter Monday; crowd from Wikipedia (season page and List of Welsh Cup finals)

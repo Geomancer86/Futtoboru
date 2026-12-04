@@ -1,0 +1,203 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+P1,1893-08-30,brechin,dundee-harp,4,6,,"Montrose Street Park, Brechin",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,shettleston-swifts,4th-vb-scottish-rifles,1,3,,"Cyprus Park, Shettleston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,airdriehill,motherwell,0,5,,"New Monkland, Airdrie",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,northern-glasgow,wishaw-thistle,0,3,,"Hyde Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,partick-thistle,airdrieonians,3,3,,"Inchview, Partick",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 9 Sep
+P1,1893-09-02,cambuslang,carrington,6,1,,"Whitefield Park, Cambuslang",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,glengowan,burnbank-swifts,2,3,,"Dumbreck Park, Caldercruix",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,glasgow-wanderers,dykehead,0,2,,"Eglinton Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,cowlairs,carfin-hibernians,11,1,,"Gourlay Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,southern-athletic,black-watch,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Southern Athletic scratched, Black Watch advanced; date not printed"
+P1,,maryhill,royal-albert,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Maryhill scratched, Royal Albert advanced; date not printed"
+P1,,kelvinside-athletic,hamilton-academical,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Kelvinside Athletic scratched, Hamilton Academical advanced; date not printed"
+P1,,whitefield,albion-rovers,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Whitefield scratched, Albion Rovers advanced; date not printed"
+P1,,hamilton-harp,fairfield,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Fairfield scratched, Hamilton Harp advanced; date not printed"
+P1,,carfin-shamrock,whifflet-shamrock,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Whifflet Shamrock scratched, Carfin Shamrock advanced; date not printed"
+P1,,battlefield,united-abstainers,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; United Abstainers scratched, Battlefield advanced; date not printed"
+P1,1893-09-02,bute-rangers,neilston,3,4,,"Meadowcap Park, Rothesay",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,hurlford,kilbirnie,3,3,,"Station Park, Hurlford",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 9 Sep
+P1,1893-09-02,lochwinnoch,cronberry-eglinton,2,5,,"Field Park, Lochwinnoch",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,galston,kilwinning-eglinton,4,0,,"Portland Park, Galston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,beith,kilbarchan,4,3,,"Knockbuckle Park, Beith",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,newmilns,cumnock-springbank,12,2,,"West End Park, Newmilns",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,ayr,ayr-parkhouse,4,2,,"Somerset Park, Ayr",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,paisley-celtic,dykebar,4,1,,"Celtic Park, Paisley",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,girvan-athletic,pollokshaws,,,,"Hamilton Park, Girvan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;not played; Girvan assumed a walkover but Pollokshaws turned up; replay ordered at Pollokshaws (9 Sep)
+P1,1893-09-02,johnstone,kilmarnock-athletic,3,2,,"Cartland Bank, Johnstone",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,lanemark,cathcart-volunteers,3,3,,"Connel Park, New Cumnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 9 Sep
+P1,1893-09-02,cartvale,1st-argyll-rv,6,0,,"Cartsbridge Park, Busby",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,kilmarnock,greenock-morton,5,3,,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,stevenston-thistle,thornliebank,5,3,,"Warner Park, Stevenston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,saltcoats-victoria,arthurlie,5,3,,"Brewery Park, Saltcoats",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,irvine,dalry,5,2,,"Cochrane Park, Irvine",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,port-glasgow-athletic,bridge-of-weir,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Bridge of Weir scratched, Port Glasgow Athletic advanced; date not printed"
+P1,,paisley-academicals,annbank,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Paisley Academicals scratched, Annbank advanced; date not printed"
+P1,,monkcastle,mauchline,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Mauchline scratched, Monkcastle advanced; date not printed"
+P1,1893-09-02,selkirk,vale-of-gala,8,0,,"Linglie Park, Selkirk",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,cowdenbeath,hibernian,1,2,,"North End Park, Cowdenbeath",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,armadale-1880,argyll-and-sutherland-highlanders,8,1,,"Volunteer Park, Armadale",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,uphall,polton-vale,2,5,,"Crossgreen Park, Uphall",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,mossend-swifts,adventurers,9,0,,"Mossend Park, West Calder",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,bathgate,kirkcaldy,0,0,,"Boghead Park, Bathgate",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 9 Sep
+P1,1893-09-02,muirhouse-rovers,penicuik-athletic,6,2,,"Quality Road, Davidson's Mains",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,raith-rovers,dunfermline-athletic,8,0,,"Stark's Park, Kirkcaldy",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,bonnyrigg-rose-athletic,boness,4,3,,"Dundas Park, Bonnyrigg",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,lochgelly-united,linlithgow-athletic,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Linlithgow Athletic scratched, Lochgelly United advanced; date not printed"
+P1,1893-09-02,kirkintilloch-athletic,slamannan-rovers,0,2,,"Townhead Park, Kirkintilloch",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,denny,bridge-of-allan,8,0,,"Hill Park, Denny",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,kilsyth-hibernians,vale-of-leven,2,3,,"Haugh Park, Kilsyth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,kilsyth-wanderers,dunipace,5,1,,"Garrel Garden, Kilsyth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,gairdoch,stenhousemuir,3,2,,"Main Street, Carronshore",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,dalmuir-thistle,slamannan,2,1,,"Castle Park, Dalmuir",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,grangemouth,grasshoppers,4,0,,"Caledonian Park, Grangemouth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,east-stirlingshire,alva,8,1,,"Merchiston Park, Bainsford",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,duntocher-harp,union,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Union scratched, Duntocher Harp advanced; date not printed"
+P1,,camelon,campsie,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Campsie scratched, Camelon advanced; date not printed"
+P1,,falkirk,clydebank-1888,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Clydebank scratched, Falkirk advanced; date not printed"
+P1,,vale-of-leven-wanderers,clackmannan,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Vale of Leven Wanderers scratched, Clackmannan advanced; date not printed"
+P1,,laurieston,vale-of-bannock,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Vale of Bannock scratched, Laurieston advanced; date not printed"
+P1,,levendale,methlan-park,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Levendale scratched, Methlan Park advanced; date not printed"
+P1,1893-09-02,forfar-athletic,strathmore,1,6,,"Station Park, Forfar",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;home side as the page's note prints the score (Forfar Athletic 1-6 Strathmore)
+P1,1893-09-02,arbroath,arbroath-wanderers,7,1,,"Gayfield Park, Arbroath",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,johnstone-wanderers,lochee-united,6,2,,"Clepington Park, Dundee",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,kirriemuir,montrose,2,3,,"Newton Park, Kirriemuir",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,dundee,dundee-east-end,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Dundee East End had amalgamated with Dundee Our Boys and was included in the draw in error, Dundee advanced; date not printed"
+P1,1893-09-02,orion,hawthorn,9,1,,"Cattofield, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,aberdeen-1881,fraserburgh-wanderers,11,1,,"Chanonry Grounds, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,peterhead-fc,victoria-united,2,3,,"Recreation Park, Peterhead",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,clachnacuddin,inverness-union,3,1,,"Grant Street Park, Inverness",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,inverness-thistle,inverness-caledonian,6,2,,"Kingsmills Park, Inverness",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,dunblane,st-johnstone,4,4,,"Duckburn Park, Dunblane",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 9 Sep
+P1,1893-09-02,fair-city-athletic,vale-of-atholl,5,0,,"Balhousie Park, Perth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,vale-of-ruthven,our-boys,1,7,,"School Park, Auchterarder",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,oban-rangers,dunach,1,4,,"Mossfield Park, Oban",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,inveraray,fort-william,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Fort William scratched, Inveraray advanced; date not printed"
+P1,1893-09-02,newton-stewart-athletic,queen-of-the-south-wanderers,2,3,,"Holm Park, Newton Stewart",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,1893-09-02,thistle-lochmaben,5th-kirkcudbright-rv,0,9,,"Innerfield Park, Lochmaben",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1,,6th-galloway-rv,st-cuthbert-wanderers,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; 6th Galloway RV scratched, St Cuthbert Wanderers advanced; date not printed"
+P1,,douglas-rovers,annan,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Douglas Rovers scratched, Annan advanced; date not printed"
+P1,,barholm-rovers,moffat,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Barholm Rovers scratched, Moffat advanced; date not printed"
+P1r,1893-09-09,airdrieonians,partick-thistle,3,1,,"Broomfield Park, Airdrie",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1r,1893-09-09,kilbirnie,hurlford,2,3,,"Milton Park, Kilbirnie",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1r,1893-09-09,cathcart-volunteers,lanemark,3,4,,"Hazelwood Park, Cathcart",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1r,,girvan-athletic,pollokshaws,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Girvan Athletic scratched, Pollokshaws advanced; date not printed"
+P1r,1893-09-09,kirkcaldy,bathgate,3,2,,"Newtown Park, Kirkcaldy",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P1r,1893-09-09,st-johnstone,dunblane,3,5,,"Recreation Grounds, Perth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,saltcoats-victoria,royal-albert,6,2,,"Brewery Park, Saltcoats",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,motherwell,burnbank-swifts,6,1,,"Dalziel Park, Motherwell",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,hamilton-academical,airdrieonians,1,7,,"Douglas Park, Hamilton",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,beith,hurlford,1,3,,"Knockbuckle Park, Beith",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,kilmarnock,newmilns,1,0,,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,cambuslang,paisley-celtic,4,3,,"Whitefield Park, Cambuslang",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,hamilton-harp,black-watch,2,3,,"West End Park, Hamilton",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,neilston,stevenston-thistle,5,3,,"Holehouse Park, Neilston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,cowlairs,4th-vb-scottish-rifles,5,1,,"Gourlay Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,battlefield,wishaw-thistle,4,3,,"Mossfield Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,albion-rovers,dykehead,5,1,,"Meadow Park, Coatbridge",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,galston,irvine,3,0,,"Portland Park, Galston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,cartvale,annbank,4,2,,"Cartsbridge Park, Busby",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,ayr,johnstone,0,1,,"Somerset Park, Ayr",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,,port-glasgow-athletic,pollokshaws,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Pollokshaws scratched, Port Glasgow Athletic advanced; date not printed"
+P2,,cronberry-eglinton,monkcastle,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Monkcastle scratched, Cronberry Eglinton advanced; date not printed"
+P2,,carfin-shamrock,lanemark,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Carfin Shamrock scratched, Lanemark advanced; date not printed"
+P2,1893-09-23,alloa-athletic,bonnyrigg-rose-athletic,6,2,,"Bellvue Park, Alloa",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,hibernian,broxburn,5,0,,"Easter Road, Edinburgh",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,denny,vale-of-leven,3,3,,"Hill Park, Denny","https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;Denny scratched from the replay, Vale of Leven advanced"
+P2,1893-09-23,laurieston,falkirk,1,12,,"Zetland Park, Laurieston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,slamannan-rovers,muirhouse-rovers,5,0,,"Glebe, Slamannan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,dalmuir-thistle,east-stirlingshire,0,2,,"Castle Park, Dalmuir",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,raith-rovers,gairdoch,2,3,,"Stark's Park, Kirkcaldy",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,grangemouth,armadale-1880,6,2,,"Caledonian Park, Grangemouth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,camelon,kirkcaldy,3,5,,"Victoria Park, Camelon",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,duntocher-harp,mossend-swifts,2,5,,"St Helena Park, Duntocher",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,,kilsyth-wanderers,methlan-park,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Methlan Park scratched, Kilsyth Wanderers advanced; date not printed"
+P2,,polton-vale,clackmannan,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Clackmannan scratched, Polton Vale advanced; date not printed"
+P2,,lochgelly-united,selkirk,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Selkirk scratched, Lochgelly United advanced; date not printed"
+P2,1893-09-23,strathmore,dundee,4,2,,"Carolina Port, Dundee",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;Dundee fielded a reserve team (first team played St Mirren in the league)
+P2,1893-09-23,dunblane,fair-city-athletic,4,2,,"Duckburn Park, Dunblane",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,montrose,dundee-harp,1,3,,"Links Park, Montrose",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,johnstone-wanderers,our-boys,9,1,,"Cartland Bank, Johnstone",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,,arbroath,dundee-our-boys,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Dundee Our Boys included in error, Arbroath advanced; date not printed"
+P2,1893-09-23,dunach,inveraray,1,3,,"Mossfield Park, Oban",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,victoria-united,aberdeen-1881,8,0,,"Recreation Grounds, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,inverness-thistle,clachnacuddin,4,3,,"Kingsmills Park, Inverness",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,5th-kirkcudbright-rv,annan,5,0,,"Palmerston Park, Dumfries",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P2,1893-09-23,queen-of-the-south-wanderers,moffat,15,1,,"Recreation Grounds, Dumfries",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,albion-rovers,neilston,7,0,,"Meadow Park, Coatbridge",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,galston,cambuslang,2,2,,"Portland Park, Galston",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 21 Oct
+P3,1893-10-14,cronberry-eglinton,battlefield,1,3,,"Derrens Holm, Cronberry",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;abandoned after 86 minutes (darkness); replay ordered (28 Oct)
+P3,1893-10-14,cowlairs,black-watch,3,3,,"Gourlay Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 21 Oct
+P3,1893-10-14,hurlford,johnstone,3,0,,"Station Park, Hurlford",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,lanemark,saltcoats-victoria,4,2,,"Connel Park, New Cumnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,cartvale,airdrieonians,1,3,,"Cartsbridge Park, Busby",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,kilmarnock,motherwell,3,3,,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 21 Oct
+P3,1893-10-14,st-cuthbert-wanderers,5th-kirkcudbright-rv,2,2,,"St Mary's Park, Kirkcudbright",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 21 Oct
+P3,,inveraray,port-glasgow-athletic,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Inveraray scratched, Port Glasgow Athletic advanced; date not printed"
+P3,1893-10-14,alloa-athletic,falkirk,4,5,,"Bellvue Park, Alloa",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,gairdoch,polton-vale,3,1,,"Main Street, Carronshore",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,lochgelly-united,kilsyth-wanderers,1,4,,"School's Park, Lochgelly",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,kirkcaldy,mossend-swifts,,,,"Newtown Park, Kirkcaldy",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;not played; Kirkcaldy claimed the tie; ordered replayed (28 Oct)
+P3,1893-10-14,vale-of-leven,hibernian,1,0,,"Millburn Park, Alexandria",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,grangemouth,slamannan-rovers,3,0,,"Caledonian Park, Grangemouth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,victoria-united,orion,1,6,,"Recreation Grounds, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3,1893-10-14,strathmore,arbroath,3,2,,"Carolina Port, Dundee","https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;protested, protest by Arbroath upheld and replay ordered (28 Oct)"
+P3,,johnstone-wanderers,dunblane,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Johnstone Wanderers scratched, Dunblane advanced; date not printed"
+P3r,1893-10-21,cambuslang,galston,2,2,,"Whitefield Park, Cambuslang",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;both advanced to the fourth round
+P3r,1893-10-21,cowlairs,black-watch,1,1,,"Gourlay Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;both advanced to the fourth round
+P3r,1893-10-21,motherwell,kilmarnock,1,3,,"Dalziel Park, Motherwell",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3r,1893-10-21,5th-kirkcudbright-rv,st-cuthbert-wanderers,9,0,,"Palmerston Park, Dumfries",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3r,1893-10-28,cronberry-eglinton,battlefield,1,5,,"Derrens Holm, Cronberry",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3r,1893-10-28,kirkcaldy,mossend-swifts,3,3,,"Newtown Park, Kirkcaldy",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3r2,,kirkcaldy,mossend-swifts,,,,,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;walkover; Kirkcaldy scratched from the second replay, Mossend Swifts advanced; date not printed"
+P3r,1893-10-28,strathmore,arbroath,3,3,,"Carolina Port, Dundee",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P3r2,1893-11-04,arbroath,strathmore,3,1,,"Gayfield Park, Arbroath",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,dundee-harp,east-stirlingshire,1,3,,"East Dock Street, Dundee",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,inverness-thistle,queen-of-the-south-wanderers,4,3,,"Kingsmills Park, Inverness",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,5th-kirkcudbright-rv,dunblane,4,2,,"Palmerston Park, Dumfries",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,edinburgh-university,hurlford,3,3,,"Craiglockart, Edinburgh",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 11 Nov
+P4,1893-11-04,orion,kilsyth-wanderers,4,2,,"Cattofield, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,cambuslang,gairdoch,7,0,,"Whitefield Park, Cambuslang",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,battlefield,lanemark,8,1,,"Mossfield Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4,1893-11-04,falkirk,albion-rovers,3,3,,"Brockville Park, Falkirk",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 11 Nov
+P4,1893-11-04,mossend-swifts,port-glasgow-athletic,2,2,,"Mossend Park, West Calder",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds;replayed 11 Nov
+P4,1893-11-04,grangemouth,galston,3,1,,"Caledonian Park, Grangemouth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4r,1893-11-11,hurlford,edinburgh-university,8,1,,"Station Park, Hurlford",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4r,1893-11-11,albion-rovers,falkirk,5,2,,"Meadow Park, Coatbridge",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+P4r,1893-11-11,port-glasgow-athletic,mossend-swifts,9,3,,"Clune Park, Port Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds
+R1,1893-11-25,third-lanark,inverness-thistle,9,3,,"Cathkin Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,grangemouth,renton,1,7,,"Caledonian Park, Grangemouth",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,cambuslang,east-stirlingshire,3,2,,"Whitefield Park, Cambuslang",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,st-mirren,heart-of-midlothian,1,0,,"Westmarch, Paisley",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,abercorn,5th-kirkcudbright-rv,2,1,,"Underwood Park, Paisley",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,kilmarnock,st-bernards,1,3,,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,albion-rovers,black-watch,6,0,,"Meadow Park, Coatbridge",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,kings-park,clyde,2,5,,"Forthbank Park, Stirling",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,linthouse,queens-park,1,5,,"Langlands Park, Govan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,thistle-glasgow,battlefield,1,3,,"Braehead Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,rangers,cowlairs,8,0,,"Ibrox Park, Govan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,orion,leith-athletic,2,11,,"Cattofield, Aberdeen",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,celtic,hurlford,6,0,,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,vale-of-leven,dumbarton,1,2,,"Millburn Park, Alexandria",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,broxburn-shamrock,arbroath,3,8,,"Shamrock Park, Broxburn",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R1,1893-11-25,port-glasgow-athletic,airdrieonians,7,5,,"Clune Park, Port Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,clyde,cambuslang,6,0,,"Barrowfield Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,arbroath,queens-park,0,3,,"Gayfield Park, Arbroath",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,battlefield,abercorn,3,3,,"Mossfield Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,rangers,leith-athletic,2,0,,"Ibrox Park, Govan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,dumbarton,st-bernards,1,3,,"Boghead Park, Dumbarton",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,renton,port-glasgow-athletic,2,2,,"Tontine Park, Renton",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup;protested; replay ordered
+R2,1893-12-16,third-lanark,st-mirren,3,2,,"Cathkin Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2,1893-12-16,celtic,albion-rovers,7,0,,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2r,1893-12-23,abercorn,battlefield,3,0,,"Underwood Park, Paisley",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+R2r,1893-12-23,renton,port-glasgow-athletic,1,3,,"Tontine Park, Renton",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QF,1894-01-13,third-lanark,port-glasgow-athletic,2,1,,"Cathkin Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QF,1894-01-13,abercorn,queens-park,3,3,,"Underwood Park, Paisley",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QF,1894-01-13,clyde,rangers,0,5,,"Barrowfield Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QF,1894-01-13,celtic,st-bernards,8,1,,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QFr,1894-01-20,queens-park,abercorn,3,3,,"Hampden Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+QFr2,1894-01-27,abercorn,queens-park,0,2,,"Ibrox Park, Govan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup;neutral venue
+SF,1894-02-03,rangers,queens-park,1,1,,"Ibrox Park, Govan",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+SF,1894-02-03,third-lanark,celtic,3,5,,"Cathkin Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+SFr,1894-02-10,queens-park,rangers,1,3,,"Hampden Park, Glasgow",https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup
+F,1894-02-17,rangers,celtic,3,1,17000,Hampden Park,"https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup;referee J. Marshall; attendance 17,000; the page's calendar prints 10 Feb for the final but the match box prints 17 Feb"

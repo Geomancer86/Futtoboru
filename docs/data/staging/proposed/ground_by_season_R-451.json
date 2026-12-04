@@ -1,0 +1,85 @@
+[
+  {
+    "club": "wolverhampton-wanderers",
+    "season": "1889-90",
+    "field": "squad ground",
+    "current": "dudley-road",
+    "proposed": "molineux",
+    "detail": "Wikipedia (Dudley Road): last match there 2 March 1889, 'Wolves moved to Molineux Stadium for the start of the 1889-90 season'; the staged molineux note has the first League match there 7 September 1889.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudley_Road",
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ]
+  },
+  {
+    "club": "blackburn-rovers",
+    "season": "1892-93",
+    "field": "squad ground",
+    "current": "leamington-road",
+    "proposed": "ewood-park",
+    "detail": "Wikipedia (Leamington Road): club left after 1889-90 and 'moved to Ewood Park in 1890'; (Ewood Park) ten-year lease from 1890, freehold bought 1893. Leamington Road is not a 1892-93 ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leamington_Road",
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "club": "nottingham-forest",
+    "season": "1892-93",
+    "field": "squad ground",
+    "current": "gregory-ground",
+    "proposed": "town-ground-nottingham",
+    "detail": "Wikipedia (Gregory Ground): Forest there 1885-1890; the staged Town Ground opened 2 October 1890 (Forest left it for the City Ground in September 1898).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregory_Ground",
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
+    ]
+  },
+  {
+    "club": "preston-north-end",
+    "season": "1892-93",
+    "field": "squad ground",
+    "current": null,
+    "proposed": "deepdale",
+    "detail": "No ground set for 1892-93; Deepdale was Preston's home throughout (leased 21 January 1875, first association match 5 October 1878; Wikipedia Deepdale).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ]
+  },
+  {
+    "club": "burton-swifts",
+    "season": "1891-92",
+    "field": "squad ground",
+    "current": null,
+    "proposed": "peel-croft",
+    "detail": "No ground set; staged peel-croft note: Swifts bought the ground in 1890 and it was officially opened as a football stadium on 2 September 1891 (Swifts used it 1890-1901).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft",
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ]
+  },
+  {
+    "club": "everton",
+    "season": "1888-89 to 1891-92",
+    "field": "squad ground",
+    "current": "anfield",
+    "proposed": "anfield (no change); Goodison Park from 1892-93 (no change)",
+    "detail": "Confirmed: Anfield from 1884 (first match 28 September 1884), Goodison Park opened 24 August 1892 (staged goodison-park). The Anfield page lead says tenancy 1884 to 1891, its infobox and the Everton page 1892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield",
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+    ]
+  },
+  {
+    "club": "liverpool",
+    "season": "1892-93",
+    "field": "squad ground",
+    "current": "anfield",
+    "proposed": "anfield (no change)",
+    "detail": "Confirmed: Liverpool's first match at Anfield 1 September 1892 (friendly v Rotherham Town 7-1); League entry only in 1893-94 (Wikipedia Liverpool F.C.), so 1892-93 is a Lancashire League side.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+      "https://en.wikipedia.org/wiki/Anfield"
+    ]
+  }
+]
