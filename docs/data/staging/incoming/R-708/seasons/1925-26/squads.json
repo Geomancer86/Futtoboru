@@ -1,0 +1,211 @@
+[
+ {
+  "club": "barnsley",
+  "players": [
+   "arthur-frederick-phoenix-1902",
+   "cyril-dixon-1901",
+   "ernest-william-hine-1901",
+   "harry-sherwin-1893",
+   "joseph-james-johnson-1900",
+   "joseph-richmond-1897",
+   "michael-victor-shaw-1901",
+   "percy-beaumont-1897"
+  ]
+ },
+ {
+  "club": "blackburn-rovers",
+  "players": [
+   "edward-stanley-dixon-1894",
+   "james-templeton-broadfoot-mckinnell-1893",
+   "john-chalmers-crawford-1902",
+   "matthew-smailes-1899",
+   "peter-byrom-holland-1898",
+   "robert-roxburgh-1896"
+  ]
+ },
+ {
+  "club": "bury",
+  "players": [
+   "arthur-stanley-mercer-1902",
+   "harold-vautin-fare-1896",
+   "jack-davies-1902"
+  ]
+ },
+ {
+  "club": "clapton-orient",
+  "players": [
+   "george-henry-waite-1894",
+   "james-mitchell-archibald-1892",
+   "john-mcdonald-galbraith-1898",
+   "william-henry-broadbent-1901"
+  ]
+ },
+ {
+  "club": "derby-county",
+  "players": [
+   "albert-fairclough-1891",
+   "arthur-bacon-1905",
+   "frank-keetley-1901",
+   "harold-wightman-1894",
+   "james-moore-1889",
+   "william-henry-barrett-1893"
+  ]
+ },
+ {
+  "club": "everton",
+  "players": [
+   "alfred-ireland-harland-1897",
+   "david-reid-1896",
+   "david-william-james-murray-1901",
+   "dugald-livingstone-1898",
+   "frank-thomas-parry-1898",
+   "harold-houghton-1906",
+   "jasper-howat-kerr-1898",
+   "john-william-kendall-1905",
+   "robert-h-jones-1902",
+   "walter-francis-rooney-1902",
+   "walter-weaver-1898",
+   "william-brown-1897",
+   "william-ralph-dean-1907"
+  ]
+ },
+ {
+  "club": "fulham",
+  "players": [
+   "david-mcnab-1897",
+   "fred-linfoot-1901",
+   "frederick-howard-whalley-1898",
+   "henry-albert-white-1895",
+   "henry-john-bagge-1896",
+   "james-torrance-1889",
+   "john-brooks-1904",
+   "leonard-george-william-boot-1899",
+   "sam-kennedy-1896",
+   "thomas-frederick-garnish-1900",
+   "thomas-henry-wolfe-1900"
+  ]
+ },
+ {
+  "club": "leeds-united",
+  "players": [
+   "james-kirkpatrick-1903",
+   "john-martin-1904",
+   "joshua-whitehead-atkinson-1902",
+   "wilfred-chadwick-1900"
+  ]
+ },
+ {
+  "club": "leicester-fosse",
+  "players": [
+   "archibald-rutherford-waterston-1902",
+   "james-baxter-1904",
+   "john-thomas-brown-1901",
+   "patrick-carrigan-1898",
+   "william-findlay-1900"
+  ]
+ },
+ {
+  "club": "newcastle-united",
+  "players": [
+   "alfred-edward-maitland-1895",
+   "billy-hampson-1884",
+   "charles-william-spencer-1899",
+   "george-chippendale-robson-1905",
+   "george-stanley-seymour-1895",
+   "harold-smith-1904",
+   "isaac-holliday-tate-1906",
+   "james-loughlin-1905",
+   "john-dowsey-1905",
+   "roderick-mackenzie-1901",
+   "thomas-frank-brown-1906",
+   "thomas-mordue-1905",
+   "tom-curry-1894",
+   "william-bradley-1893"
+  ]
+ },
+ {
+  "club": "nottingham-forest",
+  "players": [
+   "arthur-dexter-1905",
+   "arthur-tilford-1903"
+  ]
+ },
+ {
+  "club": "notts-county",
+  "players": [
+   "reginald-cropper-1902"
+  ]
+ },
+ {
+  "club": "preston-north-end",
+  "players": [
+   "charles-edwin-bosbury-1897",
+   "john-william-bradford-1903",
+   "roland-thomas-woodhouse-1897",
+   "thomas-george-woodward-1900",
+   "william-john-aitken-1894"
+  ]
+ },
+ {
+  "club": "royal-arsenal",
+  "players": [
+   "charles-murray-buchan-1891",
+   "harry-woods-1890",
+   "herbert-lawson-1905",
+   "walter-buckley-1906"
+  ]
+ },
+ {
+  "club": "small-heath",
+  "players": [
+   "albert-sykes-1900",
+   "cecil-john-russell-1904",
+   "edmund-eli-wood-1903",
+   "edmund-martin-harvey-1900",
+   "edward-a-linley-1894",
+   "ernest-islip-1892",
+   "frederick-bowden-1904",
+   "frederick-charles-castle-1898",
+   "henry-edward-hibbs-1906",
+   "percy-barton-1893"
+  ]
+ },
+ {
+  "club": "stockport-county",
+  "players": [
+   "benjamin-boardman-1899",
+   "edward-critchley-1903",
+   "george-frederick-redvers-caddick-1900",
+   "george-stentiford-1900",
+   "roland-william-james-1897",
+   "thomas-francis-pritchard-1904"
+  ]
+ },
+ {
+  "club": "sunderland",
+  "players": [
+   "charles-william-parker-1891",
+   "ernie-england-1901",
+   "frank-edward-pegg-1902",
+   "hugh-connor-dow-1906",
+   "james-ernest-oakley-1901",
+   "james-heyes-1902",
+   "john-carr-bell-1904",
+   "john-hurst-ditchburn-1897",
+   "robert-kelly-1893",
+   "stephen-coglin-1899",
+   "thomas-lloyd-1903",
+   "william-thomas-ellis-1895"
+  ]
+ },
+ {
+  "club": "west-bromwich-albion",
+  "players": [
+   "frederick-william-marshall-reed-1894",
+   "ivor-jones-1899",
+   "joseph-thomas-evans-1906",
+   "thomas-sproson-1903",
+   "william-adams-1897"
+  ]
+ }
+]
