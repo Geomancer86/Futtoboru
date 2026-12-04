@@ -1220,3 +1220,7 @@
 - 2026-12-04 · CLAIM · CAREER-D (producer: fame, languages, tactics learning, RPG elements, offers from other clubs)
 - 2026-12-04 · MERGE · CAREER-D @ 7c2d2026 · docs/design/SECRETARY_CAREER.md (audit + model + cards CAREER-01..11, R). Branch deleted.
 - 2026-12-04 · CLAIM · CAREER-01 (D31 bug: secretary reputation frozen, dead end for leading jobs)- 2026-12-04 · MERGE · DISMISS-1891 @ a488eea9 · a secretary in post 150 days or fewer is exempt from the season review and re-engaged at the annual meeting (REENGAGE_AT 35 unchanged, no tuning); GameplayLong dismissal bound = max(plan, ceil(committee clubs/5)) because the world grew (Alliance 1889, Scotland and non-league 1890). FIX-SOAK + DISMISS-1891: GameplayLongTests green on 3 seeds over 5 seasons.
+
+- 2026-12-04 · MERGE · CAREER-01 @ 677b5685 · SecretaryFame: reputation moves at every season review (player + AI), dismissal -6; leading jobs reachable again. Branch deleted.
+- 2026-12-04 · DECISION · D66 secretary career (full dressing room, difficulty options with Normal = vision, languages now, succession in 1.0)
+- 2026-12-04 · CLAIM · CAREER-02, CAREER-03, CAREER-DIFF

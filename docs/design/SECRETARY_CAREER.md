@@ -212,7 +212,13 @@ has pulled levers forward for playtest QoL before, so each is marked for his cal
 Order: CAREER-01 now (it is a bug), then 02, 04, 03, 06, 05, 08, 07, 09, 10; 11 with its pack; CAREER-R in the
 research loop beside them.
 
-## 8. Open questions for the producer (recommended answer first)
+## 8. Questions, answered (D66, producer 2026-12-04)
+
+**Answers:** 1 yes (CAREER-01 merged); 2 two values; 3 yes, before the freeze; **4 full** dressing room (promises, retained list, selection, discipline, training load, results); 5 five fixed choices; **6 yes on Normal, plus difficulty options (card CAREER-DIFF)**; **7 languages now** (CAREER-11 no longer waits for a pack); **8 succession in 1.0** (card CAREER-12).
+
+New cards: **CAREER-DIFF** (design, M): difficulty levels for the whole game, Normal = the vision; what Easy/Hard change (delegated-desk learning, growth scaled by club staff, optional labelled RPG picks), sourced and calibrated so Normal cannot be gamed. Must land before CAREER-04. **CAREER-12** (M): succession: on retirement the player continues as the club's next secretary (new man, same save), legacy carried.
+
+### Original questions
 
 1. **Start CAREER-01 now as a bug fix?** *Recommended: yes* (frozen reputation is a job-market dead end, D31).
    Alternative: wait for the whole career set.
