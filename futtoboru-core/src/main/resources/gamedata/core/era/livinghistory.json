@@ -12,6 +12,15 @@
   "ownState": 0.10,
   "conservatism": 0.05,
   "narrowly": 0.05,
+  "purchaseLagMonths": 24,
+  "roughPlayEase": 0.5,
+  "outlook": {
+    "fa": {"injuries": 0.05, "crowd-safety": 0.05, "scoring": 0.0, "competitiveness": -0.05},
+    "sfa": {"injuries": 0.0, "crowd-safety": 0.05, "scoring": 0.05, "competitiveness": 0.05},
+    "faw": {"injuries": 0.05, "crowd-safety": 0.0, "scoring": 0.0, "competitiveness": 0.0},
+    "ifa": {"injuries": 0.0, "crowd-safety": 0.0, "scoring": -0.05, "competitiveness": 0.0}
+  },
+  "outlookNote": "W-07 placeholders (D30): each association's era lean per pressure word, added to the support; + favours a law on that word, - resists it.",
   "confidence": "placeholder",
   "sources": [
     "docs/design/WORLD_SETTINGS.md section 4.4",

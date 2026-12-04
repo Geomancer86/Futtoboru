@@ -1801,6 +1801,18 @@ def check_livinghistory(data, where: str, rep: Report):
     if is_int(data.get("streakWindowMonths")) and is_int(data.get("streakWindow")) \
             and data["streakWindowMonths"] > data["streakWindow"]:
         rep.error(f"{where}.streakWindowMonths", "more months than the window")
+    # W-07: optional stance and adaptation numbers
+    if "purchaseLagMonths" in data and (not is_int(data["purchaseLagMonths"]) or data["purchaseLagMonths"] < 0):
+        rep.error(f"{where}.purchaseLagMonths", "expected an integer of at least 0")
+    if "roughPlayEase" in data and (not is_num(data["roughPlayEase"]) or not 0 <= data["roughPlayEase"] <= 1):
+        rep.error(f"{where}.roughPlayEase", "expected a number 0..1")
+    outlook = data.get("outlook", {})
+    if not isinstance(outlook, dict):
+        rep.error(f"{where}.outlook", "expected an object of association -> word -> lean")
+    else:
+        for assoc, words in outlook.items():
+            if not isinstance(words, dict) or any(not is_num(v) or not -0.5 <= v <= 0.5 for v in words.values()):
+                rep.error(f"{where}.outlook.{assoc}", "expected word -> number in -0.5..0.5")
     if data.get("confidence") not in ERA_CONFIDENCE:
         rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 
