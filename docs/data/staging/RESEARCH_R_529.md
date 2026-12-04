@@ -43,3 +43,8 @@ Barton Hill, Bedminster St Francis, Bristol Amateurs, Cotham (also Cotham Amateu
 1. Birmingham & District League 1898-1905 tables from Robinson's book or the English Non League Archive if a free page opens.
 2. Staged records for the table-only clubs above (Paulton Rovers, Welton Rovers, Radstock Town, Fishponds, Cotham, Weston-super-Mare, Newton-le-Willows, Warrington).
 3. Southern League 1905-06 .. and Western League end-of-decade tables (R-5xx), and Lancashire Combination 1903-05 (the Lancashire League's successor).
+
+## Fold (R-529, 2026-12-04)
+- `incoming/R-529/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
