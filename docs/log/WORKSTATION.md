@@ -1107,3 +1107,4 @@
 - 2026-12-04 · CLAIM · TAC-05 · Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines
 - 2026-12-04 · CLAIM · TAC-08 · Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass
 - 2026-12-04 · CLAIM · TAC-12 · Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm
+- 2026-12-04 · MERGE · TAC-03 @ dcb601750 · Tactics Core ECS mapping (default bit-identical, ecs-0.40): TacticKnobs through adapter -> TeamTacticsComponent, per-team phase knobs, passing-step brain profiles, toss steps (both engines), one-back 1-3-6 (AI never picks), anachronism in the adapter; 25 per-step effects proven. PLACEHOLDERS regenerated (LF); tactics, golden, determinism and guard tests + tactics pytest green on the merged tree. Branch deleted (D49).
