@@ -19,3 +19,9 @@ Branch `ws/R-R-589`, 2026-12-04. Files in `docs/data/`: `scottish_results_<s>.cs
 ## Next
 1. Division One dates (Celtic and Rangers season pages) and semi-final dates/crowds (Wikipedia season pages).
 2. Scottish League 1932-33 onward; Division Two 1925-26 to 1931-32 dated lists if RSSSF prints them.
+
+## Fold (R-589, 2026-12-04)
+- `incoming/R-589/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

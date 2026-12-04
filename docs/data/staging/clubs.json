@@ -80776,5 +80776,91 @@
       "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
     ],
     "notes": "R-591: Ashford, Kent. The 1934-35 page prints Ashford and links Ashford Town F.C. (Kent), whose article gives: Ashford Railway Works 1907-1928, no senior club after 1927-28, Ashford F.C. founded in 1930, called Ashford Town from the 1950-51 season, dissolved in 2010; the 2011 Ashford United is a phoenix club. Lost 1-4 to Clapton Orient in the 1934-35 first round (docs/data/facup_1934-35.csv). The staged `ashford-united` (South Eastern Rangers 1881, Ashford United 1891-1907) is the earlier club of the Ashford United F.C. article and is not this 1930 club."
+  },
+  {
+    "id": "burntisland-shipyard",
+    "name": "Burntisland Shipyard",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Burntisland Shipyard, as printed in the CSV sources (rows: scottishcup 1929-30 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "falkirk-amateurs",
+    "name": "Falkirk Amateurs",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Falkirk Amateurs, as printed in the CSV sources (rows: scottishcup 1929-30 (1); scottishcup 1930-31 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "huntly",
+    "name": "Huntly",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Huntly, as printed in the CSV sources (rows: scottishcup 1926-27 (1); scottishcup 1927-28 (1); scottishcup 1928-29 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "keith",
+    "name": "Keith",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Keith, as printed in the CSV sources (rows: scottishcup 1925-26 (1); scottishcup 1927-28 (2); scottishcup 1929-30 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "leith-amateurs",
+    "name": "Leith Amateurs",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Leith Amateurs, as printed in the CSV sources (rows: scottishcup 1927-28 (2); scottishcup 1929-30 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "murrayfield-amateurs",
+    "name": "Murrayfield Amateurs",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Murrayfield Amateurs, as printed in the CSV sources (rows: scottishcup 1928-29 (3); scottishcup 1929-30 (3); scottishcup 1930-31 (2); scottishcup 1931-32 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "nairn-county",
+    "name": "Nairn County",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Nairn County, as printed in the CSV sources (rows: scottishcup 1925-26 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tarff-rovers",
+    "name": "Tarff Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: Tarff Rovers, as printed in the CSV sources (rows: scottishcup 1930-31 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "edinburgh-city-1928",
+    "name": "Edinburgh City",
+    "fullName": "Edinburgh City Football Club (1928)",
+    "country": "scotland",
+    "origin": "other",
+    "founded": 1928,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh_City_F.C._(1928)",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-589: the original Edinburgh City, a separate club from the staged edinburgh-city-fc (founded 1966 as Postal United, Edinburgh City from 1986): the 1928 club's Wikipedia page prints 'Edinburgh City were founded in 1928', that the club stopped playing football in 1955 and that the 1966 club took the name in 1986. Printed in the 1931-32 Scottish Division Two table (last, W5 D7 L26, 78-146) and in the Scottish Cup lists (rows: scottishcup 1928-29 (1); scottishcup 1930-31 (2); scottishcup 1931-32 (2)). The page's other League years were not read (it mentions admission to the C Division in 1946 and leaving the Scottish Football League in 1949); no ground read."
   }
 ]

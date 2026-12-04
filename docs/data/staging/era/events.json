@@ -640286,5 +640286,173 @@
       "https://en.wikipedia.org/wiki/Durand_Cup"
     ],
     "notes": "R-590: Durand Cup 1938 final: South Wales Borderers beat Northwestern Railway Loco SC (Lahore), score(s) 1-0 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1926-scottish-tables-1925-26",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-04-30",
+    "effective": "1926-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-scottish-tables-1925-26",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1925-26, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions celtic; relegated raith-rovers and clydebank): 1 celtic P38 W25 D8 L5 97-40 58; 2 airdrieonians P38 W23 D4 L11 95-54 50; 3 heart-of-midlothian P38 W21 D8 L9 87-56 50; 4 st-mirren P38 W20 D7 L11 63-52 47; 5 motherwell P38 W19 D8 L11 67-46 46; 6 rangers P38 W19 D6 L13 79-55 44; 7 cowdenbeath P38 W18 D6 L14 87-68 42; 8 falkirk P38 W14 D14 L10 61-57 42; 9 kilmarnock P38 W17 D7 L14 79-77 41; 10 dundee P38 W14 D9 L15 47-59 37; 11 aberdeen P38 W13 D10 L15 49-54 36; 12 hamilton-academical P38 W13 D9 L16 68-79 35; 13 queens-park P38 W15 D4 L19 70-81 34; 14 partick-thistle P38 W10 D13 L15 64-73 33; 15 greenock-morton P38 W12 D7 L19 57-84 31; 16 hibernian P38 W12 D6 L20 72-77 30; 17 dundee-united P38 W11 D6 L21 52-74 28; 18 st-johnstone P38 W9 D10 L19 43-78 28; 19 raith-rovers P38 W11 D4 L23 46-81 26; 20 clydebank P38 W7 D8 L23 55-92 22. Division Two (champions dunfermline-athletic): 1 dunfermline-athletic P38 W26 D7 L5 109-43 59; 2 clyde P38 W24 D5 L9 87-50 53; 3 ayr-united P38 W20 D12 L6 77-39 52; 4 east-fife P38 W20 D9 L9 98-73 49; 5 stenhousemuir P38 W19 D10 L9 74-52 48; 6 third-lanark P38 W19 D8 L11 72-47 46; 7 arthurlie P38 W17 D5 L16 81-75 39; 8 boness P38 W17 D5 L16 66-70 39; 9 albion-rovers P38 W16 D6 L16 78-71 38; 10 arbroath P38 W17 D4 L17 80-73 38; 11 dumbarton P38 W14 D10 L14 54-78 38; 12 nithsdale-wanderers P38 W15 D7 L16 78-82 37; 13 kings-park P38 W14 D9 L15 67-73 37; 14 st-bernards P38 W15 D5 L18 86-82 35; 15 armadale P38 W14 D5 L19 82-101 33; 16 alloa-athletic P38 W11 D8 L19 54-63 30; 17 queen-of-the-south P38 W10 D8 L20 64-88 28; 18 east-stirlingshire P38 W10 D7 L21 59-89 27; 19 bathgate P38 W7 D6 L25 60-105 20; 20 broxburn-united P38 W4 D6 L28 55-127 14. Division One: the page's results grid (380 results) rebuilds 12 of the 20 printed rows; the printed rows of st-mirren, motherwell, rangers, cowdenbeath, hamilton-academical, hibernian, st-johnstone, clydebank differ from the grid (page inconsistency; the CSV keeps the grid as read and the table is kept as printed). The printed Division One goals for (1,338) and against (1,337) are not equal (kept as printed). Division Two: Dunfermline Athletic and Clyde marked promoted; Broxburn United marked 'Left the League' (the page prints no points-adjustment lines). Division Three 1925-26 is in the staged press-1926-scottish-third-division-abandoned event. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1927-scottish-tables-1926-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-04-30",
+    "effective": "1927-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-scottish-tables-1926-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1926-27, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions rangers; relegated greenock-morton and dundee-united): 1 rangers P38 W23 D10 L5 85-41 56; 2 motherwell P38 W23 D5 L10 81-52 51; 3 celtic P38 W21 D7 L10 101-55 49; 4 airdrieonians P38 W18 D9 L11 97-64 45; 5 dundee P38 W17 D9 L12 77-51 43; 6 falkirk P38 W15 D12 L11 77-60 42; 7 cowdenbeath P38 W18 D6 L14 74-60 42; 8 aberdeen P38 W13 D14 L11 73-72 40; 9 hibernian P38 W16 D7 L15 62-71 39; 10 st-mirren P38 W16 D5 L17 78-76 37; 11 partick-thistle P38 W15 D6 L17 89-74 36; 12 queens-park P38 W15 D6 L17 74-84 36; 13 heart-of-midlothian P38 W12 D11 L15 65-64 35; 14 st-johnstone P38 W13 D9 L16 55-69 35; 15 hamilton-academical P38 W13 D9 L16 60-85 35; 16 kilmarnock P38 W12 D8 L18 54-71 32; 17 clyde P38 W10 D9 L19 54-85 29; 18 dunfermline-athletic P38 W10 D8 L20 53-85 28; 19 greenock-morton P38 W12 D4 L22 56-101 28; 20 dundee-united P38 W7 D8 L23 56-101 22. Division Two (champions boness): 1 boness P38 W23 D10 L5 86-41 56; 2 raith-rovers P38 W21 D7 L10 92-52 49; 3 clydebank P38 W18 D9 L11 94-75 45; 4 third-lanark P38 W17 D10 L11 67-48 44; 5 east-stirlingshire P38 W18 D8 L12 93-75 44; 6 east-fife P38 W19 D3 L16 103-91 41; 7 arthurlie P38 W18 D5 L15 90-83 41; 8 ayr-united P38 W13 D15 L10 67-68 41; 9 forfar-athletic P38 W15 D7 L16 66-79 37; 10 stenhousemuir P38 W12 D12 L14 69-76 36; 11 queen-of-the-south P38 W16 D4 L18 72-80 36; 12 kings-park P38 W13 D9 L16 76-75 35; 13 st-bernards P38 W14 D6 L18 70-77 34; 14 alloa-athletic P38 W12 D10 L16 70-77 34; 15 armadale P38 W12 D10 L16 70-78 34; 16 albion-rovers P38 W11 D11 L16 74-87 33; 17 bathgate P38 W13 D7 L18 76-98 33; 18 dumbarton P38 W13 D6 L19 69-84 32; 19 arbroath P38 W13 D6 L19 64-83 32; 20 nithsdale-wanderers P38 W7 D9 L22 59-100 23. Division One: the page's results grid (380 results) rebuilds 19 of the 20 printed rows; the printed rows of falkirk differ from the grid (page inconsistency; the CSV keeps the grid as read and the table is kept as printed). Division Two: Bo'ness and Raith Rovers marked promoted; Nithsdale Wanderers marked 'left the league'. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1928-scottish-tables-1927-28",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-04-30",
+    "effective": "1928-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-scottish-tables-1927-28",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1927-28, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions rangers; relegated boness and dunfermline-athletic): 1 rangers P38 W26 D8 L4 109-36 60; 2 celtic P38 W23 D9 L6 93-39 55; 3 motherwell P38 W23 D9 L6 92-46 55; 4 heart-of-midlothian P38 W20 D7 L11 89-50 47; 5 st-mirren P38 W18 D8 L12 77-76 44; 6 partick-thistle P38 W18 D7 L13 85-67 43; 7 aberdeen P38 W19 D5 L14 71-61 43; 8 kilmarnock P38 W15 D10 L13 68-78 40; 9 cowdenbeath P38 W16 D7 L15 66-68 39; 10 falkirk P38 W16 D5 L17 76-69 37; 11 st-johnstone P38 W14 D8 L16 66-67 36; 12 hibernian P38 W13 D9 L16 73-75 35; 13 airdrieonians P38 W12 D11 L15 59-69 35; 14 dundee P38 W14 D7 L17 65-80 35; 15 clyde P38 W10 D11 L17 46-72 31; 16 queens-park P38 W12 D6 L20 69-80 30; 17 raith-rovers P38 W11 D7 L20 60-89 29; 18 hamilton-academical P38 W11 D6 L21 67-86 28; 19 boness P38 W9 D8 L21 48-86 26; 20 dunfermline-athletic P38 W4 D4 L30 41-126 12. Division Two (champions ayr-united): 1 ayr-united P38 W24 D6 L8 117-60 54; 2 third-lanark P38 W18 D9 L11 101-66 45; 3 kings-park P38 W16 D12 L10 84-68 44; 4 east-fife P38 W18 D7 L13 87-73 43; 5 forfar-athletic P38 W18 D7 L13 83-73 43; 6 dundee-united P38 W17 D9 L12 81-73 43; 7 arthurlie P38 W18 D4 L16 85-90 40; 8 albion-rovers P38 W17 D4 L17 79-69 38; 9 east-stirlingshire P38 W14 D10 L14 84-76 38; 10 arbroath P38 W16 D4 L18 84-86 36; 11 dumbarton P38 W16 D4 L18 66-72 36; 12 queen-of-the-south P38 W15 D6 L17 92-106 36; 13 leith-athletic P38 W13 D9 L16 76-71 35; 14 clydebank P38 W16 D3 L19 78-80 35; 15 alloa-athletic P38 W12 D11 L15 72-76 35; 16 stenhousemuir P38 W15 D5 L18 75-82 35; 17 st-bernards P38 W15 D5 L18 75-103 35; 18 greenock-morton P38 W13 D8 L17 65-82 34; 19 bathgate P38 W10 D11 L17 62-81 31; 20 armadale P38 W8 D8 L22 53-112 24. Division One: the page's results grid (380 results) rebuilds all 20 printed rows. Division Two: Ayr United and Third Lanark marked promoted. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1929-scottish-tables-1928-29",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-04-30",
+    "effective": "1929-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-scottish-tables-1928-29",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1928-29, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions rangers; relegated third-lanark and raith-rovers): 1 rangers P38 W30 D7 L1 107-32 67; 2 celtic P38 W22 D7 L9 67-44 51; 3 motherwell P38 W20 D10 L8 85-66 50; 4 heart-of-midlothian P38 W19 D9 L10 91-57 47; 5 queens-park P38 W18 D7 L13 100-69 43; 6 partick-thistle P38 W17 D7 L14 91-70 41; 7 aberdeen P38 W16 D8 L14 81-68 40; 8 st-mirren P38 W16 D8 L14 78-75 40; 9 st-johnstone P38 W14 D10 L14 57-70 38; 10 kilmarnock P38 W14 D8 L16 79-74 36; 11 falkirk P38 W14 D8 L16 68-86 36; 12 hamilton-academical P38 W13 D9 L16 58-83 35; 13 cowdenbeath P38 W14 D5 L19 55-69 33; 14 hibernian P38 W13 D6 L19 54-62 32; 15 airdrieonians P38 W12 D7 L19 56-65 31; 16 ayr-united P38 W12 D7 L19 65-84 31; 17 clyde P38 W12 D6 L20 47-71 30; 18 dundee P38 W9 D11 L18 59-59 29; 19 third-lanark P38 W10 D6 L22 71-102 26; 20 raith-rovers P38 W9 D6 L23 52-105 24. Division Two (champions dundee-united): 1 dundee-united P36 W24 D3 L9 99-55 51; 2 greenock-morton P36 W21 D8 L7 85-49 50; 3 arbroath P36 W19 D9 L8 90-60 47; 4 albion-rovers P36 W18 D8 L10 95-67 44; 5 leith-athletic P36 W18 D7 L11 78-56 43; 6 st-bernards P36 W16 D9 L11 77-55 41; 7 forfar-athletic P35 W14 D10 L11 69-75 38; 8 east-fife P35 W15 D6 L14 88-77 36; 9 queen-of-the-south P36 W16 D4 L16 86-79 36; 10 boness P35 W15 D5 L15 62-62 35; 11 dunfermline-athletic P36 W13 D7 L16 66-72 33; 12 east-stirlingshire P36 W14 D4 L18 71-75 32; 13 alloa-athletic P36 W12 D7 L17 64-77 31; 14 dumbarton P36 W11 D9 L16 59-78 31; 15 kings-park P36 W8 D13 L15 60-84 29; 16 clydebank P36 W11 D5 L20 70-85 27; 17 arthurlie P32 W9 D7 L16 51-73 25; 18 stenhousemuir P35 W9 D6 L20 51-90 24; 19 armadale P36 W8 D7 L21 47-99 23. Division One: the page's results grid (380 results) rebuilds 19 of the 20 printed rows; the printed rows of dundee differ from the grid (page inconsistency; the CSV keeps the grid as read and the table is kept as printed). The printed Division One goals for (1,421) and against (1,411) are not equal (kept as printed). Division Two: Dundee United and Morton marked promoted; Arthurlie marked 'resigned, fixtures stand' (32 games in the table) and Bathgate 'resigned, fixtures expunged' (no row figures); Bo'ness shows 35 games and the other clubs 36, as printed. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1930-scottish-tables-1929-30",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-04-30",
+    "effective": "1930-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-scottish-tables-1929-30",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1929-30, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions rangers; relegated dundee-united and st-johnstone): 1 rangers P38 W28 D4 L6 94-32 60; 2 motherwell P38 W25 D5 L8 104-48 55; 3 aberdeen P38 W23 D7 L8 85-61 53; 4 celtic P38 W22 D5 L11 88-46 49; 5 st-mirren P38 W18 D5 L15 73-56 41; 6 partick-thistle P38 W16 D9 L13 72-61 41; 7 falkirk P38 W16 D9 L13 62-64 41; 8 kilmarnock P38 W15 D9 L14 77-73 39; 9 ayr-united P38 W16 D6 L16 70-92 38; 10 heart-of-midlothian P38 W14 D9 L15 69-69 37; 11 clyde P38 W13 D11 L14 64-69 37; 12 airdrieonians P38 W16 D4 L18 60-66 36; 13 hamilton-academical P38 W14 D7 L17 76-81 35; 14 dundee P38 W14 D6 L18 51-58 34; 15 queens-park P38 W15 D4 L19 67-80 34; 16 cowdenbeath P38 W13 D7 L18 64-74 33; 17 hibernian P38 W9 D11 L18 45-62 29; 18 greenock-morton P38 W10 D7 L21 67-95 27; 19 dundee-united P38 W7 D8 L23 56-109 22; 20 st-johnstone P38 W6 D7 L25 48-96 19. Division Two (champions leith-athletic): 1 leith-athletic P38 W23 D11 L4 92-42 57; 2 east-fife P38 W26 D5 L7 114-58 57; 3 albion-rovers P38 W24 D6 L8 101-60 54; 4 third-lanark P38 W23 D6 L9 92-53 52; 5 raith-rovers P38 W18 D8 L12 94-67 44; 6 kings-park P38 W17 D8 L13 109-80 42; 7 queen-of-the-south P38 W18 D6 L14 65-63 42; 8 forfar-athletic P38 W18 D5 L15 98-95 41; 9 arbroath P38 W16 D7 L15 83-87 39; 10 dunfermline-athletic P38 W16 D6 L16 99-85 38; 11 montrose P38 W14 D10 L14 79-87 38; 12 east-stirlingshire P38 W16 D4 L18 83-75 36; 13 boness P38 W15 D4 L19 67-95 34; 14 st-bernards P38 W13 D6 L19 65-65 32; 15 armadale P38 W13 D5 L20 56-91 31; 16 dumbarton P38 W14 D2 L22 77-95 30; 17 stenhousemuir P38 W11 D5 L22 75-108 27; 18 clydebank P38 W7 D10 L21 66-92 24; 19 alloa-athletic P38 W9 D6 L23 55-104 24; 20 brechin-city P38 W7 D4 L27 57-125 18. Division One: the page's results grid (380 results) rebuilds 17 of the 20 printed rows; the printed rows of st-mirren, ayr-united, queens-park differ from the grid (page inconsistency; the CSV keeps the grid as read and the table is kept as printed). Division Two: Leith Athletic and East Fife marked promoted; Brechin City finished bottom. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1931-scottish-tables-1930-31",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-04-30",
+    "effective": "1931-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-scottish-tables-1930-31",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1930-31, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions rangers; relegated hibernian and east-fife): 1 rangers P38 W27 D6 L5 96-29 60; 2 celtic P38 W24 D10 L4 101-34 58; 3 motherwell P38 W24 D8 L6 102-42 56; 4 partick-thistle P38 W24 D5 L9 76-43 53; 5 heart-of-midlothian P38 W19 D6 L13 90-63 44; 6 aberdeen P38 W17 D7 L14 79-63 41; 7 cowdenbeath P38 W17 D7 L14 58-65 41; 8 dundee P38 W17 D5 L16 65-63 39; 9 airdrieonians P38 W17 D5 L16 59-66 39; 10 hamilton-academical P38 W16 D5 L17 59-57 37; 11 kilmarnock P38 W15 D5 L18 59-60 35; 12 clyde P38 W15 D4 L19 60-87 34; 13 queens-park P38 W13 D7 L18 71-72 33; 14 falkirk P38 W14 D4 L20 77-87 32; 15 st-mirren P38 W11 D8 L19 49-72 30; 16 greenock-morton P38 W11 D7 L20 58-83 29; 17 leith-athletic P38 W8 D11 L19 51-85 27; 18 ayr-united P38 W8 D11 L19 53-92 27; 19 hibernian P38 W9 D7 L22 49-81 25; 20 east-fife P38 W8 D4 L26 45-113 20. Division Two (champions third-lanark): 1 third-lanark P38 W27 D7 L4 107-42 61; 2 dundee-united P38 W21 D8 L9 93-54 50; 3 dunfermline-athletic P38 W20 D7 L11 83-50 47; 4 raith-rovers P38 W20 D6 L12 93-72 46; 5 st-johnstone P38 W19 D6 L13 76-61 44; 6 queen-of-the-south P38 W18 D6 L14 83-66 42; 7 east-stirlingshire P38 W17 D7 L14 85-74 41; 8 montrose P38 W19 D3 L16 75-90 41; 9 albion-rovers P38 W14 D11 L13 83-84 39; 10 dumbarton P38 W15 D8 L15 73-72 38; 11 st-bernards P38 W14 D9 L15 85-66 37; 12 forfar-athletic P38 W15 D6 L17 80-84 36; 13 alloa-athletic P38 W15 D5 L18 65-87 35; 14 kings-park P38 W14 D6 L18 78-70 34; 15 arbroath P38 W15 D4 L19 83-94 34; 16 brechin-city P38 W13 D7 L18 52-84 33; 17 stenhousemuir P38 W12 D6 L20 75-101 30; 18 armadale P38 W13 D2 L23 74-99 28; 19 clydebank P38 W10 D2 L26 61-108 22; 20 boness P38 W9 D4 L25 54-100 22. Division One: the page's results grid (380 results) rebuilds all 20 printed rows. Division Two: Third Lanark and Dundee United marked promoted; Clydebank marked 'left the league'. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1932-scottish-tables-1931-32",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-04-30",
+    "effective": "1932-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-scottish-tables-1931-32",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Scottish_Division_Two"
+    ],
+    "notes": "R-589: Scottish League 1931-32, two divisions as printed (Wikipedia season pages, raw wikitext through the summarising fetch tool; checked in code: P = W+D+L, Pts = 2 per win + 1 per draw as the page computes it; wins = losses in each division). Division One (champions motherwell; relegated dundee-united and leith-athletic): 1 motherwell P38 W30 D6 L2 119-31 66; 2 rangers P38 W28 D5 L5 118-42 61; 3 celtic P38 W20 D8 L10 94-50 48; 4 third-lanark P38 W21 D4 L13 92-81 46; 5 st-mirren P38 W20 D4 L14 77-56 44; 6 partick-thistle P38 W19 D4 L15 58-59 42; 7 aberdeen P38 W16 D9 L13 57-49 41; 8 heart-of-midlothian P38 W17 D5 L16 63-61 39; 9 kilmarnock P38 W16 D7 L15 68-70 39; 10 hamilton-academical P38 W16 D6 L16 84-65 38; 11 dundee P38 W14 D10 L14 61-72 38; 12 cowdenbeath P38 W15 D8 L15 66-78 38; 13 clyde P38 W13 D9 L16 58-70 35; 14 airdrieonians P38 W13 D6 L19 74-81 32; 15 greenock-morton P38 W12 D7 L19 78-87 31; 16 queens-park P38 W13 D5 L20 59-79 31; 17 ayr-united P38 W11 D7 L20 70-90 29; 18 falkirk P38 W11 D5 L22 70-76 27; 19 dundee-united P38 W6 D7 L25 40-118 19; 20 leith-athletic P38 W6 D4 L28 46-137 16. Division Two (champions east-stirlingshire): 1 east-stirlingshire P38 W26 D3 L9 111-55 55; 2 st-johnstone P38 W24 D7 L7 102-52 55; 3 raith-rovers P38 W20 D6 L12 83-65 46; 4 stenhousemuir P38 W19 D8 L11 88-76 46; 5 st-bernards P38 W19 D7 L12 81-62 45; 6 forfar-athletic P38 W19 D7 L12 90-79 45; 7 hibernian P38 W18 D8 L12 73-52 44; 8 east-fife P38 W18 D5 L15 107-77 41; 9 queen-of-the-south P38 W18 D5 L15 99-91 41; 10 dunfermline-athletic P38 W17 D6 L15 78-73 40; 11 arbroath P38 W17 D5 L16 82-78 39; 12 dumbarton P38 W14 D10 L14 70-60 38; 13 alloa-athletic P38 W14 D7 L17 73-74 35; 14 boness P38 W15 D4 L19 70-103 34; 15 kings-park P38 W14 D5 L19 97-93 33; 16 albion-rovers P38 W13 D2 L23 81-104 28; 17 montrose P38 W11 D6 L21 60-96 28; 18 armadale P38 W10 D5 L23 68-102 25; 19 brechin-city P38 W9 D7 L22 52-97 25; 20 edinburgh-city-1928 P38 W5 D7 L26 78-146 17. Division One: the page's results grid (380 results) rebuilds all 20 printed rows. Division Two: East Stirlingshire (champions) and St Johnstone marked promoted; Edinburgh City finished bottom (a club of 1928, not the 1966 Edinburgh City); the printed Division Two goals for are 1,643 and against 1,635 (kept as printed). Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
   }
 ]
