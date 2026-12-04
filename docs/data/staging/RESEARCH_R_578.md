@@ -41,3 +41,9 @@ No `open` slug beyond Barnet and Leyton. CSV edits (source note appended): `facu
 ## Next
 1. 1926-27 to 1938-39 FA Cup non-league ids by the same page-link method (R-577 range excluded).
 2. Qualifying-round clubs of 1919-26 as dated records.
+
+## Fold (R-578, 2026-12-04)
+- `incoming/R-578/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 81 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

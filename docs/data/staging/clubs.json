@@ -1192,7 +1192,24 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clapton_F.C."
     ],
-    "notes": "Founded 1877 as Downs FC, renamed Clapton the next year; The Tons. From 1887 at the Old Spotted Dog Ground, Forest Gate (first match there 29 Sept 1888, 1-1 v Old Carthusians, 700). FA Cup from 1888-89. 1890: first British club to play on the Continent (7-0 v a Belgian XI at Antwerp). London Senior Cup and Middlesex Senior Cup 1888-89, Essex Senior Cup 1890-91. Amateur; no league before 1894 (Southern League founder). The Forest 14-0 FA Cup tie is in staged era events."
+    "notes": "Founded 1877 as Downs FC, renamed Clapton the next year; The Tons. From 1887 at the Old Spotted Dog Ground, Forest Gate (first match there 29 Sept 1888, 1-1 v Old Carthusians, 700). FA Cup from 1888-89. 1890: first British club to play on the Continent (7-0 v a Belgian XI at Antwerp). London Senior Cup and Middlesex Senior Cup 1888-89, Essex Senior Cup 1890-91. Amateur; no league before 1894 (Southern League founder). The Forest 14-0 FA Cup tie is in staged era events. | R-578: FA Cup 1925-26 R1-R3 (beat Norwich City and Ilford, lost 3-2 to Swindon Town in round 3); the 1925-26 FA Cup page links \"Clapton\" to this article. Founded as Downs Football Club at Hackney Downs, Lower Clapton.",
+    "nameHistory": [
+      {
+        "name": "Downs",
+        "from": 1877,
+        "to": 1878,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Clapton_F.C."
+        ]
+      },
+      {
+        "name": "Clapton",
+        "from": 1878,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Clapton_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "casuals",
@@ -1328,7 +1345,7 @@
       "https://en.wikipedia.org/wiki/Stockton_F.C.",
       "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
     ],
-    "notes": "Founded 1882; Victoria Ground, Stockton-on-Tees; Northern League founder: 3rd 1889-90, 4th 1890-91, 5th 1891-92."
+    "notes": "Founded 1882; Victoria Ground, Stockton-on-Tees; Northern League founder: 3rd 1889-90, 4th 1890-91, 5th 1891-92. | R-578: Stockton-on-Tees, \"The Ancients\", established 1882; folded 1975; the article names the 1925-26 FA Amateur Cup final, not the FA Cup; the 1925-26 FA Cup page links \"Stockton\" to this article. A separate Stockton F.C. existed 1980 to 2000. R-578 (PM fold): dissolved 1975 as printed on the club page cited (no `dissolved` field in the schema)."
   },
   {
     "id": "darlington",
@@ -1380,7 +1397,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/South_Bank_F.C."
     ],
-    "notes": "Claimed to be founded 1868 (thin evidence); merged with Eribus and Excelsior 1885 and absorbed Black Watch 1886. Normanby Road from 1889-90. Northern League founder 1889-90 (7th, left), back 1891-92 (7th of 9)."
+    "notes": "Claimed to be founded 1868 (thin evidence); merged with Eribus and Excelsior 1885 and absorbed Black Watch 1886. Normanby Road from 1889-90. Northern League founder 1889-90 (7th, left), back 1891-92 (7th of 9). | R-578: Near Middlesbrough; the 1868 founding is only a claim (\"little contemporary evidence\"); 1925-26 first round proper, beaten by Stockton 4-1 (article text); resigned from the Wearside League 1999. R-578 (PM fold): dissolved 1999 as printed on the club page cited (no `dissolved` field in the schema)."
   },
   {
     "id": "bishop-auckland",
@@ -1947,9 +1964,11 @@
     "country": "wales",
     "sources": [
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
-      "https://www.rsssf.org/tablesw/wal1891.html"
+      "https://www.rsssf.org/tablesw/wal1891.html",
+      "https://en.wikipedia.org/wiki/Mold_F.C."
     ],
-    "notes": "Welsh Cup 1888-89: beat Porthmadoc 3-0, lost to Ruthin in round two. 1890-91 semi-finalist (beat Holywell 3-2, Bangor by scratch, Rhyl 3-2 aet; lost 5-0 to Shrewsbury Town at the Racecourse, 31 January 1891). Table-only record."
+    "notes": "Welsh Cup 1888-89: beat Porthmadoc 3-0, lost to Ruthin in round two. 1890-91 semi-finalist (beat Holywell 3-2, Bangor by scratch, Rhyl 3-2 aet; lost 5-0 to Shrewsbury Town at the Racecourse, 31 January 1891). Table-only record. | R-578: The 1925-26 FA Cup page prints \"Mold Town\" and links it to Mold_F.C. (Mold Football Club, \"Moldavians\", formed 1886, dissolved 1930 after 1929-30; entered the FA Cup in 1924-25); the 1925-26 row of facup_1925-26.csv was repointed here from `mold-town` (a placeholder for the Welsh Cup 1898-99 name Mold Town). R-578 (PM fold): dissolved 1930 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1886
   },
   {
     "id": "holywell",
@@ -2936,7 +2955,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Corinthian_F.C."
     ],
-    "notes": "Founded in London on 28 September 1882 by Nicholas Lane Jackson, assistant secretary of the FA, to gather the best amateurs (first proposed name 'the Wednesday Club'). Strictly amateur: its constitution barred it from any challenge cup or prize, so it played NO league and NO cup (not the FA Cup until 1922-23), only friendlies and charity matches, and avoided Saturdays so men could turn out for their own clubs. Most England caps of the 1880s went to Corinthians (29 cap appearances in the 1888-92 Home Championship XIs read here). No fixed ground in 1888-92 (Queen's Club, the Oval and Crystal Palace are named later by the page). Origin 'old-boys' is an interpretation (public-school and university men). | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources.",
+    "notes": "Founded in London on 28 September 1882 by Nicholas Lane Jackson, assistant secretary of the FA, to gather the best amateurs (first proposed name 'the Wednesday Club'). Strictly amateur: its constitution barred it from any challenge cup or prize, so it played NO league and NO cup (not the FA Cup until 1922-23), only friendlies and charity matches, and avoided Saturdays so men could turn out for their own clubs. Most England caps of the 1880s went to Corinthians (29 cap appearances in the 1888-92 Home Championship XIs read here). No fixed ground in 1888-92 (Queen's Club, the Oval and Crystal Palace are named later by the page). Origin 'old-boys' is an interpretation (public-school and university men). | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources. | R-578: The FA Cup pages 1922-23 and 1923-24 print \"Corinthian\" (link Corinthian_F.C.); entered the FA Cup from 1922-23; dissolved 1939 on merging with Casuals into Corinthian-Casuals. R-578 (PM fold): dissolved 1939 as printed on the club page cited (no `dissolved` field in the schema).",
     "amateurDual": true
   },
   {
@@ -3104,9 +3123,27 @@
     "country": "england",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+      "https://en.wikipedia.org/wiki/Kettering_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Kettering_Town"
     ],
-    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked."
+    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked. | R-578: The 1925-26 FA Cup page prints Kettering Town (link Kettering_Town); the article prints the club as Kettering Football Club from 1872 and renamed Kettering Town in 1924 on becoming a limited company. The article has no 1925-26 FA Cup text.",
+    "nameHistory": [
+      {
+        "name": "Kettering",
+        "from": 1872,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      },
+      {
+        "name": "Kettering Town",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      }
+    ]
   },
   {
     "id": "alloa-athletic",
@@ -4528,9 +4565,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Ilford_F.C."
     ],
-    "notes": "R-63: table-only record. Founder member of Division One 1894; fourth of nine in 1894-95; in 1895-96 lost all 18 (10 goals for, 81 against), failed the test match v Wolverton LNWR (0-2) and left the league."
+    "notes": "R-63: table-only record. Founder member of Division One 1894; fourth of nine in 1894-95; in 1895-96 lost all 18 (10 goals for, 81 against), failed the test match v Wolverton LNWR (0-2) and left the league. | R-578: The original Ilford club (1881; ended 1979 on merging with Leytonstone; the name was revived as a separate club in 1987). Article: 1925-26 first FA Cup first round (beat London Caledonians 2-1), lost 1-0 at Clapton in round 2. R-578 (PM fold): dissolved 1979 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1881
   },
   {
     "id": "royal-ordnance-factories",
@@ -4572,9 +4611,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Northfleet_United_F.C."
     ],
-    "notes": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (ninth, saved from the drop when Freemantle withdrew); 11th in 1897-98, lost the test mini-league and left the league after the season."
+    "notes": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (ninth, saved from the drop when Freemantle withdrew); 11th in 1897-98, lost the test mini-league and left the league after the season. | R-578: The 1925-26 FA Cup page prints Northfleet United (link Northfleet_United_F.C.); the article prints the establishment in 1903 of Northfleet United F.C. (its infobox gives 1890 for the wider lineage), merged in 1946 with Gravesend United as Gravesend & Northfleet; proper rounds of the FA Cup seven straight seasons 1925-26 to 1931-32. Kept as the 1903 club.",
+    "founded": 1903
   },
   {
     "id": "wolverton-lnwr",
@@ -4739,9 +4780,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southall_F.C."
     ],
-    "notes": "R-63: table-only record. Elected to Division Two for 1896-97; seventh that year, sixth in 1898-99, tenth in 1899-1900, ninth in 1900-01."
+    "notes": "R-63: table-only record. Elected to Division Two for 1896-97; seventh that year, sixth in 1898-99, tenth in 1899-1900, ninth in 1900-01. | R-578: Southall (London Borough of Ealing); founded 1871 per the article; reached the first round proper in 1925-26 (one of five first-round appearances listed).",
+    "founded": 1871
   },
   {
     "id": "wycombe-wanderers",
@@ -4929,9 +4972,11 @@
     "fullName": "Windsor and Eton F.C.",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Windsor_%26_Eton_F.C._(1892)"
     ],
-    "notes": "R-63: table-only record. Elected to Division Two for 1895-96; played one match before resigning (record expunged)."
+    "notes": "R-63: table-only record. Elected to Division Two for 1895-96; played one match before resigning (record expunged). | R-578: Windsor, Berkshire; formed 18 August 1892 by merger of Windsor Phoenix and Windsor St Albans; named Windsor & Eton Temperance before 1902; wound up 2 February 2011. The article dates the 2nd-round-proper loss to Charlton \"1925\". R-578 (PM fold): dissolved 2011 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1892
   },
   {
     "id": "airdrieonians",
@@ -5410,7 +5455,7 @@
       "https://en.wikipedia.org/wiki/Leyton_F.C.",
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League"
     ],
-    "notes": "R-76: club dating from 1868 (disbanded several times); South Essex League 1895-96 and 1899-1900, Essex Senior Cup winners 1896-97 to 1902-03, London Senior Cup 1903-04. In Southern League Division Two 1905-06: second (16-6-2, 61-18, 38) and promoted with Crystal Palace; Division One 1906-10: 13th, 19th, 13th, 10th. The page gives no ground or name history for these years."
+    "notes": "R-76: club dating from 1868 (disbanded several times); South Essex League 1895-96 and 1899-1900, Essex Senior Cup winners 1896-97 to 1902-03, London Senior Cup 1903-04. In Southern League Division Two 1905-06: second (16-6-2, 61-18, 38) and promoted with Crystal Palace; Division One 1906-10: 13th, 19th, 13th, 10th. The page gives no ground or name history for these years. | R-578: The 1925-26 FA Cup page links Leyton to Leyton_F.C.; the article says the club disbanded several times (late 1890s, 1911, 1914, 2011) without printing a re-formation year; it lists London League 1923-25, Athenian League 1928-29, London Senior Cup 1925-26 as Leyton FC (founded 1868). A new Leyton FC was established 1997."
   },
   {
     "id": "bradford-park-avenue",
@@ -8275,10 +8320,36 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
-      "https://en.wikipedia.org/wiki/Telford_United_F.C."
+      "https://en.wikipedia.org/wiki/Telford_United_F.C.",
+      "https://en.wikipedia.org/wiki/Wellington_Town"
     ],
-    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record.",
-    "founded": 1872
+    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record. | R-578: Wellington, Shropshire (page Wellington_Town / Telford United); 1925-26 first round proper was its first; dissolved 2004 (AFC Telford United is a supporters club). R-578 (PM fold): dissolved 2004 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1872,
+    "nameHistory": [
+      {
+        "name": "Parish Church Institute",
+        "from": 1872,
+        "to": 1879,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wellington_Town"
+        ]
+      },
+      {
+        "name": "Wellington Town",
+        "from": 1879,
+        "to": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wellington_Town"
+        ]
+      },
+      {
+        "name": "Telford United",
+        "from": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wellington_Town"
+        ]
+      }
+    ]
   },
   {
     "id": "oswestry-united",
@@ -8350,9 +8421,10 @@
       "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League",
       "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
       "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One",
-      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C.",
+      "https://en.wikipedia.org/wiki/Llanelli_A.F.C."
     ],
-    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club. PM: later name(s) Llanelli AFC printed without a year (held in proposed/held_corrections.json).",
+    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club. PM: later name(s) Llanelli AFC printed without a year (held in proposed/held_corrections.json). | R-578: The 1923-24 FA Cup page links Llanelli to Llanelli_A.F.C. (redirect to the Llanelli Town A.F.C. article): formed 1896; wound up 22 April 2013 and reformed as Llanelli Town; activities ceased about 1925-28 (\"three years in the wilderness\"); the 1925 Fulham tie is printed in the article.",
     "nameHistory": [
       {
         "name": "Llanelli Town",
@@ -8361,7 +8433,8 @@
           "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
         ]
       }
-    ]
+    ],
+    "founded": 1896
   },
   {
     "id": "mid-rhondda",
@@ -8870,7 +8943,7 @@
       "https://en.wikipedia.org/wiki/Torquay_United_F.C.",
       "https://en.wikipedia.org/wiki/Plainmoor"
     ],
-    "notes": "R-111: formed in 1921 from the merger of the town's rivals (Torquay Town, formed 1910, and Babbacombe); an earlier club of the name began in 1899. Plainmoor from 1921. Won the Southern League's western division in 1926-27 and was elected to the Football League's Third Division South in 1927; first League match 27 August 1927 (1-1, 11,625); bottom in 1927-28 (30 points, 103 goals against) and re-elected; 18th in 1928-29. Nickname the Gulls."
+    "notes": "R-111: formed in 1921 from the merger of the town's rivals (Torquay Town, formed 1910, and Babbacombe); an earlier club of the name began in 1899. Plainmoor from 1921. Won the Southern League's western division in 1926-27 and was elected to the Football League's Third Division South in 1927; first League match 27 August 1927 (1-1, 11,625); bottom in 1927-28 (30 points, 103 goals against) and re-elected; 18th in 1928-29. Nickname the Gulls. | R-578: Article: \"In 1925, the club reached the first round of FA Cup for the first time\"; the original Torquay United (1899) became Torquay Town in 1910 and the 1921 merger with Babbacombe took the Torquay United name again."
   },
   {
     "id": "carlisle-united",
@@ -8882,7 +8955,7 @@
       "https://en.wikipedia.org/wiki/Carlisle_United_F.C.",
       "https://en.wikipedia.org/wiki/Brunton_Park"
     ],
-    "notes": "R-111: roots in Shaddongate United (first reported 1896); the name Carlisle United from 1904 (the official founding year on the page). Elected to the Third Division North in 1928 in place of Durham City (33 votes to 11); first League match August 1928 (3-2 v Accrington Stanley); eighth in 1928-29 (best pre-war), with Jimmy McConnell's 42 goals the division's best. Brunton Park from 1909. Nicknames the Blues, the Cumbrians."
+    "notes": "R-111: roots in Shaddongate United (first reported 1896); the name Carlisle United from 1904 (the official founding year on the page). Elected to the Third Division North in 1928 in place of Durham City (33 votes to 11); first League match August 1928 (3-2 v Accrington Stanley); eighth in 1928-29 (best pre-war), with Jimmy McConnell's 42 goals the division's best. Brunton Park from 1909. Nicknames the Blues, the Cumbrians. | R-578: Founded 1896 as Shaddongate United (names 1896-1904); Carlisle United from 1904, the staged founding year; North Eastern League champions 1922; the article has no 1925-26 FA Cup text."
   },
   {
     "id": "vasco-da-gama",
@@ -9004,7 +9077,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
     ],
-    "notes": "R-116: formed in 1897 as Mansfield Wesleyans (named for the Wesleyan church); Field Mill since 1919; elected to the Third Division South in 1931, 20th in 1931-32 and moved to the Third Division North. Nickname the Stags."
+    "notes": "R-116: formed in 1897 as Mansfield Wesleyans (named for the Wesleyan church); Field Mill since 1919; elected to the Third Division South in 1931, 20th in 1931-32 and moved to the Third Division North. Nickname the Stags. | R-578: Mansfield, Nottinghamshire; article prints the three names; 1925-26 FA Cup is not printed on this article.",
+    "nameHistory": [
+      {
+        "name": "Mansfield Wesleyans",
+        "from": 1897,
+        "to": 1906,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+        ]
+      },
+      {
+        "name": "Mansfield Wesley",
+        "from": 1906,
+        "to": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+        ]
+      },
+      {
+        "name": "Mansfield Town",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "chacarita-juniors",
@@ -33481,7 +33579,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Barnet_F.C."
     ],
-    "notes": "R-329: founded 1888 in Chipping Barnet; the page prints earlier names Woodville FC (1882-85) and New Barnet FC (1885-88); Barnet Avenue (1890, renamed Barnet FC in 1904) and Alston Works AFC (1901, later Barnet Alston) merged in 1912 as Barnet and Alston FC, Barnet FC after the First World War (1919 in the body text); amber and black from Alston Works. Underhill from 1907 (final capacity 6,023; last game 20 April 2013); The Hive Stadium (capacity 6,500, 5,419 seated; no opening year). Football League 1991 (Conference champions 1990-91); out in 2013; back as Conference Premier champions 2014-15; out again, then back as National League champions 2024-25. Page read to 100,000 of 158,978 characters."
+    "notes": "R-329: founded 1888 in Chipping Barnet; the page prints earlier names Woodville FC (1882-85) and New Barnet FC (1885-88); Barnet Avenue (1890, renamed Barnet FC in 1904) and Alston Works AFC (1901, later Barnet Alston) merged in 1912 as Barnet and Alston FC, Barnet FC after the First World War (1919 in the body text); amber and black from Alston Works. Underhill from 1907 (final capacity 6,023; last game 20 April 2013); The Hive Stadium (capacity 6,500, 5,419 seated; no opening year). Football League 1991 (Conference champions 1990-91); out in 2013; back as Conference Premier champions 2014-15; out again, then back as National League champions 2024-25. Page read to 100,000 of 158,978 characters. | R-578: Kept as the Wikipedia Barnet_F.C. club (the 1925-26 FA Cup page links Barnet to it). The article says the 1888 club ceased in 1901-02 and the post-1919 Barnet Alston side \"became the third instance of Barnet FC\" and \"continues today\": continuity is the article's, not ours. The article has no 1925-26 FA Cup text."
   },
   {
     "id": "dagenham-and-redbridge",
@@ -60962,10 +61060,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/London_Caledonians_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/London_Caledonians"
     ],
     "founded": 1886,
-    "notes": "R-391: London, a club for Scottish exiles; nickname the Caleys; infobox founded 1886, the history text says Hugh Macpherson founded it in 1885. Ground Caledonian Park, Monnery Road, Holloway (no capacity or opening). Colours black and white with dark blue knickers. FA Cup third round 1886-87 (scratched against Old Carthusians); Isthmian League founder 1905, champions 1905-06, 1907-08, 1911-12, 1912-13, 1913-14, 1924-25; FA Amateur Cup winners 1922-23 (2-1 v Evesham Town); Middlesex Senior Cup five times; last season 1938-39 (14th), dissolved 1939. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+    "notes": "R-391: London, a club for Scottish exiles; nickname the Caleys; infobox founded 1886, the history text says Hugh Macpherson founded it in 1885. Ground Caledonian Park, Monnery Road, Holloway (no capacity or opening). Colours black and white with dark blue knickers. FA Cup third round 1886-87 (scratched against Old Carthusians); Isthmian League founder 1905, champions 1905-06, 1907-08, 1911-12, 1912-13, 1913-14, 1924-25; FA Amateur Cup winners 1922-23 (2-1 v Evesham Town); Middlesex Senior Cup five times; last season 1938-39 (14th), dissolved 1939. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. | R-578: Article: founded 1885 in the history text (infobox 1886) in London; folded 1939; 1925-26 FA Cup first round, lost to Ilford. R-578 (PM fold): dissolved 1939 as printed on the club page cited (no `dissolved` field in the schema)."
   },
   {
     "id": "cork-united",
@@ -65426,7 +65525,7 @@
       "https://en.wikipedia.org/wiki/1929_FA_Charity_Shield"
     ],
     "founded": 1893,
-    "notes": "R-399: London (Champion Hill, Dulwich); founded 1893 by Lorraine \"Pa\" Wilson (founding place, name changes and colours not printed); nickname The Hamlet. Grounds: Woodwarde Road to 1895, College Farm from 1895, Sunray Avenue 1896-1902, Freeman's Ground Champion Hill 1902-1912, an adjacent plot 1912-1931, the old Champion Hill stadium from 1931 (record attendance 20,744; capacities not printed; staged ground champion-hill). Founder members and first champions of the Dulwich League in 1899 (kept the title the next season); Isthmian and Spartan Leagues from 1907; Isthmian champions 1919-20, 1925-26, 1932-33 and 1948-49; FA Amateur Cup winners 1919-20, 1931-32, 1933-34 and 1936-37. Champion Hill hosted amateur internationals including the 1948 Olympics; Edgar Kail (427 goals for the club) and Bert Coleman were England caps in the 1920s. Isthmian League Premier Division in 2026-27. The 1929 FA Charity Shield page links Dulwich Hamlet to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "notes": "R-399: London (Champion Hill, Dulwich); founded 1893 by Lorraine \"Pa\" Wilson (founding place, name changes and colours not printed); nickname The Hamlet. Grounds: Woodwarde Road to 1895, College Farm from 1895, Sunray Avenue 1896-1902, Freeman's Ground Champion Hill 1902-1912, an adjacent plot 1912-1931, the old Champion Hill stadium from 1931 (record attendance 20,744; capacities not printed; staged ground champion-hill). Founder members and first champions of the Dulwich League in 1899 (kept the title the next season); Isthmian and Spartan Leagues from 1907; Isthmian champions 1919-20, 1925-26, 1932-33 and 1948-49; FA Amateur Cup winners 1919-20, 1931-32, 1933-34 and 1936-37. Champion Hill hosted amateur internationals including the 1948 Olympics; Edgar Kail (427 goals for the club) and Bert Coleman were England caps in the 1920s. Isthmian League Premier Division in 2026-27. The 1929 FA Charity Shield page links Dulwich Hamlet to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. | R-578: East Dulwich; formed 1893 by Lorraine Wilson; club season table prints R1 in 1925-26.",
     "nicknames": [
       {
         "name": "The Hamlet",
@@ -68747,9 +68846,10 @@
     "founded": 1889,
     "sources": [
       "https://en.wikipedia.org/wiki/Bath_City_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Bath_City"
     ],
-    "notes": "R-431: Bath, Somerset. Bath AFC formed 19 July 1889; the page prints that the club was in financial trouble by 1891, amalgamated with a rugby club and ceased play for nine years; re-formed 11 September 1900 as Bath City. Wikipedia's 1890-91 qualifying page links 'Bath City' here; the page read does not mention an FA Cup qualifying entry. Placeholder identity on that link only."
+    "notes": "R-431: Bath, Somerset. Bath AFC formed 19 July 1889; the page prints that the club was in financial trouble by 1891, amalgamated with a rugby club and ceased play for nine years; re-formed 11 September 1900 as Bath City. Wikipedia's 1890-91 qualifying page links 'Bath City' here; the page read does not mention an FA Cup qualifying entry. Placeholder identity on that link only. | R-578: Formed 19 July 1889 as Bath AFC; ceased play after the 1891 amalgamation with the rugby club and re-formed 11 September 1900 (\"officially born\" as Bath City); the 1920-21 and 1922-23 FA Cup pages link Bath City to this article, which has no text for those seasons."
   },
   {
     "id": "chester-st-oswalds",
@@ -68828,7 +68928,8 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
     ],
-    "notes": "R-431: Folkestone, Kent (town from the name). Identity unverified: Wikipedia's 1890-91 and 1891-92 qualifying pages link 'Folkestone' to Folkestone F.C., but that article prints a founding of 1894 (infobox; maybe reformed 1945), after these ties, so the 1890s side is not established from it. confidence placeholder."
+    "notes": "R-431: Folkestone, Kent (town from the name). Identity unverified: Wikipedia's 1890-91 and 1891-92 qualifying pages link 'Folkestone' to Folkestone F.C., but that article prints a founding of 1894 (infobox; maybe reformed 1945), after these ties, so the 1890s side is not established from it. confidence placeholder. | R-578: The 1925-26 FA Cup page links Folkestone to Folkestone_F.C.; the article prints a Folkestone F.C. founded 1894 (Kent League) that returned to the Southern League in 1923 and folded in 1990, and says it is unclear whether a Folkestone Town side (from 1945) was connected. Folkestone Invicta (1936) is a different club. R-578 (PM fold): dissolved 1990 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1894
   },
   {
     "id": "gravesend",
@@ -68859,7 +68960,7 @@
       "https://en.wikipedia.org/wiki/Hednesford_Town_F.C.",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
     ],
-    "notes": "R-431: Hednesford, Staffordshire. Founded 1880. Grounds: the Anglesey Hotel ground ('the Tins'), Cross Keys from 1904, Keys Park now. Sometimes called Hednesford Anglesey (year not printed); Hednesford 1937-38; original name restored 1971. Nickname the Pitmen. Active."
+    "notes": "R-431: Hednesford, Staffordshire. Founded 1880. Grounds: the Anglesey Hotel ground ('the Tins'), Cross Keys from 1904, Keys Park now. Sometimes called Hednesford Anglesey (year not printed); Hednesford 1937-38; original name restored 1971. Nickname the Pitmen. Active. | R-578: Hednesford, Staffordshire; 1919-20 first FA Cup first round, lost 2-0 away to Castleford Town; folded after 1937-38 and reformed as Hednesford (1938-39)."
   },
   {
     "id": "hurworth",
@@ -70218,7 +70319,7 @@
       "https://en.wikipedia.org/wiki/Worksop_Town_F.C.",
       "https://www.rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "R-433: Worksop, Nottinghamshire. Wikipedia: founding 1861 'disputed' (no contemporary evidence; historian Martin Westby suggests 1873; earliest football in Worksop 1875); the 'Town' suffix first recorded 1882; one unsuccessful Midland League year, 14th of 15 in 1896-97 (RSSSF: newly admitted 1895-96, 1896-97 'left') before the Sheffield & District League; rejoined the Midland League 1900; ground Sandy Lane; nickname the Tigers. The page says that club withdrew and disbanded in 1930 and 'a new club of this name' was formed a week later (and Worksop Town Athletic after 1946); this record is the pre-1930 club, no continuity claimed with the later holders of the name. Colours not printed."
+    "notes": "R-433: Worksop, Nottinghamshire. Wikipedia: founding 1861 'disputed' (no contemporary evidence; historian Martin Westby suggests 1873; earliest football in Worksop 1875); the 'Town' suffix first recorded 1882; one unsuccessful Midland League year, 14th of 15 in 1896-97 (RSSSF: newly admitted 1895-96, 1896-97 'left') before the Sheffield & District League; rejoined the Midland League 1900; ground Sandy Lane; nickname the Tigers. The page says that club withdrew and disbanded in 1930 and 'a new club of this name' was formed a week later (and Worksop Town Athletic after 1946); this record is the pre-1930 club, no continuity claimed with the later holders of the name. Colours not printed. | R-578: Worksop; the 1861 founding is a claim without contemporary evidence (historian Westby suggests 1873); merged with Manton in 1919 as Worksop and Manton Athletic although the Worksop Town name stayed in use; the original club disbanded 1930 and a new Worksop Town formed. First round in four of six seasons from 1921; 1925-26 second round (beat Coventry City, lost 3-1 to Chesterfield)."
   },
   {
     "id": "2nd-scots-guards",
@@ -70868,7 +70969,7 @@
       "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
       "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
     ],
-    "notes": "R-439: Sittingbourne (town from the name). 7 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Sittingbourne_F.C. (read 2026-12-03): Sittingbourne, Kent; reorganised under this name in 1886 (predecessor Sittingbourne United, playing since 1881); nickname the Brickies; the page says the club entered the FA Cup first in 1893-94 (printed \"1893-1994\") with a first win in 1894-95; disbanded 1914, reformed 1919; discontinued 1941, reformed 1946."
+    "notes": "R-439: Sittingbourne (town from the name). 7 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Sittingbourne_F.C. (read 2026-12-03): Sittingbourne, Kent; reorganised under this name in 1886 (predecessor Sittingbourne United, playing since 1881); nickname the Brickies; the page says the club entered the FA Cup first in 1893-94 (printed \"1893-1994\") with a first win in 1894-95; disbanded 1914, reformed 1919; discontinued 1941, reformed 1946. | R-578: Sittingbourne, Kent; established 1886 (an earlier Sittingbourne United played from 1881); 1925-26 second round proper, lost 7-0 at Swindon Town."
   },
   {
     "id": "slough",
@@ -71092,7 +71193,7 @@
       "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
       "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
     ],
-    "notes": "R-439: Weymouth (town from the name). 10 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Weymouth_F.C. (read 2026-12-03): Weymouth, Dorset; founded 26 August 1890; nickname the Terras; terracotta colours; withdrew about 1928-29 over debts, folded for five years and reformed (football resumed 1947 after wartime requisition of the ground); earliest FA Cup mention on the page 1905-06, no 1893-97 tie. Same name as printed; identity implied by the name."
+    "notes": "R-439: Weymouth (town from the name). 10 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Weymouth_F.C. (read 2026-12-03): Weymouth, Dorset; founded 26 August 1890; nickname the Terras; terracotta colours; withdrew about 1928-29 over debts, folded for five years and reformed (football resumed 1947 after wartime requisition of the ground); earliest FA Cup mention on the page 1905-06, no 1893-97 tie. Same name as printed; identity implied by the name. | R-578: Founded 26 August 1890 in Weymouth (matches staged 1890); the article has no 1925-26 FA Cup text; the FA Cup page links Weymouth to it; folded for five years and reformed (years not printed) after 1928-29."
   },
   {
     "id": "wrockwardine-wood",
@@ -75004,9 +75105,28 @@
       "https://en.wikipedia.org/wiki/Boston_Town_F.C.",
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
     ],
-    "notes": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Boston (town from the name). Wikipedia Boston_Town_F.C. (read 2026-12-04): the 1964 club, renamed Boston Town in 1994; a hatnote names a \"Boston Town F.C. (1894)\" with no page read; not this club. Staged `boston` and `boston-united` are different records. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+    "notes": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Boston (town from the name). Wikipedia Boston_Town_F.C. (read 2026-12-04): the 1964 club, renamed Boston Town in 1994; a hatnote names a \"Boston Town F.C. (1894)\" with no page read; not this club. Staged `boston` and `boston-united` are different records. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-578: Boston, Lincolnshire; the 1925-26 FA Cup page links Boston Town to this article (not Boston United): formed 1894, called Boston Football Club after the First World War (Midland League 1921), \"Town\" re-adopted 1924, wound up June 1933 (Boston United was formed in its place). The article has no 1925-26 FA Cup text. R-578 (PM fold): dissolved 1933 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1894,
+    "nameHistory": [
+      {
+        "name": "Boston",
+        "from": 1921,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
+        ]
+      },
+      {
+        "name": "Boston Town",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
+        ]
+      }
+    ]
   },
   {
     "id": "bridgwater",
@@ -75933,9 +76053,28 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Wath_Athletic_F.C."
     ],
-    "notes": "R-523: 3 FA Cup tie rows in 1900-01, 2 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Wath (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. Not shown to be the same club as staged `wath-upon-dearne`: no link."
+    "notes": "R-523: 3 FA Cup tie rows in 1900-01, 2 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Wath (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. Not shown to be the same club as staged `wath-upon-dearne`: no link. | R-578: Wath-upon-Dearne, South Yorkshire; 1925-26 was the only time it reached the first round proper; dissolved 1934. R-578 (PM fold): dissolved 1934 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1878,
+    "nameHistory": [
+      {
+        "name": "Wath",
+        "from": 1878,
+        "to": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wath_Athletic_F.C."
+        ]
+      },
+      {
+        "name": "Wath Athletic",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wath_Athletic_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "west-croydon",
@@ -76567,9 +76706,11 @@
     "name": "Worcester City",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup",
+      "https://en.wikipedia.org/wiki/Worcester_City_F.C."
     ],
-    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder."
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder. | R-578: Formed 9 September 1902 in Worcester; article: 1925-26 reached the first round again and lost 2-0 to Kettering Town in a second replay.",
+    "founded": 1902
   },
   {
     "id": "woking",
@@ -78014,9 +78155,11 @@
     "name": "Blyth Spartans",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+      "https://en.wikipedia.org/wiki/Blyth_Spartans"
     ],
-    "notes": "R-562 minimal record: name as printed as a county cup finalist 1905-15 on the Northumberland Senior Cup page. No club page read: founding, town and ground not researched. Not the staged placeholder `blyth` (its note says no page ties it to Blyth Spartans). confidence placeholder."
+    "notes": "R-562 minimal record: name as printed as a county cup finalist 1905-15 on the Northumberland Senior Cup page. No club page read: founding, town and ground not researched. Not the staged placeholder `blyth` (its note says no page ties it to Blyth Spartans). confidence placeholder. | R-578: Blyth, Northumberland; founded September 1899 by Fred Stoker; the article has no 1922-23 or 1925-26 FA Cup text (North Eastern League champions 1922-23).",
+    "founded": 1899
   },
   {
     "id": "notts-magdala",
@@ -78160,36 +78303,85 @@
     "name": "West Stanley",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup",
+      "https://en.wikipedia.org/wiki/West_Stanley_F.C."
     ],
-    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper, reached through the sixth qualifying round (beat Rotherham County there); beat Gillingham 3-1 on 17 January 1920, lost 0-4 at Tottenham Hotspur in round 2 on 31 January 1920 (Tottenham named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper, reached through the sixth qualifying round (beat Rotherham County there); beat Gillingham 3-1 on 17 January 1920, lost 0-4 at Tottenham Hotspur in round 2 on 31 January 1920 (Tottenham named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder. | R-578: West Stanley, County Durham; 1919-20 round 2 (beat Gillingham 3-1, lost to Tottenham Hotspur); 1925-26 first round proper, lost 4-0 to Rochdale; folded 1959. R-578 (PM fold): dissolved 1959 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1889,
+    "nameHistory": [
+      {
+        "name": "Oakey's Lilywhites",
+        "from": 1889,
+        "to": 1896,
+        "sources": [
+          "https://en.wikipedia.org/wiki/West_Stanley_F.C."
+        ]
+      },
+      {
+        "name": "West Stanley",
+        "from": 1896,
+        "sources": [
+          "https://en.wikipedia.org/wiki/West_Stanley_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "castleford-town",
     "name": "Castleford Town",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup",
+      "https://en.wikipedia.org/wiki/Castleford_Town_F.C."
     ],
-    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); beat Hednesford Town 2-0 on 10 January 1920, lost 2-3 at Bradford (Park Avenue) in round 2 on 31 January 1920 (Bradford named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); beat Hednesford Town 2-0 on 10 January 1920, lost 2-3 at Bradford (Park Avenue) in round 2 on 31 January 1920 (Bradford named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder. | R-578: Castleford, West Yorkshire; 1919-20 second round (lost 3-2 to Bradford Park Avenue); dissolved 1936. R-578 (PM fold): dissolved 1936 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1907
   },
   {
     "id": "thornycrofts-woolston",
     "name": "Thornycrofts (Woolston)",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup",
+      "https://en.wikipedia.org/wiki/Thornycrofts_(Woolston)_F.C."
     ],
-    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); drew 0-0 at home with Burnley on 10 January 1920 and lost the replay 0-5 at Burnley on 13 January (Burnley named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); drew 0-0 at home with Burnley on 10 January 1920 and lost the replay 0-5 at Burnley on 13 January (Burnley named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder. | R-578: Woolston, Southampton; works side of John I. Thornycroft & Company, formed about 1910 (teams from the works from 1878 under earlier names); 1919-20 first round proper drew 0-0 with Burnley at Fratton Park, lost the replay 0-5; disbanded 1926 when the Veracity Ground was sold. R-578 (PM fold): dissolved 1926 as printed on the club page cited (no `dissolved` field in the schema)."
   },
   {
     "id": "eccles-united",
     "name": "Eccles United",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup"
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup",
+      "https://en.wikipedia.org/wiki/Eccles_United_F.C."
     ],
-    "notes": "R-564 minimal record: printed name in the 1920-21 FA Cup first round proper (sixth qualifying round winner); lost 1-5 at Southend United on 8 January 1921 (Southend named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+    "notes": "R-564 minimal record: printed name in the 1920-21 FA Cup first round proper (sixth qualifying round winner); lost 1-5 at Southend United on 8 January 1921 (Southend named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder. | R-578: Eccles, Greater Manchester; 1920-21 first round proper (lost 5-1 away to Southend United); wound up September 1929. R-578 (PM fold): dissolved 1929 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1901,
+    "nameHistory": [
+      {
+        "name": "Springfield Athletic",
+        "from": 1901,
+        "to": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      },
+      {
+        "name": "Eccles Borough",
+        "from": 1907,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      },
+      {
+        "name": "Eccles United",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "brantwood",
@@ -79525,9 +79717,11 @@
     "fullName": "Chilton Colliery Recreation",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+      "https://en.wikipedia.org/wiki/Chilton_Colliery_Recreation"
     ],
-    "notes": "R-574: table-only record: Chilton Colliery Recreation as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, rounds 1 and 2 and round 3 proper; lost 0-3 to South Shields in round 3). No club article read; nothing else stated."
+    "notes": "R-574: table-only record: Chilton Colliery Recreation as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, rounds 1 and 2 and round 3 proper; lost 0-3 to South Shields in round 3). No club article read; nothing else stated. | R-578: Chilton, County Durham; 1925-26 third round proper (beat Carlisle United and Rochdale, lost to South Shields); dissolved 1940 per the infobox. R-578 (PM fold): dissolved 1940 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1919
   },
   {
     "id": "lytham",
@@ -79535,9 +79729,11 @@
     "fullName": "Lytham",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+      "https://en.wikipedia.org/wiki/Lytham_F.C."
     ],
-    "notes": "R-574: table-only record: Lytham as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
+    "notes": "R-574: table-only record: Lytham as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated. | R-578: Lytham, Lancashire; Lytham Institute around 1900 to 1905-06, then Lytham again; 1925-26 was its first FA Cup entry (first round proper, lost 10-1 to Oldham Athletic); dissolved 1986. R-578 (PM fold): dissolved 1986 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1878
   },
   {
     "id": "horden-athletic",
@@ -79545,9 +79741,11 @@
     "fullName": "Horden Athletic",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+      "https://en.wikipedia.org/wiki/Horden_Athletic_F.C."
     ],
-    "notes": "R-574: table-only record: Horden Athletic as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
+    "notes": "R-574: table-only record: Horden Athletic as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated. | R-578: Horden, County Durham; the article prints 1907 as the founding and 1908 for the ground (inconsistent); 1925-26 first round, lost 3-2 at home to Darlington; renamed Horden Welfare in 1928. No dissolution year is printed for this club.",
+    "founded": 1907
   },
   {
     "id": "farnham-united-breweries",
@@ -79555,8 +79753,23 @@
     "fullName": "Farnham United Breweries",
     "country": "england",
     "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+      "https://en.wikipedia.org/wiki/Farnham_United_Breweries_F.C."
+    ],
+    "notes": "R-574: table-only record: Farnham United Breweries as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated. | R-578: Works side of the Farnham brewery; the article states no town (Farnham is from the name and the ground); 1925-26 first round proper (lost 10-1 to Swindon Town) was its only appearance at that stage; last recorded fixture March 1928. R-578 (PM fold): dissolved 1928 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1910
+  },
+  {
+    "id": "st-albans-city",
+    "name": "St Albans City",
+    "fullName": "St Albans City Football Club",
+    "country": "england",
+    "founded": 1908,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Albans_City_F.C.",
       "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
     ],
-    "notes": "R-574: table-only record: Farnham United Breweries as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
+    "notes": "R-578: St Albans, Hertfordshire; formed April 1908 (article; it names no former name and says \"For the club founded in 1881, see St Albans F.C.\"). The 1925-26 FA Cup page prints St Albans City (link St_Albans_City_F.C.) against Leyton in round 1. Not the staged `st-albans` (the Southern League Division Two side of 1897-99, folded 1899). The article has no 1925-26 FA Cup text."
   }
 ]
