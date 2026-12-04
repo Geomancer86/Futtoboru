@@ -31,16 +31,16 @@ R3,,pontypridd,cardiff-city,,,,,https://www.rsssf.org/tablesw/wal1915.html;print
 R3,,chester,oswestry-united,5,3,,,https://www.rsssf.org/tablesw/wal1915.html
 R3,,bangor,brymbo-institute,1,4,,,https://www.rsssf.org/tablesw/wal1915.html
 R3,,swansea-town,milford-town,,,,,https://www.rsssf.org/tablesw/wal1915.html;printed w/o (walkover); Swansea Town advance
-R3,,llanelly,ton-pentre,3,1,,,https://www.rsssf.org/tablesw/wal1915.html
+R3,,llanelli,ton-pentre,3,1,,,https://www.rsssf.org/tablesw/wal1915.html
 R3,,llandudno-fc,newtown,,,,,https://www.rsssf.org/tablesw/wal1915.html;printed w/o (walkover); Llandudno advance
 R3,,llandrindod-wells-fc,merthyr-town,,,,,https://www.rsssf.org/tablesw/wal1915.html;printed o/w (walkover); Merthyr Town advance
 R3,,wrexham,northern-nomads,4,1,,,https://www.rsssf.org/tablesw/wal1915.html
 QF,,brymbo-institute,wrexham,2,4,,,https://www.rsssf.org/tablesw/wal1915.html
 QF,,chester,llandudno-fc,2,2,,,https://www.rsssf.org/tablesw/wal1915.html
 QF,,swansea-town,pontypridd,2,1,,,"https://www.rsssf.org/tablesw/wal1915.html;home printed ""Swansea Rown"", read as Swansea Town"
-QF,,merthyr-town,llanelly,0,9,,,https://www.rsssf.org/tablesw/wal1915.html
+QF,,merthyr-town,llanelli,0,9,,,https://www.rsssf.org/tablesw/wal1915.html
 QFr,,chester,llandudno-fc,0,1,,,https://www.rsssf.org/tablesw/wal1915.html
-SF,,swansea-town,llanelly,1,0,,Swansea,https://www.rsssf.org/tablesw/wal1915.html
+SF,,swansea-town,llanelli,1,0,,Swansea,https://www.rsssf.org/tablesw/wal1915.html
 SF,,llandudno-fc,wrexham,1,3,,Llandudno,https://www.rsssf.org/tablesw/wal1915.html
 F,1915-04-10,wrexham,swansea-town,1,1,6000,"Racecourse, Wrexham",https://www.rsssf.org/tablesw/wal1915.html
 Fr,1915-04-25,wrexham,swansea-town,1,0,4000,"Ninian Park, Cardiff",https://www.rsssf.org/tablesw/wal1915.html

@@ -1,9 +1,9 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-RP0,,llanelly,mond-nickel-works,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0,,llanelli,mond-nickel-works,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
 RP0,,high-cross-stars,swansea-united,,,,,https://www.rsssf.org/tablesw/wal1912.html;printed o/w (walkover); Swansea United advance
 RP0,,barry-district,pontypridd,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
 RP0,,aberdare-athletic,rhymney,3,0,,,https://www.rsssf.org/tablesw/wal1912.html
-RP0r,,llanelly,mond-nickel-works,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0r,,llanelli,mond-nickel-works,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
 RP0r,,barry-district,pontypridd,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
 RP1,,llandudno-amateurs,bangor,5,2,,,https://www.rsssf.org/tablesw/wal1912.html
 RP1,,llandudno-junction-temperance,colwyn-bay-fc,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
@@ -14,7 +14,7 @@ RP1,,llanfyllin,summerhill,2,1,,,https://www.rsssf.org/tablesw/wal1912.html;prin
 RP1,,chirk,druids,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: Druids dismissed due to ineligible player
 RP1,,ruabon,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
 RP1,,aberdare-athletic,pontypridd,2,2,,,https://www.rsssf.org/tablesw/wal1912.html
-RP1,,swansea-united,llanelly,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: also reported 0-1
+RP1,,swansea-united,llanelli,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: also reported 0-1
 RP1,,risca-district,cardiff-corinthians,1,1,,,https://www.rsssf.org/tablesw/wal1912.html
 RP1,,tredegar,mardy,0,6,,,https://www.rsssf.org/tablesw/wal1912.html
 RP1r,,llanberis-united,carnarvon-united,2,6,,,https://www.rsssf.org/tablesw/wal1912.html
@@ -30,7 +30,7 @@ R1,,summerhill,rhos,2,2,,,https://www.rsssf.org/tablesw/wal1912.html
 R1,,chester,rhyl-1900,9,0,,,"https://www.rsssf.org/tablesw/wal1912.html;Rhyl lose here yet a Rhyl plays Round 3 (printed Rhyl 2-0 Johnstown): printed inconsistency kept, not resolved"
 R1,,saltney,northern-nomads,3,1,,,https://www.rsssf.org/tablesw/wal1912.html
 R1,,aberystwyth-town,7th-royal-welsh-fusiliers-newtown,5,3,,,https://www.rsssf.org/tablesw/wal1912.html
-R1,,mardy,llanelly,2,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,mardy,llanelli,2,0,,,https://www.rsssf.org/tablesw/wal1912.html
 R1,,cardiff-corinthians,pontypridd,2,4,,,https://www.rsssf.org/tablesw/wal1912.html
 R1r,,llandudno-amateurs,llandudno-junction-temperance,4,1,,,https://www.rsssf.org/tablesw/wal1912.html
 R1r,,summerhill,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
