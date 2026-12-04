@@ -79518,5 +79518,45 @@
       "https://www.rsssf.org/tablesw/wal1922.html"
     ],
     "notes": "R-570: Ystayfera, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "chilton-colliery-recreation",
+    "name": "Chilton Colliery Recreation",
+    "fullName": "Chilton Colliery Recreation",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "R-574: table-only record: Chilton Colliery Recreation as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, rounds 1 and 2 and round 3 proper; lost 0-3 to South Shields in round 3). No club article read; nothing else stated."
+  },
+  {
+    "id": "lytham",
+    "name": "Lytham",
+    "fullName": "Lytham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "R-574: table-only record: Lytham as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
+  },
+  {
+    "id": "horden-athletic",
+    "name": "Horden Athletic",
+    "fullName": "Horden Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "R-574: table-only record: Horden Athletic as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
+  },
+  {
+    "id": "farnham-united-breweries",
+    "name": "Farnham United Breweries",
+    "fullName": "Farnham United Breweries",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "R-574: table-only record: Farnham United Breweries as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, round 1 proper). No club article read; nothing else stated."
   }
 ]

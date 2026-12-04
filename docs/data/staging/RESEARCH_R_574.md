@@ -35,3 +35,10 @@ Ids: Manchester City `ardwick`, Manchester United `newton-heath`, Arsenal `royal
 1. Pack E 1926-27 and later (same method).
 2. Second Division dates from club season pages (Wikipedia pages of Sheffield Wednesday, Derby, Chelsea, Wolves, Swansea...).
 3. Third Division dates and FA Cup qualifying rounds 1925-26.
+
+## Fold (R-574, 2026-12-04)
+- `incoming/R-574/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

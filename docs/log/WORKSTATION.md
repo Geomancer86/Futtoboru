@@ -1180,3 +1180,4 @@
 - 2026-12-04 · MERGE (research) · R-571 · pack_ready takeover/pins + 424 men 1919-21 (validate 0 errors, age check 0, pytest subset 188); branch deleted (D49). CLAIM R-573 squads 1919-23.
 - 2026-12-04 · MERGE (research) · R-570 @ 691ca5d2 · Scottish 1922-25 + Welsh Cup 1919-25 (test conflict resolved; validate 0 errors, validate.py 0, pytest subset 213); branch deleted (D49). Opening PACK E (D56: 1925-39). CLAIM R-574 1925-26 foundation, R-575 squads 1923-25.
 - 2026-12-04 · MERGE (research) · R-573 @ 8897c0f0 · 973 men 1919-23, 61 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-576 squads 1921-23 finish.
+- 2026-12-04 · MERGE (research) · R-574 @ 3339039e · Pack E 1925-26 foundation, pack_ready to 1938-39 (validate 0 errors, validate.py 0, full pytest tools/data green); branch deleted (D49).
