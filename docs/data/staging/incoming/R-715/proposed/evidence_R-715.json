@@ -1,0 +1,1203 @@
+[
+ {
+  "person": "alan-maxwell-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "alan-maxwell-1865",
+  "club": "everton",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "alec-stewart-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "alex-latta-1867",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "alex-latta-1867",
+  "club": "everton",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "alf-milward-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 2,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "alf-milward-1865",
+  "club": "everton",
+  "season": "1893-94",
+  "caps": 2,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "alf-shelton-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "caps": 6,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   },
+   {
+    "kind": "cup-finalist",
+    "year": 1891,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+   "https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)"
+  ],
+  "notes": "caps: 6 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "alf-underwood-1869",
+  "club": "stoke",
+  "season": "1892-93",
+  "caps": 2,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "arthur-watson-1865-2",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "bill-rowley-1863",
+  "club": "stoke",
+  "season": "1892-93",
+  "caps": 2,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "bill-rowley-1863",
+  "club": "stoke",
+  "season": "1893-94",
+  "caps": 2,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "bob-howarth-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 4,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "cup-winner",
+    "year": 1889,
+    "competition": "FA Cup (Preston North End)",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)"
+  ],
+  "notes": "caps: 4 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "bob-howarth-1865",
+  "club": "everton",
+  "season": "1893-94",
+  "caps": 5,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "cup-winner",
+    "year": 1889,
+    "competition": "FA Cup (Preston North End)",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=50 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)"
+  ],
+  "notes": "caps: 5 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "bob-kelso-1863",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "charlie-bramley-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "charlie-parry-1869",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 3,
+  "capsCountry": "Wales",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/Charlie_Parry (international appearances table, each cap dated)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 3 Wales caps up to the last Wales match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "chris-charsley-1864",
+  "club": "small-heath",
+  "season": "1892-93",
+  "caps": 1,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 1 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "chris-charsley-1864",
+  "club": "small-heath",
+  "season": "1893-94",
+  "caps": 1,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 1 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "daniel-bruce-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "david-calderhead-1864",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   },
+   {
+    "kind": "cup-finalist",
+    "year": 1891,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+   "https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "david-hannah-1867",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "david-jardine-1867",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "david-jardine-1867",
+  "club": "everton",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "dennis-hodgetts-1863",
+  "club": "aston-villa",
+  "season": "1892-93",
+  "caps": 5,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1892,
+    "competition": "FA Cup",
+    "club": "aston-villa"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1892_FA_Cup_final (Aston Villa line-up)"
+  ],
+  "notes": "caps: 5 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "dickie-boyle-1869",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "dickie-boyle-1869",
+  "club": "everton",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "edgar-chadwick-1869",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 4,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 4 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "edgar-chadwick-1869",
+  "club": "everton",
+  "season": "1893-94",
+  "caps": 5,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 5 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "fay-harper-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "fred-geary-1868",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 2,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "fred-geary-1868",
+  "club": "everton",
+  "season": "1893-94",
+  "caps": 2,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "george-toone-1868",
+  "club": "notts-county",
+  "season": "1893-94",
+  "caps": 2,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "harry-daft-1866",
+  "club": "notts-county",
+  "season": "1893-94",
+  "caps": 5,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   },
+   {
+    "kind": "cup-finalist",
+    "year": 1891,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+   "https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)"
+  ],
+  "notes": "caps: 5 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "hope-robertson-1868",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "hughie-wilson-1869",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "jack-elliott-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "jack-elliott-1865",
+  "club": "everton",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "jack-hendry-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   },
+   {
+    "kind": "cup-finalist",
+    "year": 1891,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+   "https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "james-gillespie-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "james-logan-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "jimmy-hannah-1868",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "jimmy-millar-1871",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "joe-schofield-1865",
+  "club": "stoke",
+  "season": "1892-93",
+  "caps": 2,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "joe-schofield-1865",
+  "club": "stoke",
+  "season": "1893-94",
+  "caps": 2,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 2 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "john-auld-1862",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "john-campbell-1869",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "john-devey-1866",
+  "club": "aston-villa",
+  "season": "1892-93",
+  "caps": 1,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1892,
+    "competition": "FA Cup",
+    "club": "aston-villa"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1892_FA_Cup_final (Aston Villa line-up)"
+  ],
+  "notes": "caps: 1 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "john-gillespie-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "john-harvey-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "john-scott-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "johnny-holt-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "caps": 6,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 6 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "johnny-holt-1865",
+  "club": "everton",
+  "season": "1893-94",
+  "caps": 8,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ],
+  "notes": "caps: 8 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "michael-whitham-1867",
+  "club": "sheffield-united",
+  "season": "1892-93",
+  "caps": 1,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 1 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "ned-doig-1866",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "patrick-gordon-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   },
+   {
+    "kind": "champion",
+    "year": 1891,
+    "competition": "Football League",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+  ]
+ },
+ {
+  "person": "richard-williams-1865",
+  "club": "everton",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "cup-finalist",
+    "year": 1893,
+    "competition": "FA Cup",
+    "club": "everton"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+  ]
+ },
+ {
+  "person": "robert-smillie-1866",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ },
+ {
+  "person": "sam-donnelly-1865",
+  "club": "notts-county",
+  "season": "1893-94",
+  "honours": [
+   {
+    "kind": "cup-winner",
+    "year": 1894,
+    "competition": "FA Cup",
+    "club": "notts-county"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)"
+  ]
+ },
+ {
+  "person": "tom-porteous-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "caps": 1,
+  "capsCountry": "England",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=42 (England line-up, cap numbers as listed)",
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ],
+  "notes": "caps: 1 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "tommy-clare-1865",
+  "club": "stoke",
+  "season": "1892-93",
+  "caps": 3,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 3 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "tommy-clare-1865",
+  "club": "stoke",
+  "season": "1893-94",
+  "caps": 4,
+  "capsCountry": "England",
+  "source": [
+   "https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed)"
+  ],
+  "notes": "caps: 4 England caps up to the last England match of the season, as the cap numbers printed in the line-ups give them; honours year = year the season ended"
+ },
+ {
+  "person": "will-gibson-1865",
+  "club": "sunderland",
+  "season": "1892-93",
+  "honours": [
+   {
+    "kind": "champion",
+    "year": 1892,
+    "competition": "Football League",
+    "club": "sunderland"
+   },
+   {
+    "kind": "champion",
+    "year": 1893,
+    "competition": "Football League",
+    "club": "sunderland"
+   }
+  ],
+  "source": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)"
+  ]
+ }
+]
