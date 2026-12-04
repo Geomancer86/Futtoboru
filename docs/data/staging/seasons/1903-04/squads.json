@@ -762,7 +762,6 @@
       "harry-thickett-1865",
       "bernard-wilkinson-1878",
       "billy-foulke-1865",
-      "harry-thickett-sheffield-united-1865",
       "peter-boyle-1865-2",
       "harry-johnson-sheffield-united-1865",
       "ernest-needham-sheffield-united-1865",
@@ -875,7 +874,7 @@
       "mark-mellors-notts-county-1865",
       "walter-bull-notts-county-1865",
       "alfred-ward-notts-county-1865",
-      "william-ross-notts-county-1865"
+      "william-ross-1874"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4182, https://www.lfchistory.net/games/4188). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "trent-bridge"
@@ -890,7 +889,6 @@
       "harry-linacre-1880",
       "sammy-timmins-1865",
       "billy-shearman-1865",
-      "harry-linacre-nottingham-forest-1865",
       "charlie-craig-nottingham-forest-1865",
       "jim-iremonger-1865",
       "george-henderson-nottingham-forest-1865",
@@ -1074,7 +1072,7 @@
     "players": [
       "walter-robinson-1865",
       "bob-pollock-1865",
-      "james-blessington-1865-2"
+      "james-blessington-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players",
     "ground": "filbert-street"

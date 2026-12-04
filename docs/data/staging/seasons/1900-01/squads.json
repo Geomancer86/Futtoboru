@@ -641,7 +641,6 @@
       "fred-priest-1875",
       "bert-lipsham-1865",
       "billy-foulke-1865",
-      "harry-thickett-sheffield-united-1865",
       "harry-johnson-sheffield-united-1865",
       "tom-morren-1865",
       "ernest-needham-sheffield-united-1865",
@@ -680,7 +679,7 @@
   {
     "club": "stockport-county",
     "players": [
-      "william-smith-1875",
+      "william-smith-1865-7",
       "joe-butler-1879",
       "tom-chorlton-1882"
     ],
@@ -823,7 +822,7 @@
       "ted-mcdonald-notts-county-1865",
       "arthur-hadley-1865",
       "alf-warner-notts-county-1865",
-      "william-ross-notts-county-1865",
+      "william-ross-1874",
       "jack-morris-notts-county-1865",
       "ellis-gee-notts-county-1865"
     ],
@@ -915,7 +914,7 @@
   {
     "club": "nottingham-forest",
     "players": [
-      "harry-linacre-nottingham-forest-1865",
+      "harry-linacre-1880",
       "ted-peers-nottingham-forest-1865",
       "jim-iremonger-1865",
       "frank-forman-1875",

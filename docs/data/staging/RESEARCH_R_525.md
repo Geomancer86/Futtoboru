@@ -24,3 +24,9 @@ Branch `ws/R-R-525`, 2026-12-04. Pages read: the Wikipedia articles named per ro
 ## Next
 1. Scottish ids (Hearts, Hibernian, Celtic) William Smith/John Anderson-style numbered namesakes (`william-smith-1865-2` to `-6`, `-9`) are different clubs: audit with londonhearts pages.
 2. Remaining club-suffixed pairs from R-517/R-520 outside this list.
+
+## Fold (R-525, 2026-12-04)
+- `incoming/R-525/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

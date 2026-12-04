@@ -1127,3 +1127,4 @@
 - 2026-12-04 · MERGE (research) · R-520 @ 73af1c1b (147 men from lfchistory), R-522 @ a7dfee4f (664 FA Cup qualifying rows 1900-03; validate.py 0 errors, pytest 23 passed); branches deleted (D49). CLAIM R-523 qualifying clubs, R-524 Second Division squads 1899-1904.
 - 2026-12-04 · MERGE (research) · R-521 @ f380b794 · 156 Pack B births, 7 dedupes (validate 0 errors); branch deleted (D49). CLAIM R-525 Pack B identity audit.
 - 2026-12-04 · MERGE (research) · R-523 @ 3114023f · 115 qualifying clubs 1900-03 (validate 0 errors); branch deleted (D49). CLAIM R-526 new countries 1898-1905.
+- 2026-12-04 · MERGE (research) · R-525 @ f9fd30ce · 16 Pack B dedupes (Harry Johnson held probable; validate 0 errors); branch deleted (D49). CLAIM R-527 Scottish Cup 1898-1905.

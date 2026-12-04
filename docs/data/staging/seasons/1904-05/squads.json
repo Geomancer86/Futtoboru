@@ -582,7 +582,7 @@
       "martin-higgins-grimsby-town-1865",
       "langford-baker-grimsby-town-1865",
       "percy-turner-grimsby-town-1865",
-      "william-ross-grimsby-town-1865",
+      "william-ross-1874",
       "gordon-coles-grimsby-town-1865",
       "harry-phillips-grimsby-town-1865"
     ],
@@ -615,7 +615,7 @@
     "players": [
       "walter-robinson-1865",
       "bob-pollock-1865",
-      "james-blessington-1865-2",
+      "james-blessington-1865",
       "billy-bannister-1865",
       "jimmy-durrant-1865",
       "walter-smith-leicester-fosse-1865",
@@ -627,7 +627,6 @@
       "ike-evenson-leicester-fosse-1865",
       "arthur-mounteney-leicester-fosse-1865",
       "jack-sheffield-leicester-fosse-1865",
-      "jimmy-blessington-leicester-fosse-1865",
       "tommy-allsopp-leicester-fosse-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4232, https://www.lfchistory.net/games/4217). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
@@ -1198,13 +1197,13 @@
       "george-hall-gainsborough-trinity-1865",
       "bill-jenkinson-gainsborough-trinity-1865",
       "harry-hempshall-gainsborough-trinity-1865",
-      "billy-langham-gainsborough-trinity-1865",
+      "billy-langham-1876",
       "percy-milsom-gainsborough-trinity-1865",
       "alf-twigg-gainsborough-trinity-1865",
-      "frank-foxall-gainsborough-trinity-1865",
+      "frank-foxall-1865",
       "garnet-walkerdine-gainsborough-trinity-1865",
       "bill-floyd-gainsborough-trinity-1865",
-      "abraham-foxall-gainsborough-trinity-1865"
+      "abe-foxall-1865"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4238, https://www.lfchistory.net/games/4224). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
   },
@@ -1220,7 +1219,7 @@
       "kilty-cameron-glossop-north-end-1865",
       "everard-lawrence-glossop-north-end-1865",
       "joseph-irvine-glossop-north-end-1865",
-      "archie-goodall-glossop-north-end-1865",
+      "archie-goodall-derby-county-1865",
       "eddie-murphy-glossop-north-end-1865",
       "fred-spiksley-glossop-north-end-1865"
     ],
