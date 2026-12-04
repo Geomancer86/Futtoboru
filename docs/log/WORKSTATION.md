@@ -1191,3 +1191,4 @@
 - 2026-12-04 · MERGE · RULE-DIV @ 142a8f1a · league.divisions / promotion / reElectionBottom read via EraRules by SecondDivision, TestMatches, ReElectionManager, LeagueZones: the 1892 Second Division (12) and the 1893-98 test matches now happen in play (never did: params missing from baseline), automatic promotion from 1898; RuleDivTests (fixture era with automatic promotion in 1895); goldens unchanged. Local fast tier green + pytest tools/data 270/270 on the merged tree. Branch deleted (D49).
 - 2026-12-04 · NOTE · CAL-R1 merged by the D60 PM (batch with SCO-1890b, CHARITY-01, ERA-25); BOOK3PRO did RULE-WAGE + GRD-01 and holds RULE-FEE + PLACE-01; RAT-E1 waits on R-702
 - 2026-12-04 · DECISION · D63 world settings (WORLD_SETTINGS §11): 1-9 recommended, 10 GB-1 now; cards W-01..W-07 + W-13 on BOARD
+- 2026-12-04 · CLAIM · W-01, W-02 (D63)
