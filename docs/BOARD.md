@@ -18,13 +18,13 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
-| W-05: D63 meetings: bodies (IFAB, FA, League AGM), motions from pressures, votes, ±8-season bounds, 3 laws/body/yr; fills the per-game schedule in Living History | WORKSTATION | `ws/W-05` | 2026-12-04 |
+| W-07: D63 AI stance: each seat's vote from its own club state and era outlook (replaces W-05's simple stance), AI clubs adapt to passed laws, T-event purchase lag | WORKSTATION | `ws/W-07` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
 | W-01 (claimed WS) | World mode key and presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | Sonnet | none |
 | W-02 (claimed WS) | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
-| W-05 (claimed WS), W-07 | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
+| W-07 (claimed WS) | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
 | W-13 | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
 
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
