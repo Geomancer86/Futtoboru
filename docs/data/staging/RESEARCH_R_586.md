@@ -36,3 +36,13 @@ League clubs as in R-583 (`ardwick`, `newton-heath`, `royal-arsenal`, `small-hea
 1. Pack E 1938-39 (same method).
 2. Second Division dates from more club season pages; Third Division dates from club pages that print them.
 3. FA Cup qualifying rounds 1936-38 and cup-only club ties by page link.
+
+## Fold (R-586, 2026-12-04)
+- `incoming/R-586/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

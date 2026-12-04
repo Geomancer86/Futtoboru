@@ -3,7 +3,7 @@ R1,1937-11-27,darlington,scarborough,0,2,,,SRC:https://en.wikipedia.org/wiki/193
 R1,1937-11-27,afc-bournemouth,dartford,0,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1R,1937-12-01,dartford,afc-bournemouth,0,6,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,barrow,crewe-alexandra,0,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
-R1,1937-11-27,bristol-city,enfield,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
+R1,1937-11-27,bristol-city,enfield-1919,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup NOTE PM: id enfield-1919 (post-1919 club; R-587 split by the Enfield article)
 R1,1937-11-27,rochdale,lincoln-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1R,1937-12-01,lincoln-city,rochdale,2,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,watford,cheltenham-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
@@ -21,7 +21,7 @@ R1R,1937-12-06,accrington-stanley,lancaster-town,4,0,,,SRC:https://en.wikipedia.
 R1,1937-11-27,bristol-rovers,queens-park-rangers,1,8,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,northampton-town,cardiff-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,kings-lynn,bromley,0,4,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
-R1,1937-11-27,brighton-and-hove-albion,tunbridge-wells-rangers-fc,5,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
+R1,1937-11-27,brighton-and-hove-albion,tunbridge-wells-rangers,5,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup NOTE PM: id tunbridge-wells-rangers (merged by R-584)
 R1,1937-11-27,hull-city,scunthorpe-united,4,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,crystal-palace,kettering,2,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1R,1937-12-02,kettering,crystal-palace,0,4,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
@@ -31,7 +31,7 @@ R1,1937-11-27,burton-town,rotherham-united,1,1,,,SRC:https://en.wikipedia.org/wi
 R1R,1937-11-29,rotherham-united,burton-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,burslem-port-vale,gainsborough-trinity,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1R,1937-12-01,gainsborough-trinity,burslem-port-vale,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
-R1,1937-11-27,yeovil-and-petters-united,ipswich-town,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
+R1,1937-11-27,yeovil-town,ipswich-town,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R1,1937-11-27,dulwich-hamlet,aldershot,1,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1,1937-11-27,walker-celtic,bradford-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R1R,1937-12-01,bradford-city,walker-celtic,11,3,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
@@ -61,7 +61,7 @@ R2,1937-12-15,mansfield-town,lincoln-city,2,1,,,SRC:https://en.wikipedia.org/wik
 R2,1937-12-11,cardiff-city,bristol-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R2R,1937-12-15,bristol-city,cardiff-city,0,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R2,1937-12-11,newport-county,afc-bournemouth,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
-R2,1937-12-11,yeovil-and-petters-united,gainsborough-trinity,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
+R2,1937-12-11,yeovil-town,gainsborough-trinity,2,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R2,1937-12-11,walthamstow-avenue,southend-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R2,1937-12-11,rotherham-united,aldershot,1,3,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R3,1938-01-08,small-heath,blackpool,0,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
@@ -82,7 +82,7 @@ R3,1938-01-08,doncaster-rovers,sheffield-united,0,2,,,SRC:https://en.wikipedia.o
 R3,1938-01-08,tranmere-rovers,portsmouth,1,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R3,1938-01-08,tottenham-hotspur,blackburn-rovers,3,2,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R3,1938-01-08,brentford,fulham,3,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
-R3,1938-01-08,newton-heath,yeovil-and-petters-united,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
+R3,1938-01-08,newton-heath,yeovil-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R3,1938-01-08,norwich-city,aston-villa,2,3,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R3,1938-01-08,bradford-city,chesterfield-fc,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup
 R3R,1938-01-12,chesterfield-fc,bradford-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup

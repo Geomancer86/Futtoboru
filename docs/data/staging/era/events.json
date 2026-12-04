@@ -638414,5 +638414,32 @@
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
     ],
     "notes": "R-579: York City were elected to the Third Division North in 1929, replacing Ashington, who failed re-election after finishing 22nd in 1928-29 (City Ground list: \"Replaced With: York City\"; the Wikipedia League page marks Ashington \"Failed re-election\" and prints York City as the new team of 1929-30). The date 1 June 1929 is a placeholder (month certainty): no source read prints the meeting day, month or votes. York City first appear in docs/data/results_1929-30_third_north.csv (7th of 22)."
+  },
+  {
+    "id": "league-1938-new-member-ipswich-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-30",
+    "effective": "1938-05-30",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1938-new-member-ipswich-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "R-586: Ipswich Town were elected to the Football League on 30 May 1938 (Ipswich Town page), to the Third Division South, where they played from 1938-39; the City Ground list prints them as the club that replaced Gillingham, whose fifth re-election bid failed after finishing bottom of the Third Division South in 1937-38 (Gillingham page: returned to the Southern League). No vote counts printed."
   }
 ]

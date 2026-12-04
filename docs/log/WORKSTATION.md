@@ -1193,3 +1193,4 @@
 - 2026-12-04 · MERGE (research) · R-584 @ 9bd042cf · FA Cup ids 1926-32, 9 merges; PM fixed 3 leftover Yeovil refs and 11 CSV ids without a record (validate 0 errors, validate.py 0, pytest subset 227); branch deleted (D49). CLAIM R-587 FA Cup ids 1932-38.
 - 2026-12-04 · MERGE (research) · R-587 @ 905ee888 · FA Cup ids 1932-34 + open pairs, 5 merges, enfield split (validate 0 errors, CSV-id check clean); branch deleted (D49). CLAIM R-588 Pack E 1938-39.
 - 2026-12-04 · MERGE (research) · R-585 @ ac3b64a3 · Pack E 1934-36, all tables exact; merged ids repointed (validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-586 @ 481ff198 · Pack E 1936-38; merged/split ids applied (validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-589 Scottish 1925-32, R-590 new countries 1925-39.

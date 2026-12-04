@@ -2,7 +2,7 @@ round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,1936-11-28,dartford,peterborough-united,3,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,afc-bournemouth,harwich-and-parkeston,5,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,barrow,mansfield-town,0,4,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R1,1936-11-28,bath-city,tunbridge-wells-rangers-fc,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R1,1936-11-28,bath-city,tunbridge-wells-rangers,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id tunbridge-wells-rangers (merged by R-584)
 R1,1936-11-28,walsall,scunthorpe-united,3,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,crewe-alexandra,rochdale,5,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,lincoln-city,new-brighton,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
@@ -26,7 +26,7 @@ R1,1936-11-28,frickley-colliery,southport-central,0,2,,,SRC:https://en.wikipedia
 R1,1936-11-28,burton-town,wigan-athletic,5,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,halifax-town,darlington,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,newport-county,bristol-city,3,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R1,1936-11-28,yeovil-and-petters-united,worthing,4,3,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R1,1936-11-28,yeovil-town,worthing,4,3,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R1,1936-11-28,ryde-sports,new-brompton,1,5,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,walthamstow-avenue,northampton-town,6,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,corinthians,bristol-rovers,0,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
@@ -35,17 +35,17 @@ R1,1936-11-28,rotherham-united,hartlepools-united,4,4,,,SRC:https://en.wikipedia
 R1R,1936-12-02,hartlepools-united,rotherham-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,aldershot,millwall-athletic,1,6,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R1,1936-11-28,south-shields,notts-county,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R1,1936-11-28,boston-united,spennymoor,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R1R,1936-12-02,spennymoor,boston-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R1,1936-11-28,boston-united,spennymoor-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id spennymoor-united (the page prints [[Spennymoor United]]; R-587 verdict)
+R1R,1936-12-02,spennymoor-united,boston-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id spennymoor-united (the page prints [[Spennymoor United]]; R-587 verdict)
 R2,1936-12-12,reading,newport-county,7,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R2,1936-12-12,walsall,yeovil-and-petters-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R2R,1936-12-16,yeovil-and-petters-united,walsall,0,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R2,1936-12-12,walsall,yeovil-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
+R2R,1936-12-16,yeovil-town,walsall,0,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R2,1936-12-12,crewe-alexandra,hartlepools-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R2R,1936-12-16,hartlepools-united,crewe-alexandra,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R2,1936-12-12,lincoln-city,oldham-athletic,2,3,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R2,1936-12-12,wrexham,new-brompton,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R2,1936-12-12,ipswich-town,spennymoor,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R2,1936-12-12,accrington-stanley,tunbridge-wells-rangers-fc,1,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R2,1936-12-12,ipswich-town,spennymoor-united,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id spennymoor-united (the page prints [[Spennymoor United]]; R-587 verdict)
+R2,1936-12-12,accrington-stanley,tunbridge-wells-rangers,1,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id tunbridge-wells-rangers (merged by R-584)
 R2,1936-12-12,bristol-rovers,southport-central,2,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R2,1936-12-12,south-liverpool,queens-park-rangers,0,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R2,1936-12-12,shildon,dartford,0,3,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
@@ -71,7 +71,7 @@ R3,1937-01-16,aston-villa,burnley,2,3,,,SRC:https://en.wikipedia.org/wiki/1936%E
 R3,1937-01-16,sheffield-wednesday,burslem-port-vale,2,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R3,1937-01-16,wolverhampton-wanderers,middlesbrough,6,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R3,1937-01-16,crewe-alexandra,plymouth-argyle,0,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
-R3,1937-01-16,west-bromwich-albion,spennymoor,7,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
+R3,1937-01-16,west-bromwich-albion,spennymoor-united,7,1,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup NOTE PM: id spennymoor-united (the page prints [[Spennymoor United]]; R-587 verdict)
 R3,1937-01-16,luton-town,blackpool,3,3,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R3R,1937-01-20,blackpool,luton-town,1,2,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
 R3,1937-01-16,everton,afc-bournemouth,5,0,,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup
