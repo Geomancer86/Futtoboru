@@ -1125,3 +1125,4 @@
 - 2026-12-04 · CLAIM · ERA-94 · D60 P1: Pack A laws epoch 1891-1902 (referee control 1894, nets, 1902 area, keeper handling) in both engines + CAL
 - 2026-12-04 · CLAIM · MC-01 · D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB
 - 2026-12-04 · CLAIM · UX-02 · D60 P4: sortable/filterable table helper, wired to the main list screens
+- 2026-12-04 · CLAIM · RIV-01 · D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same
