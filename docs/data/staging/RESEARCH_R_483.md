@@ -43,3 +43,7 @@ Only date, attendance and source cells changed (columns compared row by row agai
 ## Gaps and next
 - 147 rows still undated: pairs where neither club has a footballsite page and no club season page exists (1897-98 first: Blackburn, Bolton, Bury, Derby, Notts County, Preston, Sheffield Wednesday, West Brom among themselves, 56 rows; 1895-96 second 31 rows incl. Burton clubs, Crewe, Grimsby, Lincoln, Port Vale, Burton Swifts among themselves; others smaller).
 - Attendance: only 1895-96 and 1896-97 First Division (446). Not read: stevesfootballstats 1893-94 and 1894-95 first pages (23 and 29 empty crowds), Everton Chronicles 1893-98.
+
+## Fold (R-483, 2026-12-03)
+- `incoming/R-483/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
