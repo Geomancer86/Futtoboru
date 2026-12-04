@@ -372,8 +372,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     /** PITCH-01b: the engine's ground for the fixture: its pitch's size under the Laws and kit of its season. */
     public static com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitchParams(MatchFixture fixture) {
         com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = pitchOf(fixture);
-        int year = fixture.kickOff() == null ? 1888 : Math.max(1888, seasonStartYear(fixture.kickOff()));
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(year, p.lengthYd(), p.widthYd());
+        if (fixture.kickOff() == null) {
+            return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(1888, p.lengthYd(), p.widthYd());
+        }
+        // ERA-94: nets and markings (twelve-yard line 1891, penalty area 1902) from the era data of the match's day
+        java.time.LocalDate date = fixture.kickOff().toLocalDate();
+        if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
+            date = java.time.LocalDate.of(1888, 7, 1);
+        }
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(era().at(date), p.lengthYd(), p.widthYd());
     }
 
     /**

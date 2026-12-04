@@ -106,11 +106,8 @@ class EraEventSchedulerTests extends BaseTest {
     @Test
     void everyEventHasEnglishAndSpanishText() throws Exception {
         for (String bundle : new String[] { "en_uk", "en_us", "sp_sp", "sp_la" }) {
-            Properties p = new Properties();
-            try (java.io.InputStream in = getClass().getResourceAsStream("/mods/language/BaseBundle_" + bundle
-                    + ".properties")) {
-                p.load(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8));
-            }
+            // the bundle as the game sees it: base, the language's fragments, then the English (UK) fragments
+            Properties p = com.rndmodgames.localization.BundleFragments.builtIn(bundle);
             for (EraProfile.Event e : EraProfile.loadDefault().events()) {
                 for (String part : new String[] { ".title", ".body" }) {
                     String v = p.getProperty(e.messageKey() + part);

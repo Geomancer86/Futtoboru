@@ -194,6 +194,11 @@
         "param": "rules.penaltyAwardShare",
         "op": "set",
         "value": 0.2
+      },
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "LINE_1891"
       }
     ],
     "message": {
@@ -206,7 +211,7 @@
       "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ],
-    "notes": "CAL-E: the 1891 law gave the kick only for intentional tripping, holding or handling within 12 yards, on appeal; rules.penaltyAwardShare (the share of zone fouls the referee punishes with a kick) is a D30 placeholder value tuned to the instant result's rate (about 0.24 kicks a match) until research gives a band."
+    "notes": "CAL-E: the 1891 law gave the kick only for intentional tripping, holding or handling within 12 yards, on appeal; rules.penaltyAwardShare (the share of zone fouls the referee punishes with a kick) is a D30 placeholder value tuned to the instant result's rate (about 0.24 kicks a match) until research gives a band. ERA-94: rules.penaltyArea LINE_1891 = the 12-yard lines across the pitch, the 6-yard semicircles from each post and the 10-yard centre circle (Law 1, 1891-1901); the kick from any point on the line (the engine takes it level with the goal)."
   },
   {
     "id": "ifab-1891-referee-linesmen",
@@ -395,6 +400,30 @@
     "notes": "VOICE-ERA (D30 placeholder): no source dates when clubs began passing word through the captain at stoppages; the secretary-manager and trainer on the touchline grew through the 1890s. Value 1 = orders through the captain at any dead ball (VoiceParams.benchOrders)."
   },
   {
+    "id": "ifab-1895-referee-full-control",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1895-06-17",
+    "effective": "1895-09-01",
+    "effects": [
+      {
+        "param": "rules.refereeFullControl",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1895-referee-full-control",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikisource.org/wiki/Laws_of_the_Game_(1895)",
+      "https://en.wikisource.org/wiki/Laws_of_the_Game_(1896)"
+    ],
+    "notes": "ERA-94: the referee's full control, no appeal needed. The IFAB meeting at Glasgow on 17 June 1895 struck 'without any appeal' from Law 12 and replaced 'an appeal for any supposed infringement' with 'a supposed infringement' in Law 14 (in force from 1895-96); 'on appeal' went from the penalty law in June 1896. The lane brief said 1894; the Law texts date it 1895. Engine: the referee whistles a clear infringement nobody appealed (LawsParams.refereeOwnCallShare) and needs no shout to be heard."
+  },
+  {
     "id": "ifab-1897-eleven-players",
     "kind": "rule",
     "authority": "ifab",
@@ -561,6 +590,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1902-penalty-area",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1902-06-01",
+    "effective": "1902-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "BOX_1902"
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1902-penalty-area",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+      "https://en.wikipedia.org/wiki/Penalty_area"
+    ],
+    "notes": "ERA-94: the goal area (6 yd) and penalty area (18 yd deep, 44 yd wide) as rectangles and the penalty spot 12 yd out replace the 12-yard lines and the 6-yard semicircles. Penalty_area on Wikipedia gives 1901 for the reduction; Laws of the Game and Penalty kick give 1902 (used). The keeper still handles anywhere in his own half until 1912 (ifab-1912-keeper-penalty-area)."
   },
   {
     "id": "ifab-1903-direct-free-kicks",
