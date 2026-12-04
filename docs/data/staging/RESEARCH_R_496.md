@@ -33,3 +33,18 @@ Only matches where the page names a scorer for every goal and the score matches 
 1. Everton 1897-98 Feb to Apr 1898 (9 matches) and Dec/Jan remainder from Everton Chronicles.
 2. A dated fixture source for 1897-98 First Division (56 undated, 221 no crowd); none free found.
 3. Second Division crowds: no free match-by-match source found.
+
+## Fold (R-496, 2026-12-04)
+- `incoming/R-496/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/scorers_1893-98_R-496.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)
+  - proposed/scorers_1893-98_R-496.json: an incoming record has no id (appended unchanged)

@@ -21,3 +21,9 @@ All 36 slugs in RESEARCH_R_491.md's "No club record" list still had none in stag
 ## Next
 1. Wikipedia pass over the Welsh clubs with pages (Mold Alexandra, Buckley, Holywell, Caergwrle Town, Newport (Salop) etc.) and the Irish Cup "North End" / Derry clubs through Derry City histories.
 2. Decide `rhyl-town` = `rhyl` and `swansea` = `swansea-association` by a dedupe row once a source states it.
+
+## Fold (R-494, 2026-12-04)
+- `incoming/R-494/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 36 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
