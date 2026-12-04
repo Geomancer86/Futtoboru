@@ -1,0 +1,408 @@
+[
+  {
+    "id": "frank-piercy-1880",
+    "firstName": "Frank",
+    "lastName": "Piercy",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Piercy",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds middlesbrough) covering 1899-1900; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-allport-1873",
+    "firstName": "Harry",
+    "lastName": "Allport",
+    "born": "1873",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Allport",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds middlesbrough) covering 1899-1900; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-stott-1870",
+    "firstName": "James",
+    "lastName": "Stott",
+    "born": "1870-11-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stott",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds middlesbrough) covering 1899-1900; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "peter-mccracken-1869",
+    "firstName": "Peter",
+    "lastName": "McCracken",
+    "born": "1869-10-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+    ],
+    "notes": "R-508: Wikipedia infobox span covering 1899-1900; birth from the article. Nationality from the article (born in Scotland)."
+  },
+  {
+    "id": "andrew-ramsey-1877",
+    "firstName": "Andrew",
+    "lastName": "Ramsey",
+    "born": "1877",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Ramsey_(footballer)"
+    ],
+    "notes": "R-508: Wikipedia infobox span covering 1899-1900; birth from the article. Nationality from the article (born in Scotland)."
+  },
+  {
+    "id": "jack-birchall-1876",
+    "firstName": "Jack",
+    "lastName": "Birchall",
+    "born": "1876",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Birchall",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds blackpool) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alfred-boulton-1879",
+    "firstName": "Alfred",
+    "lastName": "Boulton",
+    "born": "1879",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Boulton",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds blackpool) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "lorenzo-evans-1878",
+    "firstName": "Lorenzo",
+    "lastName": "Evans",
+    "born": "1878-03-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lorenzo_Evans",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds blackpool) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-burden-blackpool-1865",
+    "firstName": "John",
+    "lastName": "Burden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: named with his full name in the Wikipedia 1900-01 Blackpool season page player table (League appearances). Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "james-baxendale-blackpool-1865",
+    "firstName": "James",
+    "lastName": "Baxendale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: named with his full name in the Wikipedia 1900-01 Blackpool season page player table (League appearances). Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "geordie-anderson-blackpool-1865",
+    "firstName": "Geordie",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: named with his full name in the Wikipedia 1900-01 Blackpool season page player table (League appearances). Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "thomas-speight-blackpool-1865",
+    "firstName": "Thomas",
+    "lastName": "Speight",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: named with his full name in the Wikipedia 1900-01 Blackpool season page player table (League appearances). Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "thomas-taylor-blackpool-1865",
+    "firstName": "Thomas",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: named with his full name in the Wikipedia 1900-01 Blackpool season page player table (League appearances). Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "william-smith-1875",
+    "firstName": "William",
+    "lastName": "Smith",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_Smith",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds stockport-county) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-butler-1879",
+    "firstName": "Joe",
+    "lastName": "Butler",
+    "born": "1879",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Butler_(footballer,_born_1879)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds stockport-county) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-chorlton-1882",
+    "firstName": "Tom",
+    "lastName": "Chorlton",
+    "born": "1882-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Chorlton",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds stockport-county) covering 1900-01; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-flynn-1875",
+    "firstName": "Jack",
+    "lastName": "Flynn",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Flynn",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds bristol-city) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-jay-1879",
+    "firstName": "Jimmy",
+    "lastName": "Jay",
+    "born": "1879-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jay",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds bristol-city) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-robertson-1873",
+    "firstName": "James",
+    "lastName": "Robertson",
+    "born": "1873",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Robertson_(footballer,_born_1873)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds bristol-city) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-connor-1877",
+    "firstName": "Joe",
+    "lastName": "Connor",
+    "born": "1877-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Connor_(footballer,_born_1877)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds bristol-city) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-lewis-1881",
+    "firstName": "John",
+    "lastName": "Lewis",
+    "born": "1881-08-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Lewis_(footballer,_born_1881)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds burton-united) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-joyce-1877",
+    "firstName": "John",
+    "lastName": "Joyce",
+    "born": "1877-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Joyce_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds burton-united) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-jones-1878",
+    "firstName": "Arthur",
+    "lastName": "Jones",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Jones_(footballer,_born_1878)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-price-1877",
+    "firstName": "Jack",
+    "lastName": "Price",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Price_(footballer,_born_1877)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-goodson-1880",
+    "firstName": "Len",
+    "lastName": "Goodson",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Goodson",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1901-02; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-eggett-doncaster-rovers-1865",
+    "firstName": "Jack",
+    "lastName": "Eggett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players"
+    ],
+    "notes": "R-508: Wikipedia List of Doncaster Rovers players: career years cover 1901-02. Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ellis-wright-doncaster-rovers-1865",
+    "firstName": "Ellis",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players"
+    ],
+    "notes": "R-508: Wikipedia List of Doncaster Rovers players: career years cover 1901-02. Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "billy-longden-doncaster-rovers-1865",
+    "firstName": "Billy",
+    "lastName": "Longden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players"
+    ],
+    "notes": "R-508: Wikipedia List of Doncaster Rovers players: career years cover 1901-02. Nationality unsourced: England used as the staged default. No birth source: 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "billy-law-1882",
+    "firstName": "Billy",
+    "lastName": "Law",
+    "born": "1882",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Law",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1904-05; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-thorpe-1881",
+    "firstName": "Tommy",
+    "lastName": "Thorpe",
+    "born": "1881-05-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Thorpe",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1904-05; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-shinner-1877",
+    "firstName": "James",
+    "lastName": "Shinner",
+    "born": "1877-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Shinner",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1904-05; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-hyde-1876",
+    "firstName": "Len",
+    "lastName": "Hyde",
+    "born": "1876-05-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Hyde",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-508: Wikidata P54 span (full statement, club list holds doncaster-rovers) covering 1904-05; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default."
+  }
+]
