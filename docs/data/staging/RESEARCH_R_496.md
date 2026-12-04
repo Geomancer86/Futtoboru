@@ -98,3 +98,7 @@ Columns: date, home, away, score, CSV crowd, stevesfootballstats crowd.
 ### results_1891-92, results_1892-93_second, all facup files: no differing figure.
 
 R-493's still-open crowd conflicts (Everton v Notts 1891-01-03, WBA v Sunderland 1890-09-20, WBA v Notts 1890-01-04) appear in the lists above (12000 v 13000, 8537 v 7000, 4700 v 1500); the CSV is unchanged.
+
+## Fold (R-496, 2026-12-04)
+- `incoming/R-496/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
