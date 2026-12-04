@@ -1,0 +1,134 @@
+[
+  {
+    "kind": "club",
+    "id": "accrington",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1891-92 (R-456): red jerseys (red since 1880), knickers serge blue 1888 to 1892 (Wikipedia: 'changing the knickers to serge blue from 1888 to 1892'); 1892-93 not stated",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "aston-villa",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456), conflict: club minute 8 Nov 1886 ordered chocolate and sky blue shirts ('the chocolate colour later became claret', undated); a footnote says Villa are believed to have adopted claret and blue in 1888. Black jerseys with Lion Rampant 1880 to c.1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "burnley",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): 1890-91 all-blue shirt adopted before the season, changed to all-white mid-season; white shirts with a blue sash (crest) from Dec 1887; royal arms worn regularly until 1894-95. 1888-89, 1889-90 and 1891-93 shirt colour not stated (first eight years 1882-90 'various permutations of blue and white')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "everton",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1892-93 (R-456): salmon pink and dark blue striped shirts with dark blue shorts when the club moved to Goodison Park in 1892; 1888-92 not stated on the page",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate-and-blue halved shirts 1880 to 1890 (1888-89, 1889-90); black-and-white striped shirts first worn 1890, black and white adopted 1890 (1890-91 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "stoke",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed.",
+    "new": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed. | Colours (R-456): red and white stripes settled 1883 (1888-89 to 1890-91 by implication); from 1891 the League allowed one club one strip style, so 1891 to 1908 Stoke used a variety of kits, plain maroon the most common (1891-92, 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "west-bromwich-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): blue and white stripes from 1885-86 (then a lighter blue), so 1888-89 to 1892-93 by implication; change strip of white jerseys with black shorts worn 'as long ago as the 1890s' (no season printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "nottingham-forest",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456): Garibaldi red, official colours since 1865 ('have worn red since the club's foundation in 1865')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "long-eaton-rangers",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): white shirts with red trimmings from 1887 (1888-89 to 1891-92); trimmings blue by 1893; original halved chocolate and sky blue shirt, white knickers, dark socks",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "grimsby-town",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate brown and blue quartered shirts from 1884; 1884 to 1910 various colours, most commonly pale blue and chocolate brown, with white shorts and black socks (1888-89 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "crewe-alexandra",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1895-96 (R-456): white shirts and blue shorts from 1886 to 1896",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "sunderland-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): dark blue and white, originally striped shirts; start of 1889-90 white shirts and dark blue knickers, new striped shirts in September 1889; Alliance matches white shirts, change kit dark blue shirts and black knickers; all blue by 1890-91",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  }
+]
