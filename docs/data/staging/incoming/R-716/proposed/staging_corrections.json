@@ -1,0 +1,1322 @@
+[
+ {
+  "kind": "person",
+  "id": "noel-edwards-wrexham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-11-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Noel_Edwards"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Noel Edwards' and bold full name 'Joseph Noel Edwards'; page club years Wrexham 1921-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "noel-edwards-wrexham-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Noel_Edwards"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "archie-longmuir-wrexham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-04-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Archie_Longmuir"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Archie Longmuir' and bold full name 'Archibald McDonald Longmuir'; page club years Wrexham 1924-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "archie-longmuir-wrexham-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Archie_Longmuir"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-lyons-wrexham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-09-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Lyons_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jimmy Lyons' and bold full name 'James Lyons'; page club years Wrexham 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-lyons-wrexham-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Lyons_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tom-brelsford-rotherham-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-04-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Brelsford"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Tom Brelsford' and bold full name 'Thomas William Brelsford'; page club years Rotherham United 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "tom-brelsford-rotherham-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Brelsford"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-lee-rotherham-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-11-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Lee_(footballer,_born_1890)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jack Lee' and bold full name 'John Lee'; page club years Rotherham United 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jack-lee-rotherham-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Lee_(footballer,_born_1890)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-dougall-coventry-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-09-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Dougall"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jimmy Dougall' and bold full name 'James Hendry Dougall'; page club years Coventry City 1919-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-dougall-coventry-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Dougall"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-bellas-coventry-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-09-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Bellas"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jack Bellas' and bold full name 'John Edward Bellas'; page club years Coventry City 1924-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jack-bellas-coventry-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Bellas"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jerry-best-coventry-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-08-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerry_Best_(footballer,_born_1897)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jerry Best' and bold full name 'Jeremiah Best'; page club years Coventry City 1920-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jerry-best-coventry-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerry_Best_(footballer,_born_1897)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "fred-herbert-coventry-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-10-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Herbert_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Fred Herbert' and bold full name 'Frederick Herbert'; page club years Coventry City 1922-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "fred-herbert-coventry-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Herbert_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joe-rowley-coventry-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899-10-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Rowley_(footballer,_born_1899)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Joe Rowley' and bold full name 'Joseph Rowley'; page club years Coventry City 1922-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "joe-rowley-coventry-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Rowley_(footballer,_born_1899)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-bertram-rochdale-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-12-31",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Bertram"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Bertram' and bold full name 'William Bertram'; page club years Rochdale 1925-1931 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-bertram-rochdale-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Bertram"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "willie-brown-rochdale-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-11-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Brown_(footballer,_born_1900)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Willie Brown (page title; infobox 'William ( Bill ) Brown')' and bold full name 'William John Brown'; page club years Rochdale 1925-1928 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "willie-brown-rochdale-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Brown_(footballer,_born_1900)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "fred-binks-walsall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Binks"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Fred Binks' and bold full name 'George Frederick Binks'; page club years Walsall 1922-1927 cover the staged seasons; born as printed (month only)"
+ },
+ {
+  "kind": "person",
+  "id": "fred-binks-walsall-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Binks"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joe-daly-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-12-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Daly_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Joe Daly' and bold full name 'Joseph Daly'; page club years Notts County 1920-1927 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "joe-daly-notts-county-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Daly_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-mcleod-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-06-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_McLeod"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy McLeod' and bold full name 'William McLeod'; page club years Notts County 1919-1921 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-mcleod-notts-county-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_McLeod"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-gibson-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-12-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tommy_Gibson"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Tommy Gibson' and bold full name 'Thomas Gibson'; page club years Notts County 1919-1923 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-gibson-notts-county-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tommy_Gibson"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tom-lilley-hartlepools-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899-12-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Lilley"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Tom Lilley' and bold full name 'Thomas Lilley'; page club years Hartlepools United 1924-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "tom-lilley-hartlepools-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Lilley"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-best-hartlepools-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-09-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Best"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bobby Best' and bold full name 'Robert Best'; page club years Hartlepools United 1924-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-best-hartlepools-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Best"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "harry-wensley-hartlepools-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-06-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Wensley"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Harry Wensley' and bold full name 'Henry Wensley'; page club years Hartlepools United 1925-1927 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "harry-wensley-hartlepools-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Wensley"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bob-scorer-wigan-borough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-10-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Scorer"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bob Scorer' and bold full name 'Robert Scorer'; page club years Wigan Borough 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bob-scorer-wigan-borough-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Scorer"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-salt-wigan-borough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-02-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Salt"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Ernie Salt' and bold full name 'Ernest Salt'; page club years Wigan Borough 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-salt-wigan-borough-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Salt"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "pat-nelis-wigan-borough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-10-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pat_Nelis"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Pat Nelis' and bold full name 'Patrick Nelis'; page club years Wigan Borough 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "pat-nelis-wigan-borough-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pat_Nelis"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "arthur-gale-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1904-11-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Gale"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Arthur Gale' and bold full name 'Arthur Reuben Gale'; page club years Bury 1925-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "arthur-gale-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Gale"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-spaven-nottingham-forest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-11-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Spaven"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jack Spaven' and bold full name 'John Richard Spaven'; page club years Nottingham Forest 1919-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jack-spaven-nottingham-forest-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Spaven"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "percy-barratt-nottingham-forest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-10-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Percy_Barratt"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Percy Barratt' and bold full name 'Percy Marriott Barratt'; page club years Nottingham Forest 1919-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "percy-barratt-nottingham-forest-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Percy_Barratt"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "willie-russell-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1901-12-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Russell"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Willie Russell' and bold full name 'William Fraser Russell'; page club years Preston North End 1925-1931 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "willie-russell-preston-north-end-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willie_Russell"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tom-gillespie-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1901-02-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Gillespie"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Tom Gillespie' and bold full name 'Thomas Bennett Gillespie'; page club years Preston North End 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "tom-gillespie-preston-north-end-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Gillespie"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "laurie-crown-south-shields-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-02-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurie_Crown"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Laurie Crown' and bold full name 'Lawrence Crown'; page club years South Shields 1922-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "laurie-crown-south-shields-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurie_Crown"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bill-bocking-stockport-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1902-06-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Bocking"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bill Bocking' and bold full name 'William Bocking'; page club years Stockport County 1924-1931 and 1934-1938 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bill-bocking-stockport-county-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Bocking"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bert-duffield-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-03-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bert_Duffield"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bert Duffield' and bold full name 'Albert Duffield (commonly known as Bert Duffield)'; page club years Bradford (Park Avenue) 1925-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bert-duffield-bradford-park-avenue-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bert_Duffield"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-poyntz-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-03-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Poyntz"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Poyntz' and bold full name 'William Ivor Poyntz'; page club years Bradford (Park Avenue) 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-poyntz-bradford-park-avenue-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Poyntz"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-gadsden-halifax-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-12-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Gadsden"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Ernie Gadsden' and bold full name 'Ernest Gadsden'; page club years Halifax Town 1925-1928 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-gadsden-halifax-town-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Gadsden"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "wilf-yates-crewe-alexandra-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-11-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilf_Yates"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Wilf Yates' and bold full name 'Wilfred James Yates'; page club years Crewe Alexandra 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "wilf-yates-crewe-alexandra-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilf_Yates"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-tonner-clapton-orient-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-02-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Tonner"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jack Tonner' and bold full name 'John Tonner'; page club years Clapton Orient 1919-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jack-tonner-clapton-orient-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Tonner"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-moffatt-portsmouth-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-06-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Moffatt"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Moffatt' and bold full name 'William John Moffatt'; page club years Portsmouth 1925-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-moffatt-portsmouth-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Moffatt"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "walter-gummery-accrington-stanley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-05-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Gummery"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Walter Gummery' and bold full name 'Walter Harry Gummery'; page club years Accrington Stanley 1925-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "walter-gummery-accrington-stanley-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Gummery"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-stokoe-durham-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-07-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Stokoe"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jimmy Stokoe' and bold full name 'James Stokoe'; page club years Durham City 1923-1928 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-stokoe-durham-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Stokoe"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jackie-stephenson-durham-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899-06-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jackie_Stephenson"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jackie Stephenson' and bold full name 'John Stephenson'; page club years Durham City 1924-1928 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jackie-stephenson-durham-city-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jackie_Stephenson"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "kenny-campbell-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-09-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kenny_Campbell"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Kenny Campbell' and bold full name 'Kenneth Campbell'; page club years Leicester City 1925-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "kenny-campbell-leicester-fosse-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kenny_Campbell"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "albert-godderidge-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1902-05-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Godderidge"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Albert Godderidge' and bold full name 'Albert Edward Godderidge'; page club years Leicester City 1923-1927 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "albert-godderidge-leicester-fosse-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Godderidge"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "len-hughes-burnley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899-02-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Len_Hughes"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Len Hughes' and bold full name 'Leonard Chester Hughes'; page club years Burnley 1924-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "len-hughes-burnley-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Len_Hughes"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "wally-webster-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-05-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wally_Webster"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Wally Webster' and bold full name 'Walter George Webster'; page club years Sheffield United 1925-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "wally-webster-sheffield-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wally_Webster"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "sandy-cochrane-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-08-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sandy_Cochrane"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Sandy Cochrane' and bold full name 'Alexander Fraser Cochrane (known as Sandy or Alex Cochrane)'; page club years Middlesbrough 1923-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "sandy-cochrane-middlesbrough-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sandy_Cochrane"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "albert-thain-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-04-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Thain"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Albert Thain' and bold full name 'Albert Edward Thain'; page club years Chelsea 1922-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "albert-thain-chelsea-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Thain"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "leslie-odell-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1903-01-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leslie_Odell"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Leslie Odell' and bold full name 'Leslie Frank Odell'; page club years Chelsea 1924-1936 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "leslie-odell-chelsea-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leslie_Odell"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "fred-heap-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-10-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Heap"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Fred Heap' and bold full name 'Frederick Heap'; page club years Bury 1919-1930 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "fred-heap-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Heap"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "cyril-matthews-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-08-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyril_Matthews"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Cyril Matthews' and bold full name 'Cyril Henry Matthews'; page club years Bury 1924-1927 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "cyril-matthews-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyril_Matthews"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-harrison-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1901-09-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Harrison_(footballer,_born_1901)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Harrison' and bold full name 'William Harrison'; page club years Bury 1924-1933 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-harrison-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Harrison_(footballer,_born_1901)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-richardson-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-06-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Richardson_(footballer,_born_1896)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Richardson' and bold full name 'William Richardson'; page club years Bury 1922-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-richardson-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Richardson_(footballer,_born_1896)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-ball-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-09-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Ball_(footballer,_born_1900)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Jack Ball' and bold full name 'John Ball'; page club years Bury 1923-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "jack-ball-bury-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Ball_(footballer,_born_1900)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-jackson-leeds-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1902-07-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Jackson_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Billy Jackson' and bold full name 'William Jackson'; page club years Leeds United 1925-1927 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "billy-jackson-leeds-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Jackson_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-hart-leeds-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1902-01-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Hart_(footballer,_born_1902)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Ernie Hart' and bold full name 'Ernest Arthur Hart'; page club years Leeds United 1920-1936 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-hart-leeds-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Hart_(footballer,_born_1902)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-turnbull-leeds-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-12-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Turnbull"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bobby Turnbull (page title; infobox 'Robert Turnbull')' and bold full name 'Robert Turnbull'; page club years Leeds United 1925-1932 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-turnbull-leeds-united-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Turnbull"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "eli-turner-crewe-alexandra-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eli_Turner"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Eli Turner' and bold full name 'Eli Fearn Turner'; page club years Crewe Alexandra 1921-1927 cover the staged seasons; born as printed (year only)"
+ },
+ {
+  "kind": "person",
+  "id": "eli-turner-crewe-alexandra-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eli_Turner"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "william-lockett-northampton-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-04-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Lockett"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'William Lockett' and bold full name 'William Curfield Lockett'; page club years Northampton Town 1920-1926 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "william-lockett-northampton-town-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Lockett"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "thomas-jeffs-northampton-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-08-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Jeffs"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Thomas Jeffs' and bold full name 'Thomas Edmond Jeffs'; page club years Northampton Town 1921-1928 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "thomas-jeffs-northampton-town-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Jeffs"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "george-dennis-luton-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-09-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Dennis_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'George Dennis' and bold full name 'George Thomas Dennis'; page club years Luton Town 1924-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "george-dennis-luton-town-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Dennis_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bob-graham-luton-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-08-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Graham_(footballer,_born_August_1900)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bob Graham' and bold full name 'Robert Currie Graham'; page club years Luton Town 1921-1929 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bob-graham-luton-town-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Graham_(footballer,_born_August_1900)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-crawford-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1901-02-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Crawford_(footballer)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bobby Crawford' and bold full name 'Robert Crawford'; page club years Preston North End 1921-1932 cover the staged seasons; born as printed"
+ },
+ {
+  "kind": "person",
+  "id": "bobby-crawford-preston-north-end-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Crawford_(footballer)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bill-thompson-nottingham-forest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1899",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Thompson_(footballer,_born_1899)"
+  ],
+  "notes": "R-716: one page prints both forms: staged 'Bill Thompson' and bold full name 'William Potter Thompson'; page club years Nottingham Forest 1922-1935 cover the staged seasons; born as printed (year only)"
+ },
+ {
+  "kind": "person",
+  "id": "bill-thompson-nottingham-forest-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Thompson_(footballer,_born_1899)"
+  ],
+  "notes": "R-716: birth now sourced (Wikipedia), placeholder -> unverified"
+ }
+]
