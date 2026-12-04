@@ -214,7 +214,8 @@ public class CupBracketManager {
         // P2-14: a cup drawn round by round: the winner waits for the next round's draw (AuthorityManager)
         // instead of taking the bracket slot of this tie
         com.rndmodgames.futtoboru.data.CompetitionEdition openDraw = getEdition(completedMatch.getCompetitionEditionId());
-        if (openDraw != null && openDraw.isOpenDraw()) {
+        if (openDraw != null && openDraw.isOpenDraw() && nextRoundMatch.getRound() != null
+                && nextRoundMatch.getRound() > openDraw.getDrawnRounds()) { // FIX-CUPBOT: a drawn round keeps its slots
             if (!openDraw.getDrawPool().contains(winner.getId())) {
                 openDraw.getDrawPool().add(winner.getId());
             }

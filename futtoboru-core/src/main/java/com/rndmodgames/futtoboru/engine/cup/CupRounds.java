@@ -14,6 +14,30 @@ public final class CupRounds {
     }
 
     /**
+     * FIX-CUPBOT: a tie of a round its open draw has not made yet. The first draw may place two exempt clubs in a
+     * later round as byes; the round's own draw pairs them again, so until then the tie's clubs are not its clubs
+     * (no tickets sold for it: the gate would stay with a club that does not play it).
+     */
+    public static boolean undrawn(com.rndmodgames.futtoboru.system.SaveGame game,
+            com.rndmodgames.futtoboru.data.Match match) {
+        if (game == null || match == null || match.getRound() == null || match.getCompetitionEditionId() == null
+                || game.getAllCups() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition cup : game.getAllCups()) {
+            if (cup == null || cup.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : cup.getEditions()) {
+                if (e != null && match.getCompetitionEditionId().equals(e.getId())) {
+                    return e.isOpenDraw() && match.getRound() > e.getDrawnRounds();
+                }
+            }
+        }
+        return false;
+    }
+
+    /**
      * @param edition the edition (null: no qualifying rounds)
      * @param round the round number in the edition's bracket (1 = its first round)
      * @param clubs the clubs of the round (twice its ties)

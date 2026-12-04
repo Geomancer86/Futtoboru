@@ -144,6 +144,56 @@ public final class CupEntry {
         return new Entry(entrants, exempt, rounds, rounds > 0 ? places : 0);
     }
 
+    /**
+     * FIX-CUPBOT: the start season's entry. The data edition lists the 32 clubs of the real first round proper, so a
+     * Football League club that entered the real qualifying rounds and went out there (1888-89: Bolton, Stoke; Everton
+     * scratched) would never play a tie: the real qualifying results would decide the player's season (D17). Every
+     * League club of the save missing from the list enters one qualifying round instead, against as many of the
+     * list's non-League clubs (drawn), for as many places; the rest of the list is exempt. AI clubs the same (D31).
+     *
+     * @return the entry, or null when every League club is already in the list (the edition stays as the data has it)
+     */
+    public static Entry startSeason(SaveGame game, List<Long> dataEntrants,
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
+        League league = Leagues.footballLeague(game);
+        if (game == null || dataEntrants == null || league == null || league.getLeagueClubs() == null) {
+            return null;
+        }
+        List<Long> missing = new ArrayList<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (eligible(c) && !dataEntrants.contains(c.getId()) && !missing.contains(c.getId())) {
+                missing.add(c.getId());
+            }
+        }
+        List<Long> pool = new ArrayList<>();
+        for (Long id : dataEntrants) {
+            Club c = game.getClubById(id);
+            if (id != null && (c == null || !Leagues.lists(league, c))) {
+                pool.add(id);
+            }
+        }
+        if (missing.isEmpty() || pool.size() < missing.size()) {
+            return null;
+        }
+        missing.sort(Comparator.naturalOrder());
+        pool.sort(Comparator.naturalOrder());
+        List<Long> qualifiers = new ArrayList<>();
+        for (int i = 0; i < missing.size(); i++) {
+            qualifiers.add(pool.remove(rng.nextInt(pool.size())));
+        }
+        List<Long> exempt = new ArrayList<>();
+        for (Long id : dataEntrants) {
+            if (id != null && !qualifiers.contains(id) && !exempt.contains(id)) {
+                exempt.add(id);
+            }
+        }
+        List<Long> entrants = new ArrayList<>(exempt);
+        entrants.addAll(qualifiers);
+        entrants.addAll(missing);
+        entrants.sort(Comparator.naturalOrder());
+        return new Entry(entrants, exempt, 1, missing.size());
+    }
+
     /** Keeps {@code keep} clubs: League clubs and the player's club first, then by id */
     private static List<Long> cut(SaveGame game, List<Long> others, League league, int keep) {
         Club player = game.getCurrentClub();
