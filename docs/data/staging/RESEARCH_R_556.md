@@ -33,3 +33,9 @@ instituto-nacional-santiago (no link on the es table), carcavelos-sc (pt page pr
 1. Records for the runners-up and third places above (ru/pt/tr pages) and the Moscow/St Petersburg lists of clubs.
 2. Mexico 1902-05 Liga champions (Orizaba AC, Mexico Cricket Club) and the Copa Tower 1902-07.
 3. Clubs of the 1912 all-Russia semifinal (Kharkov, Kiev) once a page names them.
+
+## Fold (R-556, 2026-12-04)
+- `incoming/R-556/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 102 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

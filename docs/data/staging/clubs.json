@@ -77540,5 +77540,400 @@
       "https://www.rsssf.org/tablesw/wal1915.html"
     ],
     "notes": "R-550: Ystradmynach, as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Ystradmynach (town from the name). confidence placeholder."
+  },
+  {
+    "id": "badminton-valparaiso",
+    "name": "Badminton",
+    "fullName": "Badminton Football Club",
+    "country": "chile",
+    "founded": 1898,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Badminton_Football_Club",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-556: es Wikipedia 'Badminton Football Club': founded 13 May 1898, based in the city of Valparaiso; Liga de Valparaiso titles 1905, 1906, 1908, 1912. NOT badminton-santiago (a 1936 Santiago-championship side) nor ferrobadminton (1950 merger, Santiago; Badminton de Curico refounded 1970): the Ferrobadminton page does not give the origin town of its Badminton, so no tie is made."
+  },
+  {
+    "id": "gimnastico-arturo-prat-santiago",
+    "name": "Gimnástico",
+    "fullName": "Gimnástico Football Club",
+    "country": "chile",
+    "founded": 1903,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnástico_Arturo_Prat",
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: es Wikipedia 'Gimnástico Arturo Prat': founded 21 May 1903 (as Arturo Prat Football Club per the infobox), based in the city of Santiago; Asociación de Football de Santiago titles 1909, 1910, 1912. Not the Gimnástico of Valencia (Spain)."
+  },
+  {
+    "id": "club-atletico-union-santiago",
+    "name": "Atlético Unión",
+    "fullName": "Club Atlético Unión",
+    "country": "chile",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Unión_(Santiago_de_Chile)",
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: es Wikipedia 'Club Atlético Unión (Santiago de Chile)': founded October 1897, based in the city of Santiago; Asociación de Football de Santiago titles 1903, 1904, 1905 (1905: Magallanes did not appear for the final)."
+  },
+  {
+    "id": "loma-blanca-santiago",
+    "name": "Loma Blanca",
+    "fullName": "Loma Blanca Football Club",
+    "country": "chile",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Loma_Blanca_Football_Club",
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: es Wikipedia 'Loma Blanca Football Club': founded 5 August 1904, based in the city of Santiago (founding story in Maipu); 1907 title of the Asociación de Football de Santiago."
+  },
+  {
+    "id": "eleuterio-ramirez-santiago",
+    "name": "Eleuterio Ramírez",
+    "fullName": "Eleuterio Ramírez Football Club",
+    "country": "chile",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eleuterio_Ramírez_Football_Club",
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: es Wikipedia 'Eleuterio Ramírez Football Club': founded 18 September 1904, based in the city of Santiago; Asociación de Football de Santiago titles 1911 and 1918."
+  },
+  {
+    "id": "arco-iris-santiago",
+    "name": "Arco Iris",
+    "fullName": "Arco Iris Football Club",
+    "country": "chile",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Arco_Iris_Football_Club",
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: es Wikipedia 'Arco Iris Football Club': founded 4 July 1904, club of the city of Santiago; Copa Union 1914 and the 1914 Asociación de Football de Santiago title."
+  },
+  {
+    "id": "instituto-nacional-santiago",
+    "name": "Instituto Nacional",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociación_de_Football_de_Santiago"
+    ],
+    "notes": "R-556: Placeholder record: the name as printed on the champions page; no club page read gives founding or town. Champion of the Asociación de Football de Santiago 1915 and runner-up 1914 (the table prints no link; no club page found)."
+  },
+  {
+    "id": "la-cruz-valparaiso",
+    "name": "La Cruz",
+    "fullName": "La Cruz Football Club",
+    "country": "chile",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Cruz_Football_Club",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-556: es Wikipedia 'La Cruz Football Club': founded 9 May 1897, based in the city of Valparaiso; Liga de Valparaiso titles 1914, 1916, 1918, 1922-25, 1929, 1930."
+  },
+  {
+    "id": "gold-cross-valparaiso",
+    "name": "Gold Cross",
+    "fullName": "Gold Cross Football Club",
+    "country": "chile",
+    "founded": 1901,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gold_Cross_Football_Club",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-556: es Wikipedia 'Gold Cross Football Club': founded 10 May 1901, based in the city of Valparaiso; runner-up 1912 of the Liga de Valparaiso (the page does not print the 1913 runner-up finish). Not green-cross-santiago (Santiago, 1916)."
+  },
+  {
+    "id": "reforma-athletic-club-mexico-city",
+    "name": "Reforma Athletic Club",
+    "fullName": "Reforma Athletic Club",
+    "country": "mexico",
+    "founded": 1894,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Reforma_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-556: es Wikipedia 'Reforma Athletic Club': founded 1894 (infobox 20 March 1894) by English and Mexicans, Mexico City; first official football team 1901; six Liga Mexicana titles (1905-06, 1906-07, 1908-09, 1909-10, 1910-11, 1911-12); Copa Tower 1908-09 and 1909-10 (runner-up 1910-11, 1911-12)."
+  },
+  {
+    "id": "british-club-mexico-city",
+    "name": "British Club",
+    "fullName": "British Club",
+    "country": "mexico",
+    "founded": 1899,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/British_Club",
+      "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-556: es Wikipedia 'British Club': founded as a social club in 1899, football team from 1901 (Percy C. Clifford, founder of the football branch), Mexico City; first match 19 Oct 1902 (5-1 v Mexico Cricket Club); Liga Mexicana champion 1907-08; the page says the club declined in 1911-12 and ended with that season and that main players joined the short-lived Popo to form Rovers (the league page says it merged with Popo in 1910 as British-Popo: the two pages differ)."
+  },
+  {
+    "id": "popo-fc-mexico-city",
+    "name": "Popo Football Club",
+    "fullName": "Popo Football Club",
+    "country": "mexico",
+    "founded": 1908,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Popo_Football_Club_(México)",
+      "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-556: es Wikipedia 'Popo Football Club (México)' (Popo Park F.C. redirects): founded 1908, Churubusco, Mexico City; second in its first league season 1909-10; joined British Club in 1910-11 as British-Popo."
+  },
+  {
+    "id": "club-mexico-city-1910",
+    "name": "Club México",
+    "fullName": "Club de Fútbol México",
+    "country": "mexico",
+    "founded": 1910,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_de_Fútbol_México",
+      "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-556: es Wikipedia 'Club de Futbol Mexico': officially founded 1910 as Club San Pedro de los Pinos, Mexico City; first team of mostly Mexicans; Liga Mexicana 1912-13; Copa Tower 1912-13, 1913-14 and 1920-21. The league page does not treat it as Mexico Cricket Club or Mexico F.C. (1907-08 runner-up, no page). Not club-america-mexico-city."
+  },
+  {
+    "id": "rovers-fc-mexico-city",
+    "name": "Rovers Football Club",
+    "fullName": "Rovers Football Club",
+    "country": "mexico",
+    "founded": 1912,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rovers_Football_Club",
+      "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-556: es Wikipedia 'Rovers Football Club': founded 1912, matches in Mexico City (Club Reforma ground); Liga Mexicana runner-up 1913-14; Copa Tower runner-up 1912-13 and 1914-15, winner 1915-16."
+  },
+  {
+    "id": "lima-cricket-and-football-club",
+    "name": "Lima Cricket and Football Club",
+    "fullName": "Lima Cricket and Football Club",
+    "country": "peru",
+    "founded": 1859,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lima_Cricket_and_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_Fútbol_de_1913"
+    ],
+    "notes": "R-556: es Wikipedia 'Lima Cricket and Football Club': founded 26 September 1859 by the British community, district of Magdalena del Mar, Lima; first Liga Peruana champion 1912 and again 1914; 1913 runner-up."
+  },
+  {
+    "id": "jorge-chavez-lima",
+    "name": "Jorge Chávez Nº 1",
+    "fullName": "Club Jorge Chávez Nr. 1",
+    "country": "peru",
+    "founded": 1910,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Jorge_Chávez_Nr._1",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_Fútbol_de_1913"
+    ],
+    "notes": "R-556: es Wikipedia 'Club Jorge Chavez Nr. 1': founded 8 October 1910 (infobox), Cercado de Lima; Liga Peruana champion 1913 (second year of the league)."
+  },
+  {
+    "id": "sport-jose-galvez-lima",
+    "name": "Sport José Gálvez",
+    "fullName": "Sport José Gálvez",
+    "country": "peru",
+    "founded": 1907,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sport_José_Gálvez"
+    ],
+    "notes": "R-556: es Wikipedia 'Sport Jose Galvez': founded 2 May 1907 by workers of the La Victoria textile factory, La Victoria district, Lima; Primera Division champion 1915 and 1916 (first title 1915). The page mentions a separate, unrelated Jose Galvez club of Callao."
+  },
+  {
+    "id": "association-fbc-lima",
+    "name": "Association Football Club",
+    "fullName": "Association Football Club",
+    "country": "peru",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Association_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_Fútbol_de_1913"
+    ],
+    "notes": "R-556: es Wikipedia 'Association Football Club' (the Association F.B.C. of the Liga Peruana tables): founded 20 May 1897, city of Lima; Liga Peruana de Football runner-up 1912."
+  },
+  {
+    "id": "carcavelos-sc",
+    "name": "Carcavelos SC",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
+    ],
+    "notes": "R-556: Placeholder record: the name as printed on the champions page; no club page read gives founding or town. Champion of the Campeonato de Lisboa 1906-07, 1907-08, 1908-09 (3 titles) and runner-up 1909-10; the pt page prints it unlinked, and no pt page of that title exists (404). Not carcavelinhos-football-club (a different name, founded 1912)."
+  },
+  {
+    "id": "club-internacional-de-foot-ball-lisbon",
+    "name": "Club Internacional de Foot-Ball",
+    "fullName": "Club Internacional de Foot-Ball",
+    "country": "portugal",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Club_Internacional_de_Foot-Ball",
+      "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
+    ],
+    "notes": "R-556: pt Wikipedia: founded 8 December 1902, Lisbon (CIF); Campeonato de Lisboa champion 1910-11 (its single title)."
+  },
+  {
+    "id": "sport-saint-petersburg",
+    "name": "Sport",
+    "country": "russia",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Спорт_(футбольный_клуб,_Санкт-Петербург)",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Санкт-Петербурга_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Sport (football club, St Petersburg)': infobox founded 1897; the lead says 1888 and the body says registered 15 June 1896 with the football team organised in 1897 (page inconsistent, 1897 used). City champion 1908, 1909, 1910, 1913, 1914 (the tables also print Sport-A and Sport-B teams as one club). Transliterated 'Sport'."
+  },
+  {
+    "id": "unitas-saint-petersburg",
+    "name": "Unitas",
+    "country": "russia",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Унитас_(футбольный_клуб)",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Санкт-Петербурга_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Unitas (football club)': founded 1904 as 'Udelnaya', merged with 'Nadezhda' in 1911 (infobox) and named Unitas; St Petersburg champion 1912 under the name Unitas; later names Pishchevikus and Pishchevkus (1925-29). The St Petersburg table links 'Udelnaya' (spring cup 1911) to its own article, not read: the tie of Udelnaya-A to this record rests on the Unitas page text only."
+  },
+  {
+    "id": "merkur-saint-petersburg",
+    "name": "Merkur",
+    "country": "russia",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Меркур_(футбольный_клуб)",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Санкт-Петербурга_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Merkur (football club)': founded 1904 (other data 1903), Saint Petersburg; ROFL 1911 (Macpherson cup: first city title) and the 1915 autumn Petrograd championship (decided by an extra match against Sport); later called Centralny 'A' (1925 footnote)."
+  },
+  {
+    "id": "kolomyagi-saint-petersburg",
+    "name": "Kolomyagi",
+    "country": "russia",
+    "founded": 1904,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Коломяги_(футбольный_клуб)",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Санкт-Петербурга_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Kolomyagi (football club)': a football circle formed late May 1904 in the village of Kolomyagi, Saint Petersburg; won the spring cup 1915 (3-2 v Unitas), its first title."
+  },
+  {
+    "id": "nevsky-saint-petersburg",
+    "name": "Nevsky",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Чемпионат_Санкт-Петербурга_по_футболу"
+    ],
+    "notes": "R-556: Placeholder record: the name as printed on the champions page; no club page read gives founding or town. St Petersburg champion 1905, 1906, 1907 and the 1908 spring cup, and ROFL 1909/1910; the ru page prints a red link (no article)."
+  },
+  {
+    "id": "znamya-truda-orekhovo-zuevo",
+    "name": "Znamya Truda (KS Orekhovo)",
+    "country": "russia",
+    "founded": 1909,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Знамя_Труда_(футбольный_клуб)",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Москвы_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Znamya Truda (football club)': founded 16 November 1909 as Club of Sport 'Orekhovo' (KSO), Orekhovo-Zuyevo, Moscow oblast; Moscow champion 1910-1913 (Moscow Football League). The Moscow championship table links 'KS Orekhovo' to this article."
+  },
+  {
+    "id": "british-ks-moscow",
+    "name": "British Club of Sport (Moscow)",
+    "country": "russia",
+    "founded": 1907,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Британский_клуб_спорта",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Москвы_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Britanski klub sporta': created 1907 (other data 1905), one of the largest sports organisations of Moscow in the 1910s; one of the four participants of the first unofficial Moscow championship (Fuld cup) 1909, champion 1909 (unofficial); runner-up 1912. Not british-club-mexico-city."
+  },
+  {
+    "id": "zamoskvoretsky-ks-moscow",
+    "name": "Zamoskvoretsky KS",
+    "country": "russia",
+    "founded": 1910,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Замоскворецкий_клуб_спорта",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Москвы_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Zamoskvoretsky klub sporta': founded 11 April 1910; Moscow champion (7 titles listed) incl. 1914; the page names Moscow only through its categories."
+  },
+  {
+    "id": "novogireevo-sports-society",
+    "name": "Novogireevo",
+    "country": "russia",
+    "founded": 1909,
+    "origin": "other",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Новогиреевское_спортивное_общество",
+      "https://ru.wikipedia.org/wiki/Чемпионат_Москвы_по_футболу"
+    ],
+    "notes": "R-556: ru Wikipedia 'Novogireevo sports society': created 1909, team at Novogireevo station (dacha settlement near Moscow, Nizhny Novgorod railway); Moscow Football League champion 1915 and 1917 (o)."
+  },
+  {
+    "id": "moda-fc-istanbul",
+    "name": "Moda FC",
+    "fullName": "Moda Football Club",
+    "country": "turkey",
+    "founded": 1903,
+    "origin": "other",
+    "sources": [
+      "https://tr.wikipedia.org/wiki/Moda_FC",
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-556: tr Wikipedia 'Moda FC': founded 1903 in Istanbul by English residents (category Kadikoy; the text does not name Moda as the place); Istanbul league champion 1907-08, runner-up 1904-05, 1906-07, 1908-09."
+  },
+  {
+    "id": "cadi-keuy-fc-istanbul",
+    "name": "Cadi-Keuy FC",
+    "fullName": "Cadi-Keuy Football Club",
+    "country": "turkey",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://tr.wikipedia.org/wiki/Kad%C4%B1k%C3%B6y_FC",
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-556: tr Wikipedia 'Cadi-Keuy FC' (Kadikoy FC redirects): founded 1902 in the Kadikoy district of Istanbul; Istanbul Football League champion 1905-06 and 1906-07 (back to back); runner-up 1907-08."
+  },
+  {
+    "id": "hms-imogene-fc",
+    "name": "HMS Imogene FC",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-556: Placeholder record: the name as printed on the champions page; no club page read gives founding or town. Istanbul Football League champion 1904-05 and runner-up 1905-06; the en page links 'HMS Imogene F.C.' but gives no founding or town (a ship's team, named after the Royal Navy ship by its name only)."
   }
 ]

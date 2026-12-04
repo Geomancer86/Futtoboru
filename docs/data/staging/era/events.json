@@ -627277,7 +627277,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1906: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed). 1906 is the first season (Liga Paraguaya)."
+    "notes": "Paraguayan Primera Division 1906: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed). 1906 is the first season (Liga Paraguaya). R-556 club ids: champion = guarani-asuncion; runner-up = olimpia-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-paraguay-primera-guarani",
@@ -627300,7 +627300,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1907: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1907: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = guarani-asuncion; runner-up = olimpia-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-paraguay-primera-nacional",
@@ -627323,7 +627323,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1909: Nacional champion, runner-up Libertad (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1909: Nacional champion, runner-up Libertad (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = nacional-asuncion; runner-up = libertad-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-paraguay-primera-libertad",
@@ -627346,7 +627346,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1910: Libertad champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1910: Libertad champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = libertad-asuncion; runner-up = atlantida-sport-club-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-paraguay-primera-nacional",
@@ -627369,7 +627369,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1911: Nacional champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1911: Nacional champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = nacional-asuncion; runner-up = atlantida-sport-club-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-paraguay-primera-olimpia",
@@ -627392,7 +627392,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1912: Olimpia champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1912: Olimpia champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = olimpia-asuncion; runner-up = sol-de-america-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-paraguay-primera-cerro-porteno",
@@ -627415,7 +627415,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1913: Cerro Porteno champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1913: Cerro Porteno champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = cerro-porteno; runner-up = sol-de-america-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-paraguay-primera-olimpia",
@@ -627438,7 +627438,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1914: Olimpia champion, runner-up Cerro Porteno (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1914: Olimpia champion, runner-up Cerro Porteno (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = olimpia-asuncion; runner-up = cerro-porteno (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-paraguay-primera-cerro-porteno",
@@ -627461,7 +627461,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Paraguayan Primera Division 1915: Cerro Porteno champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed)."
+    "notes": "Paraguayan Primera Division 1915: Cerro Porteno champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed). R-556 club ids: champion = cerro-porteno; runner-up = olimpia-asuncion (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-paraguay-no-championship",
@@ -627507,7 +627507,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1904-05: HMS Imogene FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1904-05: HMS Imogene FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = hms-imogene-fc; runner-up = moda-fc-istanbul (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1906-istanbul-league-cadi-keuy-fc",
@@ -627530,7 +627530,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1905-06: Cadi-Keuy FC champion, runner-up HMS Imogene FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1905-06: Cadi-Keuy FC champion, runner-up HMS Imogene FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = cadi-keuy-fc-istanbul; runner-up = hms-imogene-fc (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-istanbul-league-cadi-keuy-fc",
@@ -627553,7 +627553,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1906-07: Cadi-Keuy FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1906-07: Cadi-Keuy FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = cadi-keuy-fc-istanbul; runner-up = moda-fc-istanbul (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-istanbul-league-moda-fc",
@@ -627576,7 +627576,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1907-08: Moda FC champion, runner-up Cadi-Keuy FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1907-08: Moda FC champion, runner-up Cadi-Keuy FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = moda-fc-istanbul; runner-up = cadi-keuy-fc-istanbul (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-istanbul-league-galatasaray-sk",
@@ -627599,7 +627599,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1908-09: Galatasaray SK champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1908-09: Galatasaray SK champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = galatasaray-sk; runner-up = moda-fc-istanbul (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-istanbul-league-galatasaray-sk",
@@ -627622,7 +627622,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1909-10: Galatasaray SK champion, runner-up Strugglers FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1909-10: Galatasaray SK champion, runner-up Strugglers FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = galatasaray-sk (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-istanbul-league-galatasaray-sk",
@@ -627645,7 +627645,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1910-11: Galatasaray SK champion, runner-up Progress FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1910-11: Galatasaray SK champion, runner-up Progress FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = galatasaray-sk; runner-up = altinordu-idman-yurdu (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-istanbul-league-fenerbahce-sk",
@@ -627668,7 +627668,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1911-12: Fenerbahce SK champion, runner-up Rumblers FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1911-12: Fenerbahce SK champion, runner-up Rumblers FC (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = fenerbahce-sk (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-istanbul-league-fenerbahce-sk",
@@ -627691,7 +627691,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1913-14: Fenerbahce SK champion, runner-up Altinordu Idman Yurdu (champions table; no scores, tables or dates printed). Dated by the season's second year."
+    "notes": "Istanbul Football League 1913-14: Fenerbahce SK champion, runner-up Altinordu Idman Yurdu (champions table; no scores, tables or dates printed). Dated by the season's second year. R-556 club ids: champion = fenerbahce-sk; runner-up = altinordu-idman-yurdu (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-istanbul-league-not-completed",
@@ -627737,7 +627737,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Istanbul_Football_League"
     ],
-    "notes": "Istanbul Football League 1914-15 was played as two separate leagues: Galatasaray SK champion (4th title), runner-up Uskudar Anadolu SK; and Fenerbahce SK champion (3rd title), runner-up Turk Idman Ocagi (champions table)."
+    "notes": "Istanbul Football League 1914-15 was played as two separate leagues: Galatasaray SK champion (4th title), runner-up Uskudar Anadolu SK; and Fenerbahce SK champion (3rd title), runner-up Turk Idman Ocagi (champions table). R-556 club ids: champion = galatasaray-sk (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-mexico-copa-tower-pachuca",
@@ -627760,7 +627760,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1907-08 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Pachuca beat British Club 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1907-08 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Pachuca beat British Club 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = cf-pachuca; runner-up = british-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-mexico-copa-tower-reforma",
@@ -627783,7 +627783,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1908-09 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Reforma beat Pachuca 2-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1908-09 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Reforma beat Pachuca 2-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = reforma-athletic-club-mexico-city; runner-up = cf-pachuca (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-mexico-copa-tower-british-popo",
@@ -627806,7 +627806,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1910-11 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): British-Popo beat Reforma 3-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1910-11 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): British-Popo beat Reforma 3-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = british-club-mexico-city+popo-fc-mexico-city; runner-up = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-mexico-copa-tower-mexico",
@@ -627829,7 +627829,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1912-13 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat Rovers 3-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1912-13 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat Rovers 3-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = club-mexico-city-1910; runner-up = rovers-fc-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-mexico-copa-tower-mexico",
@@ -627852,7 +627852,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1913-14 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat L'Amicale Francaise 2-1 (extra time) (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1913-14 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat L'Amicale Francaise 2-1 (extra time) (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = club-mexico-city-1910 (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-mexico-copa-tower-espana",
@@ -627875,7 +627875,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1914-15 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Espana beat Rovers 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+    "notes": "Copa Tower 1914-15 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Espana beat Rovers 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year. R-556 club ids: champion = real-club-espana-mexico-city; runner-up = rovers-fc-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-mexico-copa-tower-reforma",
@@ -627898,7 +627898,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1909-10: Reforma won, runner-up Pachuca (score not listed on the Primera Fuerza page)."
+    "notes": "Copa Tower 1909-10: Reforma won, runner-up Pachuca (score not listed on the Primera Fuerza page). R-556 club ids: champion = reforma-athletic-club-mexico-city; runner-up = cf-pachuca (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-mexico-copa-tower-pachuca-walkover",
@@ -627921,7 +627921,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Primera_Fuerza"
     ],
-    "notes": "Copa Tower 1911-12: Pachuca beat Reforma by walkover (as printed on the Primera Fuerza page)."
+    "notes": "Copa Tower 1911-12: Pachuca beat Reforma by walkover (as printed on the Primera Fuerza page). R-556 club ids: champion = cf-pachuca; runner-up = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1905-chile-santiago-league-atletico-union",
@@ -627944,7 +627944,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1905: Atlético Unión (3rd title) champion, runner-up Thunder. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1905: Atlético Unión (3rd title) champion, runner-up Thunder. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = club-atletico-union-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1906-chile-santiago-league-not-finished",
@@ -627990,7 +627990,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1907: Loma Blanca champion, runner-up \"English\". Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1907: Loma Blanca champion, runner-up \"English\". Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = loma-blanca-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-chile-santiago-league-magallanes",
@@ -628013,7 +628013,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1908: Magallanes champion, runner-up Santiago National. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Existing staged club id: magallanes (page ties the name, Santiago and 1908; the club was renamed Magallanes in 1904 per its own staged record). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1908: Magallanes champion, runner-up Santiago National. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Existing staged club id: magallanes (page ties the name, Santiago and 1908; the club was renamed Magallanes in 1904 per its own staged record). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = magallanes; runner-up = no id (Santiago National: name-only match to santiago-national, not tied by a page - PM R-556 fold) (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-chile-santiago-league-gimnastico",
@@ -628036,7 +628036,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1909: Gimnástico champion, runner-up National Star; final 2-0 as printed. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1909: Gimnástico champion, runner-up National Star; final 2-0 as printed. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = gimnastico-arturo-prat-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-chile-santiago-league-gimnastico",
@@ -628059,7 +628059,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1910: Gimnástico (2nd title) champion, runner-up \"English\". Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1910: Gimnástico (2nd title) champion, runner-up \"English\". Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = gimnastico-arturo-prat-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-chile-santiago-league-eleuterio-ramirez",
@@ -628082,7 +628082,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1911: Eleuterio Ramírez champion, runner-up Santiago National. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1911: Eleuterio Ramírez champion, runner-up Santiago National. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = eleuterio-ramirez-santiago; runner-up = no id (Santiago National: name-only match to santiago-national, not tied by a page - PM R-556 fold) (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-chile-santiago-league-gimnastico",
@@ -628105,7 +628105,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1912: Gimnástico (3rd title) champion, runner-up cell empty on the page. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1912: Gimnástico (3rd title) champion, runner-up cell empty on the page. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = gimnastico-arturo-prat-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-chile-santiago-league-magallanes",
@@ -628128,7 +628128,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1913: Magallanes (2nd title) champion, the runner-up cell lists Arco Iris, Gimnástico and Wellington without positions. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Existing staged club id: magallanes (page ties the name, Santiago and 1908; the club was renamed Magallanes in 1904 per its own staged record). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1913: Magallanes (2nd title) champion, the runner-up cell lists Arco Iris, Gimnástico and Wellington without positions. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Existing staged club id: magallanes (page ties the name, Santiago and 1908; the club was renamed Magallanes in 1904 per its own staged record). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = magallanes (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-chile-santiago-league-arco-iris",
@@ -628151,7 +628151,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1914: Arco Iris champion, runner-up Instituto Nacional. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1914: Arco Iris champion, runner-up Instituto Nacional. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = arco-iris-santiago; runner-up = instituto-nacional-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-chile-santiago-league-instituto-nacional",
@@ -628174,7 +628174,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
     ],
-    "notes": "Chile, Asociación de Football de Santiago championship 1915: Instituto Nacional champion, runner-up Gimnástico. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Asociación de Football de Santiago championship 1915: Instituto Nacional champion, runner-up Gimnástico. Table of champions on the es Wikipedia page; no points, tables, dates or venues printed (the association started on 31 May 1903). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = instituto-nacional-santiago; runner-up = gimnastico-arturo-prat-santiago (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1905-chile-valparaiso-league-badminton",
@@ -628197,7 +628197,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1905: Badminton champion, runner-up Valparaíso. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1905: Badminton champion, runner-up Valparaíso. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = badminton-valparaiso; runner-up = valparaiso-fc (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1906-chile-valparaiso-league-badminton",
@@ -628220,7 +628220,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1906: Badminton champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1906: Badminton champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = badminton-valparaiso; runner-up = santiago-wanderers (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-chile-valparaiso-league-santiago-wanderers",
@@ -628243,7 +628243,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1907: Santiago Wanderers champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1907: Santiago Wanderers champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = santiago-wanderers; runner-up = badminton-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-chile-valparaiso-league-badminton",
@@ -628266,7 +628266,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1908: Badminton champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1908: Badminton champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = badminton-valparaiso; runner-up = santiago-wanderers (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-chile-valparaiso-league-santiago-wanderers",
@@ -628289,7 +628289,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1909: Santiago Wanderers champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1909: Santiago Wanderers champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = santiago-wanderers; runner-up = badminton-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-chile-valparaiso-league-valparaiso",
@@ -628312,7 +628312,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1910: Valparaíso champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1910: Valparaíso champion, runner-up Badminton. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = valparaiso-fc; runner-up = badminton-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-chile-valparaiso-league-valparaiso",
@@ -628335,7 +628335,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1911: Valparaíso champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1911: Valparaíso champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. The page prints the club only as \"Valparaíso\"; it is not tied here to valparaiso-fc (founded 1889). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = valparaiso-fc; runner-up = santiago-wanderers (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-chile-valparaiso-league-badminton",
@@ -628358,7 +628358,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1912: Badminton champion, runner-up Gold Cross. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1912: Badminton champion, runner-up Gold Cross. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). This Badminton is the Valparaíso club, not the Santiago club badminton-santiago; no record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = badminton-valparaiso; runner-up = gold-cross-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-chile-valparaiso-league-santiago-wanderers",
@@ -628381,7 +628381,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1913: Santiago Wanderers champion, runner-up Gold Cross. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1913: Santiago Wanderers champion, runner-up Gold Cross. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = santiago-wanderers; runner-up = gold-cross-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-chile-valparaiso-league-la-cruz",
@@ -628404,7 +628404,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1914: La Cruz champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1914: La Cruz champion, runner-up Santiago Wanderers. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = la-cruz-valparaiso; runner-up = santiago-wanderers (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-chile-valparaiso-league-santiago-wanderers",
@@ -628427,7 +628427,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
     ],
-    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1915: Santiago Wanderers champion, runner-up La Cruz. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Chile, Football Association of Chile (Valparaíso) championship 1915: Santiago Wanderers champion, runner-up La Cruz. Year-by-year table on the es Wikipedia page \"Football Association of Chile\"; no scores, dates or venues printed (its reference notes cite newspaper dates, which are not match dates). Santiago Wanderers is the Valparaíso club (existing staged id santiago-wanderers, founded 1892 in Valparaíso): the page is the Valparaíso league table. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = santiago-wanderers; runner-up = la-cruz-valparaiso (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-peru-liga-peruana-lima-cricket",
@@ -628451,7 +628451,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1912",
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Per%C3%BA"
     ],
-    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1912: Lima Cricket champion, runner-up Association F.B.C.. Points as printed: Lima Cricket 12, Association 12, Jorge Chávez Nº1 9, Sport Alianza 9, Miraflores Sporting 7, Sport Inca 4, Sport Vitarte 3; Escuela Militar de Chorrillos withdrew. The title went to Lima Cricket on the head-to-head result (the page words the scores confusingly). Page prints 5 May to 8 September 1912 as the dates (day-level dates for the same span recur on the 1913-15 pages, so not used here). Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1912\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1912: Lima Cricket champion, runner-up Association F.B.C.. Points as printed: Lima Cricket 12, Association 12, Jorge Chávez Nº1 9, Sport Alianza 9, Miraflores Sporting 7, Sport Inca 4, Sport Vitarte 3; Escuela Militar de Chorrillos withdrew. The title went to Lima Cricket on the head-to-head result (the page words the scores confusingly). Page prints 5 May to 8 September 1912 as the dates (day-level dates for the same span recur on the 1913-15 pages, so not used here). Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1912\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = lima-cricket-and-football-club (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-peru-liga-peruana-jorge-chavez-n1",
@@ -628475,7 +628475,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913",
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Per%C3%BA"
     ],
-    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1913: Jorge Chávez Nº1 champion, runner-up Lima Cricket. Final order as printed: Jorge Chávez Nº1, Lima Cricket, Sport Alianza, Association F.B.C., Atlético Grau Nº1, Sport Inca, Unión Miraflores (12 matches each; no points column). Jorge Chávez also won the Escudo Dewar. Page prints 5 May to 8 September 1913. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1913\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1913: Jorge Chávez Nº1 champion, runner-up Lima Cricket. Final order as printed: Jorge Chávez Nº1, Lima Cricket, Sport Alianza, Association F.B.C., Atlético Grau Nº1, Sport Inca, Unión Miraflores (12 matches each; no points column). Jorge Chávez also won the Escudo Dewar. Page prints 5 May to 8 September 1913. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1913\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = jorge-chavez-lima; runner-up = lima-cricket-and-football-club (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-peru-liga-peruana-lima-cricket",
@@ -628499,7 +628499,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914",
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Per%C3%BA"
     ],
-    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1914: Lima Cricket champion, runner-up Sport Alianza. Points as printed: Lima Cricket 12, Sport Alianza 11, Jorge Chávez Nº1 10, Sport Inca 10, Atlético Peruano 7, Atlético Grau Nº1 3, Sporting Fry 3 (second title). Page prints 5 May to 8 September 1914. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1914\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1914: Lima Cricket champion, runner-up Sport Alianza. Points as printed: Lima Cricket 12, Sport Alianza 11, Jorge Chávez Nº1 10, Sport Inca 10, Atlético Peruano 7, Atlético Grau Nº1 3, Sporting Fry 3 (second title). Page prints 5 May to 8 September 1914. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1914\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = lima-cricket-and-football-club; runner-up = alianza-lima (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-peru-liga-peruana-sport-jose-galvez",
@@ -628523,7 +628523,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915",
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Per%C3%BA"
     ],
-    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1915: Sport José Gálvez champion, runner-up Atlético Peruano. Points as printed: Sport José Gálvez 14, Atlético Peruano 14, Sport Alianza 12, Unión Miraflores 11, Sport Inca 6, Jorge Chávez 6, Sporting Fry 0 (first title; also the Copa Felipe Ríos). The page marks the champion decision \"cita requerida\" and gives 8 and 9 September as the end date in two places. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1915\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Peru, Liga Peruana de Football (Lima and Callao) 1915: Sport José Gálvez champion, runner-up Atlético Peruano. Points as printed: Sport José Gálvez 14, Atlético Peruano 14, Sport Alianza 12, Unión Miraflores 11, Sport Inca 6, Jorge Chávez 6, Sporting Fry 0 (first title; also the Copa Felipe Ríos). The page marks the champion decision \"cita requerida\" and gives 8 and 9 September as the end date in two places. Source: es Wikipedia \"Campeonato Peruano de Fútbol de 1915\" (and the Primera División de Perú champions list). Club ids: Sport Alianza = existing alianza-lima is NOT linked (the page prints only \"Sport Alianza\"); no other record staged. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-jose-galvez-lima (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1906-mexico-liga-mexicana-reforma-a-c",
@@ -628546,7 +628546,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1905-06: Reforma A.C. champion (15 points as printed), runner-up Mexico Country Club (10). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1905-06: Reforma A.C. champion (15 points as printed), runner-up Mexico Country Club (10). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-mexico-liga-mexicana-reforma-a-c",
@@ -628569,7 +628569,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1906-07: Reforma A.C. champion (12 points as printed), runner-up British Club (11). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1906-07: Reforma A.C. champion (12 points as printed), runner-up British Club (11). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city; runner-up = british-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-mexico-liga-mexicana-british-club",
@@ -628592,7 +628592,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1907-08: British Club champion (10 points as printed), runner-up Mexico F.C. (6). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1907-08: British Club champion (10 points as printed), runner-up Mexico F.C. (6). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = british-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-mexico-liga-mexicana-reforma-a-c",
@@ -628615,7 +628615,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1908-09: Reforma A.C. champion (6 points as printed), runner-up Pachuca A.C. (5). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1908-09: Reforma A.C. champion (6 points as printed), runner-up Pachuca A.C. (5). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-mexico-liga-mexicana-reforma-a-c",
@@ -628638,7 +628638,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1909-10: Reforma A.C. champion (11 points as printed), runner-up Popo F.C. (7). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1909-10: Reforma A.C. champion (11 points as printed), runner-up Popo F.C. (7). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-mexico-liga-mexicana-reforma-a-c",
@@ -628661,7 +628661,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1910-11: Reforma A.C. champion (9 points as printed), runner-up Pachuca A.C. (5). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1910-11: Reforma A.C. champion (9 points as printed), runner-up Pachuca A.C. (5). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-mexico-liga-mexicana-reforma-a-c",
@@ -628684,7 +628684,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1911-12: Reforma A.C. champion (6 points as printed), runner-up Pachuca A.C. (6). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. The page shows an unexplained \"3-0\" beside this season; Reforma and Pachuca are level on 6 points as printed, so the title may have gone to a play-off the page does not describe. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1911-12: Reforma A.C. champion (6 points as printed), runner-up Pachuca A.C. (6). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. The page shows an unexplained \"3-0\" beside this season; Reforma and Pachuca are level on 6 points as printed, so the title may have gone to a play-off the page does not describe. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = reforma-athletic-club-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-mexico-liga-mexicana-club-mexico",
@@ -628707,7 +628707,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1912-13: Club México champion (11 points as printed), runner-up Pachuca A.C. (10). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1912-13: Club México champion (11 points as printed), runner-up Pachuca A.C. (10). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = club-mexico-city-1910 (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-mexico-liga-mexicana-club-espana",
@@ -628730,7 +628730,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1913-14: Club España champion (16 points as printed), runner-up Rovers F.C. (13). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Existing staged club real-club-espana-mexico-city (founded 1912) is probably the same club (the page prints \"Club España\" / \"Real Club España\" and the champion coach Francisco G. Ubierta) but the page does not state the tie; not linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1913-14: Club España champion (16 points as printed), runner-up Rovers F.C. (13). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Existing staged club real-club-espana-mexico-city (founded 1912) is probably the same club (the page prints \"Club España\" / \"Real Club España\" and the champion coach Francisco G. Ubierta) but the page does not state the tie; not linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = real-club-espana-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-mexico-liga-mexicana-club-espana",
@@ -628753,7 +628753,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
     ],
-    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1914-15: Club España champion (11 points as printed), runner-up Pachuca A.C. (8). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Existing staged club real-club-espana-mexico-city (founded 1912) is probably the same club (the page prints \"Club España\" / \"Real Club España\" and the champion coach Francisco G. Ubierta) but the page does not state the tie; not linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Mexico, Liga Mexicana de Football Amateur Association 1914-15: Club España champion (11 points as printed), runner-up Pachuca A.C. (8). Only the top two rows are printed (no matches, goals or dates). Source: es Wikipedia, which cites RSSSF. Existing staged club real-club-espana-mexico-city (founded 1912) is probably the same club (the page prints \"Club España\" / \"Real Club España\" and the champion coach Francisco G. Ubierta) but the page does not state the tie; not linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = real-club-espana-mexico-city (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-portugal-lisbon-championship-carcavelos-sc",
@@ -628776,7 +628776,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1906-07: Carcavelos SC champion, runner-up Benfica, third Lisbon Cricket, 4 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1906-07: Carcavelos SC champion, runner-up Benfica, third Lisbon Cricket, 4 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = carcavelos-sc (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-portugal-lisbon-championship-carcavelos-sc",
@@ -628799,7 +628799,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1907-08: Carcavelos SC champion, runner-up Sporting CP, third Benfica, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1907-08: Carcavelos SC champion, runner-up Sporting CP, third Benfica, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = carcavelos-sc (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-portugal-lisbon-championship-carcavelos-sc",
@@ -628822,7 +628822,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1908-09: Carcavelos SC champion, runner-up Benfica, third CIF, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1908-09: Carcavelos SC champion, runner-up Benfica, third CIF, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = carcavelos-sc (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-portugal-lisbon-championship-benfica",
@@ -628845,7 +628845,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1909-10: Benfica champion, runner-up Carcavelos, third CIF, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1909-10: Benfica champion, runner-up Carcavelos, third CIF, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). The page says the 1906-1910 seasons were held unofficially and the official competition began in 1910-11. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-lisboa-e-benfica (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-portugal-lisbon-championship-cif",
@@ -628868,7 +628868,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1910-11: CIF champion, runner-up Benfica, third Sporting CP, 7 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1910-11: CIF champion, runner-up Benfica, third Sporting CP, 7 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = club-internacional-de-foot-ball-lisbon (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-portugal-lisbon-championship-benfica",
@@ -628891,7 +628891,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1911-12: Benfica champion, runner-up CIF, third Sporting CP, 4 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1911-12: Benfica champion, runner-up CIF, third Sporting CP, 4 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-lisboa-e-benfica (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-portugal-lisbon-championship-benfica",
@@ -628914,7 +628914,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1912-13: Benfica champion, runner-up Sporting CP, third Império, 5 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1912-13: Benfica champion, runner-up Sporting CP, third Império, 5 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-lisboa-e-benfica (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-portugal-lisbon-championship-benfica",
@@ -628937,7 +628937,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1913-14: Benfica champion, runner-up CIF, third Sporting CP, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1913-14: Benfica champion, runner-up CIF, third Sporting CP, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-lisboa-e-benfica (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-portugal-lisbon-championship-sporting-cp",
@@ -628960,7 +628960,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_de_Lisboa"
     ],
-    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1914-15: Sporting CP champion, runner-up Benfica, third Império, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato de Lisboa (Associação de Futebol de Lisboa) 1914-15: Sporting CP champion, runner-up Benfica, third Império, 6 teams as printed. No points, dates or scores on the page. Benfica and Sporting CP are the existing staged clubs sport-lisboa-e-benfica and sporting-clube-de-portugal (names as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sporting-clube-de-portugal (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-portugal-porto-championship-boavista-fc",
@@ -628983,7 +628983,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_do_Porto"
     ],
-    "notes": "Portugal, Campeonato do Porto 1913-14: Boavista FC champion. The pt Wikipedia page prints only the winner (no runner-up, points or dates); it says the first edition was 1913-14, and lists no winner for 1910-11 to 1912-13. Existing staged club: boavista-futebol-clube (founded 1903; name as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato do Porto 1913-14: Boavista FC champion. The pt Wikipedia page prints only the winner (no runner-up, points or dates); it says the first edition was 1913-14, and lists no winner for 1910-11 to 1912-13. Existing staged club: boavista-futebol-clube (founded 1903; name as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = boavista-futebol-clube (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-portugal-porto-championship-fc-porto",
@@ -629006,7 +629006,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Regional_do_Porto"
     ],
-    "notes": "Portugal, Campeonato do Porto 1914-15: FC Porto champion. The pt Wikipedia page prints only the winner (no runner-up, points or dates); it says the first edition was 1913-14, and lists no winner for 1910-11 to 1912-13. Existing staged club: futebol-clube-do-porto (name as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Portugal, Campeonato do Porto 1914-15: FC Porto champion. The pt Wikipedia page prints only the winner (no runner-up, points or dates); it says the first edition was 1913-14, and lists no winner for 1910-11 to 1912-13. Existing staged club: futebol-clube-do-porto (name as printed). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = futebol-clube-do-porto (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1905-russia-st-petersburg-league-nevsky",
@@ -629029,7 +629029,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. V (1905): Nevsky beat/finished ahead of Natsionaly. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. V (1905): Nevsky beat/finished ahead of Natsionaly. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1906-russia-st-petersburg-league-nevsky",
@@ -629052,7 +629052,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. VI (1906): Nevsky beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. VI (1906): Nevsky beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1907-russia-st-petersburg-league-nevsky",
@@ -629075,7 +629075,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. VII (1907): Nevsky beat/finished ahead of Neva. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. VII (1907): Nevsky beat/finished ahead of Neva. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-russia-st-petersburg-league-sport",
@@ -629098,7 +629098,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. VIII (1908): Sport beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. VIII (1908): Sport beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1908-russia-st-petersburg-cup-nevsky",
@@ -629121,7 +629121,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. I (spring cup) (1908): Nevsky beat/finished ahead of Natsionaly (score 1:0). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. I (spring cup) (1908): Nevsky beat/finished ahead of Natsionaly (score 1:0). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-russia-st-petersburg-league-sport",
@@ -629144,7 +629144,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. IX (1909): Sport beat/finished ahead of Nadezhda. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. IX (1909): Sport beat/finished ahead of Nadezhda. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-russia-st-petersburg-cup-sport-b",
@@ -629167,7 +629167,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. II (spring cup) (1909): Sport-B beat/finished ahead of Natsionaly-A (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. II (spring cup) (1909): Sport-B beat/finished ahead of Natsionaly-A (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-russia-st-petersburg-rofl-nevsky",
@@ -629190,7 +629190,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football ROFL no. I (ROFL, \"English\" league) (1909): Nevsky beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football ROFL no. I (ROFL, \"English\" league) (1909): Nevsky beat/finished ahead of Viktoria. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-russia-st-petersburg-league-sport",
@@ -629213,7 +629213,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. X (1910): Sport beat/finished ahead of Kolomyagi. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. X (1910): Sport beat/finished ahead of Kolomyagi. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg; runner-up = kolomyagi-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-russia-st-petersburg-cup-sport-a",
@@ -629236,7 +629236,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. III (spring cup) (1910): Sport-A beat/finished ahead of Kolomyagi-A (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. III (spring cup) (1910): Sport-A beat/finished ahead of Kolomyagi-A (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-russia-st-petersburg-rofl-nevsky",
@@ -629259,7 +629259,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football ROFL no. II (ROFL) (1910): Nevsky beat/finished ahead of Okkervil. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football ROFL no. II (ROFL) (1910): Nevsky beat/finished ahead of Okkervil. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-russia-st-petersburg-league-sport",
@@ -629282,7 +629282,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. XI (Aspden cup) (1911): Sport beat/finished ahead of Unitas. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. XI (Aspden cup) (1911): Sport beat/finished ahead of Unitas. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg; runner-up = unitas-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-russia-st-petersburg-rofl-merkur",
@@ -629305,7 +629305,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football ROFL no. XI (Macpherson cup) (1911): Merkur beat/finished ahead of Nevsky. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football ROFL no. XI (Macpherson cup) (1911): Merkur beat/finished ahead of Nevsky. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = merkur-saint-petersburg; runner-up = nevsky-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-russia-st-petersburg-cup-udelnaya-a",
@@ -629328,7 +629328,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. IV (spring cup) (1911): Udelnaya-A beat/finished ahead of Narva (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. IV (spring cup) (1911): Udelnaya-A beat/finished ahead of Narva (score 2:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = unitas-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-russia-st-petersburg-league-unitas",
@@ -629351,7 +629351,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. XII (1912): Unitas beat/finished ahead of Sport. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. XII (1912): Unitas beat/finished ahead of Sport. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = unitas-saint-petersburg; runner-up = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-russia-st-petersburg-cup-unitas-b",
@@ -629374,7 +629374,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. V (spring cup) (1912): Unitas-B beat/finished ahead of Kolomyagi-A (score 3:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. V (spring cup) (1912): Unitas-B beat/finished ahead of Kolomyagi-A (score 3:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = unitas-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-russia-st-petersburg-league-sport",
@@ -629397,7 +629397,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. XIII (1913): Sport beat/finished ahead of Merkur. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. XIII (1913): Sport beat/finished ahead of Merkur. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg; runner-up = merkur-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-russia-st-petersburg-cup-unitas-a",
@@ -629420,7 +629420,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. VI (spring cup) (1913): Unitas-A beat/finished ahead of Petrovsky-A (score 3:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. VI (spring cup) (1913): Unitas-A beat/finished ahead of Petrovsky-A (score 3:1). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = unitas-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-russia-st-petersburg-league-sport",
@@ -629443,7 +629443,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. XIV (Petrograd championship) (1914): Sport beat/finished ahead of Kolomyagi. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. XIV (Petrograd championship) (1914): Sport beat/finished ahead of Kolomyagi. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg; runner-up = kolomyagi-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-russia-st-petersburg-cup-sport",
@@ -629466,7 +629466,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. VII (spring cup) (1914): Sport beat/finished ahead of Merkur (score 8:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. VII (spring cup) (1914): Sport beat/finished ahead of Merkur (score 8:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = sport-saint-petersburg; runner-up = merkur-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-russia-st-petersburg-league-merkur",
@@ -629489,7 +629489,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football league no. XV (1915): Merkur beat/finished ahead of Sport. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football league no. XV (1915): Merkur beat/finished ahead of Sport. Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = merkur-saint-petersburg; runner-up = sport-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-russia-st-petersburg-cup-kolomyagi",
@@ -629512,7 +629512,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, St Petersburg football spring cup no. VIII (spring cup) (1915): Kolomyagi beat/finished ahead of Unitas (score 4:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, St Petersburg football spring cup no. VIII (spring cup) (1915): Kolomyagi beat/finished ahead of Unitas (score 4:2). Names transliterated from the ru Wikipedia \"Чемпионат Санкт-Петербурга по футболу\" table (Cyrillic: club names as printed there); the page gives years only, no dates or venues; \"A\"/\"B\" are club team labels as printed. Several competitions run in the same year (autumn league, spring cup, ROFL \"English\" league), each its own row. No club ids linked (none staged for these clubs). Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = kolomyagi-saint-petersburg; runner-up = unitas-saint-petersburg (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1909-russia-moscow-league-british-ks",
@@ -629535,7 +629535,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. 0 (1909): champion British KS (Britansky), runner-up Sokolniki KS, third Orekhovo KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). Marked unofficial on the page. No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. 0 (1909): champion British KS (Britansky), runner-up Sokolniki KS, third Orekhovo KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). Marked unofficial on the page. No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = british-ks-moscow (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1910-russia-moscow-league-orekhovo-ks",
@@ -629558,7 +629558,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. I (1910): champion Orekhovo KS (Orekhovo), runner-up Sokolniki KS, third Zamoskvoretsky KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. I (1910): champion Orekhovo KS (Orekhovo), runner-up Sokolniki KS, third Zamoskvoretsky KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = znamya-truda-orekhovo-zuevo (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1911-russia-moscow-league-orekhovo-ks",
@@ -629581,7 +629581,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. II (1911): champion Orekhovo KS, runner-up Zamoskvoretsky KS, third KF Sokolniki (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. II (1911): champion Orekhovo KS, runner-up Zamoskvoretsky KS, third KF Sokolniki (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = znamya-truda-orekhovo-zuevo; runner-up = zamoskvoretsky-ks-moscow (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-russia-moscow-league-orekhovo-ks",
@@ -629604,7 +629604,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. III (1912): champion Orekhovo KS, runner-up British KS, third KF Sokolniki (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. III (1912): champion Orekhovo KS, runner-up British KS, third KF Sokolniki (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = znamya-truda-orekhovo-zuevo; runner-up = british-ks-moscow (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1913-russia-moscow-league-orekhovo-ks",
@@ -629627,7 +629627,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. IV (1913): champion Orekhovo KS, runner-up Novogireevo, third Zamoskvoretsky KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. IV (1913): champion Orekhovo KS, runner-up Novogireevo, third Zamoskvoretsky KS (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = znamya-truda-orekhovo-zuevo; runner-up = novogireevo-sports-society (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1914-russia-moscow-league-zamoskvoretsky-ks",
@@ -629650,7 +629650,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. V (1914): champion Zamoskvoretsky KS, runner-up Union, third Yaroslavl league & MKLS (as printed) (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. V (1914): champion Zamoskvoretsky KS, runner-up Union, third Yaroslavl league & MKLS (as printed) (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = zamoskvoretsky-ks-moscow (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1915-russia-moscow-league-novogireevo",
@@ -629673,7 +629673,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83"
     ],
-    "notes": "Russian Empire, Moscow football championship no. VI (1915): champion Novogireevo, runner-up Orekhovo KS, third Sokolniki KL (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+    "notes": "Russian Empire, Moscow football championship no. VI (1915): champion Novogireevo, runner-up Orekhovo KS, third Sokolniki KL (transliterated from the ru Wikipedia \"Чемпионат Москвы по футболу\" table; years only, no dates, scores or venues; no spring/autumn split printed before 1917). No club ids linked. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated. R-556 club ids: champion = novogireevo-sports-society; runner-up = znamya-truda-orekhovo-zuevo (ties in clubs.json notes; names as printed on the page)."
   },
   {
     "id": "press-1912-russia-empire-championship-semi-kharkov-moscow",

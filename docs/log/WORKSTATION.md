@@ -1159,3 +1159,4 @@
 - 2026-12-04 · MERGE (research) · R-555 @ 58327298 · 79 new-country events + 57 final-date corrections (validate 0 errors, hook rc 0); branch deleted (D49). CLAIM R-556 new-country clubs.
 - 2026-12-04 · MERGE (research) · R-553 · 396 births, 161 merges, 4 pairs downgraded, McDonald split (validate 0 errors, age check 0); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-554 @ 24397115 · squads 1914-15 all ≥ 14 (validate 0 errors, age check 0); branch deleted (D49). Pack C: every season 1905-15 staged; --pack-ready start seasons = only 'clubs not in core'. CLAIM R-557 births 1905/1914 + Scottish, R-558 national/showpiece events 1905-15.
+- 2026-12-04 · MERGE (research) · R-556 @ 3f9d3144 · 32 new-country clubs + 102 id notes (one name-only tie removed; validate 0 errors); branch deleted (D49). CLAIM R-559 short Second Division squads 1907-14.
