@@ -366,6 +366,94 @@
             "near":  { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 50, "share": 0.1 } ] },
             "left":  { "open": "bank", "openShare": 0.2 },
             "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "underwood-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "whitefield-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "celtic-park-1888": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "gourlay-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "boghead-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "tynecastle-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "ibrox-park-1887": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "tontine-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "west-march": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "cathkin-park-old": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
+        },
+        "millburn-park": {
+            "status": "placeholder",
+            "note": "SCO-1890: 1890 stands not found; a small open stand with roped sides and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.28 },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
         }
     }
 }

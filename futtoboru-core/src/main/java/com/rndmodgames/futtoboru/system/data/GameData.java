@@ -702,6 +702,34 @@ public class GameData {
         return out;
     }
 
+    /**
+     * SCO-1890: the clubs whose squads ship in a season's squads.json but that enter the world later, on the founding
+     * day of a league founded after the season's start (competitions.json {@code founded} + {@code founders}) and in
+     * none of the season's editions. The season's own world (and its research depth) is the rest.
+     */
+    public java.util.Set<String> laterClubs(String seasonId) {
+        java.util.Set<String> out = new java.util.LinkedHashSet<>();
+        DataRecord season = seasonId == null ? null : get(SEASON, seasonId);
+        if (season == null || !season.has("start")) {
+            return out;
+        }
+        java.time.LocalDateTime start = java.time.LocalDateTime.parse(season.str("start"));
+        java.util.Set<String> participants = new java.util.HashSet<>();
+        for (DataRecord e : season.children()) {
+            participants.addAll(e.refs("participants"));
+        }
+        for (DataRecord c : all(COMPETITION)) {
+            if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)) {
+                for (String club : c.refs("founders")) {
+                    if (!participants.contains(club)) {
+                        out.add(club);
+                    }
+                }
+            }
+        }
+        return out;
+    }
+
     /** @return the record of a kind with this data id (following aliases, ignoring case), or null */
     public DataRecord get(String kind, String id) {
         String canonical = resolve(kind, id);
