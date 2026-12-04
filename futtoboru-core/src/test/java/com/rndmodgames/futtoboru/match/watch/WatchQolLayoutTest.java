@@ -97,7 +97,7 @@ class WatchQolLayoutTest extends BaseTest {
     @Test
     void everyNewTextAndTooltipIsInTheFourBundles() throws IOException {
         List<String> keys = new ArrayList<>(List.of("watch_next", "watch_engine_note", "watch_engine_tip",
-                "watch_keys_hint", "watch_men_none", "watch_tip_pause", "watch_tip_replay", "watch_tip_next",
+                "uxd9a_keys_hint", "watch_men_none", "watch_tip_pause", "watch_tip_replay", "watch_tip_next",
                 "watch_tip_stats", "watch_tip_labels", "watch_tip_panels", "watch_tip_skip", "watch_tip_men",
                 MatchWatchView.menButtonKey(true), MatchWatchView.menButtonKey(false), MatchWatchView.speedTipKey(1),
                 MatchWatchView.speedTipKey(2), MatchWatchView.speedTipKey(4)));
@@ -132,7 +132,7 @@ class WatchQolLayoutTest extends BaseTest {
                     controls.add(replay).colspan(2).growX();
                     controls.add(next).colspan(2).growX().row();
                     VisLabel hint = MatchWatchView.dressKeysHint(new VisLabel(), "ticker.ink.soft");
-                    hint.setText(words.getProperty("watch_keys_hint"));
+                    hint.setText(words.getProperty("uxd9a_keys_hint"));
                     controls.add(hint).colspan(4).growX();
                     VisTable column = new VisTable();
                     VisLabel note = MatchWatchView.dressEngineNote(new VisLabel(), "ticker.ink.soft");
