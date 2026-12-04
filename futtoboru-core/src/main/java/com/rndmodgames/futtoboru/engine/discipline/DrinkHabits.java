@@ -68,6 +68,7 @@ public final class DrinkHabits {
         m.put("drift-low-spirits", 0.3);
         m.put("drift-idle", 0.2);
         m.put("drift-soft-book", 0.1);
+        m.put("drift-pull", 0.02); // FIX-DRINKDRIFT: share of the gap to his own generated base closed each week
         m.put("low-spirits-below", 40.0);
         m.put("idle-injury-days", 21.0);
         m.put("pledged-offence-share", 0.3);
@@ -176,6 +177,7 @@ public final class DrinkHabits {
                 d += p.getInjury() != null && p.getInjury().getDaysOut() != null
                         && p.getInjury().getDaysOut() >= r.get("idle-injury-days") ? r.get("drift-idle") : 0;
                 d += soft ? r.get("drift-soft-book") : 0;
+                d += pull(p, r.get("drift-pull"));
                 if (d != 0) {
                     shift(p, d);
                 }
@@ -184,6 +186,11 @@ public final class DrinkHabits {
                 }
             }
         }
+    }
+
+    /** @return the weekly pull of his habit back toward his own generated base (stops a long career drifting high) */
+    static double pull(Player p, double rate) {
+        return (generate(p.getId()) - of(p)) * rate;
     }
 
     private static void pledgeWeek(SaveGame game, Club club, Player p, LocalDateTime today, RandomSource root,
