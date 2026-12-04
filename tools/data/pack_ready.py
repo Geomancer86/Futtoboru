@@ -11,7 +11,8 @@ from pathlib import Path
 
 import season_rules
 
-SEASONS = ["1889-90", "1890-91", "1891-92", "1892-93", "1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
+SEASONS = ["1889-90", "1890-91", "1891-92", "1892-93", "1893-94", "1894-95", "1895-96", "1896-97", "1897-98",
+           "1898-99", "1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05"]  # R-501: Pack B
 # From 1892-93 there are two Leagues (the Second Division is a competition of its own); before, one. The seasons come
 # from each staged season.json (R-410): a `football-league-second` edition means two divisions; this dict is the fallback.
 DIVISIONS = {"1892-93": [("football-league", "_first"), ("football-league-second", "_second")]}
@@ -79,7 +80,12 @@ def divisions_of(season: str, sj) -> list[tuple[str, str]]:
         return [("football-league", "_first"), ("football-league-second", "_second")]
     if sj is not None and "football-league" in comps:
         return [("football-league", "")]
-    return DIVISIONS.get(season, [("football-league", "")])
+    if season in DIVISIONS:
+        return DIVISIONS[season]
+    # R-501: every season from 1892-93 has two Leagues, even before its season.json is staged (the 1898-1905 pack)
+    if season in SEASONS and SEASONS.index(season) >= SEASONS.index("1892-93"):
+        return [("football-league", "_first"), ("football-league-second", "_second")]
+    return [("football-league", "")]
 
 
 def table_problems(rows: list[dict]) -> list[str]:
@@ -275,6 +281,8 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
 
 
 def _table_state(d: dict) -> str:
+    if not d["table_rows"]:
+        return "not staged yet"
     if d["table_rows"] and not d["results"] and not d["table_problems"]:
         return "present and adds up (no results to reproduce it from)"
     return "reproduced" if d["table_rows"] and not d["mismatches"] else "NOT reproduced"

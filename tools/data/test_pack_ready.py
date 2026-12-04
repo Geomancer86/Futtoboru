@@ -15,8 +15,15 @@ CORE_ROOT = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources"
 NEW = ["1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
 
 
-def test_seasons_cover_1889_to_1898():
-    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1897-98" and len(pack_ready.SEASONS) == 9
+def test_seasons_cover_1889_to_1905():
+    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1904-05" and len(pack_ready.SEASONS) == 16
+    assert pack_ready.SEASONS[8] == "1897-98" and pack_ready.SEASONS[9:11] == ["1898-99", "1899-1900"]
+
+
+@pytest.mark.parametrize("season", pack_ready.SEASONS[4:])
+def test_two_leagues_by_default_from_1892_without_a_season_json(season):
+    assert pack_ready.divisions_of(season, None) == [("football-league", "_first"), ("football-league-second", "_second")]
+    assert pack_ready.divisions_of("1891-92", None) == [("football-league", "")]
 
 
 def test_divisions_come_from_the_season_json_editions():
@@ -89,3 +96,50 @@ def test_facup_csv_shape(season):
         or (r["round"].startswith("Q") and r["home_goals"] == "" and r["away_goals"] == "")
         for r in rows
     )
+
+
+PACK_B = ["1898-99", "1899-1900"]
+
+
+@pytest.mark.parametrize("season", PACK_B)
+@pytest.mark.parametrize("suffix", ["_first", "_second"])
+def test_pack_b_results_reproduce_the_reference_table(season, suffix):
+    """R-501: 1898-1900 results CSVs (Wikipedia grids) rebuild every printed table row exactly."""
+    table = _rows(DATA / f"league_table_{season}{suffix}.csv")
+    results = _rows(DATA / f"results_{season}{suffix}.csv")
+    assert pack_ready.table_problems(table) == []
+    assert len(table) == 18 and len(results) == 18 * 17
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)  # each fixture once
+    calc = pack_ready.table_from_results(results)
+    for r in table:
+        want = [int(r[k]) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
+        assert calc[r["club_id"]] == want, r["club_id"]
+    assert [int(r["pos"]) for r in table] == list(range(1, 19))
+    assert all(r["source"].startswith("SRC:https://") for r in results + table)
+
+
+@pytest.mark.parametrize("season", PACK_B)
+def test_pack_b_report_has_no_results_or_table_blocker(season):
+    rep = pack_ready.season_report(season, DATA / "staging", CORE_ROOT)
+    assert len(rep["divisions"]) == 2
+    assert all(d["table_rows"] and d["results"] == 306 and not d["mismatches"] and not d["table_problems"]
+               for d in rep["divisions"])
+    assert not any("missing or empty" in b or "reproduce" in b or "add up" in b for b in rep["blockers"])
+    assert rep["facup_csv"]
+
+
+@pytest.mark.parametrize("season", PACK_B)
+def test_pack_b_facup_csv_shape(season):
+    rows = _rows(DATA / f"facup_{season}.csv")
+    rounds = [r["round"] for r in rows]
+    assert rounds.count("F") == 1 and rounds.count("SF") == 2 and rounds.count("R3") == 4
+    assert sum(r == "R1" for r in rounds) == 16 and sum(r == "R2" for r in rounds) == 8
+    assert all(r["home_goals"].isdigit() and r["away_goals"].isdigit() for r in rows)
+    final = next(r for r in rows if r["round"] == "F")
+    assert final["attendance"].isdigit() and final["venue"] == "Crystal Palace"
+
+
+def test_a_season_with_no_table_says_so(tmp_path):
+    rep = pack_ready.season_report("1904-05", tmp_path / "data" / "staging", tmp_path / "core_root")
+    assert all(pack_ready._table_state(d) == "not staged yet" for d in rep["divisions"])
+    assert any("no league_table row" in b for b in rep["blockers"])
