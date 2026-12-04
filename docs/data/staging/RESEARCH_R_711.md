@@ -18,3 +18,10 @@ Men per club-season before>after: swindon-town 10>16; newport-county 5>5, southe
 
 ## Still short
 newport-county 5, southend-united 7, portsmouth 8, millwall-athletic 10, reading 10, luton-town 10. Needs a squad page (club archives, Amber in the Blood) that is not free-fetchable so far.
+
+## Fold (R-711, 2026-12-04)
+- `incoming/R-711/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1919-20/squads.json: `swindon-town` differs from the top-level record (top-level kept, sources/notes merged)
