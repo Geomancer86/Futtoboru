@@ -73,6 +73,11 @@ def test_main_writes_files_and_report(tmp_path):
     staging, core = _fixture(tmp_path)
     assert eb.main(["--all", "--staging", str(staging), "--core-root", str(core)]) == 0
     assert (staging / "seasons" / "1899-1900" / "contracts.json").exists()
+    assert not (staging / "seasons" / "1888-89" / "economy.json").exists()  # core already holds 1888-89
+    side = json.loads((staging / "seasons" / "1890-91" / "economy_provenance.json").read_text(encoding="utf-8"))
+    assert side["economy"]["league"]["leagueAdmissionPence"]["status"] == "sourced"
+    rec = json.loads((staging / "seasons" / "1890-91" / "economy.json").read_text(encoding="utf-8"))
+    assert all("provenance" not in r and "prizeMoneyPence" not in r for r in rec)
     assert "| 1890-91 |" in (staging / "ECON-01_REPORT.md").read_text(encoding="utf-8")
     assert eb.main(["1895-96", "--staging", str(staging), "--core-root", str(core)]) == 0
     assert eb.main(["1700-01"]) == 2

@@ -254,12 +254,24 @@ def league_status(files: dict) -> dict:
     return out
 
 
+PROVENANCE_FILE = "economy_provenance.json"
+NOT_CORE = ("provenance", "prizeMoneyPence")  # kept out of the core-shaped files, written to the sidecar
+
+
 def write(built: dict, staging: Path = STAGING, which=None) -> None:
+    """Core-shaped economy.json/contracts.json (not for 1888-89, which core already holds) plus the sidecar
+    `economy_provenance.json` {economy|contracts: {standing: {field: provenance}}} for every season."""
     for season in which or built:
         d = staging / "seasons" / season
         d.mkdir(parents=True, exist_ok=True)
+        side = {}
         for f in ("economy", "contracts"):
-            (d / f"{f}.json").write_text(json.dumps(built[season][f], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            side[f] = {r["standing"]: r["provenance"] for r in built[season][f]}
+            if season == BASE_SEASON:
+                continue
+            recs = [{k: v for k, v in r.items() if k not in NOT_CORE} for r in built[season][f]]
+            (d / f"{f}.json").write_text(json.dumps(recs, indent=2, ensure_ascii=False) + chr(10), encoding="utf-8")
+        (d / PROVENANCE_FILE).write_text(json.dumps(side, indent=2, ensure_ascii=False) + chr(10), encoding="utf-8")
 
 
 def report(built: dict) -> str:

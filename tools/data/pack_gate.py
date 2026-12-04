@@ -75,14 +75,15 @@ def _rows(path: Path) -> list:
     return d if isinstance(d, list) else []
 
 
-ECON_CORE_ITEMS = (("contracts.json", "seasonWageMin"), ("contracts.json", "seasonWageMax"),
-                   ("economy.json", "leagueAdmissionPence"), ("economy.json", "prizeMoneyPence"))
+ECON_CORE_ITEMS = (("contracts", "seasonWageMin"), ("contracts", "seasonWageMax"),
+                   ("economy", "leagueAdmissionPence"), ("economy", "prizeMoneyPence"))
 
 
 def _economy_sourced(season_dir: Path) -> bool:
-    for fname, field in ECON_CORE_ITEMS:
-        league = next((r for r in _rows(season_dir / fname) if isinstance(r, dict) and r.get("standing") == "league"), None)
-        if ((league or {}).get("provenance") or {}).get(field, {}).get("status") != "sourced":
+    side = _json(season_dir / "economy_provenance.json", {})
+    for f, field in ECON_CORE_ITEMS:
+        prov = ((side.get(f) or {}).get("league") or {}).get(field) if isinstance(side, dict) else None
+        if not isinstance(prov, dict) or prov.get("status") != "sourced":
             return False
     return True
 
@@ -147,7 +148,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
     towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places))
 
-    # economy (ECON-01): sourced when the staged economy.json + contracts.json of the season have no inherited or missing
+    # economy (ECON-01): sourced when the staged economy_provenance.json sidecar of the season have no inherited or missing
     # core item (wage min/max, league admission, prize money) on the league standing, else inherit
     lo, hi = window(season)
     econ = _economy_sourced(staging / "seasons" / season)

@@ -38,8 +38,9 @@ def _fixture(tmp_path: Path, positions=False, economy=False):
         _w(staging / "proposed" / "positions_R-701.json",
            [{"person": m, "season": SEASON, "club": "blackburn-rovers", "position": "forward"} for m in men])
     if economy:
-        for f, fields in (("economy", ["leagueAdmissionPence", "prizeMoneyPence"]), ("contracts", ["seasonWageMin", "seasonWageMax"])):
-            _w(staging / "seasons" / SEASON / f"{f}.json", [{"standing": "league", "provenance": {k: {"status": "sourced"} for k in fields}}])
+        _w(staging / "seasons" / SEASON / "economy_provenance.json", {
+            f: {"league": {k: {"status": "sourced"} for k in fields}}
+            for f, fields in (("economy", ["leagueAdmissionPence", "prizeMoneyPence"]), ("contracts", ["seasonWageMin", "seasonWageMax"]))})
     return staging, core_root
 
 
@@ -87,9 +88,9 @@ def test_optional_files_raise_positions_and_economy(tmp_path):
 
 def test_economy_inherited_item_keeps_the_gate_at_inherit(tmp_path):
     staging, core_root = _fixture(tmp_path, economy=True)
-    p = staging / "seasons" / SEASON / "economy.json"
+    p = staging / "seasons" / SEASON / "economy_provenance.json"
     rows = json.loads(p.read_text(encoding="utf-8"))
-    rows[0]["provenance"]["prizeMoneyPence"]["status"] = "inherited"
+    rows["economy"]["league"]["prizeMoneyPence"]["status"] = "inherited"
     _w(p, rows)
     assert pack_gate.measure(SEASON, staging, core_root)["G2.economy"] == 0
 
