@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,linfield,distillery,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,linfield,glentoran,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,linfield,cliftonville,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,distillery,linfield,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,distillery,glentoran,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,distillery,cliftonville,4,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,glentoran,linfield,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,glentoran,distillery,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,glentoran,cliftonville,1,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,cliftonville,linfield,0,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,cliftonville,distillery,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
+,cliftonville,glentoran,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League
