@@ -1,0 +1,1013 @@
+[
+  {
+    "kind": "club",
+    "id": "annfield-plain",
+    "field": "notes",
+    "old": "R-577: table-only record: Annfield Plain as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Annfield Plain as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Annfield Plain as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Annfield Plain as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1926-27 and 1928-29 FA Cup pages link Annfield Plain to Annfield Plain F.C.: \"Plainsmen\", Annfield Plain near Stanley, County Durham; the article first enters the FA Cup in 1926-27 (first round proper, lost 2-4 to Chilton Colliery Recreation) and 1928-29 (lost to Southport). The infobox gives 1890 but the categories and the text (North Eastern League 1925-26) say 1925: the two conflict, no founding year set. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annfield_Plain_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "bedlington-united",
+    "field": "notes",
+    "old": "R-577: table-only record: Bedlington United as printed on the FA Cup page (1926-27 (R1, R2) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-577: table-only record: Bedlington United as printed on the FA Cup page (1926-27 (R1, R2) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1926-27 page link Bedlington United (article Bedlington United A.F.C., Bedlington, Northumberland): formed \"in or before 1897\" (no year set), nickname the Terriers; infobox dissolved 1938 (resigned from the Northern Alliance). Reached the second round in 1926-27. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bedlington_United"
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "barking-town",
+    "field": "founded",
+    "old": null,
+    "new": 1896,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barking_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "barking-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Barking Town",
+        "from": 1919,
+        "to": 1932,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barking_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barking_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "barking-town",
+    "field": "notes",
+    "old": "R-577: table-only record: Barking Town as printed on the FA Cup page (1926-27 (R1, R1R) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Barking Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Barking Town as printed on the FA Cup page (1926-27 (R1, R1R) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Barking Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1926-27 and 1928-29 pages print Barking Town and link Barking F.C.: the article says origins are unclear (Barking Institute c1896 per the infobox, or a renamed Barking Rovers of 1880), names Barking (1902), Barking Town (1919), Barking (1932). Merged with East Ham United in 2001 (printed: \"ceased to exist\"); the club re-established in 2006 is described as re-founded. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barking_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "boston-town",
+    "field": "notes",
+    "old": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Boston (town from the name). Wikipedia Boston_Town_F.C. (read 2026-12-04): the 1964 club, renamed Boston Town in 1994; a hatnote names a \"Boston Town F.C. (1894)\" with no page read; not this club. Staged `boston` and `boston-united` are different records. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-578: Boston, Lincolnshire; the 1925-26 FA Cup page links Boston Town to this article (not Boston United): formed 1894, called Boston Football Club after the First World War (Midland League 1921), \"Town\" re-adopted 1924, wound up June 1933 (Boston United was formed in its place). The article has no 1925-26 FA Cup text. R-578 (PM fold): dissolved 1933 as printed on the club page cited (no `dissolved` field in the schema).",
+    "new": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Boston (town from the name). Wikipedia Boston_Town_F.C. (read 2026-12-04): the 1964 club, renamed Boston Town in 1994; a hatnote names a \"Boston Town F.C. (1894)\" with no page read; not this club. Staged `boston` and `boston-united` are different records. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-578: Boston, Lincolnshire; the 1925-26 FA Cup page links Boston Town to this article (not Boston United): formed 1894, called Boston Football Club after the First World War (Midland League 1921), \"Town\" re-adopted 1924, wound up June 1933 (Boston United was formed in its place). The article has no 1925-26 FA Cup text. R-578 (PM fold): dissolved 1933 as printed on the club page cited (no `dissolved` field in the schema). | R-584: 1926-27 FA Cup page prints Boston and links Boston Town F.C. (1920s): staged boston-fc (R-577 placeholder) merged here and deleted; the article says the club reverted to Boston Football Club after the First World War and re-adopted Town in 1924.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "caernarfon-athletic",
+    "field": "founded",
+    "old": null,
+    "new": 1919,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caernarvon_Athletic_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "caernarfon-athletic",
+    "field": "notes",
+    "old": "R-579: table-only record: Caernarfon Athletic as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-579: table-only record: Caernarfon Athletic as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1929-30 page prints Caernarfon Athletic and links Caernarvon Athletic F.C. (the article spells Caernarvon): infobox founded 1919, ground The Oval; liquidated 1930 (printed: \"went into liquidation\"); a re-formed team won the Welsh Combination in 1932. Beat Darlington in 1929-30 round one. Kept (no `dissolved` field).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caernarvon_Athletic_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "burton-town",
+    "field": "notes",
+    "old": "R-581: table-only record: Burton Town as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Burton Town as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1931-32 page links Burton Town to Burton Town F.C. (Burton upon Trent): originally Burton All Saints (no year printed), Birmingham & District League 1924-35, then the Midland League; infobox dissolved 1950, not re-formed after the Second World War. No founding year printed; none set. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "dagenham-town",
+    "field": "notes",
+    "old": "R-579: table-only record: Dagenham Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-579: table-only record: Dagenham Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1929-30 page prints Dagenham Town but links Dagenham F.C., an article for the club established 1949 that prints no Dagenham Town: the link does not tie this club. The Barry Town F.C. article prints \"Dagenham Town\" as the side Barry beat 1-0 at Upton Park. No founding or town set beyond the name. OPEN: club of the 1920s not identified by a page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dagenham_F.C.",
+      "https://en.wikipedia.org/wiki/Barry_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "denaby-united",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Denaby Parish Church",
+        "from": 1895,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Denaby_United_F.C."
+        ]
+      },
+      {
+        "name": "Denaby United",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Denaby_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denaby_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "denaby-united",
+    "field": "notes",
+    "old": "R-523: 1 FA Cup tie rows in 1900-01, 5 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Wikipedia Denaby_United_F.C. (read 2026-12-04): Denaby, Doncaster; founded 1895 as Denaby Parish Church, Denaby United from 1898; dissolved 2002; a second Denaby United formed in 2011.",
+    "new": "R-523: 1 FA Cup tie rows in 1900-01, 5 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Wikipedia Denaby_United_F.C. (read 2026-12-04): Denaby, Doncaster; founded 1895 as Denaby Parish Church, Denaby United from 1898; dissolved 2002; a second Denaby United formed in 2011. | R-584: 1927-28 page links Denaby United F.C. (Denaby, Doncaster): formed 1895 as Denaby Parish Church, Denaby United from 1898; first round of the FA Cup 1927 for the first time; dissolved May 2002 (ground lost); a second Denaby United formed 2011. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denaby_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "desborough-town",
+    "field": "founded",
+    "old": null,
+    "new": 1896,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Desborough_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "desborough-town",
+    "field": "notes",
+    "old": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Desborough (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder.",
+    "new": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Desborough (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-584: 1926-27 page links Desborough Town F.C. (Desborough, Northamptonshire): established 1896; first round of the FA Cup 1926-27 for the first time (drawn away to Doncaster Rovers, abandoned in fog, lost the replay 0-3). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Desborough_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "dartford",
+    "field": "founded",
+    "old": null,
+    "new": 1888,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dartford_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "dartford",
+    "field": "notes",
+    "old": "R-63: table-only record. Elected from the Kent League to Division Two for 1896-97 and champions with 83 goals; lost the test match 0-2 to Wolverton LNWR; left to the Kent League after 1897-98 and returned in 1899-1900 (seventh).",
+    "new": "R-63: table-only record. Elected from the Kent League to Division Two for 1896-97 and champions with 83 goals; lost the test match 0-2 to Wolverton LNWR; left to the Kent League after 1897-98 and returned in 1899-1900 (seventh). | R-584: 1927-28 page links Dartford F.C. (Dartford, Kent): formed 1888 by members of the Dartford Working Men's Club; withdrew from the Southern League in 1992 and the limited company continued the club. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dartford_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "darwen",
+    "field": "notes",
+    "old": "Founded 1870 as a football and cricket club; an association football club from 1875. Lost the 1888 vote for the League's twelfth place to Accrington by one vote; Football Alliance member 1889-92; League 1891-99. | 1890-91 lane: Founded 1870, an association club from 1875; founder member of the Football Alliance in 1889; elected to the Football League in 1891 when it grew to fourteen clubs. Origin enum 'other' because the source gives none.",
+    "new": "Founded 1870 as a football and cricket club; an association football club from 1875. Lost the 1888 vote for the League's twelfth place to Accrington by one vote; Football Alliance member 1889-92; League 1891-99. | 1890-91 lane: Founded 1870, an association club from 1875; founder member of the Football Alliance in 1889; elected to the Football League in 1891 when it grew to fourteen clubs. Origin enum 'other' because the source gives none. | R-584: 1931-32 page links Darwen to Darwen F.C. (1870): association football from 1875; won the Lancashire Combination 1931 and 1932; beat Chester in the 1931-32 first round and lost 11-1 to Arsenal in round three; wound up in the High Court on 14 May 2009, successor A.F.C. Darwen formed May 2009. Id tied by link and article (was name only). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "enfield",
+    "field": "notes",
+    "old": "R-439: Enfield (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia Enfield_F.C.: the present Enfield club was founded in August 1893 as Enfield Spartans and called that until 1900; the page does not say the club entered the FA Cup in 1893-97. The 1896-97 tie prints Enfield, so the side may be another Enfield club: not stated, no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder.",
+    "new": "R-439: Enfield (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia Enfield_F.C.: the present Enfield club was founded in August 1893 as Enfield Spartans and called that until 1900; the page does not say the club entered the FA Cup in 1893-97. The 1896-97 tie prints Enfield, so the side may be another Enfield club: not stated, no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder. | R-584: 1931-32 page links Enfield to Enfield F.C.: founded August 1893 as Enfield Spartans, \"Enfield\" from 1900; the article says the original club disbanded after the First World War (1919) and members of Grange Park took the name Enfield (so the 1931 side is not the 1890s club by the article); liquidated 2007 and re-formed as Enfield 1893. Enfield Town (2001) is a separate club. The 1896-97 qualifying ties of this id are the 1893 club: not split here. OPEN: whether to split a post-1919 Enfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enfield_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "gresley-rovers",
+    "field": "notes",
+    "old": "R-439: Church Gresley (town from the name). 5 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Gresley_F.C. (read 2026-12-03): founded 1882 as Gresley Rovers at Church Gresley near Swadlincote, Derbyshire; nickname the Moatmen; ground the Moat Ground; liquidated 2009 and reformed as Gresley F.C. (Gresley Rovers again from 2020). This record is the pre-2009 club; no continuity claimed with the later holders of the name. The page prints no 1893-97 FA Cup tie.",
+    "new": "R-439: Church Gresley (town from the name). 5 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Gresley_F.C. (read 2026-12-03): founded 1882 as Gresley Rovers at Church Gresley near Swadlincote, Derbyshire; nickname the Moatmen; ground the Moat Ground; liquidated 2009 and reformed as Gresley F.C. (Gresley Rovers again from 2020). This record is the pre-2009 club; no continuity claimed with the later holders of the name. The page prints no 1893-97 FA Cup tie. | R-584: 1930-31 page links Gresley Rovers F.C. (Church Gresley, Derbyshire): formed 1882, Gresley Rovers until 2009, liquidated at the end of 2008-09 and re-formed as Gresley F.C. (Gresley Rovers again July 2020); first round of the FA Cup 1930-31 is its best. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresley_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "guildford-city",
+    "field": "founded",
+    "old": null,
+    "new": 1921,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guildford_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "guildford-city",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Guildford United",
+        "from": 1921,
+        "to": 1927,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Guildford_City_F.C."
+        ]
+      },
+      {
+        "name": "Guildford City",
+        "from": 1927,
+        "to": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Guildford_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guildford_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "guildford-city",
+    "field": "notes",
+    "old": "R-579: table-only record: Guildford City as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Guildford City as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `guildford` is the Southern League Division Two side of 1895-96; no page read ties it to this one.",
+    "new": "R-579: table-only record: Guildford City as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Guildford City as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `guildford` is the Southern League Division Two side of 1895-96; no page read ties it to this one. | R-584: 1928-29, 1930-31 and 1931-32 pages link Guildford City: formed by end of 1920 as Guildford United (Southern League May 1921), Guildford City from 1927 (diocese status); folded 1974, reformed 1996. Beat Queens Park Rangers 4-2 in the 1928-29 first round. The 1895-96 `guildford` is not tied. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guildford_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "hayes",
+    "field": "founded",
+    "old": null,
+    "new": 1909,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hayes_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "hayes",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Botwell Mission",
+        "from": 1909,
+        "to": 1929,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hayes_F.C."
+        ]
+      },
+      {
+        "name": "Hayes",
+        "from": 1929,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hayes_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hayes_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "hayes",
+    "field": "notes",
+    "old": "R-581: table-only record: Hayes as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Hayes as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: Hayes, Middlesex: formed 1909 (by Eileen Shackle) as Botwell Mission; Hayes F.C. from a general meeting on 30 January 1929; merged with Yeading on 18 May 2007 as Hayes & Yeading United (dissolved as Hayes 2007). 1927-28 page prints Botwell Mission and links Hayes F.C.: staged botwell-mission (R-577) merged here and deleted.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hayes_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "horwich-rmi",
+    "field": "founded",
+    "old": null,
+    "new": 1896,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leigh_Genesis_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "horwich-rmi",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Horwich RMI",
+        "from": 1896,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leigh_Genesis_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leigh_Genesis_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "horwich-rmi",
+    "field": "notes",
+    "old": "R-579: table-only record: Horwich RMI as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-579: table-only record: Horwich RMI as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1928-29 page links Horwich RMI to Leigh Genesis F.C.: founded 1896 at the Lancashire & Yorkshire Railway works at Horwich, Horwich RMI until 1995, Leigh RMI from 1995, Leigh Genesis from June 2008. Lost 1-2 at home to Scarborough in the 1928-29 first round. Staged `horwich` (Lancashire League 1897-98) is not tied by a page: kept apart. OPEN: horwich pair.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leigh_Genesis_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "jarrow-fc",
+    "field": "notes",
+    "old": "R-581: table-only record: Jarrow as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `jarrow` is the 1890s side of the 1895-97 qualifying pages; no page read ties it to this one.",
+    "new": "R-581: table-only record: Jarrow as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `jarrow` is the 1890s side of the 1895-97 qualifying pages; no page read ties it to this one. | R-584: 1930-31 page links Jarrow to Jarrow F.C.: the article prints Jarrow (1894), Jarrow Croft (1900-01), Jarrow (1912), Palmers Jarrow after the First World War, Jarrow again from March 1920; reached the first round of the FA Cup in 1930-31 for the first time (lost 0-1 to Crewe Alexandra, best performance); withdrew from the Northern Alliance in 1948-49 and \"subsequently disappeared\", the current club reformed 1980 as continuation of Jarrow Croft Villa. The article says the original 1894 club disbanded in 1902 and a new Jarrow lasted until 1909: the staged `jarrow` (1895-97 qualifying ties) is that 1894 side, not tied to this 1920s-30s club by a page: both ids kept. No founding year set. OPEN.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jarrow_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "kingstonian",
+    "field": "founded",
+    "old": null,
+    "new": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "kingstonian",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Kingston & Surbiton YMCA",
+        "from": 1885,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+        ]
+      },
+      {
+        "name": "Saxons",
+        "from": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+        ]
+      },
+      {
+        "name": "Kingston upon Thames A.F.C.",
+        "from": 1893,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+        ]
+      },
+      {
+        "name": "Kingstonian",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "kingstonian",
+    "field": "notes",
+    "old": "R-577: table-only record: Kingstonian as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-577: table-only record: Kingstonian as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1926-27 and 1930-31 pages link Kingstonian F.C.: formed autumn 1885 as Kingston & Surbiton YMCA, Saxons 1887, Kingston Wanderers (1890-91 season, not listed above: no end year printed), Kingston upon Thames A.F.C. from 13 September 1893; Old Kingstonians a breakaway of 1908-09; re-united as Kingstonian in 1919. Kingstonian lost 0-9 to Nunhead in 1926-27 round one. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingstonian_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "lancaster-town",
+    "field": "founded",
+    "old": null,
+    "new": 1911,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancaster_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "lancaster-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Lancaster Town",
+        "from": 1911,
+        "to": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lancaster_City_F.C."
+        ]
+      },
+      {
+        "name": "Lancaster City",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lancaster_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancaster_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "lancaster-town",
+    "field": "notes",
+    "old": "R-579: table-only record: Lancaster Town as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Lancaster Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The 1930-31 page links the name to the Lancaster City F.C. article (not read).",
+    "new": "R-579: table-only record: Lancaster Town as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Lancaster Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The 1930-31 page links the name to the Lancaster City F.C. article (not read). | R-584: 1928-29 to 1931-32 pages print Lancaster Town and link Lancaster City F.C.: founded spring 1911 as Lancaster Town, Lancaster City from 1937; folded and reformed in the early 1980s (no year) and after administration in 2007. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancaster_City_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "manchester-central",
+    "field": "founded",
+    "old": null,
+    "new": 1928,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Central_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "manchester-central",
+    "field": "notes",
+    "old": "R-579: table-only record: Manchester Central as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Manchester Central as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-579: table-only record: Manchester Central as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Manchester Central as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1929-30 and 1931-32 pages link Manchester Central F.C.: formed 1928 (John Ayrton of Manchester City and John Iles of Belle Vue speedway); Cheshire County League until the end of 1931-32, later the Manchester Amateur League; the infobox dissolved 1935, the category disestablished 1932 (conflict, noted); the name was revived in 2015 by a new club. Failed Football League bid in 1931 (Wigan Borough vacancy). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Central_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "margate",
+    "field": "founded",
+    "old": null,
+    "new": 1896,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Margate_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "margate",
+    "field": "notes",
+    "old": "R-579: table-only record: Margate as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-579: table-only record: Margate as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1929-30 page prints Margate and links Margate F.C.: the article prints Margate Town as the original name (1896) and again on re-forming in 1924, folded 1923 and again after 1924, reformed 1929 (Hartsdown Park), Thanet United 1981-89, Margate from 1989. The printed name differs from the article name for the era; the link ties the town and era. Kept (confidence medium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Margate_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "metropolitan-police",
+    "field": "founded",
+    "old": null,
+    "new": 1919,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metropolitan_Police_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "metropolitan-police",
+    "field": "notes",
+    "old": "R-581: table-only record: Metropolitan Police as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Metropolitan Police as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1931-32 page links Metropolitan Police F.C. (East Molesey, Surrey, Imber Court): established 1919 as a team for officers and civilian staff; lost 0-9 at Northampton Town in the 1931-32 first round. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metropolitan_Police_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "mexborough-athletic",
+    "field": "founded",
+    "old": null,
+    "new": 1903,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexborough_Athletic_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "mexborough-athletic",
+    "field": "notes",
+    "old": "R-577: table-only record: Mexborough Athletic as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-577: table-only record: Mexborough Athletic as printed on the FA Cup page (1926-27 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1926-27 page links Mexborough Athletic F.C. (Mexborough, Doncaster): formed in 1903 as Mexborough Town, Mexborough Athletic two years before its 1926 Midland League title; disbanded 1936 after finishing bottom in 1935-36 (printed). The staged `mexborough-town` (county cup 1905-15) is probably this club by name but no page read ties it: kept apart. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexborough_Athletic_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "newark-town",
+    "field": "notes",
+    "old": "R-579: table-only record: Newark Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Newark Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-579: table-only record: Newark Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Newark Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1929-30 to 1931-32 pages print Newark Town and link Newark Town F.C.: that article is the 1994 club and says the original Newark F.C. (formed 1868, disbanded 1939) \"reached the second round of the FA Cup in 1930-31\"; Newark Town appears in the text only as a 1970s banner. The staged `newark-fc` (Newark F.C. 1868) is probably the club that played, under the printed name Newark Town, but no page ties the two names: kept apart. No founding year set. OPEN.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newark_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "northfleet",
+    "field": "notes",
+    "old": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (ninth, saved from the drop when Freemantle withdrew); 11th in 1897-98, lost the test mini-league and left the league after the season. | R-578: The 1925-26 FA Cup page prints Northfleet United (link Northfleet_United_F.C.); the article prints the establishment in 1903 of Northfleet United F.C. (its infobox gives 1890 for the wider lineage), merged in 1946 with Gravesend United as Gravesend & Northfleet; proper rounds of the FA Cup seven straight seasons 1925-26 to 1931-32. Kept as the 1903 club.",
+    "new": "R-63: table-only record. Elected from the Kent League to Division One for 1896-97 (ninth, saved from the drop when Freemantle withdrew); 11th in 1897-98, lost the test mini-league and left the league after the season. | R-578: The 1925-26 FA Cup page prints Northfleet United (link Northfleet_United_F.C.); the article prints the establishment in 1903 of Northfleet United F.C. (its infobox gives 1890 for the wider lineage), merged in 1946 with Gravesend United as Gravesend & Northfleet; proper rounds of the FA Cup seven straight seasons 1925-26 to 1931-32. Kept as the 1903 club. | R-584: Merged: staged northfleet-united (R-577 placeholder) is the same club by page (every season page links Northfleet United to Northfleet United F.C., the article R-578 tied to this id: established 1903); its CSV rows (1926-27, 1927-28, 1930-31, 1931-32) repointed here and the record deleted. Printed names Northfleet and Northfleet United both appear on the pages.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northfleet_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "nunhead",
+    "field": "founded",
+    "old": null,
+    "new": 1888,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nunhead_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "nunhead",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Wingfield House",
+        "from": 1888,
+        "to": 1904,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nunhead_F.C."
+        ]
+      },
+      {
+        "name": "Nunhead",
+        "from": 1904,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nunhead_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nunhead_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "nunhead",
+    "field": "notes",
+    "old": "R-577: table-only record: Nunhead as printed on the FA Cup page (1926-27 (R1, R2) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Nunhead as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Nunhead as printed on the FA Cup page (1926-27 (R1, R2) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Nunhead as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1926-27 to 1931-32 pages link Nunhead F.C.: founded 1888 as Wingfield House, Nunhead from 1904; playing stopped after 1940-41 and it resigned from the FA in 1949 (printed: \"formally folded in 1949\"). Beat Kingstonian 9-0 in 1926-27 round one (record non-league first-round win) and lost 0-9 to Bath City in 1931-32 round one. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nunhead_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "oswestry-town",
+    "field": "founded",
+    "old": null,
+    "new": 1920,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "oswestry-town",
+    "field": "notes",
+    "old": "R-570: Oswestry Town, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1); welshcup 1922-23 (5); welshcup 1923-24 (7); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder.",
+    "new": "R-570: Oswestry Town, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1); welshcup 1922-23 (5); welshcup 1923-24 (7); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder. | R-584: 1927-28 page links Oswestry Town F.C. (Oswestry, Shropshire): founded 1920 as a replacement for Oswestry United; mothballed 1988, playing again from 1993; merged in 2003 with Total Network Solutions (formerly Llansantffraid), renamed The New Saints in 2006 (printed). Reached the first round in 1957-58 and others. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "peterborough-and-fletton-united",
+    "field": "founded",
+    "old": null,
+    "new": 1901,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_%26_Fletton_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "peterborough-and-fletton-united",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Fletton United",
+        "from": 1901,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Peterborough_%26_Fletton_United_F.C."
+        ]
+      },
+      {
+        "name": "Peterborough & Fletton United",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Peterborough_%26_Fletton_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_%26_Fletton_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "peterborough-and-fletton-united",
+    "field": "notes",
+    "old": "R-577: table-only record: Peterborough & Fletton United as printed on the FA Cup page (1927-28 (R1, R2, R3) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Peterborough & Fletton United as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Peterborough & Fletton United as printed on the FA Cup page (1927-28 (R1, R2, R3) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Peterborough & Fletton United as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1927-28 to 1931-32 pages link Peterborough & Fletton United F.C. (Peterborough): began 1901 as Fletton United, took the new name on joining the Southern League Eastern Section after 1922-23 (the 1923 year is the season end of the printed text); suspended by the FA in August 1931 over £154 wages; voluntary liquidation in November 1932; replacement Peterborough United formed 1934 (staged peterborough-united). Reached round three in 1927-28 (lost 3-4 to Birmingham). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_%26_Fletton_United_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "rhyl",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Rhyl Athletic",
+        "from": 1928,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rhyl_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyl_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "rhyl",
+    "field": "notes",
+    "old": "Formed 25 September 1878 at Rhyl Town Hall (badge says 1879); first captain W. C. Langley; field by the Winter Gardens. Merged with Rhyl Grosvenor September 1879. Lost 1-0 to Friars School Bangor in the 1878 Welsh Cup. Founder of the Welsh League 1890 and left in 1891. Lost to Mold 3-2 after extra time in round three, 3 January 1891. Reformed as Rhyl Athletic in November 1892.",
+    "new": "Formed 25 September 1878 at Rhyl Town Hall (badge says 1879); first captain W. C. Langley; field by the Winter Gardens. Merged with Rhyl Grosvenor September 1879. Lost 1-0 to Friars School Bangor in the 1878 Welsh Cup. Founder of the Welsh League 1890 and left in 1891. Lost to Mold 3-2 after extra time in round three, 3 January 1891. Reformed as Rhyl Athletic in November 1892. | R-584: 1928-29 and 1930-31 pages print Rhyl Athletic and link Rhyl F.C.: the article prints the limited company of 1928 as Rhyl Athletic and the name back to Rhyl in 1936 (Cheshire County League application); staged rhyl-athletic-1928 (R-579) merged here and deleted; staged rhyl-athletic (R-519, Welsh Cup 1902-03) is also named Rhyl Athletic by the article from November 1892 but its Welsh Cup CSV is outside this lane: its facup row repointed, the record kept for the Welsh Cup rows. Club formally dissolved October 2021 after ceasing trading in April 2020; phoenix C.P.D. Y Rhyl 1879 (6 May 2020).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyl_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shildon",
+    "field": "founded",
+    "old": null,
+    "new": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shildon",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Shildon Athletic",
+        "from": 1903,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+        ]
+      },
+      {
+        "name": "Shildon",
+        "from": 1923,
+        "to": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shildon",
+    "field": "notes",
+    "old": "R-577: table-only record: Shildon as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shildon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Shildon as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shildon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1927-28 and 1929-30 pages link Shildon A.F.C. (Shildon, County Durham, \"The Railwaymen\"): established 1890 as Shildon Town (Auckland and District League 1892), folded in 1900 over money and re-formed as Shildon Athletic in 1903, Shildon from 1923 until 1933, Shildon A.F.C. later; first round proper in 1927-28 (beat York City after a replay). The article's lead gives 1890 for the whole line; staged shildon-athletic (R-532) and shildon-united not tied here. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shirebrook",
+    "field": "founded",
+    "old": null,
+    "new": 1911,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shirebrook_Miners_Welfare_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shirebrook",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Shirebrook Miners Welfare",
+        "from": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shirebrook_Miners_Welfare_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shirebrook_Miners_Welfare_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "shirebrook",
+    "field": "notes",
+    "old": "R-577: table-only record: Shirebrook as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shirebrook as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-577: table-only record: Shirebrook as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shirebrook as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1927-28 and 1928-29 pages link Shirebrook Miners Welfare F.C. (Shirebrook, Derbyshire): formed 1911 as Shirebrook, Miners Welfare from 1953; the article calls it defunct (no date); first round in 1927-28 (lost to Tranmere Rovers) and 1928-29 (lost to Mansfield Town); the article gives conflicting years. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shirebrook_Miners_Welfare_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "taunton-town",
+    "field": "founded",
+    "old": null,
+    "new": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taunton_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "taunton-town",
+    "field": "notes",
+    "old": "R-581: table-only record: Taunton Town as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Taunton Town as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1930-31 page links Taunton Town F.C.: the article says the first Taunton AFC was formed on 11 September 1889 at the George Hotel (known as Taunton, Taunton United and Taunton Town, years not printed) and \"folded for good in 1935\" after withdrawing from the Southern League; the present club was founded in December 1947 as Taunton F.C. (separate). Kept as the 1889 club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taunton_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "tunbridge-wells-rangers",
+    "field": "founded",
+    "old": null,
+    "new": 1903,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "tunbridge-wells-rangers",
+    "field": "notes",
+    "old": "R-76: table-only record. Elected from the Kent League for 1906-07 (sixth); sixth again in 1907-08, then relegated and resigned.",
+    "new": "R-76: table-only record. Elected from the Kent League for 1906-07 (sixth); sixth again in 1907-08, then relegated and resigned. | R-584: Merged: staged tunbridge-wells-rangers-1929 and tunbridge-wells-rangers-fc deleted, their CSV rows (1929-30 to 1931-32) repointed here. The 1929-30, 1930-31 and 1931-32 pages link Tunbridge Wells Rangers to Tunbridge Wells F.C.; the article prints that Rangers were a professional club founded 1903 in the Kent League (separate from the amateur Tunbridge Wells FC of 1886, folded at the First World War), joined the Southern League Division Two for 1906-07 and rejoined the Kent League after two seasons, stayed there until 1931-32 (Southern League Eastern Section), won the Kent League in 1930-31, folded in 1967. The infobox gives 1886 for the combined lineage. Staged `tunbridge-wells` (1902-03 name only) not tied.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wellingborough-town-1928",
+    "field": "founded",
+    "old": null,
+    "new": 1867,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wellingborough-town-1928",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Wellingborough Redwell",
+        "from": 1905,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wellingborough-town-1928",
+    "field": "notes",
+    "old": "R-579: table-only record: Wellingborough Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year.",
+    "new": "R-579: table-only record: Wellingborough Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1928-29 page links Wellingborough Town to Wellingborough Town F.C. (redirect): \"origins\" 1867, Wellingborough Redwell from 1905 reverting to Town in 1919, folded 2001-02; a new club formed 2004. The page does not tie the 1888-89 qualifying ties of staged `wellingborough-town` (R-431): kept apart. OPEN: that pair.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wimbledon-old-centrals",
+    "field": "notes",
+    "old": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide. R-329: for the later clubs see `milton-keynes-dons` (formed 2004 after the relocation) and `afc-wimbledon` (founded 30 May 2002 by supporters); each page read, neither merged into this id.",
+    "new": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide. R-329: for the later clubs see `milton-keynes-dons` (formed 2004 after the relocation) and `afc-wimbledon` (founded 30 May 2002 by supporters); each page read, neither merged into this id. | R-584: 1929-30 to 1931-32 pages print Wimbledon and link Wimbledon F.C.: the article prints Wimbledon Old Central formed 1889 (infobox 1889 as Wimbledon Old Centrals), the name Old Central dropped in 1905, Wimbledon Borough in 1911 for about a year; relocated to Milton Keynes as MK Dons (AFC Wimbledon is a separate club). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wimbledon_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wombwell",
+    "field": "founded",
+    "old": null,
+    "new": 1920,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wombwell_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "wombwell",
+    "field": "notes",
+    "old": "R-581: table-only record: Wombwell as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `wombwell-town` is the 2018 club; no page read ties it to this one.",
+    "new": "R-581: table-only record: Wombwell as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `wombwell-town` is the 2018 club; no page read ties it to this one. | R-584: 1930-31 page links Wombwell F.C. (Wombwell, Barnsley): founded 1920, withdrew from the Midland League and dissolved 1934 (printed); first round 1930-31 (drew with Wellington Town, lost the replay). Staged wombwell-town (1900-01) is a different record (a 2018 club page). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wombwell_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "walthamstow-avenue",
+    "field": "founded",
+    "old": null,
+    "new": 1900,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walthamstow_Avenue_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "walthamstow-avenue",
+    "field": "notes",
+    "old": "R-581: table-only record: Walthamstow Avenue as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Walthamstow Avenue as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1930-31 page links Walthamstow Avenue F.C.: established 1900 in Walthamstow; folded in 1988 (printed: \"ceased to exist ... when it merged with Leytonstone/Ilford\", later Redbridge Forest); first round in 1930-31 for the first time (lost 1-5 to Watford). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walthamstow_Avenue_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "woking",
+    "field": "founded",
+    "old": null,
+    "new": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Woking_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "woking",
+    "field": "notes",
+    "old": "R-535: table-only record, no founding date or ground read. Woking qualified for the first round proper of the 1907-08 FA Cup through the fifth qualifying round (Wikipedia 1907-08 FA Cup) and lost 0-5 to Bolton Wanderers on 11 January 1908 (Bolton named first, that page).",
+    "new": "R-535: table-only record, no founding date or ground read. Woking qualified for the first round proper of the 1907-08 FA Cup through the fifth qualifying round (Wikipedia 1907-08 FA Cup) and lost 0-5 to Bolton Wanderers on 11 January 1908 (Bolton named first, that page). | R-584: 1926-27 and 1928-29 pages link Woking F.C. (Woking, Surrey): founded 1887; the article prints no former name and no dissolution (it was in danger of folding for money before 1909). Staged woking-1928 (R-579) is the same article and was merged here and deleted.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Woking_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "yeovil-town",
+    "field": "notes",
+    "old": "R-329: founded 27 August 1895 as Yeovil Casuals; Yeovil Town from 1907; Yeovil and Petters United after an amalgamation with Petters United (years not printed), Yeovil Town again before 1946-47; the page also mentions an earlier Yeovil Football Club of 1890. Huish Athletic Ground (a pitch with an 8 ft sideline slope), then Huish Park, opened 1990 (capacity 9,565, 5,212 seated). Alliance Premier League founder member 1979, Isthmian League 1985; Conference champions 2002-03; League Two champions 2004-05; League One play-off winners 2013 (Championship 2013-14); relegated 2019; National League South champions 2023-24; FA Trophy 2001-02. Page read to 100,000 of 182,133 characters.",
+    "new": "R-329: founded 27 August 1895 as Yeovil Casuals; Yeovil Town from 1907; Yeovil and Petters United after an amalgamation with Petters United (years not printed), Yeovil Town again before 1946-47; the page also mentions an earlier Yeovil Football Club of 1890. Huish Athletic Ground (a pitch with an 8 ft sideline slope), then Huish Park, opened 1990 (capacity 9,565, 5,212 seated). Alliance Premier League founder member 1979, Isthmian League 1985; Conference champions 2002-03; League Two champions 2004-05; League One play-off winners 2013 (Championship 2013-14); relegated 2019; National League South champions 2023-24; FA Trophy 2001-02. Page read to 100,000 of 182,133 characters. | R-584: Merged: staged yeovil-and-petters-united (R-579/R-581) deleted, its CSV rows (1928-29, 1931-32) repointed here: the pages print Yeovil & Petter's United and link Yeovil Town F.C., whose article prints the name Yeovil and Petters United after the Petters United amalgamation (no year) and Yeovil Town again before 1946-47.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "yorkshire-amateur",
+    "field": "founded",
+    "old": null,
+    "new": 1918,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yorkshire_Amateur_A.F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "yorkshire-amateur",
+    "field": "notes",
+    "old": "R-581: table-only record: Yorkshire Amateur as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era).",
+    "new": "R-581: table-only record: Yorkshire Amateur as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-584: 1931-32 page links Yorkshire Amateur A.F.C. (Potternewton, Leeds): established November 1918 by Kolin Robertson; first round proper 1931-32 (lost 1-3 to Carlisle United); renamed Yorkshire Ammers in June 2025 and withdrew from the league in October 2025. Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yorkshire_Amateur_A.F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "barry",
+    "field": "founded",
+    "old": null,
+    "new": 1912,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "barry",
+    "field": "notes",
+    "old": "R-105: Barry club: Southern League Welsh Section champions 1920-21 (13-4-3, 35-12, 30 points from 20 games); lost the championship play-off to Brighton & Hove Albion 2-1. Table-only record.",
+    "new": "R-105: Barry club: Southern League Welsh Section champions 1920-21 (13-4-3, 35-12, 30 points from 20 games); lost the championship play-off to Brighton & Hove Albion 2-1. Table-only record. | R-584: Merged: staged barry-1929 (R-579) deleted, its 1929-30 CSV row repointed here: the page prints Barry and links Barry Town F.C. (the Barry Town United article of this record): 1892 Barry and Cadoxton District, Barry AFC in 1912, Town suffix after the Second World War; the article prints \"Dagenham Town\" as the side beaten 1-0 at Upton Park (a 6,000 crowd) before the second-round loss to Brighton & Hove Albion. Staged barry-town (Welsh Cup 1920-23) not tied here.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Town_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "scarborough",
+    "field": "notes",
+    "old": "R-392: Scarborough, North Yorkshire, England; founded 1879; nicknames Seadogs and Boro; white home, red away. Athletic Ground on Seamer Road (capacity 6,408, in use from 1898, renamed The McCain Stadium in 1988); also the Recreation Ground and the North Marine Road cricket ground (openings not printed). Midland League 1929-30; North Eastern League 1962-63; FA Trophy 1972-73, 1975-76, 1976-77 (runners-up 1974-75); Anglo-Italian Cup runners-up 1976; Football Conference champions 1986-87; North Riding Senior Cup 19 wins since 1909. Wound up in the High Court on 20 June 2007 with debts of 2.5 million pounds; Scarborough Athletic was established on 25 June 2007 as a supporter-owned club (no record here). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "new": "R-392: Scarborough, North Yorkshire, England; founded 1879; nicknames Seadogs and Boro; white home, red away. Athletic Ground on Seamer Road (capacity 6,408, in use from 1898, renamed The McCain Stadium in 1988); also the Recreation Ground and the North Marine Road cricket ground (openings not printed). Midland League 1929-30; North Eastern League 1962-63; FA Trophy 1972-73, 1975-76, 1976-77 (runners-up 1974-75); Anglo-Italian Cup runners-up 1976; Football Conference champions 1986-87; North Riding Senior Cup 19 wins since 1909. Wound up in the High Court on 20 June 2007 with debts of 2.5 million pounds; Scarborough Athletic was established on 25 June 2007 as a supporter-owned club (no record here). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. | R-584: 1928-29 and 1930-31 pages link Scarborough F.C.: formed 1879 by members of the cricket team; wound up in the High Court on 20 June 2007 (debts of 2.5 million pounds); successors Scarborough Athletic (2007) and Scarborough Town (2008, folded 2013). Id tied by link and article (was name only). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scarborough_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "chelmsford",
+    "field": "notes",
+    "old": "R-523: 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Wikipedia Chelmsford_City_F.C. (read 2026-12-04): Chelmsford, Essex; Chelmsford Football Club founded 1878 by members of the Chelmsford Lawn Tennis and Croquet club; won the Essex Senior Cup 1901-02; in 1938 the club was closed down and reformed as Chelmsford City (a later club, not staged here; no `chelmsford-city` record exists).",
+    "new": "R-523: 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Wikipedia Chelmsford_City_F.C. (read 2026-12-04): Chelmsford, Essex; Chelmsford Football Club founded 1878 by members of the Chelmsford Lawn Tennis and Croquet club; won the Essex Senior Cup 1901-02; in 1938 the club was closed down and reformed as Chelmsford City (a later club, not staged here; no `chelmsford-city` record exists). | R-584: 1931-32 page links Chelmsford to Chelmsford City F.C.: established 1878 as Chelmsford Football Club, closed and reformed as Chelmsford City in 1938 (printed). Id tied by link and article (was name only). Kept.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chelmsford_City_F.C."
+    ]
+  }
+]

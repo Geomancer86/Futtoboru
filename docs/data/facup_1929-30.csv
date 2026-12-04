@@ -21,7 +21,7 @@ R1,1929-11-30,brighton-and-hove-albion,peterborough-and-fletton-united,4,0,,,SRC
 R1,1929-11-30,norwich-city,coventry-city,3,3,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1R,1929-12-05,coventry-city,norwich-city,2,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1,1929-11-30,carlisle-united,halifax-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
-R1,1929-11-30,tunbridge-wells-rangers-1929,bath-city,1,3,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
+R1,1929-11-30,tunbridge-wells-rangers,bath-city,1,3,,,"SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
 R1,1929-11-30,clapton-orient,folkestone,0,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1R,1929-12-04,folkestone,clapton-orient,2,2,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1R,1929-12-09,clapton-orient,folkestone,4,1,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
@@ -30,8 +30,8 @@ R1,1929-11-30,wimbledon-old-centrals,northfleet,1,4,,,"SRC:https://en.wikipedia.
 R1,1929-11-30,southend-united,brentford,1,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1,1929-11-30,scunthorpe-united,hartlepools-united,1,0,,,"SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup NOTE PM (R-579 fold): id scunthorpe-united (staged article-backed record of this club in this era), not the table-only scunthorpe-and-lindsey-united"
 R1,1929-11-30,mansfield-town,manchester-central,0,2,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
-R1,1929-11-30,barry-1929,dagenham-town,0,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
-R1R,1929-12-04,dagenham-town,barry-1929,0,1,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
+R1,1929-11-30,barry,dagenham-town,0,0,,,"SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup repoint:https://en.wikipedia.org/wiki/Barry_Town_F.C. (R-584: printed Barry, linked to Barry Town F.C. (Barry AFC 1912; the article of staged barry))"
+R1R,1929-12-04,dagenham-town,barry,0,1,,,"SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup repoint:https://en.wikipedia.org/wiki/Barry_Town_F.C. (R-584: printed Barry, linked to Barry Town F.C. (Barry AFC 1912; the article of staged barry))"
 R1,1929-11-30,newport-county,kettering,3,2,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1,1929-11-30,southport-central,chesterfield-fc,0,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R1R,1929-12-04,chesterfield-fc,southport-central,3,2,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
@@ -52,7 +52,7 @@ R2,1929-12-14,queens-park-rangers,lincoln-city,2,1,,,SRC:https://en.wikipedia.or
 R2,1929-12-14,bristol-rovers,accrington-stanley,4,1,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R2,1929-12-14,northampton-town,margate,6,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R2,1929-12-14,coventry-city,bath-city,7,1,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
-R2,1929-12-14,brighton-and-hove-albion,barry-1929,4,1,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
+R2,1929-12-14,brighton-and-hove-albion,barry,4,1,,,"SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup repoint:https://en.wikipedia.org/wiki/Barry_Town_F.C. (R-584: printed Barry, linked to Barry Town F.C. (Barry AFC 1912; the article of staged barry))"
 R2,1929-12-14,carlisle-united,crewe-alexandra,4,2,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R2,1929-12-14,clapton-orient,northfleet,2,0,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup
 R2,1929-12-14,southend-united,york-city,1,4,,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "spennymoor-united",
+    "name": "Spennymoor United",
+    "fullName": "Spennymoor United Football Club",
+    "country": "england",
+    "founded": 1904,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spennymoor_United_F.C.",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-584: Spennymoor, County Durham. The 1927-28 and 1928-29 FA Cup pages print Spennymoor United and link Spennymoor United F.C.: formed in 1904 as an amalgamation of Spennymoor Town (1890, two church teams) and Weardale Ironopolis (1901); folded in 2005 over debts (up to 360,000 pounds), reborn as Spennymoor Town. The staged `spennymoor` (1890) is the Town side; both kept, no page says the club carried one id. The pages' ties (1927-28 drew 1-1 with Rotherham United and lost the replay 2-4; 1928-29 beat Hartlepools United 5-2) are in the CSVs; no `dissolved` field: 2005 in notes."
+  }
+]

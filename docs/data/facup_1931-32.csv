@@ -2,8 +2,8 @@ round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,1931-11-28,chester,hartlepools-united,4,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,darlington,walsall,1,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,darwen,peterborough-and-fletton-united,4,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R1,1931-11-28,afc-bournemouth,northfleet-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R1R,1931-12-02,northfleet-united,afc-bournemouth,0,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
+R1,1931-11-28,afc-bournemouth,northfleet,1,1,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
+R1R,1931-12-02,northfleet,afc-bournemouth,0,1,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
 R1,1931-11-28,barnet-fc,queens-park-rangers,3,7,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,barrow,doncaster-rovers,3,3,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1R,1931-12-03,doncaster-rovers,barrow,1,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
@@ -23,14 +23,14 @@ R1,1931-11-28,northampton-town,metropolitan-police,9,0,,,SRC:https://en.wikipedi
 R1,1931-11-28,coventry-city,clapton-orient,2,2,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1R,1931-12-03,clapton-orient,coventry-city,2,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,hull-city,mansfield-town,4,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R1,1931-11-28,tunbridge-wells-rangers-fc,brentford,1,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R1R,1931-12-02,brentford,tunbridge-wells-rangers-fc,2,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
+R1,1931-11-28,tunbridge-wells-rangers,brentford,1,1,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
+R1R,1931-12-02,brentford,tunbridge-wells-rangers,2,1,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
 R1,1931-11-28,wimbledon-old-centrals,norwich-city,1,3,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,lancaster-town,blyth-spartans,0,3,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,scunthorpe-united,rochdale,2,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,cardiff-city,enfield,8,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,,burton-town,wigan-borough,,,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup;walkover (page prints Walkover - Home win; no score or date)
-R1,1931-11-28,yeovil-and-petters-united,hayes,3,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
+R1,1931-11-28,yeovil-town,hayes,3,1,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Yeovil_Town_F.C. (R-584: printed Yeovil & Petter's United, linked to Yeovil Town F.C. (page prints the name Yeovil and Petters United after the Petters amalgamation))"
 R1,1931-11-28,new-brighton,york-city,3,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,torquay-united,southend-united,1,3,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R1,1931-11-28,newark-town,halifax-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
@@ -50,8 +50,8 @@ R2,1931-12-12,lincoln-city,luton-town,2,2,,,SRC:https://en.wikipedia.org/wiki/19
 R2R,1931-12-16,luton-town,lincoln-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R2,1931-12-12,gainsborough-trinity,watford,2,5,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R2,1931-12-12,tranmere-rovers,bristol-rovers,2,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R2,1931-12-12,fulham,yeovil-and-petters-united,0,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
-R2R,1931-12-17,yeovil-and-petters-united,fulham,2,5,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
+R2,1931-12-12,fulham,yeovil-town,0,0,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Yeovil_Town_F.C. (R-584: printed Yeovil & Petter's United, linked to Yeovil Town F.C. (page prints the name Yeovil and Petters United after the Petters amalgamation))"
+R2R,1931-12-17,yeovil-town,fulham,2,5,,,"SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup repoint:https://en.wikipedia.org/wiki/Yeovil_Town_F.C. (R-584: printed Yeovil & Petter's United, linked to Yeovil Town F.C. (page prints the name Yeovil and Petters United after the Petters amalgamation))"
 R2,1931-12-12,brentford,norwich-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R2,1931-12-12,northampton-town,southend-united,3,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup
 R2,1931-12-12,brighton-and-hove-albion,doncaster-rovers,5,0,,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup

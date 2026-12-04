@@ -10,7 +10,7 @@ R1,1930-11-29,lincoln-city,barrow,8,3,,,SRC:https://en.wikipedia.org/wiki/1930%E
 R1,1930-11-29,luton-town,clapton-orient,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1R,1930-12-04,clapton-orient,luton-town,2,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,gainsborough-trinity,scunthorpe-united,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
-R1,1930-11-29,scarborough,rhyl-athletic,6,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,scarborough,rhyl,6,0,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Rhyl_F.C. (R-584: printed Rhyl Athletic, linked to Rhyl F.C. (limited company 1928 as Rhyl Athletic, back to Rhyl 1936))"
 R1,1930-11-29,wrexham,wigan-borough,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,ilford,brentford,1,6,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,tranmere-rovers,south-shields,4,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
@@ -24,9 +24,9 @@ R1,1930-11-29,accrington-stanley,lancaster-town,3,1,,,SRC:https://en.wikipedia.o
 R1,1930-11-29,bristol-rovers,merthyr-town,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,northampton-town,coventry-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,norwich-city,swindon-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
-R1,1930-11-29,northfleet-united,exeter-city,0,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,northfleet,exeter-city,0,3,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
 R1,1930-11-29,carlisle-united,new-brighton,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
-R1,1930-11-29,tunbridge-wells-rangers-fc,kingstonian,3,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,tunbridge-wells-rangers,kingstonian,3,0,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
 R1,1930-11-29,crystal-palace,taunton-town,6,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,southend-united,torquay-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R1,1930-11-29,hartlepools-united,stockport-county,2,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
@@ -53,7 +53,7 @@ R2,1930-12-13,fulham,halifax-town,4,0,,,SRC:https://en.wikipedia.org/wiki/1930%E
 R2,1930-12-13,accrington-stanley,torquay-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R2,1930-12-13,brentford,norwich-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R2,1930-12-13,bristol-rovers,stockport-county,4,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
-R2,1930-12-13,carlisle-united,tunbridge-wells-rangers-fc,4,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,carlisle-united,tunbridge-wells-rangers,4,2,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
 R2,1930-12-13,crystal-palace,newark-town,6,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R2,1930-12-13,exeter-city,coventry-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
 R2R,1930-12-18,coventry-city,exeter-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
