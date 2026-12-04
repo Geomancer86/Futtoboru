@@ -71,4 +71,53 @@ public final class EraRules {
     public static double frostShare(EraProfile.Resolved r) {
         return r.has("weather.frostShare") ? r.getDouble("weather.frostShare") : 1.0;
     }
+
+    // ---------------------------------------------------------------------------------- RULE-DIV: league shape
+
+    /** The era parameter of the League's divisions (1 until 1892-93, 2 from it, 3 from 1920-21). */
+    public static final String DIVISIONS = "league.divisions";
+    /** The era parameter of how clubs move between the divisions ({@link Promotion}). */
+    public static final String PROMOTION = "league.promotion";
+    /** The era parameter of the bottom places that seek re-election. */
+    public static final String RE_ELECTION_BOTTOM = "league.reElectionBottom";
+
+    /**
+     * RULE-DIV: how clubs move between the League's divisions ({@code league.promotion}): none (one division, or no
+     * movement), test matches (1893-98) or automatic promotion and relegation (from 1898-99).
+     */
+    public enum Promotion {
+        NONE, TEST_MATCHES, AUTOMATIC;
+
+        /** The data word ("TEST_MATCHES", "testMatches", "automatic"...); NONE when absent or unknown. */
+        public static Promotion parse(String word) {
+            if (word == null) {
+                return NONE;
+            }
+            String w = word.trim().replace("_", "").replace("-", "").toUpperCase(java.util.Locale.ROOT);
+            for (Promotion p : values()) {
+                if (p.name().replace("_", "").equals(w)) {
+                    return p;
+                }
+            }
+            return NONE;
+        }
+    }
+
+    /** RULE-DIV: the League's divisions on a resolved date ({@code league.divisions}, 1 when the era says nothing). */
+    public static int divisions(EraProfile.Resolved r) {
+        return r != null && r.has(DIVISIONS) ? Math.max(1, r.getInt(DIVISIONS)) : 1;
+    }
+
+    /** RULE-DIV: how clubs move between divisions on a resolved date; NONE with one division. */
+    public static Promotion promotion(EraProfile.Resolved r) {
+        if (r == null || divisions(r) < 2 || !r.has(PROMOTION)) {
+            return Promotion.NONE;
+        }
+        return Promotion.parse(r.getString(PROMOTION));
+    }
+
+    /** RULE-DIV: the bottom places that seek re-election on a resolved date, or null when the era says nothing. */
+    public static Integer reElectionBottom(EraProfile.Resolved r) {
+        return r != null && r.has(RE_ELECTION_BOTTOM) ? Math.max(0, r.getInt(RE_ELECTION_BOTTOM)) : null;
+    }
 }

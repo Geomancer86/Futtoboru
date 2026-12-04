@@ -63,6 +63,8 @@ public final class TestMatches {
     public static final String MSG_OUTCOME = "TEST_MATCH_OUTCOME";
     public static final String MSG_ARRANGED = "TEST_MATCHES_ARRANGED";
     public static final String MSG_DECIDED = "TEST_MATCHES_DECIDED";
+    /** RULE-DIV: the letter of automatic promotion and relegation. */
+    public static final String MSG_AUTOMATIC = "PROMOTION_AUTOMATIC";
 
     /** Replays of a drawn tie before the First Division club keeps its place (D30: placeholder). */
     static final int MAX_REPLAYS = 2;
@@ -71,6 +73,8 @@ public final class TestMatches {
 
     private final Futtoboru app;
     private BiFunction<League, LocalDate, Integer> pairs = TestMatches::pairsFromEra;
+    /** RULE-DIV: the places automatic promotion moves after the season starting in a year (0: none). */
+    private BiFunction<League, Integer, Integer> automatic = (l, y) -> automaticFromEra(EraRules.profile(), y);
 
     public TestMatches(Futtoboru app) {
         this.app = app;
@@ -81,13 +85,59 @@ public final class TestMatches {
         this.pairs = pairs != null ? pairs : (l, d) -> 0;
     }
 
-    /** @return the era's {@code league.testMatchPairs} on a day, 0 when it says nothing */
-    static int pairsFromEra(League league, LocalDate day) {
-        if (day == null) {
+    /** Tests: the places automatic promotion moves after the season starting in a year (default: the era). */
+    public void setAutomatic(BiFunction<League, Integer, Integer> automatic) {
+        this.automatic = automatic != null ? automatic : (l, y) -> 0;
+    }
+
+    /** RULE-DIV: the ties when the era says test matches but not how many ({@code league.testMatchPairs}; 1893: 3). */
+    public static final int DEFAULT_PAIRS = 3;
+    /** RULE-DIV: the era parameter of the places automatic promotion moves each way (1898-99: 2). */
+    public static final String AUTOMATIC_PLACES = "league.automaticPlaces";
+    /** RULE-DIV: the places moved when the era says automatic promotion but not how many (D30: 1898's two). */
+    public static final int DEFAULT_AUTOMATIC_PLACES = 2;
+
+    /**
+     * RULE-DIV: the pairs that play after the season before the one opening on {@code day}: test matches only while
+     * the era's {@code league.promotion} for the season just played (its opening day) is TEST_MATCHES; then the era's
+     * {@code league.testMatchPairs} on {@code day}, else {@link #DEFAULT_PAIRS}. 0 otherwise.
+     */
+    public static int pairsFromEra(League league, LocalDate day) {
+        return pairsFromEra(EraRules.profile(), day);
+    }
+
+    /** RULE-DIV: {@link #pairsFromEra(League, LocalDate)} on a given era profile (tests: fixture events). */
+    public static int pairsFromEra(EraProfile profile, LocalDate day) {
+        if (day == null || profile == null) {
             return 0;
         }
-        EraProfile.Resolved era = EraRules.at(day, Leagues.FOOTBALL_LEAGUE);
-        return era.has(PAIRS) ? Math.max(0, era.getInt(PAIRS)) : 0;
+        LocalDate played = AuthorityManager.nextSeasonStart(day.getYear() - 1).toLocalDate();
+        if (promotionOf(profile, played) != EraRules.Promotion.TEST_MATCHES) {
+            return 0;
+        }
+        EraProfile.Resolved next = profile.at(day, null, Leagues.FOOTBALL_LEAGUE);
+        return next.has(PAIRS) ? Math.max(0, next.getInt(PAIRS)) : DEFAULT_PAIRS;
+    }
+
+    /**
+     * RULE-DIV: the places automatic promotion moves each way after the season starting in {@code year}: the era's
+     * {@code league.automaticPlaces} (else {@link #DEFAULT_AUTOMATIC_PLACES}) while {@code league.promotion} for that
+     * season is AUTOMATIC; 0 otherwise.
+     */
+    public static int automaticFromEra(EraProfile profile, int year) {
+        if (profile == null) {
+            return 0;
+        }
+        LocalDate played = AuthorityManager.nextSeasonStart(year).toLocalDate();
+        if (promotionOf(profile, played) != EraRules.Promotion.AUTOMATIC) {
+            return 0;
+        }
+        EraProfile.Resolved era = profile.at(played, null, Leagues.FOOTBALL_LEAGUE);
+        return era.has(AUTOMATIC_PLACES) ? Math.max(0, era.getInt(AUTOMATIC_PLACES)) : DEFAULT_AUTOMATIC_PLACES;
+    }
+
+    private static EraRules.Promotion promotionOf(EraProfile profile, LocalDate day) {
+        return EraRules.promotion(profile.at(day, null, Leagues.FOOTBALL_LEAGUE));
     }
 
     private SaveGame save() {
@@ -112,11 +162,45 @@ public final class TestMatches {
         if (first == null || other == null) {
             return 0;
         }
+        Integer auto = automatic.apply(fl, year);
+        if (auto != null && auto > 0) {
+            return 0; // RULE-DIV: automatic promotion, no test matches
+        }
         Integer n = pairs.apply(fl, AuthorityManager.nextSeasonStart(year + 1).toLocalDate());
         if (n == null || n <= 0) {
             return 0;
         }
         return Math.max(0, Math.min(n, Math.min(size(first) / 2, size(other) / 2)));
+    }
+
+    /**
+     * RULE-DIV: the places automatic promotion moves each way after the season starting in {@code year} (the era's
+     * {@code league.promotion} AUTOMATIC), when the Second Division played that season too; never more than half of
+     * either division. 0: no automatic promotion (test matches, re-election or nothing decide).
+     */
+    public int automaticAfter(int year) {
+        SaveGame game = save();
+        League fl = Leagues.footballLeague(game);
+        League second = SecondDivision.of(game);
+        if (fl == null || second == null || second.isLapsed()) {
+            return 0;
+        }
+        CompetitionEdition first = edition(fl, year);
+        CompetitionEdition other = edition(second, year);
+        if (first == null || other == null) {
+            return 0;
+        }
+        Integer n = automatic.apply(fl, year);
+        if (n == null || n <= 0) {
+            return 0;
+        }
+        return Math.max(0, Math.min(n, Math.min(size(first) / 2, size(other) / 2)));
+    }
+
+    /** RULE-DIV: the First Division places that change hands after the season: automatic or test-match pairs. */
+    public int movesAfter(int year) {
+        int auto = automaticAfter(year);
+        return auto > 0 ? auto : pairsAfter(year);
     }
 
     /**
@@ -127,7 +211,7 @@ public final class TestMatches {
         if (league == null || nextOpening == null || !Leagues.isFootballLeague(save(), league)) {
             return 0;
         }
-        return pairsAfter(nextOpening.getYear() - 1);
+        return movesAfter(nextOpening.getYear() - 1);
     }
 
     /**
@@ -145,7 +229,7 @@ public final class TestMatches {
             return false;
         }
         int year = finishedYear(fl, second);
-        if (year < 0 || pairsAfter(year) <= 0) {
+        if (year < 0 || movesAfter(year) <= 0) {
             return false;
         }
         TestMatchSeries series = edition(fl, year).getTestMatches();
@@ -176,12 +260,22 @@ public final class TestMatches {
         if (year < 0) {
             return;
         }
+        CompetitionEdition first = edition(fl, year);
+        CompetitionEdition other = edition(second, year);
+        int auto = automaticAfter(year);
+        if (auto > 0) {
+            if (first.getTestMatches() == null && !first.getFinalStandings().isEmpty()
+                    && !other.getFinalStandings().isEmpty()) {
+                TestMatchSeries moved = automatic(first, other, auto, now);
+                first.setTestMatches(moved);
+                applyAutomatic(game, fl, second, moved);
+            }
+            return;
+        }
         int n = pairsAfter(year);
         if (n <= 0) {
             return;
         }
-        CompetitionEdition first = edition(fl, year);
-        CompetitionEdition other = edition(second, year);
         TestMatchSeries series = first.getTestMatches();
         if (series == null) {
             if (first.getFinalStandings().isEmpty() || other.getFinalStandings().isEmpty()) {
@@ -322,6 +416,66 @@ public final class TestMatches {
             if (mine != null) {
                 messages.deliverMessage(outcomeLetter(game, fl, second, series, mine, own));
             }
+        }
+    }
+
+    /**
+     * RULE-DIV: automatic promotion and relegation: the First Division's bottom n change places with the Second's top
+     * n, no match played. Kept as a series of decided ties (marked automatic) so the meetings and the report see it.
+     */
+    TestMatchSeries automatic(CompetitionEdition first, CompetitionEdition other, int n, LocalDateTime now) {
+        TestMatchSeries series = new TestMatchSeries(first.getStartDate() != null ? first.getStartDate().getYear()
+                : SeasonCalendar.startYearOf(now.toLocalDate()));
+        series.setAutomatic(true);
+        List<LeagueStandingRow> top = other.getFinalStandings();
+        List<LeagueStandingRow> bottom = first.getFinalStandings();
+        for (int i = 0; i < n; i++) {
+            LeagueStandingRow low = bottom.get(bottom.size() - 1 - i);
+            LeagueStandingRow high = top.get(i);
+            TestMatchTie tie = new TestMatchTie(low.getClubId(), place(low, bottom.size() - i), high.getClubId(),
+                    place(high, i + 1));
+            tie.setWinnerId(high.getClubId());
+            series.getTies().add(tie);
+        }
+        return series;
+    }
+
+    /** RULE-DIV: the promoted and relegated clubs change divisions; the letters say so (no scores: no matches). */
+    void applyAutomatic(SaveGame game, League fl, League second, TestMatchSeries series) {
+        List<String> up = new ArrayList<>();
+        List<String> down = new ArrayList<>();
+        for (TestMatchTie tie : series.getTies()) {
+            Club promoted = game.getClubById(tie.getSecondClubId());
+            Club relegated = game.getClubById(tie.getFirstClubId());
+            if (promoted != null) {
+                Leagues.join(game, fl, promoted);
+            }
+            if (relegated != null) {
+                Leagues.join(game, second, relegated);
+            }
+            up.add(name(game, tie.getSecondClubId()));
+            down.add(name(game, tie.getFirstClubId()));
+        }
+        series.setApplied(true);
+        Log.info(Log.ENGINE_AUTHORITY, "TestMatches", "Automatic promotion: " + String.join(", ", up) + " up to "
+                + fl.getName() + "; " + String.join(", ", down) + " down to " + second.getName());
+        MessageManager messages = messages();
+        if (messages == null) {
+            return;
+        }
+        messages.deliverMessage(message(MSG_AUTOMATIC, MessagePriority.NORMAL,
+                LanguageModLoader.format("promotion_automatic_title", season(series)),
+                LanguageModLoader.format("promotion_automatic_text", String.join(", ", up), fl.getName(),
+                        String.join(", ", down), second.getName())));
+        Club own = game.getCurrentClub();
+        TestMatchTie mine = own != null ? series.tieOf(own.getId()) : null;
+        if (mine != null) {
+            boolean promoted = own.getId().equals(mine.getSecondClubId());
+            messages.deliverMessage(message(MSG_AUTOMATIC, MessagePriority.URGENT,
+                    LanguageModLoader.format(promoted ? "promotion_automatic_own_up_title"
+                            : "promotion_automatic_own_down_title", own.getName(), season(series)),
+                    LanguageModLoader.format(promoted ? "promotion_automatic_own_up_text"
+                            : "promotion_automatic_own_down_text", own.getName(), fl.getName(), second.getName())));
         }
     }
 
