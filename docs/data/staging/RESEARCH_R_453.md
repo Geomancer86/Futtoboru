@@ -20,3 +20,16 @@ Fetch works, but the pages hold counts and a team dropdown only (580 teams, resu
 ## Next
 1. Irish League 1890-93 squads still have no free page with names; try the Irish FA Cup / Charity Cup line-ups on Wikipedia season pages.
 2. Cowlairs 1890-91 and St Bernard's from Edinburgh/Glasgow Scottish Cup final line-ups (1890 Vale, 1892).
+
+## Fold (R-453, 2026-12-03)
+- `incoming/R-453/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1890-91/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1892-93/squads.json`: 2 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `vale-of-leven` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `renton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `cambuslang` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `vale-of-leven` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `renton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `clyde` differs from the top-level record (top-level kept, sources/notes merged)

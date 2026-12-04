@@ -817,9 +817,10 @@
       "daniel-bruce-1865",
       "malcolm-mcvean-1871",
       "john-gallacher-1865",
-      "john-darroch-1865"
+      "john-darroch-1865",
+      "jimmy-mclachlan-1865-2"
     ],
-    "notes": "Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html."
+    "notes": "Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html. R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan"
   },
   {
     "club": "cambuslang",
@@ -1386,5 +1387,13 @@
     ],
     "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy Ingram (1887-1891). Items: https://www.wikidata.org/wiki/Q22098266 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford. R-440: national-football-teams.com prints Teddy Brayshaw (born 6 Oct 1863) among The Wednesday Sheffield 1890/91 (https://www.national-football-teams.com/club/9794/1890_1/The_Wednesday_Sheffield.html); Wikidata P54 span 1884-1891. Core id teddy-brayshaw-1864 is the one already in the 1889-90 squad (staged duplicate teddy-brayshaw-1863 not used).",
     "ground": "olive-grove"
+  },
+  {
+    "club": "renton",
+    "ground": "tontine-park",
+    "players": [
+      "james-mcbride-1865"
+    ],
+    "notes": "R-453: Wikipedia James McBride (footballer): Renton 1890-1892 (infobox), born Renton 30 Dec 1873. Not a full squad. Source: https://en.wikipedia.org/wiki/James_McBride_(footballer)"
   }
 ]

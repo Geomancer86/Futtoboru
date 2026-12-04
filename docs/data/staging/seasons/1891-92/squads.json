@@ -781,9 +781,10 @@
       "daniel-bruce-1865",
       "john-cowan-1865",
       "peter-mcfarlane-1865",
-      "walter-bruce-1865"
+      "walter-bruce-1865",
+      "jimmy-mclachlan-1865-2"
     ],
-    "notes": "Vale of Leven line-ups on the London Hearts pages (31 Oct 1891, 19 Mar 1892; last in the League); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110311.html, https://londonhearts.com/scores/games/189203191.html."
+    "notes": "Vale of Leven line-ups on the London Hearts pages (31 Oct 1891, 19 Mar 1892; last in the League); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110311.html, https://londonhearts.com/scores/games/189203191.html. R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan"
   },
   {
     "club": "cambuslang",
@@ -801,9 +802,10 @@
       "bernard-coyle-1865",
       "john-robertson-1865",
       "george-mcfarlane-1865",
-      "robert-jackson-1865"
+      "robert-jackson-1865",
+      "robert-n-brown-1865"
     ],
-    "notes": "Cambuslang line-ups on the London Hearts pages (5 Sep, 26 Dec 1891); surname-or-initial-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189112261.html."
+    "notes": "Cambuslang line-ups on the London Hearts pages (5 Sep, 26 Dec 1891); surname-or-initial-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189112261.html. R-453: Wikipedia Bob Brown (footballer, born 1870), full name Robert Neilson Brown: Cambuslang 1891-1894 (infobox). Source: https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1870)"
   },
   {
     "club": "renton",
@@ -822,9 +824,10 @@
       "joseph-brady-1865",
       "robert-allison-1865",
       "george-mathieson-1865",
-      "joseph-lindsay-1865"
+      "joseph-lindsay-1865",
+      "robert-glen-1865-3"
     ],
-    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html.",
+    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html. R-453: Wikipedia Robert Glen: Renton 1891-1893 (infobox), born Renton 16 Jan 1875. Source: https://en.wikipedia.org/wiki/Robert_Glen",
     "moves": [
       {
         "person": "andrew-hannah-1864",
@@ -1372,5 +1375,12 @@
     ],
     "notes": "R-450: the blog prints that in 1891-92 Morrison scored 11 goals in 9 games. Not the full squad. Source: http://nifootball.blogspot.com/2007/09/glentoran-connection-part-1.html",
     "moves": []
+  },
+  {
+    "club": "cowlairs",
+    "players": [
+      "patrick-mcmanus-1865"
+    ],
+    "notes": "R-453: Wikipedia Patrick McManus (footballer): Cowlairs 1891-1892 (infobox). Not a full squad; ground as staged for the club in 1890-91, no season ground printed. Source: https://en.wikipedia.org/wiki/Patrick_McManus_(footballer) PM: ground `gourlay-park` removed — copied from other seasons, not printed for this season."
   }
 ]

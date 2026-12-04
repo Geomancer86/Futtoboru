@@ -562,9 +562,10 @@
       "thomas-towie-1865",
       "daniel-gerard-devine-1865",
       "robert-glen-1865-3",
-      "jack-bell-1868"
+      "jack-bell-1868",
+      "joseph-lindsay-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189212311.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189212311.html R-453: Wikipedia Joseph Lindsay: Renton 1891-1893, 11 league apps (infobox), born Dumbarton 13 Nov 1858. Source: https://en.wikipedia.org/wiki/Joseph_Lindsay"
   },
   {
     "club": "leith-athletic",
@@ -658,9 +659,11 @@
       "robert-crawford-1865",
       "alexander-d-mckenzie-1865",
       "archibald-mcdonald-1865",
-      "robert-templeton-1865-2"
+      "robert-templeton-1865-2",
+      "archie-goldie-1865",
+      "harry-johnston-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189304291.html R-257: Robert Templeton printed in the Clyde line-up of https://londonhearts.com/scores/games/189210151.html."
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189304291.html R-257: Robert Templeton printed in the Clyde line-up of https://londonhearts.com/scores/games/189210151.html. R-453: Wikipedia Archie Goldie (Archibald Goldie): Clyde 1892-1895; Harry Johnston (Henry Wallace Johnston, born 1871): Clyde 1892-1894 (infoboxes). Sources: https://en.wikipedia.org/wiki/Archie_Goldie, https://en.wikipedia.org/wiki/Harry_Johnston_(footballer,_born_1871)"
   },
   {
     "club": "newcastle-east-end",
@@ -1433,5 +1436,20 @@
     ],
     "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
     "moves": []
+  },
+  {
+    "club": "cambuslang",
+    "players": [
+      "robert-n-brown-1865",
+      "james-russell-grimsby-town-1865"
+    ],
+    "notes": "R-453: Wikipedia Bob Brown (footballer, born 1870): Cambuslang 1891-1894; James Russell (Scottish footballer): Cambuslang 1892-1893, then Grimsby Town 1893-94 (same man as the staged Grimsby line-up entry). Not a full squad. Sources: https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1870), https://en.wikipedia.org/wiki/James_Russell_(Scottish_footballer) PM: ground `whitefield-park` removed — copied from other seasons, not printed for this season."
+  },
+  {
+    "club": "vale-of-leven",
+    "players": [
+      "jimmy-mclachlan-1865-2"
+    ],
+    "notes": "R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Not a full squad; ground as staged for the club in other seasons. Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan PM: ground `millburn-park` removed — copied from other seasons, not printed for this season."
   }
 ]
