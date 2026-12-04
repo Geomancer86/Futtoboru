@@ -1,0 +1,194 @@
+{
+  "id": "1900-01",
+  "name": "1900-01 Season",
+  "description": "Staged pack for the 1900-01 season: First Division and Second Division of 18 clubs each, automatic promotion and relegation of two (start state stays 1888-89).",
+  "start": "1900-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1900-01",
+      "competition": "football-league",
+      "name": "1900-01 Football League First Division",
+      "participants": [
+        "liverpool",
+        "sunderland",
+        "notts-county",
+        "nottingham-forest",
+        "bury",
+        "newcastle-united",
+        "everton",
+        "sheffield-wednesday",
+        "blackburn-rovers",
+        "bolton-wanderers",
+        "ardwick",
+        "derby-county",
+        "wolverhampton-wanderers",
+        "sheffield-united",
+        "aston-villa",
+        "stoke",
+        "preston-north-end",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately by R-501). Manchester City is `ardwick` and The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1900-01",
+      "competition": "football-league-second",
+      "name": "1900-01 Football League Second Division",
+      "participants": [
+        "grimsby-town",
+        "small-heath",
+        "burnley",
+        "new-brighton-tower",
+        "glossop-north-end",
+        "middlesbrough",
+        "royal-arsenal",
+        "lincoln-city",
+        "burslem-port-vale",
+        "newton-heath",
+        "leicester-fosse",
+        "blackpool",
+        "gainsborough-trinity",
+        "chesterfield-town",
+        "barnsley",
+        "walsall",
+        "stockport-county",
+        "burton-swifts"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Woolwich Arsenal is `royal-arsenal`; Glossop is `glossop-north-end`; Chesterfield Town `chesterfield-town`. Entry: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1900-01",
+      "competition": "fa-cup",
+      "name": "1900-01 FA Cup",
+      "participants": [
+        "kettering",
+        "chesterfield-town",
+        "southampton",
+        "everton",
+        "stoke",
+        "small-heath",
+        "reading",
+        "bristol-rovers",
+        "notts-county",
+        "liverpool",
+        "nottingham-forest",
+        "leicester-fosse",
+        "aston-villa",
+        "millwall-athletic",
+        "sheffield-wednesday",
+        "bury",
+        "bolton-wanderers",
+        "derby-county",
+        "wolverhampton-wanderers",
+        "new-brighton-tower",
+        "middlesbrough",
+        "newcastle-united",
+        "west-bromwich-albion",
+        "ardwick",
+        "sunderland",
+        "sheffield-united",
+        "newton-heath",
+        "burnley",
+        "royal-arsenal",
+        "blackburn-rovers",
+        "tottenham-hotspur",
+        "preston-north-end"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1900-01 FA Cup): round 1 proper had 16 First Division clubs, Small Heath, Burnley and Leicester Fosse of the Second Division and Southampton, Millwall Athletic and Tottenham Hotspur of the Southern League on byes (16 + 3 + 3 = 22 exempt), plus ten winners of a new intermediate round (the page's bye list for the intermediate round: Liverpool and Stoke; Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal; Portsmouth and Bristol City). The page's own counts do not fully reconcile, so the 32 ties are taken as printed. The previous-run round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: preliminary round Sat 1900-09-22 and five qualifying rounds (6 Oct, 20 Oct, 3 Nov, 17 Nov, 8 Dec), then a new intermediate round on 5 Jan 1901 (replays 9 and 14 Jan) before round 1 proper. Proper rounds: intermediate round Sat 1901-01-05, R1 proper Sat 1901-02-09 (replay 02-13), R2 02-23 (replay 02-27), R3 03-23 (replays 03-27), SF 04-06 (Tottenham v West Bromwich Albion moved to 04-08; Sheffield United v Aston Villa drew and replayed 04-11), F 04-20 (replay 04-27 at Burnden Park, Bolton)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+        "notes": "Placeholder opening rule carried from 1897-98. First matches: not printed; the First Division statistics on the League page list 22 September 1900 and 30 April 1901 as single-match dates."
+      },
+      "closes": {
+        "onOrBefore": "04-27",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+        "notes": "Last day: not printed (30 April 1901 is a single listed match, a Tuesday); the FA Cup final replay was Sat 1901-04-27. The closing day of the whole League is not sourced."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      ],
+      "notes": "R-502: both divisions on one Saturday calendar; `midweek` stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1897-98). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup",
+          "notes": "The preliminary round was Saturday 22 September 1900 (Wikipedia 1900-01 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-20",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup",
+          "notes": "The final was Saturday 1901-04-20 at Crystal Palace (Tottenham Hotspur 2-2 Sheffield United, 114,815 in the match box, 'over 110,000' in the text), replayed Saturday 1901-04-27 at Burnden Park, Bolton (Tottenham 3-1, 20,470; referee A. Kingscott) (Wikipedia)."
+        },
+        "properFrom": "02-09",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+        ],
+        "notes": "R-502: intermediate round Sat 1901-01-05, R1 proper Sat 1901-02-09 (replay 02-13), R2 02-23 (replay 02-27), R3 03-23 (replays 03-27), SF 04-06 (Tottenham v West Bromwich Albion moved to 04-08; Sheffield United v Aston Villa drew and replayed 04-11), F 04-20 (replay 04-27 at Burnden Park, Bolton). Rounds run two weeks apart from R1 (placeholder rhythm); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-502: calendar rules of 1900-01 from the dates on the Wikipedia pages read."
+  }
+}
