@@ -1,0 +1,5306 @@
+[
+ {
+  "kind": "person",
+  "id": "paddy-mcguire-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22087030"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester City F.C.) of item Q22087030; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-spottiswood-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-03-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6212466"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester City F.C.) of item Q6212466; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-taylor-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-08-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5672763"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester City F.C.) of item Q5672763; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-taylor-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5672763"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-abbott-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-09-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6128336"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester City F.C.) of item Q6128336; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-abbott-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6128336"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-lyons-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-07-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10461369"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q10461369; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-lyons-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10461369"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-gerrish-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-12-28",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018540"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q22018540; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-gerrish-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018540"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-cartlidge-1865-2",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-06-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798214"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q4798214; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-cartlidge-1865-2",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798214"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-wallace-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-01-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3666686"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q3666686; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-wallace-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3666686"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-dobson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-04-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27828213"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q27828213; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-dobson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27828213"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-chandler-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-09-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27828323"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q27828323; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-chandler-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27828323"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-travers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-11-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545301"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q5545301; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-travers-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545301"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jackie-mordue-barnsley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10430364"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Barnsley F.C.) of item Q10430364; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "danny-shea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-11-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5220817"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q5220817; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ellis-crompton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-07-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5365870"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q5365870; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-ashcroft-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-09-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1380045"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q1380045; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "archie-kyle-blackburn-rovers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-07-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4786722"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q4786722; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-chapman-blackburn-rovers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5537817"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q5537817; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-dawson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-01-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798427"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q4798427; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "albert-walmsley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-10-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4711424"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q4711424; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-crabtree-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-12-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27824266"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q27824266; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-clennell-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-02-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209123"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q6209123; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-crompton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-09-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q676318"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q676318; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-dawson-blackburn-rovers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-11-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7167300"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q7167300; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-smith-blackburn-rovers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-11-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7167581"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q7167581; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alfred-robinson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20724734"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q20724734; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-whalley-blackpool-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-02-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4476127"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q4476127; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-birkett-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1874-11-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4931837"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q4931837; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-birkett-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4931837"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-weston-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28655022"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q28655022; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-wilson-blackpool-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-01-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5546405"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q5546405; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-clennell-blackpool-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-02-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209123"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q6209123; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-cookson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-09-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7964591"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7964591; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "levy-thorpe-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-11-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6535898"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q6535898; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-birch-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8005555"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q8005555; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-quinn-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-12-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7176494"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7176494; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-shinton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-03-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496261"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q5496261; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-hewitt-bolton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-05-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q358851"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q358851; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bentley-bolton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-09-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721631"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q4721631; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-feebery-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-05-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q56248079"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q56248079; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-lillycrop-bolton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5541735"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q5541735; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-rowley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-04-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7966010"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q7966010; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ted-vizard-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-06-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q869503"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q869503; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-glendenning-bolton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-06-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q887951"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q887951; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harold-hardman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-04-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1362212"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q1362212; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-brennan-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15987596"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q15987596; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "willie-gould-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067246"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q16067246; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-garton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067301"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q16067301; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-potts-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16071093"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q16071093; Wikidata label equals the staged name. Year only (Wikidata gives 1893-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-chesser-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-08-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912337"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q4912337; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-newton-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-10-28",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10429790"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q10429790; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-whittingham-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4934375"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q4934375; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-mckee-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-08-31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q17626975"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q17626975; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-graham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-12-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5669207"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5669207; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-chaplin-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-09-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5537815"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5537815; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harold-walden-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q349674"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q349674; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-storer-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-03-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5085566"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5085566; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "irvine-boocock-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-02-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6074309"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q6074309; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-hampton-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5669437"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5669437; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-maskrey-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-10-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5670934"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5670934; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-mcilvenny-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-05-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200784"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q6200784; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "oscar-fox-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-07-28",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7105982"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q7105982; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "proctor-hall-bradford-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-12-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7247521"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q7247521; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-logan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7175508"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q7175508; Wikidata label equals the staged name. Year only (Wikidata gives 1890-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-logan-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7175508"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "louis-bookman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-11-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6686771"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q6686771; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "evelyn-lintott-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-11-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5416369"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5416369; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-thompson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-10-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5489944"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5489944; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-rutter-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q64756805"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q64756805; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sol-tremelling-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-05-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q64853707"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q64853707; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "david-howie-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-07-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5235190"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford (Park Avenue) A.F.C.) of item Q5235190; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "vince-hayes-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-03-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q387620"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford (Park Avenue) A.F.C.) of item Q387620; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-mcdonald-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5931765"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford (Park Avenue) A.F.C.) of item Q5931765; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-halley-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5540167"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bradford (Park Avenue) A.F.C.) of item Q5540167; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ben-shearman-bristol-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-12-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4886447"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q4886447; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-connelly-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-01-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20807221"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q20807221; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "willis-rippon-bristol-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-05-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20807268"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q20807268; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alec-logan-bristol-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q58892261"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q58892261; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-batty-bristol-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-07-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067230"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q16067230; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-nicholson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-03-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6250446"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q6250446; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-bowyer-bristol-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7407244"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bristol City F.C.) of item Q7407244; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-lomas-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-07-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912911"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q4912911; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-reid-burnley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-05-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4933755"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q4933755; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-freeman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-10-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2464009"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q2464009; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-bates-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5084503"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q5084503; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-harris-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-11-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3157199"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q3157199; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "rupert-cawthorne-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-04-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7380264"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q7380264; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "levy-thorpe-burnley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-11-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6535898"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q6535898; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-heap-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-08-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q106666850"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q106666850; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-bevan-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-02-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16026121"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q16026121; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "len-jarvis-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067109"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q16067109; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-greaves-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-03-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067953"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q16067953; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-hodgkinson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-08-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4895128"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q4895128; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "angus-mcintosh-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-07-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q50365547"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q50365547; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "chris-duffy-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-01-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20807409"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q20807409; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "andrew-davidson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-02-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4756765"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q4756765; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "teddy-bullen-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22017360"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q22017360; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "herbert-bradley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q59588532"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q59588532; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-booth-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-09-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5485386"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q5485386; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "wally-smith-bury-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7963492"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Bury F.C.) of item Q7963492; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-taylor-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q144115"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q144115; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-taylor-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q144115"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "nils-middelboe-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q303795"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q303795; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "vivian-woodward-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-06-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q181512"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q181512; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-sharp-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-10-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10408230"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q10408230; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harold-brittan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-11-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2799405"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q2799405; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-hunter-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-08-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1587744"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q1587744; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "max-woosnam-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-09-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1894347"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q1894347; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-kennedy-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-03-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16059325"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q16059325; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-dolby-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-03-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20807391"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q20807391; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "colin-hampton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-09-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21997556"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q21997556; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-wileman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22019609"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q22019609; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-brawn-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-08-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912265"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q4912265; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-steer-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-10-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27888990"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q27888990; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-lake-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-05-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22087238"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q22087238; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-freeman-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-08-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5084871"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5084871; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-ford-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-02-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5668870"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5668870; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-ford-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5668870"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-rouse-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-11-28",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496184"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5496184; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "angus-douglas-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4764104"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q4764104; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernest-williams-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-08-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5394014"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5394014; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-whitley-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6115771"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q6115771; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-stark-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6143520"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q6143520; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-bradshaw-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6208755"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q6208755; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-harrow-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-10-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6112975"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q6112975; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-harrow-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6112975"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bill-cartwright-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-06-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4908435"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q4908435; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "owen-marshall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-09-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7114562"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q7114562; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "robert-buchanan-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q60755139"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q60755139; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ronald-brebner-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-09-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q722256"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q722256; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-windridge-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8213952"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q8213952; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-bettridge-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7964301"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q7964301; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-bettridge-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7964301"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ben-warren-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-05-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q816630"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q816630; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-raybould-chesterfield-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1875-06-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2633755"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chesterfield F.C.) of item Q2633755; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-summers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-09-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q23618648"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chesterfield F.C.) of item Q23618648; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-bovill-chesterfield-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-03-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6222621"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Chesterfield F.C.) of item Q6222621; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-gates-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-06-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20807586"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q20807586; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-oliver-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-11-30",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20876573"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q20876573; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-hugall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-04-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018711"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q22018711; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-hind-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-04-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q62024331"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q62024331; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bentley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-09-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721631"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q4721631; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bentley-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721631"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ivan-sharpe-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-06-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1803383"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q1803383; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-buckley-derby-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-11-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1179993"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q1179993; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-barbour-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-11-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29380367"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q29380367; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "freddie-wheatcroft-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496819"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q5496819; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-wood-derby-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2730600"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q2730600; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-leonard-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-07-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5670563"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q5670563; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-bagshaw-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-12-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6129229"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q6129229; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-bagshaw-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6129229"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-beare-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-10-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16006712"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q16006712; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-berry-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-01-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q324693"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q324693; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alan-grenyer-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-08-31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2636711"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q2636711; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-chedgzoy-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-01-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q459024"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q459024; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-fleetwood-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19654851"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q19654851; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-barlow-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-09-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15916244"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q15916244; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-adamson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-04-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10496199"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q10496199; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-bradshaw-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-05-31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2903374"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q2903374; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bobby-parker-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-03-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2907994"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q2907994; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-scott-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-01-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27894158"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q27894158; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-browell-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-10-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819257"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q7819257; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "val-harris-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-06-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7909101"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q7909101; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-mountford-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5671192"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5671192; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-mitchell-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-05-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5488481"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5488481; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-wilson-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-09-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5546408"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5546408; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-smith-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-06-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6212405"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q6212405; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-harrison-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-07-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5540276"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5540276; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-clennell-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-02-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209123"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q6209123; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernie-gault-everton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-09-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q57729257"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q57729257; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tim-coleman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-10-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q681023"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Everton F.C.) of item Q681023; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-brown-fulham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-04-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q516868"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q516868; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-mavin-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5495885"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q5495885; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tim-coleman-fulham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-10-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q681023"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q681023; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ted-charlton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-01-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q66823387"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q66823387; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-reynolds-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-01-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q66823445"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q66823445; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-collins-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-05-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q66848885"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q66848885; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "willie-walker-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q85815827"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q85815827; Wikidata label equals the staged name. Year only (Wikidata gives 1891-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "samuel-gunton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7411552"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q7411552; Wikidata label equals the staged name. Year only (Wikidata gives 1883-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ezra-holmes-gainsborough-trinity-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5423363"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q5423363; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bill-cartwright-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-06-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4908435"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q4908435; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "albert-farrow-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018454"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q22018454; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "chris-young-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-05-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5108546"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q5108546; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "wally-masterman-gainsborough-trinity-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-01-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7963426"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) of item Q7963426; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-herbert-glossop-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-08-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912700"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Glossop North End A.F.C.) of item Q4912700; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-berwick-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-11-30",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q60682895"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Glossop North End A.F.C.) of item Q60682895; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-carney-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-12-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16009218"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Glossop North End A.F.C.) of item Q16009218; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-robotham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-07-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20744148"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Glossop North End A.F.C.) of item Q20744148; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-browell-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-11-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28378339"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28378339; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harvey-carmichael-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-08-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28445420"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28445420; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "gus-huxford-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-07-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28549750"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28549750; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-gordon-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28528613"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28528613; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "max-seeburg-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-09-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1913451"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q1913451; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-cook-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-09-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28474312"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28474312; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-rodger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-06-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28844129"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28844129; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-hodgkinson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-12-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27831183"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q27831183; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-morris-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-09-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27831198"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q27831198; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-martin-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-07-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018912"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q22018912; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-staniforth-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-11-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496330"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q5496330; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-mounteney-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-02-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4799778"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q4799778; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "dickie-morris-grimsby-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5273702"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q5273702; Wikidata label equals the staged name. Year only (Wikidata gives 1879-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-hakin-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819481"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q7819481; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-mayson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819663"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q7819663; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tony-arrowsmith-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-07-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7821781"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q7821781; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charles-dinnie-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5076884"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q5076884; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-cowley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798346"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q4798346; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-martin-huddersfield-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-03-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10422222"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q10422222; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ike-whelpton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10423829"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q10423829; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-taylor-huddersfield-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-08-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5672763"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q5672763; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-proctor-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6141473"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q6141473; Wikidata label equals the staged name. Year only (Wikidata gives 1892-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-brough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-12-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5667543"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q5667543; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-brough-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5667543"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "robert-ledger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7346785"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q7346785; Wikidata label equals the staged name. Year only (Wikidata gives 1895-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "robert-ledger-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7346785"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "robert-thomson-huddersfield-town-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7350368"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Huddersfield Town A.F.C.) of item Q7350368; Wikidata label equals the staged name. Year only (Wikidata gives 1890-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-fenwick-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-03-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q106406771"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q106406771; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-browell-hull-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-10-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819257"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q7819257; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "andy-clark-leeds-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-03-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4760520"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leeds City F.C.) of item Q4760520; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-gillespie-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-08-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2903639"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leeds City F.C.) of item Q2903639; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-kennedy-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-05-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200544"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leeds City F.C.) of item Q6200544; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-moran-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-02-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q54322889"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leeds City F.C.) of item Q54322889; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-humphreys-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-12-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3899705"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q3899705; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "shirley-hubbard-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-02-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q26212451"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q26212451; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ben-hall-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-03-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4885773"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q4885773; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-leech-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1875-07-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912890"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q4912890; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-henry-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-09-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912699"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q4912699; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-travers-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-11-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545301"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q5545301; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-hanger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q59588781"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q59588781; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-wilcox-leicester-fosse-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-01-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5673365"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q5673365; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-benfield-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819224"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q7819224; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-miller-lincoln-city-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067265"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Lincoln City F.C.) of item Q16067265; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-kennedy-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-03-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16059325"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Lincoln City F.C.) of item Q16059325; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-mcdougall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4933338"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q4933338; Wikidata label equals the staged name. Year only (Wikidata gives 1894-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-mcdougall-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4933338"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-mcdonald-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6247639"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6247639; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-scott-1865-2",
+  "field": "born",
+  "old": "1865",
+  "new": "1892",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6142864"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6142864; Wikidata label equals the staged name. Year only (Wikidata gives 1892-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-scott-1865-2",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6142864"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "donald-mcleod-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-05-28",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16854453"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q16854453; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-elliott-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-01-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1178839"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q1178839; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-brawn-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-08-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912265"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q4912265; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-carr-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q47541498"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q47541498; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-pentland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-07-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2476354"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q2476354; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-hall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-07-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10407953"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q10407953; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-malcolm-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-06-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5542077"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q5542077; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jackie-carr-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-11-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6116275"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q6116275; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "walter-tinsley-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-08-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q50193616"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q50193616; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "freddie-wilcox-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-12-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496820"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q5496820; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "edmund-eyre-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-12-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5339444"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q5339444; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-watson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1877-10-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6201523"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q6201523; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-kent-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-10-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5670247"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q5670247; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-haworth-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q56280351"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q56280351; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "stewart-davidson-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-06-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7615767"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q7615767; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-love-jones-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6245362"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q6245362; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-windridge-middlesbrough-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8213952"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q8213952; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-dixon-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819357"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q7819357; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bobby-beale-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-01-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q259719"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q259719; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernest-payne-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-12-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q39053"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q39053; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernest-payne-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q39053"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-gipps-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819443"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q7819443; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "edward-hudson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5343533"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5343533; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "elijah-round-newton-heath-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5360990"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5360990; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-thomson-1865-6",
+  "field": "born",
+  "old": "1865",
+  "new": "1894",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6144225"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q6144225; Wikidata label equals the staged name. Year only (Wikidata gives 1894-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-thomson-1865-6",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6144225"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-edmonds-newton-heath-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5930646"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5930646; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ezra-royals-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5423400"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5423400; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "leslie-hofton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-03-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6530891"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q6530891; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-badger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4894964"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q4894964; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-ford-nottingham-forest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-05-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10454176"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q10454176; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-linacre-nottingham-forest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-06-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10484465"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q10484465; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-mercer-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-07-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018963"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q22018963; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-derrick-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-12-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q65659023"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q65659023; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-hadley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1877-10-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8214926"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q8214926; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-flint-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-03-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912550"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q4912550; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-matthews-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912964"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q4912964; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "aaron-jones-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4662130"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q4662130; Wikidata label equals the staged name. Year only (Wikidata gives 1881-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-west-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-12-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721788"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q4721788; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-cantrell-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-05-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6199753"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q6199753; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "andrew-mosley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22087175"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q22087175; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "reuben-grice-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7317455"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q7317455; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "roly-harper-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-04-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7361440"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q7361440; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-waterall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-10-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819987"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q7819987; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-roberts-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-04-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2916117"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q2916117; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-hunter-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-08-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1587744"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q1587744; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-gee-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-06-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798793"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q4798793; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-moffat-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-01-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10483875"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q10483875; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-woodger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-09-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5546505"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q5546505; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ted-taylor-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-03-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6555484"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q6555484; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "hugh-mcdonald-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5931765"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q5931765; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bill-montgomery-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q55367499"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q55367499; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "clare-wilson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-04-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q66692515"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q66692515; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "benny-green-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-02-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4889992"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q4889992; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-bannister-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-09-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4101416"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q4101416; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-mounteney-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-02-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4799778"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q4799778; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "david-mclean-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3018424"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q3018424; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-macauley-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-11-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6138673"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q6138673; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-thompson-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q55367556"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q55367556; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-ford-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21997517"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q21997517; Wikidata label equals the staged name. Year only (Wikidata gives 1893-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jonathan-morley-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-01-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6273961"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q6273961; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-lavery-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8014344"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q8014344; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-shaw-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-05-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1380443"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q1380443; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jackie-mordue-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10430364"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q10430364; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "angus-mckinnon-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2897856"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q2897856; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-raybould-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1875-06-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2633755"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q2633755; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-common-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-05-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2463992"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q2463992; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charles-randall-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22097966"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q22097966; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "david-greenaway-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5234362"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q5234362; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-burrell-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5537459"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q5537459; Wikidata label equals the staged name. Year only (Wikidata gives 1892-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jackie-chalmers-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6116276"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q6116276; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-hynds-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819548"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q7819548; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sidney-crawford-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q65561969"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q65561969; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "pat-flanagan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-09-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7143456"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q7143456; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-kyle-royal-arsenal-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-09-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7175307"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q7175307; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-batty-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-07-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16067230"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q16067230; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernest-needham-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1873-01-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3057106"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q3057106; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "wally-hardinge-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-02-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3531466"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q3531466; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-cook-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10527468"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q10527468; Wikidata label equals the staged name. Year only (Wikidata gives 1888-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-barnshaw-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-03-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4931738"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q4931738; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-mcghie-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-03-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q50365545"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q50365545; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-brown-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-01-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5537311"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q5537311; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-levick-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5487943"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q5487943; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-thompson-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-03-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545179"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q5545179; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-hall-1865-2",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-10-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5669403"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q5669403; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-hall-1865-2",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5669403"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-walton-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-01-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6212884"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q6212884; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-peart-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-10-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6114550"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q6114550; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-kyle-sheffield-united-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-09-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7175307"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q7175307; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-kinghorn-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15998703"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q15998703; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "david-mclean-sheffield-wednesday-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3018424"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q3018424; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-foxall-sheffield-wednesday-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-03-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10464852"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q10464852; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "teddy-davison-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-09-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6555820"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q6555820; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-gill-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-11-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200187"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q6200187; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "laurie-burkinshaw-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-12-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6501521"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q6501521; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "findlay-weir-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-04-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5450002"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q5450002; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-robertson-sheffield-wednesday-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-03-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5543952"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q5543952; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "henry-hamilton-sheffield-wednesday-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5722510"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q5722510; Wikidata label equals the staged name. Year only (Wikidata gives 1887-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-king-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-01-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10379613"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q10379613; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-king-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10379613"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-reed-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4800099"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4800099; Wikidata label equals the staged name. Year only (Wikidata gives 1894-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-reed-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4800099"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-peplow-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913154"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4913154; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-peplow-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913154"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-box-1865-2",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-09-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798059"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4798059; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-box-1865-2",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798059"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-foster-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-11-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798721"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4798721; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-foster-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4798721"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-fairman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4932395"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4932395; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-fairman-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4932395"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-walker-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-05-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913427"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4913427; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-walker-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913427"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-handley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-02-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7816074"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q7816074; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-handley-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7816074"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-robb-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-03-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8017607"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q8017607; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-robb-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8017607"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-higgins-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-12-31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6239230"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q6239230; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-higgins-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6239230"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-bumphrey-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-05-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6130482"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q6130482; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "james-bumphrey-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6130482"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-barton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-08-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7167240"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q7167240; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-barton-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7167240"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-houghton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27178373"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q27178373; Wikidata label equals the staged name. Year only (Wikidata gives 1890-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "willie-mciver-stockport-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1876-12-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20876741"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q20876741; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-norton-stockport-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6211573"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q6211573; Wikidata label equals the staged name. Year only (Wikidata gives 1890-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-white-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-11-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7820000"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q7820000; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-hindmarsh-stockport-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200375"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q6200375; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-gadsden-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-09-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4895071"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q4895071; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-gadsden-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4895071"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-smith-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10487590"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q10487590; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "harry-smith-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10487590"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-tempest-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-01-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913377"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q4913377; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-tempest-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913377"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-herbert-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-08-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912700"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q4912700; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-herbert-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912700"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-bentley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5485290"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q5485290; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-bentley-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5485290"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "henry-hargreaves-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5722608"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q5722608; Wikidata label equals the staged name. Year only (Wikidata gives 1893-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "henry-hargreaves-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5722608"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "crop-hawkins-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5187942"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q5187942; Wikidata label equals the staged name. Year only (Wikidata gives 1893-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "crop-hawkins-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5187942"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "louis-williams-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6688388"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q6688388; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "louis-williams-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6688388"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-baddeley-1865-2",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-07-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7407129"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q7407129; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-baddeley-1865-2",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7407129"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-bridgett-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q459033"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q459033; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "sam-raybould-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1875-06-11",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2633755"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q2633755; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-agnew-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-12-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2577792"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q2577792; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-huggins-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-06-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22018712"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q22018712; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jackie-mordue-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10430364"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q10430364; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-troughear-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-03-19",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913399"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q4913399; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bert-hobson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-02-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4895125"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q4895125; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-brown-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-04-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q516868"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q516868; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "peter-kelly-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-09-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q49001756"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q49001756; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bob-ward-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q55367578"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q55367578; Wikidata label equals the staged name. Year only (Wikidata gives 1881-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "gavin-jarvie-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-01-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5528186"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q5528186; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jonathan-morley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-01-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6273961"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q6273961; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tim-coleman-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-10-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q681023"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q681023; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "thomas-daykin-sunderland-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-08-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7788900"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q7788900; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-kerry-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-07-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4799353"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q4799353; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "arthur-king-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-08-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4799359"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q4799359; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bertie-elkin-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10470331"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q10470331; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bill-cartwright-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-06-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4908435"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q4908435; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ed-bulling-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5334606"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5334606; Wikidata label equals the staged name. Year only (Wikidata gives 1889-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ernie-newman-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-12-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5394656"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5394656; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "findlay-weir-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-04-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5450002"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5450002; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "frank-bentley-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-10-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5485290"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5485290; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-wilkes-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-08-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5496554"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5496554; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "george-bowler-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-01-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5537159"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5537159; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "ivor-brown-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-04-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10468885"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q10468885; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jim-fleming-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-03-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6195003"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6195003; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-fleming-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21997515"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q21997515; Wikidata label equals the staged name. Year only (Wikidata gives 1890-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-bauchop-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-05-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6199590"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6199590; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-elliott-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200073"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6200073; Wikidata label equals the staged name. Year only (Wikidata gives 1891-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-kennedy-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-05-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6200544"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6200544; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-joyce-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1877-06-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6242302"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6242302; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "john-mctavish-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-06-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3182077"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q3182077; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "david-brown-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-07-26",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5231807"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5231807; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "percy-humphreys-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-12-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3899705"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q3899705; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "teddy-lightfoot-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-11-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7694042"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q7694042; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-collins-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-04-16",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10460880"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q10460880; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tom-mason-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-11-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3990677"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q3990677; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "tommy-lunn-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-07-09",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819644"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q7819644; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "wally-tattersall-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-09-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7963499"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q7963499; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "william-harris-tottenham-hotspur-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-09-25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q8010924"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q8010924; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "joe-smith-west-bromwich-albion-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-04-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q387440"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q387440; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bentley-west-bromwich-albion-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-09-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721631"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q4721631; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "bill-jackson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22098097"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q22098097; Wikidata label equals the staged name. Year only (Wikidata gives 1894-01-01).",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "charlie-deacey-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-10-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28474158"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q28474158; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "fred-morris-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-08-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q666099"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q666099; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "dick-betteley-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-07-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5272673"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q5272673; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "len-moorwood-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-09-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6521892"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q6521892; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bishop-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-04-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721634"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q4721634; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "alf-bishop-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4721634"
+  ],
+  "notes": "R-553: birth now sourced (Wikidata), placeholder -> unverified",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-needham-wolverhampton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-03-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6114290"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q6114290; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "billy-halligan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-02-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10493196"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q10493196; Wikidata label equals the staged name.",
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "jack-roberts-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1873",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q85770428"
+  ],
+  "notes": "R-553: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q85770428; Wikidata label equals the staged name. Year only (Wikidata gives 1873-01-01).",
+  "applied": false
+ }
+]
