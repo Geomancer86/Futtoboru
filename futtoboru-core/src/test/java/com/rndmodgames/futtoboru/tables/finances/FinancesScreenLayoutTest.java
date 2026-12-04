@@ -296,6 +296,33 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** FIN-CHART (playtest 4 Dec, bug 10): the weekly engraving sits under the head cards and fits at two sizes */
+    @Test
+    void theWeeklyChartCardFitsAtTwoSizes() {
+        world.game.setGameStartDate(LocalDateTime.of(1888, 9, 3, 0, 0));
+        world.game.setGameDate(LocalDateTime.of(1888, 10, 20, 12, 0)); // seven weeks in
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "125.32"));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Group card = screen.findActor(WeeklyChart.NAME);
+                assertNotNull(card, where + ": the chart card");
+                Actor image = card.findActor(WeeklyChart.IMAGE);
+                assertNotNull(image, where + ": the engraving: " + text(card));
+                assertTrue(image.getWidth() > 0 && image.getHeight() > 0, where);
+                assertTrue(text(card).contains(LanguageModLoader.getValue("fin_chart_income")), where + ": legend");
+                assertFalse(text(card).contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     // --------------------------------------------------------------------------------------------- helpers
 
     private static Stage stage() {

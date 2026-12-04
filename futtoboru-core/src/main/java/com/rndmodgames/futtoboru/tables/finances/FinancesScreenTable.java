@@ -91,6 +91,8 @@ public class FinancesScreenTable extends VisTable {
         }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
+        this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
+                .row(); // FIN-CHART
         this.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
 
         // ======================================== INCOME
