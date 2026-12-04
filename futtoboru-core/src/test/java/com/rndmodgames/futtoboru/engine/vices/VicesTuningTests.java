@@ -41,6 +41,7 @@ class VicesTuningTests extends BaseTest {
         Map<String, Map<String, Double>> m = new LinkedHashMap<>();
         m.put("drink-habits", DrinkHabits.codeDefaults());
         m.put("drink-rumours", DrinkRumours.codeDefaults());
+        m.put("health-rumours", com.rndmodgames.futtoboru.engine.discipline.HealthRumours.codeDefaults());
         m.put("influenza", Influenza.codeDefaults());
         m.put("constitution", Constitution.codeDefaults());
         m.put("temperament", Temperament.codeDefaults());

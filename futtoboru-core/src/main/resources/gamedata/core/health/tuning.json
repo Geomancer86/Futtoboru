@@ -818,5 +818,165 @@
     "confidence": "placeholder",
     "sources": [],
     "notes": "VH-4b (D30): a drinker's off Saturday, the dip after an illness and the doctor's weekly bill; all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-share-1888",
+    "group": "health-rumours",
+    "key": "share",
+    "value": 0.35,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-onset-weekly-1888",
+    "group": "health-rumours",
+    "key": "onset-weekly",
+    "value": 0.12,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-hidden-share-1888",
+    "group": "health-rumours",
+    "key": "hidden-share",
+    "value": 0.15,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-illness-share-1888",
+    "group": "health-rumours",
+    "key": "illness-share",
+    "value": 0.5,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-wet-factor-1888",
+    "group": "health-rumours",
+    "key": "wet-factor",
+    "value": 1.5,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-wet-share-winter-1888",
+    "group": "health-rumours",
+    "key": "wet-share-winter",
+    "value": 0.5,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-wet-share-summer-1888",
+    "group": "health-rumours",
+    "key": "wet-share-summer",
+    "value": 0.2,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-delicate-below-1888",
+    "group": "health-rumours",
+    "key": "delicate-below",
+    "value": 25,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-complaint-days-1888",
+    "group": "health-rumours",
+    "key": "complaint-days",
+    "value": 21,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-word-days-1888",
+    "group": "health-rumours",
+    "key": "word-days",
+    "value": 3,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-watch-days-1888",
+    "group": "health-rumours",
+    "key": "watch-days",
+    "value": 14,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-watch-out-days-1888",
+    "group": "health-rumours",
+    "key": "watch-out-days",
+    "value": 3,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-word-false-spirits-1888",
+    "group": "health-rumours",
+    "key": "word-false-spirits",
+    "value": -6,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-watch-false-spirits-1888",
+    "group": "health-rumours",
+    "key": "watch-false-spirits",
+    "value": -1,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-worsen-chance-1888",
+    "group": "health-rumours",
+    "key": "worsen-chance",
+    "value": 0.5,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-worsen-days-1888",
+    "group": "health-rumours",
+    "key": "worsen-days",
+    "value": 14,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
   }
 ]
