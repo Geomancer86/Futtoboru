@@ -1,0 +1,29 @@
+[
+  {
+    "id": "league-1938-new-member-ipswich-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-30",
+    "effective": "1938-05-30",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1938-new-member-ipswich-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "R-586: Ipswich Town were elected to the Football League on 30 May 1938 (Ipswich Town page), to the Third Division South, where they played from 1938-39; the City Ground list prints them as the club that replaced Gillingham, whose fifth re-election bid failed after finishing bottom of the Third Division South in 1937-38 (Gillingham page: returned to the Southern League). No vote counts printed."
+  }
+]

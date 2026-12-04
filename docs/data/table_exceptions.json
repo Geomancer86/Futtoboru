@@ -182,5 +182,31 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937-38",
+    "competition": "football-league-second",
+    "clubs": [
+      "tottenham-hotspur",
+      "blackburn-rovers"
+    ],
+    "reason": "The printed grid gives Tottenham Hotspur GF 75 and Blackburn Rovers GA 79 against the printed table rows GF 76 and GA 80 (W-D-L agree); the grid total is 1,345 goals against the printed table total 1,346. The cell BLB v TOT 2-0 (the only Tottenham-Blackburn cell that could carry the missing goal, a 2-1 would reproduce both rows) was read raw three times, always 2-0, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937-38",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "clapton-orient",
+      "afc-bournemouth"
+    ],
+    "reason": "The printed grid gives Clapton Orient GF 41 and Bournemouth & Boscombe Athletic GA 56 against the printed table rows GF 42 and GA 57 (W-D-L agree); the grid total is 1,263 goals against the printed table total 1,264. The cell CLA v B&BA 3-0 (a 4-0 would reproduce both rows) was read raw three times, always 3-0, kept as printed. The grid cell MIL v CLA was read raw twice as 3-0 (a first bulk read gave 3-1) and 3-0 is used.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ]
   }
 ]

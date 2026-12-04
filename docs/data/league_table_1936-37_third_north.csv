@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1936-37,1,stockport-county,42,23,14,5,84,39,60,champions; promoted,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,2,lincoln-city,42,25,7,10,103,57,57,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,3,chester,42,22,9,11,87,57,53,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,4,oldham-athletic,42,20,11,11,77,59,51,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,5,hull-city,42,17,12,13,68,69,46,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,6,hartlepools-united,42,19,7,16,75,69,45,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,7,halifax-town,42,18,9,15,68,63,45,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,8,wrexham,42,16,12,14,71,57,44,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,9,mansfield-town,42,18,8,16,91,76,44,transferred to Third Division South,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,10,carlisle-united,42,18,8,16,65,68,44,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,11,burslem-port-vale,42,17,10,15,58,64,44,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,12,york-city,42,16,11,15,79,70,43,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,13,accrington-stanley,42,16,9,17,76,69,41,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,14,southport-central,42,12,13,17,73,87,37,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,15,new-brighton,42,13,11,18,55,70,37,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,16,barrow,42,13,10,19,70,86,36,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,17,rotherham-united,42,14,7,21,78,91,35,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,18,rochdale,42,13,9,20,69,86,35,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,19,tranmere-rovers,42,12,9,21,71,88,33,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,20,crewe-alexandra,42,10,12,20,55,83,32,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,21,south-shields,42,11,10,21,63,98,32,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,22,darlington,42,8,14,20,66,96,30,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League

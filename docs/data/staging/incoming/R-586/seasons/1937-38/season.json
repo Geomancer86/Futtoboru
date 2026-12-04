@@ -1,0 +1,298 @@
+{
+  "id": "1937-38",
+  "name": "1937-38 Season",
+  "description": "Staged pack for the 1937-38 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Arsenal champions; Manchester City and West Bromwich Albion relegated from the First; Aston Villa (champions) and Manchester United promoted from the Second; Barnsley and Stockport County relegated from the Second; Tranmere Rovers (North) and Millwall (South) champions of the Third Divisions and promoted; Port Vale transferred to the South; Barrow and Accrington Stanley (North) and Walsall (South) re-elected, Gillingham failed re-election and Ipswich Town were elected. (start state stays 1888-89).",
+  "start": "1937-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League",
+    "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-28",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Sat 28 August 1937."
+      },
+      "closes": {
+        "onOrBefore": "05-07",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League",
+        "notes": "The same club season pages show the last matches on Sat 7 May 1938."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+      ],
+      "notes": "R-586: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on several weekdays around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-04",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup",
+          "notes": "Extra preliminary round Saturday 4 September 1937 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-22",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper (22 November 1937) is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup",
+          "notes": "Preston North End 1-0 Huddersfield Town after extra time, Wembley Stadium, London, Sat 30 April 1938, attendance 93,497 as printed; George Mutch from a penalty in the 119th minute; referee Arthur James Jewell. Semi-finals Sat 26 March 1938: Preston North End 2-1 Aston Villa at Bramall Lane, Sheffield; Huddersfield Town 3-1 Sunderland at Ewood Park, Blackburn (47,904)."
+        },
+        "properFrom": "11-27",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+        ],
+        "notes": "R-586: Round 1 proper Sat 27 November 1937 (68 clubs, 34 ties); R2 11 December, R3 8 January 1938, R4 22 January, R5 12 February, R6 (quarter-finals) 5 March, SF 26 March, F 30 April 1938; qualifying rounds from Saturday 4 September 1937 (Wikipedia calendar). The page prints the date of some ties played on other days (R2 Crewe Alexandra v New Brighton and Mansfield Town v Lincoln City on 15 December; replays on printed dates). Gaps between rounds follow the printed calendar, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-586: league dates from the club season pages (the First Division rows of Arsenal and Manchester City; the Second Division rows of Aston Villa and Manchester United, and in 1936-37 the First Division rows of Manchester United); cup dates from the Wikipedia FA Cup page."
+  },
+  "editions": [
+    {
+      "id": "football-league-1937-38",
+      "competition": "football-league",
+      "name": "1937-38 Football League First Division",
+      "participants": [
+        "royal-arsenal",
+        "wolverhampton-wanderers",
+        "preston-north-end",
+        "charlton-athletic",
+        "middlesbrough",
+        "brentford",
+        "bolton-wanderers",
+        "sunderland",
+        "leeds-united",
+        "chelsea",
+        "liverpool",
+        "blackpool",
+        "derby-county",
+        "everton",
+        "huddersfield-town",
+        "leicester-fosse",
+        "stoke",
+        "small-heath",
+        "portsmouth",
+        "grimsby-town",
+        "ardwick",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1937-38_first.csv; results in docs/data/results_1937-38_first.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1937-38",
+      "competition": "football-league-second",
+      "name": "1937-38 Football League Second Division",
+      "participants": [
+        "aston-villa",
+        "newton-heath",
+        "sheffield-united",
+        "coventry-city",
+        "tottenham-hotspur",
+        "burnley",
+        "bradford-park-avenue",
+        "fulham",
+        "west-ham-united",
+        "bury",
+        "chesterfield-fc",
+        "luton-town",
+        "plymouth-argyle",
+        "norwich-city",
+        "southampton",
+        "blackburn-rovers",
+        "sheffield-wednesday",
+        "swansea-town",
+        "newcastle-united",
+        "nottingham-forest",
+        "barnsley",
+        "stockport-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1937-38_second.csv; results in docs/data/results_1937-38_second.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1937-38",
+      "competition": "football-league-third-north",
+      "name": "1937-38 Football League Third Division North",
+      "participants": [
+        "tranmere-rovers",
+        "doncaster-rovers",
+        "hull-city",
+        "oldham-athletic",
+        "south-shields",
+        "rotherham-united",
+        "lincoln-city",
+        "crewe-alexandra",
+        "chester",
+        "wrexham",
+        "york-city",
+        "carlisle-united",
+        "new-brighton",
+        "bradford-city",
+        "burslem-port-vale",
+        "southport-central",
+        "rochdale",
+        "halifax-town",
+        "darlington",
+        "hartlepools-united",
+        "barrow",
+        "accrington-stanley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1937-38_third_north.csv; results in docs/data/results_1937-38_third_north.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1937-38",
+      "competition": "football-league-third-south",
+      "name": "1937-38 Football League Third Division South",
+      "participants": [
+        "millwall-athletic",
+        "bristol-city",
+        "queens-park-rangers",
+        "watford",
+        "brighton-and-hove-albion",
+        "reading",
+        "crystal-palace",
+        "swindon-town",
+        "northampton-town",
+        "cardiff-city",
+        "notts-county",
+        "southend-united",
+        "afc-bournemouth",
+        "mansfield-town",
+        "bristol-rovers",
+        "newport-county",
+        "exeter-city",
+        "aldershot",
+        "clapton-orient",
+        "torquay-united",
+        "walsall",
+        "new-brompton"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1937-38_third_south.csv; results in docs/data/results_1937-38_third_south.csv, dated where the club season pages print the match (see the source column), else undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (South Shields moved there in 1930 and was renamed Gateshead A.F.C.) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1937-38",
+      "competition": "fa-cup",
+      "name": "1937-38 FA Cup",
+      "participants": [
+        "small-heath",
+        "blackpool",
+        "bury",
+        "brighton-and-hove-albion",
+        "preston-north-end",
+        "west-ham-united",
+        "nottingham-forest",
+        "southampton",
+        "sheffield-wednesday",
+        "burnley",
+        "grimsby-town",
+        "swindon-town",
+        "middlesbrough",
+        "stockport-county",
+        "west-bromwich-albion",
+        "newcastle-united",
+        "sunderland",
+        "watford",
+        "derby-county",
+        "stoke",
+        "scarborough",
+        "luton-town",
+        "doncaster-rovers",
+        "sheffield-united",
+        "tranmere-rovers",
+        "portsmouth",
+        "tottenham-hotspur",
+        "blackburn-rovers",
+        "brentford",
+        "fulham",
+        "newton-heath",
+        "yeovil-and-petters-united",
+        "norwich-city",
+        "aston-villa",
+        "bradford-city",
+        "chesterfield-fc",
+        "millwall-athletic",
+        "ardwick",
+        "crystal-palace",
+        "liverpool",
+        "chelsea",
+        "everton",
+        "southend-united",
+        "barnsley",
+        "bradford-park-avenue",
+        "newport-county",
+        "huddersfield-town",
+        "hull-city",
+        "mansfield-town",
+        "leicester-fosse",
+        "swansea-town",
+        "wolverhampton-wanderers",
+        "charlton-athletic",
+        "cardiff-city",
+        "royal-arsenal",
+        "bolton-wanderers",
+        "leeds-united",
+        "chester",
+        "new-brighton",
+        "plymouth-argyle",
+        "york-city",
+        "coventry-city",
+        "aldershot",
+        "notts-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "placeholder",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there (the First and Second Division clubs and the Third Division clubs that had the exemption as printed). 68 clubs played round 1 proper (34 ties), 34 round 2 (17 ties). The exemption round is a placeholder (D30); the exact list of the 47 is derived from the printed ties, not stated on the page."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 27 November 1937 (68 clubs, 34 ties); R2 11 December, R3 8 January 1938, R4 22 January, R5 12 February, R6 (quarter-finals) 5 March, SF 26 March, F 30 April 1938; qualifying rounds from Saturday 4 September 1937 (Wikipedia calendar). The page prints the date of some ties played on other days (R2 Crewe Alexandra v New Brighton and Mansfield Town v Lincoln City on 15 December; replays on printed dates)."
+      },
+      "notes": "Round 1 proper Sat 27 November 1937 (68 clubs, 34 ties); R2 11 December, R3 8 January 1938, R4 22 January, R5 12 February, R6 (quarter-finals) 5 March, SF 26 March, F 30 April 1938; qualifying rounds from Saturday 4 September 1937 (Wikipedia calendar). The page prints the date of some ties played on other days (R2 Crewe Alexandra v New Brighton and Mansfield Town v Lincoln City on 15 December; replays on printed dates). Qualifying rounds are not staged (no free per-tie source)."
+    }
+  ]
+}
