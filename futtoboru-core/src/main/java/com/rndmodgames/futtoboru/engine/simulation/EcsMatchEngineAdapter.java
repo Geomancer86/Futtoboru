@@ -755,12 +755,14 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * ENG-SIDE: the man as he is on the day, the per-man share of what the instant result applies to the side
      * (TR-3a {@code Fatigue.sideFactor}, VH-4b {@code VicesForm.sideFactor}): his ratings x his fatigue, rust, drink
      * wobble and illness dip ({@link #dayFactor}), and his chance of being hurt in a contact x the fatigue-scaled knock
-     * ({@code Fatigue.knockFactor}). No draw. A settled man (factors exactly 1) is returned as he is, bit for bit.
+     * ({@code Fatigue.knockFactor}) x his constitution's (VH-3a {@code Constitution.knockFactor}). No draw. A settled
+     * man (factors exactly 1) is returned as he is, bit for bit.
      */
     static AthleteInputs onTheDay(AthleteInputs a, Player p, MatchFixture fixture) {
         java.time.LocalDate day = fixture != null && fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null;
         AthleteInputs out = scaled(a, dayFactor(p, day));
-        double knock = com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p);
+        double knock = com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p)
+                * com.rndmodgames.futtoboru.engine.injuries.Constitution.knockFactor(p); // VH-3a: 1 at the mean
         return knock == 1.0 ? out : out.withKnock(Math.max(0.01, knock));
     }
 

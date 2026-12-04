@@ -41,6 +41,7 @@ class EcsSideFactorsTest extends BaseTest {
         Player p = new Player();
         p.setId(42L);
         p.setDrinkHabit(0.0); // sober
+        p.setConstitution(50.0); // the mean
         AthleteInputs in = EcsMatchEngineAdapter.inputs(p, Position.HALF_BACK, null);
         assertEquals(1.0, EcsMatchEngineAdapter.dayFactor(p, KICK_OFF.toLocalDate()), 0);
         assertSame(in, EcsMatchEngineAdapter.onTheDay(in, p, null));
@@ -52,6 +53,7 @@ class EcsSideFactorsTest extends BaseTest {
         Player p = new Player();
         p.setId(42L);
         p.setFatigue(95.0);
+        p.setConstitution(50.0);
         p.setSpeed(15f);
         double f = EcsMatchEngineAdapter.dayFactor(p, null);
         assertEquals(1 - Fatigue.RESULT_WEIGHT * (95 - Fatigue.RESULT_PIVOT) / 100, f, 1e-12);
@@ -62,6 +64,24 @@ class EcsSideFactorsTest extends BaseTest {
         BodyParams bp = new BodyParams();
         assertEquals(AthleteComponent.from(in, bp).fragility * day.knock(),
                 AthleteComponent.from(in.withKnock(day.knock()), bp).fragility, 1e-12);
+    }
+
+    @Test
+    void aDelicateManIsKnockedMoreAndAToughOneLess() {
+        Player p = new Player();
+        p.setId(42L);
+        p.setDrinkHabit(0.0);
+        p.setConstitution(20.0); // delicate
+        AthleteInputs in = EcsMatchEngineAdapter.inputs(p, Position.HALF_BACK, null);
+        AthleteInputs day = EcsMatchEngineAdapter.onTheDay(in, p, null);
+        assertEquals(com.rndmodgames.futtoboru.engine.injuries.Constitution.knockFactor(p), day.knock(), 1e-12);
+        assertTrue(day.knock() > 1.0);
+        assertEquals(in.speed(), day.speed(), 0); // constitution moves only the knock, not the ratings
+        p.setConstitution(80.0); // tough
+        assertTrue(EcsMatchEngineAdapter.onTheDay(in, p, null).knock() < 1.0);
+        p.setFatigue(95.0); // both: the factors multiply
+        assertEquals(Fatigue.knockFactor(p) * com.rndmodgames.futtoboru.engine.injuries.Constitution.knockFactor(p),
+                EcsMatchEngineAdapter.onTheDay(in, p, null).knock(), 1e-12);
     }
 
     @Test
@@ -113,6 +133,7 @@ class EcsSideFactorsTest extends BaseTest {
             for (Player p : world.club(c).getPlayers()) {
                 p.setId(p.getPerson().getId()); // so the sheet picks the real men, not stand-ins
                 p.setDrinkHabit(0.0); // sober
+                p.setConstitution(50.0); // the mean: no VH-3a knock factor
                 if (tired && c == 0) {
                     p.setFatigue(90.0);
                     p.setLastGameOn(LocalDateTime.of(1888, 9, 1, 15, 0));
