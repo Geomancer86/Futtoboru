@@ -85,6 +85,9 @@ public final class Spirits {
         m.put(RESULT_WEIGHT, 0.1);
         m.put(WHY_LOW, 35.0);
         m.put(WHY_HIGH, 80.0);
+        m.put("derby-word-win", 6.0); // RIV-01b: the derby word, per man of the eleven
+        m.put("derby-word-draw", -2.5);
+        m.put("derby-word-loss", -6.0);
         return m;
     }
 

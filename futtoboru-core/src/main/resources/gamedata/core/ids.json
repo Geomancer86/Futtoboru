@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1197,
+  "next": 1203,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1064,7 +1064,10 @@
       "rate-max": 1080,
       "new-post-days": 1081,
       "min-gain": 1082,
-      "new-season-days": 1083
+      "new-season-days": 1083,
+      "derby-win-weight": 1197,
+      "derby-defeat-weight": 1198,
+      "derby-letter-days": 1199
     },
     "spirits-rule": {
       "level": 1084,
@@ -1082,7 +1085,10 @@
       "long-injury": 1096,
       "result-weight": 1151,
       "why-low": 1152,
-      "why-high": 1153
+      "why-high": 1153,
+      "derby-word-win": 1200,
+      "derby-word-draw": 1201,
+      "derby-word-loss": 1202
     },
     "discipline-rule": {
       "man-week-rate": 1097,

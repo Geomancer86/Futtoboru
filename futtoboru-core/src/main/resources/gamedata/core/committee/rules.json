@@ -5,5 +5,8 @@
   {"id": "rate-max", "value": 0.5, "confidence": "placeholder", "sources": [], "notes": "D36-8a: the chance never goes above this."},
   {"id": "new-post-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8a (D37-5): no change in the first month of a secretary's post."},
   {"id": "min-gain", "value": 1.0, "confidence": "placeholder", "sources": [], "notes": "D36-8a: a fit man off the sheet must beat the named man in that place by at least this much (attribute scale, TeamRatings.inSlot) for the committee to prefer him."},
-  {"id": "new-season-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8b (producer D37-5): no change in the first month of the season (days after the league opening)."}
+  {"id": "new-season-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8b (producer D37-5): no change in the first month of the season (days after the league opening)."},
+  {"id": "derby-win-weight", "value": 2, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: extra weight on the committee confidence for a win over a rival (on top of a win). Placeholder."},
+  {"id": "derby-defeat-weight", "value": 3, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: extra weight against the secretary for a defeat by a rival (on top of a defeat). Placeholder."},
+  {"id": "derby-letter-days", "value": 3, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: the derby-week letter reaches the secretary this many days before the match. Placeholder."}
 ]

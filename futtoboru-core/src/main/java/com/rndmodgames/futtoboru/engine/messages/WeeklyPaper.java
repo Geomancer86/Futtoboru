@@ -174,7 +174,9 @@ public final class WeeklyPaper {
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
-                "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
+                "paper_tp_big_win", "paper_tp_derby", "paper_derby", "paper_derby_win", "paper_derby_draw",
+                "paper_derby_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
+                "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
@@ -227,6 +229,7 @@ public final class WeeklyPaper {
             out.append(resultLine(facts.get(i))).append('\n');
         }
         house(out, week, facts);
+        derbyHeadline(out, own, week, facts);
         table(out, league, own);
         leading(out, league);
         systems(out, league);
@@ -540,6 +543,34 @@ public final class WeeklyPaper {
         for (int i = 0; i < ranked.size() && i < TOP_SCORERS; i++) {
             Long id = ranked.get(i);
             out.append(t("paper_leading_row", nameOf.get(id), clubOf.get(id).getName(), goals.get(id))).append('\n');
+        }
+    }
+
+    /**
+     * RIV-01b: when the player's club played a derby in the week, its result as the paper's headline and a line on how
+     * the terraces took it (the mood word of the club's supporters, FAN-01). Nothing when it played none.
+     */
+    private void derbyHeadline(StringBuilder out, Club own, List<Match> week, List<MatchFacts> facts) {
+        for (int i = 0; i < week.size(); i++) {
+            Match m = week.get(i);
+            if (own.getId() == null || !(own.getId().equals(m.getHomeClubId()) || own.getId().equals(m.getAwayClubId()))
+                    || !com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m)) {
+                continue;
+            }
+            MatchFacts f = facts.get(i);
+            boolean home = own.getId().equals(m.getHomeClubId());
+            int mine = home ? f.homeGoals() : f.awayGoals();
+            int theirs = home ? f.awayGoals() : f.homeGoals();
+            String result = mine > theirs ? "win" : mine == theirs ? "draw" : "loss";
+            out.append('\n');
+            section(out, "paper_derby");
+            out.append(t("paper_derby_" + result, own.getName(), home ? f.away() : f.home(), mine, theirs)).append('\n');
+            if (own.getSupporters() != null) {
+                out.append(t("paper_derby_mood_" + result,
+                        t(com.rndmodgames.futtoboru.engine.fans.Supporters.bandKey(own.getSupporters().getMood()))))
+                        .append('\n');
+            }
+            return;
         }
     }
 
