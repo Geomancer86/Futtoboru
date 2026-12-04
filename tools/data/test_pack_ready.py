@@ -2696,3 +2696,42 @@ def test_r593_every_csv_id_has_a_club_record():
             d = json.loads(p.read_text(encoding="utf-8"))
             have |= {c["id"] for c in (d if isinstance(d, list) else d.get("clubs", []))}
     assert not (ids - have), sorted(ids - have)
+
+
+# Dated rows: only rows whose home, away and score all match a Celtic or Rangers season-page list carry a date.
+DATED_R593 = {"1932-33": 73, "1933-34": 72, "1934-35": 70, "1935-36": 73, "1936-37": 72, "1937-38": 71, "1938-39": 72}
+
+
+@pytest.mark.parametrize("season", list(DATED_R593))
+def test_r593_scottish_division_one_dates_come_from_celtic_and_rangers_pages(season):
+    y1 = int(season[:4])
+    rows = _rows(DATA / f"scottish_results_{season}.csv")
+    dated = [r for r in rows if r["date"]]
+    assert len(dated) == DATED_R593[season]
+    for r in dated:
+        assert f"{y1}-08-01" <= r["date"] <= f"{y1 + 1}-05-15", r
+        who = "Rangers" if "rangers" in (r["home_id"], r["away_id"]) else "Celtic"
+        assert f";date:https://en.wikipedia.org/wiki/{y1}%E2%80%93{season[5:]}_{who}_F.C._season" in r["source"], r
+        assert "celtic" in (r["home_id"], r["away_id"]) or "rangers" in (r["home_id"], r["away_id"])
+    # every Celtic v Rangers fixture is dated (both clubs' pages list it)
+    old_firm = [r for r in rows if {r["home_id"], r["away_id"]} == {"celtic", "rangers"}]
+    assert len(old_firm) == 2 and all(r["date"] for r in old_firm)
+    # no club plays twice on one date
+    seen = set()
+    for r in dated:
+        for c in (r["home_id"], r["away_id"]):
+            assert (c, r["date"]) not in seen, (c, r["date"])
+            seen.add((c, r["date"]))
+
+
+def test_r593_pinned_cross_source_differences():
+    """Where a club-page list and the grid differ, the grid cell stays as read and the row stays undated."""
+    r = {(x["home_id"], x["away_id"]): x for x in _rows(DATA / "scottish_results_1936-37.csv")}
+    # the Rangers page lists Heart of Midlothian 5-2 Rangers on 1936-12-05; the grid prints 4-2 (read twice)
+    cell = r[("heart-of-midlothian", "rangers")]
+    assert (cell["home_goals"], cell["away_goals"], cell["date"]) == ("4", "2", "")
+    # 1938-39: the Rangers page lists Motherwell 1-5 Rangers (grid 0-5) and Aberdeen 2-5 Rangers (grid: Rangers 5-2 Aberdeen at home): undated
+    r = {(x["home_id"], x["away_id"]): x for x in _rows(DATA / "scottish_results_1938-39.csv")}
+    cell = r[("motherwell", "rangers")]
+    assert (cell["home_goals"], cell["away_goals"], cell["date"]) == ("0", "5", "")
+    assert r[("rangers", "aberdeen")]["date"] == "" and (r[("rangers", "aberdeen")]["home_goals"], r[("rangers", "aberdeen")]["away_goals"]) == ("5", "2")
