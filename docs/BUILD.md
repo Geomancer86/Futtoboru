@@ -223,6 +223,8 @@ read an ECS flag as a pointer and confirm it with more pairs. The statistics are
    E06-PLUMB: add a second one from a career made with the match engine "New (beta)" at New Career
    (`v<tag>_<season>_<when>_ecs.json`), played a few match days so it holds ECS-played matches; `EcsPlumbingTests`
    checks that such a save loads and plays on on the ECS engine.
+   SAVE-FIX-ECS: `saves/v0.6.2_1888-89_spring_ecs-world.json.gz` (an ECS-from-day-one world, bot at Preston to 8 Apr 1889) is
+   remade with `./mvnw -B -q -pl futtoboru-core -Dtest=EcsWorldFixtureWriter -Dfixture.write=ecs-world -DexcludedGroups=none test`.
 
 ## Parallel agents on one machine
 ```

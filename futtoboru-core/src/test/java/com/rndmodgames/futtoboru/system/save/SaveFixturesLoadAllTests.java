@@ -47,15 +47,25 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 @Tag("slow")
 class SaveFixturesLoadAllTests {
 
+    /**
+     * SAVE-FIX-ECS: the fixture of a world that was ECS from its first day (Preston North End, seed 1888, played by
+     * the bot to 8 April 1889; remade with {@code EcsWorldFixtureWriter}, docs/BUILD.md).
+     */
+    static final String ECS_WORLD = "v0.6.2_1888-89_spring_ecs-world.json.gz";
+    static final LocalDateTime AT = LocalDateTime.of(1889, 4, 8, 12, 0);
+
     @TempDir
     static Path folder;
+
+    private static Futtoboru app;
 
     @BeforeAll
     static void preload() {
         SaveLoadSystem.setGameFolder(folder.toFile());
         HeadlessApplicationConfiguration config = new HeadlessApplicationConfiguration();
         config.updatesPerSecond = 30;
-        new HeadlessApplication(new Futtoboru(SeasonMemo.SEED), config);
+        app = new Futtoboru(SeasonMemo.SEED);
+        new HeadlessApplication(app, config);
         BaseTest.awaitHeadlessCreate();
     }
 
@@ -97,6 +107,77 @@ class SaveFixturesLoadAllTests {
             checkWhole(name, raw, result, broken);
         }
         assertEquals(new ArrayList<String>(), broken);
+    }
+
+    /**
+     * SAVE-FIX-ECS: the ECS-world fixture saves again to the same text twice over, its last recorded match plays again
+     * from its engine snapshot (to the recorded result while the engine version is the same), and the career plays on
+     * a week from the load with no error logged.
+     */
+    @Test
+    void theEcsWorldFixtureRoundTripsReplaysItsLastMatchAndPlaysOnAWeek() throws IOException, URISyntaxException {
+        Path file = fixtures().stream().filter(p -> p.getFileName().toString().equals(ECS_WORLD)).findFirst()
+                .orElseThrow(() -> new AssertionError(ECS_WORLD + " is missing"));
+        String text = read(file);
+        LoadResult first = SaveCodec.decode(text);
+        assertTrue(first.isLoaded(), first.toString());
+        assertTrue(com.rndmodgames.futtoboru.system.newgame.WorldOptions.enginePicked(first.getGame()),
+                "the world was ECS from its first day");
+        assertEquals(com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.idFor(first.getGame()));
+        // save -> load -> save: the same text
+        String once = SaveCodec.encode(first.getGame(), "ecs-world", AT);
+        LoadResult again = SaveCodec.decode(once);
+        assertTrue(again.isLoaded(), again.toString());
+        assertEquals(once, SaveCodec.encode(again.getGame(), "ecs-world", AT), "a second save is the same text");
+
+        // a fresh load, as the player's Load: the last match with an engine snapshot plays again
+        SaveGame game = SaveCodec.decode(text).getGame();
+        com.rndmodgames.futtoboru.autotest.PlayerBot bot = com.rndmodgames.futtoboru.autotest.PlayerBot.loaded(app,
+                game, SeasonMemo.SEED);
+        Match last = null;
+        for (Club c : game.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (m.getEngineSnapshot() != null
+                        && com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.canWatchAgain(m)
+                        && (last == null || m.getMatchDateTime().isAfter(last.getMatchDateTime())
+                                || m.getMatchDateTime().equals(last.getMatchDateTime()) && m.getId() > last.getId())) {
+                    last = m;
+                }
+            }
+        }
+        assertNotNull(last, "a recorded ECS match with its engine snapshot");
+        com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.Replay replay =
+                new com.rndmodgames.futtoboru.engine.simulation.MatchSimulator(app).replay(last);
+        assertNotNull(replay, "match " + last.getId() + " can be watched again");
+        if (com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION.equals(last.getEngineVersion())) {
+            assertTrue(replay.matchesRecord(), "match " + last.getId() + " on " + last.getMatchDateTime()
+                    + " replays to its recorded result and events");
+            assertNotNull(app.getGameEngine().startRewatch(last), "Watch again opens it");
+        } else {
+            // a later engine: the replay is report-only, but it still plays to its end
+            com.rndmodgames.futtoboru.engine.simulation.WatchedMatch w = replay.start();
+            w.playToEnd();
+            assertNotNull(w.outcome());
+        }
+
+        // the career plays on a week from the load
+        List<String> errors = new ArrayList<>();
+        com.rndmodgames.futtoboru.system.Log.ErrorListener listener = (category, tag, message, error) -> errors
+                .add(category + "/" + tag + ": " + message + (error != null ? " (" + error + ")" : ""));
+        com.rndmodgames.futtoboru.system.Log.addErrorListener(listener);
+        try {
+            LocalDateTime start = game.getGameDate();
+            for (int day = 0; day < 7; day++) {
+                bot.playDay();
+            }
+            assertEquals(start.toLocalDate().plusDays(7), bot.game().getGameDate().toLocalDate());
+        } finally {
+            com.rndmodgames.futtoboru.system.Log.removeErrorListener(listener);
+            app.getGameEngine().getAutosave().setEnabled(false);
+            app.awaitAutosave();
+        }
+        assertEquals(new ArrayList<String>(), errors, "errors logged in the week after the load");
     }
 
     private static void checkWhole(String name, JsonValue raw, LoadResult result, List<String> broken) {
