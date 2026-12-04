@@ -43,6 +43,7 @@ DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
 LIST_FILES = ["clubs.json", "grounds.json", "people.json", "era/events.json", "competitions.json"]
 LINK_FILES = ["institutions.json", "club_links.json"]  # DATA-INST: new kinds; core has none yet, so only additions
 TEXT_FILE = "text/en/history.json"
+PROVENANCE_FILE = "economy_provenance.json"  # ECON-01 sidecar: per-field status/sources of the season economy and contracts
 PLACE_KINDS = {"city", "town", "village", "district"}
 PLACE_FIELDS = {"id", "name", "kind", "area", "country", "population", "lat", "lon", "confidence", "sources", "notes",
                 "replaces"}
@@ -91,7 +92,7 @@ def key_of(rec):
     # An official row is one role of one person at one body/club.
     if "person" in rec and "role" in rec:
         return (rec.get("person"), rec.get("club") or rec.get("body"), rec.get("role"), rec.get("from"))
-    return rec.get("id") or rec.get("club")
+    return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
 def merge_record(top: dict, inc: dict, squad: bool = False) -> tuple[dict, bool]:
@@ -672,7 +673,7 @@ def cmd_status(args) -> int:
 
 # ---------------------------------------------------------------------------------------------------------- validate
 def rec_key(rec):
-    return rec.get("id") or rec.get("club")
+    return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
 def merge_list(core: list, staged: list, where: str, errors: list, plan: dict):
@@ -805,7 +806,7 @@ def build(staging: Path, core_root: Path, tmp: Path):
 
     sdir = staging / "seasons"
     for season in sorted(p for p in sdir.iterdir() if p.is_dir()) if sdir.exists() else []:
-        for sf in sorted(season.glob("*.json")):
+        for sf in sorted(p for p in season.glob("*.json") if p.name != PROVENANCE_FILE):  # the ECON-01 sidecar is not core data
             rel = f"seasons/{season.name}/{sf.name}"
             staged = read(sf)
             target = core / rel
