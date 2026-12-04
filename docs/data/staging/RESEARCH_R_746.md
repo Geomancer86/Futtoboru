@@ -12,3 +12,8 @@ Branch `ws/R-R-746`, 2026-12-04. Output: `proposed/positions_R-746.json` (R-735 
 - Read and not written: two positions of different groups (S. Wadsworth, Mann, Dowsey, Dixon, Pratt, Brown (Chelsea, no position field)); defender / central defender only (W. Adams, Reed, Carrigan, Hart, Baker); no years range (Nuttall); birth or infobox/lead birth inconsistent (Kerr, Lucas); no infobox position (Lucas); R-743 skips not retried (Longworth, Chambers, Forshaw, Seddon, Grimsdell).
 - Not read (about 285 left): list index 109 onward (wolverhampton-wanderers, swansea-town, oldham-athletic ... to queens-park-rangers). The by-search part was not tried.
 - Gate (pack_gate.measure on a scratch copy of staging): 1925-26 men with a position 7.6% -> 13.3%.
+
+## Fold (R-746, 2026-12-04)
+- `incoming/R-746/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-746.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
