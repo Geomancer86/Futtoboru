@@ -234,6 +234,10 @@ public final class SigningForm {
             return t;
         }
         t.row(); // NEG-UX: the buttons and the context under the line, so a long letter line cannot squash them
+        if (a.getFeePence() != null) {
+            feeActions(t, a, today, refresh);
+            return t;
+        }
         String note = counterNote(save, own, p, a);
         if (note != null) {
             VisLabel n = new VisLabel(note);
@@ -272,6 +276,56 @@ public final class SigningForm {
                 }, refresh)).left();
         t.add(button(text("poach_let_go"), () -> Poaching.letGo(a), refresh)).left();
         return t;
+    }
+
+    /**
+     * RULE-FEE (retain and transfer, from 1893): the fee the rival offers, the rule (he cannot go without our consent)
+     * and the League's limit when one is in force; Accept the fee / Ask more / Refuse, and what was done.
+     */
+    static void feeActions(VisTable t, Approach a, LocalDateTime today, Runnable refresh) {
+        VisLabel offer = new VisLabel(LanguageModLoader.format("fee_line", money(a.getFeePence())));
+        offer.setName("fee-line");
+        offer.setWrap(true);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(offer, "fee_line_tip");
+        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        String cap = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.capLine(today.toLocalDate());
+        if (cap != null) {
+            VisLabel c = new VisLabel(cap);
+            c.setName("fee-cap");
+            c.setWrap(true);
+            c.setColor(UiTheme.color("text.secondary"));
+            t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        String answer = ANSWERS.get(a.getId());
+        if (answer != null) {
+            VisLabel r = new VisLabel(answer);
+            r.setWrap(true);
+            r.setColor(UiTheme.color("accent"));
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        if (a.getAskedFeePence() != null) {
+            VisLabel c = new VisLabel(LanguageModLoader.format("fee_asked", money(a.getAskedFeePence())));
+            c.setColor(UiTheme.color("text.secondary"));
+            t.add(c).left().colspan(4).row();
+        } else if (a.isReleased()) {
+            VisLabel c = new VisLabel(text("fee_accepted"));
+            c.setColor(UiTheme.color("text.secondary"));
+            t.add(c).left().colspan(4).row();
+        }
+        int base = a.getAskedFeePence() != null ? a.getAskedFeePence() : a.getFeePence();
+        int ask = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.askStep(base);
+        VisTable buttons = new VisTable(true);
+        buttons.add(button(text("fee_accept"), () -> Poaching.letGo(a), refresh)).left();
+        buttons.add(button(LanguageModLoader.format("fee_ask", money(ask)), () -> {
+            String result = Poaching.askFee(a, ask, today.toLocalDate());
+            String said = Poaching.askAnswer(result, ask, today.toLocalDate());
+            ANSWERS.put(a.getId(), said);
+            if (toaster != null) {
+                toaster.accept(said);
+            }
+        }, refresh)).left();
+        buttons.add(button(text("fee_refuse"), () -> Poaching.refuseFee(a), refresh)).left();
+        t.add(buttons).left().colspan(4).row();
     }
 
     /**

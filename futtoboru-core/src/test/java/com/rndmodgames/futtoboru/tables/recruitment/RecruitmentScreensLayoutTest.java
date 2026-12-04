@@ -480,6 +480,46 @@ class RecruitmentScreensLayoutTest extends ScreenHarness {
         }
     }
 
+    /** RULE-FEE: from 1893 an approach shows the fee and Accept / Ask / Refuse; in 1908 the £350 limit; it fits */
+    @Test
+    void aFeeApproachShowsTheFeeTheLimitAndItsThreeAnswers() {
+        Player own = null;
+        for (Player p : mine.getPlayers()) {
+            if (p != null && p.getId() != null && mine.getContractForPlayer(p.getId()) != null) {
+                own = p;
+                break;
+            }
+        }
+        assertNotNull(own, "the club has a man under contract");
+        Club rival = save.getAllClubs().stream().filter(c -> !c.getId().equals(mine.getId())).findFirst().get();
+        java.time.LocalDateTime mar1908 = java.time.LocalDateTime.of(1908, 3, 2, 12, 0);
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = new com.rndmodgames.futtoboru.data.recruitment.Approach(
+                rival.getId(), mine.getId(), own.getId(), 40 * 12, mar1908, mar1908.plusDays(6));
+        a.setId(save.getIdAllocator().nextId());
+        a.setFeePence(300 * 240);
+        save.getApproaches().add(a);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                com.kotcrab.vis.ui.widget.VisTable row = SigningForm.approachActions(save, a, mar1908, () -> { });
+                place(stage, size, row);
+                String where = where("fee approach 1908", size);
+                assertNotNull(row.findActor("fee-line"), where + ": the fee offered");
+                assertNotNull(row.findActor("fee-cap"), where + ": the £350 limit");
+                assertNull(row.findActor("negotiation-counter-note"), where + ": no wage counter under retain");
+                String shown = text(row);
+                assertTrue(shown.contains(LanguageModLoader.getValue("fee_accept")), where);
+                assertTrue(shown.contains(LanguageModLoader.getValue("fee_refuse")), where);
+                assertFalse(shown.contains("fee_"), where + ": no raw key");
+                assertFits(stage, row, where);
+                assertEveryButtonListens(row, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        save.getApproaches().remove(a);
+    }
+
     @Test
     void removeTakesTheManOffTheListAndTheEmptyLineReturns() {
         Shortlists.add(save, mine, firstMan(), today);

@@ -43,6 +43,10 @@ import com.rndmodgames.localization.LanguageModLoader;
  * likelier he goes. A man who goes signs a second registration in the season, which waits for the FA Council's consent
  * ({@link Registrations}); he plays for the player's club until then. The rival repays the retaining fees (the
  * rule's sourced example). Placeholders (D30 A3).
+ * <p>
+ * RULE-FEE: from retain and transfer (1893, {@link TransferFees}) the approach also offers his club a fee; he goes
+ * only if his club accepts it ({@link #letGo}, or {@link #askFee} that the rival meets), and the fee passes at the
+ * move. Before 1893 the approach carries no fee and nothing here changes.
  */
 public final class Poaching {
 
@@ -163,7 +167,11 @@ public final class Poaching {
             if (human && !open(game, own).isEmpty()) {
                 continue; // one approach at a time to the player's club
             }
-            Approach a = make(game, rival, own, p, offered * 12, now);
+            Integer fee = fee(rival, p, offered * 12, day, root);
+            if (fee != null && fee < 0) {
+                continue; // RULE-FEE: it could not pay a fee for him on top of his wage
+            }
+            Approach a = make(game, rival, own, p, offered * 12, now, fee);
             if (!human) {
                 answerAsClub(game, a, own, p, now);
             }
@@ -205,10 +213,27 @@ public final class Poaching {
         return PositionAssigner.canFieldTwoThreeFive(rest);
     }
 
-    /** An AI club's answer to the call: a listed man is let go, any other is offered better terms to stay. */
+    /**
+     * RULE-FEE: the fee a rival offers for a man it offers {@code weeklyPence}: null before retain and transfer (no
+     * fee, and no draw), -1 when it cannot pay one.
+     */
+    static Integer fee(Club rival, Player p, int weeklyPence, LocalDate day, RandomSource root) {
+        if (!TransferFees.retainAndTransfer(day)) {
+            return null;
+        }
+        int fee = TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
+        return TransferFees.affords(rival, weeklyPence, fee) ? fee : -1;
+    }
+
+    /**
+     * An AI club's answer to the call: a listed man is let go (from 1893, the fee accepted), any other is offered
+     * better terms to stay (from 1893 his club refuses the fee: he cannot go without its consent).
+     */
     static void answerAsClub(SaveGame game, Approach a, Club own, Player p, LocalDateTime now) {
         if (OpenToOffers.isOpen(own, p)) {
             letGo(a);
+        } else if (a.getFeePence() != null) {
+            refuseFee(a);
         } else {
             BetterTerms.answerCall(game, own, p, a.getOfferedPence(), now);
         }
@@ -277,7 +302,11 @@ public final class Poaching {
             if (!canPay(game, club, offered, day)) {
                 continue; // S-02: a club that could never pay him does not ask
             }
-            make(game, club, mine, p, offered * 12, now);
+            Integer fee = fee(club, p, offered * 12, day, root);
+            if (fee != null && fee < 0) {
+                continue; // RULE-FEE: nor one that could not pay the fee for him
+            }
+            make(game, club, mine, p, offered * 12, now, fee);
             return; // one approach at a time
         }
     }
@@ -298,9 +327,16 @@ public final class Poaching {
 
     /** A rival's approach to one of the player's men, with its news letter. */
     static Approach make(SaveGame game, Club rival, Club mine, Player p, int offeredPence, LocalDateTime now) {
+        return make(game, rival, mine, p, offeredPence, now, null);
+    }
+
+    /** The same, with the fee offered his club (RULE-FEE, from 1893; null: no fee). */
+    static Approach make(SaveGame game, Club rival, Club mine, Player p, int offeredPence, LocalDateTime now,
+            Integer feePence) {
         Approach a = new Approach(rival.getId(), mine.getId(), p.getId(), offeredPence, now,
                 now.toLocalDate().plusDays(ANSWER_DAYS).atStartOfDay());
         a.setId(game.getIdAllocator().nextId());
+        a.setFeePence(feePence);
         game.getApproaches().add(a);
         if (!Shortlists.isHuman(game, mine)) {
             return a; // SQD-03: an AI club's man; no letter, its club answers by answerAsClub
@@ -311,7 +347,8 @@ public final class Poaching {
                 LanguageModLoader.format("poach_title", name, rival.getName()),
                 LanguageModLoader.format("poach_body", name, rival.getName(), Signings.money(offeredPence),
                         Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
-                        GameFormat.mediumDate(a.getDue().toLocalDate())));
+                        GameFormat.mediumDate(a.getDue().toLocalDate()))
+                        + (feePence != null ? "\n\n" + feeLetterLines(rival, feePence, now.toLocalDate()) : ""));
         a.setLetter(m.getId());
         return a;
     }
@@ -374,12 +411,72 @@ public final class Poaching {
         return LanguageModLoader.getValue("poach_counter_result_gone");
     }
 
-    /** The secretary lets him go: he leaves on the day. */
+    /** The secretary lets him go: he leaves on the day (from 1893: the fee offered is accepted). */
     public static void letGo(Approach a) {
         if (a != null && a.isOpen()) {
             a.setReleased(true);
             a.setCounterPence(null);
+            a.setAskedFeePence(null);
         }
+    }
+
+    /** RULE-FEE: the fee letter's lines: the fee offered and the rule, and the limit when one is in force. */
+    static String feeLetterLines(Club rival, int feePence, LocalDate day) {
+        String lines = LanguageModLoader.format("fee_offer_body", rival.getName(), Signings.money(feePence));
+        String cap = TransferFees.capLine(day);
+        return cap != null ? lines + " " + cap : lines;
+    }
+
+    /**
+     * RULE-FEE: the secretary asks a higher fee. Above the League's limit it is refused and nothing is sent; else the
+     * rival answers on the day: it pays up to {@link TransferFees#RIVAL_STRETCH} times its offer and he goes, or it
+     * withdraws and he stays.
+     *
+     * @return {@link TransferFees#ASKED}, {@link TransferFees#OVER_CAP}, {@link TransferFees#NO_FEE} (before 1893)
+     *         or {@link Signings#GONE}
+     */
+    public static String askFee(Approach a, int feePence, LocalDate day) {
+        if (a == null || !a.isOpen()) {
+            return Signings.GONE;
+        }
+        if (a.getFeePence() == null) {
+            return TransferFees.NO_FEE;
+        }
+        if (TransferFees.overCap(feePence, day)) {
+            return TransferFees.OVER_CAP;
+        }
+        a.setAskedFeePence(feePence);
+        a.setReleased(false);
+        a.setCounterPence(null);
+        return TransferFees.ASKED;
+    }
+
+    /** RULE-FEE: the answer to "ask more", in words (the limit named when it refused). */
+    public static String askAnswer(String result, int feePence, LocalDate day) {
+        if (TransferFees.ASKED.equals(result)) {
+            return LanguageModLoader.format("fee_ask_result_sent", Signings.money(feePence));
+        }
+        if (TransferFees.OVER_CAP.equals(result)) {
+            String cap = TransferFees.capLine(day);
+            return LanguageModLoader.getValue("fee_ask_result_over_cap") + (cap != null ? " " + cap : "");
+        }
+        return LanguageModLoader.getValue("poach_counter_result_gone");
+    }
+
+    /** RULE-FEE: his club refuses the fee: he stays (he cannot go without its consent). */
+    public static void refuseFee(Approach a) {
+        if (a != null && a.isOpen() && a.getFeePence() != null) {
+            a.setStatus(Approach.STAYED);
+            a.setReleased(false);
+            a.setAskedFeePence(null);
+        }
+    }
+
+    /** RULE-FEE: the rival meets an asked fee within its stretch, the League's limit and its means. */
+    static boolean rivalMeets(Approach a, Club rival, LocalDate day) {
+        int ask = a.getAskedFeePence();
+        return ask <= Math.floor(a.getFeePence() * TransferFees.RIVAL_STRETCH) && !TransferFees.overCap(ask, day)
+                && TransferFees.affords(rival, a.getOfferedPence(), ask);
     }
 
     /** @return the chance he goes */
@@ -410,7 +507,21 @@ public final class Poaching {
                 continue;
             }
             int current = Signings.pence(c.getWeeklyWage());
-            boolean go = root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < goes(a, current);
+            String feeWhy = null;
+            if (a.getFeePence() != null && !a.isReleased()) {
+                // RULE-FEE: retain and transfer: he goes only with his club's consent to a fee
+                if (a.getAskedFeePence() != null && rivalMeets(a, rival, today)) {
+                    a.setFeePence(a.getAskedFeePence());
+                    a.setReleased(true);
+                } else {
+                    feeWhy = a.getAskedFeePence() != null
+                            ? LanguageModLoader.format("fee_withdrawn_body", rival.getName(),
+                                    Signings.money(a.getAskedFeePence()))
+                            : LanguageModLoader.getValue("fee_refused_body");
+                }
+            }
+            boolean go = feeWhy == null
+                    && root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < goes(a, current);
             if (go && !Shortlists.isHuman(game, own) && !canLose(own, p)) {
                 go = false; // an AI club never falls under eleven men or a side it can field
             }
@@ -421,7 +532,8 @@ public final class Poaching {
                 if (a.getCounterPence() != null && a.getCounterPence() > current) {
                     c.setWeeklyWage(Shortlists.pounds(a.getCounterPence()));
                 }
-                body = LanguageModLoader.format("poach_stayed_body", name, rival.getName(), terms(c));
+                body = LanguageModLoader.format("poach_stayed_body", name, rival.getName(), terms(c))
+                        + (feeWhy != null ? " " + feeWhy : "");
             } else {
                 a.setStatus(Approach.LEFT);
                 int season = CandidatePools.poolSeason(game, today);
@@ -443,6 +555,9 @@ public final class Poaching {
                     move(game, own, rival, p, r, now);
                     body = LanguageModLoader.format("poach_left_body", name, rival.getName());
                 }
+            }
+            if (go && a.getFeePence() != null) {
+                body += " " + LanguageModLoader.format("fee_agreed_body", Signings.money(a.getFeePence()));
             }
             if (Shortlists.isHuman(game, own)) {
                 Signings.post(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body);
@@ -492,6 +607,11 @@ public final class Poaching {
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(to.getId());
             p.getPerson().setPreviousClubId(from.getId());
+        }
+        if (a != null && a.getFeePence() != null && a.getFeePence() > 0) {
+            // RULE-FEE: the transfer fee his club accepted passes at the move
+            Shortlists.book(to, a.getFeePence(), now);
+            Shortlists.receive(from, a.getFeePence(), now);
         }
         int fee = Registrations.retainingFeePence(now.toLocalDate());
         if (fee > 0) {

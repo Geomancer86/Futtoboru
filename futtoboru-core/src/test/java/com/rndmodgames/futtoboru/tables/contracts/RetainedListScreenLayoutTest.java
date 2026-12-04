@@ -165,6 +165,7 @@ class RetainedListScreenLayoutTest extends BaseTest {
                 assertNotNull(screen.findActor("follow-trainer"), where);
                 assertNotNull(screen.findActor("follow-committee"), where);
                 assertNull(screen.findActor("wage-cap"), where + ": no maximum wage before 1901");
+                assertNull(screen.findActor("retain-rule"), where + ": RULE-FEE: no retain and transfer before 1893");
             } finally {
                 stage.dispose();
             }
@@ -191,6 +192,8 @@ class RetainedListScreenLayoutTest extends BaseTest {
                 assertNotNull(cap, where + ": the maximum wage line");
                 assertTrue(cap.getText().toString().contains(com.rndmodgames.futtoboru.engine.finances.Money.format(
                         com.rndmodgames.futtoboru.data.ContractBand.ofShillings(80))), where + ": " + cap.getText());
+                // RULE-FEE: after 1893 the list also says a retained man is held (retain and transfer); still fits
+                assertNotNull(screen.findActor("retain-rule"), where + ": the retain and transfer line");
             } finally {
                 stage.dispose();
             }
