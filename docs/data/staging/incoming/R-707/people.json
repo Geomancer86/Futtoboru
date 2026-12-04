@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "horace-hart-1894",
+    "firstName": "Horace",
+    "lastName": "Hart",
+    "born": "1894-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horace_Hart_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Horace_Hart_(footballer) for nottingham-forest. Wikipedia infobox span 1919–1920 (both years printed). Birth 1894-08-16 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "laurence-stapleton-1893",
+    "firstName": "Laurence",
+    "lastName": "Stapleton",
+    "born": "1893-05-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurence_Stapleton"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Laurence_Stapleton for nottingham-forest. Wikipedia infobox span 1919–1921 (both years printed). Birth 1893-05-19 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-lythgoe-1892",
+    "firstName": "Jack",
+    "lastName": "Lythgoe",
+    "born": "1892-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lythgoe"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jack_Lythgoe for nottingham-forest. Wikipedia infobox span 1919–1921 (both years printed). Birth 1892-04-03 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bertie-davis-1897",
+    "firstName": "Bertie",
+    "lastName": "Davis",
+    "born": "1897-03-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Davis_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Bertie_Davis_(footballer) for nottingham-forest. Wikipedia infobox span 1919–1921 (both years printed). Birth 1897-03-30 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-smith-1890",
+    "firstName": "Andy",
+    "lastName": "Smith",
+    "born": "1890",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Smith_(footballer,_born_1890)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Andy_Smith_(footballer,_born_1890) for west-bromwich-albion. Wikipedia infobox span 1919–1923 (both years printed). Birth 1890 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-arch-1894",
+    "firstName": "Harry",
+    "lastName": "Arch",
+    "born": "1894-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Arch"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Harry_Arch for west-bromwich-albion. Wikipedia infobox span 1919–1921 (both years printed). Birth 1894-11-29 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-ball-1900",
+    "firstName": "Tommy",
+    "lastName": "Ball",
+    "born": "1900-02-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Ball"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tommy_Ball for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1900-02-11 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-kettle-1898",
+    "firstName": "Billy",
+    "lastName": "Kettle",
+    "born": "1898-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Kettle"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Billy_Kettle for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1898-09-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-newton-1893",
+    "firstName": "Billy",
+    "lastName": "Newton",
+    "born": "1893-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Newton"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Billy_Newton for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1893-05-14 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-henderson-1902",
+    "firstName": "Tommy",
+    "lastName": "Henderson",
+    "born": "1902",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Henderson_(footballer,_born_1902)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tommy_Henderson_(footballer,_born_1902) for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1902 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-mckechnie-newcastle-united-1865",
+    "firstName": "Jimmy",
+    "lastName": "McKechnie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McKechnie"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jimmy_McKechnie for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-ramsay-1899",
+    "firstName": "Alex",
+    "lastName": "Ramsay",
+    "born": "1899",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Ramsay"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Alex_Ramsay for newcastle-united. Wikipedia infobox span 1919–1921 (both years printed). Birth 1899 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-spilsbury-1894",
+    "firstName": "Albert",
+    "lastName": "Spilsbury",
+    "born": "1894",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Spilsbury"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Albert_Spilsbury for newcastle-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1894 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "chris-swan-1900",
+    "firstName": "Chris",
+    "lastName": "Swan",
+    "born": "1900-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Swan_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Chris_Swan_(footballer) for newcastle-united. Wikipedia infobox span 1919–1922 (both years printed). Birth 1900-12-04 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-white-1882",
+    "firstName": "Walter",
+    "lastName": "White",
+    "born": "1882-05-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer) for fulham. Wikipedia infobox span 1910–1923 (both years printed). Birth 1882-05-15 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-edwards-1895",
+    "firstName": "Billy",
+    "lastName": "Edwards",
+    "born": "1895-10-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Edwards_(footballer,_born_1895)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Billy_Edwards_(footballer,_born_1895) for fulham. Wikipedia infobox span 1919–1920 (both years printed). Birth 1895-10-24 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-mcdonald-1892",
+    "firstName": "Billy",
+    "lastName": "McDonald",
+    "born": "1892",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_McDonald_(footballer,_born_1892)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Billy_McDonald_(footballer,_born_1892) for fulham. Wikipedia infobox span 1919–1923 (both years printed). Birth 1892 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-worrall-1891",
+    "firstName": "Ted",
+    "lastName": "Worrall",
+    "born": "1891-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Worrall"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ted_Worrall for fulham. Wikipedia infobox span 1919–1923 (both years printed). Birth 1891-10-02 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-trotter-1899",
+    "firstName": "Jimmy",
+    "lastName": "Trotter",
+    "born": "1899-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Trotter"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jimmy_Trotter for bury. Wikipedia infobox span 1919–1921 (both years printed). Birth 1899-11-25 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-rodgerson-1891",
+    "firstName": "Ted",
+    "lastName": "Rodgerson",
+    "born": "1891-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Rodgerson"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ted_Rodgerson for bury. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891-04-03 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-goldie-1889",
+    "firstName": "Jack",
+    "lastName": "Goldie",
+    "born": "1889-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Goldie"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jack_Goldie for bury. Wikipedia infobox span 1912–1920 (both years printed). Birth 1889-10-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-cornthwaite-1892",
+    "firstName": "Tommy",
+    "lastName": "Cornthwaite",
+    "born": "1892-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Cornthwaite"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tommy_Cornthwaite for bury. Wikipedia infobox span 1919–1923 (both years printed). Birth 1892-05-27 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-hird-1896",
+    "firstName": "Harry",
+    "lastName": "Hird",
+    "born": "1896-07-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hird"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Harry_Hird for bury. Wikipedia infobox span 1919–1922 (both years printed). Birth 1896-07-30 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-woods-1890",
+    "firstName": "Harry",
+    "lastName": "Woods",
+    "born": "1890-03-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Woods_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Harry_Woods_(footballer) for south-shields. Wikipedia infobox span 1919–1922 (both years printed). Birth 1890-03-12 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-hopkins-1888",
+    "firstName": "Bill",
+    "lastName": "Hopkins",
+    "born": "1888-11-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Hopkins_(footballer,_born_1888)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Bill_Hopkins_(footballer,_born_1888) for south-shields. Wikipedia infobox span 1919–1921 (both years printed). Birth 1888-11-11 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-soulsby-1897",
+    "firstName": "James",
+    "lastName": "Soulsby",
+    "born": "1897-12-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Soulsby"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/James_Soulsby for south-shields. Wikipedia infobox span 1919–1920 (both years printed). Birth 1897-12-06 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-maitland-1895",
+    "firstName": "Alf",
+    "lastName": "Maitland",
+    "born": "1895-10-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Maitland"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Alf_Maitland for south-shields. Wikipedia infobox span 1919–1923 (both years printed). Birth 1895-10-08 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-morrall-1893",
+    "firstName": "George",
+    "lastName": "Morrall",
+    "born": "1893",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Morrall_(footballer,_born_1893)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/George_Morrall_(footballer,_born_1893) for hull-city. Wikipedia infobox span 1919–1920 (both years printed). Birth 1893 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-dobson-1897",
+    "firstName": "George",
+    "lastName": "Dobson",
+    "born": "1897-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dobson_(footballer,_born_1897)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/George_Dobson_(footballer,_born_1897) for barnsley. Wikipedia infobox span 1919–1920 (both years printed). Birth 1897-10-07 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "vic-whitham-1894",
+    "firstName": "Vic",
+    "lastName": "Whitham",
+    "born": "1894-02-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vic_Whitham"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Vic_Whitham for barnsley. Wikipedia infobox span 1919–1920 (both years printed). Birth 1894-02-12 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-cooper-1895",
+    "firstName": "Arthur",
+    "lastName": "Cooper",
+    "born": "1895",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Cooper_(footballer,_born_1895)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Arthur_Cooper_(footballer,_born_1895) for barnsley. Wikipedia infobox span 1919–1922 (both years printed). Birth 1895 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gerry-fell-1898",
+    "firstName": "Gerry",
+    "lastName": "Fell",
+    "born": "1898-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Fell_(footballer,_born_1898)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Gerry_Fell_(footballer,_born_1898) for barnsley. Wikipedia infobox span 1919–1922 (both years printed). Birth 1898-12-03 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-macauley-1889",
+    "firstName": "Jim",
+    "lastName": "MacAuley",
+    "born": "1889-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Macauley"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/James_Macauley for leicester-fosse. Wikipedia infobox span 1919–1920 (both years printed). Birth 1889-11-24 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-smith-1900",
+    "firstName": "Tom",
+    "lastName": "Smith",
+    "born": "1900-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1900)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1900) for leicester-fosse. Wikipedia infobox span 1919–1923 (both years printed). Birth 1900-10-18 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "chris-duffy-1884",
+    "firstName": "Chris",
+    "lastName": "Duffy",
+    "born": "1884-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Duffy_(footballer,_born_1884)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Chris_Duffy_(footballer,_born_1884) for leicester-fosse. Wikipedia infobox span 1919–1920 (both years printed). Birth 1884-01-24 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-walker-1889",
+    "firstName": "Ernie",
+    "lastName": "Walker",
+    "born": "1889-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Walker_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ernie_Walker_(footballer) for leicester-fosse. Wikipedia infobox span 1919–1924 (both years printed). Birth 1889-11-24 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sid-harrold-1895",
+    "firstName": "Sid",
+    "lastName": "Harrold",
+    "born": "1895-09-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sid_Harrold"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Sid_Harrold for leicester-fosse. Wikipedia infobox span 1919–1920 (both years printed). Birth 1895-09-05 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "hugh-richmond-1895",
+    "firstName": "Hugh",
+    "lastName": "Richmond",
+    "born": "1895-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Richmond"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Hugh_Richmond for leicester-fosse. Wikipedia infobox span 1919–1922 (both years printed). Birth 1895-02-08 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-currie-1895",
+    "firstName": "Walter",
+    "lastName": "Currie",
+    "born": "1895-12-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Currie_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Walter_Currie_(footballer) for leicester-fosse. Wikipedia infobox span 1919–1922 (both years printed). Birth 1895-12-02 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-chapman-1895",
+    "firstName": "Jack",
+    "lastName": "Chapman",
+    "born": "1895-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Chapman_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jack_Chapman_(footballer) for clapton-orient. Wikipedia infobox span 1919–1920 (both years printed). Birth 1895-04-29 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-ing-1890",
+    "firstName": "Joe",
+    "lastName": "Ing",
+    "born": "1890-10-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Ing"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joe_Ing for clapton-orient. Wikipedia infobox span 1916–1920 (both years printed). Birth 1890-10-16 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sidney-leggett-1897",
+    "firstName": "Sidney",
+    "lastName": "Leggett",
+    "born": "1897",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidney_Leggett"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Sidney_Leggett for clapton-orient. Wikipedia infobox span 1914–1921 (both years printed). Birth 1897 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-nicholls-clapton-orient-1865",
+    "firstName": "Joe",
+    "lastName": "Nicholls",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Nicholls_(footballer,_fl._1914–1925)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joe_Nicholls_(footballer,_fl._1914–1925) for clapton-orient. Wikipedia infobox span 1919–1925 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-brennan-stockport-county-1865",
+    "firstName": "Tom",
+    "lastName": "Brennan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Brennan_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tom_Brennan_(footballer) for stockport-county. Wikipedia infobox span 1919–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-catlow-1892",
+    "firstName": "Thomas",
+    "lastName": "Catlow",
+    "born": "1892-10-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Catlow"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Thomas_Catlow for stockport-county. Wikipedia infobox span 1919–1920 (both years printed). Birth 1892-10-24 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-danskin-1893",
+    "firstName": "Charlie",
+    "lastName": "Danskin",
+    "born": "1893-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Danskin"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Charlie_Danskin for stockport-county. Wikipedia infobox span 1919–1921 (both years printed). Birth 1893-01-29 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "westby-heath-1891",
+    "firstName": "Westby",
+    "lastName": "Heath",
+    "born": "1891-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Westby_Heath"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Westby_Heath for stockport-county. Wikipedia infobox span 1919–1923 (both years printed). Birth 1891-02-22 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-stanton-1890",
+    "firstName": "Bill",
+    "lastName": "Stanton",
+    "born": "1890-05-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Stanton_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Bill_Stanton_(footballer) for rotherham-county. Wikipedia infobox span 1912–1920 (both years printed). Birth 1890-05-09 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sammy-lamb-1885",
+    "firstName": "Sammy",
+    "lastName": "Lamb",
+    "born": "1885-11-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sammy_Lamb"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Sammy_Lamb for rotherham-county. Wikipedia infobox span 1919–1920 (both years printed). Birth 1885-11-27 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-branston-1894",
+    "firstName": "Jimmy",
+    "lastName": "Branston",
+    "born": "1894-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Branston"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jimmy_Branston for rotherham-county. Wikipedia infobox span 1919–1922 (both years printed). Birth 1894-02-22 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "herbert-lounds-1889",
+    "firstName": "Herbert",
+    "lastName": "Lounds",
+    "born": "1889-05-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Lounds"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Herbert_Lounds for rotherham-county. Wikipedia infobox span 1919–1923 (both years printed). Birth 1889-05-30 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-chambers-1900",
+    "firstName": "William",
+    "lastName": "Chambers",
+    "born": "1900-09-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Chambers_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Chambers_(footballer) for rotherham-county. Wikipedia infobox span 1919–1923 (both years printed). Birth 1900-09-16 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gilbert-kemp-1888",
+    "firstName": "Gilbert",
+    "lastName": "Kemp",
+    "born": "1888",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gilbert_Kemp"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Gilbert_Kemp for coventry-city. Wikipedia infobox span 1919–1920 (both years printed). Birth 1888 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "louis-binks-1898",
+    "firstName": "Louis",
+    "lastName": "Binks",
+    "born": "1898-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Binks"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Louis_Binks for coventry-city. Wikipedia infobox span 1919–1921 (both years printed). Birth 1898-10-23 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-gibson-1888",
+    "firstName": "Fred",
+    "lastName": "Gibson",
+    "born": "1888-12-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Gibson_(soccer,_born_1888)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Fred_Gibson_(soccer,_born_1888) for coventry-city. Wikipedia infobox span 1919–1922 (both years printed). Birth 1888-12-08 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-sheldon-coventry-city-1865",
+    "firstName": "Alf",
+    "lastName": "Sheldon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Sheldon"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Alf_Sheldon for coventry-city. Wikipedia infobox span 1919–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-copeland-1892",
+    "firstName": "Charlie",
+    "lastName": "Copeland",
+    "born": "1892-03-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Copeland_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Charlie_Copeland_(footballer) for coventry-city. Wikipedia infobox span 1919–1920 (both years printed). Birth 1892-03-12 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "benny-robinson-coventry-city-1865",
+    "firstName": "Benny",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benny_Robinson"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Benny_Robinson for coventry-city. Wikipedia infobox span 1919–1922 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reg-dalton-1896",
+    "firstName": "Reg",
+    "lastName": "Dalton",
+    "born": "1896-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reg_Dalton"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Reg_Dalton for coventry-city. Wikipedia infobox span 1919–1924 (both years printed). Birth 1896-07-19 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-bird-1891",
+    "firstName": "Walter",
+    "lastName": "Bird",
+    "born": "1891-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Bird_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Walter_Bird_(footballer) for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891-07-12 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-brooks-1892",
+    "firstName": "Ernie",
+    "lastName": "Brooks",
+    "born": "1892-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Brooks_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ernie_Brooks_(footballer) for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1892-11-20 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-broom-1895",
+    "firstName": "William",
+    "lastName": "Broom",
+    "born": "1895-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Broom"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Broom for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1895-02-26 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ridley-burton-1893",
+    "firstName": "Ridley",
+    "lastName": "Burton",
+    "born": "1893-12-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ridley_Burton"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ridley_Burton for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1893-12-21 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-clarke-grimsby-town-1865",
+    "firstName": "John",
+    "lastName": "Clarke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Clarke_(English_footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/John_Clarke_(English_footballer) for grimsby-town. Wikipedia infobox span 1919–1921 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sidney-dawson-1893",
+    "firstName": "Sidney",
+    "lastName": "Dawson",
+    "born": "1893",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidney_Dawson"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Sidney_Dawson for grimsby-town. Wikipedia infobox span 1919–1921 (both years printed). Birth 1893 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-duke-grimsby-town-1865",
+    "firstName": "James",
+    "lastName": "Duke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Duke_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/James_Duke_(footballer) for grimsby-town. Wikipedia infobox span 1919–1921 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "martin-golightly-1891",
+    "firstName": "Martin",
+    "lastName": "Golightly",
+    "born": "1891-10-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Golightly"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Martin_Golightly for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891-10-09 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-gray-1894",
+    "firstName": "Ernie",
+    "lastName": "Gray",
+    "born": "1894-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Gray"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ernie_Gray for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1894-03-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-jennings-1897",
+    "firstName": "Walter",
+    "lastName": "Jennings",
+    "born": "1897-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Jennings_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Walter_Jennings_(footballer) for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1897-10-20 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "grant-mceachran-1894",
+    "firstName": "Grant",
+    "lastName": "McEachran",
+    "born": "1894",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grant_McEachran"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Grant_McEachran for grimsby-town. Wikipedia infobox span 1919–1922 (both years printed). Birth 1894 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alfred-thompson-grimsby-town-1891",
+    "firstName": "Alfred",
+    "lastName": "Thompson",
+    "born": "1891",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Thompson_(footballer,_died_1922)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Alfred_Thompson_(footballer,_died_1922) for grimsby-town. Wikipedia infobox span 1914–1920 (both years printed). Birth 1891 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-wainwright-1894",
+    "firstName": "Arthur",
+    "lastName": "Wainwright",
+    "born": "1894",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Wainwright"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Arthur_Wainwright for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1894 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-welsh-grimsby-town-1865",
+    "firstName": "William",
+    "lastName": "Welsh",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Welsh"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Welsh for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-gray-1896",
+    "firstName": "George",
+    "lastName": "Gray",
+    "born": "1896-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Gray_(footballer,_born_1896)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/George_Gray_(footballer,_born_1896) for grimsby-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1896-02-27 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-merrick-queens-park-rangers-1865",
+    "firstName": "Joe",
+    "lastName": "Merrick",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-gould-queens-park-rangers-1865",
+    "firstName": "Harry",
+    "lastName": "Gould",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-berry-queens-park-rangers-1865",
+    "firstName": "Fred",
+    "lastName": "Berry",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-blackman-queens-park-rangers-1865",
+    "firstName": "Fred",
+    "lastName": "Blackman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "isaac-haggan-queens-park-rangers-1865",
+    "firstName": "Isaac",
+    "lastName": "Haggan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-watts-queens-park-rangers-1865",
+    "firstName": "Fred",
+    "lastName": "Watts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-wodehouse-queens-park-rangers-1865",
+    "firstName": "George",
+    "lastName": "Wodehouse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-baldock-queens-park-rangers-1865",
+    "firstName": "John",
+    "lastName": "Baldock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "chris-ramsay-queens-park-rangers-1865",
+    "firstName": "Chris",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-middlemiss-queens-park-rangers-1865",
+    "firstName": "Bert",
+    "lastName": "Middlemiss",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-fox-queens-park-rangers-1865",
+    "firstName": "George",
+    "lastName": "Fox",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-chester-queens-park-rangers-1865",
+    "firstName": "Albert",
+    "lastName": "Chester",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-donald-queens-park-rangers-1865",
+    "firstName": "David",
+    "lastName": "Donald",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-pidgeon-queens-park-rangers-1865",
+    "firstName": "Harry",
+    "lastName": "Pidgeon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-cain-queens-park-rangers-1865",
+    "firstName": "Tommy",
+    "lastName": "Cain",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-sutch-queens-park-rangers-1865",
+    "firstName": "William",
+    "lastName": "Sutch",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-miller-queens-park-rangers-1865",
+    "firstName": "Jimmy",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-lowe-queens-park-rangers-1865",
+    "firstName": "Walter",
+    "lastName": "Lowe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-bluer-new-brompton-1865",
+    "firstName": "Alf",
+    "lastName": "Bluer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-bower-new-brompton-1865",
+    "firstName": "Billy",
+    "lastName": "Bower",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-branfield-new-brompton-1865",
+    "firstName": "Jack",
+    "lastName": "Branfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "robert-buchanan-new-brompton-1865",
+    "firstName": "Robert",
+    "lastName": "Buchanan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-cartwright-new-brompton-1865",
+    "firstName": "Bill",
+    "lastName": "Cartwright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-dawson-new-brompton-1865",
+    "firstName": "Harry",
+    "lastName": "Dawson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "syd-gore-new-brompton-1865",
+    "firstName": "Syd",
+    "lastName": "Gore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joseph-griffiths-new-brompton-1865",
+    "firstName": "Joseph",
+    "lastName": "Griffiths",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cornelius-john-new-brompton-1865",
+    "firstName": "Cornelius",
+    "lastName": "John",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-lee-new-brompton-1865",
+    "firstName": "Harry",
+    "lastName": "Lee",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-leslie-new-brompton-1865",
+    "firstName": "Tom",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-mahon-new-brompton-1865",
+    "firstName": "Jack",
+    "lastName": "Mahon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "donald-mccormick-new-brompton-1865",
+    "firstName": "Donald",
+    "lastName": "McCormick",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-nash-new-brompton-1865",
+    "firstName": "Bert",
+    "lastName": "Nash",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-neil-new-brompton-1865",
+    "firstName": "John",
+    "lastName": "Neil",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-ramsell-new-brompton-1865",
+    "firstName": "Len",
+    "lastName": "Ramsell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "trevett-read-new-brompton-1865",
+    "firstName": "Trevett",
+    "lastName": "Read",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-redpath-new-brompton-1865",
+    "firstName": "Alex",
+    "lastName": "Redpath",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-steel-new-brompton-1865",
+    "firstName": "Alex",
+    "lastName": "Steel",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bobby-steel-new-brompton-1865",
+    "firstName": "Bobby",
+    "lastName": "Steel",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-wood-new-brompton-1865",
+    "firstName": "Arthur",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (1919-20 squad table). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-collins-1882",
+    "firstName": "Ted",
+    "lastName": "Collins",
+    "born": "1882",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Collins_(footballer,_born_1882)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ted_Collins_(footballer,_born_1882) for newport-county. Wikipedia infobox span 1919–1920 (both years printed). Birth 1882 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-devlin-1891",
+    "firstName": "William",
+    "lastName": "Devlin",
+    "born": "1891-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Devlin_(footballer,_born_1891)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Devlin_(footballer,_born_1891) for newport-county. Wikipedia infobox span 1919–1922 (both years printed). Birth 1891-01-23 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-gaughan-1892",
+    "firstName": "Billy",
+    "lastName": "Gaughan",
+    "born": "1892-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Gaughan"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Billy_Gaughan for newport-county. Wikipedia infobox span 1919–1924 (both years printed). Birth 1892-01-20 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joseph-armstrong-1892",
+    "firstName": "Joseph",
+    "lastName": "Armstrong",
+    "born": "1892-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Armstrong_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joseph_Armstrong_(footballer) for portsmouth. Wikipedia infobox span 1913–1921 (both years printed). Birth 1892-10-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-thompson-1892",
+    "firstName": "Ernie",
+    "lastName": "Thompson",
+    "born": "1892",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Thompson_(footballer,_born_1892)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ernie_Thompson_(footballer,_born_1892) for portsmouth. Wikipedia infobox span 1913–1921 (both years printed). Birth 1892 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ed-robson-1890",
+    "firstName": "Ed",
+    "lastName": "Robson",
+    "born": "1890-08-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ed_Robson"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ed_Robson for portsmouth. Wikipedia infobox span 1919–1922 (both years printed). Birth 1890-08-21 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-watson-1895",
+    "firstName": "Ted",
+    "lastName": "Watson",
+    "born": "1895-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Watson"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ted_Watson for portsmouth. Wikipedia infobox span 1919–1920 (both years printed). Birth 1895-04-28 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "hugh-lester-1891",
+    "firstName": "Hugh",
+    "lastName": "Lester",
+    "born": "1891",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Lester"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Hugh_Lester for reading. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-bartholomew-1885",
+    "firstName": "Fred",
+    "lastName": "Bartholomew",
+    "born": "1885-01-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Bartholomew"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Fred_Bartholomew for reading. Wikipedia infobox span 1904–1923 (both years printed). Birth 1885-01-03 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-bailey-1890",
+    "firstName": "Joe",
+    "lastName": "Bailey",
+    "born": "1890-02-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Bailey_(English_footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joe_Bailey_(English_footballer) for reading. Wikipedia infobox span 1911–1921 (both years printed). Birth 1890-02-09 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sidney-crawford-1887",
+    "firstName": "Sidney",
+    "lastName": "Crawford",
+    "born": "1887-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidney_Crawford_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Sidney_Crawford_(footballer) for reading. Wikipedia infobox span 1913–1922 (both years printed). Birth 1887-10-07 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-smith-1885",
+    "firstName": "Jack",
+    "lastName": "Smith",
+    "born": "1885",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Smith_(footballer,_born_1885)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Jack_Smith_(footballer,_born_1885) for reading. Wikipedia infobox span 1910–1921 (both years printed). Birth 1885 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-hall-1882",
+    "firstName": "Bert",
+    "lastName": "Hall",
+    "born": "1882-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Hall_(footballer,_born_1882)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Bert_Hall_(footballer,_born_1882) for millwall-athletic. Wikipedia infobox span 1914–1922 (both years printed). Birth 1882-01-21 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-voisey-1891",
+    "firstName": "William",
+    "lastName": "Voisey",
+    "born": "1891-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Voisey"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Voisey for millwall-athletic. Wikipedia infobox span 1908–1923 (both years printed). Birth 1891-11-19 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "douglas-thomson-1891",
+    "firstName": "Douglas",
+    "lastName": "Thomson",
+    "born": "1891-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Douglas_Thomson_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Douglas_Thomson_(footballer) for millwall-athletic. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891-08-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-wilson-1883",
+    "firstName": "Joe",
+    "lastName": "Wilson",
+    "born": "1883-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1883)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1883) for millwall-athletic. Wikipedia infobox span 1909–1920 (both years printed). Birth 1883-04-10 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-bollington-1886",
+    "firstName": "John",
+    "lastName": "Bollington",
+    "born": "1886-07-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Bollington"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/John_Bollington for southend-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1886-07-31 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-burrill-1892",
+    "firstName": "Frank",
+    "lastName": "Burrill",
+    "born": "1892-08-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Burrill_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Frank_Burrill_(footballer) for southend-united. Wikipedia infobox span 1919–1920 (both years printed). Birth 1892-08-30 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "matty-lochhead-1884",
+    "firstName": "Matty",
+    "lastName": "Lochhead",
+    "born": "1884-08-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matty_Lochhead"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Matty_Lochhead for swindon-town. Wikipedia infobox span 1911–1920 (both years printed). Birth 1884-08-19 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-harvie-bristol-rovers-1865",
+    "firstName": "David",
+    "lastName": "Harvie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Harvie"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/David_Harvie for bristol-rovers. Wikipedia infobox span 1910–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-griffiths-bristol-rovers-1865",
+    "firstName": "Joe",
+    "lastName": "Griffiths",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Griffiths"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Joe_Griffiths for bristol-rovers. Wikipedia infobox span 1912–1920 (both years printed). Birth not printed: placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-davison-1890",
+    "firstName": "George",
+    "lastName": "Davison",
+    "born": "1890",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Davison"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/George_Davison for bristol-rovers. Wikipedia infobox span 1914–1920 (both years printed). Birth 1890 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-brandon-1893",
+    "firstName": "Tom",
+    "lastName": "Brandon",
+    "born": "1893-05-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1893)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1893) for bristol-rovers. Wikipedia infobox span 1919–1920 (both years printed). Birth 1893-05-25 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-barber-1888",
+    "firstName": "Tommy",
+    "lastName": "Barber",
+    "born": "1888-02-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Barber"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tommy_Barber for crystal-palace. Wikipedia infobox span 1919–1920 (both years printed). Birth 1888-02-20 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cyril-smith-1893",
+    "firstName": "Cyril",
+    "lastName": "Smith",
+    "born": "1893",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyril_Smith_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Cyril_Smith_(footballer) for crystal-palace. Wikipedia infobox span 1919–1920 (both years printed). Birth 1893 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "phil-bates-1897",
+    "firstName": "Phil",
+    "lastName": "Bates",
+    "born": "1897-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Bates_(footballer)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Phil_Bates_(footballer) for crystal-palace. Wikipedia infobox span 1919–1921 (both years printed). Birth 1897-11-16 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-feebery-1889",
+    "firstName": "Albert",
+    "lastName": "Feebery",
+    "born": "1889-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Feebery"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Albert_Feebery for crystal-palace. Wikipedia infobox span 1914–1924 (both years printed). Birth 1889-04-09 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-rhodes-1888",
+    "firstName": "Ernie",
+    "lastName": "Rhodes",
+    "born": "1888-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Rhodes"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Ernie_Rhodes for crystal-palace. Wikipedia infobox span 1913–1923 (both years printed). Birth 1888-10-06 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-green-1892",
+    "firstName": "Albert",
+    "lastName": "Green",
+    "born": "1892-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Green_(footballer,_born_1892)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Albert_Green_(footballer,_born_1892) for crystal-palace. Wikipedia infobox span 1919–1920 (both years printed). Birth 1892-10-07 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-summers-1889",
+    "firstName": "Percy",
+    "lastName": "Summers",
+    "born": "1889-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Summers"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Percy_Summers for luton-town. Wikipedia infobox span 1919–1920 (both years printed). Birth 1889-09-27 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-parker-1893",
+    "firstName": "Tom",
+    "lastName": "Parker",
+    "born": "1893",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Parker_(footballer,_born_1893)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Tom_Parker_(footballer,_born_1893) for luton-town. Wikipedia infobox span 1919–1923 (both years printed). Birth 1893 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-taylor-1889",
+    "firstName": "David",
+    "lastName": "Taylor",
+    "born": "1889-04-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Taylor_(footballer,_born_1889)"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/David_Taylor_(footballer,_born_1889) for darlington. Wikipedia infobox span 1919–1921 (both years printed). Birth 1889-04-08 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-kirsop-1891",
+    "firstName": "William",
+    "lastName": "Kirsop",
+    "born": "1891-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Kirsop"
+    ],
+    "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/William_Kirsop for darlington. Wikipedia infobox span 1919–1920 (both years printed). Birth 1891-03-28 as printed in the infobox. Nationality unsourced: England used as the staged default."
+  }
+]
