@@ -26,14 +26,12 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 /**
  * TR-2: the week grid leaves a game whose grids are its templates' exactly as before. A new 1888-89 game (seed
  * 1888, Preston on his own hard plan, so his week goes through the grid too) trains 70 days, every club through
- * {@link Training#daily} and the drift step; the whole save text is hashed and pinned to the value the code before
- * TR-2 gave (measured on develop 458a1752c, 4 Dec 2026). The pin runs with the one new AI behaviour (a hard club's
- * cup-week afternoons) off; with it on, the hard clubs' training is all that moves.
+ * {@link Training#daily} and the drift step, twice: once on the path before TR-2 ({@link TrainingGrids#legacy}: the
+ * plan's single sessions, no afternoons, no AI grid) and once as shipped with the one new AI behaviour (a hard club's
+ * cup-week afternoons) off. The two save texts must be equal, byte for byte; with the afternoons on, they differ.
+ * Relative, so any other change on develop moves both runs alike.
  */
 class TrainingGridPinTests extends BaseTest {
-
-    /** the save text's hash after 70 days on the code before TR-2 */
-    private static final String BEFORE_TR2 = "ca071eaa:1610087";
 
     private static TrainingRules trainingRules() {
         return TrainingRules.of(DatabaseLoader.getInstance());
@@ -41,40 +39,45 @@ class TrainingGridPinTests extends BaseTest {
 
     @AfterEach
     void clean() {
+        TrainingGrids.legacy = false;
         TrainingTuning.reset();
     }
 
-    private String seventyDays(int hardAfternoons) {
+    private String seventyDays(boolean legacy, int hardAfternoons) {
         application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);
         hardAfternoons(hardAfternoons); // after the new game, which resets what was installed
-        RandomSource root = application.random();
-        StaffRoles.ensure(game, game.getGameDate(), root);
-        Training.setPlan(game.getCurrentClub(), List.of("rest", "walking", "sprints", "ball-practice", "skipping",
-                "rest"), "hard");
-        PlayerAttributeGenerator generator = new PlayerAttributeGenerator();
-        for (int i = 0; i < 70; i++) {
-            LocalDateTime today = game.getGameDate().plusDays(1);
-            game.setGameDate(today);
-            Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), root, null), today);
-            for (Club club : ContractManager.uniqueClubs(game)) {
-                for (Player p : club.getPlayers()) {
-                    TrainingDrift drift = Training.driftFor(game, club, p, today.toLocalDate(), trainingRules());
-                    Training.noteDrift(club, generator.applyDailyAttributeChanges(p, today,
-                            root.fork("training:" + p.getId() + ":" + today.toLocalDate()), drift));
+        TrainingGrids.legacy = legacy;
+        try {
+            RandomSource root = application.random();
+            StaffRoles.ensure(game, game.getGameDate(), root);
+            Training.setPlan(game.getCurrentClub(), List.of("rest", "walking", "sprints", "ball-practice", "skipping",
+                    "rest"), "hard");
+            PlayerAttributeGenerator generator = new PlayerAttributeGenerator();
+            for (int i = 0; i < 70; i++) {
+                LocalDateTime today = game.getGameDate().plusDays(1);
+                game.setGameDate(today);
+                Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), root, null), today);
+                for (Club club : ContractManager.uniqueClubs(game)) {
+                    for (Player p : club.getPlayers()) {
+                        TrainingDrift drift = Training.driftFor(game, club, p, today.toLocalDate(), trainingRules());
+                        Training.noteDrift(club, generator.applyDailyAttributeChanges(p, today,
+                                root.fork("training:" + p.getId() + ":" + today.toLocalDate()), drift));
+                    }
                 }
             }
+            return SaveCodec.encode(game, "Pin", LocalDateTime.of(2000, 1, 1, 0, 0));
+        } finally {
+            TrainingGrids.legacy = false;
         }
-        String text = SaveCodec.encode(game, "Pin", LocalDateTime.of(2000, 1, 1, 0, 0));
-        return Integer.toHexString(text.hashCode()) + ":" + text.length();
     }
 
-    /** the shipped tuning with the hard clubs' cup-week afternoons set to {@code n} */
+    /** the shipped tuning with the hard clubs' cup-week afternoons set to {@code n} from the first day */
     private static void hardAfternoons(int n) {
         List<TrainingTuning.Entry> entries = new ArrayList<>();
         for (TrainingTuning.Entry e : TrainingTuning.from(GameData.loadDefault())) {
             entries.add(e.key().equals("ai-hard-cup-afternoons")
-                    ? new TrainingTuning.Entry(e.id(), e.group(), e.key(), n, e.text(), 1800, e.to()) // from the first day
+                    ? new TrainingTuning.Entry(e.id(), e.group(), e.key(), n, e.text(), 1800, e.to())
                     : e);
         }
         TrainingTuning.install(entries);
@@ -82,11 +85,15 @@ class TrainingGridPinTests extends BaseTest {
 
     @Test
     void seventyDaysOfTemplateGridsSaveTheSameTextAsBeforeTheGrid() {
-        assertEquals(BEFORE_TR2, seventyDays(0), "70 days of training save byte for byte as before TR-2");
+        String before = seventyDays(true, 0);
+        String grid = seventyDays(false, 0);
+        assertEquals(before.length(), grid.length(), "the same save length");
+        assertEquals(before, grid, "70 days of training save byte for byte as on the path before TR-2");
     }
 
     @Test
     void theHardClubsCupWeekAfternoonsAreTheOnlyNewWork() {
-        assertNotEquals(BEFORE_TR2, seventyDays(2), "hard AI clubs walk twice a day in a cup week (D31, TR-6a)");
+        String before = seventyDays(true, 2);
+        assertNotEquals(before, seventyDays(false, 2), "hard AI clubs walk twice a day in a cup week (D31, TR-6a)");
     }
 }

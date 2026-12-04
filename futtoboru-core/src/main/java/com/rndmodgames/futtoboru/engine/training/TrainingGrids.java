@@ -46,6 +46,12 @@ public final class TrainingGrids {
 
     private static final String G = "grid";
 
+    /**
+     * Test hook (TrainingGridPinTests): true runs the path before TR-2 (every club's week is its plan's single
+     * sessions, no afternoons, no AI grid), so a test can prove the shipped grid path saves the same text.
+     */
+    static boolean legacy;
+
     private TrainingGrids() {
     }
 
@@ -89,6 +95,10 @@ public final class TrainingGrids {
     /** @return the grid the club trains to in {@code day}'s week (never null; a fresh object for the plan's week) */
     public static TrainingGrid gridOn(Club club, LocalDate day, TrainingRules rules) {
         ClubTraining t = club.getTraining();
+        if (legacy) {
+            return TrainingGrid.single(Training.planDays(club, day.getYear(), rules),
+                    Training.intensityOf(club, day.getYear(), rules));
+        }
         if (t != null && t.getWeekGrid() != null && t.getWeekGridStart() != null
                 && t.getWeekGridStart().toLocalDate().equals(monday(day))) {
             return t.getWeekGrid();
@@ -147,7 +157,7 @@ public final class TrainingGrids {
      *         (the match-day rule) or a day of a week away
      */
     public static String afternoonOn(Club club, LocalDate day, TrainingRules rules) {
-        if (day.getDayOfWeek() == DayOfWeek.SUNDAY || Training.weekOn(club, day) != null
+        if (legacy || day.getDayOfWeek() == DayOfWeek.SUNDAY || Training.weekOn(club, day) != null
                 || Training.hasMatchOn(club, day) || Training.hasMatchOn(club, day.plusDays(1))) {
             return null;
         }
@@ -162,6 +172,9 @@ public final class TrainingGrids {
      * club walks in the afternoons of a cup week; every other club keeps the single-session week.
      */
     public static void aiGrid(Club club, String template, LocalDate day, TrainingRules rules) {
+        if (legacy) {
+            return;
+        }
         ClubTraining t = Training.of(club);
         t.setGrid(null);
         if (!TrainingProfiles.HARD.equals(TrainingProfiles.of(club)) || !Training.CUP_WEEK.equals(template)
