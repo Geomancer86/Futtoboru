@@ -446,6 +446,7 @@ SPECS = {
                           "notes": ("str", False)},
     "training_intensity": {"id": ("str", True), "trainedShare": ("num", True), "up": ("num", True),
                            "down": ("num", True), "condition": ("num", True), "injury": ("num", True),
+                           "drain": ("num", False),
                            "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                            "notes": ("str", False)},
     "training_plan": {"id": ("str", True), "from": ("int", True), "until": ("int", False),
@@ -1297,7 +1298,7 @@ def check_training_intensities(data, where: str, rep: Report):
                 rep.error(f"{w}.{f}", "must be from 0 to 1")
         if is_num(r.get("up")) and is_num(r.get("down")) and r["up"] + r["down"] > 1:
             rep.error(w, "up + down is above 1")
-        for f in ("condition", "injury"):
+        for f in ("condition", "injury", "drain"):
             if is_num(r.get(f)) and r[f] <= 0:
                 rep.error(f"{w}.{f}", "must be above 0")
 

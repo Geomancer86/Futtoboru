@@ -41,7 +41,7 @@ class ConditionModelTest extends BaseTest {
                 TrainingRules.Activity a = r.activity(session);
                 boolean rest = TrainingRules.REST.equals(a.group());
                 if (!rest) {
-                    c -= r.value("condition-session-drain") * in.injury();
+                    c -= r.value("condition-session-drain") * in.drain();
                 }
                 c += a.condition() / 100.0 * (rest ? 1.0 : in.condition() * trainer) * Math.max(0, 100 - c);
             }
