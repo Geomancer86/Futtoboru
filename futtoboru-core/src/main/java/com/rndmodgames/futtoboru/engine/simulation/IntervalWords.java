@@ -115,7 +115,8 @@ public final class IntervalWords {
         boolean againstWind = state.toss() != null && state.toss().windWith(2) == (home ? -1 : 1);
         Surface surface = f.weather() != null ? f.weather().surface() : null;
         CaptainsBooks.Situation s = new CaptainsBooks.Situation(goalsFor, goalsAgainst, againstWind,
-                surface == Surface.MUDDY, surface == Surface.FROZEN, !hurt.isEmpty());
+                surface == Surface.MUDDY, surface == Surface.FROZEN, !hurt.isEmpty(),
+                !(home ? state.awayScorerIds() : state.homeScorerIds()).isEmpty());
         RandomSource root = state.book() != null ? state.book()
                 : RandomSource.seeded(f.matchKey() != null ? f.matchKey().hashCode() : 0).fork("book");
         return CaptainsBooks.atInterval(sheet, club, s, CaptainsBooks.captainOf(sheet, club, off),

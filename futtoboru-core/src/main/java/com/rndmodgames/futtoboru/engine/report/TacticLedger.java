@@ -274,7 +274,7 @@ public final class TacticLedger {
         int ga = home ? match.getAwayGoals() : match.getHomeGoals();
         int length = length(match);
         int season = seasonOf(match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null);
-        List<Segment> segments = segments(match, home, sheet.getTactic(), length);
+        List<Segment> segments = segments(match, home, sheet.getTactic(), length, club, sheet);
         int dominant = 0;
         for (int i = 1; i < segments.size(); i++) {
             if (segments.get(i).minutes() > segments.get(dominant).minutes()) {
@@ -387,6 +387,14 @@ public final class TacticLedger {
      * segment, covering minutes 0..length.
      */
     static List<Segment> segments(Match match, boolean home, Tactic start, int length) {
+        return segments(match, home, start, length, null, null);
+    }
+
+    /**
+     * TAC-14: as above; a switch to the captain's book's chasing or holding plan (a TACTIC order) puts the library
+     * tactic the book names in force, so its minutes and goals count under it.
+     */
+    static List<Segment> segments(Match match, boolean home, Tactic start, int length, Club club, TeamSheet sheet) {
         List<Segment> out = new ArrayList<>();
         List<MatchCommand> orders = new ArrayList<>();
         try {
@@ -407,7 +415,7 @@ public final class TacticLedger {
         String currentHash = startHash;
         int from = 0;
         for (MatchCommand c : orders) {
-            Tactic next = apply(current, c);
+            Tactic next = apply(current, c, start, club, sheet);
             String nextHash = hash(next);
             if (nextHash.equals(currentHash)) {
                 continue;
@@ -425,8 +433,15 @@ public final class TacticLedger {
         return out;
     }
 
-    private static Tactic apply(Tactic t, MatchCommand c) {
+    private static Tactic apply(Tactic t, MatchCommand c, Tactic start, Club club, TeamSheet sheet) {
         switch (c.kind()) {
+            case TACTIC -> {
+                if (c.arg() == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.PLAN) {
+                    return start;
+                }
+                Tactic plan = com.rndmodgames.futtoboru.engine.tactics.CaptainsBooks.planOfSlot(club, sheet, c.arg());
+                return plan != null ? plan : t;
+            }
             case SHAPE -> {
                 TeamShape shape = TeamShape.fromLabel(Shape.values()[c.arg()].label());
                 if (shape == null) {
