@@ -1,0 +1,1391 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "tommy-lucas-1895",
+      "ephraim-longworth-1865",
+      "bill-cockburn-liverpool-1865",
+      "david-pratt-1896",
+      "archie-rawlings-liverpool-1865",
+      "harry-chambers-1896",
+      "dick-forshaw-1895",
+      "donald-mckinlay-1865",
+      "fred-hopkin-1895",
+      "fred-baron-liverpool-1865",
+      "walter-wadsworth-1865",
+      "tom-bromilow-1894",
+      "jimmy-walsh-liverpool-1865",
+      "james-garner-liverpool-1865",
+      "david-mcmullan-liverpool-1865",
+      "arthur-riley-liverpool-1865",
+      "danny-shone-1899",
+      "cyril-oxley-liverpool-1865",
+      "james-jackson-liverpool-1865",
+      "tom-scott-liverpool-1865",
+      "gordon-hodgson-liverpool-1865",
+      "albert-shears-liverpool-1865",
+      "tom-reid-liverpool-1865"
+    ]
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "albert-godderidge-leicester-fosse-1865",
+      "adam-black-1898",
+      "harry-hooper-leicester-fosse-1865",
+      "billy-newton-leicester-fosse-1865",
+      "norman-watson-leicester-fosse-1865",
+      "jack-bamber-leicester-fosse-1865",
+      "hugh-adcock-1903",
+      "arthur-chandler-1895",
+      "george-carr-leicester-fosse-1865",
+      "harold-wadsworth-leicester-fosse-1865",
+      "kenny-campbell-leicester-fosse-1865",
+      "reg-osborne-leicester-fosse-1865",
+      "arthur-lochhead-leicester-fosse-1865"
+    ]
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "ralph-cornwell-notts-county-1865",
+      "horace-cope-notts-county-1865",
+      "billy-flint-1865",
+      "norman-dinsdale-notts-county-1865",
+      "haydn-kemp-notts-county-1865",
+      "joe-daly-notts-county-1865",
+      "chris-staniforth-notts-county-1865",
+      "alf-widdowson-notts-county-1865",
+      "arthur-davis-notts-county-1865",
+      "len-barry-notts-county-1865",
+      "albert-iremonger-1865",
+      "bill-ashurst-notts-county-1865",
+      "fred-hilton-notts-county-1865",
+      "george-taylor-notts-county-1865"
+    ]
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "ted-hufton-1865",
+      "tommy-hodgson-west-ham-united-1865",
+      "billy-henderson-1900",
+      "george-carter-west-ham-united-1865",
+      "jim-barrett-west-ham-united-1865",
+      "albert-cadwell-west-ham-united-1865",
+      "wilf-edwards-west-ham-united-1865",
+      "stan-earle-west-ham-united-1865",
+      "vic-watson-1897",
+      "billy-moore-1894",
+      "jimmy-ruffell-1900",
+      "alex-kane-west-ham-united-1865",
+      "alf-earl-west-ham-united-1865",
+      "george-kay-1891",
+      "tommy-yews-west-ham-united-1865",
+      "billy-williams-1905"
+    ]
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "alex-mackie-royal-arsenal-1865",
+      "andy-kennedy-1897",
+      "billy-milne-royal-arsenal-1865",
+      "jack-butler-1894",
+      "billy-blyth-1895",
+      "jimmy-brain-1900",
+      "andy-neil-royal-arsenal-1865",
+      "samson-haden-royal-arsenal-1865",
+      "bill-harper-royal-arsenal-1865",
+      "bob-john-1899",
+      "alf-baker-1898"
+    ]
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "alf-steward-newton-heath-1865",
+      "charlie-moore-1898",
+      "frank-barson-1891",
+      "frank-mann-1891",
+      "joseph-spence-1865",
+      "tom-smith-newton-heath-1865",
+      "arthur-lochhead-1897",
+      "charlie-rennox-newton-heath-1865",
+      "frank-mcpherson-1901",
+      "jim-hanson-newton-heath-1865"
+    ]
+  },
+  {
+    "club": "everton",
+    "players": [
+      "david-raitt-everton-1865",
+      "jack-o-donnell-1897",
+      "neil-mcbain-1895",
+      "hunter-hart-everton-1865",
+      "sam-chedgzoy-1889",
+      "bobby-irvine-everton-1865",
+      "fred-kennedy-everton-1865",
+      "alec-troup-everton-1865",
+      "henry-hardy-everton-1865",
+      "david-bain-everton-1865",
+      "albert-virr-everton-1865"
+    ]
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "jerry-dawson-1888",
+      "andy-mccluggage-burnley-1865",
+      "george-waterfield-burnley-1865",
+      "jack-hill-burnley-1865",
+      "jack-armitage-burnley-1865",
+      "george-parkin-burnley-1865",
+      "bob-kelly-1893",
+      "benny-cross-1898",
+      "tommy-roberts-burnley-1865",
+      "george-beel-burnley-1865",
+      "louis-page-burnley-1865",
+      "john-steel-burnley-1865",
+      "steve-spargo-burnley-1865",
+      "len-hughes-burnley-1865",
+      "jack-bruton-burnley-1865",
+      "jimmy-tonner-burnley-1865"
+    ]
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "bill-johnson-leeds-united-1865",
+      "john-allan-leeds-united-1865",
+      "bill-menzies-leeds-united-1865",
+      "willis-edwards-leeds-united-1865",
+      "ernie-hart-leeds-united-1865",
+      "jim-baker-1891",
+      "bobby-turnbull-leeds-united-1865",
+      "percy-whipp-1893",
+      "thomas-jennings-leeds-united-1865",
+      "russell-wainscott-leeds-united-1865",
+      "billy-jackson-leeds-united-1865",
+      "tom-townsley-leeds-united-1865",
+      "len-smith-leeds-united-1865",
+      "jack-armand-leeds-united-1865"
+    ]
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "james-mitchell-ardwick-1865"
+    ]
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-hinton-tottenham-hotspur-1865",
+      "tommy-clay-1865",
+      "matt-forster-1900",
+      "bert-smith-1865",
+      "harry-skitt-tottenham-hotspur-1865",
+      "arthur-grimsdell-1894",
+      "andy-thompson-1899",
+      "jimmy-seed-1895",
+      "frank-osborne-tottenham-hotspur-1865",
+      "jack-elkes-1894",
+      "jimmy-dimmock-1900",
+      "jimmy-smith-tottenham-hotspur-1865",
+      "sid-white-1899"
+    ]
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "john-stoneham-sunderland-1865",
+      "warney-cresswell-sunderland-1865",
+      "isaac-mcgorian-sunderland-1865",
+      "george-henderson-sunderland-1865",
+      "jack-coxford-1901",
+      "jack-prior-sunderland-1865",
+      "bobby-marshall-sunderland-1865",
+      "dave-halliday-sunderland-1865",
+      "arthur-hawes-sunderland-1865",
+      "albert-mcinroy-sunderland-1865",
+      "billy-clunas-sunderland-1865",
+      "arthur-andrews-sunderland-1865",
+      "billy-death-sunderland-1865"
+    ]
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "george-ashmore-west-bromwich-albion-1865",
+      "joe-smith-west-bromwich-albion-1865",
+      "dickie-baugh-west-bromwich-albion-1865",
+      "harry-dutton-west-bromwich-albion-1865",
+      "tommy-glidden-1902",
+      "stan-davies-west-bromwich-albion-1865",
+      "charlie-wilson-west-bromwich-albion-1865",
+      "arthur-fitton-west-bromwich-albion-1865",
+      "bob-finch-west-bromwich-albion-1865",
+      "tommy-magee-1899",
+      "edward-rooke-west-bromwich-albion-1865",
+      "george-james-west-bromwich-albion-1865",
+      "len-darnell-west-bromwich-albion-1865",
+      "jack-byers-west-bromwich-albion-1865"
+    ]
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "dan-tremelling-small-heath-1897",
+      "frank-womack-1865",
+      "jack-jones-1891",
+      "george-liddell-1895",
+      "jimmy-cringan-1904",
+      "dickie-dale-small-heath-1865",
+      "wallace-harris-small-heath-1865",
+      "johnny-crosbie-1896",
+      "john-bradford-small-heath-1865",
+      "george-briggs-1903",
+      "aubrey-scriven-small-heath-1865",
+      "bill-hunter-small-heath-1865"
+    ]
+  },
+  {
+    "club": "bury",
+    "players": [
+      "billy-harrison-bury-1865",
+      "fred-heap-bury-1865",
+      "thomas-adamson-bury-1865",
+      "norman-wilson-bury-1865",
+      "bill-turner-bury-1865",
+      "cyril-matthews-bury-1865",
+      "billy-stage-1893",
+      "jack-ball-bury-1865",
+      "wally-amos-bury-1865",
+      "billy-richardson-bury-1865",
+      "jimmy-porter-bury-1865",
+      "frank-ward-1903",
+      "david-robbie-bury-1865",
+      "arthur-gale-bury-1865"
+    ]
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "ronnie-sewell-blackburn-rovers-1865",
+      "david-rollo-1865",
+      "jack-roscamp-1901",
+      "harry-healless-1893",
+      "johnny-mcintyre-blackburn-rovers-1865",
+      "joe-hulme-blackburn-rovers-1865",
+      "syd-puddefoot-1894",
+      "ted-harper-blackburn-rovers-1865",
+      "arthur-rigby-1900",
+      "walter-brayshaw-blackburn-rovers-1865",
+      "herbert-jones-1896",
+      "sandy-campbell-blackburn-rovers-1865",
+      "jack-crisp-blackburn-rovers-1865",
+      "tommy-mitchell-blackburn-rovers-1865"
+    ]
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "jack-alderson-sheffield-united-1865",
+      "wally-webster-sheffield-united-1865",
+      "len-birks-sheffield-united-1865",
+      "harry-pantling-1865",
+      "jimmy-waugh-sheffield-united-1865",
+      "george-green-1901",
+      "harry-johnson-1899",
+      "bert-menlove-sheffield-united-1865",
+      "fred-tunstall-1897",
+      "bernie-harris-sheffield-united-1865",
+      "tommy-sampy-sheffield-united-1865",
+      "seth-king-1897",
+      "walter-hoyland-sheffield-united-1865",
+      "billy-gillespie-1891"
+    ]
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "willie-wilson-newcastle-united-1865",
+      "bert-chandler-newcastle-united-1865",
+      "john-harris-newcastle-united-1865",
+      "willie-gibson-1898",
+      "james-low-1894",
+      "billy-cowan-1896",
+      "hughie-gallacher-newcastle-united-1865",
+      "tommy-mcdonald-1895",
+      "frank-hudspeth-1890",
+      "tommy-urwin-newcastle-united-1865",
+      "jimmy-clark-newcastle-united-1865"
+    ]
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "cecil-harris-aston-villa-1865",
+      "tommy-mort-1897",
+      "george-jakeman-aston-villa-1865",
+      "frank-moss-1865",
+      "dicky-york-1899",
+      "george-stephenson-aston-villa-1865",
+      "len-capewell-1895",
+      "billy-walker-1865-2",
+      "arthur-dorrell-1865",
+      "tommy-jackson-1898",
+      "teddy-bowen-aston-villa-1865",
+      "vic-milne-1897",
+      "fred-norris-aston-villa-1865",
+      "reg-chester-aston-villa-1865"
+    ]
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "john-cope-bolton-wanderers-1865",
+      "ernie-thornborough-bolton-wanderers-1865",
+      "walter-baggett-bolton-wanderers-1865",
+      "billy-yates-bolton-wanderers-1865",
+      "james-wagstaffe-bolton-wanderers-1865",
+      "henry-boston-bolton-wanderers-1865",
+      "rollo-jack-bolton-wanderers-1865",
+      "leslie-roberts-bolton-wanderers-1865",
+      "albert-picken-bolton-wanderers-1865"
+    ]
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "benjamin-baker-chelsea-1865",
+      "george-smith-chelsea-1865",
+      "alfred-bower-chelsea-1865",
+      "george-rodger-chelsea-1865",
+      "willie-ferguson-chelsea-1865",
+      "jackie-crawford-chelsea-1865",
+      "albert-thain-chelsea-1865",
+      "bob-turnbull-chelsea-1865",
+      "andy-wilson-chelsea-1865",
+      "george-stone-chelsea-1865",
+      "jack-harrow-1865",
+      "peter-mckenna-chelsea-1865",
+      "harold-miller-chelsea-1865",
+      "leslie-odell-chelsea-1865",
+      "james-armstrong-chelsea-1865",
+      "seth-plum-chelsea-1865",
+      "james-frew-chelsea-1865",
+      "bernard-duffy-chelsea-1865",
+      "george-pearson-chelsea-1865"
+    ]
+  },
+  {
+    "club": "bradford-city",
+    "players": [
+      "jimmy-mclaren-bradford-city-1865",
+      "tommy-walker-bradford-city-1865",
+      "willie-watson-bradford-city-1865",
+      "ralph-burkinshaw-bradford-city-1865",
+      "jack-poole-bradford-city-1865",
+      "eddie-lloyd-1902",
+      "stuart-mcmillan-1896",
+      "edwin-rees-bradford-city-1865",
+      "reuben-butler-bradford-city-1865",
+      "andrew-chalmers-1899",
+      "norman-winn-1900",
+      "sam-gallacher-bradford-city-1865",
+      "samuel-cheetham-1896",
+      "herbert-smith-bradford-city-1865",
+      "harry-wright-bradford-city-1865"
+    ]
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "alfred-bennett-nottingham-forest-1865",
+      "bill-thompson-nottingham-forest-1865",
+      "percy-barratt-nottingham-forest-1865",
+      "gerry-morgan-nottingham-forest-1865",
+      "bob-wallace-nottingham-forest-1865",
+      "sid-gibson-nottingham-forest-1865",
+      "jack-spaven-nottingham-forest-1865",
+      "randolph-galloway-nottingham-forest-1865",
+      "vincent-hodgkinson-nottingham-forest-1865",
+      "noah-burton-nottingham-forest-1865",
+      "len-langford-nottingham-forest-1865",
+      "jack-saxton-nottingham-forest-1865",
+      "fred-parker-1893",
+      "james-ashworth-nottingham-forest-1865"
+    ]
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "tom-fern-burslem-port-vale-1865",
+      "tommy-cooper-burslem-port-vale-1865",
+      "jimmy-oakes-1902",
+      "billy-briscoe-1896",
+      "robert-connelly-burslem-port-vale-1865",
+      "sidney-blunt-burslem-port-vale-1865",
+      "jack-lowe-1900",
+      "tom-page-1888",
+      "wilf-kirkham-1901",
+      "alf-strange-burslem-port-vale-1865",
+      "billy-tempest-burslem-port-vale-1865",
+      "ernest-collinge-1895",
+      "arden-maddison-burslem-port-vale-1865",
+      "joe-pointon-1905",
+      "harold-salt-burslem-port-vale-1865"
+    ]
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "tommy-gale-barnsley-1865",
+      "bert-hodgkinson-1903",
+      "laurie-barnett-barnsley-1865",
+      "lawrie-baker-barnsley-1865",
+      "charlie-baines-barnsley-1865",
+      "jimmy-curran-barnsley-1865",
+      "brough-fletcher-1893",
+      "joe-halliwell-1892",
+      "albert-newton-barnsley-1865",
+      "charles-sanderson-barnsley-1865",
+      "fred-bedford-barnsley-1865",
+      "frank-eaton-barnsley-1865",
+      "arthur-johnson-barnsley-1865"
+    ]
+  },
+  {
+    "club": "clapton-orient",
+    "players": [
+      "arthur-wood-1894",
+      "jimmy-mckechnie-clapton-orient-1865",
+      "bert-rosier-clapton-orient-1865",
+      "tommy-dixon-clapton-orient-1865",
+      "jack-townrow-clapton-orient-1865",
+      "peter-gavigan-clapton-orient-1865",
+      "jack-tonner-clapton-orient-1865",
+      "charlie-hannaford-clapton-orient-1865",
+      "tom-evans-clapton-orient-1865",
+      "cecil-gough-clapton-orient-1865",
+      "donald-cock-clapton-orient-1865",
+      "jim-mckay-clapton-orient-1865",
+      "bob-mclaughlan-clapton-orient-1865"
+    ]
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "tom-mckenna-fulham-1865",
+      "reg-dyer-fulham-1865",
+      "len-oliver-fulham-1865",
+      "bert-barrett-fulham-1865",
+      "frank-penn-fulham-1865",
+      "bill-prouse-fulham-1865",
+      "eddie-edmonds-fulham-1865",
+      "teddy-craig-fulham-1865",
+      "robert-ferguson-fulham-1865",
+      "ernie-beecham-fulham-1865",
+      "billy-probert-fulham-1865",
+      "jack-harris-fulham-1865",
+      "albert-pape-fulham-1865"
+    ]
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "matt-bell-hull-city-1865",
+      "ronald-mitchell-1902",
+      "mick-o-brien-hull-city-1865",
+      "tommy-bleakley-hull-city-1865",
+      "george-richardson-hull-city-1865",
+      "chris-swan-hull-city-1865",
+      "pat-lee-hull-city-1865",
+      "alec-thom-hull-city-1865",
+      "joe-campbell-hull-city-1865",
+      "george-martin-hull-city-1865",
+      "william-cowan-hull-city-1865"
+    ]
+  },
+  {
+    "club": "darlington",
+    "players": [
+      "tommy-greaves-1892",
+      "martin-joyce-1900",
+      "hughie-dickson-1895",
+      "arthur-childs-darlington-1865",
+      "bert-burridge-1898",
+      "alex-bosomworth-1904",
+      "tom-ruddy-1902",
+      "murdoch-mckenzie-darlington-1865",
+      "joe-little-darlington-1865",
+      "john-maughan-darlington-1865",
+      "billy-robinson-1903",
+      "billy-race-darlington-1865",
+      "joe-scott-darlington-1865",
+      "mark-hooper-1901"
+    ]
+  },
+  {
+    "club": "south-shields",
+    "players": [
+      "charlie-pearson-south-shields-1865",
+      "mick-ridley-south-shields-1865",
+      "laurie-crown-south-shields-1865",
+      "jim-metcalf-south-shields-1865",
+      "cyril-hunter-south-shields-1865",
+      "billy-thirlaway-south-shields-1865",
+      "jack-smith-south-shields-1865",
+      "harry-wilson-south-shields-1865",
+      "ernie-greenwell-south-shields-1865",
+      "sandy-trotter-south-shields-1865",
+      "lance-richardson-south-shields-1865",
+      "dick-parker-south-shields-1865"
+    ]
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "jimmy-branston-preston-north-end-1865",
+      "james-phizacklea-preston-north-end-1865",
+      "johnny-williamson-1895",
+      "cecil-eastwood-preston-north-end-1865",
+      "charlie-walsh-preston-north-end-1865",
+      "willie-russell-preston-north-end-1865",
+      "alex-james-preston-north-end-1865",
+      "george-harrison-preston-north-end-1865",
+      "bill-wade-preston-north-end-1865",
+      "david-gibson-preston-north-end-1865",
+      "edward-gerrard-preston-north-end-1865",
+      "david-morris-preston-north-end-1865",
+      "bobby-crawford-preston-north-end-1865",
+      "tom-gillespie-preston-north-end-1865"
+    ]
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "howard-matthews-1885",
+      "sam-wynne-1897",
+      "les-adlam-oldham-athletic-1865",
+      "tommy-heaton-oldham-athletic-1865",
+      "jimmy-naylor-oldham-athletic-1865",
+      "george-douglas-1893",
+      "albert-pynegar-oldham-athletic-1865",
+      "arthur-ormston-oldham-athletic-1865",
+      "ernie-kirkpatrick-oldham-athletic-1865",
+      "bert-watson-oldham-athletic-1865",
+      "bert-gray-1900",
+      "teddy-ivill-oldham-athletic-1865",
+      "elliot-pilkington-1865",
+      "horace-barnes-oldham-athletic-1865"
+    ]
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "fred-haslam-stockport-county-1865",
+      "bill-bocking-stockport-county-1865",
+      "billy-richardson-stockport-county-1865",
+      "john-blunt-stockport-county-1865",
+      "george-whitcombe-stockport-county-1865",
+      "jack-wilson-1897",
+      "ernie-simms-stockport-county-1865",
+      "bobby-blood-stockport-county-1865",
+      "tommy-meads-1900",
+      "tommy-mitchell-stockport-county-1865",
+      "george-burgess-stockport-county-1865",
+      "joe-reid-stockport-county-1865",
+      "frederick-jones-stockport-county-1865",
+      "bert-pearson-stockport-county-1865",
+      "tommy-scurr-stockport-county-1865"
+    ]
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "noel-george-1897",
+      "victor-fox-wolverhampton-wanderers-1865",
+      "harry-shaw-wolverhampton-wanderers-1865",
+      "jack-mitton-wolverhampton-wanderers-1865",
+      "sam-charnley-wolverhampton-wanderers-1865",
+      "jack-bradford-wolverhampton-wanderers-1865",
+      "albert-legge-wolverhampton-wanderers-1865",
+      "harry-scott-wolverhampton-wanderers-1865",
+      "bobby-kerr-wolverhampton-wanderers-1865",
+      "tommy-bowen-wolverhampton-wanderers-1865",
+      "john-hampton-wolverhampton-wanderers-1865",
+      "syd-tyler-1904",
+      "syd-homer-wolverhampton-wanderers-1865",
+      "tom-phillipson-1898",
+      "harry-lees-wolverhampton-wanderers-1865"
+    ]
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "albert-langford-swansea-town-1865",
+      "billy-hole-swansea-town-1865",
+      "wilf-milne-swansea-town-1865",
+      "jimmy-collins-swansea-town-1865",
+      "jack-fowler-1899",
+      "joe-sykes-swansea-town-1865",
+      "evan-edwards-swansea-town-1865",
+      "ben-williams-swansea-town-1865",
+      "george-thomas-swansea-town-1865",
+      "wilfred-milne-1899",
+      "lachlan-mcpherson-swansea-town-1865",
+      "ernie-morley-swansea-town-1865",
+      "sandy-langford-swansea-town-1865",
+      "bert-bellamy-1896"
+    ]
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jack-brown-1899",
+      "ernie-blenkinsop-1902",
+      "arthur-lowdell-1897",
+      "frank-froggatt-sheffield-wednesday-1865",
+      "billy-marsden-sheffield-wednesday-1865",
+      "rees-williams-sheffield-wednesday-1865",
+      "matt-barrass-sheffield-wednesday-1865",
+      "jimmy-trotter-sheffield-wednesday-1865",
+      "harold-hill-sheffield-wednesday-1865",
+      "arthur-prince-1902",
+      "tommy-walker-sheffield-wednesday-1865",
+      "jack-wilkinson-sheffield-wednesday-1865"
+    ]
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "bob-dixon-1904",
+      "alec-milne-1889",
+      "sam-johnson-stoke-1865",
+      "len-armitage-1899",
+      "dick-johnson-stoke-1865",
+      "joe-clennell-1889",
+      "bobby-archibald-stoke-1865",
+      "billy-spencer-stoke-1865",
+      "harry-sellars-1902",
+      "peter-jackson-stoke-1865",
+      "joey-williams-stoke-1865",
+      "charlie-wilson-stoke-1865"
+    ]
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "jack-clough-middlesbrough-1865",
+      "john-wilson-middlesbrough-1865",
+      "reg-freeman-middlesbrough-1865",
+      "robert-ferguson-middlesbrough-1865",
+      "maurice-webster-middlesbrough-1865",
+      "don-ashman-middlesbrough-1865",
+      "jackie-carr-1865",
+      "jimmy-mcclelland-middlesbrough-1865",
+      "owen-williams-middlesbrough-1865",
+      "sandy-cochrane-middlesbrough-1865",
+      "norman-gowland-middlesbrough-1865",
+      "jimmy-bissett-middlesbrough-1865",
+      "arnold-watson-middlesbrough-1865",
+      "george-jones-middlesbrough-1865"
+    ]
+  },
+  {
+    "club": "portsmouth",
+    "players": [
+      "dan-mcphail-1903",
+      "john-mccolgan-portsmouth-1865",
+      "jimmy-martin-portsmouth-1865",
+      "reg-davies-portsmouth-1865",
+      "harry-foxall-portsmouth-1865",
+      "billy-moffatt-portsmouth-1865",
+      "angus-meikle-portsmouth-1865",
+      "jerry-mackie-1894",
+      "willie-haines-1900",
+      "willie-beedie-portsmouth-1865",
+      "george-clifford-portsmouth-1865",
+      "harry-goodwin-portsmouth-1865",
+      "fred-cook-1865"
+    ]
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "len-crompton-blackpool-1865",
+      "jimmy-leaver-1898",
+      "percy-thorpe-1899",
+      "albert-watson-1903",
+      "andy-curran-1898",
+      "billy-benton-1895",
+      "jack-meredith-1899",
+      "william-williams-blackpool-1865",
+      "sid-binks-blackpool-1865",
+      "jimmy-gill-blackpool-1865",
+      "george-mee-blackpool-1865",
+      "bert-fishwick-blackpool-1865",
+      "percy-downes-blackpool-1865"
+    ]
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "ben-olney-derby-county-1865",
+      "archie-ritchie-1865",
+      "johnny-mcintyre-1898",
+      "harry-thoms-derby-county-1865",
+      "syd-plackett-derby-county-1865",
+      "george-thornewell-derby-county-1865",
+      "jack-whitehouse-derby-county-1865",
+      "harry-bedford-derby-county-1865",
+      "harry-storer-1898",
+      "lionel-murphy-derby-county-1865",
+      "tommy-crilly-1895",
+      "jimmy-gill-derby-county-1865",
+      "george-mee-derby-county-1865"
+    ]
+  },
+  {
+    "club": "plymouth-argyle",
+    "players": [
+      "fred-craig-1893",
+      "walter-price-plymouth-argyle-1865",
+      "moses-russell-plymouth-argyle-1888",
+      "jimmy-logan-1893",
+      "john-pullen-1901",
+      "bob-preston-1900",
+      "jimmy-healy-plymouth-argyle-1865",
+      "fred-forbes-plymouth-argyle-1865",
+      "jack-cock-plymouth-argyle-1865",
+      "jack-leslie-1901",
+      "sammy-black-1905"
+    ]
+  },
+  {
+    "club": "crystal-palace",
+    "players": [
+      "billy-callender-1903",
+      "jack-little-crystal-palace-1865",
+      "charlie-cross-crystal-palace-1865",
+      "bobby-mccracken-crystal-palace-1865",
+      "terrance-coyle-crystal-palace-1865",
+      "bob-greener-1899",
+      "bert-harry-1897",
+      "cecil-blakemore-1897",
+      "percy-cherrett-crystal-palace-1865",
+      "alfred-hawkins-crystal-palace-1865",
+      "george-clarke-crystal-palace-1865"
+    ]
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "tommy-allen-1897",
+      "ted-hough-1899",
+      "george-harkus-1898",
+      "arthur-bradford-1902",
+      "stan-woodhouse-1899",
+      "frank-matthews-southampton-1865",
+      "jimmy-carr-1893",
+      "arthur-dominy-1893",
+      "tom-parker-1897",
+      "fred-titmuss-1898",
+      "bill-rawlings-1896",
+      "bert-shelley-1899",
+      "michael-keeping-1902"
+    ]
+  },
+  {
+    "club": "coventry-city",
+    "players": [
+      "bert-turner-1899",
+      "bill-paterson-1898",
+      "billy-poole-1902",
+      "jack-randle-1902",
+      "tommy-maskill-1903",
+      "jimmy-dougall-coventry-city-1865",
+      "jerry-best-coventry-city-1865",
+      "fred-herbert-coventry-city-1865"
+    ]
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "andy-rennie-1901",
+      "bobby-anderson-1897",
+      "david-richards-1896",
+      "george-butcher-1890",
+      "harry-mingay-1895",
+      "james-thompson-1898",
+      "norman-thomson-1901",
+      "stewart-littlewood-1905",
+      "jimmy-walker-luton-town-1865",
+      "rob-millar-luton-town-1865",
+      "bob-graham-luton-town-1865",
+      "bill-jennings-luton-town-1865",
+      "syd-reid-luton-town-1865",
+      "george-dennis-luton-town-1865"
+    ]
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "arthur-metcalf-1889",
+      "daniel-mckinney-1898",
+      "jimmy-banks-1893",
+      "joe-north-1895",
+      "george-martin-norwich-city-1865",
+      "charles-bradbrook-norwich-city-1865",
+      "joe-hannah-norwich-city-1865",
+      "charles-dennington-norwich-city-1865",
+      "james-jackson-norwich-city-1865"
+    ]
+  },
+  {
+    "club": "reading",
+    "players": [
+      "alf-messer-1900",
+      "alf-oakes-1901",
+      "bill-inglis-1899",
+      "frank-matson-1905",
+      "george-irwin-1891",
+      "harry-graham-1887",
+      "joe-duckworth-1898",
+      "ted-braithwaite-1902"
+    ]
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "danny-bew-1896",
+      "dick-rowley-1904",
+      "frank-richardson-1897",
+      "wally-dickinson-1895",
+      "bob-archer-swindon-town-1865",
+      "reggie-cooper-swindon-town-1865",
+      "bertie-davies-swindon-town-1865",
+      "bertie-denyer-swindon-town-1865",
+      "jack-johnson-swindon-town-1865",
+      "ted-nash-swindon-town-1865",
+      "dave-rogers-swindon-town-1865"
+    ]
+  },
+  {
+    "club": "watford",
+    "players": [
+      "bert-smith-1890",
+      "fred-gregory-1886",
+      "jack-swann-1893",
+      "jimmy-stephenson-1894",
+      "jimmy-eggleton-watford-1865",
+      "cyril-foster-watford-1865",
+      "harry-morris-watford-1865",
+      "george-prior-watford-1865",
+      "reg-slade-watford-1865",
+      "frank-smith-watford-1865"
+    ]
+  },
+  {
+    "club": "brentford",
+    "players": [
+      "alan-noble-1900",
+      "bert-young-1899",
+      "bill-finlayson-1899",
+      "evan-evans-1903",
+      "frank-watson-1898",
+      "harry-rae-1896",
+      "harry-stanford-1899",
+      "jack-allen-1903",
+      "jack-beacham-1902",
+      "jack-lane-1898",
+      "jack-price-1900",
+      "james-donnelly-1899",
+      "james-mcclennon-1900",
+      "jimmy-walton-1904",
+      "john-thomson-1896",
+      "percival-whitton-1892",
+      "william-relph-1900"
+    ]
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "billy-jones-1881",
+      "eddie-fuller-1900",
+      "ernie-ison-1903",
+      "fred-hawley-1890",
+      "fred-hoyland-1898",
+      "james-hopkins-1901",
+      "sam-jennings-1898",
+      "reg-wilkinson-brighton-and-hove-albion-1865",
+      "wally-little-brighton-and-hove-albion-1865",
+      "paul-mooney-brighton-and-hove-albion-1865",
+      "stan-webb-brighton-and-hove-albion-1865",
+      "jack-jenkins-brighton-and-hove-albion-1865",
+      "tommy-cook-brighton-and-hove-albion-1865",
+      "jack-nightingale-brighton-and-hove-albion-1865",
+      "jack-curran-brighton-and-hove-albion-1865",
+      "reg-smith-brighton-and-hove-albion-1865"
+    ]
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "albert-keating-1902",
+      "alex-torrance-1901",
+      "andy-smailes-1896",
+      "bert-neesam-1892",
+      "bill-pocock-1884",
+      "billy-coggins-1901",
+      "charles-sutherland-1898",
+      "cyril-gilhespy-1898",
+      "dan-thomson-1891",
+      "david-sherlaw-1901",
+      "dick-hughes-1902",
+      "ernie-glenn-1902",
+      "frank-vallis-1896",
+      "johnny-paul-1904",
+      "stephen-sims-1895",
+      "tommy-bell-1906"
+    ]
+  },
+  {
+    "club": "bristol-rovers",
+    "players": [
+      "alfred-bowers-1895",
+      "ernie-whatmore-1900",
+      "fred-bennett-1906",
+      "george-lennon-1889",
+      "harry-armitage-1901",
+      "jesse-whatley-1895",
+      "jimmy-haydon-1901",
+      "jonah-wilcox-1894",
+      "thomas-roberts-1903",
+      "william-wilson-1902",
+      "james-lofthouse-1894"
+    ]
+  },
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "alec-hardie-1900",
+      "alec-hooper-1900",
+      "arthur-hutchins-1890",
+      "baden-herod-1900",
+      "charlie-preedy-1900",
+      "george-armitage-1898",
+      "george-biswell-1904",
+      "john-mcguire-1902",
+      "reg-tricker-1904",
+      "tom-wilson-1902",
+      "ted-ballantyne-charlton-athletic-1865",
+      "willie-paterson-charlton-athletic-1865",
+      "johnnie-rankin-charlton-athletic-1865",
+      "norman-smith-charlton-athletic-1865",
+      "alex-steele-charlton-athletic-1865"
+    ]
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "albert-collins-1899",
+      "alf-amos-1893",
+      "dick-parker-1894",
+      "freddie-fox-1898",
+      "leonard-graham-1901",
+      "wally-battiste-1892",
+      "wilf-phillips-1895",
+      "william-bryant-1899"
+    ]
+  },
+  {
+    "club": "exeter-city",
+    "players": [
+      "alf-matthews-1901",
+      "andy-flynn-1895",
+      "harold-blackmore-1904",
+      "henry-bailey-1897",
+      "wilfred-lievesley-1902"
+    ]
+  },
+  {
+    "club": "new-brompton",
+    "players": [
+      "albert-richards-1903",
+      "alex-ferguson-1903",
+      "arthur-sykes-1902",
+      "bill-berry-1904",
+      "charlie-butler-1897",
+      "dick-edmed-1904",
+      "frank-marshall-1904",
+      "fred-brown-1895",
+      "fred-ellis-1900",
+      "joe-craddock-1902",
+      "tommy-hall-1891",
+      "wally-barnard-1898"
+    ]
+  },
+  {
+    "club": "newport-county",
+    "players": [
+      "fred-forward-1899",
+      "fred-mckenzie-1903",
+      "jimmy-carney-1891",
+      "jimmy-drinnan-1906",
+      "jimmy-maidment-1901",
+      "stan-bowsher-1899"
+    ]
+  },
+  {
+    "club": "northampton-town",
+    "players": [
+      "fred-ferrari-1901",
+      "jack-tresadern-1890",
+      "william-lockett-northampton-town-1865",
+      "willie-watson-northampton-town-1865",
+      "billy-williams-northampton-town-1865",
+      "thomas-jeffs-northampton-town-1865",
+      "frank-brett-northampton-town-1865",
+      "ernie-cockle-northampton-town-1865",
+      "ralph-hoten-northampton-town-1865",
+      "len-hammond-northampton-town-1865"
+    ]
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "charlie-brown-1898",
+      "henry-johnson-1897",
+      "tommy-cable-1900",
+      "reg-john-queens-park-rangers-1865",
+      "william-pierce-queens-park-rangers-1865",
+      "sydney-sweetman-queens-park-rangers-1865"
+    ]
+  },
+  {
+    "club": "southend-united",
+    "players": [
+      "albert-purdy-1899",
+      "billy-goodwin-1892",
+      "billy-hayes-1895",
+      "david-dixon-1898",
+      "ernie-edwards-1892",
+      "ernie-watkins-1898",
+      "fred-graver-1897",
+      "george-bissett-1887",
+      "jack-andrews-1898",
+      "jack-french-1903",
+      "tom-sayles-1892",
+      "william-shaw-1897"
+    ]
+  },
+  {
+    "club": "chesterfield-fc",
+    "players": [
+      "arnold-birch-1891",
+      "bernard-oxley-1907",
+      "billy-dennis-1896",
+      "jimmy-cookson-1904",
+      "john-black-1900",
+      "john-fisher-1897",
+      "ollie-thompson-1900",
+      "shirley-abbott-1889",
+      "teddy-roseboom-1896",
+      "tommy-broome-chesterfield-fc-1865",
+      "horace-wass-chesterfield-fc-1865",
+      "norman-whitfield-chesterfield-fc-1865"
+    ]
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "billy-boardman-1895",
+      "billy-down-1898",
+      "billy-taylor-1896",
+      "fred-emery-1900",
+      "harold-jacklin-1897",
+      "harold-keetley-1903",
+      "jack-buckley-1903",
+      "jack-lambert-1902",
+      "tom-holland-1902",
+      "tom-keetley-1898",
+      "bob-mclean-doncaster-rovers-1865",
+      "joe-bowman-doncaster-rovers-1865"
+    ]
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "bill-gardner-1893",
+      "harry-kitching-1905",
+      "jackie-foster-1903",
+      "joe-cooper-1899",
+      "joe-robson-1903",
+      "john-pearson-1896",
+      "john-pugsley-1900",
+      "jimmy-carmichael-grimsby-town-1865",
+      "hughie-jacobson-grimsby-town-1865",
+      "frank-mckenna-grimsby-town-1865",
+      "billy-marshall-grimsby-town-1865"
+    ]
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "alf-hale-1906",
+      "archie-campbell-1904",
+      "bill-sissons-1901",
+      "bob-fenwick-1894",
+      "carl-hooper-1903",
+      "dicky-merritt-1897",
+      "george-page-1898",
+      "harold-andrews-1903",
+      "harry-havelock-1901",
+      "harry-pringle-1900",
+      "james-mcgrahan-1898",
+      "joe-barratt-1895",
+      "joe-robson-1899",
+      "lester-marshall-1902"
+    ]
+  },
+  {
+    "club": "rochdale",
+    "players": [
+      "albert-whitehurst-1898",
+      "alex-christie-1896",
+      "billy-tompkinson-1895",
+      "bobby-hughes-1892",
+      "george-bishop-1901",
+      "henry-martin-1891",
+      "harry-moody-rochdale-1865",
+      "willie-brown-rochdale-1865",
+      "billy-bertram-rochdale-1865"
+    ]
+  },
+  {
+    "club": "rotherham-united",
+    "players": [
+      "jackie-bestall-1900",
+      "joe-scott-1900",
+      "john-bramley-1898",
+      "tom-fenoughty-1905"
+    ]
+  },
+  {
+    "club": "bradford-park-avenue",
+    "players": [
+      "alf-quantrill-1897",
+      "george-mclean-1897",
+      "harry-peel-1900",
+      "willis-walker-1892"
+    ]
+  },
+  {
+    "club": "halifax-town",
+    "players": [
+      "alf-fenwick-1891",
+      "donald-duckett-1894",
+      "jim-mccafferty-1900",
+      "john-whalley-halifax-town-1865"
+    ]
+  },
+  {
+    "club": "nelson",
+    "players": [
+      "allan-bottrill-1905",
+      "ambrose-harris-1902",
+      "billy-bottrill-1903",
+      "clem-rigg-1899",
+      "edgar-chadwick-1891",
+      "edwin-earle-1905",
+      "ernie-braidwood-1895",
+      "frank-bailey-1907",
+      "fred-broadhurst-1888",
+      "fred-laycock-1897",
+      "fred-mace-1895",
+      "fred-smith-1901",
+      "george-wilson-1892",
+      "harry-abbott-1895",
+      "harry-clayton-1904",
+      "herbert-butterworth-1902",
+      "jack-newnes-1895",
+      "james-pearson-1905",
+      "jimmy-broadhead-1894",
+      "jimmy-cowen-1902",
+      "jimmy-hampson-1906",
+      "joe-eddleston-1896",
+      "joseph-o-beirne-1900",
+      "sid-hoad-1890",
+      "walter-chadwick-1903"
+    ]
+  },
+  {
+    "club": "tranmere-rovers",
+    "players": [
+      "arthur-briggs-1900",
+      "billy-charlton-1900",
+      "billy-fogg-1903",
+      "bob-white-1902",
+      "ellis-rimmer-1907",
+      "george-jackson-1893",
+      "george-smith-1902",
+      "harry-littlehales-1901",
+      "jack-lewis-1902",
+      "jimmy-moreton-1891",
+      "johnny-campbell-1894",
+      "percy-thirkell-1900",
+      "sammy-beswick-1903",
+      "teddy-barton-1904",
+      "tom-stuart-1893",
+      "vincent-matthews-1896"
+    ]
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "george-smith-1901",
+      "harry-beck-1901",
+      "sid-bowser-1891",
+      "teddy-groves-1900"
+    ]
+  },
+  {
+    "club": "wrexham",
+    "players": [
+      "alfred-jones-1900",
+      "frank-blew-1902",
+      "joe-keetley-1897",
+      "bertram-goode-wrexham-1865",
+      "tommy-matthias-wrexham-1865",
+      "noel-edwards-wrexham-1865",
+      "george-godding-wrexham-1865",
+      "ted-regan-wrexham-1865",
+      "archie-longmuir-wrexham-1865",
+      "bert-lumberg-wrexham-1865"
+    ]
+  },
+  {
+    "club": "ashington",
+    "players": [
+      "bill-watson-1899",
+      "edward-ward-1895",
+      "george-thompson-1895",
+      "james-price-1896",
+      "ralph-ridley-1904",
+      "ted-ferguson-1895"
+    ]
+  },
+  {
+    "club": "barrow",
+    "players": [
+      "bob-hutchinson-1894"
+    ]
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "billy-clayson-1897",
+      "george-clarke-1894",
+      "harry-lovatt-1905",
+      "harry-wootton-1896",
+      "james-moore-1891",
+      "jim-mackey-1897",
+      "jim-sullivan-1904",
+      "john-aitken-1897",
+      "leigh-collins-1901"
+    ]
+  },
+  {
+    "club": "durham-city",
+    "players": [
+      "john-gurkin-1895",
+      "lewis-botto-1898"
+    ]
+  },
+  {
+    "club": "hartlepools-united",
+    "players": [
+      "alf-young-1900",
+      "charlie-dixon-1891",
+      "george-kell-1896",
+      "george-richardson-1901"
+    ]
+  },
+  {
+    "club": "wigan-borough",
+    "players": [
+      "arthur-welsby-1902",
+      "bert-humpish-1902",
+      "billy-dickinson-1906",
+      "billy-glover-1896",
+      "jack-moran-1906",
+      "jimmy-barrington-1901",
+      "john-callagher-1898",
+      "peter-pursell-1894",
+      "stan-sayer-1895"
+    ]
+  },
+  {
+    "club": "aberdare-athletic",
+    "players": [
+      "jack-walsh-1901"
+    ]
+  },
+  {
+    "club": "accrington-stanley",
+    "players": [
+      "billy-watson-1890",
+      "edgar-powell-1899",
+      "jack-martin-1903",
+      "james-lindsay-1891",
+      "jimmy-jepson-1899",
+      "joe-kasher-1894",
+      "john-greenhalgh-1898",
+      "john-walmsley-1903"
+    ]
+  },
+  {
+    "club": "merthyr-town",
+    "players": [
+      "bill-arblaster-1900",
+      "bill-pickering-1901",
+      "gilbert-brookes-1895",
+      "harry-sillito-1901",
+      "philip-pedlar-1899"
+    ]
+  },
+  {
+    "club": "new-brighton",
+    "players": [
+      "allan-mathieson-1897",
+      "bobby-booth-1890",
+      "campbell-mcmurray-1893",
+      "ted-wade-1901"
+    ]
+  },
+  {
+    "club": "southport-central",
+    "players": [
+      "billy-oxley-1899",
+      "elias-macdonald-1898",
+      "george-bellis-1904",
+      "harry-marshall-1905",
+      "teddy-glover-1902",
+      "tommy-white-1908"
+    ]
+  },
+  {
+    "club": "afc-bournemouth",
+    "players": [
+      "arthur-roe-1892",
+      "bert-bliss-1890",
+      "jim-buchanan-1898",
+      "jimmy-armstrong-1899",
+      "len-butt-1893"
+    ]
+  }
+]
