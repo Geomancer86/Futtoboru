@@ -8098,9 +8098,10 @@
     "fullName": "Beith Football Club",
     "country": "scotland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three"
+      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three",
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
     ],
-    "notes": "R-105: table-only record. Division Three 1923-26 (7th in 1923-24, 13th in 1924-25). Founding year and ground not read."
+    "notes": "R-105: table-only record. Division Three 1923-26 (7th in 1923-24, 13th in 1924-25). Founding year and ground not read. R-544: Beith, as printed by RSSSF in the 1911-12 Scottish Cup first round (lost 0-6 to Broxburn Athletic); non-league. Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
   },
   {
     "id": "mid-annandale",
@@ -71699,9 +71700,13 @@
     "name": "Dunfermline",
     "country": "scotland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup"
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/Dunfermline_F.C._(1874)",
+      "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup"
     ],
-    "notes": "R-481: Dunfermline, as printed on the Scottish Cup pages (1888-89 (1), 1889-90 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+    "notes": "R-481: Dunfermline, as printed on the Scottish Cup pages (1888-89 (1), 1889-90 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-544: the 1888-89 Scottish Cup page links this name to Dunfermline F.C. (1874) (a separate club from Dunfermline Athletic, which the same page lists beside it), and the Dunfermline F.C. (1874) page prints: Dunfermline, founded 1874, senior football ended 1891 (the name continued with a junior side wound up after 1900-01), entered the Scottish Cup every season 1876-77 to 1889-90, and its best players broke away in April 1885 to form Dunfermline Athletic. So this id is the 1874 club; the 1905-06 Scottish Cup page links its 'Dunfermline' to Dunfermline Athletic F.C., so R-541's 1905-06 row Aberdeen 3-0 Dunfermline is `dunfermline-athletic` (CSV corrected).",
+    "founded": 1874
   },
   {
     "id": "carfin-shamrock",
@@ -76587,5 +76592,72 @@
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
     ],
     "notes": "R-541 minimal record: printed name in the 1914-15 FA Cup first round proper (lost 3-9 at Middlesbrough on 9 January 1915; Middlesbrough named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+  },
+  {
+    "id": "maxwelltown-volunteers",
+    "name": "Maxwelltown Volunteers",
+    "fullName": "Maxwelltown Volunteers Football Club",
+    "founded": 1897,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maxwelltown_Volunteers_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup"
+    ],
+    "notes": "R-544 (unverified; the page was summarised by the fetch tool): Dumfries; founded 1897, dissolved 1908; Palmerston Park, Dumfries; blue colours. Entered the Scottish Cup every year 1901 to 1908 and came through the qualifying rounds to the proper competition four times, never past the second round proper; best run 1903-04 (two draws with Abercorn, then lost the second replay). Scottish Combination 1907-08 (its only league season, mid-table). Southern Counties Cup winners 1904-05 and 1907-08, Consolation Cup winners 1904-07 (alternate years), Dumfries and Galloway Cup 1902-03, 1903-04, 1907-08. Re-formed in 1908 as 5th King's Own Scottish Borderers F.C. (staged as `5th-kosb`). Ties in the CSVs: 1901-02, 1903-04, 1905-06, 1906-07."
+  },
+  {
+    "id": "5th-kosb",
+    "name": "5th KOSB",
+    "fullName": "5th King's Own Scottish Borderers Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maxwelltown_Volunteers_F.C.",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup"
+    ],
+    "notes": "R-544 (unverified): the Maxwelltown Volunteers page says the club was re-formed in 1908 as the 5th King's Own Scottish Borderers F.C. and that this club later joined other Dumfries teams to form Queen of the South in 1919 (not staged here as a merger; `queen-of-the-south` exists). Printed as '5th KOSB' (Wikipedia) and 'Fifth KOSB' (RSSSF) in the 1910-11 Scottish Cup first round (lost 0-3 at Forfar Athletic). No club page of its own was read; the link to Maxwelltown rests on the name and the Dumfries successor sentence only."
+  },
+  {
+    "id": "aberdeen-university",
+    "name": "Aberdeen University",
+    "fullName": "Aberdeen University Men's Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdeen_University_F.C.",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Scottish_Cup"
+    ],
+    "notes": "R-544 (unverified; the page was summarised by the fetch tool): Aberdeen; the infobox and history text say 1872 (the page's categories say 1889). Hillhead Centre (capacity 1,000, 300 seated) for first-team matches. Scottish Cup entries on the page: 1907 lost 5-1 at Raith Rovers, 1913 lost 0-3 at home to Peebles Rovers (second round 1912-13, in the CSV), 1925 lost 5-1 at Dundee United, 1954-55 to 1956-57 first-round losses. SJFA North Region since June 2014. No name change printed."
+  },
+  {
+    "id": "stanley-fc",
+    "name": "Stanley",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup",
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-544: Stanley, as printed on the Scottish Cup 1910-11 first round (lost 1-6 at home to Queen's Park; RSSSF marks it non-league). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "annandale",
+    "name": "Annandale",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-544: Annandale, as printed by RSSSF in the 1911-12 Scottish Cup first round (2-1 v Peterhead) and second round (0-3 v Aberdeen); non-league. Placeholder: no club page found or read, no link to the staged `mid-annandale` (a table-only 1923 record); record is the name as printed. confidence placeholder."
+  },
+  {
+    "id": "broxburn-athletic",
+    "name": "Broxburn Athletic",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-544: Broxburn Athletic, as printed by RSSSF in the 1911-12 Scottish Cup first round (6-0 v Beith) and second round (1-6 v Third Lanark); non-league. Placeholder: no club page found or read, not linked to the staged `broxburn` or `broxburn-united`; record is the name as printed. confidence placeholder."
   }
 ]

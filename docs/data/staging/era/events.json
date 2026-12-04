@@ -624881,5 +624881,77 @@
       "https://www.rsssf.org/tabless/scot1910.html"
     ],
     "notes": "R-543: Scottish League 1909-10, both tables as printed (checked in code: Division One rebuilt from the 306-match results file W D L GF GA Pts per club; Division Two rows P = W+D+L, Pts = 2 per win + 1 per draw, wins = losses and goals for = goals against, Division One GF 919 GA 919). Division One (champions Celtic): 1 Celtic P34 W24 D6 L4 63-22 54 pts; 2 Falkirk P34 W22 D8 L4 71-28 52 pts; 3 Rangers P34 W20 D6 L8 70-35 46 pts; 4 Aberdeen P34 W16 D8 L10 44-29 40 pts; 5 Clyde P34 W14 D9 L11 47-40 37 pts; 6 Dundee P34 W14 D8 L12 52-44 36 pts; 7 Third Lanark P34 W13 D8 L13 62-44 34 pts; 8 Hibernian P34 W14 D6 L14 33-40 34 pts; 9 Airdrieonians P34 W12 D9 L13 46-57 33 pts; 10 Motherwell P34 W12 D8 L14 59-60 32 pts; 11 Kilmarnock P34 W12 D8 L14 53-59 32 pts; 12 Heart of Midlothian P34 W12 D7 L15 59-50 31 pts; 13 St Mirren P34 W13 D5 L16 48-58 31 pts; 14 Queen's Park P34 W12 D6 L16 54-74 30 pts; 15 Hamilton Academical P34 W11 D6 L17 50-67 28 pts; 16 Partick Thistle P34 W8 D10 L16 45-59 26 pts; 17 Greenock Morton P34 W11 D3 L20 38-60 25 pts; 18 Port Glasgow Athletic P34 W3 D5 L26 25-93 11 pts. Division Two (champions Leith Athletic and Raith Rovers (joint)): 1 Leith Athletic P22 W13 D7 L2 44-19 33 pts; 1 Raith Rovers P22 W14 D5 L3 36-21 33 pts; 3 St Bernard's P22 W12 D3 L7 43-31 27 pts; 4 Dumbarton P22 W9 D5 L8 44-38 23 pts; 5 Abercorn P22 W7 D8 L7 38-40 22 pts; 6 Ayr P22 W9 D3 L10 37-40 21 pts; 6 Vale of Leven P22 W8 D5 L9 36-38 21 pts; 8 East Stirlingshire P22 W9 D2 L11 38-43 20 pts; 9 Albion Rovers P22 W7 D5 L10 34-39 19 pts; 10 Arthurlie P22 W6 D5 L11 34-47 17 pts; 10 Cowdenbeath P22 W7 D3 L12 22-34 17 pts; 12 Ayr Parkhouse P22 W4 D3 L15 27-43 11 pts. Division One (champions Celtic): table reproduced exactly from the 306 RSSSF match results and equal to the Wikipedia table. Port Glasgow Athletic (last) were replaced by Raith Rovers and Morton were re-elected (RSSSF). Division Two: Leith Athletic and Raith Rovers level on 33 points, no play-off, declared joint champions; Raith Rovers promoted; Ayr Parkhouse bottom, merged with Ayr (Wikipedia). Positions as printed (ties share a number). Division Two P and Pts are derived (W+D+L, 2 per win and 1 per draw) as the wikitext carries no such columns."
+  },
+  {
+    "id": "press-1911-scottish-league-tables-1910-11",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-01",
+    "effective": "1911-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-scottish-league-tables-1910-11",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_Two"
+    ],
+    "notes": "R-544: Scottish League 1910-11, both divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw; wins = losses and GF = GA in Division Two). Division One (champions Rangers): 1 Rangers P34 W23 D6 L5 90-34 52 pts; 2 Aberdeen P34 W19 D10 L5 53-28 48 pts; 3 Falkirk P34 W17 D10 L7 65-42 44 pts; 4 Partick Thistle P34 W17 D8 L9 50-41 42 pts; 5 Celtic P34 W15 D11 L8 48-18 41 pts; 6 Dundee P34 W18 D5 L11 54-42 41 pts; 7 Third Lanark P34 W16 D7 L11 59-53 39 pts; 8 Clyde P34 W14 D11 L9 45-36 39 pts; 9 Hibernian P34 W15 D6 L13 44-48 36 pts; 10 Kilmarnock P34 W12 D10 L12 42-45 34 pts; 11 Airdrieonians P34 W12 D9 L13 49-53 33 pts; 12 St Mirren P34 W12 D7 L15 46-57 31 pts; 13 Greenock Morton P34 W9 D11 L14 49-51 29 pts; 14 Heart of Midlothian P34 W8 D8 L18 42-59 24 pts; 15 Raith Rovers P34 W7 D10 L17 36-55 24 pts; 16 Hamilton Academical P34 W8 D5 L21 31-60 21 pts; 17 Motherwell P34 W8 D4 L22 37-66 20 pts; 18 Queen's Park P34 W5 D4 L25 28-80 14 pts. Division Two (champions Dumbarton): 1 Dumbarton P22 W15 D1 L6 52-30 31 pts; 2 Ayr United P22 W12 D3 L7 54-36 27 pts; 3 Albion Rovers P22 W10 D5 L7 26-21 25 pts; 4 Leith Athletic P22 W9 D6 L7 42-43 24 pts; 5 Cowdenbeath P22 W9 D5 L8 31-27 23 pts; 6 St Bernard's P22 W10 D2 L10 36-41 22 pts; 7 East Stirlingshire P22 W7 D6 L9 28-34 20 pts; 8 Abercorn P22 W9 D1 L12 39-50 19 pts; 8 Arthurlie P22 W7 D5 L10 26-33 19 pts; 8 Dundee Hibernian P22 W7 D5 L10 29-36 19 pts; 8 Port Glasgow Athletic P22 W8 D3 L11 27-32 19 pts; 12 Vale of Leven P22 W4 D8 L10 21-28 16 pts. Division Two: Port Glasgow Athletic (8th, level on 19) did not apply for re-election and were replaced by St Johnstone; Ayr and Ayr Parkhouse merged to form Ayr United; the vacant place went to Dundee Hibernian (page prose, kept as printed). Division One: Celtic and Dundee both 41 points, listed 5th and 6th as printed."
+  },
+  {
+    "id": "press-1912-scottish-league-tables-1911-12",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-01",
+    "effective": "1912-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-scottish-league-tables-1911-12",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Scottish_Division_Two"
+    ],
+    "notes": "R-544: Scottish League 1911-12, both divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw; wins = losses and GF = GA in Division Two). Division One (champions Rangers): 1 Rangers P34 W24 D3 L7 86-34 51 pts; 2 Celtic P34 W17 D11 L6 58-33 45 pts; 3 Clyde P34 W19 D4 L11 56-32 42 pts; 4 Heart of Midlothian P34 W16 D8 L10 54-40 40 pts; 5 Partick Thistle P34 W16 D8 L10 47-40 40 pts; 6 Greenock Morton P34 W14 D9 L11 44-44 37 pts; 7 Falkirk P34 W15 D6 L13 46-33 36 pts; 8 Dundee P34 W13 D9 L12 52-41 35 pts; 9 Aberdeen P34 W14 D7 L13 44-44 35 pts; 10 Airdrieonians P34 W12 D8 L14 40-41 32 pts; 11 Third Lanark P34 W12 D7 L15 40-57 31 pts; 12 Hamilton Academical P34 W11 D8 L15 32-44 30 pts; 13 Hibernian P34 W12 D5 L17 44-47 29 pts; 14 Motherwell P34 W11 D5 L18 34-44 27 pts; 15 Raith Rovers P34 W9 D9 L16 39-59 27 pts; 16 Kilmarnock P34 W11 D4 L19 38-60 26 pts; 17 Queen's Park P34 W8 D9 L17 29-53 25 pts; 18 St Mirren P34 W7 D10 L17 32-59 24 pts. Division Two (champions Ayr United): 1 Ayr United P22 W16 D3 L3 54-24 35 pts; 2 Abercorn P22 W13 D4 L5 43-22 30 pts; 3 Dumbarton P22 W13 D1 L8 47-31 27 pts; 4 Cowdenbeath P22 W12 D2 L8 39-31 26 pts; 5 St Johnstone P22 W10 D4 L8 29-27 24 pts; 6 St Bernard's P22 W9 D5 L8 38-36 23 pts; 7 Leith Athletic P22 W9 D4 L9 31-34 22 pts; 8 Arthurlie P22 W7 D5 L10 30-30 19 pts; 9 East Stirlingshire P22 W7 D3 L12 21-31 17 pts; 10 Dundee Hibernian P22 W5 D5 L12 21-41 15 pts; 11 Vale of Leven P22 W6 D1 L15 26-50 13 pts; 12 Albion Rovers P22 W6 D1 L15 19-41 13 pts. Division Two: Ayr United champions; the page prints no promotion and no relegation; Vale of Leven and Albion Rovers both 13 points, Vale of Leven's position set by hand on the page. Division One: Rangers champions by six points over Celtic. The printed Division One table does not balance: Falkirk's GA is printed 33 while the match grid gives 43 and only 43 makes goals for and against equal (815); kept as printed here."
+  },
+  {
+    "id": "press-1913-scottish-league-tables-1912-13",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-01",
+    "effective": "1913-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-scottish-league-tables-1912-13",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Scottish_Division_Two"
+    ],
+    "notes": "R-544: Scottish League 1912-13, both divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw; wins = losses and GF = GA in Division Two). Division One (champions Rangers): 1 Rangers P34 W24 D5 L5 76-41 53 pts; 2 Celtic P34 W22 D5 L7 53-28 49 pts; 3 Heart of Midlothian P34 W17 D7 L10 71-43 41 pts; 3 Airdrieonians P34 W15 D11 L8 64-46 41 pts; 5 Falkirk P34 W14 D12 L8 56-38 40 pts; 6 Hibernian P34 W16 D5 L13 63-54 37 pts; 6 Motherwell P34 W12 D13 L9 47-39 37 pts; 6 Aberdeen P34 W14 D9 L11 47-40 37 pts; 9 Clyde P34 W13 D9 L12 41-44 35 pts; 10 Hamilton Academical P34 W12 D8 L14 44-47 32 pts; 11 Kilmarnock P34 W10 D11 L13 37-54 31 pts; 12 St Mirren P34 W10 D10 L14 50-60 30 pts; 13 Dundee P34 W8 D13 L13 33-46 29 pts; 13 Greenock Morton P34 W11 D7 L16 50-59 29 pts; 15 Third Lanark P34 W8 D12 L14 31-41 28 pts; 16 Raith Rovers P34 W8 D10 L16 46-60 26 pts; 17 Partick Thistle P34 W10 D4 L20 40-55 24 pts; 18 Queen's Park P34 W5 D3 L26 34-88 13 pts. Division Two (champions Ayr United): 1 Ayr United P26 W13 D8 L5 45-19 34 pts; 2 Dunfermline Athletic P26 W13 D7 L6 45-27 33 pts; 3 East Stirlingshire P26 W12 D8 L6 43-27 32 pts; 4 Abercorn P26 W12 D7 L7 33-31 31 pts; 5 Cowdenbeath P26 W12 D6 L8 36-27 30 pts; 6 Dumbarton P26 W12 D5 L9 38-30 29 pts; 7 St Bernard's P26 W12 D3 L11 36-34 27 pts; 8 Johnstone P26 W9 D6 L11 31-43 24 pts; 9 Albion Rovers P26 W10 D3 L13 38-40 23 pts; 10 Dundee Hibernian P26 W6 D10 L10 34-43 22 pts; 11 St Johnstone P26 W7 D7 L12 29-38 21 pts; 12 Vale of Leven P26 W8 D5 L13 28-44 21 pts; 13 Arthurlie P26 W7 D5 L14 37-49 19 pts; 14 Leith Athletic P26 W5 D8 L13 26-47 18 pts. Division Two: Ayr United champions; Ayr United and Dumbarton were promoted to the 1913-14 Division One (page note); Vale of Leven's table position is set by hand to 11 on the wikitext though the list below follows the printed order (St Johnstone and Vale of Leven both 21 points); Division One 3rd place shared by Hearts and Airdrieonians (41 points), 6th by Hibernian, Motherwell and Aberdeen (37), 13th by Dundee and Morton (29), as printed."
   }
 ]

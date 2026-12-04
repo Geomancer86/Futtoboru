@@ -36,3 +36,11 @@ Fetch misreads / cell conflicts (the summarising fetch is not stable; three read
 - 213 / 210 / 212 league rows undated (other clubs' season pages); Division Two results (no free grid).
 - Cup ties without an own date (most rounds before the quarter-finals); crowds and venues for early rounds.
 - Next: Scottish 1913-14 (20-club Division One) and 1914-15, Scottish Cup 1913-15.
+
+## Fold (R-544, 2026-12-04)
+- `incoming/R-544/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `beith` differs from the top-level record (top-level kept, sources/notes merged)
