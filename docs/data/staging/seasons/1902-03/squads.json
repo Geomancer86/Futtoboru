@@ -106,9 +106,14 @@
       "david-wilson-1865-2",
       "james-grant-1865-2",
       "james-jeffrey-1865-2",
-      "charles-morris-1865"
+      "charles-morris-1865",
+      "alan-bell-dundee-1865",
+      "dave-gowans-dundee-1865",
+      "jimmy-jeffray-dundee-1865",
+      "joe-kerr-dundee-1865",
+      "tommy-robertson-dundee-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190208231.html, https://londonhearts.com/scores/games/190210181.html, https://londonhearts.com/scores/games/190302281.html, https://londonhearts.com/scores/games/190303071.html, https://londonhearts.com/scores/games/190305091.html, https://londonhearts.com/scores/games/190305131.html, https://londonhearts.com/scores/games/190305151.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190208231.html, https://londonhearts.com/scores/games/190210181.html, https://londonhearts.com/scores/games/190302281.html, https://londonhearts.com/scores/games/190303071.html, https://londonhearts.com/scores/games/190305091.html, https://londonhearts.com/scores/games/190305131.html, https://londonhearts.com/scores/games/190305151.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1902–03_Dundee_F.C._season"
   },
   {
     "club": "greenock-morton",
@@ -289,9 +294,16 @@
       "george-henderson-1865",
       "john-graham-1865",
       "alex-mcmurray-1865",
-      "john-robertson-1865"
+      "john-robertson-1865",
+      "david-crawford-1865",
+      "robert-neil-rangers-1865",
+      "james-graham-1865",
+      "alex-smith-rangers-1865",
+      "angus-mcdonald-rangers-1865",
+      "alexander-brodie-rangers-1865",
+      "johnny-walker-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190209061.html, https://londonhearts.com/scores/games/190210041.html, https://londonhearts.com/scores/games/190301021.html, https://londonhearts.com/scores/games/190301311.html, https://londonhearts.com/scores/games/190304111.html, https://londonhearts.com/scores/games/190304181.html, https://londonhearts.com/scores/games/190304251.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190209061.html, https://londonhearts.com/scores/games/190210041.html, https://londonhearts.com/scores/games/190301021.html, https://londonhearts.com/scores/games/190301311.html, https://londonhearts.com/scores/games/190304111.html, https://londonhearts.com/scores/games/190304181.html, https://londonhearts.com/scores/games/190304251.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1902–03_Rangers_F.C._season, https://en.wikipedia.org/wiki/1903_Scottish_Cup_final"
   },
   {
     "club": "sheffield-united",
@@ -356,9 +368,11 @@
       "david-hamilton-1865",
       "robert-robertson-1865",
       "george-reid-1865-2",
-      "david-lindsay-1865"
+      "david-lindsay-1865",
+      "andy-swan-st-mirren-1865",
+      "hugh-macdonald-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190208301.html, https://londonhearts.com/scores/games/190211081.html, https://londonhearts.com/scores/games/190303281.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190208301.html, https://londonhearts.com/scores/games/190211081.html, https://londonhearts.com/scores/games/190303281.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/05/01/1902-03/"
   },
   {
     "club": "third-lanark",

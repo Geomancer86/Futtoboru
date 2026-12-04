@@ -1134,3 +1134,4 @@
 - 2026-12-04 · MERGE (research) · R-528 @ 056a3a0b · 1,092 Scottish scorers 1898-1905 (validate 0 errors); branch deleted (D49). CLAIM R-531 Scottish squads 1898-1905.
 - 2026-12-04 · MERGE (research) · R-529 @ 7ed5ec84 · 40 minor-league table events 1898-1905 (14 derived tables flagged; validate 0 errors); branch deleted (D49). CLAIM R-532 minor-league clubs.
 - 2026-12-04 · MERGE (research) · R-530 @ 9c792e95 · new-countries follow-up (Berlin tables flagged derived; validate 0 errors); branch deleted (D49). Pack B research-complete (only 'clubs not in core'). Opening Pack C per D56 order ('keep going as recommended'). CLAIM R-533 1905-06 foundation.
+- 2026-12-04 · MERGE (research) · R-531 @ fb4141e3 · 84 Scottish men 1898-1905 (validate 0 errors); branch deleted (D49). CLAIM R-534 Pack C 1905-06 start squads.

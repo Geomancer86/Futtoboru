@@ -57,9 +57,10 @@
       "donald-mcleod-1865",
       "james-young-1865-3",
       "robert-muir-1865-3",
-      "david-hamilton-1865-2"
+      "david-hamilton-1865-2",
+      "davey-adams-celtic-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190310241.html, https://londonhearts.com/scores/games/190404021.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190310241.html, https://londonhearts.com/scores/games/190404021.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1904_Scottish_Cup_final"
   },
   {
     "club": "dundee",
@@ -83,9 +84,16 @@
       "charles-morris-1865",
       "william-johnston-1865-2",
       "arthur-brand-1865",
-      "alex-mcaulay-1865"
+      "alex-mcaulay-1865",
+      "alan-bell-dundee-1865",
+      "david-cowie-1865",
+      "david-foster-dundee-1865",
+      "sam-gilligan-dundee-1865",
+      "andy-horne-dundee-1865",
+      "jimmy-jeffray-dundee-1865",
+      "william-mcaulay-dundee-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308291.html, https://londonhearts.com/scores/games/190310171.html, https://londonhearts.com/scores/games/190404111.html, https://londonhearts.com/scores/games/190404181.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308291.html, https://londonhearts.com/scores/games/190310171.html, https://londonhearts.com/scores/games/190404111.html, https://londonhearts.com/scores/games/190404181.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1903–04_Dundee_F.C._season"
   },
   {
     "club": "falkirk",
@@ -343,9 +351,16 @@
       "duncan-campbell-1865",
       "charles-donaghy-1865",
       "john-robertson-1865",
-      "johnny-walker-1865"
+      "johnny-walker-1865",
+      "angus-mcdonald-rangers-1865",
+      "harry-dinsmore-rangers-1865",
+      "robert-neil-rangers-1865",
+      "josiah-gray-1865",
+      "charles-chalk-rangers-1865",
+      "jock-finlay-rangers-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308171.html, https://londonhearts.com/scores/games/190309191.html, https://londonhearts.com/scores/games/190310031.html, https://londonhearts.com/scores/games/190401231.html, https://londonhearts.com/scores/games/190401301.html, https://londonhearts.com/scores/games/190403191.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308171.html, https://londonhearts.com/scores/games/190309191.html, https://londonhearts.com/scores/games/190310031.html, https://londonhearts.com/scores/games/190401231.html, https://londonhearts.com/scores/games/190401301.html, https://londonhearts.com/scores/games/190403191.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1903–04_Rangers_F.C._season, https://en.wikipedia.org/wiki/1904_Scottish_Cup_final"
   },
   {
     "club": "st-bernards",
@@ -387,9 +402,17 @@
       "andrew-swann-1865",
       "james-smith-1865-4",
       "hugh-macdonald-1865",
-      "john-cameron-1865-3"
+      "john-cameron-1865-3",
+      "andy-swan-st-mirren-1865",
+      "david-lindsay-1865",
+      "james-scott-st-mirren-1865",
+      "david-crawford-1865",
+      "james-stark-1865-2",
+      "alex-russell-st-mirren-1865",
+      "john-fraser-1865-4",
+      "james-cunningham-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308151.html, https://londonhearts.com/scores/games/190401161.html, https://londonhearts.com/scores/games/190404231.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308151.html, https://londonhearts.com/scores/games/190401161.html, https://londonhearts.com/scores/games/190404231.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/05/01/1903-04/"
   },
   {
     "club": "third-lanark",

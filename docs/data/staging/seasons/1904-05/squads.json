@@ -667,7 +667,7 @@
       "john-forsyth-1865",
       "george-couper-1865"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1904-05 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1904-05.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1904-05 (190409191, 190410291, 190411051, 190411261, 190412031, 190412101, 190412241, 190412311, 190501021, 190501071, 190501281, 190502111, 190503041, 190503111, 190504171, 190505101); appended to the existing squad, not a full-season list."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1904-05 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1904-05.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1904-05 (190409191, 190410291, 190411051, 190411261, 190412031, 190412101, 190412241, 190412311, 190501021, 190501071, 190501281, 190502111, 190503041, 190503111, 190504171, 190505101); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190412031.html, https://londonhearts.com/scores/games/190409191.html, https://londonhearts.com/scores/games/190502251.html, https://londonhearts.com/scores/games/190503041.html, https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190501071.html, https://londonhearts.com/scores/games/190412311.html, https://londonhearts.com/scores/games/190411051.html, https://londonhearts.com/scores/games/190410291.html, https://londonhearts.com/scores/games/190410151.html, https://londonhearts.com/scores/games/190412241.html, https://londonhearts.com/scores/games/190412101.html, https://londonhearts.com/scores/games/190411261.html, https://londonhearts.com/scores/games/190503111.html"
   },
   {
     "club": "kilmarnock",
@@ -689,7 +689,7 @@
       "thomas-fairfoull-1865",
       "alex-graham-1865"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190408201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501071); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190408201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501071); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501071.html"
   },
   {
     "club": "falkirk",
@@ -726,9 +726,10 @@
       "philip-cole-1865",
       "james-comrie-1865",
       "john-kidd-1865-2",
-      "david-munro-1865"
+      "david-munro-1865",
+      "hugh-wilson-third-lanark-1865"
     ],
-    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190408271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411261); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190408271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411261); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411261.html, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
   },
   {
     "club": "celtic",
@@ -746,9 +747,10 @@
       "james-young-1865-3",
       "finlay-maclean-1865-2",
       "jimmy-quinn-1865",
-      "alec-mcnair-1865"
+      "alec-mcnair-1865",
+      "david-hamilton-1865-2"
     ],
-    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190408291.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190409191); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190408291.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190409191); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190409191.html"
   },
   {
     "club": "leith-athletic",
@@ -788,7 +790,7 @@
       "george-nicol-1865",
       "william-joyce-1865"
     ],
-    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190409171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412311); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190409171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412311); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412311.html"
   },
   {
     "club": "airdrieonians",
@@ -811,7 +813,7 @@
       "john-kennedy-1865-2",
       "charles-garrett-1865"
     ],
-    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190409241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412031); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190409241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412031); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412031.html"
   },
   {
     "club": "rangers",
@@ -829,9 +831,23 @@
       "tom-sinclair-1865",
       "john-walker-1865-6",
       "alexander-mackie-1865",
-      "robert-hamilton-1865-2"
+      "robert-hamilton-1865-2",
+      "george-gilchrist-rangers-1865",
+      "james-stark-1865",
+      "andrew-easton-rangers-1865",
+      "charles-donaghy-1865",
+      "jim-turnbull-1865",
+      "john-watson-1865-3",
+      "adam-gourlay-1865-2",
+      "bob-mcewan-rangers-1865",
+      "robert-campbell-1865-3",
+      "tommy-low-1865",
+      "john-chalmers-rangers-1865",
+      "john-robertson-1865",
+      "robert-mccoll-rangers-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190409261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411051); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190409261.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190411051); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411051.html, https://en.wikipedia.org/wiki/1904–05_Rangers_F.C._season, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
   },
   {
     "club": "partick-thistle",
@@ -846,9 +862,12 @@
       "william-massie-1865",
       "sam-kennedy-1865",
       "robert-gray-1865",
-      "john-curran-1865-3"
+      "john-curran-1865-3",
+      "thomas-harvey-1865",
+      "andrew-wilson-1865",
+      "david-walker-1865"
     ],
-    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190410011.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190410011.html (one sampled match; not a full-season squad). R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190410151.html"
   },
   {
     "club": "st-mirren",
@@ -867,9 +886,21 @@
       "donald-greenlees-1865",
       "david-lindsay-1865",
       "james-cunningham-1865",
-      "george-reid-1865-2"
+      "george-reid-1865-2",
+      "william-macpherson-st-mirren-1865",
+      "alex-russell-st-mirren-1865",
+      "james-smith-1865-4",
+      "walter-bruce-1865-2",
+      "john-wright-1865-2",
+      "hugh-morgan-1865",
+      "john-stevenson-1865-3",
+      "abraham-kerr-st-mirren-1865",
+      "hugh-higgins-st-mirren-1865",
+      "edward-riddell-1865-2",
+      "john-barr-st-mirren-1865",
+      "john-docherty-st-mirren-1865"
     ],
-    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190410221.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190412101, 190502111); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190410221.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190412101, 190502111); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412101.html, https://cairterscorner.com/2022/05/01/1904-05/"
   },
   {
     "club": "dundee",
@@ -888,9 +919,18 @@
       "hugh-mcnaught-1865-3",
       "james-jeffrey-1865-2",
       "thomas-brown-1865-3",
-      "robert-findlay-1865"
+      "robert-findlay-1865",
+      "matthew-michael-reilly-dundee-1865",
+      "arthur-brand-1865",
+      "alan-bell-dundee-1865",
+      "john-darroch-1865",
+      "jimmy-jeffray-dundee-1865",
+      "sandy-macfarlane-1865",
+      "tom-mcateer-dundee-1865",
+      "john-mchardy-dundee-1865",
+      "matthew-reilly-dundee-1865"
     ],
-    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190411121.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501281); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190411121.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501281); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190502251.html, https://en.wikipedia.org/wiki/1904–05_Dundee_F.C._season"
   },
   {
     "club": "port-glasgow-athletic",
@@ -909,7 +949,7 @@
       "george-ritchie-1865",
       "samuel-allan-1865"
     ],
-    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190411191.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412241); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190411191.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412241); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412241.html"
   },
   {
     "club": "queens-park",
@@ -931,7 +971,7 @@
       "john-scott-1865-3",
       "peter-forbes-jones-1865"
     ],
-    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190502041.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503111); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190502041.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503111); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503111.html"
   },
   {
     "club": "greenock-morton",
@@ -949,7 +989,7 @@
       "robert-grieve-1865",
       "robert-roberts-1865"
     ],
-    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190502181.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503041); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190502181.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190503041); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503041.html"
   },
   {
     "club": "st-bernards",
@@ -1005,7 +1045,7 @@
       "james-main-1865",
       "george-sneddon-1865"
     ],
-    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190410291, 190501021); appended to the existing squad, not a full-season list."
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190410291, 190501021); appended to the existing squad, not a full-season list. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190410291.html"
   },
   {
     "club": "derby-county",

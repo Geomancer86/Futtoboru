@@ -133,9 +133,13 @@
       "andrew-sharp-1865-2",
       "finlay-speedie-1865",
       "john-robertson-1865",
-      "john-campbell-1865-2"
+      "john-campbell-1865-2",
+      "robert-neil-rangers-1865",
+      "david-crawford-1865",
+      "james-graham-1865",
+      "james-tutty-rangers-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190008251.html, https://londonhearts.com/scores/games/190009241.html, https://londonhearts.com/scores/games/190103021.html, https://londonhearts.com/scores/games/190104271.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190008251.html, https://londonhearts.com/scores/games/190009241.html, https://londonhearts.com/scores/games/190103021.html, https://londonhearts.com/scores/games/190104271.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1900–01_Rangers_F.C._season"
   },
   {
     "club": "dundee",
@@ -157,9 +161,17 @@
       "james-robertson-1865-3",
       "david-thomas-mcdonald-1865",
       "james-steven-1865",
-      "john-halkett-1865"
+      "john-halkett-1865",
+      "bob-boyd-dundee-1865",
+      "willie-johnstone-dundee-1865",
+      "william-james-macdonald-1865",
+      "dave-mackay-1865",
+      "william-robertson-dundee-1865",
+      "david-steven-dundee-1865",
+      "eddie-tarbart-dundee-1865",
+      "archie-taylor-dundee-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009081.html, https://londonhearts.com/scores/games/190009291.html, https://londonhearts.com/scores/games/190103161.html, https://londonhearts.com/scores/games/190105041.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Dundee in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009081.html, https://londonhearts.com/scores/games/190009291.html, https://londonhearts.com/scores/games/190103161.html, https://londonhearts.com/scores/games/190105041.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1900–01_Dundee_F.C._season"
   },
   {
     "club": "greenock-morton",
@@ -202,9 +214,10 @@
       "william-donnelly-1865-4",
       "john-gray-1865-4",
       "jimmy-quinn-1865",
-      "davie-russell-1871"
+      "davie-russell-1871",
+      "barney-battles-celtic-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009171.html, https://londonhearts.com/scores/games/190011171.html, https://londonhearts.com/scores/games/190101021.html, https://londonhearts.com/scores/games/190102231.html, https://londonhearts.com/scores/games/190104061.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190009171.html, https://londonhearts.com/scores/games/190011171.html, https://londonhearts.com/scores/games/190101021.html, https://londonhearts.com/scores/games/190102231.html, https://londonhearts.com/scores/games/190104061.html R-67: men whose Home Championship cap in 1900-01 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1901_Scottish_Cup_final"
   },
   {
     "club": "queens-park",
@@ -272,9 +285,23 @@
       "ronald-orr-1865-2",
       "james-diamond-1865",
       "william-cowden-1865",
-      "james-wilson-1865-2"
+      "james-wilson-1865-2",
+      "david-lindsay-1865",
+      "thomas-alexander-jackson-1865",
+      "alex-wylie-1865",
+      "willie-welsh-st-mirren-1865",
+      "gavin-maxwell-st-mirren-1865",
+      "david-hamilton-1865",
+      "james-mcneilly-1865",
+      "robert-robertson-1865",
+      "william-mcmillan-st-mirren-1865",
+      "james-stark-1865-2",
+      "norman-hay-st-mirren-1865",
+      "harry-houston-st-mirren-1865",
+      "robert-mcdonald-st-mirren-1865",
+      "william-steel-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190010201.html, https://londonhearts.com/scores/games/190012011.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against St Mirren in 1900-01 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190010201.html, https://londonhearts.com/scores/games/190012011.html R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/04/27/1900-01/"
   },
   {
     "club": "third-lanark",
