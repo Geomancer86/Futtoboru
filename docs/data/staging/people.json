@@ -467831,18 +467831,6 @@
     "notes": "R-539: full name as printed on the page for nottingham-forest in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "tommy-gibson-1865",
-    "firstName": "Tommy",
-    "lastName": "Gibson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4341"
-    ],
-    "notes": "R-539: full name as printed on the page for nottingham-forest in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "herbert-whitchurch-1865",
     "firstName": "Herbert",
     "lastName": "Whitchurch",
@@ -469271,18 +469259,6 @@
       "https://www.wikidata.org/wiki/Q8214926"
     ],
     "notes": "R-539: full name as printed on the page for nottingham-forest in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "billy-mcleod-1865",
-    "firstName": "Billy",
-    "lastName": "McLeod",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1906.htm"
-    ],
-    "notes": "R-539: full name as printed on the page for lincoln-city in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "martin-kelly-1865",
@@ -492192,21 +492168,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "bobby-turnbull-1865",
-    "firstName": "Bobby",
-    "lastName": "Turnbull",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "cliff-jones-burnley-1865",
     "firstName": "Cliff",
     "lastName": "Jones",
@@ -493088,9 +493049,10 @@
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://en.wikipedia.org/wiki/Tommy_Gibson"
+      "https://en.wikipedia.org/wiki/Tommy_Gibson",
+      "https://www.lfchistory.net/games/4341"
     ],
-    "notes": "R-571: full name as printed on a fetched page placing him at notts-county in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-571: full name as printed on a fetched page placing him at notts-county in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate tommy-gibson-1865. R-539: full name as printed on the page for nottingham-forest in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "jack-foster-1865",
@@ -493271,9 +493233,10 @@
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://en.wikipedia.org/wiki/Billy_McLeod"
+      "https://en.wikipedia.org/wiki/Billy_McLeod",
+      "https://www.bounder.friardale.co.uk/Results/1906.htm"
     ],
-    "notes": "R-571: full name as printed on a fetched page placing him at notts-county in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-571: full name as printed on a fetched page placing him at notts-county in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate billy-mcleod-1865. R-539: full name as printed on the page for lincoln-city in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "harry-grundy-1865",
@@ -507850,11 +507813,12 @@
     "id": "peter-bell-oldham-athletic-1865",
     "firstName": "Peter",
     "lastName": "Bell",
-    "born": "1865",
+    "born": "1898-10-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1921.htm"
+      "https://www.bounder.friardale.co.uk/Results/1921.htm",
+      "https://en.wikipedia.org/wiki/Peter_Bell_(footballer,_born_1898)"
     ],
     "notes": "R-573: full name as printed on a fetched page placing him at oldham-athletic in 1921-22; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519446,9 +519410,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3634",
-      "https://en.wikipedia.org/wiki/Bobby_Turnbull"
+      "https://en.wikipedia.org/wiki/Bobby_Turnbull",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-580: full name as printed on a fetched page placing him at leeds-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-580: full name as printed on a fetched page placing him at leeds-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate bobby-turnbull-1865. R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "billy-jackson-leeds-united-1865",
@@ -519607,9 +519575,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3634",
-      "https://en.wikipedia.org/wiki/Cyril_Matthews"
+      "https://en.wikipedia.org/wiki/Cyril_Matthews",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5715",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5766"
     ],
-    "notes": "R-580: full name as printed on a fetched page placing him at bury in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-580: full name as printed on a fetched page placing him at bury in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate cyril-matthews-stockport-county-1865. R-598: full name as printed on a fetched page placing him at stockport-county in 1930-31; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate cyril-matthews-chester-1865. R-598: full name as printed on a fetched page placing him at chester in 1931-32; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jack-ball-bury-1865",
@@ -519633,9 +519603,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3634",
-      "https://en.wikipedia.org/wiki/Arthur_Gale"
+      "https://en.wikipedia.org/wiki/Arthur_Gale",
+      "https://bounder.friardale.co.uk/Results/1932.htm",
+      "https://bounder.friardale.co.uk/Results/1935.htm",
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6113"
     ],
-    "notes": "R-580: full name as printed on a fetched page placing him at bury in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-580: full name as printed on a fetched page placing him at bury in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate arthur-gale-west-bromwich-albion-1865. R-599: full name as printed on a fetched page placing him at west-bromwich-albion in 1932-33; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at west-bromwich-albion in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. Merged duplicate arthur-gale-chester-1865. R-601: full name as printed on a fetched page placing him at chester in 1937-38; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "walter-brayshaw-blackburn-rovers-1865",
@@ -523706,19 +523679,6 @@
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at durham-city in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-stephenson-durham-city-1865",
-    "firstName": "John",
-    "lastName": "Stephenson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5504",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5505"
-    ],
-    "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at durham-city in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jim-gallagher-durham-city-1865",
     "firstName": "Jim",
     "lastName": "Gallagher",
@@ -523796,7 +523756,7 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5505",
       "https://en.wikipedia.org/wiki/Jackie_Stephenson"
     ],
-    "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at durham-city in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+    "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at durham-city in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. Merged duplicate john-stephenson-durham-city-1865. R-582: full name as printed on the fetched page(s) in sources, placing him at durham-city in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "tommy-parkin-durham-city-1865",
@@ -536430,18 +536390,6 @@
     "notes": "R-598: full name as printed on a fetched page placing him at stockport-county in 1930-31; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "cyril-matthews-stockport-county-1865",
-    "firstName": "Cyril",
-    "lastName": "Matthews",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5715"
-    ],
-    "notes": "R-598: full name as printed on a fetched page placing him at stockport-county in 1930-31; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "frank-newton-stockport-county-1865",
     "firstName": "Frank",
     "lastName": "Newton",
@@ -537757,18 +537705,6 @@
     "id": "alec-lambie-chester-1865",
     "firstName": "Alec",
     "lastName": "Lambie",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5766"
-    ],
-    "notes": "R-598: full name as printed on a fetched page placing him at chester in 1931-32; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "cyril-matthews-chester-1865",
-    "firstName": "Cyril",
-    "lastName": "Matthews",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -555109,19 +555045,6 @@
       "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
     ],
     "notes": "R-599: full name and a career span printed on a fetched Wikipedia list covering the season at bury; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "arthur-gale-west-bromwich-albion-1865",
-    "firstName": "Arthur",
-    "lastName": "Gale",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1932.htm",
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-599: full name as printed on a fetched page placing him at west-bromwich-albion in 1932-33; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at west-bromwich-albion in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "arthur-greaves-crewe-alexandra-1865",
@@ -577776,18 +577699,6 @@
     "notes": "R-601: full name as printed on a fetched page placing him at chester in 1937-38; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "arthur-gale-chester-1865",
-    "firstName": "Arthur",
-    "lastName": "Gale",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6113"
-    ],
-    "notes": "R-601: full name as printed on a fetched page placing him at chester in 1937-38; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "syd-roberts-chester-1865",
     "firstName": "Syd",
     "lastName": "Roberts",
@@ -584157,5 +584068,173 @@
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
     ],
     "notes": "R-713: name Richard Williams as printed in the first sentence; infobox career row 1895–1899 Luton Town covers 1898-99 (span not extended); birth 1866-04-17 as printed. Nationality unsourced: England used as the staged default. Merged duplicate richard-williams-1865. Goalkeeper; Everton 1892-93 (11 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Wikipedia lists him as ENG; not core dick-williams-1866 (Wales), identity unchecked."
+  },
+  {
+    "id": "ralph-vincent-hoten-1896",
+    "firstName": "Ralph Vincent",
+    "lastName": "Hoten",
+    "born": "1896-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Hoten"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1921 at notts-county covers 1919-20 (span not extended); birth 1896-12-27 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frederic-julian-howard-1895",
+    "firstName": "Frederic Julian",
+    "lastName": "Howard",
+    "born": "1895",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederic_Howard"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1920 at derby-county covers 1919-20 (span not extended); birth 1895 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "blakey-martin-1891",
+    "firstName": "Blakey",
+    "lastName": "Martin",
+    "born": "1891-11-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blakey_Martin"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1920 at derby-county covers 1919-20 (span not extended); birth 1891-11-15 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-miller-1889",
+    "firstName": "James",
+    "lastName": "Miller",
+    "born": "1889-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Miller_(footballer,_born_1889)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1920 at preston-north-end covers 1919-20 (span not extended); birth 1889-05-10 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-rosbotham-1892",
+    "firstName": "Arthur",
+    "lastName": "Rosbotham",
+    "born": "1892-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Rosbotham"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1920 at preston-north-end covers 1919-20 (span not extended); birth 1892-02-18 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-daniels-1898",
+    "firstName": "George",
+    "lastName": "Daniels",
+    "born": "1898-12-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Daniels_(footballer,_born_1898)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919-1920 at preston-north-end covers 1919-20 (span not extended); birth 1898-12-07 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-lisle-crowther-1892",
+    "firstName": "George Lisle",
+    "lastName": "Crowther",
+    "born": "1892-04-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Crowther_(footballer)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1919–1920 at bradford-park-avenue covers 1919-20 (span not extended); birth 1892-04-18 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-james-1899",
+    "firstName": "David",
+    "lastName": "James",
+    "born": "1899-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dai_James"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1921–1926 at aberdare-athletic covers 1925-26 (span not extended); birth 1899-11-16 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-richard-smith-1898",
+    "firstName": "John Richard",
+    "lastName": "Smith",
+    "born": "1898-07-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Richard_Smith_(footballer,_born_1898)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1926 at aberdare-athletic covers 1925-26 (span not extended); birth 1898-07-26 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-taylor-1898",
+    "firstName": "William",
+    "lastName": "Taylor",
+    "born": "1898-06-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Taylor_(footballer,_born_1898)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at aberdare-athletic covers 1925-26 (span not extended); birth 1898-06-05 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-potter-smith-1901",
+    "firstName": "Thomas Potter",
+    "lastName": "Smith",
+    "born": "1901",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Potter_Smith"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at merthyr-town covers 1925-26 (span not extended); birth 1901 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "francis-edward-taylor-1901",
+    "firstName": "Francis Edward",
+    "lastName": "Taylor",
+    "born": "1901-07-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Taylor_(footballer,_born_1901)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1923–1936 at newport-county covers 1925-26 (span not extended); birth 1901-07-16 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-paterson-1897",
+    "firstName": "John",
+    "lastName": "Paterson",
+    "born": "1897-12-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Paterson_(footballer)"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1927 at queens-park-rangers covers 1925-26 (span not extended); birth 1897-12-14 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "norman-findlay-1890",
+    "firstName": "Norman",
+    "lastName": "Findlay",
+    "born": "1890",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norman_Findlay"
+    ],
+    "notes": "R-717: full name as printed in the lead of the Wikipedia article; infobox career row 1921–1926 at coventry-city covers 1925-26 (span not extended); birth 1890 as printed. Nationality unsourced: England used as the staged default."
   }
 ]

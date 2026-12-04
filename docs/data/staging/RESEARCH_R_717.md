@@ -9,3 +9,11 @@ New men (14, unverified, birth as printed, rows cover the season, span not exten
 Not added (staged short form of the same man at that club, page prints a longer name; listed): Derby William Edward Baker (staged Billy Baker); Preston John William Lees (Jack Lees), George Speak (two staged placeholders of that name); Oldham Joseph Walters (Joe Walters); Bradford PA Joseph Crozier (Joe Crozier); Notts Alfred Widdowson (Alf Widdowson, 1925-26 placeholder), William Ashurst, Joseph Daly (staged short forms); Northampton Ralph Vincent Hoten (staged Ralph Hoten, placeholder; the Notts man above is the same player: possible later merge), Frank Bernard Brett, Thomas Edmond Jeffs, William Curfield Lockett, Leonard Hammond, Willie Pease (staged Billy Pease: different first name, not treated as one man); QPR George Horace Robert Hebden, Joseph Dominic Spottiswood, Adam Gordon T. B. Plunkett; Coventry James Hendry Dougall, Joseph Rowley, Frederick Herbert, John Edward Bellas; Norwich James Herbert Jackson, Walter Leonard Featherby, John Flett Duthie, Joseph Walter Clark; Sheffield Wednesday William Henry Harvey (Bill Harvey). Not added for other reasons: Coventry William Brown (page title says born 1902, infobox 1895); Derby James Kidd (no birth printed); Bradford PA Thomas E. Brown (open row `1919-`); Notts Jimmy Daws (row `1919` only); John Stanley Greenhalgh at Barrow (row `1925` only).
 
 Still short: Notts 1919-20 (16 of 19 staged men are short-form placeholders; no other printed article found), Barrow 1925-26 (only Hutchinson and Roberts print a 1925-26 Barrow row), Norwich, Northampton, Coventry, QPR, Aberdare, Derby, Bradford PA, Sheffield Wednesday.
+
+## Fold (R-717, 2026-12-04)
+- `incoming/R-717/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 0 new, 0 identical, 0 differing, 6 squads unioned
+- `seasons/1925-26/squads.json`: 0 new, 0 identical, 0 differing, 5 squads unioned
+- No conflicts.

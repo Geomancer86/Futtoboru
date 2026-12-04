@@ -22,3 +22,8 @@ Branch `ws/R-R-719`, 2026-12-04. Method: the raw wikitext of each R-716 article 
 - `thomas-gibson-leicester-fosse-1865` (1928-29): page ends 1924.
 - `john-stephenson-ashington-1865` (1928-29): Ashington not on the Stephenson page.
 - Page oddities noted: Gale death date 13 July (lead) v 13 May (infobox); Stephenson death 1969/1979/1996.
+
+## Fold (R-719, 2026-12-04)
+- `incoming/R-719/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
