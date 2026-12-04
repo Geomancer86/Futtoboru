@@ -279,6 +279,9 @@ public class MatchScheduler {
                 attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.ExhibitionGate
                         .crowdFactorOf(game.getCurrentGame(), scheduled, false);
                 
+                // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
+                attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
                 // Ensure maxPerDay is at least 1 for friendlies (even if capacity is small)
