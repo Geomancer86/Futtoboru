@@ -1131,3 +1131,4 @@
 - 2026-12-04 · CLAIM · MC-03 · D58 rails 3+4 (D60): per-country/league SeasonCalendar incl. southern-hemisphere seasons; ScriptsLoader uses each edition's country + data founding date
 - 2026-12-04 · CLAIM · TRAVEL-01 · D60 P5: travel plans for away matches (train/brake, same day/overnight; cost vs freshness; AI policy)
 - 2026-12-04 · CLAIM · UX-01 · D60 P4: forward navigation + breadcrumb over NavigationHistory
+- 2026-12-04 · MERGE · TAC-14 @ 4b156e94f · danger-man book trigger; captain's-book switches counted in ledger + familiarity Branch deleted (D49).
