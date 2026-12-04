@@ -78,7 +78,8 @@ def test_thirds_are_leagues_from_the_season_json():
 
 def test_exceptions_file_entries_are_complete():
     data = json.loads((DATA / "table_exceptions.json").read_text(encoding="utf-8"))
-    assert {(e["season"], e["competition"]) for e in data} == {
+    # R-579: later packs append their own printed conflicts, so the R-571 four are a lower bound
+    assert {(e["season"], e["competition"]) for e in data} >= {
         ("1919-20", "football-league-second"), ("1921-22", "football-league-third-north"),
         ("1922-23", "football-league-third-south"), ("1924-25", "football-league-second"),
         ("1926-27", "football-league-second"), ("1926-27", "football-league-third-north")}
