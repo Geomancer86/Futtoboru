@@ -1891,5 +1891,28 @@
       "https://www.wikidata.org/wiki/Q16066990"
     ],
     "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name Edward Brown); birth as printed on Wikidata/Wikipedia."
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-11-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q16901171"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists celtic (exact name Harry Marshall); birth as printed on Wikidata/Wikipedia."
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q16901171"
+    ]
   }
 ]
