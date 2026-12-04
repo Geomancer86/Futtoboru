@@ -1311,3 +1311,4 @@
 - 2026-12-04 · MERGE (research) · R-738 @ b3886221 · 33 positions for 1905-06 (19 Wikidata rows marked for a check, 1 name mismatch dropped) (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-731 + R-739 · pilot short squads: 1893-94 men11 100%, 1892-93 only Crewe 6 + Walsall 10 short; 14 positions (65.7% / 66.9%) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-741.
 - 2026-12-04 · MERGE (research) · R-741 @ d6ae285e · 126 statscrew positions (1925-26 ~6.7%, 1919-20 ~2.9%; 2 doubtful G labels dropped) (validate 0 errors); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-742 @ 74ca79b3 · no dated capacities (free sources exhausted); TOOL pack_gate reads every ground_history_*.json (+test) (validate 0 errors); branch deleted (D49). CLAIM R-743.

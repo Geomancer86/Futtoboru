@@ -150,7 +150,8 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     c14 = sum(1 for _c, _n, s in rep["squads"] if s >= 14)
 
     grounds = {g.get("id"): g for g in _rows(core / "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
-    gh = {r.get("ground") for r in _rows(proposed / "ground_history_R-703.json")
+    # every ground-history sidecar (R-703, R-742, ...), not only R-703's file (2026-12-04)
+    gh = {r.get("ground") for f in sorted(proposed.glob("ground_history_*.json")) for r in _rows(f)
           if isinstance(r, dict) and r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
     gids = {c: (by_club.get(c) or {}).get("ground") for c in members}
     has_ground = sum(1 for g in gids.values() if g and g in grounds)

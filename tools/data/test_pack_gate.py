@@ -132,6 +132,15 @@ def test_rows_reads_wrapped_sidecars(tmp_path):
     assert pack_gate._rows(g) == [{"person": "b"}]
 
 
+def test_capacity_reads_every_ground_history_file(tmp_path):
+    """A capacity row in a later sidecar (ground_history_R-742.json) counts like one in R-703's file."""
+    staging, core_root = _fixture(tmp_path)
+    _w(staging / "grounds.json", [{"id": "ewood", "name": "Ewood"}])  # no capacity on the ground itself
+    assert pack_gate.measure(SEASON, staging, core_root)["G1.capacity"] == 0.0
+    _w(staging / "proposed" / "ground_history_R-742.json", [{"ground": "ewood", "season": SEASON, "capacity": 8000}])
+    assert pack_gate.measure(SEASON, staging, core_root)["G1.capacity"] == 100.0
+
+
 def test_club_town_sidecar_links_a_club_to_its_place():
     """R-718: notts-county's town is `nottingham`; the name-prefix match cannot see it, the sourced sidecar can."""
     places = [{"id": "nottingham", "name": "Nottingham"}, {"id": "blackburn", "name": "Blackburn"}]
