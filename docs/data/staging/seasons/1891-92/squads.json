@@ -1362,7 +1362,8 @@
       "teddy-may-1865",
       "ted-hadley-1865"
     ],
-    "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin."
+    "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin. PM (R-451): ground None → peel-croft: No ground set; staged peel-croft note: Swifts bought the ground in 1890 and it was officially opened as a football stadium on 2 September 1891 (Swifts used it 1890-1901). Sources: https://en.wikipedia.org/wiki/Peel_Croft https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
+    "ground": "peel-croft"
   },
   {
     "club": "glentoran",

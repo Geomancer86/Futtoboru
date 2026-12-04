@@ -50,3 +50,11 @@ Most facts were already staged by R-07, R-23, R-80, R-418; this batch checks the
 1. Club heritage pages (Everton Heritage Society, Wolves, Birmingham City, Forest, Wednesday) for stands and capacity before 1893.
 2. Inglis-based Wikipedia pages for Football Alliance grounds (Crewe, Long Eaton, Lincoln): a dedicated source pass.
 3. Apply the `ground_by_season` rows to squads.json after review (Wolves 1889-90, Blackburn and Forest 1892-93, Preston, Burton Swifts).
+
+## Fold (R-451, 2026-12-03)
+- `incoming/R-451/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_corrections.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/ground_by_season_R-451.json`: 7 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/ground_by_season_R-451.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
