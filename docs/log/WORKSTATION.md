@@ -1217,3 +1217,4 @@
 - 2026-12-04 · DECISION · D64 governing bodies (all recommended; Q5 widened to splits + mergers + new higher leagues)
 - 2026-12-04 · DECISION · D65 generated fill counts at L1/L2 (pilot gates; free sources exhausted)
 - 2026-12-04 · CLAIM · GATE-GEN (D65)
+- 2026-12-04 · CLAIM · CAREER-D (producer: fame, languages, tactics learning, RPG elements, offers from other clubs)
