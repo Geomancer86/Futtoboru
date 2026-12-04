@@ -16,15 +16,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
 | PLACE-01 (D61 F7): places (town, area, population by year) as a core kind; club -> town link (queued) | BOOK3PRO | `b3/PLACE-01` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
-| CAL-R1: D61 F8 realism suite (pushed e59b76d4e, merge held until develop is green; D60 PM merges it in its first batch): CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
-| RULE-DIV: D61 F6: league.divisions / league.promotion read as the one source where SecondDivision/TestMatches use other params (1892 two divisions, 1898 automatic promotion); both engines unaffected | WORKSTATION | `ws/RULE-DIV` | 2026-12-04 |
-| WORLD-D: D61 Q-2 / F9 design: docs/design/WORLD_SETTINGS.md (Historical / Living History / Sandbox, activation classes read at load, world pressures, meetings that vote V-class rules, cards) | WORKSTATION | `ws/WORLD-D` | 2026-12-04 |
 | TR-IND (D60 P5): individual training on the TR-2 grid — a man's own work for N weeks (sprints, ball practice, rest a weak leg, walking cure), forecast in words + stars, limits; AI the same | BOOK3PRO | `b3/TR-IND` | 2026-12-04 |
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
 |---|---|---|---|
-| RULE-DIV (claimed WORKSTATION 4 Dec) | `league.divisions` / `league.promotion` read where SecondDivision/TestMatches use other params today (one source of truth, 1892 two divisions, 1898 automatic promotion) | Opus | none |
 | RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
