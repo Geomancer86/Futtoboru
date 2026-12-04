@@ -427,6 +427,13 @@ public final class Training {
                 TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
                 applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
             }
+            // TRAIN-AUTO: the player's club, when he has handed training to the trainer, follows the same weekly rule,
+            // so a deep squad is not manual weekly clicking. No draw; nothing changes for AI clubs (handled above).
+            if (club == game.getCurrentClub()
+                    && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.applyWeekly(game, club, today.toLocalDate(),
+                        rules);
+            }
             if (club != game.getCurrentClub()
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse

@@ -152,6 +152,37 @@ public class TrainingScreenTable extends VisTable {
 
     private void plan(VisTable body, Club club, ClubTraining training, TrainingRules rules, int year) {
         section(body, text("training_plan"));
+
+        // TRAIN-AUTO: hand the week to the trainer (a standing policy). When on, he sets the week's plan and
+        // intensity by rule every Monday, and the secretary is not asked each week until he takes it back.
+        final SaveGame current = game.getSession().getGame();
+        boolean delegated = com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(current, club);
+        VisCheckBox auto = new VisCheckBox(text("training_auto_toggle"));
+        auto.setName("trainAutoToggle");
+        auto.setChecked(delegated);
+        auto.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (auto.isChecked()) {
+                    com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.delegate(current, club,
+                            current.getGameDate());
+                } else {
+                    com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.takeBack(current, club);
+                }
+                updateDynamicComponents();
+            }
+        });
+        body.add(auto).colspan(4).left();
+        body.row();
+        if (delegated) {
+            VisLabel on = new VisLabel(text("training_auto_on"));
+            on.setName("trainAutoNote");
+            on.setWrap(true);
+            on.setColor(UiTheme.color("text.secondary"));
+            body.add(on).colspan(4).left().width(UiTheme.size("text.wrap"));
+            body.row();
+        }
+
         String whoKey = training.isChosen() ? "training_plan_own" : "training_plan_era";
         VisLabel who = new VisLabel(text(whoKey));
         who.setWrap(true);

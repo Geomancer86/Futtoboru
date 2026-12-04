@@ -249,6 +249,9 @@ public final class ResponsibilitiesCard {
         if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS.equals(key)) {
             return LanguageModLoader.getValue("inbox_deleg_category_trainer"); // DEL-01b
         }
+        if (com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.KEY.equals(key)) {
+            return LanguageModLoader.getValue("inbox_deleg_category_training"); // TRAIN-AUTO
+        }
         return key;
     }
 }
