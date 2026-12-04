@@ -1,0 +1,1313 @@
+[
+  {
+    "id": "press-1899-r526-belgium-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-belgium-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1898-99. Championship Group A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Liegeois [fc-liegeois] P8 W8 D0 L0 31-5; 2 Racing Club de Bruxelles [racing-club-de-bruxelles] P8 W4 D0 L4 30-22; 3 Leopold Club [leopold-club-de-bruxelles] P8 W3 D1 L4 23-21; 4 Athletic and Running Club [athletic-and-running-club-de-bruxelles] P7 W2 D1 L4 11-28; 5 Royal Antwerp FC [antwerp-fc] P7 W1 D0 L6 5-24. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship Group B: only the rankings are known (FC Brugeois, Oostendensche FC, Gantois, Sport Pedestre de Gand; no figures printed); FC Brugeois [fc-brugeois] won the group. Final (two legs, dates not printed): FC Liegeois beat FC Brugeois 6-3 on aggregate (2-0, 4-3). Nine clubs."
+  },
+  {
+    "id": "press-1900-r526-belgium-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-belgium-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1899-1900. Championship Group A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Bruxelles [racing-club-de-bruxelles] P10 W7 D0 L3 28-12; 2 Antwerp [antwerp-fc] P10 W6 D2 L2 15-14; 3 Athletic Club Bruxelles [athletic-and-running-club-de-bruxelles] P10 W5 D2 L3 12-14; 4 Liege [fc-liegeois] P10 W5 D1 L4 14-20; 5 Leopold [leopold-club-de-bruxelles] P10 W4 D1 L5 18-16; 6 Skill Bruxelles [skill-fc-de-bruxelles] P10 W0 D0 L10 3-16. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (90 v 92: the page's own printed figures do not balance, kept as printed, flagged for review). Group A play-off: Racing Bruxelles 1-0 Antwerp (date not printed). Group B: only the rankings are known (FC Brugeois, CS Brugeois, Racing Gand, Courtraisien; no figures). Final (dates not printed, the page does not label the legs): Racing Bruxelles v FC Brugeois 11-1, 3-0, 8-1."
+  },
+  {
+    "id": "press-1901-r526-belgium-1900-01",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-belgium-1900-01",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1900-01. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Club de Bruxelles [racing-club-de-bruxelles] P16 W10 D6 L0 44-11; 2 Beerschot A.C. [beerschot-ac] P16 W11 D3 L2 47-21; 3 Leopold Club de Bruxelles [leopold-club-de-bruxelles] P16 W10 D3 L3 37-20; 4 Athletic and Running Club de Bruxelles [athletic-and-running-club-de-bruxelles] P16 W7 D4 L5 39-26; 5 Skill F.C. de Bruxelles [skill-fc-de-bruxelles] P16 W5 D3 L8 36-30; 6 F.C. Liegeois [fc-liegeois] P16 W5 D3 L8 21-29; 7 Verviers F.C. [verviers-fc] P16 W6 D0 L10 19-43; 8 F.C. Brugeois [fc-brugeois] P16 W2 D4 L10 10-45; 9 C.S. Brugeois [cercle-brugge] P16 W1 D4 L11 16-44. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. One league of nine clubs (16 matches each); no play-off or final printed. Racing Club de Bruxelles is listed first. C.S. Brugeois is linked to Cercle Brugge (Cercle Sportif Brugeois, founded 9 Apr 1899 per the staged record)."
+  },
+  {
+    "id": "press-1902-r526-belgium-1901-02",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-belgium-1901-02",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1901-02. Championship Cup A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Bruxelles [racing-club-de-bruxelles] P9 W8 D1 L0 35-5; 2 Beerschot [beerschot-ac] P10 W6 D1 L3 19-10; 3 Antwerp [antwerp-fc] P9 W4 D2 L3 11-13; 4 CS Brugeois [cercle-brugge] P9 W3 D0 L6 13-26; 5 Skill Bruxelles [skill-fc-de-bruxelles] P10 W3 D0 L7 10-26; 6 FC Brugeois [fc-brugeois] P7 W1 D0 L6 6-14. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship Cup B (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Union SG [union-saint-gilloise] P8 W7 D0 L1 16-1; 2 Leopold [leopold-club-de-bruxelles] P8 W5 D0 L3 24-11; 3 Liege [fc-liegeois] P8 W3 D1 L4 16-21; 4 Athletic Club Bruxelles [athletic-and-running-club-de-bruxelles] P8 W3 D0 L5 15-22; 5 Verviers [verviers-fc] P8 W1 D1 L6 10-23. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (81 v 78: the page's own printed figures do not balance, kept as printed, flagged for review). Final round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Bruxelles [racing-club-de-bruxelles] P6 W4 D1 L1 15-8; 2 Leopold [leopold-club-de-bruxelles] P6 W4 D1 L1 14-10; 3 Union SG [union-saint-gilloise] P6 W2 D0 L4 9-15; 4 Beerschot [beerschot-ac] P6 W1 D0 L5 12-17. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final round matches (dates not printed): Racing 1-3 Leopold; Racing 2-0 Union SG; Racing 3-2 Beerschot; Leopold 2-2 Racing; Leopold 3-1 Union SG; Leopold 5-0 Beerschot (match awarded); Union SG 0-3 Racing; Union SG 1-3 Leopold; Union SG 4-2 Beerschot; Beerschot 1-4 Racing; Beerschot 5-3 Leopold; Beerschot 2-3 Union SG. Racing and Leopold level: test match Racing Club de Bruxelles 4-3 Leopold Club de Bruxelles (date not printed)."
+  },
+  {
+    "id": "press-1903-r526-belgium-1902-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-belgium-1902-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1902-03. Championship Cup A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Beerschot [beerschot-ac] P7 W5 D2 L0 24-12; 2 Leopold [leopold-club-de-bruxelles] P7 W5 D1 L1 18-8; 3 CS Brugeois [cercle-brugge] P7 W2 D0 L5 9-21; 4 Antwerp [antwerp-fc] P4 W1 D1 L2 8-7; 5 FC Brugeois [fc-brugeois] P7 W1 D0 L6 7-18. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship Cup B (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Union SG [union-saint-gilloise] P8 W7 D0 L1 40-13; 2 Racing Bruxelles [racing-club-de-bruxelles] P8 W6 D0 L2 25-7; 3 Athletic Club Bruxelles [athletic-and-running-club-de-bruxelles] P7 W3 D0 L4 20-26; 4 Liege [fc-liegeois] P7 W3 D0 L4 16-25; 5 Verviers [verviers-fc] P8 W0 D0 L8 7-37. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Bruxelles [racing-club-de-bruxelles] P6 W5 D1 L0 12-4; 2 Union SG [union-saint-gilloise] P6 W3 D0 L3 6-8; 3 Beerschot [beerschot-ac] P6 W2 D2 L2 5-8; 4 Leopold [leopold-club-de-bruxelles] P6 W0 D1 L5 2-5. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final round matches (dates not printed): Racing 1-1 Beerschot; Racing 2-1 Union SG; Racing 5-0 Leopold; Beerschot 1-5 Racing; Beerschot 2-1 Union SG; Beerschot 5-0 Leopold; Union SG 1-3 Racing; Union SG 2-1 Beerschot; Union SG 2-1 Leopold; Leopold 0-1 Racing; Leopold 1-1 Beerschot; Leopold 0-1 Union SG. Printed note: Verviers merged with Stade Wallon de Verviers to become C.S. Verviétois."
+  },
+  {
+    "id": "press-1904-r526-belgium-1903-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-belgium-1903-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1903-04. Championship Cup A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Union SG [union-saint-gilloise] P12 W11 D0 L1 60-14; 2 FC Brugeois [fc-brugeois] P12 W8 D1 L3 51-24; 3 CS Brugeois [cercle-brugge] P12 W7 D3 L2 31-18; 4 Antwerp [antwerp-fc] P12 W5 D1 L6 23-32; 5 Olympia Bruxelles [olympia-club-de-bruxelles] P12 W2 D2 L8 22-49; 6 Beerschot [beerschot-ac] P11 W2 D1 L8 21-47; 7 Athletic Club Bruxelles [athletic-and-running-club-de-bruxelles] P11 W1 D2 L8 13-37. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship Cup B (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Racing Bruxelles [racing-club-de-bruxelles] P8 W5 D1 L2 33-12; 2 Leopold Club de Bruxelles [leopold-club-de-bruxelles] P8 W4 D2 L2 21-16; 3 Daring Club [daring-club-de-bruxelles] P8 W3 D2 L3 17-26; 4 Liege [fc-liegeois] P8 W3 D0 L5 11-24; 5 Verviétois [verviers-fc] P8 W2 D1 L5 20-24. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Union SG [union-saint-gilloise] P6 W6 D0 L0 25-4; 2 Racing Bruxelles [racing-club-de-bruxelles] P6 W2 D2 L2 11-10; 3 FC Brugeois [fc-brugeois] P6 W1 D2 L3 10-17; 4 Leopold [leopold-club-de-bruxelles] P6 W0 D2 L4 5-20. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final round matches (dates not printed): Union SG 3-2 Racing, 5-0 FC Brugeois, 5-0 Leopold; Racing 0-3 Union SG, 1-1 FC Brugeois, 1-1 Leopold; FC Brugeois 1-6 Union SG, 1-3 Racing, 5-0 Leopold; Leopold 1-3 Union SG, 1-4 Racing, 2-2 FC Brugeois. The page marks Union SG v FC Brugeois as match awarded."
+  },
+  {
+    "id": "press-1905-r526-belgium-1904-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-belgium-1904-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1904-05. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Union Saint-Gilloise [union-saint-gilloise] P20 W17 D1 L2 83-12; 2 Racing Club de Bruxelles [racing-club-de-bruxelles] P20 W13 D4 L3 76-25; 3 F.C. Brugeois [fc-brugeois] P20 W13 D2 L5 63-26; 4 F.C. Liegeois [fc-liegeois] P20 W13 D1 L6 48-29; 5 Daring Club de Bruxelles [daring-club-de-bruxelles] P19 W10 D2 L7 42-33; 6 Beerschot [beerschot-ac] P20 W9 D2 L9 47-43; 7 C.S. Verviétois [verviers-fc] P19 W8 D0 L11 43-63; 8 C.S. Brugeois [cercle-brugge] P19 W6 D3 L10 33-40; 9 Leopold Club de Bruxelles [leopold-club-de-bruxelles] P19 W5 D2 L12 35-60; 10 Antwerp F.C. [antwerp-fc] P18 W4 D1 L13 28-56; 11 Athletic and Running Club de Bruxelles [athletic-and-running-club-de-bruxelles] P20 W0 D0 L20 5-116. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Eleven clubs, 20 matches each, no play-off. The last row is marked not participating next season."
+  },
+  {
+    "id": "press-1899-r526-switzerland-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-switzerland-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1898-99 (qualification groups and final). No league table printed; results only, no dates. East: Anglo-American Club Zuerich 3-3 and 2-1 Grasshopper Club Zuerich, Anglo-American 5-0 FC Zuerich [fc-zuerich]. Central: BSC Old Boys Basel 1-1 and 2-1 FC Basel [fc-basel]. West: FC Yverdon 2-0 FC Neuchatel; Lausanne Football and Cricket Club [lausanne-fcc] 4-0 Geneva United and 6-2 FC Yverdon. Finals: BSC Old Boys Basel v Lausanne Football and Cricket Club printed '-' (the page says the British players of Lausanne refused to play on Sunday, a forfeit); Anglo-American Club 7-0 BSC Old Boys Basel. Anglo-American Club Zuerich is the champion of the page."
+  },
+  {
+    "id": "press-1900-r526-switzerland-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-03-18",
+    "effective": "1900-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-switzerland-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1899-1900. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Grasshopper Club Zuerich [grasshopper-club-zurich] P8 W8 D0 L0 32-9; 2 FC Zuerich [fc-zuerich] P8 W4 D1 L3 16-10; 3 Anglo-American Club Zuerich [anglo-american-club-zuerich] P8 W3 D0 L5 9-21; 4 BSC Old Boys Basel [old-boys-basel] P8 W2 D1 L5 12-19; 5 Vereinigte FC St. Gallen [vereinigte-fc-st-gallen] P8 W2 D0 L6 9-19. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Bern [fc-bern] P2 W2 D0 L0 5-2; 2 FC Neuchatel [fc-neuchatel-ch] P2 W0 D0 L2 2-5. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final, 18 March 1900: Grasshopper Club Zuerich 2-0 FC Bern (no venue printed); Grasshopper won the championship."
+  },
+  {
+    "id": "press-1901-r526-switzerland-1900-01",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-14",
+    "effective": "1901-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-switzerland-1900-01",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1900-01. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Grasshopper Club Zuerich [grasshopper-club-zurich] P10 W9 D0 L1 55-13; 2 FC Zuerich [fc-zuerich] P10 W8 D1 L1 42-12; 3 Fire Flies Zuerich [fire-flies-zuerich] P10 W4 D2 L4 16-20; 4 BSC Old Boys Basel [old-boys-basel] P10 W3 D1 L6 10-35; 5 FC Basel [fc-basel] P10 W2 D2 L6 21-35; 6 Fortuna Basel [fortuna-basel] P10 W1 D0 L9 6-35. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Bern [fc-bern] P6 W5 D0 L1 16-2; 2 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P6 W3 D0 L3 13-10; 3 Servette Genf [servette-fc] P6 W2 D0 L4 10-11; 4 FC Neuchatel [fc-neuchatel-ch] P6 W2 D0 L4 7-13. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (46 v 36: the page's own printed figures do not balance, kept as printed, flagged for review). Final: 31 March 1901 Grasshopper 2-0 FC Bern at Aarau, voided because Grasshopper fielded an unqualified player; replay 14 April 1901 Grasshopper 2-0 FC Bern at Aarau, Grasshopper won the title."
+  },
+  {
+    "id": "press-1902-r526-switzerland-1901-02",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-20",
+    "effective": "1902-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-switzerland-1901-02",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1901-02. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Zuerich [fc-zuerich] P8 W8 D0 L0 65-9; 2 Grasshopper Club Zuerich [grasshopper-club-zurich] P8 W6 D0 L2 46-15; 3 Vereinigte FC St. Gallen [vereinigte-fc-st-gallen] P8 W3 D0 L5 23-36; 4 Fire Flies Zuerich [fire-flies-zuerich] P8 W3 D0 L5 15-49; 5 Blue Stars St. Gallen [blue-stars-st-gallen] P8 W0 D0 L8 8-48. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Central (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Young Boys Bern [young-boys-bern] P7 W5 D1 L1 26-8; 2 FC Basel [fc-basel] P7 W5 D0 L2 15-7; 3 BSC Old Boys Basel [old-boys-basel] P7 W4 D1 L2 27-6; 4 Fortuna Basel [fortuna-basel] P7 W1 D0 L6 15-49; 5 Excelsior Basel [excelsior-basel] P4 W0 D0 L4 1-29. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (84 v 99: the page's own printed figures do not balance, kept as printed, flagged for review). West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Bern [fc-bern] P6 W4 D0 L2 14-7; 2 Servette Genf [servette-fc] P6 W3 D0 L3 9-11; 3 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P6 W2 D1 L3 8-6; 4 FC Neuchatel [fc-neuchatel-ch] P6 W2 D1 L3 9-16. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Zuerich [fc-zuerich] P2 W2 D0 L0 9-1; 2 Young Boys Bern [young-boys-bern] P2 W0 D1 L1 2-4; 3 FC Bern [fc-bern] P2 W0 D1 L1 3-9. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final matches: 6 April 1902 Zuerich 2-0 Young Boys; 13 April 1902 Bern 2-2 Young Boys; 20 April 1902 Zuerich 7-1 Bern. FC Zuerich won the championship."
+  },
+  {
+    "id": "press-1903-r526-switzerland-1902-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-29",
+    "effective": "1903-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-switzerland-1902-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1902-03. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Zuerich [fc-zuerich] P10 W8 D1 L1 37-9; 2 Vereinigte FC St. Gallen [vereinigte-fc-st-gallen] P9 W6 D2 L1 22-6; 3 Grasshopper Club Zuerich [grasshopper-club-zurich] P9 W5 D0 L4 26-19; 4 Blue Stars St. Gallen [blue-stars-st-gallen] P9 W3 D1 L5 24-25; 5 International Zuerich [international-zuerich] P9 W1 D0 L8 9-52; 6 FC Winterthur [fc-winterthur] P6 W1 D0 L5 7-14. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Central (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Young Boys Bern [young-boys-bern] P7 W6 D0 L1 29-5; 2 Old Boys Basel [old-boys-basel] P7 W5 D1 L1 16-7; 3 FC Basel [fc-basel] P8 W3 D0 L5 13-20; 4 FC Bern [fc-bern] P7 W1 D1 L5 10-21; 5 Fortuna Basel [fortuna-basel] P5 W1 D0 L4 3-18. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC Neuchatel [fc-neuchatel-ch] P6 W4 D0 L2 17-8; 2 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P6 W2 D1 L3 14-12; 3 Lausanne Sports [lausanne-sports] P6 W2 D1 L3 8-12; 4 Servette Genf [servette-fc] P6 W2 D0 L4 9-16. Checked in code: P = W+D+L by construction, wins = losses FAIL (10 v 12: the page's own printed figures do not balance, kept as printed, flagged for review) and goals for = goals against pass. Final (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Young Boys Bern [young-boys-bern] P2 W2 D0 L0 8-1; 2 FC Zuerich [fc-zuerich] P1 W0 D0 L1 1-3; 3 FC Neuchatel [fc-neuchatel-ch] P1 W0 D0 L1 0-5. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final matches: 22 March 1903 Young Boys 3-1 Zuerich; 29 March 1903 Young Boys 5-0 Neuchatel; Zuerich v Neuchatel not played (no longer competing for the title). Young Boys Bern won the championship. Printed note: Fortuna Basel was disqualified after incidents in the match against Old Boys."
+  },
+  {
+    "id": "press-1904-r526-switzerland-1903-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-17",
+    "effective": "1904-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-switzerland-1903-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1903-04. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC St. Gallen [fc-st-gallen] P8 W7 D0 L1 28-6; 2 Grasshopper Club Zuerich [grasshopper-club-zurich] P8 W6 D0 L2 25-15; 3 FC Zuerich [fc-zuerich] P8 W4 D0 L4 19-10; 4 Blue Stars St. Gallen [blue-stars-st-gallen] P8 W2 D0 L6 18-28; 5 American Wanderers Zuerich [american-wanderers-zuerich] P8 W1 D0 L7 2-33. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Central (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 BSC Old Boys Basel [old-boys-basel] P10 W8 D1 L1 41-11; 2 Young Boys Bern [young-boys-bern] P10 W8 D1 L1 37-14; 3 FC Basel [fc-basel] P10 W5 D2 L3 28-25; 4 FC Bern [fc-bern] P10 W3 D3 L4 19-20; 5 Floria Biel/Bienne [floria-biel] P10 W2 D1 L7 11-38; 6 Fortuna Basel [fortuna-basel] P10 W0 D0 L10 4-32. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Servette Genf [servette-fc] P6 W5 D1 L0 12-0; 2 Lausanne Sports [lausanne-sports] P6 W2 D2 L2 20-9; 3 FC Neuchatel [fc-neuchatel-ch] P6 W2 D0 L4 6-23; 4 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P6 W1 D1 L4 9-15. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC St. Gallen [fc-st-gallen] P2 W1 D1 L0 2-1; 2 BSC Old Boys Basel [old-boys-basel] P2 W1 D0 L1 2-1; 3 Servette Genf [servette-fc] P2 W0 D1 L1 1-3. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Central play-off (date not printed): Old Boys 3-2 Young Boys. Final matches: 27 March 1904 St. Gallen 1-1 Servette; 10 April 1904 St. Gallen 1-0 Old Boys; 17 April 1904 Old Boys 2-0 Servette. FC St. Gallen won the championship."
+  },
+  {
+    "id": "press-1905-r526-switzerland-1904-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-16",
+    "effective": "1905-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-switzerland-1904-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+    ],
+    "notes": "Swiss Serie A 1904-05. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Grasshopper Club Zuerich [grasshopper-club-zurich] P10 W9 D0 L1 44-11; 2 FC St. Gallen [fc-st-gallen] P10 W7 D1 L2 25-14; 3 FC Zuerich [fc-zuerich] P10 W7 D0 L3 27-11; 4 Kickers Zuerich [kickers-zuerich] P10 W3 D1 L6 21-24; 5 Blue Stars St. Gallen [blue-stars-st-gallen] P10 W2 D1 L7 10-35; 6 American Wanderers Zuerich [american-wanderers-zuerich] P10 W0 D1 L9 4-36. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Central (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Young Boys Bern [young-boys-bern] P8 W6 D1 L1 35-10; 2 Old Boys Basel [old-boys-basel] P8 W6 D1 L1 27-5; 3 FC Bern [fc-bern] P8 W4 D2 L2 14-12; 4 FC Basel [fc-basel] P8 W2 D0 L6 18-20; 5 Weissenbuehl Bern [weissenbuehl-bern] P8 W0 D0 L8 5-52. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P8 W7 D0 L1 24-10; 2 Lausanne Sports [lausanne-sports] P8 W7 D0 L1 31-6; 3 Servette Genf [servette-fc] P8 W2 D2 L4 10-17; 4 FC Neuchatel [fc-neuchatel-ch] P8 W2 D0 L6 12-18; 5 FC Genf [fc-genf] P8 W0 D2 L6 4-30. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Final (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Grasshopper Club Zuerich [grasshopper-club-zurich] P2 W2 D0 L0 4-1; 2 FC La Chaux-de-Fonds [fc-la-chaux-de-fonds] P2 W0 D1 L1 3-4; 3 Young Boys Bern [young-boys-bern] P2 W0 D1 L1 3-4. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (10 v 9: the page's own printed figures do not balance, kept as printed, flagged for review). Play-offs (dates not printed): Central Young Boys 2-1 Old Boys; West La Chaux-de-Fonds 2-1 Lausanne-Sports. Final matches: 2 April 1905 Young Boys 2-2 La Chaux-de-Fonds; 9 April 1905 Grasshopper 2-1 La Chaux-de-Fonds; 16 April 1905 Grasshopper 2-1 Young Boys. Grasshopper Club Zuerich won the championship."
+  },
+  {
+    "id": "press-1899-r526-netherlands-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-netherlands-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1898-99. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 PW [pw-enschede] P8 W7 D0 L1 19-10; 2 Go Ahead Wageningen (GVC) [go-ahead-wageningen] P8 W4 D2 L2 22-13; 3 Vitesse [vitesse-arnhem] P8 W3 D2 L3 16-16; 4 Quick Nijmegen [quick-nijmegen] P8 W2 D0 L6 13-18; 5 U.D. [ud-nl] P8 W2 D0 L6 10-23. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 RAP [rap-amsterdam] P12 W10 D2 L0 37-15; 2 HVV Den Haag [hvv-den-haag] P12 W6 D2 L4 23-15; 3 HFC Haarlem [hfc-haarlem] P12 W5 D3 L4 29-23; 4 HBS Craeyenhout [hbs-craeyenhout] P12 W5 D2 L5 21-15; 5 Sparta Rotterdam [sparta-rotterdam] P12 W5 D0 L7 18-28; 6 Koninklijke HFC [koninklijke-hfc] P12 W3 D1 L8 13-33; 7 Rapiditas Rotterdam [rapiditas-rotterdam] P12 W3 D0 L9 17-29. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship play-off, two legs (dates not printed): RAP beat PW Enschede 5-3 on aggregate (3-2, 2-1). U.D. and Rapiditas Rotterdam are marked not participating next season."
+  },
+  {
+    "id": "press-1900-r526-netherlands-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-netherlands-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1899-1900. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Victoria Wageningen [victoria-wageningen] P10 W6 D3 L1 28-8; 2 Go Ahead Wageningen [go-ahead-wageningen] P10 W4 D4 L2 18-12; 3 Quick Nijmegen [quick-nijmegen] P10 W3 D4 L3 14-13; 4 Vitesse Arnhem [vitesse-arnhem] P10 W4 D2 L4 12-22; 5 Hercules [hercules-nl] P10 W3 D1 L6 13-22; 6 PW [pw-enschede] P10 W2 D2 L6 15-23. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P12 W10 D1 L1 45-22; 2 Ajax Sportman Combinatie [ajax-sportman-combinatie] P12 W6 D4 L2 28-14; 3 RAP [rap-amsterdam] P12 W6 D3 L3 37-16; 4 Sparta Rotterdam [sparta-rotterdam] P12 W5 D1 L6 20-29; 5 HFC Haarlem [hfc-haarlem] P12 W4 D2 L6 20-27; 6 HBS Craeyenhout [hbs-craeyenhout] P12 W3 D2 L7 21-34; 7 Koninklijke HFC [koninklijke-hfc] P12 W1 D1 L10 12-41. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship play-off: HVV Den Haag v Victoria Wageningen scores 4-1 and 0-2 (one win each, legs and dates not printed), replay HVV 1-0 Victoria; HVV won the championship. Koninklijke HFC is marked not participating next season."
+  },
+  {
+    "id": "press-1901-r526-netherlands-1900-01",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-netherlands-1900-01",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1900-01. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Victoria Wageningen [victoria-wageningen] P12 W9 D2 L1 44-12; 2 Hercules [hercules-nl] P12 W6 D4 L2 30-17; 3 PW [pw-enschede] P12 W5 D4 L3 43-27; 4 Vitesse Arnhem [vitesse-arnhem] P12 W5 D1 L6 29-28; 5 Go Ahead Wageningen [go-ahead-wageningen] P12 W4 D2 L6 26-41; 6 Quick Nijmegen [quick-nijmegen] P12 W4 D2 L6 23-37; 7 U.D. [ud-nl] P12 W0 D3 L9 9-42. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P14 W11 D2 L1 54-12; 2 Velocitas [velocitas-nl] P14 W8 D5 L1 30-14; 3 HBS Craeyenhout [hbs-craeyenhout] P14 W7 D4 L3 39-25; 4 RAP [rap-amsterdam] P14 W6 D2 L6 22-20; 5 Ajax Sportman Combinatie [ajax-sportman-combinatie] P14 W5 D3 L6 24-27; 6 HFC Haarlem [hfc-haarlem] P14 W5 D0 L9 26-45; 7 Rapiditas Rotterdam [rapiditas-rotterdam] P14 W4 D1 L9 25-36; 8 Sparta Rotterdam [sparta-rotterdam] P14 W0 D3 L11 9-50. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship play-off: Victoria Wageningen v HVV Den Haag scores 0-1 and 2-1 (one win each, dates not printed), replay Victoria 1-2 HVV; HVV won the championship."
+  },
+  {
+    "id": "press-1902-r526-netherlands-1901-02",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-netherlands-1901-02",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1901-02. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Victoria Wageningen [victoria-wageningen] P12 W7 D3 L2 34-12; 2 Hercules [hercules-nl] P12 W5 D5 L2 27-21; 3 Quick Nijmegen [quick-nijmegen] P12 W6 D1 L5 27-18; 4 Go Ahead Wageningen [go-ahead-wageningen] P12 W5 D3 L4 24-24; 5 Vitesse Arnhem [vitesse-arnhem] P12 W4 D2 L6 24-30; 6 U.D. [ud-nl] P12 W4 D2 L6 14-20; 7 PW [pw-enschede] P12 W2 D2 L8 14-39. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P14 W12 D0 L2 54-16; 2 HBS Craeyenhout [hbs-craeyenhout] P14 W11 D2 L1 37-15; 3 Velocitas [velocitas-nl] P14 W7 D1 L6 27-20; 4 Rapiditas Rotterdam [rapiditas-rotterdam] P14 W5 D1 L8 21-43; 5 RAP [rap-amsterdam] P14 W5 D1 L8 28-33; 6 HFC Haarlem [hfc-haarlem] P14 W4 D1 L9 25-37; 7 Koninklijke HFC [koninklijke-hfc] P14 W4 D1 L9 25-38; 8 Ajax Sportman Combinatie [ajax-sportman-combinatie] P14 W4 D1 L9 24-39. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship play-off, two-legged tie HVV v Victoria Wageningen: the page template shows 5-3 and 2-2 and 3-1 and the prose says 2-2, 3-1; the layout is ambiguous and no leg is assigned (dates not printed). HVV Den Haag won the championship. Marked moved to Division West-B: Hercules (East), HBS Craeyenhout, Rapiditas Rotterdam and Koninklijke HFC (West)."
+  },
+  {
+    "id": "press-1903-r526-netherlands-1902-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-netherlands-1902-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1902-03. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Vitesse Arnhem [vitesse-arnhem] P10 W9 D0 L1 42-13; 2 EFC PW 1885 (PW) [pw-enschede] P10 W6 D1 L3 45-20; 3 Go Ahead Wageningen [go-ahead-wageningen] P10 W5 D1 L4 31-27; 4 Quick Nijmegen [quick-nijmegen] P10 W3 D2 L5 20-29; 5 U.D. [ud-nl] P10 W3 D1 L6 23-37; 6 Victoria Wageningen [victoria-wageningen] P10 W1 D1 L8 12-47. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West-A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P10 W5 D4 L1 27-10; 2 Sparta Rotterdam [sparta-rotterdam] P10 W4 D4 L2 18-11; 3 Ajax Sportman Combinatie [ajax-sportman-combinatie] P10 W4 D3 L3 23-20; 4 Velocitas [velocitas-nl] P10 W5 D1 L4 21-19; 5 HFC Haarlem [hfc-haarlem] P10 W1 D6 L3 19-27; 6 RAP [rap-amsterdam] P10 W1 D2 L7 12-33. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West-B (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Volharding (RAP) [rap-amsterdam] P10 W9 D1 L0 29-12; 2 HBS Craeyenhout [hbs-craeyenhout] P10 W6 D1 L3 22-20; 3 Koninklijke HFC [koninklijke-hfc] P10 W4 D1 L5 20-16; 4 Hercules [hercules-nl] P10 W4 D1 L5 24-21; 5 Rapiditas Rotterdam [rapiditas-rotterdam] P10 W4 D1 L5 20-27; 6 Quick 1890 [quick-1890-nl] P10 W0 D1 L9 13-32. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P4 W4 D0 L0 11-2; 2 Vitesse Arnhem [vitesse-arnhem] P4 W1 D0 L3 6-10; 3 Volharding [rap-amsterdam] P4 W1 D0 L3 7-12. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship round matches (dates not printed): HVV 1-0 Vitesse; HVV 5-0 Volharding; Vitesse 1-3 HVV; Vitesse 4-2 Volharding; Volharding 1-2 HVV; Volharding 4-1 Vitesse. HVV Den Haag won the championship. The page prints the row 'Volharding (RAP)'; it is linked to rap-amsterdam as printed, relation not otherwise checked."
+  },
+  {
+    "id": "press-1904-r526-netherlands-1903-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-netherlands-1903-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1903-04. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 PW [pw-enschede] P8 W5 D1 L2 32-19; 2 Vitesse Arnhem [vitesse-arnhem] P8 W4 D2 L2 28-15; 3 U.D. [ud-nl] P8 W4 D2 L2 13-14; 4 Quick Nijmegen [quick-nijmegen] P8 W2 D1 L5 10-25; 5 GVC Wageningen [go-ahead-wageningen] P8 W1 D2 L5 11-21. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West-A (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HBS Craeyenhout [hbs-craeyenhout] P10 W7 D1 L2 42-15; 2 Koninklijke HFC [koninklijke-hfc] P10 W7 D1 L2 38-21; 3 Sparta Rotterdam [sparta-rotterdam] P10 W5 D1 L4 28-23; 4 RAP [rap-amsterdam] P10 W5 D0 L5 29-33; 5 Ajax Sportman Combinatie [ajax-sportman-combinatie] P10 W4 D1 L5 25-25; 6 Quick 1890 [quick-1890-nl] P10 W0 D0 L10 4-49. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West-B (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Velocitas [velocitas-nl] P10 W7 D1 L2 38-18; 2 HVV Den Haag [hvv-den-haag] P10 W5 D2 L3 31-15; 3 Hercules [hercules-nl] P10 W4 D3 L3 34-21; 4 HFC Haarlem [hfc-haarlem] P10 W4 D3 L3 32-27; 5 Rapiditas Rotterdam [rapiditas-rotterdam] P10 W4 D0 L6 13-36; 6 Volharding (RAP) [rap-amsterdam] P10 W0 D3 L7 10-41. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HBS Craeyenhout [hbs-craeyenhout] P4 W2 D1 L1 7-6; 2 Velocitas [velocitas-nl] P4 W1 D2 L1 11-5; 3 PW [pw-enschede] P4 W1 D1 L2 6-13. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship round matches (dates not printed): HBS 2-1 Velocitas; HBS 3-0 PW; Velocitas 1-1 HBS; Velocitas 7-0 PW; PW 4-1 HBS; PW 2-2 Velocitas. HBS Craeyenhout won the championship. Quick 1890 and Volharding (RAP) are marked not participating next season."
+  },
+  {
+    "id": "press-1905-r526-netherlands-1904-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-netherlands-1904-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Dutch Eerste Klasse 1904-05. East (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 PW [pw-enschede] P10 W8 D0 L2 44-15; 2 Vitesse Arnhem [vitesse-arnhem] P10 W6 D3 L1 36-19; 3 Quick Nijmegen [quick-nijmegen] P10 W4 D2 L4 26-26; 4 U.D. [ud-nl] P10 W3 D1 L6 24-30; 5 RKVV Wilhelmina [rkvv-wilhelmina] P10 W3 D1 L6 23-41; 6 GVC Wageningen [go-ahead-wageningen] P10 W2 D1 L7 16-38. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. West (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 HVV Den Haag [hvv-den-haag] P22 W12 D6 L4 61-32; 2 DFC [dfc-dordrecht] P22 W12 D6 L4 62-39; 3 Koninklijke HFC [koninklijke-hfc] P22 W12 D1 L9 64-45; 4 CVV Velocitas [velocitas-nl] P22 W10 D4 L8 72-61; 5 Sparta Rotterdam [sparta-rotterdam] P22 W10 D4 L8 46-44; 6 Ajax Sportman Combinatie [ajax-sportman-combinatie] P22 W10 D3 L9 59-53; 7 Hercules [hercules-nl] P22 W10 D3 L9 52-47; 8 HFC Haarlem [hfc-haarlem] P22 W10 D2 L10 73-54; 9 HBS Craeyenhout [hbs-craeyenhout] P22 W9 D4 L9 63-51; 10 HV & CV Quick [quick-den-haag] P22 W8 D6 L8 53-46; 11 RAP [rap-amsterdam] P22 W4 D3 L15 35-82; 12 Rapiditas Rotterdam [rapiditas-rotterdam] P22 W3 D2 L17 30-116. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Championship play-off, two legs (dates not printed): HVV Den Haag beat PW 8-3 on aggregate (4-1, 4-2); HVV won its 7th title. RAP and Rapiditas Rotterdam are marked not participating next season."
+  },
+  {
+    "id": "press-1901-r526-hungary-1901",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-hungary-1901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Hungarian championship 1901 (first season). League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Budapesti TC [budapesti-tc] P8 W8 D0 L0 37-5; 2 Magyar Uszo Egylet [magyar-uszo-egylet] P8 W5 D0 L3 17-20; 3 Ferencvarosi TC [ferencvarosi-tc] P8 W3 D1 L4 20-28; 4 Muegyetemi AFC [muegyetemi-afc] P8 W2 D1 L5 11-8; 5 Budapesti SC [budapesti-sc] P8 W1 D0 L7 7-31. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. BTC champions. The page marks the fourth row (Muegyetemi AFC) 'Withdrew after four matches'; the figures are staged as printed."
+  },
+  {
+    "id": "press-1902-r526-hungary-1902",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-hungary-1902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Hungarian championship 1902. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Budapesti TC [budapesti-tc] P8 W7 D1 L0 31-4; 2 Ferencvarosi TC [ferencvarosi-tc] P8 W4 D1 L3 14-13; 3 33 FC [33-fc] P8 W3 D3 L2 11-12; 4 Budapesti SC [budapesti-sc] P8 W2 D0 L6 4-33; 5 Magyar Uszo Egylet [magyar-uszo-egylet] P8 W1 D1 L6 7-8. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (67 v 70: the page's own printed figures do not balance, kept as printed, flagged for review). BTC champions; Budapesti SC marked relegated to NB II."
+  },
+  {
+    "id": "press-1903-r526-hungary-1903",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-hungary-1903",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Hungarian championship 1903. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Ferencvarosi TC [ferencvarosi-tc] P14 W10 D1 L3 51-11; 2 Budapesti TC [budapesti-tc] P14 W8 D3 L3 34-9; 3 MTK Budapest FC [mtk-budapest] P14 W9 D0 L5 41-17; 4 Budapesti Postas SE [budapesti-postas-se] P14 W7 D3 L4 28-12; 5 33 FC [33-fc] P14 W6 D3 L5 23-32; 6 Magyar Uszo Egylet [magyar-uszo-egylet] P14 W5 D1 L8 12-25; 7 Magyar AC [magyar-ac] P14 W4 D1 L9 19-40; 8 Torekves SE [toerekves-se] P14 W1 D0 L13 6-68. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Eight clubs, 14 matches each; rows in the page's listed order (Ferencvarosi first)."
+  },
+  {
+    "id": "press-1904-r526-hungary-1904",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-hungary-1904",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Hungarian championship 1904. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 MTK Budapest FC [mtk-budapest] P16 W11 D3 L2 28-13; 2 Ferencvarosi TC [ferencvarosi-tc] P16 W11 D2 L3 48-16; 3 Budapesti TC [budapesti-tc] P16 W9 D4 L3 28-13; 4 Magyar Uszo Egylet [magyar-uszo-egylet] P16 W6 D4 L6 21-30; 5 Budapesti Postas SE [budapesti-postas-se] P16 W6 D2 L8 17-17; 6 Magyar AC [magyar-ac] P16 W6 D2 L8 25-27; 7 Muegyetemi AFC [muegyetemi-afc] P16 W4 D5 L7 22-23; 8 33 FC [33-fc] P16 W4 D4 L8 20-31; 9 Fovarosi TC [fovarosi-tc] P16 W0 D4 L12 16-55. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Nine clubs, 16 matches each; rows in the page's listed order (MTK first)."
+  },
+  {
+    "id": "press-1905-r526-hungary-1905",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-hungary-1905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Hungarian championship 1905. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Ferencvarosi TC [ferencvarosi-tc] P16 W11 D4 L1 54-12; 2 Budapesti Postas SE [budapesti-postas-se] P15 W11 D4 L0 33-9; 3 MTK Budapest FC [mtk-budapest] P16 W10 D3 L3 55-11; 4 Ujpest FC [ujpest-fc] P16 W8 D2 L6 35-22; 5 Magyar AC [magyar-ac] P16 W8 D1 L7 40-19; 6 Fovarosi TC [fovarosi-tc] P15 W4 D4 L7 29-30; 7 33 FC [33-fc] P16 W5 D2 L9 15-42; 8 Magyar Uszo Egylet [magyar-uszo-egylet] P16 W2 D2 L12 13-65; 9 Muegyetemi AFC [muegyetemi-afc] P16 W1 D0 L15 6-70. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Nine clubs; rows in the page's listed order (Ferencvarosi first)."
+  },
+  {
+    "id": "press-1899-r526-argentina-1899",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-argentina-1899",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1899. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Belgrano A.C. [belgrano-athletic-club] P6 W5 D1 L0 10-2; 2 Lobos [lobos-athletic-club] P6 W4 D1 L1 4-2; 3 Lomas [lomas-athletic] P6 W1 D1 L4 2-8; 4 Lanus A.C. [lanus-athletic-club] P6 W0 D1 L5 1-3. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (17 v 15: the page's own printed figures do not balance, kept as printed, flagged for review). Belgrano A.C. marked champion; no play-off printed. Rows in the page's listed order; the page's totals do not carry a points column."
+  },
+  {
+    "id": "press-1900-r526-argentina-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-argentina-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1900. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 English High School [buenos-aires-english-high-school] P6 W5 D1 L0 18-3; 2 Lomas [lomas-athletic] P6 W2 D1 L3 9-9; 3 Belgrano A.C. [belgrano-athletic-club] P6 W2 D0 L4 8-13; 4 Quilmes [quilmes-cricket-club] P6 W2 D0 L4 9-19. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. English High School marked champion; no play-off printed. Quilmes is linked to Quilmes Cricket Club (the staged record says it took the 1900 league side). English High School is the Buenos Aires English High School club (the staged record's source is the Alumni Athletic Club page)."
+  },
+  {
+    "id": "press-1901-r526-argentina-1901",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-argentina-1901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1901. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Alumni [buenos-aires-english-high-school] P6 W6 D0 L0 10-1; 2 Belgrano A.C. [belgrano-athletic-club] P6 W3 D0 L3 14-9; 3 Quilmes [quilmes-cricket-club] P6 W2 D0 L4 9-15; 4 Lomas [lomas-athletic] P6 W1 D0 L5 3-11. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Alumni champion; no play-off printed."
+  },
+  {
+    "id": "press-1902-r526-argentina-1902",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-argentina-1902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1902. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Alumni [buenos-aires-english-high-school] P8 W7 D1 L0 24-3; 2 Barracas A.C. [barracas-athletic-club] P8 W5 D0 L3 12-13; 3 Quilmes [quilmes-cricket-club] P8 W3 D1 L4 6-6; 4 Belgrano A.C. [belgrano-athletic-club] P8 W1 D3 L4 17-20; 5 Lomas [lomas-athletic] P8 W1 D1 L6 3-10. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against FAIL (62 v 52: the page's own printed figures do not balance, kept as printed, flagged for review). Alumni champion; no play-off printed."
+  },
+  {
+    "id": "press-1903-r526-argentina-1903",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-argentina-1903",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1903. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Alumni [buenos-aires-english-high-school] P10 W9 D0 L1 40-4; 2 Belgrano A.C. [belgrano-athletic-club] P10 W7 D1 L2 21-11; 3 Barracas A.C. [barracas-athletic-club] P10 W5 D1 L4 22-13; 4 Lomas [lomas-athletic] P10 W2 D4 L4 17-17; 5 Quilmes [quilmes-cricket-club] P10 W3 D2 L5 14-22; 6 Flores [flores-athletic] P10 W0 D0 L10 2-49. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Alumni champion; no play-off printed."
+  },
+  {
+    "id": "press-1904-r526-argentina-1904",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-argentina-1904",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1904. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Belgrano A.C. [belgrano-athletic-club] P10 W9 D0 L1 30-9; 2 Alumni [buenos-aires-english-high-school] P10 W5 D3 L2 18-9; 3 Lomas [lomas-athletic] P10 W5 D1 L4 9-10; 4 Barracas A.C. [barracas-athletic-club] P10 W5 D0 L5 13-16; 5 Estudiantes (BA) [estudiantes-buenos-aires] P10 W2 D1 L7 12-27; 6 Quilmes [quilmes-cricket-club] P10 W1 D0 L9 8-19. Checked in code: P = W+D+L by construction, wins = losses FAIL (27 v 28: the page's own printed figures do not balance, kept as printed, flagged for review) and goals for = goals against pass. Belgrano A.C. marked champion; no play-off printed. Season 9 May to 24 September 1904. The page's own figures do not balance (see the check): kept as printed, to review. The page's infobox lists 19 matches while each club played 10."
+  },
+  {
+    "id": "press-1905-r526-argentina-1905",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-argentina-1905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Primera Division 1905. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Alumni [buenos-aires-english-high-school] P12 W10 D1 L1 43-8; 2 Belgrano A.C. [belgrano-athletic-club] P12 W9 D0 L3 31-12; 3 Estudiantes (BA) [estudiantes-buenos-aires] P12 W8 D1 L3 36-18; 4 Quilmes [quilmes-cricket-club] P12 W6 D0 L6 32-15; 5 Reformer [reformer-athletic-club] P12 W3 D1 L8 20-60; 6 Lomas [lomas-athletic] P12 W3 D1 L8 12-41; 7 Barracas A.C. [barracas-athletic-club] P12 W1 D0 L11 8-28. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. No play-off printed. The page mentions Alumni's 1-1 draw with Estudiantes de Buenos Aires one fixture before the end (date not printed)."
+  },
+  {
+    "id": "press-1900-r526-uruguay-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-uruguay-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Uruguayan championship 1900. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 CURCC [curcc] P6 W6 D0 L0 36-2; 2 Albion [albion-uruguay] P6 W4 D0 L2 22-6; 3 Uruguay A.C. [uruguay-athletic-club] P6 W1 D0 L5 3-25; 4 Deutscher [deutscher-fussball-klub-montevideo] P6 W1 D0 L5 3-31. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. CURCC champion (first Uruguayan championship); no play-off printed."
+  },
+  {
+    "id": "press-1901-r526-uruguay-1901",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-uruguay-1901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Uruguayan championship 1901. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 CURCC [curcc] P8 W7 D1 L0 30-4; 2 Nacional [nacional-uruguay] P8 W5 D2 L1 15-8; 3 Uruguay Athletic [uruguay-athletic-club] P8 W3 D1 L4 11-16; 4 Deutscher [deutscher-fussball-klub-montevideo] P8 W1 D1 L6 5-19; 5 Albion [albion-uruguay] P8 W1 D1 L6 3-17. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. CURCC champion; Nacional first season; no play-off printed (RSSSF cited by the page)."
+  },
+  {
+    "id": "press-1902-r526-uruguay-1902",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-uruguay-1902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Uruguayan championship 1902. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Nacional [nacional-uruguay] P10 W10 D0 L0 40-5; 2 CURCC [curcc] P10 W8 D0 L2 34-7; 3 Deutscher [deutscher-fussball-klub-montevideo] P10 W4 D1 L5 18-29; 4 Uruguay Athletic [uruguay-athletic-club] P10 W3 D0 L7 6-22; 5 Albion [albion-uruguay] P10 W2 D1 L7 9-21; 6 Triunfo [triunfo-uruguay] P10 W2 D0 L8 8-31. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Nacional champion; no play-off printed."
+  },
+  {
+    "id": "press-1904-r526-uruguay-1903",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-08-29",
+    "effective": "1904-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-uruguay-1903",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Uruguayan championship 1903 (final table and play-off). League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 CURCC [curcc] P12 W10 D2 L0 52-3; 2 Nacional [nacional-uruguay] P12 W10 D2 L0 24-1; 3 Deutscher [deutscher-fussball-klub-montevideo] P12 W4 D2 L6 18-17; 4 Montevideo Wanderers [montevideo-wanderers-uruguay] P11 W4 D1 L6 20-24; 5 Albion [albion-uruguay] P12 W2 D3 L7 14-37; 6 Triunfo [triunfo-uruguay] P11 W2 D3 L6 9-33; 7 Uruguay Athletic [uruguay-athletic-club] P12 W2 D1 L9 6-28. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Printed note: the match Triunfo v Montevideo Wanderers was not contested. Play-off, 29 August 1904, Albion F.C. Field: Nacional 3-2 CURCC (Nacional: Bolivar Cespedes 2, Carlos Cespedes; CURCC: Camacho, Manana); Nacional champion (position 1 printed for Nacional only). The staged event press-1903-nacional-curcc-playoff carries 28 August 1904: dates conflict by one day, the page prints 29 August."
+  },
+  {
+    "id": "press-1905-r526-uruguay-1905",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-uruguay-1905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Uruguayan championship 1905. League (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 CURCC [curcc] P8 W8 D0 L0 21-0; 2 Nacional [nacional-uruguay] P8 W6 D0 L2 14-7; 3 Montevideo Wanderers [montevideo-wanderers-uruguay] P8 W3 D1 L4 7-9; 4 Teutonia [teutonia-montevideo] P8 W2 D1 L5 6-18; 5 Albion [albion-uruguay] P8 W0 D0 L8 0-14. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. CURCC champion; no play-off printed. Teutonia is staged as its own name because the page does not say it is Deutscher renamed."
+  },
+  {
+    "id": "press-1899-r526-denmark-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-denmark-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99"
+    ],
+    "notes": "Fodboldturneringen 1898-99 (Copenhagen championship). Final table (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Akademisk Boldklub [akademisk-boldklub] P10 W9 D0 L1 30-9; 2 Boldklubben af 1893 [boldklubben-af-1893] P10 W6 D0 L4 25-14; 3 Boldklubben Frem [boldklubben-frem] P10 W6 D0 L4 23-13; 4 Kjobenhavns Boldklub [kjobenhavns-boldklub] P10 W6 D0 L4 21-12; 5 Osterbros Boldklub [osterbros-boldklub] P10 W3 D0 L7 11-21; 6 Boldklubben Dana [boldklubben-dana] P10 W0 D0 L10 4-45. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. AB champion (its 6th title). The page prints no match results; the Frem-Dana match in spring 1899 was awarded to Frem without being played and counted as a 0-0 win. The page gives 29 matches and 114 goals in total; top scorer Johannes Gandil of B.93 with 11."
+  },
+  {
+    "id": "press-1900-r526-denmark-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-denmark-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1899-1900"
+    ],
+    "notes": "Fodboldturneringen 1899-1900 (no champion). Final table (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Akademisk Boldklub [akademisk-boldklub] P8 W5 D0 L3 21-11; 2 Boldklubben af 1893 [boldklubben-af-1893] P8 W5 D0 L3 17-6; 3 Boldklubben Frem [boldklubben-frem] P8 W3 D2 L3 15-18; 4 Kjobenhavns Boldklub [kjobenhavns-boldklub] P8 W3 D2 L3 17-18; 5 Osterbros Boldklub [osterbros-boldklub] P8 W2 D0 L6 3-20. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. No champion was crowned: AB and B.93 finished level on 10 points and the page says neither head-to-head results nor goal ratio separated them."
+  },
+  {
+    "id": "press-1901-r526-denmark-1900-01",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-denmark-1900-01",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1900-01"
+    ],
+    "notes": "Fodboldturneringen 1900-01. Final table (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Boldklubben af 1893 [boldklubben-af-1893] P8 W6 D0 L2 23-11; 2 Akademisk Boldklub [akademisk-boldklub] P8 W5 D0 L3 28-19; 3 Boldklubben Frem [boldklubben-frem] P8 W5 D0 L3 23-17; 4 Kjobenhavns Boldklub [kjobenhavns-boldklub] P8 W3 D0 L5 15-19; 5 Osterbros Boldklub [osterbros-boldklub] P8 W1 D0 L7 9-32. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. B.93 champion (its first title)."
+  },
+  {
+    "id": "press-1902-r526-denmark-1901-02",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-denmark-1901-02",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1901-02"
+    ],
+    "notes": "Fodboldturneringen 1901-02. Final table (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Boldklubben Frem [boldklubben-frem] P8 W7 D0 L1 25-14; 2 Boldklubben af 1893 [boldklubben-af-1893] P8 W6 D0 L2 25-15; 3 Kjobenhavns Boldklub [kjobenhavns-boldklub] P8 W4 D0 L4 15-17; 4 Akademisk Boldklub [akademisk-boldklub] P8 W2 D0 L6 13-18; 5 Osterbros Boldklub [osterbros-boldklub] P8 W1 D0 L7 11-25. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Frem champion (its first title)."
+  },
+  {
+    "id": "press-1903-r526-denmark-1902-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-denmark-1902-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1902-03"
+    ],
+    "notes": "Fodboldturneringen 1902-03. Final table (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Kjobenhavns Boldklub [kjobenhavns-boldklub] P8 W6 D2 L0 17-6; 2 Boldklubben Frem [boldklubben-frem] P8 W6 D0 L2 29-12; 3 Boldklubben af 1893 [boldklubben-af-1893] P7 W3 D1 L3 20-19; 4 Osterbros Boldklub [osterbros-boldklub] P7 W1 D1 L5 8-22; 5 Akademisk Boldklub [akademisk-boldklub] P8 W1 D0 L7 14-29. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. KB champion (its third title); the page marks Frem (M), meaning not explained on the page."
+  },
+  {
+    "id": "press-1898-r526-italy-1898",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-05-08",
+    "effective": "1898-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r526-italy-1898",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1898 (all three matches). All matches 8 May 1898 at the Velodromo Umberto I, Turin, referee Adolf Jourdan. Semi-finals: 9:00 Internazionale Torino [internazionale-torino] 2-1 FBC Torinese [fbc-torinese] (50 spectators); 11:00 Ginnastica Torino [ginnastica-torino] 0-2 Genoa [genoa-cfc] (50). Final 15:00: Internazionale Torino 1-2 Genoa after extra time (100). No scorers or tables printed; the match boxes spell the venue 'Velodrome Humbert I', the Format section 'Velodromo Umberto I'."
+  },
+  {
+    "id": "press-1899-r526-italy-1899",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-16",
+    "effective": "1899-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-r526-italy-1899",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1899 (qualifiers and final). Piedmont qualifiers: 2 April 1899 Ginnastica Torino 2-0 FBC Torinese (after extra time); 9 April 1899 Internazionale Torino 2-0 Ginnastica Torino. Liguria: Genoa's match of 27 March 1899 against a team from near Sampierdarena was not played (the opponent retired). Final 16 April 1899: Genoa 3-1 Internazionale Torino. No venues, scorers or tables printed."
+  },
+  {
+    "id": "press-1900-r526-italy-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-22",
+    "effective": "1900-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-r526-italy-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1900 (Piedmont group and knockout). Piedmont qualifying group (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FBC Torinese [fbc-torinese] P4 W4 D0 L0 8-2; 2 Juventus [juventus] P4 W2 D0 L2 5-3; 3 Ginnastica Torino [ginnastica-torino] P4 W0 D0 L4 1-9. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Piedmont group results (no dates): FBC Torinese 3-1 Ginnastica; Juventus 0-1 Torinese; Ginnastica 0-2 Juventus; Ginnastica 0-2 Torinese; Juventus 2-0 Ginnastica; Torinese 2-1 Juventus (the printed standing agrees with these scores). Liguria: Genoa 7-0 Sampierdarenese [sampierdarenese]. Lombardy: Milan was the only entrant and was admitted directly. Semi-final, 15 April 1900: FBC Torinese 3-0 Milan [ac-milan]. Final, 22 April 1900, Turin: FBC Torinese 1-3 Genoa after extra time. No scorers printed."
+  },
+  {
+    "id": "press-1901-r526-italy-1901",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-05-05",
+    "effective": "1901-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-r526-italy-1901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1901 (first Milan title). Qualifiers, 14 April 1901: Juventus 5-0 Ginnastica Torino; Milan 2-0 Mediolanum [mediolanum]. Semi-final, Turin, 28 April 1901: Juventus 2-3 Milan. Final, Genoa, 5 May 1901: Genoa 0-3 Milan after extra time. No tables or scorers printed; the infobox lists the top scorer Umberto Malvano with 4."
+  },
+  {
+    "id": "press-1902-r526-italy-1902",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-13",
+    "effective": "1902-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-italy-1902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1902 (Piedmont group and knockout). Piedmont qualifying group (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 FBC Torinese [fbc-torinese] P3 W2 D1 L0 5-1; 2 Juventus [juventus] P3 W2 D1 L0 9-1; 3 Audace Torino [audace-torino] P3 W1 D0 L2 5-10; 4 Ginnastica Torino [ginnastica-torino] P3 W0 D0 L3 2-9. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Group results (no dates): FBC Torinese 1-1 Juventus; Audace 5-2 Ginnastica; Juventus 6-0 Audace; Torinese 2-0 Ginnastica (forfeit); Torinese 2-0 Audace; Juventus 2-0 Ginnastica (forfeit). Tie-breaker: FBC Torinese 4-1 Juventus. The printed classification agrees with the scores. Liguria and Lombardy: Genoa 3-1 Andrea Doria [andrea-doria-genoa], Genoa 2-0 Mediolanum. Semi-final, 6 April 1902: FBC Torinese 3-4 Genoa after extra time. Final, 13 April 1902: Genoa 2-0 Milan."
+  },
+  {
+    "id": "press-1903-r526-italy-1903",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-13",
+    "effective": "1903-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-italy-1903",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Italian_Football_Championship"
+    ],
+    "notes": "Italian championship 1903. Qualifiers: Juventus 5-0 FBC Torinese; Juventus 2-1 Audace Torino; Juventus 7-1 Andrea Doria (no dates). Semi-final: Milan 0-2 Juventus (no date). Final, 13 April 1903, at the ground of the champions Genoa: Genoa 3-0 Juventus. No venues otherwise, no scorers, no tables printed."
+  },
+  {
+    "id": "press-1904-r526-italy-1904",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-27",
+    "effective": "1904-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-italy-1904",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Prima_Categoria"
+    ],
+    "notes": "Italian championship 1904 (Prima Categoria). Qualifiers, 6 March 1904: Juventus 3-2 FBC Torinese; Milan 1-0 Andrea Doria. Semi-final, 13 March 1904: Milan 1-1 Juventus after extra time; repetition 20 March 1904: Milan 0-3 Juventus. Final, 27 March 1904: Genoa 1-0 Juventus. No venues or tables printed."
+  },
+  {
+    "id": "press-1905-r526-italy-1905",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-italy-1905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Prima_Categoria"
+    ],
+    "notes": "Italian championship 1905 (Prima Categoria, final round). Final round (rows in the order the page lists them; points and positions are not printed, the number is the row order): 1 Juventus [juventus] P4 W2 D2 L0 9-3; 2 Genoa [genoa-cfc] P4 W1 D3 L0 7-6; 3 US Milanese [us-milanese] P4 W0 D1 L3 5-12. Checked in code: P = W+D+L by construction, wins = losses pass and goals for = goals against pass. Qualifiers: Piedmont Juventus 4-0 FBC Torinese on aggregate (2-0, 2-0; decided after Torinese's forfeit); Lombardy Milan 9-10 US Milanese on aggregate (3-3, 6-7; played 12 and 19 February); Liguria Andrea Doria 0-1 Genoa (0-0, 0-1; played 5 and 19 February). Final round (no dates): Juventus 3-0 US Milanese; Genoa 1-1 Juventus; US Milanese 2-3 Genoa; US Milanese 1-4 Juventus; Juventus 1-1 Genoa; Genoa 2-2 US Milanese. Juventus champions (win = 2 points; source Panini Almanacco Illustrato del Calcio). No match dates are printed, so the staged date is a year marker."
+  },
+  {
+    "id": "press-1902-r526-spain-1902-coronacion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-05-15",
+    "effective": "1902-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-r526-spain-1902-coronacion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Copa_de_la_Coronaci%C3%B3n"
+    ],
+    "notes": "Copa de la Coronacion 1902 (all matches). All at the Hipodromo, Madrid. 13 May 1902 quarter-final Bizcaya 5-1 Club Espanol [club-espanol-de-madrid]; 13 May semi-final FC Barcelona [fc-barcelona] 3-1 Madrid FC [madrid-fc]; 14 May semi-final Bizcaya 8-1 New Foot-Ball Club; 15 May final Bizcaya 2-1 FC Barcelona; 16 May consolation trophy (Copa de la Gran Pena) Madrid FC 3-2 Club Espanol. No scorers printed here."
+  },
+  {
+    "id": "press-1903-r526-spain-1903-copa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-08",
+    "effective": "1903-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-r526-spain-1903-copa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Copa_del_Rey"
+    ],
+    "notes": "Copa del Rey 1903 (all matches). All at the Hipodromo, Madrid. 6 April 1903 RCD Espanyol [rcd-espanyol] 1-4 Madrid FC [madrid-fc]; 7 April 1903 Athletic Bilbao [athletic-club] 4-0 RCD Espanyol; 8 April 1903 final Athletic Bilbao 3-2 Madrid FC."
+  },
+  {
+    "id": "press-1904-r526-spain-1904-copa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-27",
+    "effective": "1904-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-spain-1904-copa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Copa_del_Rey"
+    ],
+    "notes": "Copa del Rey 1904 (semi-finals, Espanol-Moncloa and the scratched final). All at the Tiro del Pichon, Madrid. 13 March 1904 semi-final Moncloa FC 4-0 Iberia FC [iberia-sport-club]; 19 March 1904 semi-final Club Espanol de Madrid [club-espanol-de-madrid] 5-5 Madrid-Moderno [madrid-moderno] (the replay was scratched and Espanol declared winners as Moderno failed to appear); 25 March 1904 Club Espanol de Madrid 1-0 Moncloa FC, abandoned at 1-0 after a serious player injury, Espanol declared winners; 27 March 1904 final Athletic Bilbao v Club Espanol de Madrid not played, Athletic awarded the cup. The article's prose gives different dates for two matches (Espanol v Moncloa 27 March; the final originally set for 26 March) than the match boxes; the boxes are used."
+  },
+  {
+    "id": "press-1905-r526-spain-1905-copa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-18",
+    "effective": "1905-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-spain-1905-copa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Copa_del_Rey"
+    ],
+    "notes": "Copa del Rey 1905 (qualification and group matches). All at the Tiro del Pichon, Madrid. 2 April 1905 qualification Madrid FC [madrid-fc] 2-0 Moncloa FC (abandoned in the 35th minute); 16 April 1905 Madrid FC 3-0 San Sebastian Recreation Club [san-sebastian-recreation-club]; 18 April 1905 Madrid FC 1-0 Athletic Bilbao [athletic-club]; 20 April 1905 Athletic Bilbao v San Sebastian Recreation Club not played. The page lists no further rounds."
+  },
+  {
+    "id": "press-1904-r526-germany-1903-04-annulled",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-22",
+    "effective": "1904-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-r526-germany-1903-04-annulled",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1903/04"
+    ],
+    "notes": "German championship 1903-04 (rounds played, final cancelled). Eight regional champions: Berliner TuFC Britannia 92 [berliner-sv-1892], VfB Leipzig [vfb-leipzig] (title holder), Magdeburger FC Viktoria 96, SC Germania Hamburg [sc-germania-hamburg], ARBV Hannover, Casseler FV 95, Duisburger SpV [duisburger-sv], Karlsruher FV [karlsruher-fv]. Quarter-finals: 24 April 1904 Germania 87 Hamburg 11-0 ARBV Hannover (Mühlenkamp); 24 April Britannia 92 6-1 Karlsruher FV (Berlin-Friedenau); 24 April VfB Leipzig 1-0 Magdeburg Viktoria 96; 8 May Duisburger SpV 5-3 Casseler FV 95. Semi-finals: 8 May 1904 Germania Hamburg 1-3 Britannia 92; 12 May 1904 VfB Leipzig 3-2 Duisburger SpV after extra time. Final planned for 22 May 1904 at Kassel (VfB Leipzig v Britannia 92) not played: Karlsruher FV had protested against playing its quarter-final in Berlin; on the day the DFB presidium voted 127:41 to accept the protest and annulled the championship round while holding its congress in Kassel; DFB president Ferdinand Hueppe resigned and Friedrich Wilhelm Nohe was elected. No attendances or referees printed."
+  },
+  {
+    "id": "press-1905-r526-germany-1904-05-rounds",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-06-11",
+    "effective": "1905-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-r526-germany-1904-05-rounds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1904/05"
+    ],
+    "notes": "German championship 1904-05 (all rounds, Union 92 champion). Eleven regional champions: SC Schlesien Breslau, SC Alemannia Cottbus, Berliner TuFC Union 92 [union-92-berlin], Dresdner SC [dresdner-sc], VfB Leipzig [vfb-leipzig] (holder), Magdeburger FC Viktoria 96, FC Victoria Hamburg, FuCC Eintracht Braunschweig, Hannoverscher FC 1896, Duisburger SpV [duisburger-sv], Karlsruher FV [karlsruher-fv]. First round 9 April 1905: Schlesien Breslau 5-1 Alemannia Cottbus (Dresden); Eintracht Braunschweig 3-2 Hannoverscher FC 1896 after extra time (Magdeburg). Second round: 16 April Magdeburg Viktoria v Schlesien Breslau not played; 30 April Braunschweig 2-1 Magdeburg Viktoria after extra time (Berlin-Tempelhof). Quarter-finals: 7 May Braunschweig v VfB Leipzig not played; 14 May Union 92 4-1 Braunschweig (Magdeburg); 28 May Karlsruher FV 1-0 Duisburger SpV (Hanau); 28 May Dresdner SC 5-3 FC Victoria Hamburg (Tempelhof). Semi-finals: 4 June 1905 Dresdner SC 2-5 Union 92 (Leipzig); Karlsruher FV had a bye. Final, 11 June 1905, Weidenpescher Park, Cologne, 3,500, referee Reginald Westendarp (Hamburg): Union 92 2-0 Karlsruher FV (half-time 1-0). Links for Victoria Hamburg, Braunschweig and Hannover are not made: the pages do not say which staged club each is."
+  }
+]
