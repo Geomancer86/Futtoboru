@@ -14,17 +14,13 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| PITCH-01b feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
-| SCHED-TAGS (playtest QoL): tag schedule entries + the home next-match widget as DERBY (same town/area, clubs.json) or CUP (non-league competition) where relevant; words + small badge, themed | WORKSTATION | `ws/SCHED-TAGS` | 2026-12-03 |
-| PRICE-AI (playtest QoL lever, pulled forward past D57): a committee delegation to manage admission prices per match on a chosen GOAL — "fill the ground" (max attendance) or "best gate" (max money) — building on engine/finances/GatePrice + DELEG-EXT; AI clubs keep GATE-02 | WORKSTATION | `ws/PRICE-AI` | 2026-12-03 |
+| PITCH-01b feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 || PRICE-AI (playtest QoL lever, pulled forward past D57): a committee delegation to manage admission prices per match on a chosen GOAL — "fill the ground" (max attendance) or "best gate" (max money) — building on engine/finances/GatePrice + DELEG-EXT; AI clubs keep GATE-02 | WORKSTATION | `ws/PRICE-AI` | 2026-12-03 |
 | FRIENDLY-MOTIVE (playtest QoL lever, pulled forward; QUEUED after PRICE-AI — shares delegation path): give the friendly arranger (DELEG-EXT FriendlyArranger) a MOTIVE — earn money/gate (big-draw opponents) vs match-fitness (sensible strength) — player-set; coordinate with b3/G-13 (WIP AI friendlies) to avoid overlap | WORKSTATION | `ws/FRIENDLY-MOTIVE` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
-| WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-| WORKSTATION | SCHED-TAGS | `tables/schedule/**` (MonthView) + `tables/main/HomeDashboard` next-match widget + a derby/cup classifier — until SCHED-TAGS merges |
-| WORKSTATION | PRICE-AI | `engine/finances/GatePrice` + gate/delegation path (GateBookCard, DelegationCatalog) — until PRICE-AI merges |
+| WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) || WORKSTATION | PRICE-AI | `engine/finances/GatePrice` + gate/delegation path (GateBookCard, DelegationCatalog) — until PRICE-AI merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
 **Plan of record:** [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (56 lane cards, dated schedule, sittings, tags), from review FUT-02 ([`analysis/COUNCIL_FUT-02_2026-12-01.md`](analysis/COUNCIL_FUT-02_2026-12-01.md)). **Producer answered 2026-12-01: D41 = R-FUT-D10..D31 all A.** Lanes running. First lanes: WORKSTATION A LP-01b → BUG-01 → DESK-01b/c; WORKSTATION B SAVE-01 → BUG-02 → BUG-03 → BUG-04; BOOK3PRO PT-C02a → TR-2t → FS-01c → BUG-07a. Package ownership until 15 Dec: plan §5.3.
