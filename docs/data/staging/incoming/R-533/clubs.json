@@ -1,0 +1,20 @@
+[
+  {
+    "id": "new-crusaders",
+    "name": "New Crusaders",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (New Crusaders 3-6 Plymouth Argyle, 13 January 1906). No club page read: town, founding and history not researched; no link to any modern club claimed. confidence placeholder."
+  },
+  {
+    "id": "worcester-city",
+    "name": "Worcester City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder."
+  }
+]
