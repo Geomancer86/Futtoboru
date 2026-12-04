@@ -51,3 +51,8 @@ Reuse of core/staged ids: `aberdeen`, `falkirk`, `hamilton-academical`, `airdrie
 1. Dates for 1907-08 and 1908-09 Division One (club season pages), and 1905-06/1906-07 (R-541 area).
 2. Division Two results 1905-10 (no free full source known).
 3. 1912-13 Second Division: Birmingham and Huddersfield pages as partial rows only if a complete source never appears.
+
+## Fold (R-543, 2026-12-04)
+- `incoming/R-543/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

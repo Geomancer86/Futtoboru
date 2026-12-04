@@ -1146,3 +1146,4 @@
 - 2026-12-04 · MERGE (research) · R-540 @ 7fca3154 · Pack C 1912-14 (1912-13 Second results gap; validate 0 errors, validate.py 0, pytest subset 68); branch deleted (D49). CLAIM R-543 1912-13 Second hunt + Scottish 1907-10.
 - 2026-12-04 · MERGE (research) · R-541 @ e17abf3f · 1914-15 + Scottish 1905-07 (one derived score flagged; validate 0 errors, validate.py 0, pytest subset 75); branch deleted (D49). CLAIM R-544 Scottish 1910-13.
 - 2026-12-04 · MERGE (research) · R-542 @ fb258135 · squads 1908-10 (279 men; validate 0 errors, age check 0); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-543 @ 92f7dadc · Scottish 1907-10 (two conflicts kept as printed), 1912-13 Second gap stands (validate 0 errors, validate.py 0, pytest subset 75); footballsite dead (403); branch deleted (D49). CLAIM R-545 squads 1910-12, R-546 Scottish 1913-15 + Irish 1905-10.

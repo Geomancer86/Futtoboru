@@ -624808,5 +624808,78 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Division_Two"
     ],
     "notes": "Scottish League 1906-07, both tables as printed (Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; Division One wins 232 losses 232 draws 148 GF 909 GA 909; Division Two wins 109 losses 109 draws 46 GF 489 GA 489). Division One (champions Celtic): 1 Celtic P34 W23 D9 L2 80-30 55 pts; 2 Dundee P34 W18 D12 L4 53-26 48 pts; 3 Rangers P34 W19 D7 L8 69-33 45 pts; 4 Airdrieonians P34 W18 D6 L10 59-44 42 pts; 5 Falkirk P34 W17 D7 L10 73-58 41 pts; 6 Third Lanark P34 W15 D9 L10 57-48 39 pts; 7 St Mirren P34 W12 D13 L9 50-44 37 pts; 8 Clyde P34 W15 D6 L13 47-52 36 pts; 9 Heart of Midlothian P34 W11 D13 L10 46-43 35 pts; 10 Motherwell P34 W12 D9 L13 45-48 33 pts; 11 Hibernian P34 W10 D10 L14 40-49 30 pts; 12 Aberdeen P34 W10 D10 L14 48-55 30 pts; 13 Greenock Morton P34 W11 D6 L17 41-50 28 pts; 14 Partick Thistle P34 W9 D8 L17 40-60 26 pts; 15 Queen's Park P34 W9 D6 L19 51-66 24 pts; 16 Port Glasgow Athletic P34 W7 D7 L20 30-67 21 pts; 17 Kilmarnock P34 W8 D5 L21 40-72 21 pts; 18 Hamilton Academical P34 W8 D5 L21 40-64 21 pts. Division Two (champions St Bernard's): 1 St Bernard's P22 W14 D4 L4 41-24 32 pts; 2 Vale of Leven P22 W13 D1 L8 54-35 27 pts; 3 Arthurlie P22 W12 D3 L7 51-40 27 pts; 4 Dumbarton P22 W11 D3 L8 52-35 25 pts; 5 Leith Athletic P22 W10 D4 L8 40-35 24 pts; 6 Cowdenbeath P22 W10 D5 L7 36-40 23 pts; 7 Albion Rovers P22 W10 D3 L9 43-36 23 pts; 8 Ayr P22 W7 D6 L9 34-38 20 pts; 9 Abercorn P22 W5 D7 L10 29-47 17 pts; 10 Raith Rovers P22 W6 D4 L12 40-48 16 pts; 11 East Stirlingshire P22 W6 D4 L12 36-48 16 pts; 12 Ayr Parkhouse P22 W5 D2 L15 33-63 12 pts. Division Two: Cowdenbeath were docked two points for fielding an ineligible player (25 before the deduction, printed 23); Raith Rovers and East Stirlingshire finished level on 16 and the page says Raith won a play-off to decide the ranking. No promotion or relegation is printed on the Division Two page. Division One results are in docs/data/scottish_results_1906-07.csv (the 1905-06 and 1906-07 grids rebuild the printed table in code)."
+  },
+  {
+    "id": "press-1908-scottish-league-tables-1907-08",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-scottish-league-tables-1907-08",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Division_Two"
+    ],
+    "notes": "R-543: Scottish League 1907-08, both tables as printed (checked in code: Division One rebuilt from the 306-match results file W D L GF GA Pts per club; Division Two rows P = W+D+L, Pts = 2 per win + 1 per draw, wins = losses and goals for = goals against, Division One GF 1008 GA 1006). Division One (champions Celtic): 1 Celtic P34 W24 D7 L3 86-27 55 pts; 2 Falkirk P34 W22 D7 L5 103-42 51 pts; 3 Rangers P34 W21 D8 L5 74-40 50 pts; 4 Dundee P34 W20 D8 L6 71-28 48 pts; 5 Hibernian P34 W17 D8 L9 55-42 42 pts; 6 Airdrieonians P34 W18 D5 L11 58-41 41 pts; 7 St Mirren P34 W13 D10 L11 50-59 36 pts; 8 Aberdeen P34 W13 D9 L12 45-44 35 pts; 9 Third Lanark P34 W13 D7 L14 45-50 33 pts; 10 Motherwell P34 W12 D7 L15 61-53 31 pts; 11 Hamilton Academical P34 W10 D8 L16 55-65 28 pts; 12 Heart of Midlothian P34 W11 D6 L17 50-62 28 pts; 13 Greenock Morton P34 W9 D9 L16 43-66 27 pts; 14 Kilmarnock P34 W6 D13 L15 38-61 25 pts; 15 Partick Thistle P34 W8 D9 L17 43-69 25 pts; 16 Queen's Park P34 W7 D8 L19 54-84 22 pts; 17 Clyde P34 W5 D8 L21 38-75 18 pts; 18 Port Glasgow Athletic P34 W5 D7 L22 39-98 17 pts. Division Two (champions Raith Rovers): 1 Raith Rovers P22 W14 D2 L6 37-23 30 pts; 2 Ayr P22 W11 D5 L6 40-33 27 pts; 2 Dumbarton P22 W12 D5 L5 49-32 27 pts; 4 Abercorn P22 W9 D5 L8 33-30 23 pts; 4 East Stirlingshire P22 W9 D5 L8 30-32 23 pts; 6 Ayr Parkhouse P22 W11 D0 L11 38-38 22 pts; 7 Leith Athletic P22 W8 D5 L9 41-40 21 pts; 7 St Bernard's P22 W8 D5 L9 31-32 21 pts; 9 Albion Rovers P22 W7 D5 L10 36-48 19 pts; 10 Vale of Leven P22 W5 D8 L9 25-31 18 pts; 11 Arthurlie P22 W6 D5 L11 33-45 17 pts; 12 Cowdenbeath P22 W5 D4 L13 26-35 14 pts. Wikipedia raw table for Division One prints Clyde GF 38, but its columns then sum to 1008 goals for against 1006 against and the 306-match grid gives Clyde 36; the printed row (38) is kept in the list below, the results CSV carries the grid's 36. Division Two: Dumbarton deducted 2 points (ineligible player, as noted on the page; points shown after the deduction); Raith Rovers champions."
+  },
+  {
+    "id": "press-1909-scottish-league-tables-1908-09",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-scottish-league-tables-1908-09",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_Two"
+    ],
+    "notes": "R-543: Scottish League 1908-09, both tables as printed (checked in code: Division One rebuilt from the 306-match results file W D L GF GA Pts per club; Division Two rows P = W+D+L, Pts = 2 per win + 1 per draw, wins = losses and goals for = goals against, Division One GF 976 GA 976). Division One (champions Celtic): 1 Celtic P34 W23 D5 L6 71-24 51 pts; 2 Dundee P34 W22 D6 L6 70-32 50 pts; 3 Clyde P34 W21 D6 L7 61-37 48 pts; 4 Rangers P34 W19 D7 L8 91-38 45 pts; 5 Airdrieonians P34 W16 D9 L9 67-46 41 pts; 6 Hibernian P34 W16 D7 L11 40-32 39 pts; 7 St Mirren P34 W15 D6 L13 53-45 36 pts; 8 Aberdeen P34 W15 D6 L13 61-53 36 pts; 9 Kilmarnock P34 W13 D7 L14 47-61 33 pts; 10 Falkirk P34 W13 D7 L14 58-56 33 pts; 11 Heart of Midlothian P34 W12 D8 L14 54-49 32 pts; 12 Third Lanark P34 W11 D10 L13 56-49 32 pts; 13 Motherwell P34 W11 D6 L17 47-73 28 pts; 14 Port Glasgow Athletic P34 W10 D8 L16 39-52 28 pts; 15 Queen's Park P34 W6 D13 L15 42-65 25 pts; 16 Hamilton Academical P34 W6 D12 L16 42-72 24 pts; 17 Greenock Morton P34 W8 D7 L19 39-90 23 pts; 18 Partick Thistle P34 W2 D4 L28 38-102 8 pts. Division Two (champions Abercorn): 1 Abercorn P22 W13 D5 L4 39-17 31 pts; 2 Vale of Leven P22 W12 D4 L6 38-25 28 pts; 3 Raith Rovers P22 W11 D6 L5 46-22 28 pts; 4 Dumbarton P22 W10 D5 L7 34-34 25 pts; 5 Leith Athletic P22 W10 D3 L9 37-33 23 pts; 6 Ayr P22 W10 D3 L9 43-36 23 pts; 7 East Stirlingshire P22 W9 D3 L10 27-33 21 pts; 7 St Bernard's P22 W9 D3 L10 34-37 21 pts; 9 Ayr Parkhouse P22 W8 D5 L9 29-31 21 pts; 10 Albion Rovers P22 W9 D2 L11 37-47 20 pts; 11 Cowdenbeath P22 W4 D4 L14 19-42 12 pts; 12 Arthurlie P22 W5 D1 L16 29-55 11 pts. Printed-table conflict: the Wikipedia grid prints Partick Thistle 2-0 Motherwell, but the same page's table (Motherwell W11 L17 GF47 GA73 28 pts; Partick Thistle W2 L28 GF38 GA102 8 pts) fits a 0-2 result; the results CSV keeps the grid's 2-0 and this event prints the table as the page does. Celtic won by one point from Dundee. Division Two: Abercorn champions; Wikipedia gives P and Pts in no column (derived 2 per win, 1 per draw, P = W+D+L)."
+  },
+  {
+    "id": "press-1910-scottish-league-tables-1909-10",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-scottish-league-tables-1909-10",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1910.html"
+    ],
+    "notes": "R-543: Scottish League 1909-10, both tables as printed (checked in code: Division One rebuilt from the 306-match results file W D L GF GA Pts per club; Division Two rows P = W+D+L, Pts = 2 per win + 1 per draw, wins = losses and goals for = goals against, Division One GF 919 GA 919). Division One (champions Celtic): 1 Celtic P34 W24 D6 L4 63-22 54 pts; 2 Falkirk P34 W22 D8 L4 71-28 52 pts; 3 Rangers P34 W20 D6 L8 70-35 46 pts; 4 Aberdeen P34 W16 D8 L10 44-29 40 pts; 5 Clyde P34 W14 D9 L11 47-40 37 pts; 6 Dundee P34 W14 D8 L12 52-44 36 pts; 7 Third Lanark P34 W13 D8 L13 62-44 34 pts; 8 Hibernian P34 W14 D6 L14 33-40 34 pts; 9 Airdrieonians P34 W12 D9 L13 46-57 33 pts; 10 Motherwell P34 W12 D8 L14 59-60 32 pts; 11 Kilmarnock P34 W12 D8 L14 53-59 32 pts; 12 Heart of Midlothian P34 W12 D7 L15 59-50 31 pts; 13 St Mirren P34 W13 D5 L16 48-58 31 pts; 14 Queen's Park P34 W12 D6 L16 54-74 30 pts; 15 Hamilton Academical P34 W11 D6 L17 50-67 28 pts; 16 Partick Thistle P34 W8 D10 L16 45-59 26 pts; 17 Greenock Morton P34 W11 D3 L20 38-60 25 pts; 18 Port Glasgow Athletic P34 W3 D5 L26 25-93 11 pts. Division Two (champions Leith Athletic and Raith Rovers (joint)): 1 Leith Athletic P22 W13 D7 L2 44-19 33 pts; 1 Raith Rovers P22 W14 D5 L3 36-21 33 pts; 3 St Bernard's P22 W12 D3 L7 43-31 27 pts; 4 Dumbarton P22 W9 D5 L8 44-38 23 pts; 5 Abercorn P22 W7 D8 L7 38-40 22 pts; 6 Ayr P22 W9 D3 L10 37-40 21 pts; 6 Vale of Leven P22 W8 D5 L9 36-38 21 pts; 8 East Stirlingshire P22 W9 D2 L11 38-43 20 pts; 9 Albion Rovers P22 W7 D5 L10 34-39 19 pts; 10 Arthurlie P22 W6 D5 L11 34-47 17 pts; 10 Cowdenbeath P22 W7 D3 L12 22-34 17 pts; 12 Ayr Parkhouse P22 W4 D3 L15 27-43 11 pts. Division One (champions Celtic): table reproduced exactly from the 306 RSSSF match results and equal to the Wikipedia table. Port Glasgow Athletic (last) were replaced by Raith Rovers and Morton were re-elected (RSSSF). Division Two: Leith Athletic and Raith Rovers level on 33 points, no play-off, declared joint champions; Raith Rovers promoted; Ayr Parkhouse bottom, merged with Ayr (Wikipedia). Positions as printed (ties share a number). Division Two P and Pts are derived (W+D+L, 2 per win and 1 per draw) as the wikitext carries no such columns."
   }
 ]
