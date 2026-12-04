@@ -21,6 +21,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-06: Tactics Core TAC-06 (pulled forward past D57): Familiarity per club (shape/passing/defence/detail), growth/decay, practice session | WORKSTATION | `ws/TAC-06` | 2026-12-03 |
 | TAC-10: Tactics Core TAC-10 (pulled forward past D57): Tactics ledger: per-club per-tactic aggregates + screen + papers column | WORKSTATION | `ws/TAC-10` | 2026-12-03 |
 | TAC-11: Tactics Core TAC-11 (pulled forward past D57): AI club tactical identity (sourced), slow adaptation, counters | WORKSTATION | `ws/TAC-11` | 2026-12-04 |
+| TAC-13: Tactics Core TAC-13 (pulled forward past D57): era gates for tactic options + anachronism setting for modern roles | WORKSTATION | `ws/TAC-13` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
