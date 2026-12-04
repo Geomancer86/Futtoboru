@@ -1107,3 +1107,4 @@
 - 2026-12-04 · MERGE (research) · R-496 @ 71f39a66 · 104 blank 1888-93 crowds (validate.py 0 errors); branch deleted (D49). CLAIM R-498 stevesfootballstats Alliance/minor leagues.
 - 2026-12-04 · MERGE (research) · R-495 (976 Scottish League scorers 1893-98), R-498 (no Alliance pages on stevesfootballstats); branches deleted (D49). 1888-93 facts slot held (ceiling again). CLAIM R-499 Scottish squads 1893-98.
 - 2026-12-04 · MERGE (research) · R-497 @ 89031b84 · 677 crowds + 47 dates (Second Division 1893-97); 3 dates corrected by two agreeing sources; validate.py 0 errors, pytest 28 passed; branch deleted (D49). CLAIM R-500 truncated pages.
+- 2026-12-04 · MERGE (research) · R-500 @ 96bb2967 · no data (site pages end early); branch deleted (D49). Pack A free sources for results/crowds near ceiling too; next Pack A slot held pending a new lead.

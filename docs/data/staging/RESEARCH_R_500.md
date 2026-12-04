@@ -18,3 +18,7 @@ None new. Date differences from R-497 stand (Leicester v Port Vale 23 vs 26 Mar 
 
 ## Checks
 No CSV changed, so `--pack-ready` output for 1893-94..1897-98 is unchanged by construction.
+
+## Fold (R-500, 2026-12-04)
+- `incoming/R-500/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
