@@ -1,0 +1,12 @@
+[
+  {
+    "keep": "robert-smellie-1867",
+    "drop": "bob-smellie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie",
+      "https://en.wikipedia.org/wiki/1890_Scottish_Cup_final"
+    ],
+    "notes": "R-714: Wikipedia Bob Smellie is Robert Smellie (b. 22 Dec 1867 Blantyre; Queen's Park 1885-95; Scottish Cup winner 1890 and 1893). The staged bob-smellie-1865 (placeholder birth) comes from the 1890 Scottish Cup final page for Queen's Park, the same man under the nickname; both sit in the Queen's Park 1892-93 squad. Birth also printed 27 Dec 1867 by blantyreproject.com (not used)."
+  }
+]
