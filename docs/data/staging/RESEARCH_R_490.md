@@ -12,3 +12,8 @@ Branch `ws/R-490`. Sources read through the fetch tool: English Wikipedia (Derry
 ## Next
 1. Irish Cup placeholders need printed Irish FA history or 1890s Ulster football newspapers; no free page found, stop retrying Wikipedia.
 2. Welsh Football Data Archive (not reached by search) could be tried by direct URL if a lane knows it.
+
+## Fold (R-490, 2026-12-04)
+- `incoming/R-490/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
