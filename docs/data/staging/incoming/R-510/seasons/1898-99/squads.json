@@ -1,0 +1,17 @@
+[
+  {
+    "club": "leicester-fosse",
+    "players": ["alfred-ernest-watkins-1878", "arthur-howes-1865", "maurice-parry-1865"],
+    "notes": "R-510: men whose Wikipedia infobox club line covers 1898-99 at Leicester Fosse: Alfred Ernest Watkins (1897-1899, 31 apps), Arthur Howes (1898-1899, 3 apps), Maurice Parry (1898-1899, 1 app; same year also Loughborough). Not a full squad. Sources: https://en.wikipedia.org/wiki/Alfred_Ernest_Watkins https://en.wikipedia.org/wiki/Arthur_Howes_(footballer) https://en.wikipedia.org/wiki/Maurice_Parry"
+  },
+  {
+    "club": "loughborough",
+    "players": ["maurice-parry-1865"],
+    "notes": "R-510: Maurice Parry, Wikipedia infobox 1898-1899 Loughborough (12 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Maurice_Parry"
+  },
+  {
+    "club": "grimsby-town",
+    "players": ["tom-pangborn-1865"],
+    "notes": "R-510: Tom Pangborn, Wikipedia infobox 1898-1899 Grimsby Town (3 apps). Not a full squad. Source: https://en.wikipedia.org/wiki/Tom_Pangborn"
+  }
+]
