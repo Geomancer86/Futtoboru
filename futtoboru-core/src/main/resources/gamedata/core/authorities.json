@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ifab",
+    "name": "International Football Association Board",
+    "shortName": "IFAB",
+    "country": "england",
+    "level": 1,
+    "founded": "1886-06-02T19:30:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    ]
+  },
+  {
+    "id": "football-association",
+    "name": "The Football Association",
+    "shortName": "FA",
+    "country": "england",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1863-10-26T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Football_Association"
+    ]
+  },
+  {
+    "id": "football-league",
+    "name": "The Football League",
+    "shortName": "FL",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1888-04-17T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League"
+    ]
+  },
+  {
+    "id": "scottish-fa",
+    "name": "Scottish Football Association",
+    "shortName": "SFA",
+    "country": "scotland",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1873-03-13T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+    ]
+  },
+  {
+    "id": "fa-wales",
+    "name": "Football Association of Wales",
+    "shortName": "FAW",
+    "country": "wales",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1876-02-02T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "irish-fa",
+    "name": "Irish Football Association",
+    "shortName": "IFA",
+    "country": "ireland",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1880-11-18T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ]
+  }
+]

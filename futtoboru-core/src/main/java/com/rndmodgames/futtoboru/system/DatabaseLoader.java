@@ -85,6 +85,7 @@ public class DatabaseLoader {
     private HashMap<String, Person> personsByDataId = new HashMap<>();
     private HashMap<String, Profession> professionsByDataId = new HashMap<>();
     private HashMap<String, Competition> competitionsByDataId = new HashMap<>();
+    private HashMap<String, Authority> authoritiesByDataId = new HashMap<>();
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
@@ -370,7 +371,7 @@ public class DatabaseLoader {
         loadContinents(data);
         loadCountries(data);
         loadNames(data);
-        loadAuthorities(dataIds);
+        loadAuthorities(data, dataIds);
         loadProfessions(data);
         loadOccupations(data);
         loadModifiers(data, dataIds);
@@ -379,6 +380,7 @@ public class DatabaseLoader {
         loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
         loadSeasons(data, dataIds, rng);
         loadGrounds(data);
+        numberAuthorities(data, dataIds);
 
         if (dataIds.peek() >= IdAllocator.GAME_START) {
             Log.error(Log.DATA_LOADING, "GameData",
@@ -390,6 +392,7 @@ public class DatabaseLoader {
     private void clear() {
         seasons = new ArrayList<>();
         authorities = new ArrayList<>();
+        authoritiesByDataId = new HashMap<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
         countries = new ArrayList<>();
@@ -471,19 +474,63 @@ public class DatabaseLoader {
     }
 
     /**
-     * TODO: authorities are not in the data yet; the IFAB is the only (hard-coded) one
+     * MC-01 (D58): the authorities of authorities.json. The IFAB (the main authority) keeps the first derived id it
+     * always had, so saves and the ids after it do not move; the others take theirs at the end of the build
+     * ({@link #numberAuthorities}), after everything else has taken its derived ids.
      */
-    private void loadAuthorities(IdAllocator dataIds) {
-        Authority ifab = new Authority();
-        ifab.setId(dataIds.nextId());
-        ifab.setName("International Football Association Board");
-        ifab.setShortName("IFAB");
-        ifab.setFoundingDate(LocalDateTime.of(1886, Month.JUNE, 2, 19, 30, 00)); // 2 June 1886
-        ifab.setCountry(getCountryByDataId("england"));
-        ifab.setLevel(1); // Top Level
-        ifab.setParent(null); // No Authority on Top
-        authorities.add(ifab);
-        mainAuthority = ifab;
+    private void loadAuthorities(GameData data, IdAllocator dataIds) {
+        Map<String, String> parents = new HashMap<>();
+        for (DataRecord r : data.records("authority", null)) {
+            Authority authority = new Authority();
+            authority.setDataId(r.str("id"));
+            authority.setName(r.str("name"));
+            authority.setShortName(r.str("shortName", null));
+            authority.setSourceUrl(r.first("sources"));
+            authority.setFoundingDate(LocalDateTime.parse(r.str("founded")));
+            authority.setCountry(countriesByDataId.get(r.ref("country")));
+            authority.setLevel(r.has("level") ? r.integer("level") : 1);
+            if (r.str("parent", null) != null) {
+                parents.put(r.str("id"), r.str("parent"));
+            }
+            authorities.add(authority);
+            authoritiesByDataId.put(authority.getDataId(), authority);
+            if (mainAuthority == null) {
+                authority.setId(dataIds.nextId());
+                mainAuthority = authority; // the first record is the law body on top
+            }
+        }
+        for (Map.Entry<String, String> e : parents.entrySet()) {
+            Authority parent = authoritiesByDataId.get(e.getValue());
+            if (parent == null) {
+                Log.error(Log.DATA_LOADING, "GameData", "authority " + e.getKey() + ": unknown parent " + e.getValue());
+            } else {
+                authoritiesByDataId.get(e.getKey()).setParent(parent);
+            }
+        }
+        Log.info(Log.DATA_LOADING, "FINISHED LOADING " + authorities.size() + " AUTHORITIES");
+    }
+
+    /** MC-01: derived ids for the authorities that have none yet, then the competitions' authority links. */
+    private void numberAuthorities(GameData data, IdAllocator dataIds) {
+        for (Authority authority : authorities) {
+            if (authority.getId() == null) {
+                authority.setId(dataIds.nextId());
+            }
+        }
+        for (DataRecord r : data.all(GameData.COMPETITION)) {
+            Competition competition = competitionsByDataId.get(r.id());
+            Authority authority = r.str("authority", null) == null ? null : authoritiesByDataId.get(r.str("authority"));
+            if (competition != null && authority != null) {
+                competition.setAuthorityId(authority.getId());
+            } else if (competition != null && r.str("authority", null) != null) {
+                Log.error(Log.DATA_LOADING, "GameData", "competition " + r.id() + ": unknown authority " + r.str("authority"));
+            }
+        }
+    }
+
+    /** MC-01 (D58): an authority by its id in authorities.json, or null. */
+    public Authority getAuthorityByDataId(String dataId) {
+        return dataId == null ? null : authoritiesByDataId.get(dataId);
     }
 
     private void loadProfessions(GameData data) {
@@ -558,6 +605,9 @@ public class DatabaseLoader {
             competition.setFullname(r.str("longName", r.str("name")));
             competition.setUrlSource(r.first("sources"));
             competition.setCompetitionType(r.str("type"));
+            if (r.ref("country") != null) {
+                competition.setCountryId(countriesByDataId.get(r.ref("country")).getId()); // MC-01
+            }
             competitions.add(competition);
             competitionsByDataId.put(competition.getDataId(), competition);
         }
