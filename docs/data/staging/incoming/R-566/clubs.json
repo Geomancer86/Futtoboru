@@ -1,0 +1,20 @@
+[
+  {
+    "id": "scotswood",
+    "name": "Scotswood",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: table-only record. Printed as \"Scotswood FC\" in the Northern Victory League 1918-19 (4th of 8, 14 games, 14 points; RSSSF England 1918/19). No page read ties a town, founding year or ground (no Wikipedia page found), so none is given."
+  },
+  {
+    "id": "darlington-forge",
+    "name": "Darlington Forge",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: table-only record. Printed as \"Darlington Forge FC\" in the Northern Victory League 1918-19 (6th of 8, 14 games, 12 points; RSSSF England 1918/19). No page read ties a town, founding year or ground; not linked to the staged `darlington` (a different club, founded 1883)."
+  }
+]

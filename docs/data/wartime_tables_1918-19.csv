@@ -1,0 +1,111 @@
+season,tournament,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918-19,lancashire-principal,1,everton,30,27,2,1,108,26,56,champions,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,2,stoke,30,20,3,7,84,36,43,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,3,liverpool,30,19,4,7,82,33,42,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,4,bolton-wanderers,30,15,6,9,58,58,36,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,5,ardwick,30,15,3,12,57,36,33,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,6,southport-central,30,15,3,12,49,53,33,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,7,preston-north-end,30,12,6,12,41,51,30,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,8,stockport-county,30,11,7,12,48,52,29,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,9,newton-heath,30,11,5,14,51,50,27,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,10,rochdale,30,11,5,14,56,61,27,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,11,blackpool,30,10,5,15,45,61,25,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,12,burslem-port-vale,30,10,4,16,39,77,24,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,13,burnley,30,10,3,17,54,76,23,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,14,bury,30,7,6,17,27,58,20,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,15,oldham-athletic,30,7,4,19,39,62,18,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-principal,16,blackburn-rovers,30,5,4,21,35,83,14,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,1,nottingham-forest,30,18,6,6,59,31,42,champions,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,2,small-heath,30,20,1,9,72,36,41,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,3,notts-county,30,16,9,5,65,38,41,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,4,leeds-city,30,17,4,9,53,38,38,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,5,bradford-park-avenue,30,15,7,8,53,41,37,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,6,huddersfield-town,30,13,8,9,45,45,34,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,7,hull-city,30,12,7,11,48,42,31,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,8,sheffield-united,30,12,6,12,56,47,30,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,9,coventry-city,30,13,4,13,55,59,30,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,10,leicester-fosse,30,13,3,14,53,53,29,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,11,sheffield-wednesday,30,11,6,13,49,49,28,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,12,lincoln-city,30,10,4,16,38,59,24,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,13,bradford-city,30,9,4,17,48,56,22,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,14,barnsley,30,9,3,18,45,79,21,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,15,grimsby-town,30,7,6,17,40,69,20,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-principal,16,rotherham-county,30,2,8,20,23,60,12,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,1,brentford,36,20,9,7,94,46,49,champions,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,2,royal-arsenal,36,20,5,11,85,56,45,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,3,west-ham-united,36,17,7,12,65,51,41,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,4,fulham,36,17,6,13,70,55,40,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,5,queens-park-rangers,36,16,7,13,69,60,39,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,6,chelsea,36,13,11,12,70,53,37,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,7,crystal-palace,36,14,6,16,66,73,34,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,8,tottenham-hotspur,36,13,8,15,52,72,34,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,9,millwall-athletic,36,10,9,17,50,67,29,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,london-principal,10,clapton-orient,36,3,6,27,35,123,12,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-victory,1,west-bromwich-albion,6,3,1,2,12,5,7,champions,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-victory,2,derby-county,6,3,1,2,11,9,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-victory,3,wolverhampton-wanderers,6,2,3,1,9,9,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-victory,4,aston-villa,6,1,1,4,9,18,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,1,middlesbrough,14,10,1,3,29,12,21,champions,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,2,sunderland,14,8,2,4,32,20,18,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,3,south-shields,14,5,5,4,27,25,15,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,4,scotswood,14,5,4,5,29,24,14,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,5,newcastle-united,14,5,4,5,21,23,14,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,6,darlington-forge,14,5,2,7,15,27,12,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,7,hartlepools-united,14,5,1,8,34,34,11,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,northern-victory,8,durham-city,14,2,3,9,8,30,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-a,1,blackpool,6,3,2,1,13,7,8,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-a,2,burnley,6,3,1,2,15,8,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-a,3,preston-north-end,6,3,1,2,6,7,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-a,4,blackburn-rovers,6,0,2,4,6,18,2,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-b,1,oldham-athletic,6,5,0,1,17,4,10,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-b,2,bolton-wanderers,6,5,0,1,16,9,10,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-b,3,rochdale,6,1,0,5,5,13,2,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-b,4,bury,6,1,0,5,4,16,2,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-c,1,ardwick,6,5,1,0,14,4,11,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-c,2,stoke,6,2,2,2,9,10,6,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-c,3,newton-heath,6,2,0,4,9,14,4,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-c,4,burslem-port-vale,6,1,1,4,9,13,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-d,1,liverpool,6,4,2,0,13,6,10,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-d,2,stockport-county,6,3,1,2,7,6,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-d,3,southport-central,6,2,0,4,9,12,4,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,lancashire-subsidiary-d,4,everton,6,1,1,4,5,10,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-a,1,sheffield-united,6,5,1,0,14,3,11,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-a,2,sheffield-wednesday,6,3,1,2,11,10,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-a,3,barnsley,6,1,1,4,13,18,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-a,4,rotherham-county,6,1,1,4,11,18,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-b,1,small-heath,6,5,0,1,13,7,10,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-b,2,leicester-fosse,6,3,0,3,10,13,6,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-b,3,notts-county,6,2,0,4,13,13,4,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-b,4,nottingham-forest,6,2,0,4,7,10,4,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-c,1,bradford-park-avenue,6,3,2,1,13,6,8,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-c,2,huddersfield-town,6,2,3,1,7,4,7,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-c,3,leeds-city,6,3,0,3,10,9,6,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-c,4,bradford-city,6,1,1,4,4,15,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-d,1,hull-city,6,4,0,2,11,7,8,group winners,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-d,2,coventry-city,6,3,2,1,7,6,8,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-d,3,grimsby-town,6,2,1,3,8,10,5,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,midland-subsidiary-d,4,lincoln-city,6,1,1,4,6,9,3,,SRC:https://www.rsssf.org/tablese/eng19.html
+1918-19,scottish-league,1,celtic,34,26,6,2,71,22,58,champions; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,2,rangers,34,26,5,3,86,16,57,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,3,greenock-morton,34,18,11,5,76,40,47,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,4,partick-thistle,34,17,7,10,62,43,41,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,5,motherwell,34,14,10,10,51,40,38,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,6,ayr-united,34,15,8,11,62,53,38,page position override 5; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,7,heart-of-midlothian,34,14,9,11,59,52,37,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,8,kilmarnock,34,14,7,13,61,59,35,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,9,queens-park,34,15,5,14,59,57,35,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,10,st-mirren,34,10,12,12,43,55,32,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,11,clydebank,34,12,8,14,54,65,32,page position override 10; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,12,third-lanark,34,11,9,14,60,62,31,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,13,airdrieonians,34,9,11,14,45,54,29,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,14,hamilton-academical,34,11,5,18,49,75,27,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,15,dumbarton,34,7,8,19,31,58,22,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,16,clyde,34,7,6,21,45,75,20,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,17,falkirk,34,6,8,20,46,73,20,page position override 16; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,scottish-league,18,hibernian,34,5,3,26,30,91,13,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League
+1918-19,belfast-district,1,belfast-celtic,10,7,1,2,15,7,15,"champions; table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
+1918-19,belfast-district,2,linfield,10,7,1,2,15,8,15,"table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
+1918-19,belfast-district,3,glentoran,10,5,1,4,11,9,11,"table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
+1918-19,belfast-district,4,distillery,10,2,4,4,11,12,8,"table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
+1918-19,belfast-district,5,belfast-united,10,2,2,6,12,19,6,"table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
+1918-19,belfast-district,6,cliftonville,10,1,3,6,7,16,5,"table figures as printed (raw wikitext); grid reproduces them; BC and LI level on 15, BC won the play-off 1-0 on 16 April 1919",SRC:https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League
