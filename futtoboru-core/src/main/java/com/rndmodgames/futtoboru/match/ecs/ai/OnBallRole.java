@@ -71,6 +71,10 @@ final class OnBallRole {
      * from the middle (ENG-FIX1: shared with the plans' channel, {@link PlanRole}).
      */
     static final double CROSS_FROM_M = 28, CROSS_WIDE_M = 15;
+    /** TAC-03 (placeholder D30): metres further out a cross starts from per unit of "cross early". */
+    static final double CROSS_EARLY_M = 15;
+    /** TAC-03 (placeholder D30): forwards hustling the backs charge from this much further per unit. */
+    static final double HUSTLE_CHARGE_GAIN = 1.0;
     private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
             0.7071067811865476, 0.3826834323650898, 0.3826834323650898, 0, 0, -1};
     private static final double[] DIR_SIN = {0, 0.3826834323650898, -0.3826834323650898, 0.7071067811865476,
@@ -401,7 +405,7 @@ final class OnBallRole {
         }
         boolean behind = fv > 1e-6 && d > 1e-6
                 && ((b.x - pc.x(carrier)) * fx + (b.y - pc.y(carrier)) * fy) / (fv * d) < p.chargeBehindCos;
-        if (d < p.chargeRangeM * c.tactics[c.side[i]].talkEffect.chargeRange() && !behind) { // charging from behind is a foul (1869)
+        if (d < p.chargeRangeM * c.tactics[c.side[i]].talkEffect.chargeRange() * hustle(i) && !behind) { // charging from behind is a foul (1869)
             c.move[i].charge = true;
             c.move[i].toward(b.x, b.y, pc.x(carrier), pc.y(carrier), c.sprint(i));
         }
@@ -521,6 +525,23 @@ final class OnBallRole {
                 passPower);
     }
 
+    /**
+     * TAC-03 "Forwards: hustle the backs": a forward charges the man on the ball from further (1 for the default
+     * tactic and for every other line).
+     */
+    private double hustle(int i) {
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        if (tk.neutral()) {
+            return 1;
+        }
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        int s = tc.slotOf[c.body[i].slot];
+        if (s == TeamTacticsComponent.NO_SLOT || tc.slot(s).position().getLine() != Position.Line.FORWARD) {
+            return 1;
+        }
+        return 1 + HUSTLE_CHARGE_GAIN * Math.max(0, tk.of(TacticKnobs.Knob.SCREEN_RUNS, tc.slot(s).position()));
+    }
+
     /** B-11: the top of a man's header reach, standing tall and jumping (as {@code ActionSystem} reaches), m. */
     private double jumpTop(SkillComponent sk) {
         return ap.headMaxZ + AiGeometry.lerp(ap.jumpMinM, ap.jumpMaxM, sk.heading + (sk.jumping - sk.heading)
@@ -608,6 +629,18 @@ final class OnBallRole {
                     shotPower);
         }
 
+        // TAC-03: the tactic's utility multipliers for him (the side's, plus his place note); 1 for the default
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        boolean tactic = !tk.neutral();
+        Position at = tactic ? tc.slot(tc.slotOf[b.slot]).position() : null;
+        double mPass = tactic ? 1 + tk.of(TacticKnobs.Knob.PASS_FACTOR, at) : 1;
+        double mLoft = tactic ? Math.max(0, 1 + tk.of(TacticKnobs.Knob.LOFT_UTILITY, at)) : 1;
+        double mClear = tactic ? Math.max(0, 1 + tk.of(TacticKnobs.Knob.CLEAR_UTILITY, at)) : 1;
+        double mDribble = tactic ? Math.max(0, 1 + tk.of(TacticKnobs.Knob.DRIBBLE_FACTOR, at)) : 1;
+        double crossEarly = tactic ? tk.of(TacticKnobs.Knob.CROSS_EARLY, at) : 0;
+        double mCross = Math.max(0, 1 + crossEarly);
+        double switchGain = tactic ? tk.of(TacticKnobs.Knob.CROSS_FIELD_WEIGHT, at) : 0;
+
         // pass, along the ground or lofted
         double wGround = rnd.nextDouble() * p.whim;
         double wLofted = rnd.nextDouble() * p.whim;
@@ -615,7 +648,8 @@ final class OnBallRole {
                 * (1 + p.teamworkPassGain * (sk.teamwork - 0.5)); // B-14: teamwork gives the pass
         int giver = giver(i); // B-14 one-twos: the man who just passed to him gets the return
         double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
-                + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM();
+                + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM()
+                + (tactic ? tk.of(TacticKnobs.Knob.SHORT_PASS_BIAS_M, at) : 0);
         for (int j = 0; j < c.cached; j++) {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j)) {
                 continue;
@@ -650,6 +684,11 @@ final class OnBallRole {
             double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
             double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
+            // TAC-03: the passing game's pass weight, and the cross-field switch ("switch the play")
+            double mSwitch = switchGain != 0 && by * my < 0 && Math.abs(my - by) > hw ? 1 + switchGain : 1;
+            if (tactic) {
+                u *= mPass * mSwitch;
+            }
             if (c.index[j] == giver) {
                 u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
             }
@@ -664,6 +703,9 @@ final class OnBallRole {
             if (dp > 15) {
                 double ul = p.wLoft * tc.instruction.loftGain() * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
                         * (believedOnside ? 1 : p.offsidePassFactor) + (dp > 30 ? simple : 0);
+                if (tactic) {
+                    ul *= mLoft * mSwitch; // TAC-03: pass height, the long game, the switch
+                }
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
             // through ball: into the path of a man running in behind who is onside as the passer sees him
@@ -678,6 +720,9 @@ final class OnBallRole {
                             * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8)
                             * laneT * tech
                             * (dl <= shortM ? 1 : shortM / dl);
+                    if (tactic) {
+                        ut *= mPass;
+                    }
                     if (pb > 0 && ut > stepU) {
                         stepU = ut;
                     }
@@ -688,7 +733,8 @@ final class OnBallRole {
 
         // cross from wide in the last third
         double wCross = rnd.nextDouble() * p.whim;
-        if (fwd > hl - CROSS_FROM_M && Math.abs(by) > CROSS_WIDE_M) {
+        if (fwd > hl - (tactic ? CROSS_FROM_M + CROSS_EARLY_M * crossEarly : CROSS_FROM_M)
+                && Math.abs(by) > CROSS_WIDE_M) { // TAC-03: "middle it early" crosses from further out
             double cx = gx - s * 7;
             double cy = by > 0 ? -2 : 2;
             double cz = 1.7;
@@ -709,6 +755,9 @@ final class OnBallRole {
                 cq = attackersNear(i, gx - s * 9, 0, 12) > 0 ? 1 : 0;
             }
             double u = p.wCross * t.uCross * (0.5 + 0.5 * sk.technique) * (0.3 + 0.7 * cq);
+            if (tactic) {
+                u *= mCross;
+            }
             double cb = plans.bonus(i, ActionIntent.CROSS, -1, false, 0, 0); // S3-05: the channel run's cross
             if (cb > 0 && u > stepU) {
                 stepU = u;
@@ -719,12 +768,13 @@ final class OnBallRole {
         // clear from the own third
         double wClear = rnd.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
-            double u = p.wClear * tc.instruction.loftGain() * t.uClear * (0.25 + pressure) + simple + shoutClear;
+            double u = p.wClear * tc.instruction.loftGain() * t.uClear * (tactic ? mClear : 1) * (0.25 + pressure)
+                    + simple + shoutClear;
             consider(u + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1), ActionIntent.CLEAR, -1, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
             // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
             // (it did from the other half, and rolled dead: ~57 goal kicks a match)
-            consider(0.35 * pressure * t.uClear + simple + shoutClear + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
+            consider(0.35 * pressure * t.uClear * (tactic ? mClear : 1) + simple + shoutClear + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
                     ActionIntent.CLEAR, -1, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
         }
 
@@ -802,8 +852,8 @@ final class OnBallRole {
             dribbleSpeed = Math.max(1.5, dribbleSpeed * roomShare);
         }
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
-        double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * bestV)
-                * (1 - p.dribblePressurePenalty * pressure) * (0.5 + 0.5 * roomShare) + simple;
+        double u = p.wDribble * t.uDribble * (tactic ? mDribble : 1) * dStyle * (0.35 + 0.65 * sk.dribbling)
+                * (0.25 + 0.75 * bestV) * (1 - p.dribblePressurePenalty * pressure) * (0.5 + 0.5 * roomShare) + simple;
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;

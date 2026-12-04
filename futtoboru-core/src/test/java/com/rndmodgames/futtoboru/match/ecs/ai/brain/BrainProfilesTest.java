@@ -24,7 +24,15 @@ class BrainProfilesTest {
     @Test
     void theShippedFileHasFiveProfilesCoveringEveryLineAndStyle() {
         BrainProfiles b = BrainProfiles.loadDefault();
-        assertEquals(5, b.profiles().size());
+        // TAC-03: plus three passing-game profiles (longShort, longRushes) after the five of stage 1
+        assertEquals(8, b.profiles().size());
+        assertEquals(java.util.List.of("dribbling", "combination", "longShort", "longRushes"), b.styles());
+        int rushes = b.styleIndex("longRushes", COMB);
+        assertEquals("longrushes-forward", b.profiles().get(b.indexOf(FORWARD, rushes, DRIB)).id);
+        assertEquals("longrushes-back", b.profiles().get(b.indexOf(HALF, rushes, DRIB)).id);
+        assertEquals("keeper", b.profiles().get(b.indexOf(GOAL, rushes, DRIB)).id); // no keeper profile: club style's
+        assertEquals(COMB, b.styleIndex("combination", COMB)); // a base style is the club style's index
+        assertEquals(DRIB, b.styleIndex(null, DRIB));
         assertEquals("dribbling-forward", id(b, FORWARD, DRIB));
         assertEquals("combination-forward", id(b, FORWARD, COMB));
         assertEquals("half-back", id(b, HALF, DRIB));
@@ -41,6 +49,9 @@ class BrainProfilesTest {
         AiParams p = new AiParams();
         BrainProfiles b = BrainProfiles.loadDefault();
         for (BrainProfile bp : b.profiles()) {
+            if (bp.styleKey != null && bp.style < 0) {
+                continue; // TAC-03: a passing game's profile has its own character
+            }
             for (int r = 0; r < Role.values().length; r++) {
                 assertEquals(p.roleHoldS[r], bp.holdS(r, -1), 0, bp.id + " hold " + Role.of(r));
             }

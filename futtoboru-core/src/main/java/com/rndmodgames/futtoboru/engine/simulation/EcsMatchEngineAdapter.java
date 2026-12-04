@@ -4,6 +4,7 @@ import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
@@ -13,6 +14,11 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCompiler;
+import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEffect;
+import com.rndmodgames.futtoboru.engine.tactics.TacticInstructions;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
@@ -20,6 +26,8 @@ import com.rndmodgames.futtoboru.match.ecs.EcsMatchInput;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
 import com.rndmodgames.futtoboru.match.ecs.TickProfile;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
+import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
@@ -58,6 +66,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   from {@link TickProfiles}; a watched one ({@link #watch}) the {@code watched} profile; a replay the profile it was
  *   played at. The profile goes on the outcome and is saved with the match. ENG-30HZ (FUT-03 A-12 C): the core data
  *   has one clock (30 Hz) for both, so a fixture plays the same match watched or not.
+ * - Tactics (TAC-03): each frozen sheet's tactic, compiled for the season ({@link TacticCompiler}), goes to the engine
+ *   as {@link TacticKnobs} ({@link #tacticsOf}): the steps' ECS knob deltas, the place notes by position and the
+ *   passing game; one entry per in-match order, the order's setting handed to the order. The toss setting decides the
+ *   captain's call ({@link MatchToss#draw(MatchWeather, RandomSource, String, String)}). The default tactic is neutral:
+ *   bit for bit the match before TAC-03.
  */
 public final class EcsMatchEngineAdapter implements MatchEngine {
 
@@ -338,8 +351,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
                 size.lengthM() / 2, size.widthM() / 2);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
-                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder),
-                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder),
+                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics),
+                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics),
                 fixture.neutral(), home.attendance);
     }
 
@@ -355,7 +368,82 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** MATCH-04's toss for this fixture and match stream (the instant result's draw). */
     static MatchToss tossOf(MatchFixture fixture, RandomSource rng) {
-        return MatchToss.draw(fixture.weather(), rng.fork("toss"));
+        return MatchToss.draw(fixture.weather(), rng.fork("toss"), tossStep(fixture.homeSheet(), fixture),
+                tossStep(fixture.awaySheet(), fixture)); // TAC-03: the captains' toss orders
+    }
+
+    /** TAC-03: the toss step a frozen sheet's tactic plays (null: the captain decides). */
+    static String tossStep(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        return sheet == null ? null : compiled(sheet, fixture).step("toss");
+    }
+
+    /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
+    static TacticEffect compiled(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        return TacticCompiler.compile(sheet.getTactic(),
+                TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism())); // TAC-13 gates via TacticEra
+    }
+
+    /** The passing games the club styles already are (no brain profile of their own needed). */
+    private static final String COMBINATION_STEP = "combination", DRIBBLING_STEP = "dribbling";
+
+    /**
+     * TAC-03: a sheet's tactic for the engine, one entry per {@link TeamInstruction} (ordinal): entry 0 the tactic as
+     * picked; entry k with order k's setting left to the order, which plays its own B-17 numbers for that setting (so
+     * an order changes the active step, and the default tactic with any order plays as before). Every entry of the
+     * default tactic is {@link TacticKnobs#NEUTRAL}.
+     */
+    static List<TacticKnobs> tacticsOf(com.rndmodgames.futtoboru.data.Tactic tactic, TacticEffect effect,
+            TacticCatalogue catalogue) {
+        List<TacticKnobs> out = new ArrayList<>(TeamInstruction.values().length);
+        for (TeamInstruction order : TeamInstruction.values()) {
+            String ref = TacticInstructions.step(order);
+            String freed = ref == null ? null : ref.substring(0, ref.indexOf(':'));
+            out.add(knobsOf(tactic, effect, catalogue, freed));
+        }
+        return out;
+    }
+
+    /** TAC-03: the engine's knobs of a compiled tactic, setting {@code freed} (may be null) left out. */
+    static TacticKnobs knobsOf(com.rndmodgames.futtoboru.data.Tactic tactic, TacticEffect effect,
+            TacticCatalogue catalogue, String freed) {
+        Map<String, Double> team = new TreeMap<>();
+        for (TacticCatalogue.Setting setting : catalogue.settings()) {
+            if (setting.id().equals(freed)) {
+                continue;
+            }
+            TacticCatalogue.Step step = catalogue.step(setting.id(), effect.step(setting.id()));
+            if (step == null) {
+                continue;
+            }
+            for (Map.Entry<String, Double> k : step.ecs().knobs().entrySet()) {
+                team.merge(k.getKey(), k.getValue(), Double::sum);
+            }
+        }
+        Map<Position, Map<String, Double>> notes = new TreeMap<>();
+        if (tactic != null) {
+            for (Map.Entry<String, String> n : tactic.getNotes().entrySet()) {
+                TacticCatalogue.PlaceNote note = catalogue.placeNote(n.getValue());
+                Position at = positionOf(n.getKey());
+                if (note != null && at != null && note.positions().contains(at)) {
+                    notes.put(at, note.knobs());
+                }
+            }
+        }
+        String passing = Tactic_PASSING.equals(freed) ? null : effect.step(Tactic_PASSING);
+        if (COMBINATION_STEP.equals(passing) || DRIBBLING_STEP.equals(passing)) {
+            passing = null; // the club style's own profiles
+        }
+        return TacticKnobs.of(team, notes, passing, effect.ecsPlans());
+    }
+
+    private static final String Tactic_PASSING = com.rndmodgames.futtoboru.data.Tactic.PASSING;
+
+    private static Position positionOf(String name) {
+        try {
+            return Position.valueOf(name);
+        } catch (IllegalArgumentException e) {
+            return null;
+        }
     }
 
     /**
@@ -393,7 +481,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         EcsMatchInput.Toss.Choice choice = toss.choice() == MatchToss.Choice.WIND_FIRST
                 ? EcsMatchInput.Toss.Choice.WIND_FIRST
                 : toss.choice() == MatchToss.Choice.WIND_LATER ? EcsMatchInput.Toss.Choice.WIND_LATER
-                        : EcsMatchInput.Toss.Choice.OTHER;
+                        : toss.choice() == MatchToss.Choice.KICK_OFF ? EcsMatchInput.Toss.Choice.KICK_OFF
+                                : EcsMatchInput.Toss.Choice.OTHER;
         return new EcsMatchInput.Toss(toss.homeWon() ? Team.HOME : Team.AWAY, choice);
     }
 
@@ -427,14 +516,17 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final int attendance;
         /** ECS-PEN-TAKER: sheet slots in penalty-taking order ({@link #penaltyOrder}); empty before 1891. */
         final List<Integer> penaltyOrder;
+        /** TAC-03: the sheet's tactic for the engine, by order ({@link #tacticsOf}). */
+        final List<TacticKnobs> tactics;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
-                List<Integer> penaltyOrder) {
+                List<Integer> penaltyOrder, List<TacticKnobs> tactics) {
             this.sheet = sheet;
             this.style = style;
             this.personIds = personIds;
             this.attendance = attendance;
             this.penaltyOrder = penaltyOrder;
+            this.tactics = tactics;
         }
 
         /**
@@ -450,8 +542,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                         away.sheet, away.style));
             }
             return new Eleven[] {
-                    new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder),
-                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder) };
+                    new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
+                            home.tactics),
+                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
+                            away.tactics) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -468,7 +562,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
-                    expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture));
+                    expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
+                    tacticsOf(gameSheet.getTactic(), compiled(gameSheet, fixture), TacticCatalogue.loadDefault()));
         }
     }
 

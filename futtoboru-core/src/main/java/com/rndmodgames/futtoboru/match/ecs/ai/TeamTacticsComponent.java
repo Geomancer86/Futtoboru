@@ -56,6 +56,23 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      * still on the field takes it. Empty: the nearest outfielder. Fixed before kick-off (an input, not hashed).
      */
     public int[] penaltyOrder = new int[0];
+    /**
+     * TAC-03: the side's tactic as the engine plays it, by {@link TeamInstruction} ordinal: entry 0 is the tactic
+     * picked before the match; entry k the same tactic with order k's setting handed to the order (the order sets
+     * that setting's step and plays it through its own B-17 numbers), so an order changes the active step. Fixed
+     * before kick-off (an input); the one in force is hashed through {@link #knobs()} when not neutral.
+     */
+    private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
+    /** TAC-03: a style order was put in force: the brain profiles follow the ordered style, not the passing game. */
+    public boolean styleOrdered;
+
+    private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
+
+    private static TacticKnobs[] neutralOrders() {
+        TacticKnobs[] n = new TacticKnobs[TeamInstruction.values().length];
+        java.util.Arrays.fill(n, TacticKnobs.NEUTRAL);
+        return n;
+    }
 
     public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends) {
         this(team, shape, style, ends, null);
@@ -105,6 +122,41 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     /** ENG-NVN: original slot of the man keeping goal now, -1 when nobody does. */
     public int keeperPlayer() {
         return lineup.keeper() ? playerIn(0) : -1;
+    }
+
+    /**
+     * TAC-03: sets the side's tactic by order ({@link TeamInstruction} ordinal; null or short: the missing entries
+     * play the first one, or neutral). Before kick-off only.
+     */
+    public void setTactics(TacticKnobs[] byOrder) {
+        if (byOrder == null || byOrder.length == 0) {
+            tacticByOrder = NEUTRAL_ORDERS;
+            return;
+        }
+        TacticKnobs[] t = new TacticKnobs[TeamInstruction.values().length];
+        for (int k = 0; k < t.length; k++) {
+            TacticKnobs v = k < byOrder.length ? byOrder[k] : null;
+            t[k] = v != null ? v : byOrder[0] != null ? byOrder[0] : TacticKnobs.NEUTRAL;
+        }
+        tacticByOrder = t;
+    }
+
+    /** TAC-03: the tactic in force now (the picked one with the order in force). */
+    public TacticKnobs knobs() {
+        return tacticByOrder[instruction.ordinal()];
+    }
+
+    /** TAC-03: the tactic picked before the match (no order). */
+    public TacticKnobs pickedTactic() {
+        return tacticByOrder[0];
+    }
+
+    /**
+     * TAC-03: the brain style key the side's men play by: the passing game's when it has profiles of its own and no
+     * style order was put in force; null: the style's own.
+     */
+    public String brainStyle() {
+        return styleOrdered ? null : knobs().passing();
     }
 
     /** Read only (view): the shape held for the next dead ball, null when none. */
@@ -166,6 +218,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         if (pendingStyle != null) {
             style = pendingStyle;
             pendingStyle = null;
+            styleOrdered = true;
         }
         if (pendingInstruction != null) {
             instruction = pendingInstruction;
@@ -319,6 +372,13 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
             h.mix("tac.instruction", instruction.ordinal());
+        }
+        TacticKnobs tk = knobs();
+        if (!tk.neutral()) { // TAC-03: the default tactic hashes as before
+            tk.hashInto(h);
+            if (styleOrdered) {
+                h.mix("tac.styleOrdered", 1);
+            }
         }
     }
 }

@@ -34,7 +34,12 @@ public final class BrainProfiles {
     private static final double[] KNOB_MAX = {1.5, 1.5, 1.5, 1.5, 30, 30, 1.5, 1.5, 1.5, 1, 1, 3, 1};
 
     private static final String[] LINES = {"GOAL", "BACK", "HALF", "FORWARD"};
-    private static final String[] STYLES = {"dribbling", "combination"};
+    /**
+     * The club styles every line needs a profile for ({@code TeamStyle} order). TAC-03: a profile may also name a
+     * passing game of the tactics catalogue ("longShort", "longRushes"...): a side playing it uses that profile where
+     * one serves its line, else its club style's.
+     */
+    private static final List<String> BASE_STYLES = List.of("dribbling", "combination");
 
     /** Nothing set: every phase and every man on the engine defaults. */
     public static final BrainProfiles NONE = new BrainProfiles(emptyPhases(), List.of());
@@ -42,8 +47,10 @@ public final class BrainProfiles {
     /** Knob overrides by phase ordinal, NaN = engine default. */
     private final double[][] phases;
     private final List<BrainProfile> profiles;
+    /** The style keys: the base styles, then the passing games the profiles name, in file order. */
+    private final List<String> styles;
     /** [line][style] -> profile index, -1 none. */
-    private final int[][] byLineStyle = new int[LINES.length][STYLES.length];
+    private final int[][] byLineStyle;
     /** B-08: the marking duties ({@code marking} block), {@link MarkingDuties#NONE} without one. */
     private final MarkingDuties marking;
 
@@ -58,17 +65,29 @@ public final class BrainProfiles {
             this.phases[k] = phases[k].clone();
         }
         this.profiles = List.copyOf(profiles);
+        List<String> keys = new ArrayList<>(BASE_STYLES);
+        for (BrainProfile bp : this.profiles) {
+            if (bp.styleKey != null && !keys.contains(bp.styleKey)) {
+                keys.add(bp.styleKey);
+            }
+        }
+        this.styles = List.copyOf(keys);
+        this.byLineStyle = new int[LINES.length][styles.size()];
         for (int[] row : byLineStyle) {
             Arrays.fill(row, -1);
         }
         for (int p = 0; p < this.profiles.size(); p++) {
             BrainProfile bp = this.profiles.get(p);
+            int own = bp.styleKey == null ? -1 : styles.indexOf(bp.styleKey);
             for (int l = 0; l < LINES.length; l++) {
-                for (int s = 0; s < STYLES.length; s++) {
-                    if (bp.lines[l] && (bp.style < 0 || bp.style == s)) {
+                for (int s = 0; s < styles.size(); s++) {
+                    // "any" serves the base styles only: a passing game falls back to its side's club style
+                    boolean serves = own < 0 ? s < BASE_STYLES.size() : own == s;
+                    if (bp.lines[l] && serves) {
                         if (byLineStyle[l][s] >= 0) {
                             throw new IllegalArgumentException("brains.json: two profiles for " + LINES[l] + " "
-                                    + STYLES[s] + " (" + this.profiles.get(byLineStyle[l][s]).id + ", " + bp.id + ")");
+                                    + styles.get(s) + " (" + this.profiles.get(byLineStyle[l][s]).id + ", " + bp.id
+                                    + ")");
                         }
                         byLineStyle[l][s] = p;
                     }
@@ -101,9 +120,38 @@ public final class BrainProfiles {
         return marking;
     }
 
-    /** The profile index for a slot line and club style (ordinals), -1 when no profile serves them. */
+    /** The profile index for a slot line and style index ({@link #styleIndex}), -1 when no profile serves them. */
     public int indexOf(int line, int style) {
         return byLineStyle[line][style];
+    }
+
+    /**
+     * TAC-03: the profile index for a line of a side playing style index {@code style}, falling back to its club
+     * style ({@code TeamStyle} ordinal) where no profile of that passing game serves the line.
+     */
+    public int indexOf(int line, int style, int clubStyle) {
+        int k = byLineStyle[line][style];
+        return k >= 0 || style == clubStyle ? k : byLineStyle[line][clubStyle];
+    }
+
+    /**
+     * TAC-03: the style index of a passing game key (a profile style of the file), else of the club style
+     * ({@code TeamStyle} ordinal). Null key: the club style.
+     */
+    public int styleIndex(String key, int clubStyle) {
+        if (key != null) {
+            for (int s = BASE_STYLES.size(); s < styles.size(); s++) {
+                if (styles.get(s).equals(key)) {
+                    return s;
+                }
+            }
+        }
+        return clubStyle;
+    }
+
+    /** TAC-03: the style keys (the base styles first, then the passing games the profiles name). */
+    public List<String> styles() {
+        return styles;
     }
 
     /** The knob value {@code k} of a phase, or {@code fallback} when the file leaves it out. */
@@ -139,9 +187,10 @@ public final class BrainProfiles {
         BrainProfiles b = new BrainProfiles(phases, list, MarkingDuties.parse(root.get("marking")));
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
-                for (int s = 0; s < STYLES.length; s++) {
+                for (int s = 0; s < BASE_STYLES.size(); s++) {
                     if (b.byLineStyle[l][s] < 0) {
-                        throw new IllegalArgumentException("brains.json: no profile for " + LINES[l] + " " + STYLES[s]);
+                        throw new IllegalArgumentException("brains.json: no profile for " + LINES[l] + " "
+                                + BASE_STYLES.get(s));
                     }
                 }
             }
@@ -165,10 +214,11 @@ public final class BrainProfiles {
             lines[idx] = true;
         }
         String st = v.getString("style", "any");
-        int style = "any".equals(st) ? -1 : Arrays.asList(STYLES).indexOf(st);
-        if (style < 0 && !"any".equals(st)) {
-            throw new IllegalArgumentException("brains.json: profile " + id + ": unknown style " + st);
+        if (st.isBlank() || !st.chars().allMatch(Character::isLetterOrDigit)) {
+            throw new IllegalArgumentException("brains.json: profile " + id + ": bad style " + st);
         }
+        int style = "any".equals(st) ? -1 : BASE_STYLES.indexOf(st);
+        String styleKey = "any".equals(st) ? null : st;
         double[] hold = e.holdS.clone();
         JsonValue h = v.get("hold");
         for (JsonValue k = h == null ? null : h.child; k != null; k = k.next) {
@@ -205,7 +255,7 @@ public final class BrainProfiles {
         JsonValue duty = v.get("duty");
         double trackBack = duty != null && duty.has("trackBack") ? range(duty.get("trackBack"), 0, 1,
                 id + ".duty.trackBack") : 0;
-        return new BrainProfile(id, lines, style, hold, hy, stick, hold2, u, plans, trackBack);
+        return new BrainProfile(id, lines, style, styleKey, hold, hy, stick, hold2, u, plans, trackBack);
     }
 
     private static double[][] emptyPhases() {

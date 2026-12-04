@@ -486,7 +486,8 @@ public final class MatchWatchView {
 
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
     private PreMatchScene buildIntro(Futtoboru game) {
-        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff());
+        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff(),
+                live.tossWinner());
         // E-21-CROWD: the tickets sold for this match over the ground's capacity decide how full the stands are
         int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
                 : live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;

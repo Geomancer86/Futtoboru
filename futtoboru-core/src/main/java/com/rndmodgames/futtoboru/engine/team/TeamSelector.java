@@ -128,6 +128,9 @@ public final class TeamSelector {
         TeamSheet best = null;
         double bestOverall = -1;
         for (TeamShape shape : TeamShape.values()) {
+            if (!shape.usualPick()) {
+                continue; // TAC-03: the one-back shape is the secretary's gamble, never a committee's pick
+            }
             TeamSheet sheet = pick(clubId, shape, ClubStyle.COMBINATION, available, form);
             sheet.setStyle(TeamStrength.bestStyle(sheet, squad));
             double overall = TeamStrength.of(sheet, squad).overall();

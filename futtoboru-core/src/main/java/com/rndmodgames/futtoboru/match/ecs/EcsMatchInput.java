@@ -62,7 +62,12 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
             /** against the wind first, to have it after the interval */
             WIND_LATER,
             /** an end for some other reason: the engine draws which */
-            OTHER
+            OTHER,
+            /**
+             * TAC-03: he took the kick-off instead ("the winner picks kick-off or ends"): the loser chooses ends and
+             * takes the wind at his back first; the winner's side kicks off
+             */
+            KICK_OFF
         }
 
         public Toss {
@@ -79,18 +84,33 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
      *                     penalty man first, then the fallback by the game's rule); the first man of it still on the
      *                     field takes the kick. Empty: the nearest outfielder takes it, as before the order existed.
      */
-    public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
+    public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+            java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
 
         public Side {
             if (sheet == null || style == null) {
                 throw new IllegalArgumentException("sheet and style are required");
             }
+            tactics = tactics == null ? java.util.List.of() : java.util.List.copyOf(tactics);
             penaltyOrder = penaltyOrder == null ? java.util.List.of() : java.util.List.copyOf(penaltyOrder);
             for (int s : penaltyOrder) {
                 if (s < 0 || s > 10) {
                     throw new IllegalArgumentException("penalty slot " + s);
                 }
             }
+        }
+
+        /** The default tactic (TAC-03: every knob neutral). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
+            this(sheet, style, penaltyOrder, null);
+        }
+
+        /**
+         * TAC-03: the same side playing {@code tactics} (by {@code TeamInstruction} ordinal: entry 0 the picked
+         * tactic, entry k with order k in force; a shorter list repeats entry 0).
+         */
+        public Side withTactics(java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
+            return new Side(sheet, style, penaltyOrder, tactics);
         }
 
         /** A side with no penalty order (the nearest outfielder takes a penalty kick). */

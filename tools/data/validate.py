@@ -1863,7 +1863,7 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING")
-TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN")
+TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX")
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -1984,8 +1984,9 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, f"unknown group `{s.get('group')}`")
         text_key(s.get("labelKey"), w, "labelKey")
         st = s.get("steps")
-        if not isinstance(st, list) or not 2 <= len(st) <= 4:
-            rep.error(w, "`steps` must list 2 to 4 steps")
+        most = 6 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations, not notches
+        if not isinstance(st, list) or not 2 <= len(st) <= most:
+            rep.error(w, f"`steps` must list 2 to {most} steps")
             st = st if isinstance(st, list) else []
         ids = [p.get("id") for p in st if isinstance(p, dict)]
         if s.get("default") in ids:
@@ -2320,14 +2321,15 @@ def check_engine_brains(data, where: str, rep: Report):
             rep.error(w, f"`lines` must be a non-empty list of {BRAIN_LINES}")
             lines = []
         style = p.get("style", "any")
-        if style != "any" and style not in BRAIN_STYLES:
-            rep.error(w, f"`style` must be one of {BRAIN_STYLES} or `any`")
+        # TAC-03: a profile may serve a passing game of tactics/options.json (a step id such as `longRushes`); a side
+        # playing it falls back to its club style's profile on a line with none of its own
+        if style != "any" and style not in BRAIN_STYLES and not (isinstance(style, str) and style.isalnum()):
+            rep.error(w, f"`style` must be one of {BRAIN_STYLES}, `any` or a passing step id")
         for line in lines:
-            for s in BRAIN_STYLES:
-                if style in ("any", s):
-                    if (line, s) in served:
-                        rep.error(w, f"a second profile for {line} {s} (also `{served[(line, s)]}`)")
-                    served[(line, s)] = pid
+            for s in (BRAIN_STYLES if style == "any" else [style]):
+                if (line, s) in served:
+                    rep.error(w, f"a second profile for {line} {s} (also `{served[(line, s)]}`)")
+                served[(line, s)] = pid
         for block, keys, lo, hi in (("hold", BRAIN_ROLES, 0, 10), ("hysteresis", BRAIN_HYSTERESIS, 0, 10),
                                     ("utility", BRAIN_UTILITY, 0, 3), ("duty", {"trackBack"}, 0, 1)):
             b = p.get(block, {})

@@ -136,8 +136,12 @@ final class SupportSpots {
                 used[m] = true;
             }
         }
-        if (p.goalmouth && bxT > hl - p.crossZoneM && Math.abs(by) > p.crossWideM) {
-            goalmouth(ph, t, s, bx, by, snap, useSnap, tick);
+        // TAC-03 "Rush the keeper: always": the goalmouth (and its rusher) whenever the ball is in the cross zone,
+        // not only out wide; "no": the posts are taken but nobody is sent at the keeper
+        TacticKnobs tk = tc.knobs();
+        double rushOrder = tk.neutral() ? 0 : tk.value(TacticKnobs.Knob.CHARGE_KEEPER_RANGE);
+        if (p.goalmouth && bxT > hl - p.crossZoneM && (Math.abs(by) > p.crossWideM || rushOrder > 0)) {
+            goalmouth(ph, t, s, bx, by, snap, useSnap, tick, rushOrder > -RUSH_OFF_M);
             return;
         }
         // the grid, in fixed order (columns upfield, rows across)
@@ -207,8 +211,11 @@ final class SupportSpots {
     }
 
     /** B-10: near post, far post and the man who rushes the keeper. */
+    /** TAC-03 (placeholder D30): a keeper-charge range ordered this far down means nobody rushes the keeper. */
+    static final double RUSH_OFF_M = 2;
+
     private void goalmouth(TeamPhaseComponent ph, int t, int s, double bx, double by, double[] snap, boolean useSnap,
-            long tick) {
+            long tick, boolean rushHim) {
         double side = by >= 0 ? 1 : -1;
         double px = s * (c.hl - p.postDepthM);
         int near = assign(t, px, side * p.nearPostM, snap, useSnap, true);
@@ -222,7 +229,7 @@ final class SupportSpots {
         }
         int k = c.tactics[1 - t].keeperPlayer();
         int keeper = k < 0 ? -1 : c.member[1 - t][k];
-        if (keeper < 0 || !c.onField(keeper)) {
+        if (keeper < 0 || !c.onField(keeper) || !rushHim) {
             return;
         }
         double kx = useSnap ? snap[4 * keeper] : c.body[keeper].x;
