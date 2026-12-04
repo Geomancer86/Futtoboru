@@ -448,6 +448,9 @@ public class GameData {
         // VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years from..to)
         spec("vice_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // TR-1 (D30): one training tuning number for an era (season start years from..to); `text` for a name (a district)
+        spec("training_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "text", "str", "from",
+                "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CALL-UP (D44): an international match day; a capped man is called away from his club that day
         spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
                 "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -516,6 +519,7 @@ public class GameData {
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
+        PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
         PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
@@ -1997,6 +2001,7 @@ public class GameData {
             checkInfluenza(v, where);
             return;
         case "vice_tuning":
+        case "training_tuning":
             checkSourced(v, where);
             if (v.has("to") && v.getInt("to", 0) < v.getInt("from", 0)) {
                 report.error(where, "`to` is before `from`");

@@ -91,7 +91,12 @@ public final class TrainingMethods {
             double spree) {
     }
 
-    private static final Map<String, List<Method>> METHODS = methods();
+    private static final String G = "methods";
+    private static final String R = "regime";
+    /** TR-1: the code defaults; {@code training/tuning.json} (group methods) overrides them by era. */
+    static final Map<String, List<Method>> DEFAULTS = methods();
+    private static volatile long builtAt = -1;
+    private static volatile Map<String, List<Method>> built = DEFAULTS;
 
     private TrainingMethods() {
     }
@@ -125,14 +130,86 @@ public final class TrainingMethods {
         return m;
     }
 
+    private static Method tuned(Method d) {
+        String i = d.id();
+        return new Method(i, d.kind(), (int) Math.round(TrainingTuning.num(G, i + "-from", d.from())),
+                (int) Math.round(TrainingTuning.num(G, i + "-cost-pence", d.costPence())),
+                TrainingTuning.num(G, i + "-condition", d.condition()), TrainingTuning.num(G, i + "-sharp", d.sharp()),
+                TrainingTuning.num(G, i + "-spirits", d.spirits()), TrainingTuning.num(G, i + "-gain", d.gain()),
+                TrainingTuning.num(G, i + "-drift", d.drift()), TrainingTuning.num(G, i + "-injury", d.injury()),
+                TrainingTuning.num(G, i + "-spree", d.spree()),
+                (int) Math.round(TrainingTuning.num(G, i + "-min-skill", d.minSkill())));
+    }
+
+    private static Map<String, List<Method>> table() {
+        long now = TrainingTuning.stamp();
+        if (now != builtAt) {
+            Map<String, List<Method>> m = new LinkedHashMap<>();
+            for (Map.Entry<String, List<Method>> e : DEFAULTS.entrySet()) {
+                List<Method> l = new ArrayList<>();
+                for (Method d : e.getValue()) {
+                    l.add(tuned(d));
+                }
+                m.put(e.getKey(), List.copyOf(l));
+            }
+            built = m;
+            builtAt = now;
+        }
+        return built;
+    }
+
     /** @return the methods of that kind in data order (the neutral one is the one the era's week already is) */
     public static List<Method> of(String kind) {
-        return METHODS.getOrDefault(kind, List.of());
+        return table().getOrDefault(kind, List.of());
+    }
+
+    /** @return the ids of every method (the code's list; the data tunes their numbers, not which exist) */
+    public static List<String> ids() {
+        List<String> out = new ArrayList<>();
+        for (List<Method> l : DEFAULTS.values()) {
+            for (Method m : l) {
+                out.add(m.id());
+            }
+        }
+        return out;
+    }
+
+    /** @return the placeholder of the regime group: wage per man a day away, pence */
+    public static int wagePencePerManDay() {
+        return (int) Math.round(TrainingTuning.num(R, "wage-pence-per-man-day", WAGE_PENCE_PER_MAN_DAY));
+    }
+
+    private static double aiPurseShare() {
+        return TrainingTuning.num(R, "ai-purse-share", AI_PURSE_SHARE);
+    }
+
+    private static double unknownShare() {
+        return TrainingTuning.num(R, "unknown-share", UNKNOWN_SHARE);
+    }
+
+    private static double spreeCost() {
+        return TrainingTuning.num(R, "spree-cost", SPREE_COST);
+    }
+
+    private static double spreeSpirits() {
+        return TrainingTuning.num(R, "spree-spirits", SPREE_SPIRITS);
+    }
+
+    private static double awaySpiritsPerDay() {
+        return TrainingTuning.num(R, "away-spirits-per-day", AWAY_SPIRITS_PER_DAY);
+    }
+
+    private static double awaySharpPerDay() {
+        return TrainingTuning.num(R, "away-sharp-per-day", AWAY_SHARP_PER_DAY);
+    }
+
+    private static double spreeWatch() {
+        return TrainingTuning.num(R, "spree-watch", SPREE_WATCH);
     }
 
     /** @return the method with that id, or null */
     public static Method byId(String id) {
-        for (List<Method> list : METHODS.values()) {
+        for (List<Method> list : table().values()) {
             for (Method m : list) {
                 if (m.id().equals(id)) {
                     return m;
@@ -220,7 +297,7 @@ public final class TrainingMethods {
         }
         double s = Training.trainerScale(game, club,
                 BALL.equals(m.kind()) ? TrainingRules.TECHNICAL : TrainingRules.PHYSICAL, rules);
-        return knows(game, club, m) ? s : s * UNKNOWN_SHARE;
+        return knows(game, club, m) ? s : s * unknownShare();
     }
 
     /** @return the club's regime in that year, scaled by its trainer (the same for every man, every day) */
@@ -341,8 +418,8 @@ public final class TrainingMethods {
             return;
         }
         double s = Training.trainerScale(game, club, TrainingRules.PHYSICAL, rules);
-        Spirits.shift(p, AWAY_SPIRITS_PER_DAY * s * spiritsMul);
-        sharpen(p, AWAY_SHARP_PER_DAY * s, day);
+        Spirits.shift(p, awaySpiritsPerDay() * s * spiritsMul);
+        sharpen(p, awaySharpPerDay() * s, day);
     }
 
     /**
@@ -357,8 +434,8 @@ public final class TrainingMethods {
         double chance = spreeChance(game, club, weekId, day.getYear(), rules);
         for (Player p : club.getPlayers()) {
             if (p != null && Availability.isAvailable(p) && rng.nextDouble() < chance) {
-                Training.setCondition(p, Training.conditionOf(p, rules) - SPREE_COST);
-                Spirits.shift(p, SPREE_SPIRITS);
+                Training.setCondition(p, Training.conditionOf(p, rules) - spreeCost());
+                Spirits.shift(p, spreeSpirits());
                 out.add(p);
             }
         }
@@ -374,7 +451,7 @@ public final class TrainingMethods {
         int skill = Training.trainerSkill(game, club, TrainingRules.PHYSICAL);
         double f = skill < 0 ? 0 : Math.max(0, Math.min(1, (skill - StaffJudgement.MIN)
                 / (double) (StaffJudgement.MAX - StaffJudgement.MIN)));
-        return base * drink * (1 - SPREE_WATCH * f);
+        return base * drink * (1 - spreeWatch() * f);
     }
 
     // ------------------------------------------------------------------------------------------------ the advice
@@ -441,7 +518,7 @@ public final class TrainingMethods {
     public static Map<String, String> adviceFor(SaveGame game, Club club, int year, String profile) {
         double balance = club.getClubBalance() != null ? club.getClubBalance().doubleValue() : 0;
         // FIX-AIDEBT3: a pound is 240 pence (it was reckoned at 100, a purse of 0.42 % of the balance)
-        return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * AI_PURSE_SHARE
+        return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * aiPurseShare()
                 * TrainingProfiles.purseTimes(profile))), TrainingProfiles.skipKinds(profile), profile);
     }
 

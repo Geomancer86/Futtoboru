@@ -492,6 +492,11 @@ SPECS = {
     "vice_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # TR-1 (D30): one training tuning number for an era; `text` carries a name (a district) where the value is not a number
+    "training_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                        "text": ("str", False), "from": ("int", True), "to": ("int", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
@@ -528,6 +533,7 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
+    "training/tuning.json": ("training_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
@@ -1058,15 +1064,23 @@ TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "
 TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
 
 
-def check_vice_tuning(data, where: str, rep: Report):
+TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
+
+
+def check_training_tuning(data, where: str, rep: Report):
+    """TR-1: as check_vice_tuning, for the training groups."""
+    check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
+
+
+def check_vice_tuning(data, where: str, rep: Report, groups=TUNING_GROUPS):
     """VH-2a: a known group; the id is `<group>-<key>-<from>` and stable; every number a `placeholder` (D30, gameplay
     tuning); from <= to; the eras of one group+key do not overlap and cover the 1.0 seasons without a gap."""
     seen = set()
     eras: dict[tuple, list] = {}
     for r, w in recs(data, where):
         check_sourced(r, w, rep)
-        if r.get("group") not in TUNING_GROUPS:
-            rep.error(f"{w}.group", f"must be one of {', '.join(TUNING_GROUPS)}")
+        if r.get("group") not in groups:
+            rep.error(f"{w}.group", f"must be one of {', '.join(groups)}")
         if r.get("confidence") != "placeholder":
             rep.error(f"{w}.confidence", "a tuning number is `placeholder` (D30) until a source is found")
         if r.get("id") in seen:
@@ -1348,6 +1362,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
+               "training/tuning.json": check_training_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,

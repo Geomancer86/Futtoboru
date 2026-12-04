@@ -33,14 +33,14 @@ public final class MethodArrivals {
     private static final String NEWS = "training_method_news_";
 
     /** placeholder (D30): where a method began (a pool region id); a method not listed has no district and no lag */
-    private static final Map<String, String> ORIGIN = Map.of(
+    static final Map<String, String> ORIGIN = Map.of(
             "massage", "lancashire",
             "swedish-drill", "sheffield",
             "scientific-diet", "birmingham",
             "ball-much", "lancashire");
 
     /** placeholder (D30): rough centre of each district (latitude, longitude) for the lag */
-    private static final Map<String, double[]> CENTRE = Map.ofEntries(
+    static final Map<String, double[]> CENTRE = Map.ofEntries(
             Map.entry("lancashire", new double[] { 53.8, -2.6 }), Map.entry("liverpool", new double[] { 53.4, -3.0 }),
             Map.entry("birmingham", new double[] { 52.5, -2.0 }),
             Map.entry("derby-nottingham", new double[] { 52.9, -1.3 }),
@@ -59,12 +59,30 @@ public final class MethodArrivals {
     static final int FAST = 0;
     static final int LATE = 2;
 
+    private static final String G = "arrivals";
+
     private MethodArrivals() {
+    }
+
+    /** TR-1: the district's centre (data, else the code's); null when unknown */
+    private static double[] centreOf(String district) {
+        double[] d = CENTRE.get(district);
+        double lat = TrainingTuning.num(G, "centre-" + district + "-lat", d != null ? d[0] : Double.NaN);
+        double lon = TrainingTuning.num(G, "centre-" + district + "-lon", d != null ? d[1] : Double.NaN);
+        return Double.isNaN(lat) || Double.isNaN(lon) ? null : new double[] { lat, lon };
+    }
+
+    private static int fast() {
+        return (int) Math.round(TrainingTuning.num(G, "delay-fast", FAST));
+    }
+
+    private static int late() {
+        return (int) Math.round(TrainingTuning.num(G, "delay-late", LATE));
     }
 
     /** @return the pool region id where the method began, or null */
     public static String originOf(TrainingMethods.Method m) {
-        return ORIGIN.get(m.id());
+        return TrainingTuning.text(G, "origin-" + m.id(), ORIGIN.get(m.id()));
     }
 
     /** @return the club's district id (its pool region), or null when unknown (no recruitment data in a bare test) */
@@ -92,13 +110,15 @@ public final class MethodArrivals {
     public static int lagYears(Club club, TrainingMethods.Method m) {
         String from = originOf(m);
         String here = districtOf(club);
-        double[] a = from != null ? CENTRE.get(from) : null;
-        double[] b = here != null ? CENTRE.get(here) : null;
+        double[] a = from != null ? centreOf(from) : null;
+        double[] b = here != null ? centreOf(here) : null;
         if (a == null || b == null) {
             return 0;
         }
         double km = km(a, b);
-        return km < NEAR_KM ? 0 : km < MID_KM ? 1 : 2;
+        return km < TrainingTuning.num(G, "near-km", NEAR_KM) ? (int) Math.round(TrainingTuning.num(G, "lag-near", 0))
+                : km < TrainingTuning.num(G, "mid-km", MID_KM) ? (int) Math.round(TrainingTuning.num(G, "lag-mid", 1))
+                : (int) Math.round(TrainingTuning.num(G, "lag-far", 2));
     }
 
     private static double km(double[] a, double[] b) {
@@ -132,11 +152,11 @@ public final class MethodArrivals {
         boolean strain = strain(m);
         switch (profile) {
         case TrainingProfiles.HARD:
-            return strain ? FAST : LATE;
+            return strain ? fast() : late();
         case TrainingProfiles.CAREFUL:
-            return strain ? LATE : FAST;
+            return strain ? late() : fast();
         default:
-            return LATE; // thrifty: late for everything
+            return late(); // thrifty: late for everything
         }
     }
 

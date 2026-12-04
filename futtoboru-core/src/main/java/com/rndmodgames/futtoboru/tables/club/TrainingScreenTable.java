@@ -710,10 +710,10 @@ public class TrainingScreenTable extends VisTable {
         if (q != null) {
             vote = q.needsVote()
                     ? LanguageModLoader.format("training_week_vote",
-                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)),
+                            Money.format(Shortlists.pounds(AwayVenues.committeeBandPence())),
                             text(Motions.forecastBooking(club, q.totalPence())))
                     : LanguageModLoader.format("training_week_no_vote",
-                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)));
+                            Money.format(Shortlists.pounds(AwayVenues.committeeBandPence())));
         }
         return LanguageModLoader.format("training_week_detail", days,
                 tier != null ? Money.format(Shortlists.pounds(tier.perManDayPence())) : "-",
