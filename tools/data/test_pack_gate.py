@@ -57,6 +57,8 @@ def test_exact_birth_and_placeholder_rules():
     assert not pack_gate.exact_birth({"born": "1865-01-01"})
     assert pack_gate.is_placeholder({"id": "x-1865", "born": "1865", "confidence": "unverified"})
     assert pack_gate.is_placeholder({"id": "y-1870", "born": "1870-02-02", "confidence": "placeholder"})
+    # a legacy -1865 id whose birth was corrected is not a placeholder
+    assert not pack_gate.is_placeholder({"id": "john-gillespie-1865", "born": "1873", "confidence": "unverified"})
     assert not pack_gate.is_placeholder({"id": "y-1870", "born": "1870-02-02", "confidence": "unverified"})
 
 

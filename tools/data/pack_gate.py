@@ -82,8 +82,10 @@ def exact_birth(p: dict) -> bool:
 
 
 def is_placeholder(p: dict) -> bool:
+    # The birth decides, not the id: many "-1865" ids already carry a corrected real birth (e.g. 1873) and keep the
+    # old suffix; a man is a placeholder only if marked so or his birth is still the bare 1865 placeholder year.
     b = str(p.get("born") or "")
-    return p.get("confidence") == "placeholder" or (str(p.get("id", "")).endswith("-1865") and len(b) < 10)
+    return p.get("confidence") == "placeholder" or b == "1865"
 
 
 def town_present(club: str, name: str, places: list[dict]) -> bool:
