@@ -222,8 +222,12 @@ public class FuttoboruGameEngine {
         if (action == DRAW_ACTION) {
             return AutoAdvanceStop.of(AutoAdvanceStop.Kind.DRAW);
         }
+        // playtest 4 Dec (sitting 3, bug 11): on match day a letter that needs an answer today (the ground call of a
+        // frozen or flooded morning) comes before the match: the run stops on the letter, not on "match day"
         if (action != CONTINUE_GAME_ACTION) {
-            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
+            com.rndmodgames.futtoboru.data.Message call = openGroundCall();
+            return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
+                    : AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
         }
         com.rndmodgames.futtoboru.data.Message reply = null;
         AutoAdvanceStop important = null;
@@ -245,6 +249,15 @@ public class FuttoboruGameEngine {
             }
         }
         return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 11): the ground call still waiting on the secretary's answer today (WEATHER-01:
+     * play, ask the referee, call it off), or null. The player's match must not be played past it: unanswered, the
+     * match used to be played as "play" and the letter read afterwards.
+     */
+    public com.rndmodgames.futtoboru.data.Message openGroundCall() {
+        return com.rndmodgames.futtoboru.engine.temporal.GroundCalls.openLetterToday(gameInstance.getCurrentGame());
     }
 
     /** BUG-01: letters by reply-by day (none last), then by id. */

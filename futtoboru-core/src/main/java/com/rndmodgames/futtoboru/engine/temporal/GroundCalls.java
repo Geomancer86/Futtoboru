@@ -104,6 +104,24 @@ public final class GroundCalls {
         return c;
     }
 
+    /**
+     * Playtest 4 Dec (sitting 3, bug 11): the ground-call letter still waiting on an answer on the game's day, or null.
+     * The player's match is not played past it (the top bar opens the letter instead).
+     */
+    public static Message openLetterToday(SaveGame game) {
+        if (game == null || game.getAllMessages() == null || game.getGameDate() == null) {
+            return null;
+        }
+        LocalDate today = game.getGameDate().toLocalDate();
+        for (Message m : game.getAllMessages()) {
+            if (m != null && MSG_CALL.equals(m.getMessageType()) && !Boolean.TRUE.equals(m.getIsDeleted())
+                    && !answered(game, m) && !ReplyMarks.lapsed(m, today)) {
+                return m;
+            }
+        }
+        return null;
+    }
+
     /** The call a letter tells (its action data is the call id), or null. */
     public static GroundCall ofLetter(SaveGame game, Message letter) {
         if (game == null || letter == null || !(letter.getActionData() instanceof Number)) {

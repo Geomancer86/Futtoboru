@@ -125,6 +125,22 @@ class GroundCallsTests extends BaseTest {
         assertFalse(letter.getPlainTextMessage().isEmpty());
     }
 
+    /** Playtest 4 Dec (sitting 3, bug 11): the open call holds the player's match until answered, that day only. */
+    @Test
+    void theOpenCallHoldsTheMatchUntilAnsweredThatDayOnly() {
+        RandomSource root = RandomSource.seeded(SEED);
+        World w = world(root, true);
+        w.game.getAllMessages().addAll(w.letters);
+        w.game.setGameDate(DAY.atTime(9, 0));
+        assertSame(w.letters.get(0), GroundCalls.openLetterToday(w.game));
+        GroundCalls.answer(w.game, w.call, GroundCalls.Answer.PLAY, root, w.game.getGameDate(), null);
+        assertNull(GroundCalls.openLetterToday(w.game), "answered: the match may be played");
+        World later = world(RandomSource.seeded(SEED), true);
+        later.game.getAllMessages().addAll(later.letters);
+        later.game.setGameDate(DAY.plusDays(1).atTime(9, 0));
+        assertNull(GroundCalls.openLetterToday(later.game), "a call left from yesterday holds nothing");
+    }
+
     private static void assertSame(Object a, Object b) {
         org.junit.jupiter.api.Assertions.assertSame(a, b);
     }
