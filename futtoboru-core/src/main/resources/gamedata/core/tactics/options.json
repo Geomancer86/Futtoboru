@@ -1,0 +1,1261 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "sources": [
+    "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357",
+    "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack",
+    "Alcock (1890), A.M. and P.M. Walters on defence",
+    "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+  ],
+  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by TAC-03 (not yet consumed). One back (3-6) is an open item (needs an ECS body shape).",
+  "instantCap": 0.08,
+  "knobs": [
+    "centreHalfDepthM",
+    "chargeKeeperRange",
+    "clearUtility",
+    "cornerTakerHalfBack",
+    "crossEarly",
+    "crossFieldWeight",
+    "dribbleFactor",
+    "extraChasers",
+    "fatigueRate",
+    "keeperThrowWeight",
+    "lateralPull",
+    "lineBiasM",
+    "loftUtility",
+    "markWeight",
+    "offsideLineNoise",
+    "passFactor",
+    "pushAttackM",
+    "reserveSpend",
+    "screenRuns",
+    "shadowWeight",
+    "shortPassBiasM",
+    "spreadAttack",
+    "tossKickOff",
+    "tossWindFirst",
+    "wingHalfWidth"
+  ],
+  "groups": [
+    {
+      "id": "shape",
+      "labelKey": "tac_group_shape"
+    },
+    {
+      "id": "attack",
+      "labelKey": "tac_group_attack"
+    },
+    {
+      "id": "defence",
+      "labelKey": "tac_group_defence"
+    },
+    {
+      "id": "goalmouth",
+      "labelKey": "tac_group_goalmouth"
+    },
+    {
+      "id": "day",
+      "labelKey": "tac_group_day"
+    }
+  ],
+  "settings": [
+    {
+      "id": "shape",
+      "group": "shape",
+      "labelKey": "tac_set_shape",
+      "default": "twoThreeFive",
+      "steps": [
+        {
+          "id": "twoThreeFive",
+          "labelKey": "tac_step_shape_twothreefive",
+          "doesKey": "tac_does_shape_twothreefive",
+          "counterKey": "tac_counter_shape_twothreefive",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.339"
+          },
+          "shape": "TWO_THREE_FIVE",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "twoTwoSix",
+          "labelKey": "tac_step_shape_twotwosix",
+          "doesKey": "tac_does_shape_twotwosix",
+          "counterKey": "tac_counter_shape_twotwosix",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "shape": "TWO_TWO_SIX",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "oneTwoSeven",
+          "labelKey": "tac_step_shape_onetwoseven",
+          "doesKey": "tac_does_shape_onetwoseven",
+          "counterKey": "tac_counter_shape_onetwoseven",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+          },
+          "shape": "ONE_TWO_SEVEN",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "centreHalf",
+      "group": "shape",
+      "labelKey": "tac_set_centrehalf",
+      "default": "feeder",
+      "steps": [
+        {
+          "id": "feeder",
+          "labelKey": "tac_step_centrehalf_feeder",
+          "doesKey": "tac_does_centrehalf_feeder",
+          "counterKey": "tac_counter_centrehalf_feeder",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "watchCentre",
+          "labelKey": "tac_step_centrehalf_watchcentre",
+          "doesKey": "tac_does_centrehalf_watchcentre",
+          "counterKey": "tac_counter_centrehalf_watchcentre",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 0.98,
+            "defence": 1.02,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "centreHalfDepthM": -6,
+              "markWeight": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "wingHalves",
+      "group": "shape",
+      "labelKey": "tac_set_winghalves",
+      "default": "watchProwlers",
+      "steps": [
+        {
+          "id": "watchProwlers",
+          "labelKey": "tac_step_winghalves_watchprowlers",
+          "doesKey": "tac_does_winghalves_watchprowlers",
+          "counterKey": "tac_counter_winghalves_watchprowlers",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "pushUp",
+          "labelKey": "tac_step_winghalves_pushup",
+          "doesKey": "tac_does_winghalves_pushup",
+          "counterKey": "tac_counter_winghalves_pushup",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.98,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "wingHalfWidth": 0.1,
+              "pushAttackM": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "passing",
+      "group": "attack",
+      "labelKey": "tac_set_passing",
+      "default": "combination",
+      "steps": [
+        {
+          "id": "combination",
+          "labelKey": "tac_step_passing_combination",
+          "doesKey": "tac_does_passing_combination",
+          "counterKey": "tac_counter_passing_combination",
+          "source": {
+            "tag": "H",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (Preston, 1889)"
+          },
+          "legacyStyle": "COMBINATION",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "longShort",
+          "labelKey": "tac_step_passing_longshort",
+          "doesKey": "tac_does_passing_longshort",
+          "counterKey": "tac_counter_passing_longshort",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "legacyStyle": "COMBINATION",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01,
+            "conditions": {
+              "mud": {
+                "attack": 1.01,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "passFactor": -0.1,
+              "loftUtility": 0.2,
+              "crossFieldWeight": 0.3
+            }
+          }
+        },
+        {
+          "id": "longRushes",
+          "labelKey": "tac_step_passing_longrushes",
+          "doesKey": "tac_does_passing_longrushes",
+          "counterKey": "tac_counter_passing_longrushes",
+          "source": {
+            "tag": "H",
+            "ref": "Blackburn Olympic, FA Cup 1883; Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "legacyStyle": "DRIBBLING",
+          "instruction": "LONG_KICKS",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.04,
+            "conditions": {
+              "mud": {
+                "attack": 1.03,
+                "defence": 1.0
+              },
+              "wind": {
+                "attack": 0.97,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": 0.5,
+              "clearUtility": 0.5,
+              "passFactor": -0.2
+            }
+          }
+        },
+        {
+          "id": "dribbling",
+          "labelKey": "tac_step_passing_dribbling",
+          "doesKey": "tac_does_passing_dribbling",
+          "counterKey": "tac_counter_passing_dribbling",
+          "source": {
+            "tag": "H",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (1888: 'that system has been exploded')"
+          },
+          "legacyStyle": "DRIBBLING",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "group": "attack",
+      "labelKey": "tac_set_wings",
+      "default": "asItComes",
+      "steps": [
+        {
+          "id": "asItComes",
+          "labelKey": "tac_step_wings_asitcomes",
+          "doesKey": "tac_does_wings_asitcomes",
+          "counterKey": "tac_counter_wings_asitcomes",
+          "source": {
+            "tag": "M",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "toWings",
+          "labelKey": "tac_step_wings_towings",
+          "doesKey": "tac_does_wings_towings",
+          "counterKey": "tac_counter_wings_towings",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instruction": "WINGS",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "spreadAttack": 0.1
+            }
+          }
+        },
+        {
+          "id": "centre",
+          "labelKey": "tac_step_wings_centre",
+          "doesKey": "tac_does_wings_centre",
+          "counterKey": "tac_counter_wings_centre",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instruction": "KEEP_TIGHT",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "spreadAttack": -0.1,
+              "shortPassBiasM": 6
+            }
+          }
+        },
+        {
+          "id": "switchPlay",
+          "labelKey": "tac_step_wings_switchplay",
+          "doesKey": "tac_does_wings_switchplay",
+          "counterKey": "tac_counter_wings_switchplay",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack (40-50 yards)"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "crossFieldWeight": 0.5,
+              "lateralPull": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "group": "attack",
+      "labelKey": "tac_set_height",
+      "default": "mixed",
+      "steps": [
+        {
+          "id": "mixed",
+          "labelKey": "tac_step_height_mixed",
+          "doesKey": "tac_does_height_mixed",
+          "counterKey": "tac_counter_height_mixed",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "ground",
+          "labelKey": "tac_step_height_ground",
+          "doesKey": "tac_does_height_ground",
+          "counterKey": "tac_counter_height_ground",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": -0.01,
+            "conditions": {
+              "mud": {
+                "attack": 0.98,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": -0.3
+            }
+          }
+        },
+        {
+          "id": "lofted",
+          "labelKey": "tac_step_height_lofted",
+          "doesKey": "tac_does_height_lofted",
+          "counterKey": "tac_counter_height_lofted",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.06,
+            "conditions": {
+              "wind": {
+                "attack": 0.95,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": 0.6,
+              "crossEarly": 0.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "forwards",
+      "group": "attack",
+      "labelKey": "tac_set_forwards",
+      "default": "holdPlaces",
+      "steps": [
+        {
+          "id": "holdPlaces",
+          "labelKey": "tac_step_forwards_holdplaces",
+          "doesKey": "tac_does_forwards_holdplaces",
+          "counterKey": "tac_counter_forwards_holdplaces",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "hustle",
+          "labelKey": "tac_step_forwards_hustle",
+          "doesKey": "tac_does_forwards_hustle",
+          "counterKey": "tac_counter_forwards_hustle",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.99,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "screenRuns": 0.3,
+              "fatigueRate": 0.05
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "defence",
+      "group": "defence",
+      "labelKey": "tac_set_defence",
+      "default": "independent",
+      "steps": [
+        {
+          "id": "independent",
+          "labelKey": "tac_step_defence_independent",
+          "doesKey": "tac_does_defence_independent",
+          "counterKey": "tac_counter_defence_independent",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "combined",
+          "labelKey": "tac_step_defence_combined",
+          "doesKey": "tac_does_defence_combined",
+          "counterKey": "tac_counter_defence_combined",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instruction": "MAN_FOR_MAN",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.03,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "markWeight": 0.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "backs",
+      "group": "defence",
+      "labelKey": "tac_set_backs",
+      "default": "usual",
+      "steps": [
+        {
+          "id": "usual",
+          "labelKey": "tac_step_backs_usual",
+          "doesKey": "tac_does_backs_usual",
+          "counterKey": "tac_counter_backs_usual",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "stayHome",
+          "labelKey": "tac_step_backs_stayhome",
+          "doesKey": "tac_does_backs_stayhome",
+          "counterKey": "tac_counter_backs_stayhome",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instruction": "STAY_HOME",
+          "instant": {
+            "attack": 0.98,
+            "defence": 1.03,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": -6
+            }
+          }
+        },
+        {
+          "id": "playUp",
+          "labelKey": "tac_step_backs_playup",
+          "doesKey": "tac_does_backs_playup",
+          "counterKey": "tac_counter_backs_playup",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348; Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instruction": "BACKS_UP",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.01,
+            "variance": 0.03
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": 8,
+              "offsideLineNoise": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "group": "defence",
+      "labelKey": "tac_set_closing",
+      "default": "wait",
+      "steps": [
+        {
+          "id": "wait",
+          "labelKey": "tac_step_closing_wait",
+          "doesKey": "tac_does_closing_wait",
+          "counterKey": "tac_counter_closing_wait",
+          "source": {
+            "tag": "M",
+            "ref": "generic manager-game mechanic, no period source (M)"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "goToMan",
+          "labelKey": "tac_step_closing_gotoman",
+          "doesKey": "tac_does_closing_gotoman",
+          "counterKey": "tac_counter_closing_gotoman",
+          "source": {
+            "tag": "M",
+            "ref": "generic manager-game mechanic, no period source (M)"
+          },
+          "instruction": "PRESS",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.02,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 1.0,
+                "defence": 0.98
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "extraChasers": 1,
+              "fatigueRate": 0.05
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "rushKeeper",
+      "group": "goalmouth",
+      "labelKey": "tac_set_rushkeeper",
+      "default": "atCorners",
+      "steps": [
+        {
+          "id": "no",
+          "labelKey": "tac_step_rushkeeper_no",
+          "doesKey": "tac_does_rushkeeper_no",
+          "counterKey": "tac_counter_rushkeeper_no",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "chargeKeeperRange": -2
+            }
+          }
+        },
+        {
+          "id": "atCorners",
+          "labelKey": "tac_step_rushkeeper_atcorners",
+          "doesKey": "tac_does_rushkeeper_atcorners",
+          "counterKey": "tac_counter_rushkeeper_atcorners",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "always",
+          "labelKey": "tac_step_rushkeeper_always",
+          "doesKey": "tac_does_rushkeeper_always",
+          "counterKey": "tac_counter_rushkeeper_always",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357; keeper protected 1892/94 (flagged)"
+          },
+          "untilSeason": 1892,
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "chargeKeeperRange": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "keeperBall",
+      "group": "goalmouth",
+      "labelKey": "tac_set_keeperball",
+      "default": "throwSide",
+      "steps": [
+        {
+          "id": "throwSide",
+          "labelKey": "tac_step_keeperball_throwside",
+          "doesKey": "tac_does_keeperball_throwside",
+          "counterKey": "tac_counter_keeperball_throwside",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "kickLong",
+          "labelKey": "tac_step_keeperball_kicklong",
+          "doesKey": "tac_does_keeperball_kicklong",
+          "counterKey": "tac_counter_keeperball_kicklong",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "keeperThrowWeight": -0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "setPieces",
+      "group": "goalmouth",
+      "labelKey": "tac_set_setpieces",
+      "default": "halfBacks",
+      "steps": [
+        {
+          "id": "halfBacks",
+          "labelKey": "tac_step_setpieces_halfbacks",
+          "doesKey": "tac_does_setpieces_halfbacks",
+          "counterKey": "tac_counter_setpieces_halfbacks",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "bestKicker",
+          "labelKey": "tac_step_setpieces_bestkicker",
+          "doesKey": "tac_does_setpieces_bestkicker",
+          "counterKey": "tac_counter_setpieces_bestkicker",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "cornerTakerHalfBack": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "group": "day",
+      "labelKey": "tac_set_toss",
+      "default": "captainDecides",
+      "steps": [
+        {
+          "id": "captainDecides",
+          "labelKey": "tac_step_toss_captaindecides",
+          "doesKey": "tac_does_toss_captaindecides",
+          "counterKey": "tac_counter_toss_captaindecides",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "windFirst",
+          "labelKey": "tac_step_toss_windfirst",
+          "doesKey": "tac_does_toss_windfirst",
+          "counterKey": "tac_counter_toss_windfirst",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossWindFirst": 1
+            }
+          }
+        },
+        {
+          "id": "windLater",
+          "labelKey": "tac_step_toss_windlater",
+          "doesKey": "tac_does_toss_windlater",
+          "counterKey": "tac_counter_toss_windlater",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossWindFirst": -1
+            }
+          }
+        },
+        {
+          "id": "kickOff",
+          "labelKey": "tac_step_toss_kickoff",
+          "doesKey": "tac_does_toss_kickoff",
+          "counterKey": "tac_counter_toss_kickoff",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossKickOff": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "effort",
+      "group": "day",
+      "labelKey": "tac_set_effort",
+      "default": "usual",
+      "steps": [
+        {
+          "id": "easy",
+          "labelKey": "tac_step_effort_easy",
+          "doesKey": "tac_does_effort_easy",
+          "counterKey": "tac_counter_effort_easy",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (an agreed easy draw on hard ground, 1889)"
+          },
+          "instant": {
+            "attack": 0.98,
+            "defence": 0.98,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "reserveSpend": -0.2,
+              "fatigueRate": -0.1
+            }
+          }
+        },
+        {
+          "id": "usual",
+          "labelKey": "tac_step_effort_usual",
+          "doesKey": "tac_does_effort_usual",
+          "counterKey": "tac_counter_effort_usual",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "allOut",
+          "labelKey": "tac_step_effort_allout",
+          "doesKey": "tac_does_effort_allout",
+          "counterKey": "tac_counter_effort_allout",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+          },
+          "instant": {
+            "attack": 1.03,
+            "defence": 1.02,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.98,
+                "defence": 0.98
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "reserveSpend": 0.3,
+              "fatigueRate": 0.15
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "placeNotes": [
+    {
+      "id": "middleEarly",
+      "positions": [
+        "RIGHT_WING",
+        "LEFT_WING"
+      ],
+      "labelKey": "tac_note_middleearly",
+      "doesKey": "tac_note_does_middleearly",
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      },
+      "ecs": {
+        "knobs": {
+          "crossEarly": 0.3
+        }
+      }
+    },
+    {
+      "id": "runToFlag",
+      "positions": [
+        "RIGHT_WING",
+        "LEFT_WING"
+      ],
+      "labelKey": "tac_note_runtoflag",
+      "doesKey": "tac_note_does_runtoflag",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "crossEarly": -0.3
+        }
+      }
+    },
+    {
+      "id": "shadowCentreHalf",
+      "positions": [
+        "INSIDE_RIGHT",
+        "INSIDE_LEFT"
+      ],
+      "labelKey": "tac_note_shadowcentrehalf",
+      "doesKey": "tac_note_does_shadowcentrehalf",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "shadowWeight": 0.3
+        }
+      }
+    },
+    {
+      "id": "chargeKeeper",
+      "positions": [
+        "CENTRE_FORWARD"
+      ],
+      "labelKey": "tac_note_chargekeeper",
+      "doesKey": "tac_note_does_chargekeeper",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "chargeKeeperRange": 2
+        }
+      }
+    },
+    {
+      "id": "feedWings",
+      "positions": [
+        "HALF_BACK"
+      ],
+      "labelKey": "tac_note_feedwings",
+      "doesKey": "tac_note_does_feedwings",
+      "source": {
+        "tag": "M",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      },
+      "ecs": {
+        "knobs": {
+          "spreadAttack": 0.05
+        }
+      }
+    },
+    {
+      "id": "kickHard",
+      "positions": [
+        "FULL_BACK"
+      ],
+      "labelKey": "tac_note_kickhard",
+      "doesKey": "tac_note_does_kickhard",
+      "source": {
+        "tag": "L",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "clearUtility": 0.3
+        }
+      }
+    },
+    {
+      "id": "fistOut",
+      "positions": [
+        "GOALKEEPER"
+      ],
+      "labelKey": "tac_note_fistout",
+      "doesKey": "tac_note_does_fistout",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "keeperThrowWeight": -0.3
+        }
+      }
+    }
+  ],
+  "counters": [
+    {
+      "id": "combinedStopsCombination",
+      "side": "defence:combined",
+      "opponent": "passing:combination",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+      }
+    },
+    {
+      "id": "pressStopsDribbling",
+      "side": "closing:goToMan",
+      "opponent": "passing:dribbling",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+      }
+    },
+    {
+      "id": "overTheTop",
+      "side": "passing:longRushes",
+      "opponent": "backs:playUp",
+      "attack": 1.03,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "passingBeatsTrap",
+      "side": "passing:combination",
+      "opponent": "backs:playUp",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "prowlersWatched",
+      "side": "wingHalves:watchProwlers",
+      "opponent": "wings:toWings",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      }
+    },
+    {
+      "id": "inBehindPushedHalves",
+      "side": "wings:toWings",
+      "opponent": "wingHalves:pushUp",
+      "attack": 1.03,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      }
+    },
+    {
+      "id": "backsHeadItAway",
+      "side": "backs:stayHome",
+      "opponent": "height:lofted",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+      }
+    },
+    {
+      "id": "centreHalfOnCentre",
+      "side": "centreHalf:watchCentre",
+      "opponent": "wings:centre",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      }
+    }
+  ]
+}

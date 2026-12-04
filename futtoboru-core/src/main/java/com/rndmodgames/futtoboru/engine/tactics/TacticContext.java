@@ -1,0 +1,86 @@
+package com.rndmodgames.futtoboru.engine.tactics;
+
+import java.time.LocalDateTime;
+
+import com.rndmodgames.futtoboru.data.Tactic;
+
+/**
+ * TAC-02: what the {@link TacticCompiler} needs besides the tactic: the season (era gates) and the three hooks the later
+ * cards fill. Each hook answers 0..1 for the side's tactic (1 = fully there) and is neutral (1) until its card lands:
+ * <ul>
+ *   <li>{@link Familiarity} (TAC-06): how well the club knows this shape, passing game, defensive system and detail;</li>
+ *   <li>{@link Cohesion} (TAC-07): how well the eleven know each other (shared minutes by pair and line);</li>
+ *   <li>{@link Adherence} (TAC-05): how faithfully the armband captain carries the orders out (leadership, IQ).</li>
+ * </ul>
+ * Familiarity and cohesion are recorded on the effect for TAC-08 (execution and variance, capped about 6%, C5/C6);
+ * adherence scales how far each step moves the instant multipliers from neutral. A hook must be deterministic (no
+ * dice): the compiler is a pure function of tactic and context.
+ *
+ * @param season      the season's start year (1888 for 1888-89)
+ * @param familiarity TAC-06 hook
+ * @param cohesion    TAC-07 hook
+ * @param adherence   TAC-05 hook
+ */
+public record TacticContext(int season, Familiarity familiarity, Cohesion cohesion, Adherence adherence) {
+
+    /** TAC-06: the club's familiarity with the tactic, 0..1. */
+    @FunctionalInterface
+    public interface Familiarity {
+        double of(Tactic tactic);
+    }
+
+    /** TAC-07: the eleven's cohesion, 0..1. */
+    @FunctionalInterface
+    public interface Cohesion {
+        double of(Tactic tactic);
+    }
+
+    /** TAC-05: the captain's adherence to the orders, 0..1. */
+    @FunctionalInterface
+    public interface Adherence {
+        double of(Tactic tactic);
+    }
+
+    public static final Familiarity FULL_FAMILIARITY = t -> 1.0;
+    public static final Cohesion FULL_COHESION = t -> 1.0;
+    public static final Adherence FULL_ADHERENCE = t -> 1.0;
+
+    public TacticContext {
+        familiarity = familiarity != null ? familiarity : FULL_FAMILIARITY;
+        cohesion = cohesion != null ? cohesion : FULL_COHESION;
+        adherence = adherence != null ? adherence : FULL_ADHERENCE;
+    }
+
+    /** Every hook neutral (today: TAC-05/06/07 not built yet). */
+    public static TacticContext neutral(int season) {
+        return new TacticContext(season, null, null, null);
+    }
+
+    /** The context of a match kicking off at {@code kickOff} (null: the 1888-89 season), hooks neutral. */
+    public static TacticContext of(LocalDateTime kickOff) {
+        return neutral(seasonOf(kickOff));
+    }
+
+    /** The start year of the season a date falls in (July onwards: that year). */
+    public static int seasonOf(LocalDateTime date) {
+        if (date == null) {
+            return 1888;
+        }
+        return date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
+    }
+
+    /** The same context with the TAC-06 hook. */
+    public TacticContext withFamiliarity(Familiarity f) {
+        return new TacticContext(season, f, cohesion, adherence);
+    }
+
+    /** The same context with the TAC-07 hook. */
+    public TacticContext withCohesion(Cohesion c) {
+        return new TacticContext(season, familiarity, c, adherence);
+    }
+
+    /** The same context with the TAC-05 hook. */
+    public TacticContext withAdherence(Adherence a) {
+        return new TacticContext(season, familiarity, cohesion, a);
+    }
+}

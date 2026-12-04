@@ -77,9 +77,10 @@ public final class SaveCodec {
      * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a;
      * 4: players have {@code footballIq}, FUT-03 IQ-02;
      * 5: no new field, it marks a save written after the ECS engine became the default (E06-FLIP, D53 C-6), so only a
-     * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED).
+     * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED;
+     * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01).
      */
-    public static final int SAVE_VERSION = 5;
+    public static final int SAVE_VERSION = 6;
 
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
