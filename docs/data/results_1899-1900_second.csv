@@ -222,7 +222,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barnsley,lincoln-city,0,4,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,barnsley,middlesbrough,5,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,barnsley,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,barnsley,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-04-07,barnsley,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,barnsley,walsall,2,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,bolton-wanderers,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,bolton-wanderers,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
@@ -231,29 +231,29 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,bolton-wanderers,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,bolton-wanderers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,bolton-wanderers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-02-03,bolton-wanderers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,bolton-wanderers,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-09-23,burslem-port-vale,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-10-14,burslem-port-vale,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
+1899-09-09,burslem-port-vale,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,sheffield-wednesday,0,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burslem-port-vale,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-09-04,burslem-port-vale,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
+1900-02-12,burslem-port-vale,sheffield-wednesday,0,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
+1899-12-23,burslem-port-vale,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
+1900-02-24,burslem-port-vale,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,burton-swifts,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,burton-swifts,bolton-wanderers,2,5,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burton-swifts,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-02-17,burton-swifts,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,burton-swifts,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,burton-swifts,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,burton-swifts,middlesbrough,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,burton-swifts,sheffield-wednesday,0,5,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,burton-swifts,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-11-04,burton-swifts,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,burton-swifts,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,grimsby-town,barnsley,8,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,grimsby-town,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,grimsby-town,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-01-06,grimsby-town,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,grimsby-town,burton-swifts,6,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,grimsby-town,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,grimsby-town,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
@@ -262,7 +262,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,walsall,4,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,lincoln-city,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,lincoln-city,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,lincoln-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-12-16,lincoln-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,lincoln-city,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,lincoln-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,lincoln-city,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
@@ -271,34 +271,34 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,middlesbrough,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,middlesbrough,bolton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,middlesbrough,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-03-03,middlesbrough,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,middlesbrough,burton-swifts,8,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,middlesbrough,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,middlesbrough,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,middlesbrough,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,middlesbrough,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-09-09,middlesbrough,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,middlesbrough,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,barnsley,5,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,sheffield-wednesday,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-04-14,sheffield-wednesday,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,sheffield-wednesday,burton-swifts,6,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,sheffield-wednesday,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,barnsley,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-12-02,small-heath,barnsley,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,small-heath,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,small-heath,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1900-01-27,small-heath,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
+1900-03-10,small-heath,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
+1900-02-12,small-heath,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
+1899-10-02,small-heath,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
+1900-01-06,small-heath,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
+1900-02-24,small-heath,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
+1899-09-02,small-heath,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season
 ,walsall,barnsley,4,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,walsall,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
-,walsall,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
+1899-10-21,walsall,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League date:https://en.wikipedia.org/wiki/1899%E2%80%931900_Burslem_Port_Vale_F.C._season
 ,walsall,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,walsall,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League
 ,walsall,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League

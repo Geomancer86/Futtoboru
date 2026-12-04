@@ -225,16 +225,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-city,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bristol-city,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bristol-city,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1902-02-01,burslem-port-vale,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-09-09,burslem-port-vale,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
+1902-03-10,burslem-port-vale,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
+1902-01-04,burslem-port-vale,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
+1901-09-14,burslem-port-vale,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
+1902-03-22,burslem-port-vale,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,burslem-port-vale,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-12-14,burslem-port-vale,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
+1902-01-18,burslem-port-vale,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,burton-united,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,burton-united,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,burton-united,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -248,7 +248,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,doncaster-rovers,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,doncaster-rovers,blackpool,4,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,doncaster-rovers,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,doncaster-rovers,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-09-07,doncaster-rovers,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,doncaster-rovers,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,doncaster-rovers,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,doncaster-rovers,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -258,7 +258,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,lincoln-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,lincoln-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,lincoln-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1902-01-11,lincoln-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,lincoln-city,burton-united,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,lincoln-city,doncaster-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,lincoln-city,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -268,7 +268,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,middlesbrough,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,middlesbrough,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,middlesbrough,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-11-23,middlesbrough,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,middlesbrough,burton-united,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,middlesbrough,doncaster-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,middlesbrough,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -288,7 +288,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,barnsley,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,stockport-county,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,stockport-county,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stockport-county,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1902-04-12,stockport-county,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,stockport-county,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,stockport-county,doncaster-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,stockport-county,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -298,7 +298,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,west-bromwich-albion,blackpool,7,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,west-bromwich-albion,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,west-bromwich-albion,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-09-21,west-bromwich-albion,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season
 ,west-bromwich-albion,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,west-bromwich-albion,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,west-bromwich-albion,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League

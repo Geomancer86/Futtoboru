@@ -222,8 +222,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,blackburn-rovers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,blackburn-rovers,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,blackburn-rovers,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,blackburn-rovers,stoke,6,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-11-09,blackburn-rovers,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1902-02-15,blackburn-rovers,stoke,6,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,bolton-wanderers,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bolton-wanderers,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bolton-wanderers,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -232,7 +232,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bolton-wanderers,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bolton-wanderers,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,bolton-wanderers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-12-14,bolton-wanderers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,bury,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bury,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bury,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -241,7 +241,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bury,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,bury,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,bury,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-10-12,bury,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,derby-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,derby-county,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,derby-county,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -259,7 +259,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,grimsby-town,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,grimsby-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,grimsby-town,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-10-26,grimsby-town,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,notts-county,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,notts-county,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,notts-county,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -267,8 +267,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,notts-county,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,notts-county,sheffield-wednesday,6,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,notts-county,small-heath,6,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,notts-county,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-12-28,notts-county,small-heath,6,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1902-04-05,notts-county,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,sheffield-united,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-united,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-united,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -276,8 +276,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-united,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,sheffield-united,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1902-02-15,sheffield-united,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1901-09-28,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
 ,sheffield-wednesday,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-wednesday,bolton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-wednesday,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
@@ -285,23 +285,23 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-wednesday,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-wednesday,notts-county,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
 ,sheffield-wednesday,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,sheffield-wednesday,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,sheffield-wednesday,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,derby-county,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1902-04-19,sheffield-wednesday,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1901-11-30,sheffield-wednesday,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1902-03-08,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1901-09-07,small-heath,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1901-11-02,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1902-04-12,small-heath,derby-county,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1902-02-22,small-heath,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
 ,small-heath,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,small-heath,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
-,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+1901-10-19,small-heath,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1901-12-21,small-heath,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Small_Heath_F.C._season
+1902-02-17,small-heath,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1901-10-19,stoke,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1902-04-12,stoke,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1901-09-02,stoke,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1901-11-23,stoke,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1902-04-14,stoke,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1901-12-07,stoke,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1901-12-26,stoke,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1902-03-29,stoke,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season
+1902-03-15,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season

@@ -222,7 +222,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,blackburn-rovers,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,blackburn-rovers,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,blackburn-rovers,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1901-02-23,blackburn-rovers,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,blackburn-rovers,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,bolton-wanderers,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,bolton-wanderers,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -240,7 +240,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,bury,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,bury,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,bury,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1901-04-05,bury,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,bury,west-bromwich-albion,6,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,derby-county,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,derby-county,bolton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -249,7 +249,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,derby-county,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,derby-county,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,derby-county,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1901-03-30,derby-county,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,derby-county,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,notts-county,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,notts-county,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -258,7 +258,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,preston-north-end,6,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,notts-county,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,notts-county,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,notts-county,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1901-04-13,notts-county,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,notts-county,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,preston-north-end,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,preston-north-end,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -267,7 +267,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,preston-north-end,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,preston-north-end,sheffield-wednesday,3,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,preston-north-end,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-12-25,preston-north-end,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,preston-north-end,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-united,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -276,7 +276,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-united,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-united,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,sheffield-united,stoke,0,4,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1901-01-19,sheffield-united,stoke,0,4,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,sheffield-united,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-wednesday,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-wednesday,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -287,15 +287,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-wednesday,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-wednesday,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,sheffield-wednesday,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-10-20,stoke,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
+1900-11-12,stoke,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,stoke,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,stoke,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,preston-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-09-10,stoke,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
+1900-12-26,stoke,preston-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,stoke,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,stoke,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-10-27,stoke,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
+1901-03-09,stoke,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
 ,west-bromwich-albion,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,west-bromwich-albion,bolton-wanderers,7,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,west-bromwich-albion,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
@@ -304,4 +304,4 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,west-bromwich-albion,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
 ,west-bromwich-albion,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
-,west-bromwich-albion,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League
+1900-11-03,west-bromwich-albion,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League date:https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season
