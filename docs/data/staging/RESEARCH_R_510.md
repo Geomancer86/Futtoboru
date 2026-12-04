@@ -12,3 +12,11 @@ No pages. `division_one_/division_two_<s>.html`, `football_league_division_one_/
 
 ## Next
 Walsall, Darwen, Barnsley, Glossop, Luton have no further free named source found (club histories; opposition XIs on other clubs' 1898-99 match pages, e.g. Newcastle or Manchester City season pages).
+
+## Fold (R-510, 2026-12-04)
+- `incoming/R-510/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1898-99/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1898-99/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `loughborough` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
