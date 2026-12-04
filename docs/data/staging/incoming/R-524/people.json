@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "general-stevenson-1877",
+    "firstName": "General",
+    "lastName": "Stevenson",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5532216",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds barnsley) with span 1900-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "samuel-johnson-1881",
+    "firstName": "Samuel",
+    "lastName": "Johnson",
+    "born": "1881-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10455114",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds barnsley) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "paddy-travers-1883",
+    "firstName": "Paddy",
+    "lastName": "Travers",
+    "born": "1883-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7123638",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds barnsley) with span 1901-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-barnfather-1879",
+    "firstName": "Percy",
+    "lastName": "Barnfather",
+    "born": "1879-12-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167237",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds barnsley) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-hodgkinson-1884",
+    "firstName": "Bert",
+    "lastName": "Hodgkinson",
+    "born": "1884-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895128",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds grimsby-town) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-roberts-1883",
+    "firstName": "Charlie",
+    "lastName": "Roberts",
+    "born": "1883-04-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2916117",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds grimsby-town) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-hawkes-1881",
+    "firstName": "Fred",
+    "lastName": "Hawkes",
+    "born": "1881-04-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5495407",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds luton-town) with span 1899-1920, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-willie-sutcliffe-1868-bolton-wanderers",
+    "firstName": "John Willie",
+    "lastName": "Sutcliffe",
+    "born": "1868-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3182547",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bolton-wanderers) with span 1889-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-marshall-1858",
+    "firstName": "Thomas",
+    "lastName": "Marshall",
+    "born": "1858",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7792189",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bolton-wanderers) with span 1898-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-barlow-1875",
+    "firstName": "Tom",
+    "lastName": "Barlow",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7814868",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bolton-wanderers) with span 1898-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-halley-1874",
+    "firstName": "William",
+    "lastName": "Halley",
+    "born": "1874-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21934027",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bolton-wanderers) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-thorpe-1880",
+    "firstName": "Harry",
+    "lastName": "Thorpe",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10507420",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds chesterfield-town) with span 1900-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-allsopp-1880",
+    "firstName": "Thomas",
+    "lastName": "Allsopp",
+    "born": "1880-12-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7787040",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds leicester-fosse) with span 1899-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-dainty-1879",
+    "firstName": "Bert",
+    "lastName": "Dainty",
+    "born": "1879-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895030",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds leicester-fosse) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "archie-brash-1873-leicester-fosse",
+    "firstName": "Archie",
+    "lastName": "Brash",
+    "born": "1873-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4786628",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds leicester-fosse) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "archie-ling-1881",
+    "firstName": "Archie",
+    "lastName": "Ling",
+    "born": "1881-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20811180",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds leicester-fosse) with span 1902-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-cassidy-1872-newton-heath",
+    "firstName": "Joe",
+    "lastName": "Cassidy",
+    "born": "1872-07-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436414",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1895-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-graham-1873",
+    "firstName": "Jack",
+    "lastName": "Graham",
+    "born": "1873-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20807649",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "duncan-mcnichol-1876",
+    "firstName": "Duncan",
+    "lastName": "McNichol",
+    "born": "1876",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5314528",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1899-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sandy-main-1873",
+    "firstName": "Sandy",
+    "lastName": "Main",
+    "born": "1873",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7417362",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1899-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "paddy-logan-1877",
+    "firstName": "Paddy",
+    "lastName": "Logan",
+    "born": "1877-07-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7123522",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-place-1872",
+    "firstName": "Walter",
+    "lastName": "Place",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10484358",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1900-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-grieve-1875",
+    "firstName": "Tom",
+    "lastName": "Grieve",
+    "born": "1875-07-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20807685",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-spicer-1876",
+    "firstName": "Tommy",
+    "lastName": "Spicer",
+    "born": "1876-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21061675",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-bradshaw-1882",
+    "firstName": "William",
+    "lastName": "Bradshaw",
+    "born": "1882",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8005844",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1900-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-anderson-1879",
+    "firstName": "Walter",
+    "lastName": "Anderson",
+    "born": "1879",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7964163",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1901-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-shanks-1880",
+    "firstName": "Tommy",
+    "lastName": "Shanks",
+    "born": "1880-03-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819847",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1902-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-thorpe-1880-royal-arsenal",
+    "firstName": "Harry",
+    "lastName": "Thorpe",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10507420",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-bellamy-1881",
+    "firstName": "Jim",
+    "lastName": "Bellamy",
+    "born": "1881-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1680031",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1903-1907, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-brown-1880",
+    "firstName": "George",
+    "lastName": "Brown",
+    "born": "1880-01-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537311",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-jackson-1876",
+    "firstName": "William",
+    "lastName": "Jackson",
+    "born": "1876-01-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8013397",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1899-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "peter-blackmore-1879",
+    "firstName": "Peter",
+    "lastName": "Blackmore",
+    "born": "1879-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1686640",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-garvey-1878",
+    "firstName": "James",
+    "lastName": "Garvey",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6134520",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-booth-1880",
+    "firstName": "William",
+    "lastName": "Booth",
+    "born": "1880-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1675860",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-willie-sutcliffe-1868-newton-heath",
+    "firstName": "John Willie",
+    "lastName": "Sutcliffe",
+    "born": "1868-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3182547",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1903-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-bell-1882",
+    "firstName": "Alex",
+    "lastName": "Bell",
+    "born": "1882-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3439401",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds newton-heath) with span 1903-1913, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-ruddlesdin-1876",
+    "firstName": "Harry",
+    "lastName": "Ruddlesdin",
+    "born": "1876",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10436282",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds sheffield-wednesday) with span 1898-1907, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "archie-brash-1873-sheffield-wednesday",
+    "firstName": "Archie",
+    "lastName": "Brash",
+    "born": "1873-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4786628",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds sheffield-wednesday) with span 1899-1900, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-foster-1877",
+    "firstName": "Jack",
+    "lastName": "Foster",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6112564",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds blackpool) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-sutherland-1881",
+    "firstName": "James",
+    "lastName": "Sutherland",
+    "born": "1881",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10490389",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1899-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-howarth-1875",
+    "firstName": "William",
+    "lastName": "Howarth",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8012591",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1899-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-savage-1876",
+    "firstName": "James",
+    "lastName": "Savage",
+    "born": "1876",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6142802",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1899-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-miller-1878",
+    "firstName": "John",
+    "lastName": "Miller",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6248789",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1899-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-ridsdale-1878",
+    "firstName": "George",
+    "lastName": "Ridsdale",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543887",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-howarth-1879",
+    "firstName": "Thomas",
+    "lastName": "Howarth",
+    "born": "1879",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7790854",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1901-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cuthbert-storey-1878",
+    "firstName": "Cuthbert",
+    "lastName": "Storey",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5196809",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1902-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-hogan-1882",
+    "firstName": "Jimmy",
+    "lastName": "Hogan",
+    "born": "1882",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1388881",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burnley) with span 1903-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "oliver-tummon-1884",
+    "firstName": "Oliver",
+    "lastName": "Tummon",
+    "born": "1884",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7087885",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds gainsborough-trinity) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-cowley-1877",
+    "firstName": "Jack",
+    "lastName": "Cowley",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10557292",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1899-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wally-smith-1874",
+    "firstName": "Wally",
+    "lastName": "Smith",
+    "born": "1874",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10556409",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1900-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-crawford-1880",
+    "firstName": "John",
+    "lastName": "Crawford",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10556429",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1900-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-pallister-1884",
+    "firstName": "William",
+    "lastName": "Pallister",
+    "born": "1884",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10557627",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1902-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "edward-brown-1881",
+    "firstName": "Edward",
+    "lastName": "Brown",
+    "born": "1881",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16066990",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1903-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-groves-1883",
+    "firstName": "James",
+    "lastName": "Groves",
+    "born": "1883",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6135028",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds lincoln-city) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andrew-davidson-1878",
+    "firstName": "Andrew",
+    "lastName": "Davidson",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4756765",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds middlesbrough) with span 1900-1906, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-cassidy-1872-middlesbrough",
+    "firstName": "Joe",
+    "lastName": "Cassidy",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436414",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds middlesbrough) with span 1901-1906, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-wedlock-1880-bristol-city",
+    "firstName": "Billy",
+    "lastName": "Wedlock",
+    "born": "1880-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q719377",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bristol-city) with span 1900-1921, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-corbett-1881",
+    "firstName": "Fred",
+    "lastName": "Corbett",
+    "born": "1881",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5494887",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bristol-city) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-gilson-1879",
+    "firstName": "Alf",
+    "lastName": "Gilson",
+    "born": "1879-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20807635",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds bristol-city) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-digweed-1878",
+    "firstName": "Harry",
+    "lastName": "Digweed",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16003818",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1902-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-sheffield-1879",
+    "firstName": "Jack",
+    "lastName": "Sheffield",
+    "born": "1879",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22087144",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1902-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-hargreaves-1880",
+    "firstName": "Fred",
+    "lastName": "Hargreaves",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5495380",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-bromage-1879",
+    "firstName": "Harry",
+    "lastName": "Bromage",
+    "born": "1879-05-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5667515",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-metcalf-1878",
+    "firstName": "Tom",
+    "lastName": "Metcalf",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7816882",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-reynolds-1879",
+    "firstName": "William",
+    "lastName": "Reynolds",
+    "born": "1879-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8017498",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds burton-united) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-laverick-1881",
+    "firstName": "Charles",
+    "lastName": "Laverick",
+    "born": "1881",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10557281",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds doncaster-rovers) with span 1902-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "peter-durber-1863",
+    "firstName": "Peter",
+    "lastName": "Durber",
+    "born": "1863",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7173775",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds glossop-north-end) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-bainbridge-1880",
+    "firstName": "John",
+    "lastName": "Bainbridge",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6220309",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds glossop-north-end) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-dainty-1879-new-brighton-tower",
+    "firstName": "Bert",
+    "lastName": "Dainty",
+    "born": "1879-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895030",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds new-brighton-tower) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-petrie-1874",
+    "firstName": "Bob",
+    "lastName": "Petrie",
+    "born": "1874-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4933651",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds new-brighton-tower) with span 1900-1901, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-roberts-1880",
+    "firstName": "Billy",
+    "lastName": "Roberts",
+    "born": "1880",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913246",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds stockport-county) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-suart-1882",
+    "firstName": "Bob",
+    "lastName": "Suart",
+    "born": "1882",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22162769",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds stockport-county) with span 1903-1908, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-kirby-1882",
+    "firstName": "William",
+    "lastName": "Kirby",
+    "born": "1882-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20744069",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds preston-north-end) with span 1900-1913, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-samuel-eccles-1874-preston-north-end",
+    "firstName": "George Samuel",
+    "lastName": "Eccles",
+    "born": "1874",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544247",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds preston-north-end) with span 1901-1902, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-warner-1883",
+    "firstName": "Jack",
+    "lastName": "Warner",
+    "born": "1883",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6115666",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds preston-north-end) with span 1902-1905, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dicky-bond-1883-preston-north-end",
+    "firstName": "Dicky",
+    "lastName": "Bond",
+    "born": "1883-12-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273839",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds preston-north-end) with span 1902-1909, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "chippy-simmons-1878",
+    "firstName": "Chippy",
+    "lastName": "Simmons",
+    "born": "1878-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5101724",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds west-bromwich-albion) with span 1898-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ben-appleby-1876",
+    "firstName": "Ben",
+    "lastName": "Appleby",
+    "born": "1876-06-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4885232",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds west-bromwich-albion) with span 1899-1903, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-lee-1878",
+    "firstName": "Billy",
+    "lastName": "Lee",
+    "born": "1878-08-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912887",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-524: Wikidata P54 full statement (club list holds west-bromwich-albion) with span 1901-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-bagshaw-1865",
+    "firstName": "Jim",
+    "lastName": "Bagshaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php"
+    ],
+    "notes": "R-524: name and season span (1899-1909) printed on https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php for gainsborough-trinity; birth not printed, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ned-lake-1865",
+    "firstName": "Ned",
+    "lastName": "Lake",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php"
+    ],
+    "notes": "R-524: name and season span (1899-1900) printed on https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php for barnsley; birth not printed, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-foster-1865",
+    "firstName": "Joe",
+    "lastName": "Foster",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php"
+    ],
+    "notes": "R-524: name and season span (1897-1903) printed on https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php for stockport-county; birth not printed, placeholder 1865; nationality unsourced: England used as the staged default."
+  }
+]
