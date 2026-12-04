@@ -1,0 +1,11 @@
+[
+  {
+    "id": "goole-town",
+    "name": "Goole Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+    ],
+    "notes": "R-541 minimal record: printed name in the 1914-15 FA Cup first round proper (lost 3-9 at Middlesbrough on 9 January 1915; Middlesbrough named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+  }
+]
