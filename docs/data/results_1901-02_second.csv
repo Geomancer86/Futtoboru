@@ -1,0 +1,307 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1901-09-02,royal-arsenal,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-09-02,west-bromwich-albion,glossop-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-09-07,glossop-north-end,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-09-07,lincoln-city,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-09-07,newton-heath,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-09-07,royal-arsenal,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-09-09,burnley,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-09-09,west-bromwich-albion,chesterfield-town,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-09-14,burnley,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-09-14,chesterfield-town,doncaster-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-09-14,gainsborough-trinity,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-09-14,leicester-fosse,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-09-14,middlesbrough,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-09-14,preston-north-end,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-09-21,doncaster-rovers,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-09-21,glossop-north-end,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-09-21,leicester-fosse,burton-united,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-09-21,lincoln-city,chesterfield-town,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-09-21,newton-heath,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-09-21,royal-arsenal,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-09-28,blackpool,newton-heath,2,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-09-28,bristol-city,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-09-28,burnley,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-09-28,burslem-port-vale,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-09-28,chesterfield-town,west-bromwich-albion,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-09-28,gainsborough-trinity,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-09-28,preston-north-end,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-10-05,glossop-north-end,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-10-05,leicester-fosse,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-10-05,newton-heath,stockport-county,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-10-05,royal-arsenal,chesterfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-10-05,west-bromwich-albion,gainsborough-trinity,7,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-10-12,burnley,preston-north-end,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-10-12,burslem-port-vale,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-10-12,burton-united,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-10-12,chesterfield-town,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-10-12,gainsborough-trinity,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-10-12,stockport-county,glossop-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-10-19,barnsley,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-10-19,burnley,burton-united,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-10-19,glossop-north-end,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-10-19,leicester-fosse,chesterfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-10-19,royal-arsenal,middlesbrough,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-10-26,bristol-city,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-10-26,burslem-port-vale,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-10-26,burton-united,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-10-26,chesterfield-town,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-10-26,gainsborough-trinity,leicester-fosse,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-10-26,newton-heath,doncaster-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-11-02,burnley,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-11-02,leicester-fosse,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-11-09,bristol-city,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-11-09,chesterfield-town,burslem-port-vale,4,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-11-09,gainsborough-trinity,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-11-09,glossop-north-end,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-11-09,newton-heath,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-11-09,stockport-county,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-11-16,burnley,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-11-16,royal-arsenal,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-11-23,gainsborough-trinity,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-11-23,glossop-north-end,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-11-23,leicester-fosse,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-11-23,newton-heath,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-11-30,burnley,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-11-30,chesterfield-town,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-11-30,gainsborough-trinity,burton-united,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-11-30,leicester-fosse,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-11-30,royal-arsenal,doncaster-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-07,bristol-city,chesterfield-town,5,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-12-07,glossop-north-end,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-12-07,lincoln-city,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-07,middlesbrough,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-12-07,preston-north-end,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-12-07,stockport-county,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-12-21,blackpool,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-12-21,glossop-north-end,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-12-21,lincoln-city,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-12-21,newton-heath,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-12-21,royal-arsenal,burton-united,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-21,stockport-county,chesterfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1901-12-25,preston-north-end,gainsborough-trinity,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-12-25,royal-arsenal,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-26,barnsley,glossop-north-end,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-12-26,leicester-fosse,doncaster-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1901-12-26,lincoln-city,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1901-12-26,royal-arsenal,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-28,barnsley,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1901-12-28,burnley,doncaster-rovers,7,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1901-12-28,burslem-port-vale,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1901-12-28,gainsborough-trinity,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1901-12-28,leicester-fosse,west-bromwich-albion,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-01-01,barnsley,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-01-01,newton-heath,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-01-04,burnley,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-01-04,chesterfield-town,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-01-04,gainsborough-trinity,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-01-04,leicester-fosse,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-01-06,west-bromwich-albion,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-01-11,barnsley,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-01-11,doncaster-rovers,chesterfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-01-11,glossop-north-end,gainsborough-trinity,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-01-11,royal-arsenal,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-01-11,west-bromwich-albion,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-01-18,bristol-city,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-01-18,burnley,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-01-18,burton-united,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-01-18,chesterfield-town,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-01-18,gainsborough-trinity,doncaster-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-01-18,middlesbrough,glossop-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-01-25,bristol-city,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-01-25,leicester-fosse,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-01-25,newton-heath,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-02-01,blackpool,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-02-01,burnley,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-02-01,chesterfield-town,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-02-01,gainsborough-trinity,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-02-01,stockport-county,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-02-08,barnsley,chesterfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-02-08,glossop-north-end,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-02-08,royal-arsenal,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-02-11,newton-heath,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-02-15,burton-united,burnley,5,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-02-15,chesterfield-town,leicester-fosse,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-02-15,gainsborough-trinity,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-02-15,middlesbrough,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-02-15,newton-heath,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-02-22,burnley,burslem-port-vale,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-02-22,doncaster-rovers,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-02-22,glossop-north-end,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-02-22,leicester-fosse,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-02-22,preston-north-end,chesterfield-town,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-02-22,royal-arsenal,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-01,blackpool,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-01,chesterfield-town,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-01,gainsborough-trinity,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-01,glossop-north-end,doncaster-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-01,middlesbrough,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-01,newton-heath,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-04,glossop-north-end,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-08,burnley,gainsborough-trinity,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-08,burslem-port-vale,chesterfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-08,leicester-fosse,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-08,lincoln-city,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-08,royal-arsenal,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-08,west-bromwich-albion,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-15,burton-united,chesterfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-15,gainsborough-trinity,burslem-port-vale,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-15,glossop-north-end,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-15,leicester-fosse,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-15,middlesbrough,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-03-15,newton-heath,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-17,chesterfield-town,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-22,barnsley,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-22,burnley,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-03-22,chesterfield-town,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-22,royal-arsenal,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-22,stockport-county,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-28,blackpool,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-28,burnley,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-28,burslem-port-vale,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-28,chesterfield-town,burton-united,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-28,preston-north-end,glossop-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-29,blackpool,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-03-29,burton-united,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-03-29,doncaster-rovers,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-03-29,glossop-north-end,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-29,middlesbrough,chesterfield-town,7,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-29,newton-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-03-31,chesterfield-town,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-03-31,doncaster-rovers,glossop-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-03-31,leicester-fosse,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-03-31,royal-arsenal,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-04-01,leicester-fosse,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-04-02,gainsborough-trinity,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-04-05,chesterfield-town,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-04-05,gainsborough-trinity,middlesbrough,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-04-05,royal-arsenal,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-04-07,newton-heath,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-04-07,preston-north-end,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-04-12,blackpool,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-04-12,bristol-city,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-04-12,doncaster-rovers,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-04-12,glossop-north-end,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-04-12,west-bromwich-albion,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-04-16,lincoln-city,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-04-19,burnley,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-04-19,burslem-port-vale,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-04-19,burton-united,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.WoolwichArsenal.html
+1902-04-19,chesterfield-town,stockport-county,8,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html
+1902-04-19,gainsborough-trinity,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+1902-04-19,leicester-fosse,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.LeicesterFosse.html
+1902-04-21,newton-heath,burton-united,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-04-23,newton-heath,chesterfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Chesterfield.html date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.NewtonHeath.html
+1902-04-26,doncaster-rovers,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Burnley.html
+1902-04-26,glossop-north-end,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Glossop.html
+1902-04-26,stockport-county,gainsborough-trinity,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1901-02/ClubResults/1901-02.Gainsborough.html
+,barnsley,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,burton-united,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,middlesbrough,2,7,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,preston-north-end,0,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,barnsley,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,bristol-city,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,burton-united,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,doncaster-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,preston-north-end,1,4,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,blackpool,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,burton-united,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,bristol-city,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burslem-port-vale,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,doncaster-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,lincoln-city,0,6,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,stockport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,burton-united,west-bromwich-albion,1,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,blackpool,4,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,doncaster-rovers,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,burton-united,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,doncaster-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,stockport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,lincoln-city,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,burton-united,5,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,doncaster-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,stockport-county,6,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,middlesbrough,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,burton-united,1,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,doncaster-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,lincoln-city,8,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,middlesbrough,0,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,preston-north-end,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,barnsley,2,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,burton-united,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,doncaster-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,middlesbrough,1,3,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,stockport-county,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,blackpool,7,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,burton-united,2,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,doncaster-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
+,west-bromwich-albion,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League
