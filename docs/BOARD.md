@@ -46,7 +46,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
 | ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
-| TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
+| RULE-WAGE (D61): the dated league maximum wage read by every wage setter (offers, renewals, negotiations, AI, retained terms); refusal letter + why line; nothing changes before 1901 | BOOK3PRO | `b3/RULE-WAGE` | 2026-12-04 |
+| GRD-01 (D61 F4): grounds through time — schema, loader, validator; capacity for the save's season (pushed, merging next batch) | BOOK3PRO | `b3/GRD-01` | 2026-12-04 |
+| RULE-FEE (D61): retain-and-transfer (1893) and the 1908 fee cap read by recruitment/transfers (queued, next free lane) | BOOK3PRO | `b3/RULE-FEE` | 2026-12-04 |
+| PLACE-01 (D61 F7): places (town, area, population by year) as a core kind; club -> town link (queued) | BOOK3PRO | `b3/PLACE-01` | 2026-12-04 |
+| FIX-SCO (D31): develop red since SCO-1890 — GameDataTests (46 v 35 clubs, no positions) + 5 pytest tools/data reds (positions, Spanish history, staging duplicates, tactic identities) | BOOK3PRO | `b3/FIX-SCO` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
