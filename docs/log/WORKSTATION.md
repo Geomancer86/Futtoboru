@@ -1314,3 +1314,4 @@
 - 2026-12-04 · MERGE (research) · R-742 @ 74ca79b3 · no dated capacities (free sources exhausted); TOOL pack_gate reads every ground_history_*.json (+test) (validate 0 errors); branch deleted (D49). CLAIM R-743.
 - 2026-12-04 · MERGE (research) · R-740 @ b5e1b84b · 168 positions, 1898-99 0 → 33.1% (validate 0 errors); branch deleted (D49). CLAIM R-745.
 - 2026-12-04 · MERGE (research) · R-743 @ 769aba80 + R-744 @ 0f799eb0 · 159 positions (1919-20 17.8%); 47 statscrew births, 1925-26 exact births 70.2% (L2 passed; pre-set applied flags reset) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-746.
+- 2026-12-04 · CHECK (research) · 107 corrections flagged applied but not in people.json (drift); blind restore → 12 implausible ages, reverted; listed in proposed/corrections_drift_review.json. CLAIM R-747 (review).
