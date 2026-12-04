@@ -1,0 +1,101 @@
+[
+  {
+    "id": "history-league-table-1912-13-first",
+    "kind": "other",
+    "date": "1913",
+    "clubs": [
+      "sunderland",
+      "aston-villa",
+      "sheffield-wednesday",
+      "newton-heath",
+      "blackburn-rovers",
+      "ardwick",
+      "derby-county",
+      "bolton-wanderers",
+      "oldham-athletic",
+      "west-bromwich-albion",
+      "everton",
+      "liverpool",
+      "bradford-city",
+      "newcastle-united",
+      "sheffield-united",
+      "middlesbrough",
+      "tottenham-hotspur",
+      "chelsea",
+      "notts-county",
+      "royal-arsenal"
+    ],
+    "summary": "Final 1912-13 First Division table (position, club, points): 1 sunderland 54; 2 aston-villa 50; 3 sheffield-wednesday 49; 4 newton-heath 46; 5 blackburn-rovers 45; 6 ardwick 44; 7 derby-county 42; 8 bolton-wanderers 42; 9 oldham-athletic 42; 10 west-bromwich-albion 38; 11 everton 37; 12 liverpool 37; 13 bradford-city 35; 14 newcastle-united 34; 15 sheffield-united 34; 16 middlesbrough 32; 17 tottenham-hotspur 30; 18 chelsea 28; 19 notts-county 23; 20 royal-arsenal 18. Champions: Sunderland (54 points; their fifth title). Relegated: Notts County (19th, 23) and Woolwich Arsenal (20th, 18). Aston Villa 10-0 The Wednesday on Sat 5 October 1912 was the season's biggest win. Birmingham is `small-heath`, Manchester City `ardwick`, Manchester United `newton-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1912-13_first.csv."
+  },
+  {
+    "id": "history-league-table-1912-13-second",
+    "kind": "other",
+    "date": "1913",
+    "clubs": [
+      "preston-north-end",
+      "burnley",
+      "small-heath",
+      "barnsley",
+      "huddersfield-town",
+      "leeds-city",
+      "grimsby-town",
+      "lincoln-city",
+      "fulham",
+      "wolverhampton-wanderers",
+      "bury",
+      "hull-city",
+      "bradford-park-avenue",
+      "clapton-orient",
+      "leicester-fosse",
+      "bristol-city",
+      "nottingham-forest",
+      "glossop-north-end",
+      "stockport-county",
+      "blackpool"
+    ],
+    "summary": "Final 1912-13 Second Division table (position, club, points): 1 preston-north-end 53; 2 burnley 50; 3 small-heath 46; 4 barnsley 45; 5 huddersfield-town 43; 6 leeds-city 40; 7 grimsby-town 40; 8 lincoln-city 40; 9 fulham 39; 10 wolverhampton-wanderers 38; 11 bury 38; 12 hull-city 36; 13 bradford-park-avenue 36; 14 clapton-orient 34; 15 leicester-fosse 33; 16 bristol-city 33; 17 nottingham-forest 32; 18 glossop-north-end 32; 19 stockport-county 26; 20 blackpool 26. Champions: Preston North End (53), promoted with Burnley (50). Lincoln City were the new club of 1912-13 (elected back after failing re-election in 1911, replacing Gainsborough Trinity: see the staged events league-1912-promotion-relegation-reelection and press-1912-lincoln-city-elected-football-league). Bottom three as printed by the City Ground: Glossop (18th, 32 points; third election, Pass), Stockport County (19th, 26; sixth election, Pass) and Blackpool (20th, 26; third election, Pass); the Wikipedia table marks Stockport County and Blackpool \"Re-elected\". The 380 Second Division results were not found (Wikipedia has no grid for this division, RSSSF only the table): the table agrees with RSSSF except Hull City goals against (55 on Wikipedia, 56 on RSSSF) and Leicester Fosse goals for (49 / 50); the Wikipedia raw values are used.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1912-13_second.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1912-13",
+    "date": "1913-04-19",
+    "clubs": [
+      "aston-villa",
+      "sunderland"
+    ],
+    "summary": "1912-13 FA Cup final: Aston Villa 1-0 Sunderland, Crystal Palace, Sat 19 April 1913 (121,919; Tommy Barber 78; referee A. Adams, Nottingham). Semi-finals Sat 29 March 1913 (Sunderland 0-0 Burnley at Bramall Lane, replay Wed 2 April 3-2 at St Andrew's; Aston Villa 1-0 Oldham Athletic at Ewood Park). The fourth-round tie Newcastle United v Sunderland went to two replays (12 and 17 March); the staged event press-1913-fa-cup-final-aston-villa-sunderland carries the line-ups.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1913",
+    "kind": "agm",
+    "date": "1913",
+    "clubs": [
+      "glossop-north-end",
+      "stockport-county",
+      "blackpool"
+    ],
+    "summary": "1913 annual meeting (year only here; see the staged event league-1913-promotion-relegation-reelection). City Ground list of re-elections for 1912-13 (Second Division): Glossop North End 18th (third election) Pass; Stockport County 19th (sixth election) Pass; Blackpool 20th (third election) Pass. No club failed re-election and the pages name no newly elected club. No meeting day or vote count printed on the pages read here.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+  }
+]
