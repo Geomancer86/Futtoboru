@@ -92,6 +92,49 @@ public final class PlayerBot {
         public double leverChance = 0.3;
         /** LP-02: chance, once in the close season, that the committee gives the trainer notice (TRN-01 search) */
         public double trainerNoticeChance = 0.25;
+        /** TR-6a: how the bot trains ({@code -Dbot.training=light|balanced|hard}; balanced = the bot's old habit) */
+        public TrainingStyle training = TrainingStyle.fromProperty();
+    }
+
+    /** TR-6a: the bot's training plan variants, to compare careers (placeholder plans, D30). */
+    public enum TrainingStyle {
+        /** light sessions, no weeks away */
+        LIGHT(List.of("rest", "walking", "walking", "ball-practice", "skipping", "rest"), "light", null,
+                List.of("baths", "table", "drink")),
+        /** the bot's old plan, a country inn before a cup tie it can afford */
+        BALANCED(List.of("rest", "walking", "sprints", "ball-practice", "walking", "rest"), "normal", "country-retreat", List.of()),
+        /** the cup week's sprints and ball work on hard, the spa before a cup tie */
+        HARD(List.of("walking", "sprints", "ball-practice", "sprints", "skipping", "rest"), "hard", "spa", List.of("roads", "ball"));
+
+        public final List<String> days;
+        public final String intensity;
+        /** the week away booked before a cup tie, or null */
+        public final String week;
+        /** the kinds of the trainer's methods the bot follows the advice in (every Monday, within the purse) */
+        public final List<String> methods;
+
+        TrainingStyle(List<String> days, String intensity, String week, List<String> methods) {
+            this.days = days;
+            this.intensity = intensity;
+            this.week = week;
+            this.methods = methods;
+        }
+
+        /** @return the variant of that name (any case); balanced when null or unknown */
+        public static TrainingStyle of(String name) {
+            if (name != null) {
+                for (TrainingStyle v : values()) {
+                    if (v.name().equalsIgnoreCase(name.trim())) {
+                        return v;
+                    }
+                }
+            }
+            return BALANCED;
+        }
+
+        public static TrainingStyle fromProperty() {
+            return of(System.getProperty("bot.training"));
+        }
     }
 
     /** What the bot did, for the run report. */
@@ -992,15 +1035,25 @@ public final class PlayerBot {
     void train(Club club) {
         com.rndmodgames.futtoboru.data.ClubTraining t = com.rndmodgames.futtoboru.engine.training.Training.of(club);
         if (!t.isChosen()) {
-            com.rndmodgames.futtoboru.engine.training.Training.setPlan(club,
-                    List.of("rest", "walking", "sprints", "ball-practice", "walking", "rest"), "normal");
+            com.rndmodgames.futtoboru.engine.training.Training.setPlan(club, strategy.training.days,
+                    strategy.training.intensity);
             actions.trainingPlans++;
             decide("training");
         }
+        if (!strategy.training.methods.isEmpty() && today().getDayOfWeek() == DayOfWeek.MONDAY) {
+            int year = today().getYear();
+            for (java.util.Map.Entry<String, String> e : com.rndmodgames.futtoboru.engine.training.TrainingMethods
+                    .adviceFor(game(), club, year).entrySet()) {
+                if (strategy.training.methods.contains(e.getKey())) {
+                    com.rndmodgames.futtoboru.engine.training.TrainingMethods.set(club, e.getValue(), year);
+                }
+            }
+        }
         Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today(), engine().trainingContext().rules());
-        if (tie != null && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
+        if (strategy.training.week != null && tie != null
+                && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
                 && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0
-                && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, "country-retreat",
+                && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, strategy.training.week,
                         game().getGameDate(), engine().trainingContext().rules()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
             actions.weeksAway++;
             decide("training");

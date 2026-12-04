@@ -169,11 +169,16 @@ public final class Training {
         if (rules.template(CUP_WEEK) != null && nextCupTie(club, day, (int) rules.value("week-window-days")) != null) {
             return CUP_WEEK;
         }
-        if (rules.template(RECOVERY) != null && (meanCondition(club, rules) < rules.value("condition-pivot")
-                || Fatigue.mean(club) >= Fatigue.AI_RECOVER)) { // TR-3a: worn men are rested like jaded ones
-            return RECOVERY;
-        }
-        return ERA_WEEK;
+        // TR-6a: the club's profile moves the line between work and rest (none drawn: the plain rule)
+        String profile = TrainingProfiles.of(club);
+        double condition = meanCondition(club, rules);
+        double fatigue = Fatigue.mean(club);
+        double pivot = rules.value("condition-pivot");
+        boolean hasRecovery = rules.template(RECOVERY) != null;
+        boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.AI_RECOVER); // TR-3a: worn men are rested like jaded ones
+        String base = plainRecover ? RECOVERY : ERA_WEEK;
+        return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
+                rules.template(CUP_WEEK) != null);
     }
 
     /** The player hands the week back to the trainer's era plan. */
@@ -416,6 +421,7 @@ public final class Training {
             ClubTraining t = of(club);
             if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
                 applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
             }
             if (club != game.getCurrentClub()
@@ -838,12 +844,14 @@ public final class Training {
             return;
         }
         RandomSource rng = root.fork("training-week:" + club.getId() + ":" + tie.getId());
-        boolean wants = rng.nextDouble() < rules.value("ai-week-chance");
+        boolean wants = rng.nextDouble() < Math.min(1, rules.value("ai-week-chance")
+                * TrainingProfiles.weekTimes(TrainingProfiles.of(club)));
         long until = ChronoUnit.DAYS.between(day, tie.getMatchDateTime().toLocalDate());
         if (!wants || until > 7L || until < 2L) {
             return;
         }
-        String pick = AwayVenues.aiPick(club, tie, Math.min(6, (int) until - 1), rules.value("ai-week-balance"));
+        String pick = AwayVenues.aiPick(club, tie, Math.min(6, (int) until - 1), rules.value("ai-week-balance"),
+                TrainingProfiles.of(club));
         if (pick == null) {
             return;
         }
@@ -866,6 +874,7 @@ public final class Training {
     /** As {@link #bookCost(Club, int, LocalDateTime)}; TRN-03a: a week's regime is a record spanning its week. */
     static void bookCost(Club club, int pence, LocalDateTime now, LocalDateTime end) {
         BigDecimal cost = Shortlists.pounds(pence);
+        of(club).addSpentPence(pence); // TR-6a: what the club has spent on training, for the balance report
         ClubExpenses e = new ClubExpenses(club.getId(), now, end, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
         e.calculateTotal();

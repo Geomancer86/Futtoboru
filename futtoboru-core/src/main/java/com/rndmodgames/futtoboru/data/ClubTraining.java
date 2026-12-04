@@ -38,6 +38,11 @@ public class ClubTraining implements Serializable {
     /** TR-5a: the committee man invited to the walks (his full name) and the Monday of the week he was asked for. */
     private String guest;
     private LocalDateTime guestWeek;
+    /** TR-6a: an AI club's training profile id (hard, careful, thrifty) and the trainer it was drawn for (optional). */
+    private String profile;
+    private Long profileTrainer;
+    /** TR-6a: pence the club has spent on training (regimes and weeks away) since the game began (optional). */
+    private Long spentPence;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -156,5 +161,28 @@ public class ClubTraining implements Serializable {
     public void setGuest(String guest, LocalDateTime weekStart) {
         this.guest = guest;
         this.guestWeek = guest != null ? weekStart : null;
+    }
+
+    /** @return the AI club's training profile id, or null (none drawn: the player's club, an older save) */
+    public String getProfile() {
+        return profile;
+    }
+
+    public Long getProfileTrainer() {
+        return profileTrainer;
+    }
+
+    public void setProfile(String profile, Long trainerId) {
+        this.profile = profile;
+        this.profileTrainer = trainerId;
+    }
+
+    /** @return pence spent on training since the game began */
+    public long getSpentPence() {
+        return spentPence != null ? spentPence : 0L;
+    }
+
+    public void addSpentPence(long pence) {
+        spentPence = getSpentPence() + pence;
     }
 }
