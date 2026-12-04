@@ -24,11 +24,36 @@
   ]
  },
  {
+  "club": "bradford-city",
+  "players": [
+   "edward-donaghy-1900",
+   "fred-foster-rhodes-1904",
+   "george-leonard-alcock-1902",
+   "john-collier-fowler-1902",
+   "lionel-john-victor-farmery-1901",
+   "michael-gilhooley-1894",
+   "peter-bennie-1899",
+   "peter-logan-1889",
+   "stanley-hillier-1899",
+   "william-hamilton-1904"
+  ]
+ },
+ {
   "club": "bury",
   "players": [
    "arthur-stanley-mercer-1902",
    "harold-vautin-fare-1896",
    "jack-davies-1902"
+  ]
+ },
+ {
+  "club": "chelsea",
+  "players": [
+   "arthur-alfred-sales-1900",
+   "david-fraser-cameron-1895",
+   "frederick-arthur-barrett-1893",
+   "thomas-law-1908",
+   "william-brown-1900"
   ]
  },
  {
@@ -86,6 +111,22 @@
   ]
  },
  {
+  "club": "hull-city",
+  "players": [
+   "alfred-horne-1903",
+   "bertie-reginald-mills-1900",
+   "david-jordan-1908",
+   "ellis-jones-1900",
+   "george-h-whitworth-1896",
+   "jacob-iceton-1903",
+   "john-mandell-keers-1901",
+   "john-rutherford-gibson-1898",
+   "joseph-murray-1908",
+   "sidney-jarvis-1905",
+   "william-barraclough-1909"
+  ]
+ },
+ {
   "club": "leeds-united",
   "players": [
    "james-kirkpatrick-1903",
@@ -102,6 +143,16 @@
    "john-thomas-brown-1901",
    "patrick-carrigan-1898",
    "william-findlay-1900"
+  ]
+ },
+ {
+  "club": "middlesbrough",
+  "players": [
+   "norman-thompson-1900",
+   "thomas-tippett-1904",
+   "walter-holmes-1892",
+   "william-birrell-1897",
+   "william-shaw-fairhurst-1902"
   ]
  },
  {
@@ -134,6 +185,27 @@
   "club": "notts-county",
   "players": [
    "reginald-cropper-1902"
+  ]
+ },
+ {
+  "club": "oldham-athletic",
+  "players": [
+   "edward-goodier-1902",
+   "george-taylor-1901",
+   "harry-grundy-1893",
+   "harry-wilkinson-1903",
+   "isaac-bradley-bassindale-1896",
+   "reginald-herbert-watson-1900"
+  ]
+ },
+ {
+  "club": "portsmouth",
+  "players": [
+   "alexander-breckinridge-merrie-1905",
+   "alexander-kane-1897",
+   "david-watson-1896",
+   "george-henry-russell-1902",
+   "stephen-dearn-1901"
   ]
  },
  {
@@ -171,6 +243,13 @@
   ]
  },
  {
+  "club": "south-shields",
+  "players": [
+   "alan-grenyer-1892",
+   "reginald-parker-1902"
+  ]
+ },
+ {
   "club": "stockport-county",
   "players": [
    "benjamin-boardman-1899",
@@ -179,6 +258,17 @@
    "george-stentiford-1900",
    "roland-william-james-1897",
    "thomas-francis-pritchard-1904"
+  ]
+ },
+ {
+  "club": "stoke",
+  "players": [
+   "arthur-watkin-1895",
+   "harold-augustus-davies-1904",
+   "john-eyres-1899",
+   "robert-gerald-mcgrory-1891",
+   "thomas-dawson-1901",
+   "walter-bussey-1904"
   ]
  },
  {
@@ -199,6 +289,19 @@
   ]
  },
  {
+  "club": "swansea-town",
+  "players": [
+   "david-hyman-morris-1897",
+   "david-sidney-nicholas-1897",
+   "edward-riddell-robson-1890",
+   "henry-deacon-1900",
+   "james-henry-evans-1894",
+   "john-denoon-1890",
+   "leonard-thompson-1901",
+   "william-joseph-corkindale-1901"
+  ]
+ },
+ {
   "club": "west-bromwich-albion",
   "players": [
    "frederick-william-marshall-reed-1894",
@@ -206,6 +309,17 @@
    "joseph-thomas-evans-1906",
    "thomas-sproson-1903",
    "william-adams-1897"
+  ]
+ },
+ {
+  "club": "wolverhampton-wanderers",
+  "players": [
+   "albert-kay-1895",
+   "edward-george-watson-1895",
+   "frederick-thomas-price-1901",
+   "john-william-harrington-1896",
+   "walter-john-williams-1906",
+   "william-burns-1902"
   ]
  }
 ]
