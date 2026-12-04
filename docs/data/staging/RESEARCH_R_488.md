@@ -33,3 +33,7 @@ Row by row against HEAD: 24 rows changed, only date (empty before), attendance (
 ## Next
 - 1897-98 First Division and the Burton/Crewe/Grimsby/Lincoln/Notts County Second Division rows need a dated fixture source (club history sites, Wikipedia season grids with dates on other titles); none found free here.
 - Everton Chronicles pages for the remaining matches only help Everton; other clubs have no equivalent free monthly archive found.
+
+## Fold (R-488, 2026-12-03)
+- `incoming/R-488/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
