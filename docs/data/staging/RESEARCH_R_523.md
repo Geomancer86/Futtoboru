@@ -15,3 +15,8 @@ Founding years not set where the page gives two or a "traditional" one: Chippenh
 ## Next
 1. Second sources (FCHD, local histories) for the placeholders, multi-tie clubs first (Sunderland Royal Rovers, Thornaby, Hudsons, Luton Amateur, St Helens Recreation).
 2. wolverton-lnwr nameHistory (Wolverton Town from 1902) via a correction row.
+
+## Fold (R-523, 2026-12-04)
+- `incoming/R-523/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 115 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
