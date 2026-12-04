@@ -44,6 +44,13 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class FinancesScreenTable extends VisTable {
 
+    /** FIX-INCOME: a difference under a penny is rounding, not a missing line */
+    private static final BigDecimal PENNY = new BigDecimal("0.005");
+
+    private static BigDecimal nz(BigDecimal v) {
+        return v != null ? v : BigDecimal.ZERO;
+    }
+
     // keep track for easy access
     Futtoboru game;
     SaveGame currentGame;
@@ -102,12 +109,13 @@ public class FinancesScreenTable extends VisTable {
         moneyHeader(income, LanguageModLoader.getValue("finances_avg_attendance"));
         moneyHeader(income, LanguageModLoader.getValue("finances_matches"));
         income.row();
+        // FIX-INCOME (bug 8): away ties count in Matches ("0 + 1 away"): the gate is the home club's
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_league_matches"),
-                calculateMatchIncomeStats(club, Match.LEAGUE_MATCH));
+                calculateMatchIncomeStats(club, Match.LEAGUE_MATCH), awayPlayed(club, Match.LEAGUE_MATCH));
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_cup_matches"),
-                calculateMatchIncomeStats(club, Match.CUP_MATCH));
+                calculateMatchIncomeStats(club, Match.CUP_MATCH), awayPlayed(club, Match.CUP_MATCH));
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
-                calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH));
+                calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH), awayPlayed(club, Match.FRIENDLY_MATCH));
         // FIX-INCOME (playtest 4 Dec, bug 6): the rows add up to the total: tickets already sold for a home match
         // still to come, and any match of another kind, were in the total but in no row
         BigDecimal[] rest = aheadAndOther(club);
@@ -125,9 +133,12 @@ public class FinancesScreenTable extends VisTable {
             amount(income, "-", null);
             income.row();
         }
-        totalRow(income, LanguageModLoader.getValue("finances_total_match_income"),
-                calculateMatchDayIncome(club), null, 4);
+        BigDecimal matchDay = calculateMatchDayIncome(club);
+        totalRow(income, LanguageModLoader.getValue("finances_total_match_income"), matchDay, null, 4);
         this.add(income).left().pad(gap).row();
+        VisLabel awayNote = Cards.prose(LanguageModLoader.getValue("finances_away_note"), "text.secondary");
+        awayNote.setName("finance-away-note");
+        this.add(awayNote).left().padLeft(gap).padRight(gap).row();
 
         // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
@@ -141,6 +152,14 @@ public class FinancesScreenTable extends VisTable {
         plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
         // FIX-LEDGER: one-off income (fines paid by the men, fees repaid, fees received)
         plainRow(ledger, "finances_income_other", seasonOtherIncome(club));
+        // FIX-INCOME (bug 8): whatever the club booked as income this season and no line above names shows itself,
+        // so the lines always add up to Total Income
+        BigDecimal listed = matchDay.add(FriendlyGuarantee.received(club, getCurrentSeasonStart()))
+                .add(nz(club.getSeasonPrizeIncome())).add(seasonSubscriptions(club)).add(seasonOtherIncome(club));
+        BigDecimal unlisted = nz(club.getSeasonIncome()).subtract(listed);
+        if (unlisted.abs().compareTo(PENNY) >= 0) {
+            plainRow(ledger, "finances_unitemised_receipts", unlisted);
+        }
         totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), club.getSeasonIncome(),
                 null, 3);
         this.add(ledger).left().pad(gap).row();
@@ -179,17 +198,20 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
-        BigDecimal totalExpenditure = breakdown.getTotal();
+        // FIX-INCOME (bug 8): the journeys and the friendly guarantees paid were in the season's expenditure but in
+        // no row; whatever else the club booked shows as its own line, so the rows add up to the total
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel);
+        BigDecimal guaranteesPaid = FriendlyGuarantee.paid(club, getCurrentSeasonStart());
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_guarantees"), guaranteesPaid);
+        BigDecimal seasonExpenditure = nz(club.getSeasonExpenditure());
+        BigDecimal unlistedPaid = seasonExpenditure.subtract(breakdown.getTotal()).subtract(guaranteesPaid);
+        if (unlistedPaid.abs().compareTo(PENNY) >= 0) {
+            displayExpenseRow(expenses, LanguageModLoader.getValue("finances_unitemised_payments"), unlistedPaid);
+        }
+        BigDecimal totalExpenditure = seasonExpenditure;
         totalRow(expenses, LanguageModLoader.getValue("finances_total_expenditure"), totalExpenditure,
                 totalExpenditure.signum() > 0 ? "state.negative" : null, 2);
         this.add(expenses).left().pad(gap).row();
-
-        // the season's expenditure as the club books it, when the breakdown does not add up to it
-        BigDecimal seasonExpenditure = club.getSeasonExpenditure();
-        if (totalExpenditure.compareTo(seasonExpenditure) != 0) {
-            this.add(Cards.tinted(LanguageModLoader.format("finances_season_total", Money.format(seasonExpenditure)),
-                    "text.secondary")).left().padLeft(gap).row();
-        }
 
         // G-04: what the engagements cost each week
         displayWageBill(club);
@@ -509,12 +531,30 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** a row of the match income table */
-    private void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats) {
+    private void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats, int away) {
         category(t, matchTypeLabel);
         amount(t, stats.totalRevenue, null);
         amount(t, stats.matchCount > 0 ? GameFormat.integer((int) Math.round(stats.getAverageAttendance())) : "-", null);
-        amount(t, String.valueOf(stats.matchCount), null);
+        amount(t, away > 0 ? LanguageModLoader.format("finances_matches_away", GameFormat.integer(stats.matchCount),
+                GameFormat.integer(away)) : GameFormat.integer(stats.matchCount), null);
         t.row();
+    }
+
+    /** FIX-INCOME (bug 8): this season's played matches of that type where the club was the visitor */
+    int awayPlayed(Club club, int matchType) {
+        if (club.getPlayedMatches() == null || club.getId() == null) {
+            return 0;
+        }
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        int n = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && m.getMatchType() != null && m.getMatchType() == matchType
+                    && club.getId().equals(m.getAwayClubId()) && m.getMatchDateTime() != null
+                    && !m.getMatchDateTime().isBefore(seasonStart)) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** G-04: the club's weekly wage bill from its engagements (playing season, close season) and its men by type */
@@ -687,6 +727,7 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal stadiumRent = BigDecimal.ZERO;
         BigDecimal otherExpenses = BigDecimal.ZERO;
         BigDecimal interest = BigDecimal.ZERO;
+        BigDecimal travel = BigDecimal.ZERO;
         
         BigDecimal getTotal() {
             return playerWages.add(staffWages)
@@ -697,7 +738,8 @@ public class FinancesScreenTable extends VisTable {
                              .add(administrativeExpenses)
                              .add(stadiumRent)
                              .add(otherExpenses)
-                             .add(interest);
+                             .add(interest)
+                             .add(travel);
         }
     }
     
@@ -729,6 +771,7 @@ public class FinancesScreenTable extends VisTable {
                 breakdown.stadiumRent = breakdown.stadiumRent.add(expense.getStadiumRent());
                 breakdown.otherExpenses = breakdown.otherExpenses.add(expense.getOtherExpenses());
                 breakdown.interest = breakdown.interest.add(expense.getInterestExpenses());
+                breakdown.travel = breakdown.travel.add(nz(expense.getTravelExpenses()));
             }
         }
         
