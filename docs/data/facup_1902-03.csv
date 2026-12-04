@@ -1,0 +1,38 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1903-02-07,bury,wolverhampton-wanderers,1,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,preston-north-end,ardwick,3,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,notts-county,southampton,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1R,1903-02-11,southampton,notts-county,2,2,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1R,1903-02-16,notts-county,southampton,2,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,nottingham-forest,reading,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1R,1903-02-12,reading,nottingham-forest,3,6,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,blackburn-rovers,sheffield-wednesday,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1R,1903-02-12,sheffield-wednesday,blackburn-rovers,0,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,aston-villa,sunderland,4,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,bolton-wanderers,bristol-city,0,5,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,grimsby-town,newcastle-united,2,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,derby-county,small-heath,2,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,everton,portsmouth,5,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,millwall-athletic,luton-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,royal-arsenal,sheffield-united,1,3,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,tottenham-hotspur,west-bromwich-albion,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1R,1903-02-11,west-bromwich-albion,tottenham-hotspur,0,2,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,barnsley,lincoln-city,2,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,glossop-north-end,stoke,2,3,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R1,1903-02-07,newton-heath,liverpool,2,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,nottingham-forest,stoke,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2R,1903-02-26,stoke,nottingham-forest,2,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,aston-villa,barnsley,4,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,grimsby-town,notts-county,0,2,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,derby-county,blackburn-rovers,2,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,everton,newton-heath,3,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,sheffield-united,bury,0,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,millwall-athletic,preston-north-end,4,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R2,1903-02-21,tottenham-hotspur,bristol-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R3,1903-03-07,bury,notts-county,1,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R3,1903-03-07,derby-county,stoke,3,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R3,1903-03-07,millwall-athletic,everton,1,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+R3,1903-03-07,tottenham-hotspur,aston-villa,2,3,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+SF,1903-03-21,bury,aston-villa,3,0,,"Goodison Park, Liverpool",SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+SF,1903-03-21,derby-county,millwall-athletic,3,0,,"Villa Park, Birmingham",SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
+F,1903-04-18,bury,derby-county,6,0,63102,"Crystal Palace, London",SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
