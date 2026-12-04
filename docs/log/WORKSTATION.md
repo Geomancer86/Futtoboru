@@ -1135,3 +1135,4 @@
 - 2026-12-04 · MERGE (research) · R-529 @ 7ed5ec84 · 40 minor-league table events 1898-1905 (14 derived tables flagged; validate 0 errors); branch deleted (D49). CLAIM R-532 minor-league clubs.
 - 2026-12-04 · MERGE (research) · R-530 @ 9c792e95 · new-countries follow-up (Berlin tables flagged derived; validate 0 errors); branch deleted (D49). Pack B research-complete (only 'clubs not in core'). Opening Pack C per D56 order ('keep going as recommended'). CLAIM R-533 1905-06 foundation.
 - 2026-12-04 · MERGE (research) · R-531 @ fb4141e3 · 84 Scottish men 1898-1905 (validate 0 errors); branch deleted (D49). CLAIM R-534 Pack C 1905-06 start squads.
+- 2026-12-04 · MERGE (research) · R-532 @ 63f7e8c6 · 20 minor-league clubs, 26 corrections (validate 0 errors); branch deleted (D49). CLAIM R-535 Pack C 1906-08.

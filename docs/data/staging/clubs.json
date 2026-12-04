@@ -4714,9 +4714,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Chesham_F.C."
     ],
-    "notes": "R-63: table-only record. Founder member of Division Two 1894 as Chesham; renamed Chesham Town at the end of 1898-99; Division Two to 1900-01."
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 as Chesham; renamed Chesham Town at the end of 1898-99; Division Two to 1900-01.",
+    "founded": 1879
   },
   {
     "id": "maidenhead",
@@ -8269,9 +8271,11 @@
     "fullName": "Wellington Town Football Club",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/Telford_United_F.C."
     ],
-    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record."
+    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record.",
+    "founded": 1872
   },
   {
     "id": "oswestry-united",
@@ -8289,9 +8293,11 @@
     "fullName": "Whitchurch Football Club",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/Whitchurch_F.C."
     ],
-    "notes": "R-105: Shropshire club: Welsh Cup finalist 1905-06 and 1906-07. Table-only record."
+    "notes": "R-105: Shropshire club: Welsh Cup finalist 1905-06 and 1906-07. Table-only record.",
+    "founded": 1871
   },
   {
     "id": "connahs-quay-shotton",
@@ -75037,9 +75043,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://www.fchd.info/MOUNTHIL.HTM",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Western_Football_League"
     ],
-    "notes": "R-523: 2 FA Cup tie rows in 1900-01, 3 FA Cup tie rows in 1901-02, 5 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Bristol (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+    "notes": "R-523: 2 FA Cup tie rows in 1900-01, 3 FA Cup tie rows in 1901-02, 5 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Bristol (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-532: fchd (Mount Hill page) prints that Mount Hill, Western League amateur Division Two 1898-99 (3rd of 8), changed its name to Bristol East in 1899; Bristol East were Division Two champions 1899-00 to 1901-02 (fchd Western League page). The R-529 row Mount Hill is therefore given this id; the Wikipedia 1899-1900 page does not print the rename."
   },
   {
     "id": "bury-st-edmunds",
@@ -75645,9 +75653,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Rochdale_Town_A.F.C."
     ],
-    "notes": "R-523: 2 FA Cup tie rows in 1901-02, 3 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Rochdale (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. Not shown to be the same club as staged `rochdale, rochdale-afc-1896`: no link."
+    "notes": "R-523: 2 FA Cup tie rows in 1901-02, 3 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Rochdale (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. Not shown to be the same club as staged `rochdale, rochdale-afc-1896`: no link.",
+    "founded": 1901
   },
   {
     "id": "rossendale-united",
@@ -76319,5 +76329,217 @@
       "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1904/05"
     ],
     "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Weissenbühl Bern as a red link (no article) and the en/de club pages tried return 404."
+  },
+  {
+    "id": "barton-hill",
+    "name": "Barton Hill",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League",
+      "https://en.wikipedia.org/wiki/Western_Football_League"
+    ],
+    "notes": "R-532: Western League Division Two (amateur) 1898-99 (7th of 8; R-529 event). Wikipedia's Western League page prints 'Barton Hill (1)' as the 1895-96 Division Two champion; the 1899-1900 season page says it left at the end of 1898-99. Barton Hill (Bristol) in the name; no club page (redlink). Confidence: placeholder (name as printed in the R-529 table events; no club page read). Founding year, ground, colours: not printed."
+  },
+  {
+    "id": "bedminster-st-francis",
+    "name": "Bedminster St Francis",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Western_Football_League"
+    ],
+    "notes": "R-532: Western League 1900-01 Division Two (R-529 event). No club page and no page prints a founding or town; the name suggests Bedminster, Bristol. Not shown to be staged `bedminster` (a professional Southern League club; fchd 'Bedminster' page does not mention St Francis): no link. Confidence: placeholder (name as printed in the R-529 table events; no club page read). Founding year, ground, colours: not printed."
+  },
+  {
+    "id": "bristol-amateurs",
+    "name": "Bristol Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League",
+      "https://www.fchd.info/BRISTOLA.HTM"
+    ],
+    "notes": "R-532: Bristol (town from the name). Western League amateur Division Two 1898-99 only: new that season, 14 played, 5 won, 2 drawn, 7 lost, 31-32, 12 points, 5th of 8, left in 1899 (fchd; Wikipedia 1898-99 page: 'left at the end of the season'). No name change recorded. Ground, colours, founding year: not printed. Confidence: low (a database page and a season table only)."
+  },
+  {
+    "id": "cotham",
+    "name": "Cotham",
+    "country": "england",
+    "nameHistory": [
+      {
+        "name": "Cotham Amateurs",
+        "from": 1901,
+        "sources": [
+          "https://www.fchd.info/COTHAM.HTM"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.fchd.info/COTHAM.HTM",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League"
+    ],
+    "notes": "R-532: Western League amateur Division Two 1897-98 (runner-up of six), 1898-99 (8th of 8), 1899-00 (5th of 5), 1900-01 (4th of 7); fchd prints that in 1901 the club added 'Amateurs' and became Cotham Amateurs (Western League 1901-02 and 1902-03 rows of the R-529 events are the same entity). Town not printed (Cotham is a district of Bristol; not stated by the page). Founding year, ground, colours: not printed. Confidence: low (database page)."
+  },
+  {
+    "id": "fishponds",
+    "name": "Fishponds",
+    "country": "england",
+    "sources": [
+      "https://www.fchd.info/FISHPOND.HTM",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League"
+    ],
+    "notes": "R-532: Western League Division Two from 1895-96, amateur section 1897-98, to 1900-01; left in 1901 (fchd); 2nd of 8 in 1898-99 (R-529 event; Wikipedia: no club page). Town not printed (Fishponds is a district of Bristol; not stated by the page). Founding year, ground, colours: not printed. Confidence: low (database page)."
+  },
+  {
+    "id": "hanham",
+    "name": "Hanham",
+    "country": "england",
+    "sources": [
+      "https://www.fchd.info/HANHAM.HTM",
+      "https://en.wikipedia.org/wiki/Hanham_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League"
+    ],
+    "notes": "R-532: Western League amateur Division Two 1897-98 (champions: 10 played, 9 won, 1 drawn, 32-8, 19 points) and Division Two 1898-99 (6th of 8; 14 played, 4 won, 3 drawn, 7 lost, 16-28, 11 points); left in 1899 (fchd). fchd: 'Any connection to Hanham Athletic as yet unknown'; Wikipedia's Hanham Athletic F.C. (founded 1896) does not mention a Western League spell or an earlier name. No link and no founding set. Town not printed (Hanham, near Bristol, from the name only)."
+  },
+  {
+    "id": "midsomer-norton",
+    "name": "Midsomer Norton",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Western_Football_League",
+      "https://en.wikipedia.org/wiki/Welton_Rovers_F.C."
+    ],
+    "notes": "R-532: Midsomer Norton, Somerset (from the name). Western League Division Two 1898-99 (4th of 8, '2 points deducted?' on the Wikipedia table); left at the end of the season 'to concentrate on the Somerset Senior League' (Wikipedia 1898-99 page). Not Welton Rovers (founded 1887 at Midsomer Norton, a separate record) and no page equates them; no Wikipedia page for a club of this name (404). Founding year, ground, colours: not printed. Confidence: placeholder."
+  },
+  {
+    "id": "newton-le-willows",
+    "name": "Newton-le-Willows",
+    "country": "england",
+    "founded": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton-le-Willows_F.C.",
+      "https://www.fchd.info/NEWTONLW.HTM"
+    ],
+    "notes": "R-532: Newton-le-Willows, Lancashire. Wikipedia: earliest record the 1885-86 season (founded 1885), dissolved 1911; Liverpool Combination 1898-99, joined The Combination in 1901, near the bottom in its three seasons there; placed in the second division of the Lancashire Combination when The Combination merged into it before 1903-04; runner-up of the 1901 Warrington Cup; the 1897-98 Warrington Cup protest by Witton Albion. fchd prints The Combination from 1900-01 (Wikipedia: 1901); 1900-01 12th of 12, 1901-02 9th of 14, 1902-03 11th of 14; left the Lancashire Combination 1908. Ground and colours not read. The present Newton-le-Willows club (fchd, Cheshire League 2021-22) is a separate record; no continuity claimed."
+  },
+  {
+    "id": "paulton-rovers",
+    "name": "Paulton Rovers",
+    "country": "england",
+    "founded": 1881,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulton_Rovers_F.C."
+    ],
+    "notes": "R-532: Paulton, near Bristol, Somerset. Wikipedia: founded 1881; first competitive football in the Western League, joined 1900, left 1904, rejoined 1905; Somerset Junior Cup 1898-99; Somerset Senior Cup 1900-01, 1902-03, 1903-04; Winterfield Road; blue and white shirts originally; the page prints no name change or predecessor and no Southern League spell before 2004. Western League Division Two 1900-01 to 1903-04 are the R-529 event rows."
+  },
+  {
+    "id": "radstock-town",
+    "name": "Radstock Town",
+    "country": "england",
+    "founded": 1895,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radstock_Town_F.C."
+    ],
+    "notes": "R-532: Radstock, Somerset. Wikipedia: the FA-recognised founding year is 1895 (originally named Radstock); the page also says evidence appears to show a Radstock team playing as early as the 1860s; one of the oldest clubs in Somerset. First Western League spell 1897-98 as Radstock; rejoined 1903-04 as Radstock Town alongside Welton Rovers. The page does not print a rename year, so no nameHistory is staged. Western League 1903-04 and 1904-05 are the R-529 event rows."
+  },
+  {
+    "id": "warrington-afc-1899",
+    "name": "Warrington",
+    "country": "england",
+    "fullName": "Warrington Association Football Club",
+    "founded": 1899,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warrington_A.F.C."
+    ],
+    "notes": "R-532: Warrington, Lancashire. Wikipedia (Warrington A.F.C.): Warrington Association Football Club, founded 1899 as a re-founding of an 1884 club that disbanded in September 1893 (usually called 'Warrington Association'); Warrington Cricket Field; Lancashire Alliance 1899-1900, The Combination from 1900 (10th of 12; won the Warrington Cup), Lancashire League 1901-02 (withdrew; record expunged); resolved to wind up on 16 January 1902 (dissolved 16 January 1902 per the infobox). The 1884 incarnation is not staged as a separate record. Not Warrington Town (1949, Stockton Heath) and not staged `warrington-st-elphins`; no continuity claimed."
+  },
+  {
+    "id": "welton-rovers",
+    "name": "Welton Rovers",
+    "country": "england",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welton_Rovers_F.C."
+    ],
+    "notes": "R-532: Midsomer Norton, Somerset (West Clewes ground; Radstock mining community). Wikipedia: founded 1887 to give the local mining community a chance to play and watch football; joined the Western League in 1903-04 (the only pre-1905 league entry printed); no name change printed. Western League 1903-04 and 1904-05 are the R-529 event rows."
+  },
+  {
+    "id": "weston-bath",
+    "name": "Weston (Bath)",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Western_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Western_Football_League"
+    ],
+    "notes": "R-532: Weston, Bath (as printed: 'Weston (Bath)'). Western League Division Two 1899-1900 (new that season; 4th, 2 won, 1 drawn, 5 lost) and 1900-01 (zero-played row), as in the R-529 events. No club page, founding year or ground printed. A Bath District League club 'Weston All Saints' is named on a Bath City history page for 1902, but no page equates it with this record: no link. Confidence: placeholder (name as printed in the R-529 table events; no club page read). Founding year, ground, colours: not printed."
+  },
+  {
+    "id": "weston-super-mare",
+    "name": "Weston-super-Mare",
+    "country": "england",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Weston-super-Mare_A.F.C."
+    ],
+    "notes": "R-532: Weston-super-Mare, North Somerset. Wikipedia (Weston-super-Mare A.F.C.): founded 1887; first recorded match v Clevedon Town in a Somerset FA 'Medal Competition'; joined Division Two of the Western League in 1900 and left after two years (R-529 event rows 1900-01 and 1901-02); no name change printed; Southern League history only from 1991-92."
+  },
+  {
+    "id": "middlewich",
+    "name": "Middlewich",
+    "country": "england",
+    "sources": [
+      "https://www.fchd.info/MIDDLEWI.HTM",
+      "https://en.wikipedia.org/wiki/Middlewich_Town_F.C."
+    ],
+    "notes": "R-532: Middlewich, Cheshire. fchd: joined The Combination 1902-03 (8th of 14), 1903-04 10th of 13, 1904-05 9th of 14 (the R-529 rows); left mid-season in December 1905 (its fixtures taken over by Wigan Town); rejoined 1908-09 and left 1910; Cheshire County League 1922-23. Wikipedia's Middlewich Town F.C. says the present club was formed in 1998 (Middlewich Athletic from 1912): a later club, no continuity claimed. Not tied to staged `middlewich-rangers` (an 1896-97 FA Cup name). Founding year, ground, colours: not printed. Confidence: low (database page)."
+  },
+  {
+    "id": "witton-albion-northwich",
+    "name": "Witton Albion",
+    "country": "england",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witton_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/Newton-le-Willows_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "R-532: Northwich, Cheshire. Wikipedia: first records of a Witton Albion F.C. in 1887; formed in the late 19th century by Northwich Victoria players, officials and supporters who broke away; played early on in The Combination and the Lancashire Combination (years not printed). The Newton-le-Willows page prints Witton Albion winning the 1897-98 Warrington Cup replay, and the Combination page says Witton (Blackburn) is not to be confused with Witton Albion of Northwich: staged/core `witton` is the Blackburn club and is not this one. R-529 rows 1901-02 to 1903-04 (The Combination)."
+  },
+  {
+    "id": "coalville-town-1878",
+    "name": "Coalville Town",
+    "country": "england",
+    "founded": 1878,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coalville_Town_F.C._(1878)"
+    ],
+    "notes": "R-532: Coalville, Leicestershire. Wikipedia (Coalville Town F.C. (1878)): earliest record the 1878-79 season as Snibston Rising Star, Coalville Town from 1883-84; Leicestershire and Northamptonshire League for a season, founder member of the Leicestershire Senior League 1896-97; stepped up to the Midland League after finishing runner-up in 1899-1900, struggled for two seasons and did not seek re-election in 1902-03 (the R-529 Midland rows 1900-01 and 1901-02); dissolved December 1924. The page says it is not to be confused with Coalville Town F.C. (1936) or the present club (1926). Staged `coalville-town` is a placeholder from FA Cup ties 1893-97 that probably is this club, but no page states it: left unlinked for the PM to merge."
+  },
+  {
+    "id": "workington-afc-original",
+    "name": "Workington",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Workington_A.F.C."
+    ],
+    "notes": "R-532: Workington, Cumbria. Wikipedia (Workington A.F.C.): the original Workington A.F.C. was a founder member of the Cumberland Association League in 1888 (Ashfield Ground; the page says Dronfield steelworkers joined the existing Workington F.C., founded 1883, that year); Cumberland Senior League 1894; joined the Lancashire League in 1901, which closed two seasons later (the R-529 rows 1901-02 and 1902-03); admitted to the Lancashire Combination 1904; Lonsdale Park from 1909-10; joined the North Eastern League in 1910 and folded after one season. Founding year not set (1883 or 1888, the page does not say which is this club). The present club (staged `workington`, 1921) is a separate record."
+  },
+  {
+    "id": "south-liverpool-1890s",
+    "name": "South Liverpool",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Liverpool_F.C._(1890s)",
+      "https://en.wikipedia.org/wiki/South_Liverpool_F.C."
+    ],
+    "notes": "R-532: Liverpool (the Dingle). Wikipedia (South Liverpool F.C. (1890s)): in the late 1890s a club called African Royal (or Africa Royal) changed its name to South Liverpool and moved to Dingle; played in The Combination and the Lancashire League before the Lancashire Combination Second Division in 1911 (years of the first two not printed; R-529 rows Combination 1898-99 and Lancashire League 1899-1900); in 1921 the club moved to Wallasey and became New Brighton A.F.C., called 'a legal continuation' of South Liverpool. The 1935 South Liverpool club is a separate record. Not staged `liverpool-south-end`; no link to staged `new-brighton`."
+  },
+  {
+    "id": "shildon-athletic",
+    "name": "Shildon Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+    ],
+    "notes": "R-532: Shildon, County Durham. Wikipedia (Shildon A.F.C.): 'Shildon Athletic' re-formed in 1903 to take the Northern League place of Stockton St John's, which had resigned; North Eastern League 1907; changed name to Shildon in 1923. The same page prints Shildon Town (established 1890; folded from the Northern League Division Two in 1900) and says the 1903 club 're-formed': whether Athletic is the same entity as Town is not stated, so no link and no founding set. Not staged `shildon-united`. R-529 rows 1903-04 and 1904-05 (Northern League)."
   }
 ]

@@ -50,3 +50,9 @@ Branch `ws/R-R-532`. Sources: English Wikipedia club and season pages, fchd.info
 ## Next
 1. Birmingham & District League 1898-1905 tables (still no free page).
 2. Merge `coalville-town` and `coalville-town-1878` if a page ties them; Hudson's Liverpool and Stockton Vulcan.
+
+## Fold (R-532, 2026-12-04)
+- `incoming/R-532/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
