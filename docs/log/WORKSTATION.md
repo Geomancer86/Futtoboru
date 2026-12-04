@@ -1288,3 +1288,4 @@
 - 2026-12-04 · MERGE (research) · R-706 @ a48855bc · regional pool 1892-94, 24 rows (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-709 @ ee5e52a2 · 1893-94 ground fixes (validate 0 errors); branch deleted (D49). CLAIM R-710 Scottish 1892-94 births + positions.
 - 2026-12-04 · MERGE (research) · R-707 · 1919-20 start squads, all League clubs ≥ 11 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-711 (7 Southern League clubs).
+- 2026-12-04 · MERGE (research) · R-708 · 1925-26 gate count 34→55 of 88 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-712.
