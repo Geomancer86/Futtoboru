@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.engine.grounds.GroundPitches;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
@@ -39,8 +40,8 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 class GroundPitchesTest {
 
     private static Set<String> coreGrounds() throws IOException {
-        try (InputStream in = GroundPitchesTest.class.getClassLoader().getResourceAsStream(GroundStands.GROUNDS_PATH)) {
-            return GroundStands.groundIds(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+        try (InputStream in = GroundPitchesTest.class.getClassLoader().getResourceAsStream(GroundPitches.GROUNDS_PATH)) {
+            return GroundPitches.groundIds(new String(in.readAllBytes(), StandardCharsets.UTF_8));
         }
     }
 
@@ -82,7 +83,7 @@ class GroundPitchesTest {
                 + "\"slope\":{\"toward\":\"town\",\"fallM\":1.0},\"surface\":\"sandy\"}}}";
         GroundPitches.Pitch p = GroundPitches.parse(ok, known).pitch("a");
         assertEquals(1.0, p.signedFallM(), "falls to the right (town) end");
-        assertEquals(PitchArt.Turf.DRY, p.style().turf());
+        assertEquals(PitchArt.Turf.DRY, PitchStyles.of(p).turf());
     }
 
     @Test
@@ -99,7 +100,7 @@ class GroundPitchesTest {
         assertSame(GroundPitches.Pitch.DEFAULT, pitches.forMatch(false, null, byId::get, null), "no ground: the old default");
         assertSame(GroundPitches.Pitch.DEFAULT, pitches.forMatch(false, null, byId::get, ground("not-a-ground")));
         assertEquals(PitchParams.DEFAULT_LENGTH_YD, GroundPitches.Pitch.DEFAULT.lengthYd());
-        assertEquals(PitchArt.Style.of1888(), GroundPitches.Pitch.DEFAULT.style(), "the default pitch looks as before");
+        assertEquals(PitchArt.Style.of1888(), PitchStyles.of(GroundPitches.Pitch.DEFAULT), "the default pitch looks as before");
     }
 
     private static Stadium ground(String id) {
@@ -161,13 +162,13 @@ class GroundPitchesTest {
         GroundPitches pitches = GroundPitches.shared();
         GroundPitches.Pitch flat = pitches.pitch("anfield");
         GroundPitches.Pitch slope = pitches.pitch("wellington-road");
-        PitchArt flatArt = new PitchArt(flat.geometry(), flat.style());
-        PitchArt flatAgain = new PitchArt(flat.geometry(), flat.style().withSlope(0));
+        PitchArt flatArt = new PitchArt(flat.geometry(), PitchStyles.of(flat));
+        PitchArt flatAgain = new PitchArt(flat.geometry(), PitchStyles.of(flat).withSlope(0));
         assertArrayEquals(flatAgain.rgb, flatArt.rgb, "a level ground has no slope bands");
-        assertEquals(0, flat.style().slopeFallM(), "level");
-        PitchArt noSlope = new PitchArt(slope.geometry(), slope.style().withSlope(0));
-        PitchArt withSlope = new PitchArt(slope.geometry(), slope.style());
-        assertNotEquals(slope.style().slopeFallM(), 0.0);
+        assertEquals(0, PitchStyles.of(flat).slopeFallM(), "level");
+        PitchArt noSlope = new PitchArt(slope.geometry(), PitchStyles.of(slope).withSlope(0));
+        PitchArt withSlope = new PitchArt(slope.geometry(), PitchStyles.of(slope));
+        assertNotEquals(PitchStyles.of(slope).slopeFallM(), 0.0);
         assertFalse(java.util.Arrays.equals(noSlope.rgb, withSlope.rgb), "slope bands change the picture");
     }
 

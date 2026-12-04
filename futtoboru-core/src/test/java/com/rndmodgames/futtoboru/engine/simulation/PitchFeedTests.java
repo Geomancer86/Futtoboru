@@ -26,7 +26,7 @@ import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
-import com.rndmodgames.futtoboru.match.ecs.view.GroundPitches;
+import com.rndmodgames.futtoboru.engine.grounds.GroundPitches;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchMap;
 
 /** PITCH-01b: each ground's pitch (size, slope, season wear) reaches the ECS engine, and the viewer draws the same. */

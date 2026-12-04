@@ -296,7 +296,7 @@ public final class MatchWatchView {
         // the viewer: the engine's own world, the engine's own tick
         // PITCH-01a: the venue's own pitch is drawn (neutral venue included); PITCH-01b: the engine plays on that same
         // pitch (EcsMatchEngineAdapter.pitchOf), so the sim pitch set below is the drawn one and PitchMap is identity
-        com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch groundPitch =
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch groundPitch =
                 com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchOf(fixture);
         PitchGeometry pitch = groundPitch.geometry();
         GraphicsQuality gfx = GraphicsQuality.load();
@@ -310,7 +310,7 @@ public final class MatchWatchView {
         // FIX-SKYLINE: the ground's art (town behind it, pitch grain) is the ground's, the same on every visit
         frame.setSimPitch(new PitchGeometry(
                 com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchParams(fixture)));
-        frame.setPitch(pitch, groundPitch.style(), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
+        frame.setPitch(pitch, com.rndmodgames.futtoboru.match.ecs.view.PitchStyles.of(groundPitch), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium(), fixture.matchKey().hashCode()));

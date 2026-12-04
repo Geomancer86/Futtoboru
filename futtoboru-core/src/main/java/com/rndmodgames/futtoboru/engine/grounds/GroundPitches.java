@@ -1,9 +1,10 @@
-package com.rndmodgames.futtoboru.match.ecs.view;
+package com.rndmodgames.futtoboru.engine.grounds;
 
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Collections;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
@@ -16,10 +17,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 
 /**
- * PITCH-01a: each ground's own pitch as the match viewer draws it: size (yards, within the 1888 Laws), slope and
- * surface from {@link #PATH} (view-side data; {@code gamedata/core/grounds.json} is not edited, D42). Most entries are
- * placeholders (D30); the file says which fields are sourced. PITCH-01b: the ECS engine plays on the same pitch
- * ({@code EcsMatchEngineAdapter.pitchOf}): size, slope and turf, so the drawn and simulated pitches agree.
+ * PITCH-01a: each ground's own pitch: size (yards, within the 1888 Laws), slope and surface from {@link #PATH}
+ * ({@code gamedata/core/grounds.json} is not edited, D42). Most entries are placeholders (D30); the file says which
+ * fields are sourced. PITCH-01b: moved here (engine side, next to {@link Turf}) from
+ * {@code match.ecs.view} so the engine reads it without depending on the viewer: the ECS engine plays on this pitch ({@code EcsMatchEngineAdapter.pitchOf}: size, slope and turf) and the
+ * viewer draws the same one ({@code view.PitchStyles} gives its look), so the drawn and simulated pitches agree.
  */
 public final class GroundPitches {
 
@@ -33,14 +35,11 @@ public final class GroundPitches {
 
     /** The kind of turf. */
     public enum Surface {
-        LAWN(PitchArt.Turf.NORMAL, 0.3), CRICKET(PitchArt.Turf.NORMAL, 0.5), GRASS(PitchArt.Turf.WORN, 0.6),
-        ROUGH(PitchArt.Turf.WORN, 1.1), SANDY(PitchArt.Turf.DRY, 0.8);
+        LAWN(0.3), CRICKET(0.5), GRASS(0.6), ROUGH(1.1), SANDY(0.8);
 
-        final PitchArt.Turf turf;
-        final double wear;
+        private final double wear;
 
-        Surface(PitchArt.Turf turf, double wear) {
-            this.turf = turf;
+        Surface(double wear) {
             this.wear = wear;
         }
 
@@ -74,14 +73,9 @@ public final class GroundPitches {
             return new PitchGeometry(PitchParams.laws1888(lengthYd, widthYd));
         }
 
-        /** The signed fall as {@link PitchArt.Style#slopeFallM()} reads it: positive falls to the right (town) end. */
+        /** The signed fall, metres: positive falls to the right (town, EAST) end, as the viewer's art reads it. */
         public double signedFallM() {
             return !sloped() ? 0 : toward == Toward.TOWN ? fallM : -fallM;
-        }
-
-        /** The look of this pitch: {@link PitchArt.Style#of1888()} with this ground's turf tint and slope. */
-        public PitchArt.Style style() {
-            return PitchArt.Style.of1888().withTurf(surface.turf, surface.wear).withSlope(signedFallM());
         }
     }
 
@@ -101,7 +95,7 @@ public final class GroundPitches {
                 s = shared;
                 if (s == null) {
                     try {
-                        s = parse(resource(PATH), GroundStands.groundIds(resource(GroundStands.GROUNDS_PATH)));
+                        s = parse(resource(PATH), groundIds(resource(GROUNDS_PATH)));
                     } catch (RuntimeException broken) {
                         com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH,
                                 "GroundPitches", "cannot load " + PATH + ": " + broken.getMessage());
@@ -112,6 +106,22 @@ public final class GroundPitches {
             }
         }
         return s;
+    }
+
+    /** The core pack's grounds, which every entry must name. */
+    public static final String GROUNDS_PATH = "gamedata/core/grounds.json";
+
+    /** The ground ids of a {@code grounds.json}. */
+    public static Set<String> groundIds(String groundsJson) {
+        JsonValue root = new JsonReader().parse(groundsJson);
+        Set<String> ids = new HashSet<>();
+        for (JsonValue g = root.child; g != null; g = g.next) {
+            String id = g.getString("id", null);
+            if (id != null) {
+                ids.add(id);
+            }
+        }
+        return ids;
     }
 
     public static GroundPitches parse(String json, Set<String> knownGrounds) {
@@ -182,7 +192,7 @@ public final class GroundPitches {
     }
 
     /**
-     * The pitch of the ground a match is played at, picked as {@link GroundSeed#of} does (the venue on a neutral
+     * The pitch of the ground a match is played at, picked as {@code view.GroundSeed#of} does (the venue on a neutral
      * ground, else the home club's); {@link Pitch#DEFAULT} when the ground is unknown or has no entry.
      */
     public Pitch forMatch(boolean neutral, String venue, Function<String, Stadium> grounds, Stadium homeGround) {
