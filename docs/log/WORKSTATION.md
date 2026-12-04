@@ -1034,3 +1034,4 @@
 - 2026-12-03 · CLAIM · TAC-00 · Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision
 - 2026-12-03 · CLAIM · TAC-CORE · Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save
 - 2026-12-03 · CLAIM · TAC-07 · Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty
+- 2026-12-03 · MERGE · TAC-00 @ 3c6347a52 · Tactics Core docs (producer 3 Dec, D59, pulled forward past D57): docs/design/TACTICS.md (catalogue, captain's book, familiarity + cohesion, library, ledger, AI identity, engines, era gates, TAC-00..13), VISION pillar 4 'Tactics are the manager's craft', ROADMAP D59 row. Docs only. Branch deleted (D49).
