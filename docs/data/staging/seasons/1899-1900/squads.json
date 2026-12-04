@@ -536,5 +536,25 @@
     ],
     "ground": "gigg-lane",
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Not copied from another season: only men the page places in 1899-1900. Reused ids (same club already had the man): george-ross-1865, jack-plant-1871. Sources: https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "frank-piercy-1880",
+      "harry-allport-1873",
+      "philip-bach-1872",
+      "james-stott-1870",
+      "peter-mccracken-1869",
+      "andrew-ramsey-1877"
+    ],
+    "notes": "R-508: middlesbrough first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Andrew_Ramsey_(footballer), https://en.wikipedia.org/wiki/Frank_Piercy, https://en.wikipedia.org/wiki/Harry_Allport, https://en.wikipedia.org/wiki/Jimmy_Stott, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://en.wikipedia.org/wiki/Phil_Bach, https://query.wikidata.org/"
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "bill-gooing-1874",
+      "peter-mccracken-1869"
+    ],
+    "notes": "R-508: chesterfield-town first (re)entry season 1899-1900: men printed with full names and placed at the club in 1899-1900 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Bill_Gooing, https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869), https://query.wikidata.org/"
   }
 ]

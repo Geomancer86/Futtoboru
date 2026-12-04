@@ -1003,5 +1003,19 @@
       "henri-moigneu-1887"
     ],
     "notes": "R-100: partial entry (capped men only): the men of the two France XIs of 12 February (v Switzerland) and 7 May 1905 (v Belgium); the page prints FC Paris for Verlet in February and CA Paris for the others, all mapped to the one club with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "billy-law-1882",
+      "tommy-thorpe-1881",
+      "harry-davies-1876",
+      "joe-raby-1873",
+      "james-shinner-1877",
+      "len-hyde-1876",
+      "walter-langton-1865",
+      "ellis-wright-doncaster-rovers-1865"
+    ],
+    "notes": "R-508: doncaster-rovers first (re)entry season 1904-05: men printed with full names and placed at the club in 1904-05 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Billy_Law, https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876), https://en.wikipedia.org/wiki/James_Shinner, https://en.wikipedia.org/wiki/Joe_Raby, https://en.wikipedia.org/wiki/Len_Hyde, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://en.wikipedia.org/wiki/Tommy_Thorpe, https://query.wikidata.org/"
   }
 ]

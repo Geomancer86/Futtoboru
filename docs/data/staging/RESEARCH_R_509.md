@@ -16,3 +16,20 @@ Burton Swifts 1892-93 9 -> 11; Darwen 1892-93 9 -> 11 (McAvoy, Sutherland); Boot
 
 ## Next
 Nothing further from footballfacts for 1888-92 (tables start with later eras); Alliance squads need a printed-XI source (see R-440).
+
+## Fold (R-509, 2026-12-04)
+- `incoming/R-509/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1888-89/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)

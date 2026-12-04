@@ -35,3 +35,14 @@ Still short of 11: Chesterfield 2, Stockport 3, Middlesbrough 6, Burton United 6
 ## Next
 1. Club heritage sites for Stockport, Chesterfield, Burton United (Burton Albion archive), Middlesbrough 1899-1900 (Gazette archive lists).
 2. lfchistory 1904-05 Second Division game ids (Doncaster, Burton United, Bristol City, Stockport, Chesterfield opposition XIs), then second-season squads of the same clubs.
+
+## Fold (R-508, 2026-12-04)
+- `incoming/R-508/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1899-1900/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1901-02/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

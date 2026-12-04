@@ -11885,5 +11885,15 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1877-09-27 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "philip-bach-1872",
+    "drop": "phil-bach-1872",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Bach"
+    ],
+    "notes": "PM (R-508 fold): same man — both records cite the Phil Bach article and share the birth 1872-09-01.",
+    "applied": true
   }
 ]

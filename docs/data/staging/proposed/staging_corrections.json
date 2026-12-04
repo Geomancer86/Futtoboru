@@ -30467,9 +30467,10 @@
     "new": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Bob_Birket",
-      "https://www.wikidata.org/wiki/Q4931837"
+      "https://www.wikidata.org/wiki/Q4931837",
+      "https://query.wikidata.org/"
     ],
-    "notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: sourced birth (Wikipedia/Wikidata), see the born row. R-97 Wikidata: Bob Birkett (Q4931837), club blackpool",
+    "notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: sourced birth (Wikipedia/Wikidata), see the born row. R-97 Wikidata: Bob Birkett (Q4931837), club blackpool R-508: printed with his full name at blackpool in 1900-01 on the cited page",
     "applied": true
   },
   {
@@ -186060,6 +186061,30 @@
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
     ],
     "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-dorrington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edward-threlfall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+    ],
+    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page",
     "applied": true
   }
 ]
