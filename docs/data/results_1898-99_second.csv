@@ -279,12 +279,12 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1898-12-31,barnsley,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 ,barnsley,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
 ,barnsley,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,barnsley,small-heath,7,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-01-14,barnsley,small-heath,7,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 ,blackpool,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
 1898-09-24,blackpool,burslem-port-vale,0,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 ,blackpool,grimsby-town,3,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
 ,blackpool,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackpool,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-03-08,blackpool,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 1898-09-03,burslem-port-vale,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1899-01-21,burslem-port-vale,blackpool,6,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1898-10-01,burslem-port-vale,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
@@ -299,9 +299,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
 ,lincoln-city,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
 ,lincoln-city,grimsby-town,1,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,lincoln-city,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,small-heath,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,small-heath,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-03-31,lincoln-city,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
+1898-09-17,small-heath,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
+1898-12-26,small-heath,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 1898-09-10,small-heath,burslem-port-vale,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
-,small-heath,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,small-heath,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-02-04,small-heath,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
+1898-09-05,small-heath,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season

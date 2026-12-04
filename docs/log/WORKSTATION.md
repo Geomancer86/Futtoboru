@@ -1120,3 +1120,4 @@
 - 2026-12-04 · MERGE (research) · R-511 @ dd475146 · 1,725 Pack B scorers 1898-1902; 139 results dated from the pages (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-515 scorers check + extend.
 - 2026-12-04 · MERGE (research) · R-513 @ c9c3f3fc · Scottish League Division One 1898-1905 CSVs + 7 table events (validate.py 0 errors); branch deleted (D49). CLAIM R-516 Irish/Welsh 1898-1905.
 - 2026-12-04 · MERGE (research) · R-514 @ 250f0fd9 · scorers 1902-05 check (2 fixes applied), +431 rows, 50 results dated (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-517 lfchistory Pack B squads.
+- 2026-12-04 · MERGE (research) · R-515 @ d2158207 · 7 scorer fixes applied, +182 rows, 7 dates (validate 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-518 Pack B county cups.

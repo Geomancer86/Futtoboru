@@ -7978,10 +7978,25 @@
     "teamId": "west-bromwich-albion",
     "personId": null,
     "nameAsPrinted": "Garfield",
-    "minute": 2,
+    "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 1 of 2 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+  },
+  {
+    "season": "1899-1900",
+    "competition": "football-league",
+    "round": null,
+    "date": "1899-09-16",
+    "homeId": "west-bromwich-albion",
+    "awayId": "liverpool",
+    "teamId": "west-bromwich-albion",
+    "personId": null,
+    "nameAsPrinted": "Garfield",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -8441,10 +8456,40 @@
     "teamId": "liverpool",
     "personId": null,
     "nameAsPrinted": "Hunter",
-    "minute": 3,
+    "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 3 of 5 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+  },
+  {
+    "season": "1899-1900",
+    "competition": "football-league",
+    "round": null,
+    "date": "1899-12-23",
+    "homeId": "liverpool",
+    "awayId": "glossop-north-end",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Hunter",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+  },
+  {
+    "season": "1899-1900",
+    "competition": "football-league",
+    "round": null,
+    "date": "1899-12-23",
+    "homeId": "liverpool",
+    "awayId": "glossop-north-end",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Hunter",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -8459,7 +8504,7 @@
     "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 3 of 5 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -8474,7 +8519,7 @@
     "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 3 of 5 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -8683,10 +8728,25 @@
     "teamId": "liverpool",
     "personId": null,
     "nameAsPrinted": "Cox",
-    "minute": 2,
+    "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 2 of 3 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+  },
+  {
+    "season": "1899-1900",
+    "competition": "football-league",
+    "round": null,
+    "date": "1900-02-03",
+    "homeId": "liverpool",
+    "awayId": "blackburn-rovers",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Cox",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -8701,7 +8761,7 @@
     "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
-    "note": "page lists 2 of 3 goals"
+    "note": "PM (R-515 fix): page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
   },
   {
     "season": "1899-1900",
@@ -20506,7 +20566,7 @@
     "minute": 2,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints McGuigan {{goal|?||81}} = two goals (first minute unknown, second 81); R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20521,7 +20581,22 @@
     "minute": 46,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints McGuigan {{goal|?||81}} = two goals (first minute unknown, second 81); R-511 kept one"
+  },
+  {
+    "season": "1901-02",
+    "competition": "football-league",
+    "round": null,
+    "date": "1901-11-09",
+    "homeId": "liverpool",
+    "awayId": "wolverhampton-wanderers",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "McGuigan",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints McGuigan {{goal|?||81}} = two goals (first minute unknown, second 81); R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20536,7 +20611,7 @@
     "minute": 81,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints McGuigan {{goal|?||81}} = two goals (first minute unknown, second 81); R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20789,7 +20864,7 @@
     "minute": 10,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints Settle {{goal| 88||88}} = two goals, both minute 88 as printed; CSV 4-0; R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20804,7 +20879,7 @@
     "minute": 15,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints Settle {{goal| 88||88}} = two goals, both minute 88 as printed; CSV 4-0; R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20819,7 +20894,22 @@
     "minute": 88,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 3 of 4 goals"
+    "note": "PM (R-515 fix): page prints Settle {{goal| 88||88}} = two goals, both minute 88 as printed; CSV 4-0; R-511 kept one"
+  },
+  {
+    "season": "1901-02",
+    "competition": "football-league",
+    "round": null,
+    "date": "1902-01-11",
+    "homeId": "everton",
+    "awayId": "liverpool",
+    "teamId": "everton",
+    "personId": null,
+    "nameAsPrinted": "Settle",
+    "minute": 88,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints Settle {{goal| 88||88}} = two goals, both minute 88 as printed; CSV 4-0; R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20862,7 +20952,37 @@
     "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 2 of 4 goals"
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?||?}} = three goals, minutes unknown; CSV 4-0; R-511 kept one"
+  },
+  {
+    "season": "1901-02",
+    "competition": "football-league",
+    "round": null,
+    "date": "1902-03-01",
+    "homeId": "liverpool",
+    "awayId": "ardwick",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Raybould",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?||?}} = three goals, minutes unknown; CSV 4-0; R-511 kept one"
+  },
+  {
+    "season": "1901-02",
+    "competition": "football-league",
+    "round": null,
+    "date": "1902-03-01",
+    "homeId": "liverpool",
+    "awayId": "ardwick",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Raybould",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?||?}} = three goals, minutes unknown; CSV 4-0; R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -20877,7 +20997,7 @@
     "minute": 58,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 2 of 4 goals"
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?||?}} = three goals, minutes unknown; CSV 4-0; R-511 kept one"
   },
   {
     "season": "1901-02",
@@ -21116,7 +21236,22 @@
     "minute": null,
     "ownGoal": false,
     "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
-    "note": "page lists 1 of 2 goals"
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?|pen.}} = two goals (second a penalty), minutes unknown; CSV 2-2; R-511 kept one"
+  },
+  {
+    "season": "1901-02",
+    "competition": "football-league",
+    "round": null,
+    "date": "1902-04-21",
+    "homeId": "liverpool",
+    "awayId": "grimsby-town",
+    "teamId": "liverpool",
+    "personId": null,
+    "nameAsPrinted": "Raybould",
+    "minute": null,
+    "ownGoal": false,
+    "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "note": "PM (R-515 fix): page prints Raybould {{goal| ?||?|pen.}} = two goals (second a penalty), minutes unknown; CSV 2-2; R-511 kept one"
   },
   {
     "season": "1901-02",
