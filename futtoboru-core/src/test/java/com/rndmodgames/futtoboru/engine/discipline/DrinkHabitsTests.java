@@ -313,11 +313,13 @@ class DrinkHabitsTests extends BaseTest {
 
     @Test
     void habitDriftsDownUnderTemperanceAndUpWhenLow() {
-        holmes.setDrinkHabit(50.0);
+        // FIX-DRINKDRIFT: a man at his own base feels no pull, so only the drift shows
+        double base = DrinkHabits.generate(holmes.getId());
+        holmes.setDrinkHabit(base);
         holmes.setSpirits(20.0);
         LocalDateTime monday = wednesday.with(TemporalAdjusters.next(DayOfWeek.MONDAY));
         DrinkHabits.weekly(game, monday, application.random(), messages());
-        assertTrue(holmes.getDrinkHabit() > 50.0, "low spirits push it up");
+        assertTrue(holmes.getDrinkHabit() > base, "low spirits push it up");
         holmes.setDrinkHabit(50.0);
         holmes.setSpirits(80.0);
         holmes.setPledgeOn(monday);
