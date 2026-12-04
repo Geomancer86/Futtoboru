@@ -16179,5 +16179,27 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1879-06-25 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "harry-hampton-1885",
+    "drop": "harry-hampton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-04-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "laurie-burkinshaw-1893",
+    "drop": "laurie-burkinshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3982"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-12-02 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

@@ -124,3 +124,13 @@ As R-554: nickname forenames (Jock, Fanny), initials and typos (Willilam, Jospeh
 ## Next
 1. Wikidata P54 spans for the remaining Second and Third Division clubs of 1919-21 (label queries, 5-6 clubs per call, date filter on start/end years).
 2. Second Division club season pages on Wikipedia that print squads, 1919-20 and 1920-21.
+
+## Fold (R-571, 2026-12-04)
+- `incoming/R-571/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 424 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 27 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1920-21/squads.json`: 26 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1919-20/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `tottenham-hotspur` differs from the top-level record (top-level kept, sources/notes merged)

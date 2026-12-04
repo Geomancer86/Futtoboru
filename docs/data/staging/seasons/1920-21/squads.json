@@ -25,9 +25,11 @@
       "bill-taylor-1865-2",
       "david-taylor-1865-3",
       "billy-watson-1865",
-      "walter-weaver-1898"
+      "walter-weaver-1898",
+      "david-taylor-burnley-1865",
+      "cliff-jones-burnley-1865"
     ],
-    "notes": "R-104: the 24 men with first-team appearances in the Wikipedia season page's squad table (all competitions, friendlies excluded); manager John Haworth, captain Tommy Boyle. George Richardson and John Pearson (signed, no appearances) and Thomas Jackson (squad until Jan 1921, friendly only) left out. Sources: https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season",
+    "notes": "R-104: the 24 men with first-team appearances in the Wikipedia season page's squad table (all competitions, friendlies excluded); manager John Haworth, captain Tommy Boyle. George Richardson and John Pearson (signed, no appearances) and Thomas Jackson (squad until Jan 1921, friendly only) left out. Sources: https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
     "ground": "turf-moor"
   },
   {
@@ -43,9 +45,15 @@
       "jimmy-seed-1895",
       "jimmy-cantrell-1865",
       "bert-bliss-1890",
-      "jimmy-dimmock-1900"
+      "jimmy-dimmock-1900",
+      "bill-jacques-tottenham-hotspur-1865",
+      "charlie-rance-1889",
+      "charlie-wilson-tottenham-hotspur-1865",
+      "james-archibald-1865",
+      "harry-lowe-tottenham-hotspur-1865",
+      "alex-lindsay-1865"
     ],
-    "notes": "R-104: the XI of the 23 April 1921 FA Cup final only (not a squad list); manager Peter McWilliam, captain Arthur Grimsdell. The match page's team headings are swapped (the XI under 'Wolves' is Tottenham's); assigned by the scorer Jimmy Dimmock. Source: https://en.wikipedia.org/wiki/1921_FA_Cup_final",
+    "notes": "R-104: the XI of the 23 April 1921 FA Cup final only (not a squad list); manager Peter McWilliam, captain Arthur Grimsdell. The match page's team headings are swapped (the XI under 'Wolves' is Tottenham's); assigned by the scorer Jimmy Dimmock. Source: https://en.wikipedia.org/wiki/1921_FA_Cup_final R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
     "ground": "white-hart-lane"
   },
   {
@@ -294,5 +302,545 @@
       "robert-clavel-1899"
     ],
     "notes": "R-279: Coupe de France final 24 Apr 1921 v Olympique 2-1 (substitutes not assigned on the page, left out) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1920-1921"
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "jim-goodchild-1865",
+      "sam-cookson-1896",
+      "eli-fletcher-1865",
+      "fred-fayers-ardwick-1865",
+      "sid-scott-1865",
+      "frank-carroll-1865",
+      "paddy-kelly-1865",
+      "jimmy-thompson-1865",
+      "tommy-browell-1865",
+      "horace-barnes-1865",
+      "billy-murphy-1865",
+      "max-woosnam-1865",
+      "george-gray-ardwick-1865",
+      "harry-taylor-1865",
+      "herbert-tyler-1865",
+      "joe-edelston-1865",
+      "ernest-goodwin-ardwick-1865",
+      "wilf-woodcock-ardwick-1865",
+      "sammy-sharp-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "tommy-weston-1865",
+      "frank-moss-1865",
+      "frank-barson-1891",
+      "john-hampson-aston-villa-1865",
+      "dicky-york-1899",
+      "ian-dickson-1865",
+      "andrew-young-1865",
+      "billy-walker-1865-2",
+      "lew-price-1865",
+      "cyril-spiers-1865",
+      "andy-ducat-1865",
+      "jimmy-lee-1865",
+      "charlie-wallace-1865",
+      "billy-kirton-1865",
+      "clem-stephenson-1865",
+      "arthur-dorrell-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "joe-halliwell-1892",
+      "john-hammerton-1900",
+      "brough-fletcher-1893",
+      "william-fryer-1895",
+      "oliver-tummon-barnsley-1884"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "ronnie-sewell-blackburn-rovers-1865",
+      "tom-wylie-blackburn-rovers-1865",
+      "levy-thorpe-blackburn-rovers-1865",
+      "frank-reilly-blackburn-rovers-1865",
+      "william-watson-blackburn-rovers-1865",
+      "bert-ralphs-1865",
+      "john-mcdonald-blackburn-rovers-1865",
+      "peter-holland-1865",
+      "jimmy-mckinnell-1865",
+      "joe-hodkinson-blackburn-rovers-1865",
+      "tommy-heaton-1865",
+      "percy-dawson-blackburn-rovers-1865",
+      "willie-mccall-1865",
+      "david-rollo-1865",
+      "pat-robinson-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "cecil-marsh-blackpool-1895",
+      "horace-fairhurst-blackpool-1893",
+      "harold-keenan-1893",
+      "harry-mingay-blackpool-1895",
+      "jimmy-leaver-1898",
+      "joe-bainbridge-1888",
+      "bert-tulloch-1889",
+      "billy-benton-1895",
+      "matt-barrass-blackpool-1899",
+      "george-reid-blackpool-1896",
+      "georgie-mee-1900",
+      "jimmy-heathcote-blackpool-1894",
+      "len-baker-blackpool-1897",
+      "wilfred-proctor-1893",
+      "jack-hacking-blackpool-1897"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "freddy-hinton-1865",
+      "john-elvey-1865",
+      "jimmy-jones-bolton-wanderers-1865",
+      "walter-rowley-1891",
+      "jimmy-seddon-1895",
+      "george-guy-1865",
+      "frank-roberts-bolton-wanderers-1893",
+      "joe-smith-1889-2",
+      "tom-buchan-1865",
+      "joe-hughes-1865",
+      "bert-baverstock-1865",
+      "steve-wright-1865",
+      "bert-cartman-1865",
+      "billy-herbert-bolton-wanderers-1865",
+      "bill-hinton-1865",
+      "james-hodson-1865",
+      "bruce-longworth-1865",
+      "david-jack-1898",
+      "ted-vizard-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "bradford-city",
+    "players": [
+      "fred-potts-1865",
+      "jimmy-barrington-1865",
+      "joe-hargreaves-bradford-city-1865",
+      "walter-lynch-1865",
+      "don-duckett-1865",
+      "dickie-bond-bradford-city-1865",
+      "billy-hibbert-1865",
+      "billy-howson-1865",
+      "jimmy-mcilvenny-1865",
+      "arthur-rigby-1865",
+      "irvine-boocock-1865",
+      "robert-hepple-1865",
+      "dick-lindley-bradford-city-1865",
+      "algernon-wilkinson-1865",
+      "charlie-storer-1865",
+      "oscar-fox-1865",
+      "peter-logan-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "bradford-park-avenue",
+    "players": [
+      "teddy-howling-bradford-park-avenue-1865",
+      "tom-curtis-1865",
+      "wally-dickinson-1865",
+      "jack-burkinshaw-bradford-park-avenue-1865",
+      "david-mclean-bradford-park-avenue-1865",
+      "david-howie-1865",
+      "jimmy-bauchop-bradford-park-avenue-1886",
+      "sam-blackham-bradford-park-avenue-1865",
+      "bobby-turnbull-1865",
+      "laurie-barnett-1865",
+      "tom-keetley-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "bury",
+    "players": [
+      "ralph-burkinshaw-1898",
+      "joe-kissock-bury-1893",
+      "bob-perry-1893",
+      "norman-bullock-bury-1900"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "colin-hampton-1865",
+      "jack-harrow-1865",
+      "fred-barrett-1865",
+      "william-dickie-chelsea-1865",
+      "nils-middelboe-1887",
+      "tommy-meehan-chelsea-1865",
+      "james-ashford-1865",
+      "edward-ferguson-1865",
+      "joseph-langton-1865",
+      "joseph-ward-1865",
+      "harry-wilding-1865",
+      "david-cameron-1865",
+      "harold-halse-1865",
+      "harry-ford-1865",
+      "frederick-linfoot-1865",
+      "george-dale-chelsea-1865",
+      "jack-cock-1865",
+      "buchanan-sharp-1865",
+      "john-bell-chelsea-1865",
+      "james-ferris-1865",
+      "john-lee-1865",
+      "john-priestley-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "jimmy-kidd-derby-county-1865",
+      "jack-atkin-1883",
+      "archie-ritchie-1865",
+      "frank-waterhouse-derby-county-1865",
+      "harry-wightman-1865",
+      "bernard-mclaverty-1865",
+      "george-thornewell-derby-county-1865",
+      "noah-burton-1865",
+      "jimmy-lyons-1865",
+      "bill-murray-1865",
+      "alf-quantrill-derby-county-1897",
+      "harry-maskrey-1880",
+      "tommy-barbour-1865",
+      "bill-gardner-1865",
+      "george-lawrence-derby-county-1865",
+      "bert-chandler-1865",
+      "william-morton-1865",
+      "charlie-rance-1865",
+      "harry-storer-derby-county-1865",
+      "bill-paterson-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "howard-baker-everton-1865",
+      "dickie-downs-everton-1865",
+      "george-brewster-1865",
+      "louis-weller-everton-1865",
+      "sam-chedgzoy-1889",
+      "stan-fazackerley-1865",
+      "stan-davies-1865",
+      "charlie-crossley-everton-1865",
+      "david-reid-everton-1865",
+      "william-brown-everton-1865",
+      "joe-peacock-1865",
+      "george-jones-1865",
+      "george-harrison-1892",
+      "tommy-fern-everton-1865",
+      "alan-grenyer-1865",
+      "billy-kirsopp-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "alex-chaplin-fulham-1892",
+      "danny-shea-fulham-1887",
+      "donald-cock-fulham-1896",
+      "george-bertram-fulham-1896",
+      "ernie-symes-1892",
+      "peter-gavigan-1897",
+      "harry-bagge-fulham-1896",
+      "jimmy-torrance-1889"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "alex-mutch-1865",
+      "james-wood-1865-2",
+      "sam-wadsworth-1896",
+      "charlie-slade-1865",
+      "harry-brough-1865",
+      "frank-mann-1865",
+      "billy-johnston-1901",
+      "jack-swan-1865",
+      "clem-stephenson-1865",
+      "billy-smith-1865-2",
+      "ernie-islip-1865",
+      "fred-bullock-1865",
+      "george-richardson-1865",
+      "jack-swann-huddersfield-town-1865",
+      "bill-wright-huddersfield-town-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "michael-gilhooley-1896",
+      "harry-sergeaunt-1891",
+      "jackie-crawford-1896",
+      "bobby-hughes-hull-city-1892",
+      "campbell-mcmurray-1893",
+      "paddy-mills-1900",
+      "arthur-charlesworth-hull-city-1898",
+      "jimmy-lodge-1895"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "elisha-scott-liverpool-1865",
+      "tommy-lucas-1895",
+      "donald-mckinlay-1865",
+      "walter-wadsworth-1865",
+      "tom-bromilow-1894",
+      "jackie-sheldon-1865",
+      "dick-johnson-1895",
+      "harry-chambers-1896",
+      "albert-pearson-1865",
+      "harry-lewis-1896"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "tim-williamson-1884",
+      "bill-ellerington-1865",
+      "walter-holmes-middlesbrough-1865",
+      "stewart-davidson-middlesbrough-1865",
+      "willie-carr-1865",
+      "peter-donaghy-1865",
+      "thomas-brown-middlesbrough-1865",
+      "robert-pender-1865",
+      "ernie-young-1865",
+      "walter-tinsley-middlesbrough-1865",
+      "tommy-urwin-middlesbrough-1865",
+      "billy-birrell-1865",
+      "jackie-carr-1865",
+      "alonzo-poulton-1865",
+      "francis-dowson-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jimmy-lawrence-1865-2",
+      "billy-mccracken-newcastle-united-1865",
+      "frank-hudspeth-1890",
+      "tom-curry-1865",
+      "willie-aitken-1865",
+      "stan-dixon-newcastle-united-1865",
+      "neil-harris-1894",
+      "andy-smailes-1865",
+      "tom-mitchell-1865",
+      "billy-hampson-newcastle-united-1865",
+      "robert-mcintosh-1865",
+      "peter-mooney-1897",
+      "ted-ward-1865",
+      "stan-seymour-1895"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "jack-mew-1865",
+      "cyril-barlow-1865",
+      "jack-silcock-1865",
+      "frank-harris-newton-heath-1865",
+      "clarrie-hilditch-1865",
+      "tommy-meehan-1865",
+      "billy-meredith-newton-heath-1865",
+      "frank-hodges-newton-heath-1865",
+      "harry-leonard-1865",
+      "george-sapsford-1865",
+      "fred-hopkin-1865",
+      "joe-spence-1865",
+      "jack-grimwood-1865",
+      "thomas-forster-1865",
+      "billy-harrison-newton-heath-1865",
+      "joe-myerscough-1865",
+      "tom-miller-newton-heath-1865",
+      "ted-partridge-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "ted-taylor-1887",
+      "bill-goodwin-oldham-athletic-1865",
+      "david-wilson-1865-3",
+      "dick-carlisle-1865",
+      "dicky-jones-1865",
+      "jack-tatton-1865",
+      "jimmy-marshall-oldham-athletic-1865",
+      "reuben-butler-oldham-athletic-1865",
+      "sandy-campbell-1865",
+      "george-wall-oldham-athletic-1865",
+      "harry-grundy-1865",
+      "charles-hemsley-1865",
+      "william-bradbury-oldham-athletic-1865",
+      "alf-marshall-oldham-athletic-1865",
+      "billy-halligan-oldham-athletic-1865",
+      "joseph-campbell-1865",
+      "arthur-gee-1865",
+      "bob-stewart-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "arthur-causer-preston-north-end-1865",
+      "george-speak-1865",
+      "jack-lees-1865",
+      "george-dawson-preston-north-end-1865",
+      "frank-jefferis-1884",
+      "tommy-roberts-preston-north-end-1865",
+      "stan-davies-preston-north-end-1865",
+      "peter-quinn-1892",
+      "george-waddell-1865",
+      "george-wilcock-1865",
+      "roland-woodhouse-preston-north-end-1865",
+      "james-green-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "ernest-williamson-1865",
+      "joe-shaw-royal-arsenal-1865",
+      "arthur-hutchins-1865",
+      "alf-baker-1898",
+      "alex-graham-1890",
+      "angus-mckinnon-1865",
+      "bert-white-1865",
+      "fred-pagnam-1865",
+      "billy-blyth-1895",
+      "jimmy-paterson-1865",
+      "stephen-dunn-1865",
+      "john-peart-royal-arsenal-1865",
+      "tom-whittaker-1865",
+      "dick-burgess-1865",
+      "jim-hopkins-1865",
+      "joe-toner-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "ernest-blackwell-1865",
+      "albert-sturgess-1882",
+      "ernest-milton-1897",
+      "harry-pantling-1865",
+      "bill-brelsford-1865",
+      "jim-plant-1865",
+      "francis-cammack-1865",
+      "fred-brown-1865",
+      "billy-gillespie-1891",
+      "bob-bolam-1865",
+      "george-utley-1887",
+      "percy-beaumont-1865",
+      "albert-rawson-1865",
+      "bernard-naylor-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "harry-deacon-1900",
+      "harry-hampton-1885",
+      "jackie-whitehouse-small-heath-1897",
+      "jimmy-daws-1898",
+      "joe-lane-small-heath-1892",
+      "joe-roulson-1865",
+      "johnny-crosbie-1896",
+      "alec-mcclure-1865",
+      "dan-tremelling-small-heath-1897",
+      "david-dixon-1898",
+      "jack-elkes-small-heath-1894",
+      "jack-jones-1891",
+      "laurie-burkinshaw-small-heath-1893",
+      "leonard-thompson-small-heath-1901",
+      "frank-womack-1865",
+      "george-davies-small-heath-1900",
+      "george-liddell-1895",
+      "bobby-booth-small-heath-1890",
+      "stan-hauser-1865",
+      "percy-barton-1865",
+      "richard-gibson-1865",
+      "ted-linley-1894",
+      "tom-evans-small-heath-1896",
+      "tom-white-small-heath-1896",
+      "joe-bradford-1901",
+      "william-ball-1865",
+      "william-mumford-1894"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "james-dempster-1865",
+      "bert-hobson-1865",
+      "ernie-england-1865",
+      "charlie-parker-1865",
+      "joe-kasher-1865",
+      "jack-poole-sunderland-1865",
+      "cyril-gilhespy-1865",
+      "billy-moore-sunderland-1894",
+      "harry-williams-sunderland-1865",
+      "jack-mitton-1865",
+      "victor-shore-1865",
+      "billy-ellis-1865",
+      "bob-young-1865",
+      "geoffrey-power-1865",
+      "bobby-marshall-sunderland-1865"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "hubert-pearson-1865",
+      "joe-smith-west-bromwich-albion-1865",
+      "jesse-pennington-1883",
+      "sammy-richardson-1865",
+      "fred-reed-west-bromwich-albion-1865",
+      "claude-jephcott-west-bromwich-albion-1865",
+      "alfred-smith-west-bromwich-albion-1865",
+      "roly-james-1865",
+      "fred-morris-1893",
+      "jack-crisp-west-bromwich-albion-1865",
+      "sid-bowser-1865",
+      "bobby-blood-1865",
+      "howard-gregory-west-bromwich-albion-1865",
+      "arthur-cook-1865",
+      "tommy-magee-1899"
+    ],
+    "notes": "R-571: men a fetched page places at this club in 1920-21; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1920.htm, https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)"
   }
 ]
