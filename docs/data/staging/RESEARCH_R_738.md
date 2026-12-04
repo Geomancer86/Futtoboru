@@ -13,3 +13,8 @@ Remaining ~695 men have no position yet; route 3 pace was one article at a time.
 
 ## Dead
 query.wikidata.org: 429 reported by the R-737 lane; stopped after the one batch above.
+
+## Fold (R-738, 2026-12-04)
+- `incoming/R-738/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-738.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
