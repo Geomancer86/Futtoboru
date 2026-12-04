@@ -1163,3 +1163,4 @@
 - 2026-12-04 · CLAIM · CHARITY-01 · D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras
 - 2026-12-04 · CLAIM · ERA-25 · D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS
 - 2026-12-04 · MERGE · SCO-1890 @ 4ff74d982 · Scottish League founded 30 Apr 1890 (11 founders, staged clubs + filler men), plays 1890-91 AI-only on Scotland's calendar, own rollover 1 Jun; England identical to founding day; GameInvariants knows travel/famous-friendly payments Branch deleted (D49).
+- 2026-12-04 · CLAIM · DISMISS-CHECK · secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression
