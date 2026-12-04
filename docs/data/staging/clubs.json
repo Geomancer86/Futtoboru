@@ -73793,5 +73793,358 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup"
     ],
     "notes": "R-481 (unverified): Clydebank; formed 17 January 1888; Hamilton Park (lost end of 1892); last match 1893-94, scratched from the 1894-95 Scottish Cup, dissolved 1895. Separate from the staged table-only `clydebank` (formed 1914). Scottish Cup ties in 1888-89 (1), 1889-90 (1), 1890-91 (5), 1891-92 (5), 1892-93 (1) (rows; the CSV slug `clydebank` is repointed here)."
+  },
+  {
+    "id": "fairfield",
+    "name": "Fairfield",
+    "founded": 1884,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fairfield_F.C._(Scotland)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Fairfield F.C. of Govan, Glasgow (Wikipedia 'Fairfield F.C. (Scotland)'); first recorded matches 1884-85; Argyle Park; Scottish Cup 1889-90 (lost 7-2 to Linthouse), 1890-91 (beat Motherwell Shamrock 7-3, lost 5-2 to Royal Albert), entered 1891-92, 1892-93 and 1893-94 but withdrew before playing a tie (the CSV walkovers 1892-93 and 1893-94); expelled from the SFA in August 1894. Not the English `fairfield-droylsden` (Droylsden, 1886-97)."
+  },
+  {
+    "id": "cartvale",
+    "name": "Cartvale",
+    "founded": 1892,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cartvale_F.C._(1892)",
+      "https://en.wikipedia.org/wiki/Cartvale_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Busby, East Renfrewshire; Cartvale F.C. (1892), founded 1892 as Busby Victoria, renamed Cartvale after one season; Cartsbridge Park; dissolved 1909; a 'constant entrant' to the Scottish Cup 1892-1909; 1897-98 beat Bathgate in the first round and lost 12-0 to Rangers (rows). Separate from Cartvale F.C. (1878) (also Busby, same ground, dissolved about 1890-92, renamed Busby 1887), which the CSVs of 1888-92 do not use. The Paisley Celtic article says that club began in 1890 'initially as Cartvale' (which Cartvale is not stated): kept apart."
+  },
+  {
+    "id": "blantyre",
+    "name": "Blantyre Victoria",
+    "fullName": "Blantyre Victoria",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blantyre_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Blantyre, South Lanarkshire; the Scottish Cup rows print 'Blantyre'; Wikipedia 'Blantyre Victoria F.C.' prints the same results (1895-96 first round lost 1-12 to Hearts; 1896-97 beat Bathgate 5-0, lost 4-1 to Abercorn), so linked by those results. Founded 1889 (lead) or 1890 (infobox and history; the page does not resolve it, so no year set); Castle Park (now KG Stadium); the senior club dissolved in 1897 and was refounded in 1900 as a junior side."
+  },
+  {
+    "id": "duncrub-park",
+    "name": "Duncrub Park",
+    "founded": 1885,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncrub_Park_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Dunning, Perthshire; founded 1885; Croft Park (infobox; the text says the pitch lay in or around Duncrub Park); dissolved 1910; first Scottish Cup entry 1894-95 (lost at Fair City Athletic) and every year to 1907-08; first round proper once, 1896-97 (lost 10-1 to Hibernian)."
+  },
+  {
+    "id": "paisley-academicals",
+    "name": "Paisley Academical",
+    "fullName": "Paisley Academical Football Club",
+    "founded": 1890,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley_Academical_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Paisley; founded 1890 for pupils and former pupils of Paisley Grammar School; Greenlaw Park (the CSV venue 1894-95); dissolved 1953 (last references 1952-53). The page lists only Scottish Cup ties of 1929-30 and 1934-35; the 1893-95 ties come from the cup pages."
+  },
+  {
+    "id": "dumfries-hibernians",
+    "name": "Dumfries Hibernians",
+    "founded": 1897,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumfries_Hibernians_F.C.",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Dumfries; founded 1897, dissolved 1901; Castledykes Park (later Palmerston Park, Cresswell Park, Eastfield Park); reached the first round proper of the 1897-98 Scottish Cup (lost to St Mirren) and entered the next three seasons."
+  },
+  {
+    "id": "kelso",
+    "name": "Kelso",
+    "founded": 1889,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelso_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Kelso, Roxburghshire; founded 1889; Springwood Park; dissolved 1914, did not re-emerge after the First World War; first Scottish Cup entry the 1894-95 first preliminary round, lost 5-0 at home to Uphall (the CSV)."
+  },
+  {
+    "id": "uphall",
+    "name": "Uphall",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uphall_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Uphall, West Lothian (Crossgreen Park in the CSV); the first club of the name, which played in the East of Scotland League in 1893-94 per the page of the later club. NOT the Uphall F.C. founded 1 May 1907 (second senior club of the town, Goschen Park, struck off before 1909-10), which has the Wikipedia article. No founding year or fate of the 1890s club read. confidence placeholder."
+  },
+  {
+    "id": "kilwinning-eglinton",
+    "name": "Kilwinning Eglinton",
+    "founded": 1893,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilwinning_Eglinton_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Kilwinning, Ayrshire; founded 1893; Blacklands Park; last record of the club playing May 1936; Scottish Cup 1893-94 lost to Galston in the first preliminary round (the CSV), first round proper first reached 1900-01."
+  },
+  {
+    "id": "paisley-celtic",
+    "name": "Paisley Celtic",
+    "founded": 1890,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley_Celtic_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Paisley; founded 1890, initially as Cartvale (the page does not say which Cartvale), playing as Paisley Celtic by April 1892 at the latest; Celtic Park off Murray Street; dissolved 1896 (last sign a 1896-97 withdrawal from the Scottish Qualifying Cup); Scottish Cup 1893-94 beat Dykebar then lost 4-3 at Cambuslang; 1894-95 beat Kilwinning Eglinton 6-5 then lost to Paisley Academicals."
+  },
+  {
+    "id": "fraserburgh-wanderers",
+    "name": "Fraserburgh Wanderers",
+    "founded": 1890,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Fraserburgh, Aberdeenshire; formed October 1890 as Buchan Wanderers (players from two leading local clubs), registered with the SFA as Fraserburgh Wanderers in 1893; the Links, later Bellslea Park; light blue; Scottish Cup 1893-94 lost 11-1 to Aberdeen in the first preliminary round; won the Fraserburgh Cup 1894-95 to 1903-04; disbanded after losing the 1905 Fraserburgh Cup final."
+  },
+  {
+    "id": "hawthorn",
+    "name": "Hawthorn",
+    "founded": 1888,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Fraserburgh, Aberdeenshire; formed October 1888 mainly by tradesmen and shopkeepers; the Links, from 1894 Bellslea Park (shared with Fraserburgh Wanderers); white; only Scottish Cup entry 1893-94 (lost 9-1 to Orion in the first preliminary round); last known fixtures 1894-95; dissolved 1896 per the page's table."
+  },
+  {
+    "id": "dunach",
+    "name": "Dunach",
+    "founded": 1889,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Oban, Argyllshire; founded 1889, dissolved 1894; Kilmore; Scottish Cup 1893-94 won 4-1 at Oban Rangers, lost 3-1 to Inveraray (the CSV)."
+  },
+  {
+    "id": "cathcart-volunteers",
+    "name": "Cathcart Volunteers",
+    "founded": 1893,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): a Renfrewshire club (the page names no town; the CSV venue is Hazelwood Park, Cathcart); founded 1893, dissolved 1895; Scottish Cup 1893-94 drew 3-3 with Lanemark then lost the replay 4-3; 1894-95 scratched when drawn against Hurlford."
+  },
+  {
+    "id": "barholm-rovers",
+    "name": "Barholm Rovers",
+    "founded": 1884,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barholm_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Creetown, Dumfries and Galloway; founded 1884; Cassencarrie Park 1884-94, then Barholm Park 1894-1905; dissolved 1905; the page's only Scottish Cup entry is 1902-03 (first round proper by winning the Scottish Qualifying Cup, walkover to Dundee); the 1893-95 preliminary ties come from the cup pages."
+  },
+  {
+    "id": "bridge-of-weir",
+    "name": "Bridge of Weir",
+    "founded": 1887,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Weir_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Bridge of Weir, Renfrewshire; founded 1887, dissolved 1902; Crofthead Park from 1894; joined the SFA in 1893-94, entered the Scottish Cup preliminary rounds and scratched from its first two entries (the CSV walkovers 1893-94 and 1894-95); re-entered 1896 for the Scottish Qualifying Cup."
+  },
+  {
+    "id": "kilsyth-hibernians",
+    "name": "Kilsyth Hibernians",
+    "founded": 1889,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilsyth_Hibernians_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Kilsyth; Wikipedia's 'Kilsyth Hibernians F.C.' title leads to the article 'Smithstone Hibs F.C.' (founded 1889, only ground Haugh Park from October 1890, dissolved 1897; last competitive match 1896-97 as 'Kilsyth Hibs'; Scottish Cup 1889-90 to 1892-93 listed). The CSV venue 1893-94 is Haugh Park, Kilsyth; the article lists no 1893-95 tie, so the link is by the title redirect and the ground. Not linked to any staged `smithston`/`smithstone` placeholder."
+  },
+  {
+    "id": "gaelic",
+    "name": "Gaelic",
+    "fullName": "Gaelic Football Club",
+    "founded": 1894,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaelic_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Coatbridge (Coatdyke), Lanarkshire; founded August 1894, dissolved 1895 (infobox); Cliftonhill; first match the 1894-95 preliminary round, lost 3-2 at Airdriehill (the CSV)."
+  },
+  {
+    "id": "loch-rangers",
+    "name": "Loch Rangers",
+    "founded": 1883,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loch_Rangers_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): the Lassodie F.C. article (Lassodie, Fife; founded 1883 in the text, 1884 in the infobox; Green Bank Park) says the club renamed itself Loch Rangers in August 1894 and moved to Kingseat; struck from the SFA roll August 1895. The article lists no 1894-95 tie; the CSV tie (lost 11-1 at Broxburn Shamrock) is linked by the printed name only."
+  },
+  {
+    "id": "grasshoppers",
+    "name": "Grasshoppers",
+    "founded": 1875,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grasshoppers_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Bonnybridge, Stirlingshire; founded 1875, dissolved 1901; Longcroft Park from 1886 (the CSV venue 1894-95); Scottish Cup 1876-77 (first), furthest 1877-78 third round. The page says the last entry was 1890-91, but the CSV has ties in 1893-94 and 1894-95: left as printed. Not the Swiss `grasshopper-club-zurich`."
+  },
+  {
+    "id": "gordon-highlanders",
+    "name": "Gordon Highlanders",
+    "founded": 1884,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Highlanders_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): British Army regimental side, founded 1884, dissolved 1939 (Wikipedia 'Gordon Highlanders F.C.'); base by season includes Belfast/Carrickfergus 1889-90, Maryhill Barracks, Glasgow 1894-96 and Aldershot 1896-98; entered the 1894-95 Scottish Cup and won no tie (drew 3-3 with Northern, the CSV). The same article describes the 1889-90 Irish Cup winners, i.e. the same side as the staged `gordon-highlanders-belfast`; the two records are kept apart (R-489 decision) and the link is proposed in RESEARCH.md."
+  },
+  {
+    "id": "black-watch",
+    "name": "Black Watch",
+    "founded": 1876,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Watch_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): British Army regimental side, founded 1876 (Wikipedia 'Black Watch F.C.'); in 1893-94 'the Second Battalion, Black Watch', based in Glasgow, tie v Cowlairs at Springburn (3-3 after 3-0 down), lost 6-0 at Albion Rovers in the first round proper; played in Edinburgh 1895-1904; no dissolution date; the page does not cover the 1894-95 Cup ties. The page treats the side as one club that moved with the battalion, including the Belfast years of the staged `black-watch-belfast` (the page does not explain the link): kept apart, link proposed in RESEARCH.md."
+  },
+  {
+    "id": "argyll-and-sutherland-highlanders",
+    "name": "Argyll and Sutherland Highlanders",
+    "founded": 1872,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argyll_and_Sutherland_Highlanders_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): British Army regimental side; the title leads to the article '93rd Highland Regiment F.C.' (founded 1872 as a rugby club of the 93rd Sutherland Highlanders; Edinburgh 1893-95; Maryhill Barracks, Glasgow 1897-98; Scottish Cup entries 1893-94, 1897-98, 1909-12). The CSV tie 1893-94 (lost 8-1 at Armadale) fits the 1893-94 entry. No dissolution date (the infobox gives 2005 with a question mark)."
+  },
+  {
+    "id": "newton-thistle",
+    "name": "Newtown Thistle",
+    "founded": 1888,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newtown_Thistle_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Dumbarton; Wikipedia 'Newtown Thistle F.C.' (the CSV prints 'Newton Thistle'): founded 1888, dissolved 1899; Victoria Park, Castle Road; its Scottish Cup entry was 1894-95, lost 7-2 at King's Park in the first preliminary round, as the CSV; later national-cup games in the Scottish Qualifying Cup."
+  },
+  {
+    "id": "6th-galloway-rv",
+    "name": "6th Galloway RV",
+    "founded": 1892,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/6th_Galloway_Rifle_Volunteers_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): 6th Galloway Rifle Volunteers F.C., Dalbeattie; founded 1892, dissolved 1908; Maidenholm Park (earlier The Flatts); first entered the Scottish Cup in 1893-94 but scratched before its first tie (the CSV walkover); four first-round-proper appearances, the dated one 1898-99 (lost 8-1 to Celtic). The page does not mention a 1897-98 entry (the CSV has a 1897-98 first round v Kilmarnock): left as printed."
+  },
+  {
+    "id": "rob-roy",
+    "name": "Rob Roy",
+    "founded": 1878,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rob_Roy_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Callander; founded 1878, dissolved 1900; Garmhor Park; Scottish Cup from 1878-79 (fourth round), fifth round 1879-80, re-entered 1894-95 (the CSV: beat St Johnstone 3-1, lost 4-1 at Fair City Athletic); Scottish Qualifying Cup 1895-96 to 1898-99. Not Kirkintilloch Rob Roy."
+  },
+  {
+    "id": "thistle-lochmaben",
+    "name": "Thistle (Lochmaben)",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)"
+    ],
+    "notes": "R-492: Thistle (Lochmaben), as printed on the 1893-94 Scottish Cup preliminary rounds page (Innerfield Park, Lochmaben; ties in the CSV). The minor-entrants list names 'Thistle (Lochmaben)' only in a photo caption (1892-93 Southern Counties Cup, 0-8 v Gladstonians), no section. Not Lochmaben F.C. (1881-85, Stairdyke Park, one Scottish Cup entry 1882-83, scratched). Placeholder: no founding year or fate read. confidence placeholder."
+  },
+  {
+    "id": "west-end",
+    "name": "West End",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/West_End_F.C._(Dundee)"
+    ],
+    "notes": "R-492: West End, as printed on the 1894-95 Scottish Cup preliminary rounds page (a walkover: West End scratched, Forfar Athletic advanced; ties in the CSV). Placeholder: no town printed. West End F.C. (Dundee, 1880-86) was read and ruled out (struck off before 1886-87); a West End F.C. (Glasgow) exists on Wikipedia but its article was not read. confidence placeholder."
+  },
+  {
+    "id": "4th-vb-scottish-rifles",
+    "name": "4th VB Scottish Rifles",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492: 4th Volunteer Battalion Scottish Rifles, as printed on the Scottish Cup preliminary rounds pages (1893-94 (2), 1894-95 (1); venues Maxwell Park, Glasgow, in the CSV). Placeholder: no article found (the Wikipedia title tried returns 404). confidence placeholder."
+  },
+  {
+    "id": "carfin",
+    "name": "Carfin",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/Carfin_Emmet_F.C.",
+      "https://en.wikipedia.org/wiki/Carfin_Rovers_F.C."
+    ],
+    "notes": "R-492: Carfin, as printed on the 1894-95 Scottish Cup preliminary rounds page (beat Albion Rovers 5-3, drew 4-4 with Kilmarnock, lost the replay 4-2; venue Byres Knowe Park, Carfin in the CSV). Placeholder, identity open: the Carfin Emmet (1899-1908) and Carfin Rovers (1897-99) articles were read and both were founded after 1894; Carfin Shamrock (staged `carfin-shamrock`) is the one the Carfin Emmet page names as holding Byresknowes Park, but no page ties the 1894-95 ties to it. confidence placeholder."
+  },
+  {
+    "id": "garlieston",
+    "name": "Garlieston",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/Garlieston_F.C."
+    ],
+    "notes": "R-492: Garlieston, as printed on the 1894-95 Scottish Cup preliminary rounds page (a walkover: Mid-Annandale advanced; ties in the CSV). Placeholder: the Wikipedia 'Garlieston F.C.' (Wigtownshire, founded 1926, dissolved 1939, Galloway House Park) is a later club and is NOT linked. confidence placeholder."
   }
 ]

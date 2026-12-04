@@ -35,3 +35,8 @@ No source read for 5 placeholders; most cup clubs have no founding fact beyond t
 1. The ~85 remaining dated gaps from newspaper-based sources (Hearts/Hibernian history sites, Scottish Football Historical Archive if reachable).
 2. West End (Glasgow) and Carfin Shamrock reads; the Scottish minor-entrants list for 1894-1900 does not exist, so Wikipedia club articles one by one.
 3. `club_links` for the two regimental pairs.
+
+## Fold (R-492, 2026-12-04)
+- `incoming/R-492/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
