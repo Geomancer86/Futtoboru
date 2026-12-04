@@ -1,0 +1,402 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1906-welsh-cup-final-wellington-town",
+    "field": "announced",
+    "old": "1906-04-30",
+    "new": "1906-04-16",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1906.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-welsh-cup-final-wellington-town",
+    "field": "effective",
+    "old": "1906-04-30",
+    "new": "1906-04-16",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1906.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-welsh-cup-final-wellington-town",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1906.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-welsh-cup-final-wellington-town",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1905-06 final: Wellington Town beat Whitchurch 3-2 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1905-06 final: Wellington Town beat Whitchurch 3-2 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1906-04-16 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1906.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-welsh-cup-final-oswestry-united",
+    "field": "announced",
+    "old": "1907-04-30",
+    "new": "1907-04-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-welsh-cup-final-oswestry-united",
+    "field": "effective",
+    "old": "1907-04-30",
+    "new": "1907-04-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-welsh-cup-final-oswestry-united",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-welsh-cup-final-oswestry-united",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1906-07 final: Oswestry United beat Whitchurch 2-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1906-07 final: Oswestry United beat Whitchurch 2-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1907-04-01 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-welsh-cup-final-chester",
+    "field": "announced",
+    "old": "1908-04-30",
+    "new": "1908-04-20",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-welsh-cup-final-chester",
+    "field": "effective",
+    "old": "1908-04-30",
+    "new": "1908-04-20",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-welsh-cup-final-chester",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-welsh-cup-final-chester",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1907-08 final: Chester beat Connah's Quay & Shotton 3-1 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 8,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1907-08 final: Chester beat Connah's Quay & Shotton 3-1 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 8,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1908-04-20 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1909-04-30",
+    "new": "1909-04-12",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1909-04-30",
+    "new": "1909-04-12",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1908-09 final: Wrexham beat Chester 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 9,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1908-09 final: Wrexham beat Chester 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 9,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1909-04-12 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1910-04-30",
+    "new": "1910-03-28",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1910-04-30",
+    "new": "1910-03-28",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1909-10 final: Wrexham beat Chester 2-1 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 10,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1909-10 final: Wrexham beat Chester 2-1 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 10,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1910-03-28 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1911-04-30",
+    "new": "1911-04-17",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1911-04-30",
+    "new": "1911-04-17",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1910-11 final: Wrexham beat Connah's Quay & Shotton 6-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1910-11 final: Wrexham beat Connah's Quay & Shotton 6-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1911-04-17 (Racecourse Ground, Wrexham); the earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1912-04-30",
+    "new": "1912-04-18",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1912-04-30",
+    "new": "1912-04-18",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1911-12 final: Cardiff City beat Pontypridd 3-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at Ynys Field, Aberdare). Cardiff City: first Welsh Cup, the first by a south Wales club. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 14,000 (draw), 7,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1911-12 final: Cardiff City beat Pontypridd 3-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at Ynys Field, Aberdare). Cardiff City: first Welsh Cup, the first by a south Wales club. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 14,000 (draw), 7,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1912-04-08 (Ninian Park, Cardiff, 0-0) and the replay on 1912-04-18 (Ynys Field, Aberdare, 3-0); the event is dated the deciding replay. The earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-welsh-cup-final-swansea-town",
+    "field": "announced",
+    "old": "1913-04-30",
+    "new": "1913-04-24",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-welsh-cup-final-swansea-town",
+    "field": "effective",
+    "old": "1913-04-30",
+    "new": "1913-04-24",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-welsh-cup-final-swansea-town",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-welsh-cup-final-swansea-town",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1912-13 final: Swansea Town beat Pontypridd 1-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at the Mid-Rhondda Ground, Tonypandy). Swansea Town won the Cup in their first season, along with the Welsh League. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 9,000 (draw), 8,319 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1912-13 final: Swansea Town beat Pontypridd 1-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at the Mid-Rhondda Ground, Tonypandy). Swansea Town won the Cup in their first season, along with the Welsh League. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 9,000 (draw), 8,319 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1913-04-19 (Ninian Park, Cardiff, 0-0) and the replay on 1913-04-24 (Athletic Ground, Tonypandy, 1-0); the event is dated the deciding replay. The earlier 30 Apr was a season placeholder. RSSSF names the replay ground the Athletic Ground, Tonypandy (the note above says the Mid-Rhondda Ground: probably the same ground, not resolved).",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1914-04-30",
+    "new": "1914-04-25",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1914-04-30",
+    "new": "1914-04-25",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1913-14 final: Wrexham beat Llanelli 3-0 after a 0-0 draw (drawn at the Vetch Field, Swansea; replay at the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 15,000 (draw), 3,639 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  Venue conflict: the Llanelli A.F.C. article says the 0-0 was played at Pontypridd; the list page prints the Vetch Field, Swansea (kept).",
+    "new": "R-105: Welsh Cup 1913-14 final: Wrexham beat Llanelli 3-0 after a 0-0 draw (drawn at the Vetch Field, Swansea; replay at the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 15,000 (draw), 3,639 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  Venue conflict: the Llanelli A.F.C. article says the 0-0 was played at Pontypridd; the list page prints the Vetch Field, Swansea (kept). PM (R-547): RSSSF prints the final on 1914-03-28 (Vetch Field, Swansea, 0-0) and the replay on 1914-04-25 (Cricket Field, Oswestry, 3-0); the event is dated the deciding replay. The earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1915-04-30",
+    "new": "1915-04-25",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1915-04-30",
+    "new": "1915-04-25",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1914-15 final: Wrexham beat Swansea Town 1-0 after a 1-1 draw (drawn at the Racecourse Ground, Wrexham; replay at Ninian Park, Cardiff). The last final before the war: the Cup was not played 1915-19. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000 (draw), 4,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1914-15 final: Wrexham beat Swansea Town 1-0 after a 1-1 draw (drawn at the Racecourse Ground, Wrexham; replay at Ninian Park, Cardiff). The last final before the war: the Cup was not played 1915-19. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000 (draw), 4,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). PM (R-547): RSSSF prints the final on 1915-04-10 (Racecourse, Wrexham, 1-1) and the replay on 1915-04-25 (Ninian Park, Cardiff, 1-0); the event is dated the deciding replay. The earlier 30 Apr was a season placeholder.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ]
+  }
+]
