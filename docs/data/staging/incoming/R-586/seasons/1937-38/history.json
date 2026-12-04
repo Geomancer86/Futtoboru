@@ -1,0 +1,231 @@
+[
+  {
+    "id": "history-league-table-1937-38-first",
+    "kind": "other",
+    "date": "1938",
+    "clubs": [
+      "royal-arsenal",
+      "wolverhampton-wanderers",
+      "preston-north-end",
+      "charlton-athletic",
+      "middlesbrough",
+      "brentford",
+      "bolton-wanderers",
+      "sunderland",
+      "leeds-united",
+      "chelsea",
+      "liverpool",
+      "blackpool",
+      "derby-county",
+      "everton",
+      "huddersfield-town",
+      "leicester-fosse",
+      "stoke",
+      "small-heath",
+      "portsmouth",
+      "grimsby-town",
+      "ardwick",
+      "west-bromwich-albion"
+    ],
+    "summary": "Final 1937-38 First Division table (position, club, points): 1 royal-arsenal 52; 2 wolverhampton-wanderers 51; 3 preston-north-end 49; 4 charlton-athletic 46; 5 middlesbrough 46; 6 brentford 45; 7 bolton-wanderers 45; 8 sunderland 44; 9 leeds-united 43; 10 chelsea 41; 11 liverpool 41; 12 blackpool 40; 13 derby-county 40; 14 everton 39; 15 huddersfield-town 39; 16 leicester-fosse 39; 17 stoke 38; 18 small-heath 38; 19 portsmouth 38; 20 grimsby-town 38; 21 ardwick 36; 22 west-bromwich-albion 36.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1937-38_first.csv."
+  },
+  {
+    "id": "history-league-table-1937-38-second",
+    "kind": "other",
+    "date": "1938",
+    "clubs": [
+      "aston-villa",
+      "newton-heath",
+      "sheffield-united",
+      "coventry-city",
+      "tottenham-hotspur",
+      "burnley",
+      "bradford-park-avenue",
+      "fulham",
+      "west-ham-united",
+      "bury",
+      "chesterfield-fc",
+      "luton-town",
+      "plymouth-argyle",
+      "norwich-city",
+      "southampton",
+      "blackburn-rovers",
+      "sheffield-wednesday",
+      "swansea-town",
+      "newcastle-united",
+      "nottingham-forest",
+      "barnsley",
+      "stockport-county"
+    ],
+    "summary": "Final 1937-38 Second Division table (position, club, points): 1 aston-villa 57; 2 newton-heath 53; 3 sheffield-united 53; 4 coventry-city 52; 5 tottenham-hotspur 44; 6 burnley 44; 7 bradford-park-avenue 43; 8 fulham 43; 9 west-ham-united 42; 10 bury 41; 11 chesterfield-fc 41; 12 luton-town 40; 13 plymouth-argyle 40; 14 norwich-city 39; 15 southampton 39; 16 blackburn-rovers 38; 17 sheffield-wednesday 38; 18 swansea-town 38; 19 newcastle-united 36; 20 nottingham-forest 36; 21 barnsley 36; 22 stockport-county 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1937-38_second.csv."
+  },
+  {
+    "id": "history-league-table-1937-38-third-north",
+    "kind": "other",
+    "date": "1938",
+    "clubs": [
+      "tranmere-rovers",
+      "doncaster-rovers",
+      "hull-city",
+      "oldham-athletic",
+      "south-shields",
+      "rotherham-united",
+      "lincoln-city",
+      "crewe-alexandra",
+      "chester",
+      "wrexham",
+      "york-city",
+      "carlisle-united",
+      "new-brighton",
+      "bradford-city",
+      "burslem-port-vale",
+      "southport-central",
+      "rochdale",
+      "halifax-town",
+      "darlington",
+      "hartlepools-united",
+      "barrow",
+      "accrington-stanley"
+    ],
+    "summary": "Final 1937-38 Third Division North table (position, club, points): 1 tranmere-rovers 56; 2 doncaster-rovers 54; 3 hull-city 53; 4 oldham-athletic 51; 5 south-shields 51; 6 rotherham-united 50; 7 lincoln-city 46; 8 crewe-alexandra 45; 9 chester 44; 10 wrexham 43; 11 york-city 42; 12 carlisle-united 39; 13 new-brighton 38; 14 bradford-city 38; 15 burslem-port-vale 38; 16 southport-central 38; 17 rochdale 37; 18 halifax-town 36; 19 darlington 32; 20 hartlepools-united 32; 21 barrow 32; 22 accrington-stanley 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1937-38_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1937-38-third-south",
+    "kind": "other",
+    "date": "1938",
+    "clubs": [
+      "millwall-athletic",
+      "bristol-city",
+      "queens-park-rangers",
+      "watford",
+      "brighton-and-hove-albion",
+      "reading",
+      "crystal-palace",
+      "swindon-town",
+      "northampton-town",
+      "cardiff-city",
+      "notts-county",
+      "southend-united",
+      "afc-bournemouth",
+      "mansfield-town",
+      "bristol-rovers",
+      "newport-county",
+      "exeter-city",
+      "aldershot",
+      "clapton-orient",
+      "torquay-united",
+      "walsall",
+      "new-brompton"
+    ],
+    "summary": "Final 1937-38 Third Division South table (position, club, points): 1 millwall-athletic 56; 2 bristol-city 55; 3 queens-park-rangers 53; 4 watford 53; 5 brighton-and-hove-albion 51; 6 reading 51; 7 crystal-palace 48; 8 swindon-town 44; 9 northampton-town 43; 10 cardiff-city 42; 11 notts-county 41; 12 southend-united 40; 13 afc-bournemouth 40; 14 mansfield-town 39; 15 bristol-rovers 39; 16 newport-county 38; 17 exeter-city 38; 18 aldershot 35; 19 clapton-orient 33; 20 torquay-united 30; 21 walsall 29; 22 new-brompton 26.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1937-38_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1937-38",
+    "kind": "other",
+    "date": "1938-04-30",
+    "clubs": [
+      "preston-north-end",
+      "huddersfield-town"
+    ],
+    "summary": "1937-38 FA Cup final: Preston North End 1-0 Huddersfield Town after extra time, Wembley Stadium, London, Sat 30 April 1938, attendance 93,497 as printed; George Mutch from a penalty in the 119th minute; referee Arthur James Jewell. Semi-finals Sat 26 March 1938: Preston North End 2-1 Aston Villa at Bramall Lane, Sheffield; Huddersfield Town 3-1 Sunderland at Ewood Park, Blackburn (47,904). Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1937-38.csv (dates as printed on the page; second replays use the replay code and are told apart by the date)."
+  },
+  {
+    "id": "history-promotion-relegation-1938",
+    "kind": "other",
+    "date": "1938",
+    "clubs": [
+      "ardwick",
+      "west-bromwich-albion",
+      "aston-villa",
+      "newton-heath",
+      "barnsley",
+      "stockport-county",
+      "tranmere-rovers",
+      "burslem-port-vale",
+      "millwall-athletic",
+      "royal-arsenal"
+    ],
+    "summary": "End of 1937-38 (as marked on the Wikipedia tables): First Division champions Arsenal; 21st and 22nd relegated (Manchester City, West Bromwich Albion); Second Division champions Aston Villa and second Manchester United promoted, 21st Barnsley and 22nd Stockport County relegated to the Third Division North; Third Division North champions Tranmere Rovers promoted, Port Vale marked as transferred to the Third Division South; Third Division South champions Millwall promoted; the bottom two of each Third Division marked as seeking re-election (Gillingham failed and were replaced by Ipswich Town).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1938-third-north",
+    "kind": "re-election",
+    "date": "1938",
+    "clubs": [
+      "barrow",
+      "accrington-stanley"
+    ],
+    "summary": "1938 re-election, Third Division North, bottom two of 1937-38 (City Ground list): Barrow (21st, fifth election) and Accrington Stanley (22nd, fourth election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1938-third-south",
+    "kind": "re-election",
+    "date": "1938",
+    "clubs": [
+      "walsall",
+      "new-brompton",
+      "ipswich-town"
+    ],
+    "summary": "1938 re-election, Third Division South, bottom two of 1937-38 (City Ground list): Walsall (21st, third election) Pass; Gillingham (22nd, fifth election) Fail, replaced by Ipswich Town. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. Ipswich Town's election has its own entry (30 May 1938, printed on the Ipswich Town page)."
+  },
+  {
+    "id": "history-election-1938-ipswich-town",
+    "kind": "election",
+    "date": "1938-05-30",
+    "clubs": [
+      "ipswich-town",
+      "new-brompton"
+    ],
+    "summary": "\"Ipswich were elected to the Football League on 30 May 1938\" (Wikipedia Ipswich Town page); the City Ground list prints Ipswich Town as the club that replaced Gillingham in the Third Division South after Gillingham's fifth re-election bid failed (Gillingham page: returned to the Southern League). Ipswich played in the Third Division South from 1938-39.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Reference only (D17). The date is printed on the Ipswich Town page; no vote counts printed. Staged as the era event league-1938-new-member-ipswich-town."
+  }
+]

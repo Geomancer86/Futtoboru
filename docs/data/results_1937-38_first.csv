@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1938-04-16,royal-arsenal,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-12-27,royal-arsenal,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-05-07,royal-arsenal,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-04-15,royal-arsenal,brentford,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-04-02,royal-arsenal,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-02-19,royal-arsenal,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-02-05,royal-arsenal,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-01-01,royal-arsenal,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-03-19,royal-arsenal,grimsby-town,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-09-01,royal-arsenal,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-11-27,royal-arsenal,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-02-02,royal-arsenal,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-04-30,royal-arsenal,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-10-02,royal-arsenal,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/ date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-10-30,royal-arsenal,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-10-16,royal-arsenal,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-12-11,royal-arsenal,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1938-03-05,royal-arsenal,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-09-18,royal-arsenal,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-11-13,royal-arsenal,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-09-04,royal-arsenal,wolverhampton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+1937-12-04,small-heath,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,small-heath,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,everton,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,leeds-united,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-12,small-heath,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,small-heath,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,small-heath,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-25,blackpool,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,blackpool,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,huddersfield-town,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,leeds-united,5,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,leicester-fosse,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-19,blackpool,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,blackpool,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackpool,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-15,bolton-wanderers,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,bolton-wanderers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,chelsea,5,5,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,leicester-fosse,6,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-18,bolton-wanderers,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,bolton-wanderers,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,preston-north-end,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bolton-wanderers,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-18,brentford,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,brentford,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,blackpool,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,charlton-athletic,5,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,grimsby-town,6,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,middlesbrough,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,brentford,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-20,charlton-athletic,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,charlton-athletic,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,huddersfield-town,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-23,charlton-athletic,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,charlton-athletic,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,portsmouth,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,charlton-athletic,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-09,chelsea,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,chelsea,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,liverpool,6,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-20,chelsea,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,chelsea,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chelsea,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-25,derby-county,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,derby-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,bolton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,brentford,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,charlton-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,leeds-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-29,derby-county,ardwick,1,7,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,derby-county,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,west-bromwich-albion,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,derby-county,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-08-28,everton,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,everton,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,charlton-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-08,everton,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,everton,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,portsmouth,5,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,preston-north-end,3,5,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,sunderland,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,west-bromwich-albion,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,everton,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-06,grimsby-town,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,grimsby-town,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,brentford,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-09,grimsby-town,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,grimsby-town,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,stoke,1,5,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,west-bromwich-albion,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,grimsby-town,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-08,huddersfield-town,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,huddersfield-town,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,brentford,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,everton,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,leeds-united,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-05-07,huddersfield-town,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,huddersfield-town,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,preston-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,huddersfield-town,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-09,leeds-united,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,leeds-united,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,brentford,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,everton,4,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-18,leeds-united,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,leeds-united,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,sunderland,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leeds-united,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-11,leicester-fosse,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,leicester-fosse,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,brentford,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,leeds-united,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-15,leicester-fosse,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,leicester-fosse,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,portsmouth,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,leicester-fosse,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-18,liverpool,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,liverpool,small-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,blackpool,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,brentford,3,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,derby-county,3,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-26,liverpool,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,liverpool,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,liverpool,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-16,ardwick,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/ date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-10-30,ardwick,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-10-09,ardwick,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-04-15,ardwick,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-12-25,ardwick,brentford,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-04-06,ardwick,charlton-athletic,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-04-02,ardwick,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-09-18,ardwick,derby-county,6,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-09-01,ardwick,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-11-27,ardwick,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-09-15,ardwick,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-04-30,ardwick,leeds-united,6,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-09-04,ardwick,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-11-13,ardwick,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-03-09,ardwick,middlesbrough,1,6,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-02-05,ardwick,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-03-19,ardwick,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1937-10-16,ardwick,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-02-02,ardwick,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-04-16,ardwick,west-bromwich-albion,7,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-01-01,ardwick,wolverhampton-wanderers,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+1938-03-12,middlesbrough,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,middlesbrough,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,brentford,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,chelsea,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,derby-county,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-23,middlesbrough,ardwick,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,middlesbrough,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,middlesbrough,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-26,portsmouth,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,portsmouth,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,brentford,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,charlton-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,chelsea,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,leeds-united,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-25,portsmouth,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,portsmouth,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,preston-north-end,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,portsmouth,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-23,preston-north-end,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,preston-north-end,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,charlton-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-06,preston-north-end,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,preston-north-end,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,preston-north-end,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-23,stoke,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,stoke,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,derby-county,8,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-26,stoke,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,stoke,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stoke,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-29,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,sunderland,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-11,sunderland,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,sunderland,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,portsmouth,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sunderland,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-26,west-bromwich-albion,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,west-bromwich-albion,small-heath,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,bolton-wanderers,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,brentford,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,derby-county,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,huddersfield-town,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,liverpool,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-16,west-bromwich-albion,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,west-bromwich-albion,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,sunderland,1,6,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-bromwich-albion,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-15,wolverhampton-wanderers,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.dailyafc.com/results/1937-38/
+,wolverhampton-wanderers,small-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,huddersfield-town,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,leicester-fosse,10,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-08-29,wolverhampton-wanderers,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_City_F.C._season
+,wolverhampton-wanderers,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,portsmouth,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,wolverhampton-wanderers,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League

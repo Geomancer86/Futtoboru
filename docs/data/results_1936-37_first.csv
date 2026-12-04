@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1937-03-20,royal-arsenal,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-05-01,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-09-09,royal-arsenal,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-02-24,royal-arsenal,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-12-19,royal-arsenal,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-09-26,royal-arsenal,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-08-29,royal-arsenal,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-10-24,royal-arsenal,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-01-02,royal-arsenal,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-11-07,royal-arsenal,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-03-10,royal-arsenal,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-12-05,royal-arsenal,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/ date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-02-06,royal-arsenal,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/ date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-11-21,royal-arsenal,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-04-17,royal-arsenal,portsmouth,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-12-25,royal-arsenal,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-10-10,royal-arsenal,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-03-26,royal-arsenal,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-09-12,royal-arsenal,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-04-03,royal-arsenal,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1937-01-23,royal-arsenal,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+1936-11-14,small-heath,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,small-heath,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,brentford,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,liverpool,5,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-05-01,small-heath,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-04-10,small-heath,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,small-heath,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,small-heath,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-01-01,bolton-wanderers,royal-arsenal,0,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,bolton-wanderers,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,brentford,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,charlton-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-11-21,bolton-wanderers,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-12-28,bolton-wanderers,newton-heath,0,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,bolton-wanderers,middlesbrough,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,bolton-wanderers,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-09-03,brentford,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,brentford,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,charlton-athletic,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,derby-county,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,liverpool,5,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-04-03,brentford,ardwick,2,6,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-10,brentford,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,brentford,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,portsmouth,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,sunderland,3,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,brentford,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-10-17,charlton-athletic,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,charlton-athletic,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-13,charlton-athletic,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-13,charlton-athletic,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,charlton-athletic,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,west-bromwich-albion,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,charlton-athletic,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-04-24,chelsea,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,chelsea,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,charlton-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,everton,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-03,chelsea,ardwick,4,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-02-27,chelsea,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,chelsea,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,chelsea,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-03,derby-county,royal-arsenal,5,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,derby-county,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,brentford,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,charlton-athletic,5,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,huddersfield-town,3,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,leeds-united,5,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-24,derby-county,ardwick,0,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-05,derby-county,newton-heath,5,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,derby-county,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,sheffield-wednesday,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,derby-county,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-12-26,everton,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,everton,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,derby-county,7,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,leeds-united,7,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-03-20,everton,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-29,everton,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,everton,middlesbrough,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,portsmouth,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,west-bromwich-albion,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,everton,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-27,grimsby-town,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,grimsby-town,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,charlton-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,derby-county,3,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-12-25,grimsby-town,ardwick,5,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-11-14,grimsby-town,newton-heath,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,grimsby-town,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,preston-north-end,6,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,sunderland,6,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,grimsby-town,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-09-05,huddersfield-town,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,huddersfield-town,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,chelsea,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,everton,0,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,liverpool,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-11-07,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-02,huddersfield-town,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,huddersfield-town,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,preston-north-end,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,huddersfield-town,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-03-13,leeds-united,royal-arsenal,3,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,leeds-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,brentford,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-09-09,leeds-united,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-11-28,leeds-united,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,leeds-united,middlesbrough,5,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,leeds-united,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-10-31,liverpool,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,liverpool,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,brentford,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,derby-county,3,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,grimsby-town,7,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-03-26,liverpool,ardwick,0,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-27,liverpool,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,liverpool,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,liverpool,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-04-10,ardwick,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/ date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-16,ardwick,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-27,ardwick,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-04-07,ardwick,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-10,ardwick,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-26,ardwick,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-17,ardwick,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-11-14,ardwick,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-12-28,ardwick,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-13,ardwick,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-02,ardwick,leeds-united,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-03-29,ardwick,liverpool,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-01-09,ardwick,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-12-26,ardwick,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-01-23,ardwick,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-12-12,ardwick,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-04-24,ardwick,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-02-06,ardwick,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-31,ardwick,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-05,ardwick,west-bromwich-albion,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-02-27,ardwick,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-03,newton-heath,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/ date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-12-05,newton-heath,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-12-25,newton-heath,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-02-13,newton-heath,brentford,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-11-07,newton-heath,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-10-24,newton-heath,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-01-02,newton-heath,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-03-26,newton-heath,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-03-20,newton-heath,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-09-09,newton-heath,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-04-03,newton-heath,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-11-21,newton-heath,liverpool,2,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-09-12,newton-heath,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-04-17,newton-heath,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-02-20,newton-heath,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-02-03,newton-heath,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-09-19,newton-heath,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-03-06,newton-heath,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-01-01,newton-heath,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-12-19,newton-heath,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1936-08-29,newton-heath,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+1937-03-27,middlesbrough,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,middlesbrough,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,huddersfield-town,5,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,leeds-united,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-08-29,middlesbrough,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-12-12,middlesbrough,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,middlesbrough,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,sunderland,5,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,middlesbrough,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-12-12,portsmouth,royal-arsenal,1,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,portsmouth,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,brentford,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,charlton-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,liverpool,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-09-19,portsmouth,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-17,portsmouth,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,portsmouth,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,west-bromwich-albion,5,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,portsmouth,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-12-28,preston-north-end,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,preston-north-end,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,derby-county,5,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-04-17,preston-north-end,ardwick,2,5,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-09-26,preston-north-end,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,preston-north-end,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,preston-north-end,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-02-13,sheffield-wednesday,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,sheffield-wednesday,small-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,brentford,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,everton,6,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-12-19,sheffield-wednesday,ardwick,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-01-23,sheffield-wednesday,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,sheffield-wednesday,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sheffield-wednesday,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-03-29,stoke,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,stoke,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,brentford,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-10-03,stoke,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-10-31,stoke,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,stoke,middlesbrough,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,portsmouth,2,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,sunderland,5,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,west-bromwich-albion,10,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,stoke,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-01-09,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,sunderland,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,brentford,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,grimsby-town,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,liverpool,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-04-14,sunderland,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-04-21,sunderland,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,sunderland,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,sunderland,wolverhampton-wanderers,6,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-11-28,west-bromwich-albion,royal-arsenal,2,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,west-bromwich-albion,small-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1937-01-02,west-bromwich-albion,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1937-04-24,west-bromwich-albion,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,west-bromwich-albion,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,sunderland,6,4,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,west-bromwich-albion,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-09-19,wolverhampton-wanderers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://www.dailyafc.com/results/1936-37/
+,wolverhampton-wanderers,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,brentford,4,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,charlton-athletic,6,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,everton,7,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-10-24,wolverhampton-wanderers,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_City_F.C._season
+1936-12-26,wolverhampton-wanderers,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season
+,wolverhampton-wanderers,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,preston-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,sheffield-wednesday,4,3,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+,wolverhampton-wanderers,west-bromwich-albion,5,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
