@@ -15,3 +15,11 @@ Branch `ws/R-R-460`, 2026-12-03. Source ceiling reached: the Wikipedia "History 
 ## Gaps and next ideas
 - Player moves, fines and committee meetings 1888-93 need newspaper sources (Lancashire Evening Post, Athletic News via free archives); Welsh Newspapers is dead.
 - Next: club-history websites (Notts "Magpies" histories, Sheffield Wednesday Archive pages, Derby County Collection) for named signings with a printed month.
+
+## Fold (R-460, 2026-12-03)
+- `incoming/R-460/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

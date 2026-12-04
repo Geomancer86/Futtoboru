@@ -2804,5 +2804,40 @@
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
     ],
     "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "1890-91 (R-460): Notts County became a limited company in 1890 under the legal name 'the Notts. Incorporated Football Club'. After the third-place finish and FA Cup final run of 1890-91 the club made plans to open a billiard room and clubhouse on Nottingham's Thurland Street; attendances then fell and, with higher player salaries after the Cup run, the club was in a poor financial state. After relegation at the end of 1892-93 the chairman and four directors resigned (unnamed) and the club considered playing in the Midland Football League instead of the Second Division (plan not carried out)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "derby-county",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: John Goodall, the League's top scorer of 1888-89, was signed in May 1889 (Wikipedia 'shock capture'); in the 1891 close season Derby absorbed Derby Midland, who had just beaten them 1-0 in the Derbyshire Senior Cup final; in 1891-92 a home game v Sunderland (1-0 win) was played at the Baseball Ground because of a date clash with the County Ground's lessee, the Derby Recreation Company; the 1892-93 FA Cup first-round tie v Sheffield Wednesday was declared void twice (a 2-3 defeat, then a 1-0 win) before Wednesday won 4-2 at the third attempt (no dates printed for the three games)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C._(1884%E2%80%931967)",
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "preston-north-end",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: in 1893 William Sudell lost his control of the club and it was established as a limited liability company (Wikipedia, section '1893 to 1904'; no month or cause printed in the part read)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
   }
 ]
