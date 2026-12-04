@@ -799,8 +799,10 @@ public class ScriptsManager {
             }
             for (Competition comp : DatabaseLoader.getInstance().getCompetitions()) {
                 if (competitionId.equals(comp.getId())) {
-                    competitions.add(comp);
-                    return comp;
+                    // FIX-CUPSHARE: the game's own copy; the loaded data stays as loaded
+                    Competition copy = comp.copyForGame();
+                    competitions.add(copy);
+                    return copy;
                 }
             }
         }

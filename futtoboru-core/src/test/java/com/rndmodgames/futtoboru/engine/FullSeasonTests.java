@@ -951,7 +951,7 @@ class FullSeasonTests extends BaseTest {
             owner.setLastname("Manager");
             owner.setBirthDate(LocalDateTime.of(1850, 1, 1, 0, 0));
             save.setOwner(owner);
-            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
             save.setSelectedCountries(new ArrayList<>(season.getCountries()));
             save.assignId(owner);
             save.getAllPersons().add(owner);
