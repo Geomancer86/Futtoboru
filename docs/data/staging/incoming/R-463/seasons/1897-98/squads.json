@@ -1,0 +1,223 @@
+[
+  {
+    "club": "notts-county",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alec-stewart-1868: infobox: Forest 1893-97, Notts County 1897-98; duplicate of alec-stewart-1865 (same article)",
+    "moves": [
+      {
+        "person": "alec-stewart-1868",
+        "from": "nottingham-forest",
+        "to": "notts-county",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+      }
+    ]
+  },
+  {
+    "club": "dundee",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-battles-1865: text: joined Dundee in April 1897 (Liverpool loan 1896 between, not staged as a move) | william-longair-1865: infobox: Burnley 1896-97, Dundee 1897-98",
+    "moves": [
+      {
+        "person": "bernard-battles-1865",
+        "from": "celtic",
+        "to": "dundee",
+        "date": "1897-04",
+        "source": "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+      },
+      {
+        "person": "william-longair-1865",
+        "from": "burnley",
+        "to": "dundee",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/William_Longair"
+      }
+    ]
+  },
+  {
+    "club": "burnley",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-hillman-1871: text: returned to Burnley March 1898",
+    "moves": [
+      {
+        "person": "jack-hillman-1871",
+        "from": "dundee",
+        "to": "burnley",
+        "date": "1898-03",
+        "source": "https://en.wikipedia.org/wiki/Jack_Hillman"
+      }
+    ]
+  },
+  {
+    "club": "tottenham-hotspur",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-stormont-1865: infobox: Dundee 1896-97, Tottenham 1897-1901",
+    "moves": [
+      {
+        "person": "robert-stormont-1865",
+        "from": "dundee",
+        "to": "tottenham-hotspur",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Robert_Stormont"
+      }
+    ]
+  },
+  {
+    "club": "celtic",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-orr-1865: infobox: Preston 1894-97, Celtic 1897-1908 | adam-henderson-1865: infobox: Preston 1894-97, Celtic 1897-1900s | hugh-goldie-1865-3: infobox: Everton 1895-97, Celtic 1897-99 | james-welford-1865: infobox: Aston Villa to 1897, Celtic 1897-1900 | john-campbell-1872: infobox: Aston Villa 1895-97, Celtic 1897-1903 | george-allan-1865: text: Celtic May 1897; duplicate of george-allan-1865-3 (same article)",
+    "moves": [
+      {
+        "person": "william-orr-1865",
+        "from": "preston-north-end",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Willie_Orr"
+      },
+      {
+        "person": "adam-henderson-1865",
+        "from": "preston-north-end",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Adam_Henderson_(footballer)"
+      },
+      {
+        "person": "hugh-goldie-1865-3",
+        "from": "everton",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+      },
+      {
+        "person": "james-welford-1865",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Welford"
+      },
+      {
+        "person": "john-campbell-1872",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1871)"
+      },
+      {
+        "person": "george-allan-1865",
+        "from": "liverpool",
+        "to": "celtic",
+        "date": "1897-05",
+        "source": "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)"
+      }
+    ]
+  },
+  {
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-jackson-1865-2: text: Newcastle United May 1897",
+    "moves": [
+      {
+        "person": "jimmy-jackson-1865-2",
+        "from": "rangers",
+        "to": "newcastle-united",
+        "date": "1897-05",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+      }
+    ]
+  },
+  {
+    "club": "rangers",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-glen-1865-3: infobox: Renton 1893-97, Rangers 1897-98 | neil-kerr-1871: infobox: Falkirk 1896-97, Rangers 1897-98; month from a reference title (Falkirk to Rangers, 11 September 1897)",
+    "moves": [
+      {
+        "person": "robert-glen-1865-3",
+        "from": "renton",
+        "to": "rangers",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Robert_Glen"
+      },
+      {
+        "person": "neil-kerr-1871",
+        "from": "falkirk",
+        "to": "rangers",
+        "date": "1897-09",
+        "source": "https://en.wikipedia.org/wiki/Neil_Kerr"
+      }
+    ]
+  },
+  {
+    "club": "hibernian",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-atherton-1865-2: text: signed for Hibernian at the start of the 1897-98 season",
+    "moves": [
+      {
+        "person": "bobby-atherton-1865-2",
+        "from": "heart-of-midlothian",
+        "to": "hibernian",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Atherton"
+      }
+    ]
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. john-kennedy-1865: text: Stoke joined April 1898",
+    "moves": [
+      {
+        "person": "john-kennedy-1865",
+        "from": "hibernian",
+        "to": "stoke",
+        "date": "1898-04",
+        "source": "https://en.wikipedia.org/wiki/Jack_Kennedy_(footballer,_born_1873)"
+      }
+    ]
+  },
+  {
+    "club": "liverpool",
+    "ground": "anfield",
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alex-raisbeck-1865: text: Liverpool transfer completed 6 May 1898",
+    "moves": [
+      {
+        "person": "alex-raisbeck-1865",
+        "from": "hibernian",
+        "to": "liverpool",
+        "date": "1898-05",
+        "source": "https://en.wikipedia.org/wiki/Alex_Raisbeck"
+      }
+    ]
+  },
+  {
+    "club": "st-bernards",
+    "ground": null,
+    "players": [],
+    "notes": "R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alan-maxwell-1865: infobox: Stoke 1895-97, St Bernard's 1897-98 | duncan-mcnicol-1865: infobox: Clyde 1894-97, St Bernard's 1897-99",
+    "moves": [
+      {
+        "person": "alan-maxwell-1865",
+        "from": "stoke",
+        "to": "st-bernards",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Allan_Maxwell"
+      },
+      {
+        "person": "duncan-mcnicol-1865",
+        "from": "clyde",
+        "to": "st-bernards",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Duncan_McNicol"
+      }
+    ]
+  }
+]
