@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     private static final double TWO_PI = 2 * StrictMath.PI;
+    private static final Studs[] STUDS = Studs.values();
 
 
     private final MatchWorld world;
@@ -109,7 +110,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         BodyParams.SurfaceBody uniform = null;
         if (pitch instanceof UniformPitch u) {
             uniform = p.surface(u.surface());
-            for (Studs s : Studs.values()) {
+            for (Studs s : STUDS) { // cached: values() clones an array each tick when the JIT does not elide it
                 uniformGrip[s.ordinal()] = uniform.grip(s) * g;
             }
         }

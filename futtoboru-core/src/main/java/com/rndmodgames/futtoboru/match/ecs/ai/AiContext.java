@@ -140,6 +140,11 @@ final class AiContext {
     int senseBand = 2;
     /** B-06H stage 3: the GOAP plans (set by the decision system). */
     PlanRole plans;
+    /** TAC-08: each side's confusion draws (one per window while it has readings), by side. */
+    final RandomSource[] understandingRng = new RandomSource[2];
+    /** TAC-08: the confusion window and spell, ticks. */
+    final long understandingWindowTicks;
+    final long understandingSpellTicks;
 
     AiContext(MatchWorld world, PitchGeometry pitch) {
         this.world = world;
@@ -177,6 +182,10 @@ final class AiContext {
         this.phaseLimits = new TeamPhase.Limits(secondsToTicks(p.thirdHoldS), secondsToTicks(p.lostBallS),
                 secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
         this.confirmTicks = secondsToTicks(p.possessionConfirmS);
+        this.understandingWindowTicks = Math.max(1, secondsToTicks(p.understandingWindowS));
+        this.understandingSpellTicks = secondsToTicks(p.understandingSpellS);
+        this.understandingRng[0] = world.random().fork("ai:understanding:home");
+        this.understandingRng[1] = world.random().fork("ai:understanding:away");
         this.recoverTicks = secondsToTicks(p.recoverS);
         this.oneTwoWindowTicks = secondsToTicks(p.oneTwoWindowS);
         this.steering = p.separationWeight > 0 || p.avoidWeight > 0;

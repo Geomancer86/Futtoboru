@@ -166,7 +166,16 @@ Catalogue -> compiler (tactic x familiarity x cohesion x captain adherence x era
   step), carried on `TeamTacticsComponent` and hashed when not neutral; `brains.json` profiles may be keyed by a
   passing step (`longShort`, `longRushes`); the one-back 1-3-6 is a shape step (never an AI committee's pick); the toss
   setting decides the captain's call on both engines. The default tactic stays bit for bit (no engine version bump).
-  Effects per step: `TacticEcsEffectTest`. Not yet: allowed planned moves (no step names any), familiarity noise (TAC-08).
+  Effects per step: `TacticEcsEffectTest`. Not yet: allowed planned moves (no step names any).
+- **Familiarity and cohesion (TAC-08, `ecs-0.42`)**: `engine.team.Understanding` reads both at kick-off for every club
+  (a club's first match seeds its identity tactic and first eleven at the neutral point 60/60, so a new game plays as
+  before) into a `SideUnderstanding` frozen on the match (`Match.understanding`, replay-safe). Instant: attack/defence
+  at most -6% / +2% and a wider or narrower form range (`options.json` `understanding`); combined marking hangs on the
+  backs' and half-backs' cohesion, combination passing on the forwards'. ECS (`TeamUnderstanding`): pass noise by the
+  pair's cohesion, confusion spells by the familiarity of the tactic in force (each bench order at its own, C8; the best
+  leader protects), combined-marking duties and the offside line by the backs' cohesion (`AiParams`/`ActionParams`
+  `understanding*`, ticks.json tuning). Report: `MatchWhy` lost_places / want_understanding / new_backs / settled.
+  Tests: `TacticUnderstandingTest`, `TacticUnderstandingEffectTest` (slow); calibration advisory in the contract test.
 - **Instant (Classic mode and fallback)**: attack/defence multipliers per setting, conditional factors (wind, mud), a
   variance term, half-specific factors, counters against the opponent's settings.
 - **Other legacy modes**: the same multipliers through `TeamStrength`.

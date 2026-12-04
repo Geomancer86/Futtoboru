@@ -149,6 +149,10 @@ public class MatchSimulator {
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
                 abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
                 .withVenue(neutral ? match.getVenue() : null);
+        // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
+                com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
+        fixture = fixture.withUnderstanding(read[0], read[1]);
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -273,6 +277,14 @@ public class MatchSimulator {
         // G-01: the team sheets at kick-off, frozen on the match
         TeamSheet homeSheet = TeamSheets.kickOff(match, homeClub, true, currentGame, root);
         TeamSheet awaySheet = TeamSheets.kickOff(match, awayClub, false, currentGame, root);
+        // TAC-08: both sides' familiarity and cohesion at kick-off, the AI's as the player's (D31); a club's first match
+        // seeds it at the neutral point; frozen on the match so a replay and the report read the same numbers
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding homeUnderstanding =
+                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(currentGame, homeClub, homeSheet);
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding awayUnderstanding =
+                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(currentGame, awayClub, awaySheet);
+        match.setUnderstanding(com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.encodePair(homeUnderstanding,
+                awayUnderstanding));
         // MD-01d: each AI secretary says his word to the men (no draws; it moves spirits on Monday, never the score)
         com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.atKickOff(match, homeClub, awayClub, currentGame);
 
@@ -293,7 +305,8 @@ public class MatchSimulator {
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
                 null, competitionDataId(currentGame, match), abandonMinuteOf(match))
-                .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null);
+                .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
+                .withUnderstanding(homeUnderstanding, awayUnderstanding);
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 

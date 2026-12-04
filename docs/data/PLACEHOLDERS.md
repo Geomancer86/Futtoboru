@@ -65,7 +65,7 @@ In the game's words: a guess 713 (`placeholder`, no source yet), an estimate 86 
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1031 marked lines in 315 files.
+1035 marked lines in 317 files.
 
 | File | Lines |
 |---|---|
@@ -177,7 +177,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Trials.java` | 34, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/WatchTrips.java` | 29, 41, 43, 45 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchVoices.java` | 271, 275, 277, 280, 284, 296 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchWhy.java` | 38, 77, 79, 81, 83, 88, 90, 92 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchWhy.java` | 38, 86, 88, 90, 92, 97, 99, 101 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/TacticLedger.java` | 59, 68, 70, 72, 74 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/Ageing.java` | 26, 37, 49, 74, 114 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/AllianceFounding.java` | 42, 52, 57 |
@@ -189,20 +189,21 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/SecondDivision.java` | 39, 41, 45, 61 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/TestMatches.java` | 44, 51, 67, 427, 483 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 336, 388, 393, 543 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/InstantMatchEngine.java` | 44, 49, 72, 78 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 336, 388, 393, 557 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/InstantMatchEngine.java` | 44, 49, 75, 81 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/IntervalWords.java` | 29 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/MatchToss.java` | 43 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/MatchWeather.java` | 14, 31, 36, 47, 50 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/PenaltyKicks.java` | 22, 56, 58, 60, 64 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/CaptainsBooks.java` | 46 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticContext.java` | 24 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticCatalogue.java` | 136 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticContext.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticEra.java` | 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticSheetView.java` | 31, 38, 40, 42, 44, 46 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/AiTactics.java` | 49, 56, 58, 62, 64, 405 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Cohesion.java` | 44, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 79 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Cohesion.java` | 45, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 80 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ConditionWords.java` | 12, 17, 19, 21 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Familiarity.java` | 46, 55, 57, 59, 61, 63, 65, 67, 69, 71 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Familiarity.java` | 47, 56, 58, 60, 62, 64, 66, 68, 70, 72 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/MatchFitness.java` | 15, 19, 21, 23, 25 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java` | 52, 56 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SecondEleven.java` | 54, 58, 62, 64, 66, 68, 70, 72, 78, 80, 82, 370, 372, 374, 512 |
@@ -210,6 +211,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/TeamRatings.java` | 9 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/TeamSelector.java` | 111, 118 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/TeamStrength.java` | 21, 37, 44, 57, 64 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Understanding.java` | 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/temporal/CalendarRules.java` | 110 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/temporal/ExhibitionKinds.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/temporal/FixtureOffers.java` | 24, 30, 34, 100, 280 |
@@ -229,10 +231,10 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingTuning.java` | 18 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/vices/VicesForm.java` | 34, 42, 44, 46, 48, 50, 52, 54 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/vices/VicesTuning.java` | 18 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/action/ActionParams.java` | 40, 46, 74, 90, 114, 128, 159, 166, 168, 190, 199, 216 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/action/ActionSystem.java` | 578 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/action/ActionParams.java` | 40, 46, 74, 90, 114, 128, 134, 168, 175, 177, 199, 208, 225 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/action/ActionSystem.java` | 593 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/AiContext.java` | 82 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/AiParams.java` | 38, 78, 84, 89, 93, 121, 132, 137, 150, 159, 180, 202, 225, 238, 244, 249, 314, 321, 327, 328, 342, 349, 355, 360, 366, 371, 390, 396, 404, 413, 432, 457, 465 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/AiParams.java` | 38, 78, 84, 89, 93, 121, 132, 137, 150, 159, 180, 202, 225, 238, 244, 249, 314, 321, 327, 328, 342, 349, 355, 360, 366, 371, 390, 396, 404, 413, 432, 441, 475, 483 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/brain/MarkingDuties.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/Captain.java` | 11 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/CaptainBook.java` | 20, 39, 41, 43, 45 |

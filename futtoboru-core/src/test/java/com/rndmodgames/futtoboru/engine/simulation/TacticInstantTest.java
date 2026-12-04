@@ -25,8 +25,9 @@ import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
  */
 class TacticInstantTest {
 
-    /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01). */
-    static final long PINNED = 2854246749985489708L;
+    /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01;
+     * re-pinned after b3/VH-4b, which deliberately moves form on the instant result: drink and illness dips). */
+    static final long PINNED = 5853981247844969932L;
 
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 9, 8, 15, 30);
 

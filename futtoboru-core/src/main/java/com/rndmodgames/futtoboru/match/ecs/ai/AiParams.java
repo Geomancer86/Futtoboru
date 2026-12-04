@@ -438,6 +438,24 @@ public final class AiParams {
     /** Area positioning: how far out on the ball's line he stands, x (1 + gain x (u - 0.5)). */
     public double areaPositioningGain = 0.5;
 
+    // ---- TAC-08 familiarity and cohesion (TeamUnderstanding; placeholder D30, a CAL pass follows TAC-11) ----------
+    /** Seconds per confusion window: at each window's start a side under the familiarity neutral point may lose its places. */
+    public double understandingWindowS = 90;
+    /** Seconds a confusion spell lasts ("the men lost their places for a spell"). */
+    public double understandingSpellS = 30;
+    /** Chance of a spell per window at familiarity 0 (times the deficit under the neutral point). */
+    public double understandingSpellRate = 0.5;
+    /** How much the best leader on the field protects: the chance x (1 - protect x leadership). */
+    public double understandingLeadProtect = 0.6;
+    /** Metres a man's place drifts in a spell (each way, fixed per man and spell). */
+    public double understandingDriftM = 8;
+    /** Combined marking: the duty radius shrinks by this x the backs' and half-backs' cohesion deficit (a man let go). */
+    public double understandingDutyLoss = 0.5;
+    /** Independent marking feels this share of the duty loss. */
+    public double understandingIndependentShare = 0.4;
+    /** The backs' offside line steps up in fits and starts: knob-equivalent noise x the backs' cohesion deficit. */
+    public double understandingLineNoise = 0.15;
+
     /** B-15: the noise factor behind his back for a man of this perception share (see {@link #behindPerceptionGain}). */
     public double behindScale(double perception) {
         double f = behindFactor * (1 + behindPerceptionGain * (0.5 - perception));
@@ -556,6 +574,10 @@ public final class AiParams {
                 && teamworkPassGain >= 0 && teamworkPassGain < 2 && oneTwoGain >= 0 && oneTwoWindowS >= 0
                 && markingWeightGain >= 0 && areaControlCrowdM >= 0 && areaPositioningGain >= 0
                 && areaPositioningGain < 2, "ratings (B-14)");
+        req(understandingWindowS > 0 && understandingSpellS >= 0 && understandingSpellRate >= 0
+                && understandingSpellRate <= 1 && understandingLeadProtect >= 0 && understandingLeadProtect <= 1
+                && understandingDriftM >= 0 && understandingDutyLoss >= 0 && understandingDutyLoss <= 1
+                && understandingIndependentShare >= 0 && understandingLineNoise >= 0, "understanding (TAC-08)");
         req(rankSelfSigmaS >= 0, "shared ranking (A-07)");
         req(spotEveryS > 0 && spotsCombination >= 0 && spotsCombination <= 3 && spotsDribbling >= 0
                 && spotsDribbling <= 3 && spotCols >= 1 && spotRows >= 2 && spotColStepM > 0 && spotPassMps > 0

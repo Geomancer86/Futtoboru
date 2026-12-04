@@ -12,8 +12,10 @@ import com.rndmodgames.futtoboru.data.Tactic;
  *   <li>{@link Cohesion} (TAC-07): how well the eleven know each other (shared minutes by pair and line);</li>
  *   <li>{@link Adherence} (TAC-05): how faithfully the armband captain carries the orders out (leadership, IQ).</li>
  * </ul>
- * Familiarity and cohesion are recorded on the effect for TAC-08 (execution and variance, capped about 6%, C5/C6);
- * adherence scales how far each step moves the instant multipliers from neutral. A hook must be deterministic (no
+ * Familiarity and cohesion are recorded on the effect and, TAC-08, move the instant multipliers and variance
+ * ({@link TacticCatalogue.Understanding}, capped about 6%, C5/C6); a hook left at its FULL default (a neutral context)
+ * has no TAC-08 effect at all, so a context without readings compiles as before. Adherence scales how far each step
+ * moves the instant multipliers from neutral. A hook must be deterministic (no
  * dice): the compiler is a pure function of tactic and context.
  *
  * @param season      the season's start year (1888 for 1888-89)
@@ -37,10 +39,20 @@ public record TacticContext(int season, Familiarity familiarity, Cohesion cohesi
         double of(Tactic tactic);
     }
 
+    /** TAC-08: the lines a cohesion hook reads for the effects (combined marking, combination passing). */
+    public enum Line {
+        BACKS, HALF_BACKS, FORWARDS
+    }
+
     /** TAC-07: the eleven's cohesion, 0..1. */
     @FunctionalInterface
     public interface Cohesion {
         double of(Tactic tactic);
+
+        /** TAC-08: one line's cohesion, 0..1 (default: the side's). */
+        default double line(Line line, Tactic tactic) {
+            return of(tactic);
+        }
     }
 
     /** TAC-05: the captain's adherence to the orders, 0..1. */

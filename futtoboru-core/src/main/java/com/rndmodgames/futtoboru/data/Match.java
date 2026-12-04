@@ -170,6 +170,13 @@ public class Match implements Serializable {
     private String engineSnapshot;
 
     /**
+     * TAC-08: both sides' familiarity and cohesion readings at kick-off ({@code SideUnderstanding.encodePair}, about
+     * 300 characters), so "watch again" and the report read what the match was played with. Null: a match played
+     * before TAC-08 (or pruned with its replay inputs).
+     */
+    private String understanding;
+
+    /**
      * E-22: the exact seed of the match's own random stream ({@code root.fork("match:" + key).getSeed()}), so a replay
      * never depends on how the stream is named or the root seeded later. Null: a save made before E-22.
      */
@@ -736,6 +743,14 @@ public class Match implements Serializable {
 
     public void setEngineSnapshot(String engineSnapshot) {
         this.engineSnapshot = engineSnapshot;
+    }
+
+    public String getUnderstanding() {
+        return understanding;
+    }
+
+    public void setUnderstanding(String understanding) {
+        this.understanding = understanding;
     }
 
     public Long getSeed() {
