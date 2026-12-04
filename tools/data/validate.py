@@ -1969,8 +1969,32 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
         return
     for k in data:
         if k not in ("version", "confidence", "sources", "notes", "instantCap", "knobs", "groups", "settings",
-                     "placeNotes", "counters"):
+                     "placeNotes", "counters", "understanding"):
             rep.error(where, f"unknown field `{k}`")
+    # TAC-08: the familiarity and cohesion effect numbers (TacticCatalogue.Understanding); C6: cap at most 0.06
+    und = data.get("understanding")
+    if und is not None:
+        if not isinstance(und, dict):
+            rep.error(where, "`understanding` must be an object")
+        else:
+            und_keys = ("neutralFamiliarity", "neutralCohesion", "lossFamiliarity", "lossCohesion", "liftFamiliarity",
+                        "liftCohesion", "cap", "liftCap", "varianceLoss", "varianceLift", "combinationWeight",
+                        "otherPassingWeight", "combinedWeight", "independentWeight", "reportBelow")
+            for k, v in und.items():
+                if k == "note":
+                    continue
+                if k not in und_keys:
+                    rep.error(f"{where}.understanding", f"unknown field `{k}`")
+                elif not is_num(v) or v < 0:
+                    rep.error(f"{where}.understanding", f"`{k}` must be a number >= 0")
+            for k in ("neutralFamiliarity", "neutralCohesion"):
+                v = und.get(k)
+                if not is_num(v) or not 0 < v < 1:
+                    rep.error(f"{where}.understanding", f"`{k}` must be in (0, 1)")
+            if not is_num(und.get("cap")) or und.get("cap") > 0.06:
+                rep.error(f"{where}.understanding", "`cap` must be a number <= 0.06 (C6)")
+            if not is_num(und.get("liftCap")) or not is_num(und.get("cap")) or und.get("liftCap") > und.get("cap"):
+                rep.error(f"{where}.understanding", "`liftCap` must be a number <= `cap`")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     if data.get("confidence") not in DATA_CONFIDENCE:

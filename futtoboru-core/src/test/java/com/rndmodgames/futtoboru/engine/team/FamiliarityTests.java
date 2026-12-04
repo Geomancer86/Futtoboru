@@ -185,7 +185,7 @@ class FamiliarityTests extends BaseTest {
     }
 
     @Test
-    void theCompilerHookCarriesTheReadingAndResultsStayNeutral() {
+    void theCompilerHookCarriesTheReadingAndTac08MovesTheNumbers() {
         SaveGame game = NewGameFixture.newGame(application);
         Club club = club(game, "preston-north-end");
         Tactic t = plain(TeamShape.TWO_THREE_FIVE);
@@ -196,8 +196,9 @@ class FamiliarityTests extends BaseTest {
         TacticEffect e = TacticCompiler.compile(t, Familiarity.context(game, club, DAY));
         assertEquals(overall / 100.0, e.familiarity(), 1e-12, "the slot holds the reading");
         TacticEffect neutral = TacticCompiler.compile(t, com.rndmodgames.futtoboru.engine.tactics.TacticContext.of(DAY));
-        assertEquals(neutral.instant(1, false, false, false), e.instant(1, false, false, false),
-                "the instant numbers do not move (TAC-08 brings the effect)");
+        // TAC-08: four matches from nothing is under the neutral point (a seeded club starts there): a little less
+        assertTrue(e.understood().attack() < 1.0, "under the neutral point: " + e.understood());
+        assertEquals(neutral.attack() * e.understood().attack(), e.attack(), 1e-12, "the reading moves the attack");
     }
 
     @Test

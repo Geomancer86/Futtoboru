@@ -237,6 +237,17 @@ final class OffBallRole {
             // TAC-03 "Combined (man for man)": each man follows his duty man further from his place
             double dutyRadius = tk.neutral() ? p.dutyRadiusM
                     : p.dutyRadiusM * (1 + COMBINED_DUTY_GAIN * Math.max(0, tk.value(TacticKnobs.Knob.MARK_WEIGHT)));
+            TeamUnderstanding u = tc.understanding();
+            if (!u.neutral()) {
+                // TAC-08: combined marking fails "when players are new to one another" (Walters): a duty man is let
+                // go sooner; in a confusion spell the duties are mixed up (each takes the nearest man)
+                boolean combined = !tk.neutral() && tk.value(TacticKnobs.Knob.MARK_WEIGHT) > 0;
+                double deficit = u.cohesionDeficit((u.backs() + u.halfBacks()) / 2);
+                dutyRadius *= 1 - p.understandingDutyLoss * deficit * (combined ? 1 : p.understandingIndependentShare);
+                if (tc.confused(c.world.tickCount())) {
+                    duty = -1;
+                }
+            }
             if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= dutyRadius) {
                 mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
                 weight = p.dutyWeight;
@@ -318,6 +329,9 @@ final class OffBallRole {
      * with the ball, spread across and pulled toward the ball; kept inside the pitch and in line order. The shape knobs
      * are those of his side's current team phase (B-06H S1-03, {@code brains.json} phases).
      */
+    /** TAC-08: the across drift of the anchor being built (a confusion spell), metres. */
+    private double confusedDy;
+
     void anchor(int i, int slot, boolean attacking, double ballX, double ballY) {
         TeamTacticsComponent tc = c.tactics[c.side[i]];
         Shape.Slot sl = tc.slot(slot);
@@ -354,12 +368,27 @@ final class OffBallRole {
             } else if (line == Position.Line.HALF && attacking) {
                 x += tk.of(TacticKnobs.Knob.PUSH_ATTACK_M, sl.position()); // wing halves "push up"
             }
-            double noise = tk.value(TacticKnobs.Knob.OFFSIDE_LINE_NOISE);
-            if (line == Position.Line.BACK && !attacking && noise != 0) {
+        }
+        if (line == Position.Line.BACK && !attacking) {
+            double noise = tk.neutral() ? 0 : tk.value(TacticKnobs.Knob.OFFSIDE_LINE_NOISE);
+            TeamUnderstanding u = tc.understanding();
+            if (!u.neutral()) {
+                // TAC-08: backs new to each other step up out of time with one another
+                noise += p.understandingLineNoise * u.cohesionDeficit(u.backs());
+            }
+            if (noise != 0) {
                 // the line steps up for offside in fits and starts (deterministic, no draws): -1..1 x noise x 10 m
                 long beat = c.world.tickCount() / LINE_BEAT_TICKS + slot * 3L;
                 x += ((beat % 5) - 2) / 2.0 * noise * LINE_NOISE_M;
             }
+        }
+        if (line != Position.Line.GOAL && tc.confused(c.world.tickCount())) {
+            // TAC-08: a confusion spell: each man's place drifts, fixed for him for the spell ("lost their places")
+            long h = com.rndmodgames.futtoboru.engine.random.SplittableRandomSource.mix64(tc.confusedFrom * 31 + slot);
+            x += (((h & 0xFFFF) / 65535.0) * 2 - 1) * p.understandingDriftM;
+            confusedDy = ((((h >>> 16) & 0xFFFF) / 65535.0) * 2 - 1) * p.understandingDriftM;
+        } else {
+            confusedDy = 0;
         }
         switch (line) {
             case GOAL:
@@ -391,7 +420,7 @@ final class OffBallRole {
         if (!tk.neutral() && line == Position.Line.HALF && !centreHalf) {
             spread *= 1 + tk.of(TacticKnobs.Knob.WING_HALF_WIDTH, sl.position()); // TAC-03 wing halves' width
         }
-        double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT;
+        double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT + confusedDy;
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;

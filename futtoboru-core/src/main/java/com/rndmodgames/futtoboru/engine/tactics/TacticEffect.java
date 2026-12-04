@@ -35,6 +35,21 @@ public final class TacticEffect {
         }
     }
 
+    /**
+     * TAC-08: what familiarity and cohesion did to the instant numbers: the multipliers (already in {@link #attack()}
+     * and {@link #defence()}), the variance (already in {@link #variance()}) and the three scores behind them (-1..1,
+     * 0 at the neutral point: familiarity, the attack's cohesion, the defence's cohesion).
+     */
+    public record Understood(double attack, double defence, double variance, double familiarityScore,
+            double attackScore, double defenceScore) {
+        /** No effect (a context without readings). */
+        public static final Understood NEUTRAL = new Understood(1.0, 1.0, 0.0, 0.0, 0.0, 0.0);
+
+        public boolean neutral() {
+            return attack == 1.0 && defence == 1.0 && variance == 0.0;
+        }
+    }
+
     private final String tacticId;
     private final Map<String, String> steps;
     private final List<Fallback> fallbacks;
@@ -49,12 +64,14 @@ public final class TacticEffect {
     private final double familiarity;
     private final double cohesion;
     private final double adherence;
+    private final Understood understood;
 
     TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
             double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
             List<Counter> counters, double familiarity, double cohesion, double adherence,
-            List<String> anachronisms) {
+            List<String> anachronisms, Understood understood) {
         this.tacticId = tacticId;
+        this.understood = understood != null ? understood : Understood.NEUTRAL;
         this.steps = Collections.unmodifiableMap(new TreeMap<>(steps));
         this.fallbacks = List.copyOf(fallbacks);
         this.anachronisms = List.copyOf(anachronisms);
@@ -183,12 +200,12 @@ public final class TacticEffect {
         return ecsPlans;
     }
 
-    /** TAC-06 hook value, 0..1 (1 until TAC-06). */
+    /** TAC-06 hook value, 0..1 (1 for a context without readings). */
     public double familiarity() {
         return familiarity;
     }
 
-    /** TAC-07 hook value, 0..1 (1 until TAC-07). */
+    /** TAC-07 hook value (the side's), 0..1 (1 for a context without readings). */
     public double cohesion() {
         return cohesion;
     }
@@ -196,6 +213,11 @@ public final class TacticEffect {
     /** TAC-05 hook value, 0..1 (1 until TAC-05). */
     public double adherence() {
         return adherence;
+    }
+
+    /** TAC-08: what familiarity and cohesion did ({@link Understood#NEUTRAL} for a context without readings). */
+    public Understood understood() {
+        return understood;
     }
 
     /** True when the instant engine plays it exactly as today: every multiplier 1, no variance, no condition. */
@@ -224,7 +246,8 @@ public final class TacticEffect {
                 && Double.compare(defence, e.defence) == 0 && Double.compare(variance, e.variance) == 0
                 && conditions.equals(e.conditions) && ecsKnobs.equals(e.ecsKnobs)
                 && java.util.Objects.equals(ecsPlans, e.ecsPlans) && Double.compare(familiarity, e.familiarity) == 0
-                && Double.compare(cohesion, e.cohesion) == 0 && Double.compare(adherence, e.adherence) == 0;
+                && Double.compare(cohesion, e.cohesion) == 0 && Double.compare(adherence, e.adherence) == 0
+                && understood.equals(e.understood);
     }
 
     @Override
