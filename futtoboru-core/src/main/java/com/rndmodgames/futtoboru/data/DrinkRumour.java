@@ -32,6 +32,30 @@ public class DrinkRumour implements Serializable {
     private LocalDateTime answeredOn;
     /** When a watch ends and the trainer reports; null when not watched or already reported. */
     private LocalDateTime watchUntil;
+    /** VH-6b: {@code health} for a rumour of a hidden knock or illness (engine/discipline/HealthRumours); null for drink. */
+    private String kind;
+    /** VH-6b: {@code cough} or {@code knee} (what the source says he has). */
+    private String symptom;
+
+    public boolean isHealth() {
+        return "health".equals(kind);
+    }
+
+    public String getKind() {
+        return kind;
+    }
+
+    public void setKind(String kind) {
+        this.kind = kind;
+    }
+
+    public String getSymptom() {
+        return symptom;
+    }
+
+    public void setSymptom(String symptom) {
+        this.symptom = symptom;
+    }
 
     public boolean isOpen() {
         return answer == null;

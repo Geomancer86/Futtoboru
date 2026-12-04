@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding;
 import com.rndmodgames.futtoboru.engine.team.TeamSelector;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -159,6 +160,34 @@ final class MatchEngineCalibration {
         return new Pooled(new Played(all, stronger, decided).report(), per);
     }
 
+    /**
+     * TAC-08 (advisory, no bands asserted): as {@link #run(MatchEngine, long, int)} with familiarity and cohesion as a
+     * season grows them: each repeat is one season played in date order on its own books (every club seeded at its
+     * first match, as a new game does), each match read at kick-off and learnt after it. Same fixtures and streams as
+     * the plain run, so the difference is the readings alone.
+     */
+    static Report runSeason(MatchEngine engine, long seed, int repeats) throws Exception {
+        return play(engine, seed, repeats, clubs -> {
+        }, EcsCalibrationHarness.readPairings(), true).report();
+    }
+
+    /** TAC-08 (advisory): {@link #runSeason} on each seed, pooled. */
+    static Pooled runSeedsSeason(MatchEngine engine, long[] seeds, int repeats) throws Exception {
+        List<int[]> all = new ArrayList<>();
+        int stronger = 0;
+        int decided = 0;
+        List<Report> per = new ArrayList<>();
+        for (long seed : seeds) {
+            Played p = play(engine, seed, repeats, clubs -> {
+            }, EcsCalibrationHarness.readPairings(), true);
+            all.addAll(p.scores());
+            stronger += p.strongerWins();
+            decided += p.decided();
+            per.add(p.report());
+        }
+        return new Pooled(new Played(all, stronger, decided).report(), per);
+    }
+
     private static Played play(MatchEngine engine, long seed, int repeats,
             java.util.function.Consumer<java.util.Collection<Club>> prepare) throws Exception {
         return play(engine, seed, repeats, prepare, EcsCalibrationHarness.readPairings());
@@ -167,6 +196,12 @@ final class MatchEngineCalibration {
     private static Played play(MatchEngine engine, long seed, int repeats,
             java.util.function.Consumer<java.util.Collection<Club>> prepare,
             List<EcsCalibrationHarness.Pairing> allPairings) throws Exception {
+        return play(engine, seed, repeats, prepare, allPairings, false);
+    }
+
+    private static Played play(MatchEngine engine, long seed, int repeats,
+            java.util.function.Consumer<java.util.Collection<Club>> prepare,
+            List<EcsCalibrationHarness.Pairing> allPairings, boolean season) throws Exception {
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
         List<EcsCalibrationHarness.Pairing> pairings = allPairings.stream()
                 .filter(p -> DatabaseLoader.getInstance().getClubByDataId(p.home()) != null
@@ -193,7 +228,17 @@ final class MatchEngineCalibration {
             }
         }
         prepare.accept(clubs.values());
+        // TAC-11: every club plays its identity, as the AI clubs of a new game do (sourced, or from the eleven)
+        if (IDENTITIES) {
+            for (Club c : clubs.values()) {
+                com.rndmodgames.futtoboru.engine.team.AiTactics.ensure(c, pairings.get(0).date().atStartOfDay(),
+                        com.rndmodgames.futtoboru.engine.tactics.ClubIdentities.loadDefault());
+            }
+        }
         InjuryRules rules = InjuryRules.current();
+        if (season) {
+            return playSeasons(engine, repeats, pairings, clubs, root, rules);
+        }
         List<MatchFixture> fixtures = new ArrayList<>();
         List<RandomSource> streams = new ArrayList<>();
         for (int rep = 0; rep < repeats; rep++) {
@@ -202,8 +247,11 @@ final class MatchEngineCalibration {
                 Club away = clubs.get(p.away());
                 String key = "cal:" + rep + ":" + p.date() + ":" + p.home() + "-" + p.away();
                 // CAL-01: the sheet an AI club picks for each match (TeamSheets.aiPick: best eleven on seeded form)
-                TeamSheet homeSheet = pick(home, root.fork("teamsheet:" + key + ":" + home.getId()));
-                TeamSheet awaySheet = pick(away, root.fork("teamsheet:" + key + ":" + away.getId()));
+                // TAC-11: an AI club's identity, shape for its men and a counter to the other side (AiTactics)
+                TeamSheet homeSheet = pick(home, away, p.date().atTime(15, 30),
+                        root.fork("teamsheet:" + key + ":" + home.getId()));
+                TeamSheet awaySheet = pick(away, home, p.date().atTime(15, 30),
+                        root.fork("teamsheet:" + key + ":" + away.getId()));
                 MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
                 RandomSource hurt = root.fork("injuries:" + key);
                 fixtures.add(new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false,
@@ -249,9 +297,125 @@ final class MatchEngineCalibration {
         }
     }
 
-    private static TeamSheet pick(Club club, RandomSource rng) {
+    /** The fixture of pairing {@code p} in repeat {@code rep}, as the plain run builds it. */
+    private static MatchFixture fixture(int rep, EcsCalibrationHarness.Pairing p, Map<String, Club> clubs,
+            RandomSource root, InjuryRules rules) {
+        Club home = clubs.get(p.home());
+        Club away = clubs.get(p.away());
+        String key = "cal:" + rep + ":" + p.date() + ":" + p.home() + "-" + p.away();
+        TeamSheet homeSheet = pick(home, away, p.date().atTime(15, 30),
+                root.fork("teamsheet:" + key + ":" + home.getId()));
+        TeamSheet awaySheet = pick(away, home, p.date().atTime(15, 30),
+                root.fork("teamsheet:" + key + ":" + away.getId()));
+        MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
+        RandomSource hurt = root.fork("injuries:" + key);
+        return new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false, homeSheet, awaySheet,
+                MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, home), rules, hurt.fork("home")),
+                MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules, hurt.fork("away")), rules);
+    }
+
+    /**
+     * TAC-08: each repeat one season in date order on its own books (see {@link #runSeason}). TAC-CAL: the matches of
+     * one date share no club, so each date's readings are taken first, its matches run on the harness's pool and the
+     * books learn after them in the date's order: the same report as one match after another, in a fraction of the time.
+     */
+    private static Played playSeasons(MatchEngine engine, int repeats, List<EcsCalibrationHarness.Pairing> pairings,
+            Map<String, Club> clubs, RandomSource root, InjuryRules rules) throws Exception {
+        List<EcsCalibrationHarness.Pairing> byDate = new ArrayList<>(pairings);
+        byDate.sort(java.util.Comparator.comparing(EcsCalibrationHarness.Pairing::date));
+        List<int[]> scores = new ArrayList<>();
+        int strongerWins = 0;
+        int decided = 0;
+        long id = 0;
+        int threads = Math.max(1, Runtime.getRuntime().availableProcessors() / 2);
+        double[] readings = new double[5];
+        ExecutorService pool = Executors.newFixedThreadPool(threads);
+        try {
+            for (int rep = 0; rep < repeats; rep++) {
+                com.rndmodgames.futtoboru.system.SaveGame game = new com.rndmodgames.futtoboru.system.SaveGame();
+                game.setAllClubs(new ArrayList<>(clubs.values()));
+                int i = 0;
+                while (i < byDate.size()) {
+                    java.time.LocalDate day = byDate.get(i).date();
+                    List<MatchFixture> batch = new ArrayList<>();
+                    java.util.Set<String> busy = new java.util.HashSet<>();
+                    while (i < byDate.size() && byDate.get(i).date().equals(day)
+                            && !busy.contains(byDate.get(i).home()) && !busy.contains(byDate.get(i).away())) {
+                        EcsCalibrationHarness.Pairing p = byDate.get(i++);
+                        busy.add(p.home());
+                        busy.add(p.away());
+                        MatchFixture plain = fixture(rep, p, clubs, root, rules);
+                        batch.add(plain.withUnderstanding(
+                                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.home(),
+                                        plain.homeSheet()),
+                                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.away(),
+                                        plain.awaySheet())));
+                    }
+                    for (MatchFixture f : batch) {
+                        for (SideUnderstanding u : new SideUnderstanding[] { f.homeUnderstanding(),
+                                f.awayUnderstanding() }) {
+                            if (u != null) {
+                                readings[0] += u.kickOff();
+                                readings[1] += u.side();
+                                readings[2] += u.backs();
+                                readings[3] += u.forwards();
+                                readings[4]++;
+                            }
+                        }
+                    }
+                    List<Future<MatchOutcome>> played = new ArrayList<>();
+                    for (MatchFixture f : batch) {
+                        RandomSource rng = root.fork("match:" + f.matchKey());
+                        played.add(pool.submit(() -> engine.play(f, rng)));
+                    }
+                    for (int b = 0; b < batch.size(); b++) {
+                        MatchFixture f = batch.get(b);
+                        MatchOutcome o = played.get(b).get();
+                        scores.add(new int[] { o.homeGoals(), o.awayGoals() });
+                        double hs = strength(f.homeSheet(), f.home());
+                        double as = strength(f.awaySheet(), f.away());
+                        if (o.homeGoals() != o.awayGoals() && hs != as) {
+                            decided++;
+                            if ((hs > as) == (o.homeGoals() > o.awayGoals())) {
+                                strongerWins++;
+                            }
+                        }
+                        com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+                        m.setId(++id);
+                        m.setHomeClubId(f.home().getId());
+                        m.setAwayClubId(f.away().getId());
+                        m.setMatchDateTime(f.kickOff());
+                        m.setHomeSheet(f.homeSheet());
+                        m.setAwaySheet(f.awaySheet());
+                        m.setHomeGoals(o.homeGoals());
+                        m.setAwayGoals(o.awayGoals());
+                        m.setIsPlayed(Boolean.TRUE);
+                        com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, m);
+                        com.rndmodgames.futtoboru.engine.team.Familiarity.afterMatch(game, m);
+                    }
+                }
+            }
+        } finally {
+            pool.shutdown();
+        }
+        double n = Math.max(1, readings[4]);
+        System.out.println(String.format(Locale.ROOT,
+                "TAC-CAL readings at kick-off (mean of %d sides): familiarity %.3f, cohesion side %.3f backs %.3f "
+                        + "forwards %.3f",
+                (int) readings[4], readings[0] / n, readings[1] / n, readings[2] / n, readings[3] / n));
+        return new Played(scores, strongerWins, decided);
+    }
+
+    /** TAC-11: false plays the committee's old rule for every club (the before-TAC-11 numbers). */
+    static final boolean IDENTITIES = !Boolean.getBoolean("futtoboru.cal.noIdentities");
+
+    private static TeamSheet pick(Club club, Club opponent, java.time.LocalDateTime kickOff, RandomSource rng) {
         List<Player> fit = TeamSheets.available(club);
-        return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
+        java.util.Map<Long, Double> form = TeamSelector.form(fit, rng);
+        com.rndmodgames.futtoboru.engine.team.AiTactics.Choice choice = IDENTITIES
+                ? com.rndmodgames.futtoboru.engine.team.AiTactics.choose(null, club, opponent, kickOff, fit, form, rng)
+                : null;
+        return choice != null ? choice.sheet() : TeamSelector.bestSheet(club.getId(), fit, form);
     }
 
     private static double strength(TeamSheet sheet, Club club) {

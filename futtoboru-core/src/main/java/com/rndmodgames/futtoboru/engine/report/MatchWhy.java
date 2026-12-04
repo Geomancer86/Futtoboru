@@ -57,6 +57,15 @@ public final class MatchWhy {
     /** MOR-03: "the men were in good heart" (the eleven's mean spirits at or over {@code why-high}). */
     public static final String GOOD_HEART = "good_heart";
 
+    /** TAC-08: "the men lost their places for a spell" (familiarity with the tactic well under the neutral point). */
+    public static final String LOST_PLACES = "lost_places";
+    /** TAC-08: "the forwards' want of understanding" (the forwards' cohesion well under it). */
+    public static final String WANT_UNDERSTANDING = "want_understanding";
+    /** TAC-08: "the backs and half-backs new to one another" (their cohesion well under it). */
+    public static final String NEW_BACKS = "new_backs";
+    /** TAC-08: "a settled side" (familiarity and cohesion well over it). */
+    public static final String SETTLED = "settled";
+
     /** WHY-ECS: the played causes (an ECS match only). */
     public static final String GOALS = "goals";
     public static final String DECISION = "decision";
@@ -153,6 +162,11 @@ public final class MatchWhy {
         Side a = sideOf(match, away, match.getAwaySheet());
         List<String> homeWhy = causes(h, a);
         List<String> awayWhy = causes(a, h);
+        // TAC-08: familiarity and cohesion, when they mattered, lead the causes on paper
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
+                com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
+        homeWhy = withUnderstanding(homeWhy, understanding(read[0]));
+        awayWhy = withUnderstanding(awayWhy, understanding(read[1]));
         MatchEventLog log = MatchEvents.of(match);
         if (log != null && log.size() > 0) { // WHY-ECS: what the player watched comes first
             MatchStats stats = MatchStats.of(match);
@@ -161,6 +175,52 @@ public final class MatchWhy {
         }
         match.setHomeWhy(homeWhy);
         match.setAwayWhy(awayWhy);
+    }
+
+    /**
+     * TAC-08: the one familiarity or cohesion code of a side, or null when they did not matter: its familiarity with
+     * the tactic, then its forwards' cohesion, then its backs' and half-backs' (scored against the catalogue's neutral
+     * points), past {@code reportBelow} under it; a side over it in both familiarity and cohesion is a settled one.
+     */
+    public static String understanding(com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding u) {
+        if (u == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Understanding k =
+                com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault().understanding();
+        double bar = -k.reportBelow();
+        double f = com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Understanding.score(u.kickOff(),
+                k.neutralFamiliarity());
+        double fwd = com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Understanding.score(u.forwards(),
+                k.neutralCohesion());
+        double back = com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Understanding
+                .score((u.backs() + u.halfBacks()) / 2, k.neutralCohesion());
+        double side = com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Understanding.score(u.side(),
+                k.neutralCohesion());
+        if (f < bar) {
+            return LOST_PLACES;
+        }
+        if (fwd < bar) {
+            return WANT_UNDERSTANDING;
+        }
+        if (back < bar) {
+            return NEW_BACKS;
+        }
+        if (f > -bar && side > -bar) {
+            return SETTLED;
+        }
+        return null;
+    }
+
+    /** TAC-08: the causes with the understanding code first (at most {@link #MAX_CAUSES}). */
+    static List<String> withUnderstanding(List<String> causes, String code) {
+        if (code == null) {
+            return causes;
+        }
+        List<String> out = new ArrayList<>();
+        out.add(code);
+        out.addAll(causes);
+        return out.size() > MAX_CAUSES ? new ArrayList<>(out.subList(0, MAX_CAUSES)) : out;
     }
 
     /** WHY-ECS: the marker, the played causes, then the causes on paper. */
@@ -329,7 +389,7 @@ public final class MatchWhy {
     private static int boldness(TeamShape shape) {
         return switch (shape) {
             case ONE_TWO_SEVEN -> 2;
-            case TWO_TWO_SIX -> 1;
+            case TWO_TWO_SIX, ONE_THREE_SIX -> 1;
             default -> 0;
         };
     }
@@ -483,6 +543,14 @@ public final class MatchWhy {
                     : LanguageModLoader.getValue("match_why_regular_missing_unnamed");
         case BOLD_SHAPE:
             return LanguageModLoader.getValue("match_why_bold_shape");
+        case LOST_PLACES:
+            return LanguageModLoader.getValue("match_why_lost_places");
+        case WANT_UNDERSTANDING:
+            return LanguageModLoader.getValue("match_why_want_understanding");
+        case NEW_BACKS:
+            return LanguageModLoader.getValue("match_why_new_backs");
+        case SETTLED:
+            return LanguageModLoader.getValue("match_why_settled");
         default:
             return null;
         }

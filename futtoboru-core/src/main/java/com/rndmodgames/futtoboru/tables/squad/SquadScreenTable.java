@@ -156,9 +156,9 @@ public class SquadScreenTable extends VisTable{
         teamSheetTab.addListener(switchTab);
         depthTab.addListener(switchTab);
         VisTable tabRow = new VisTable(true);
-        tabRow.add(playersTab);
-        tabRow.add(teamSheetTab);
-        tabRow.add(depthTab);
+        tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(playersTab, "tip_ux_squad_players_tab"));
+        tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(teamSheetTab, "tip_ux_squad_sheet_tab"));
+        tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(depthTab, "tip_ux_squad_depth_tab"));
         this.add(tabRow).left();
         this.row();
         teamSheetScrollPane.setFadeScrollBars(false);
@@ -173,7 +173,7 @@ public class SquadScreenTable extends VisTable{
                 }
             }
         });
-        tabRow.add(retainedListButton);
+        tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(retainedListButton, "tip_ux_squad_retained_button"));
 
         // Players List Component (wrapped in scroll pane for horizontal scrolling)
         this.addSeparator();

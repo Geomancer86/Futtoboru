@@ -25,8 +25,10 @@ public final class BrainProfile {
     public final String id;
     /** Slot lines served, by {@code Position.Line} ordinal. */
     public final boolean[] lines;
-    /** {@code TeamStyle} ordinal served, -1 for any style. */
+    /** {@code TeamStyle} ordinal served, -1 for any style (or, TAC-03, a passing game: {@link #styleKey}). */
     public final int style;
+    /** TAC-03: the style key served ("dribbling", "combination" or a passing game id), null for any. */
+    public final String styleKey;
     /** Minimum hold of each role, s, by {@link Role} ordinal; NaN = engine default. */
     final double[] holdS;
     /** By the H_ indices; NaN = engine default. */
@@ -40,9 +42,16 @@ public final class BrainProfile {
 
     BrainProfile(String id, boolean[] lines, int style, double[] holdS, double[] hysteresis, double stick,
             double dribbleHoldS, double[] utility, List<String> plans, double trackBack) {
+        this(id, lines, style, style == 0 ? "dribbling" : style == 1 ? "combination" : null, holdS, hysteresis, stick,
+                dribbleHoldS, utility, plans, trackBack);
+    }
+
+    BrainProfile(String id, boolean[] lines, int style, String styleKey, double[] holdS, double[] hysteresis,
+            double stick, double dribbleHoldS, double[] utility, List<String> plans, double trackBack) {
         this.id = id;
         this.lines = lines.clone();
         this.style = style;
+        this.styleKey = styleKey;
         this.holdS = holdS.clone();
         this.hysteresis = hysteresis.clone();
         this.stick = stick;

@@ -12,6 +12,8 @@
   "files": [
     "aliases.json",
     "areas.json",
+    "authorities.json",
+    "club/stature.json",
     "clubs.json",
     "competitions.json",
     "committee/rules.json",
@@ -67,7 +69,9 @@
     "seasons/1888-89/results.json",
     "seasons/1888-89/season.json",
     "seasons/1888-89/squads.json",
+    "tactics/identities.json",
     "tactics/options.json",
+    "tactics/presets.json",
     "text/en/history.json",
     "text/es/history.json",
     "training/activities.json",
@@ -75,6 +79,8 @@
     "training/plans.json",
     "training/rules.json",
     "training/templates.json",
-    "training/weeks.json"
+    "training/tuning.json",
+    "training/weeks.json",
+    "travel/tuning.json"
   ]
 }

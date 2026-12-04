@@ -178,7 +178,7 @@ public final class Training {
         double fatigue = Fatigue.mean(club);
         double pivot = rules.value("condition-pivot");
         boolean hasRecovery = rules.template(RECOVERY) != null;
-        boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.AI_RECOVER); // TR-3a: worn men are rested like jaded ones
+        boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.aiRecover()); // TR-3a: worn men are rested like jaded ones
         String base = plainRecover ? RECOVERY : ERA_WEEK;
         return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
                 rules.template(CUP_WEEK) != null);
@@ -390,7 +390,7 @@ public final class Training {
         SessionLead.Day lead = SessionLead.on(game, club, day, rules); // TR-5a: the captain's session, a visitor's effort
         double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, group, rules);
         double share = Math.min(1, intensity.trainedShare() * scale * lead.effort() * methods
-                * (frost ? Fatigue.FROST_RUN_GAIN : 1.0));
+                * (frost ? Fatigue.frostRunGain() : 1.0));
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
     }
@@ -417,6 +417,7 @@ public final class Training {
         }
         MessageManager messages = ctx.messages();
         TrainingRules rules = ctx.rules();
+        TrainingTuning.setDay(today.toLocalDate(), ctx.database()); // TR-1: the era of the tuning numbers follows the day
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club == null || club.getPlayers() == null) {
                 continue;
@@ -529,14 +530,14 @@ public final class Training {
                     : fx.physicalInjury());
             drain = rest ? 0 : rules.value("condition-session-drain") * in.drain(); // FIX-HARDWEEK
             if (!rest) {
-                strain = in.injury() * ("sprints".equals(activity.id()) ? Fatigue.SPRINT_LOAD : 1.0);
+                strain = in.injury() * ("sprints".equals(activity.id()) ? Fatigue.sprintLoad() : 1.0);
                 if (physicalWork && ground == Fatigue.Ground.FROST) { // runs soften on hard ground
-                    gain *= Fatigue.FROST_RUN_GAIN;
-                    drain *= Fatigue.FROST_RUN_STRAIN;
-                    strain *= Fatigue.FROST_RUN_STRAIN;
+                    gain *= Fatigue.frostRunGain();
+                    drain *= Fatigue.frostRunStrain();
+                    strain *= Fatigue.frostRunStrain();
                     report.addFrostDay();
                 } else if (physicalWork && ground == Fatigue.Ground.HEAVY) { // a heavy ground makes running harder
-                    strain *= 1 + Fatigue.HEAVY_EXTRA;
+                    strain *= 1 + Fatigue.heavyExtra();
                     report.addHeavyDay();
                 }
             }
@@ -582,7 +583,7 @@ public final class Training {
             if (fit && lead.member() != null) {
                 com.rndmodgames.futtoboru.engine.recruitment.Perception.watch(game,
                         com.rndmodgames.futtoboru.engine.recruitment.Observers.committeeKey(club, lead.member()), p,
-                        SessionLead.VISIT_MINUTES); // R-04: he sees the men at their work
+                        SessionLead.visitMinutes()); // R-04: he sees the men at their work
             }
             if (fit && week != null) {
                 TrainingMethods.applyAway(game, club, p, day, rules, AwayVenues.spiritsMul(away.getWeek())); // sharpness and spirits of the change of air
@@ -739,7 +740,7 @@ public final class Training {
 
         /** @return true when the committee must vote it (above {@link AwayVenues#COMMITTEE_BAND_PENCE}) */
         public boolean needsVote() {
-            return totalPence() > AwayVenues.COMMITTEE_BAND_PENCE;
+            return totalPence() > AwayVenues.committeeBandPence();
         }
     }
 
@@ -844,7 +845,7 @@ public final class Training {
 
     /** TRN-03a: the working men's lost wages made good for {@code days} days away (pence, all the squad). */
     public static int awayWagesPence(Club club, int days) {
-        return TrainingMethods.WAGE_PENCE_PER_MAN_DAY * days * TrainingMethods.squadSize(club);
+        return TrainingMethods.wagePencePerManDay() * days * TrainingMethods.squadSize(club);
     }
 
     /**
@@ -1075,13 +1076,13 @@ public final class Training {
             return null;
         }
         double f = report.getFatigue();
-        if (f >= Fatigue.CUTS[2]) {
+        if (f >= Fatigue.cut(2)) {
             return LanguageModLoader.getValue("trainer_note_fatigue_hard");
         }
-        if (f < Fatigue.CUTS[0]) {
+        if (f < Fatigue.cut(0)) {
             return LanguageModLoader.getValue("trainer_note_fatigue_rusty");
         }
-        if (f < Fatigue.CUTS[1] && (report.getEdge() == null || report.getEdge() >= 90)) {
+        if (f < Fatigue.cut(1) && (report.getEdge() == null || report.getEdge() >= 90)) {
             return LanguageModLoader.getValue("trainer_note_fatigue_fresh");
         }
         return null;

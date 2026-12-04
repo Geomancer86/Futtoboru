@@ -14,5 +14,8 @@
   {"id": "long-injury", "value": -1.5, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: weekly change while he is out long."},
   {"id": "result-weight", "value": 0.1, "confidence": "placeholder", "sources": [], "notes": "MOR-03 (D30): the instant result's side strength x (1 + weight x (mean spirits of the eleven - level) / 100), both ways like condition: an eleven 30 points over level is 3% stronger, 30 under 3% weaker; exactly 1 at level."},
   {"id": "why-low", "value": 35, "confidence": "placeholder", "sources": [], "notes": "MOR-03: the eleven's mean spirits under this make \"the men were low\" a why of the match."},
-  {"id": "why-high", "value": 80, "confidence": "placeholder", "sources": [], "notes": "MOR-03: the eleven's mean spirits at or over this make \"the men were in good heart\" a why of the match."}
+  {"id": "why-high", "value": 80, "confidence": "placeholder", "sources": [], "notes": "MOR-03: the eleven's mean spirits at or over this make \"the men were in good heart\" a why of the match."},
+  {"id": "derby-word-win", "value": 6, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: spirits per man of the eleven when the derby word (for the town) is followed by a win. Placeholder."},
+  {"id": "derby-word-draw", "value": -2.5, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: the same after a draw: the town expected more. Placeholder."},
+  {"id": "derby-word-loss", "value": -6, "confidence": "placeholder", "sources": [], "notes": "RIV-01b: the same after a defeat in the derby. Placeholder."}
 ]

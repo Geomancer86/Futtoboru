@@ -112,64 +112,6 @@
     "ownedByClub": true
   },
   {
-    "id": "boghead-park",
-    "name": "Boghead Park",
-    "opened": 1879,
-    "description": "Dumbarton's ground from 1879 to 2000, in Dumbarton. Capacity in the 1890s not stated by the source.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Boghead_Park"
-    ],
-    "notes": "R-23: the ground was owned by Dumbarton FC in later decades (not dated for the 1890s); record 18,001 v Raith Rovers (Scottish Cup, 1957); the pitch was turned 90 degrees in 1913. No figures for 1888-93."
-  },
-  {
-    "id": "ibrox-park-1887",
-    "name": "Ibrox Park (first)",
-    "opened": 1887,
-    "description": "Rangers' first Ibrox ground, just east of the present stadium; first match 20 August 1887 (an 8-1 defeat to Preston North End, abandoned after 70 minutes by a pitch invasion; over 15,000 attended). Last match 9 December 1899. Capacity not given.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
-    ],
-    "notes": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox. | R-77: last match 9 December 1899; the second Ibrox (ibrox-park-1899) opened on 30 December 1899."
-  },
-  {
-    "id": "celtic-park-1888",
-    "name": "Celtic Park (first)",
-    "opened": 1888,
-    "description": "The original Celtic Park, north-east junction of Springfield Road and London Road, Parkhead; first match 28 May 1888 (5-2 v Rangers). Left in 1892 when the rent rose from GBP 50 to GBP 450. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Celtic_Park"
-    ],
-    "notes": "R-07: built by volunteers within six months of the club's formation; Celtic's first match there 28 May 1888 (5-2 v Rangers); Scotland v Ireland played there 28 March 1891. The annual rent rose from 50 to 450 pounds, which forced Celtic out in 1892. Capacity, stands and landlord not given. R-23: annual rent 50 pounds until the landlord raised it to 450 pounds, which forced the club out in 1892 (the page does not date the rise or name the landlord). The replacement ground, the new Celtic Park on a disused brickyard at Janefield Street about 200 yards away, opened 20 August 1892 v Renton (staged as celtic-park-1892).",
-    "annualRent": 50
-  },
-  {
-    "id": "tynecastle-park",
-    "name": "Tynecastle Park",
-    "opened": 1886,
-    "description": "Hearts' ground in Gorgie, Edinburgh, opened 10 April 1886 with a friendly v Bolton Wanderers, across Gorgie Road from Old Tynecastle. Capacity in the 1890s not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Tynecastle_Park"
-    ],
-    "notes": "R-07: Hearts leased the ground from Edinburgh Corporation; opened 10 April 1886 v Bolton Wanderers; the original South stand was roofed in 1892; Scotland v Wales (1892) drew 1,200 in a snowstorm. Capacity and rent not given. Coordinates 55.9392, -3.2322. R-23: the 1891 Scottish Cup win paid for a new clubhouse; the South stand was roofed in 1892. No capacity or rent figure for 1886-93 (the first capacity quoted, 61,784, is the 1906 terrace total). The ground was leased from Edinburgh Corporation."
-  },
-  {
-    "id": "whitefield-park",
-    "name": "Whitefield Park",
-    "opened": 1887,
-    "description": "Cambuslang's ground 1887-97, opened August 1887 with a match v Dumbarton Athletic. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cambuslang_F.C."
-    ]
-  },
-  {
-    "id": "gourlay-park",
-    "name": "Gourlay Park",
-    "description": "Cowlairs' ground on Cowlairs Road, Springburn, used from at least 1880 (the press sometimes called it Springvale Park). Opening year and capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cowlairs_F.C."
-    ]
-  },
-  {
     "id": "barrowfield-park",
     "name": "Barrowfield Park",
     "description": "Clyde's only ground 1877-98 (Shawfield from 1898), at Barrowfield near Bridgeton and Dalmarnock, with a grandstand, pavilion, tennis courts and a running and cycling track. Opening year and capacity not stated.",
@@ -177,45 +119,6 @@
       "https://en.wikipedia.org/wiki/Clyde_F.C."
     ],
     "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given."
-  },
-  {
-    "id": "tontine-park",
-    "name": "Tontine Park",
-    "opened": 1878,
-    "description": "Renton's ground from 1878 to the end of the club (built over in 1928). Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Renton_F.C."
-    ],
-    "notes": "R-23: Renton moved there in 1878; no capacity, record, landlord or rent given by Wikipedia. Built over for housing in 1928."
-  },
-  {
-    "id": "underwood-park",
-    "name": "Underwood Park",
-    "opened": 1889,
-    "description": "Abercorn's ground in Paisley 1889-99 (Blackstoun Park before it). Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Abercorn_F.C."
-    ]
-  },
-  {
-    "id": "west-march",
-    "name": "West March",
-    "opened": 1883,
-    "description": "St Mirren's ground in Paisley 1883-94 (Love Street from 1894); first game a win over Queen's Park. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/St_Mirren_F.C.",
-      "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
-    ],
-    "notes": "R-23: the Westmarch Estate on Greenhill Road, two pitches, a grandstand and a pavilion; the move to Love Street followed a landlord's 100 per cent rent increase (the rent itself is not given). Love Street (opened 1894) is staged as love-street."
-  },
-  {
-    "id": "millburn-park",
-    "name": "Millburn Park",
-    "opened": 1888,
-    "description": "Vale of Leven's ground at Alexandria, laid out 1888 (sod cut 28 June 1888). The page's 3,000 capacity is today's, not staged. North Street Park was the older ground.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
-    ]
   },
   {
     "id": "bank-park",
@@ -462,18 +365,6 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
     ],
     "notes": "Capacity not sourced."
-  },
-  {
-    "id": "cathkin-park-old",
-    "name": "Cathkin Park (old)",
-    "opened": 1872,
-    "description": "Third Lanark's ground in Glasgow before 1903, about 500 yards north of the Hampden Park that Queen's Park used 1884-1903 (the later Cathkin Park). A grandstand installed in 1891 was moved to the new site in 1903.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cathkin_Park",
-      "https://en.wikipedia.org/wiki/Cathkin_Park_(1872%E2%80%931903)",
-      "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
-    ],
-    "notes": "R-07: the Wikipedia page for the later Cathkin Park says the earlier ground (1872-1903) was separate and about 500 yards north; capacity, rent and landlord not found. Unverified: the page's own summary of this older ground is brief. R-23: Third Lanark's record crowd there was 16,000 v Rangers on 19 August 1899 (league); 14,000 watched the 1882 Scottish Cup final. Layout: grandstand (installed 1891) on the west side, pavilion in the north-west corner, open terracing on the north and east, embankments at the south end. Site began as part of the regiment's drill field; Allison Street/Hollybrook Street. Landlord and rent not stated."
   },
   {
     "id": "lomas-athletic-field",

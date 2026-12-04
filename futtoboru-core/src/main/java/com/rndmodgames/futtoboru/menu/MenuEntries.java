@@ -81,6 +81,7 @@ public final class MenuEntries {
             Map.entry(GameScreenId.CUP_PLAYOFFS, GameScreenId.COMPETITIONS),
             Map.entry(GameScreenId.PLAYER_DETAIL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.RETAINED_LIST, GameScreenId.MAIN_SQUAD),
+            Map.entry(GameScreenId.TACTICS, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.SIGNING_PROPOSAL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.ANNUAL_MEETING, GameScreenId.INBOX),
             Map.entry(GameScreenId.SEASON_PAGE, GameScreenId.HISTORY),
@@ -93,7 +94,9 @@ public final class MenuEntries {
             Map.entry(GameScreenId.MATCH_PREVIEW, GameScreenId.SCHEDULE),
             Map.entry(GameScreenId.MATCH_RESULT, GameScreenId.SCHEDULE),
             // UI-LINKS-A (LINK-03): the country page is reached from a nationality link, most often on a person page
-            Map.entry(GameScreenId.COUNTRY, GameScreenId.PERSON_DETAILS));
+            Map.entry(GameScreenId.COUNTRY, GameScreenId.PERSON_DETAILS),
+            // MC-05: the governing bodies are reached from the Authority screen
+            Map.entry(GameScreenId.AUTHORITIES, GameScreenId.AUTHORITY));
 
     private MenuEntries() {
     }

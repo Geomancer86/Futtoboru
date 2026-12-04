@@ -43,6 +43,7 @@ public final class RivalDeskCard {
             card.add(Cards.prose(LanguageModLoader.getValue("club_desk_own_text"), "text.secondary")).left()
                     .growX().minWidth(none()).row();
             VisTextButton open = new VisTextButton(LanguageModLoader.getValue("club_desk_own_open"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_ux_club_desk_open");
             open.setName(LINK_NAME);
             open.addListener(new ChangeListener() {
                 @Override
@@ -90,7 +91,7 @@ public final class RivalDeskCard {
                     LanguageModLoader.getValue(row.wordKey())));
             word.setColor(UiTheme.color("text.secondary"));
             who.add(word).left().padLeft(UiTheme.space("xs"));
-            StarRating stars = new StarRating(row.eye());
+            StarRating stars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(row.eye());
             who.add(stars).left();
         }
         t.add(who).left().growX();

@@ -105,6 +105,66 @@ public final class TacticLibrary {
         return true;
     }
 
+    /**
+     * TAC-09: writes the edited {@code tactic} back over the library tactic with its id (Save); when it is the one in
+     * force, the standing sheet takes the new copy. @return false when the library has no tactic with that id
+     */
+    public static boolean save(Club club, Tactic tactic) {
+        if (tactic == null) {
+            return false;
+        }
+        Tactic old = find(club, tactic.getId());
+        if (old == null) {
+            return false;
+        }
+        List<Tactic> library = club.getTactics();
+        library.set(library.indexOf(old), tactic.copy());
+        if (tactic.getId().equals(club.getActiveTacticId())) {
+            setActive(club, tactic.getId());
+        }
+        return true;
+    }
+
+    /** TAC-09: renames a library tactic (a blank name goes back to the default name). @return false if not found */
+    public static boolean rename(Club club, String id, String name) {
+        Tactic t = find(club, id);
+        if (t == null) {
+            return false;
+        }
+        t.setName(name == null || name.isBlank() ? null : name.strip());
+        return true;
+    }
+
+    /**
+     * TAC-04: the old shape and style boxes (team sheet editor, the match hub's orders card) edit the standing sheet;
+     * this carries the sheet's shape and passing style into the library tactic in force (made first if the club has
+     * none), so the tactic sheet and the boxes always show one thing. The sheet then carries a copy of the tactic.
+     */
+    public static void followSheet(Club club, TeamSheet sheet, LocalDateTime today) {
+        if (club == null || sheet == null) {
+            return;
+        }
+        Tactic active = ensure(club, today);
+        active.setShape(sheet.getShape());
+        active.setLegacyStyle(sheet.getStyle());
+        if (sheet == club.getTeamSheet()) {
+            sheet.applyTactic(active);
+        }
+    }
+
+    /**
+     * TAC-04: the library tactic in force, made to agree with the standing sheet: a sheet without its own tactic (a new
+     * career's first sheet, the committee's pick, an accepted suggestion) plays its own shape and style, so the
+     * tactic in force takes them ({@link #followSheet}) and the sheet then carries it. A sheet that already carries a
+     * tactic is left alone. @return the tactic in force
+     */
+    public static Tactic reconcile(Club club, TeamSheet sheet, LocalDateTime today) {
+        if (sheet != null && !sheet.hasTactic()) {
+            followSheet(club, sheet, today);
+        }
+        return ensure(club, today);
+    }
+
     /** The next free id "t1", "t2"... of the club's library. */
     public static String nextId(Club club) {
         int n = 1;

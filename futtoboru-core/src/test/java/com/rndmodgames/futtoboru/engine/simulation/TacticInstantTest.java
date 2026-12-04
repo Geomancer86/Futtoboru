@@ -25,8 +25,9 @@ import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
  */
 class TacticInstantTest {
 
-    /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01). */
-    static final long PINNED = 2854246749985489708L;
+    /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01;
+     * re-pinned after b3/VH-4b, which deliberately moves form on the instant result: drink and illness dips). */
+    static final long PINNED = 5853981247844969932L;
 
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 9, 8, 15, 30);
 
@@ -46,7 +47,8 @@ class TacticInstantTest {
     /** A sheet for {@code club}, with the match's shape and style as an old sheet had them. */
     private static TeamSheet oldSheet(Club club, int i, boolean home) {
         TeamSheet s = MatchEngineContractTests.sheet(club);
-        TeamShape[] shapes = TeamShape.values();
+        // the shapes an old sheet could have (TAC-03's one-back 1-3-6 came later)
+        TeamShape[] shapes = {TeamShape.TWO_THREE_FIVE, TeamShape.TWO_TWO_SIX, TeamShape.ONE_TWO_SEVEN};
         s.reshape(shapes[(i / 4 + (home ? 0 : 1)) % shapes.length]);
         s.setStyle((i / 3 + (home ? 1 : 0)) % 2 == 0 ? ClubStyle.DRIBBLING : ClubStyle.COMBINATION);
         return s;

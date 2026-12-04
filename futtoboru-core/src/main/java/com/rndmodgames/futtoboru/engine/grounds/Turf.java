@@ -24,10 +24,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * pay).</li>
  * <li>{@link #daily} runs every club, the AI clubs and the player's alike.</li>
  * </ul>
- * <b>View and screens only.</b> The viewer starts its surface marks from {@link #cells} (bare goalmouths by March) and
- * the ground card and match preview read {@link #quality}. The match engine's {@code PatchPitch} input is NOT fed from
- * here, so results, StateHash and goldens are unchanged. PITCH-01 can feed {@link #cells} to the sim later (the
- * cells line up with {@code PatchPitch}'s grid). All rates are placeholders (D30).
+ * The viewer starts its surface marks from {@link #cells} (bare goalmouths by March) and the ground card and match
+ * preview read {@link #quality}. PITCH-01b: the ECS engine reads {@link #cells} too ({@code EcsMatchEngineAdapter.bareOf}):
+ * a cell worn bare is a worn patch of {@code PatchPitch} (mud on a wet day). All rates are placeholders (D30).
  */
 public final class Turf {
 

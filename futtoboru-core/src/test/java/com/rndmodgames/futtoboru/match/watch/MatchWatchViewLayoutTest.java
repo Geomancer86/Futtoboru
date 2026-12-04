@@ -78,7 +78,7 @@ class MatchWatchViewLayoutTest {
         assertEquals("watch_stats_close", MatchWatchView.statsCloseKey(MatchWatchView.StatsMode.LIVE));
         assertEquals("watch_half_time", MatchWatchView.statsTitleKey(MatchWatchView.StatsMode.HALF_TIME));
         assertEquals("watch_second_half", MatchWatchView.statsCloseKey(MatchWatchView.StatsMode.HALF_TIME));
-        assertEquals("watch_continue", MatchWatchView.statsCloseKey(MatchWatchView.StatsMode.FULL_TIME));
+        assertEquals("uxd9a_next", MatchWatchView.statsCloseKey(MatchWatchView.StatsMode.FULL_TIME));
     }
 
     @Test

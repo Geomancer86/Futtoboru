@@ -28,6 +28,8 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
  *   <li>ECS: knob deltas add over the steps and the place notes (a note for a position it does not fit is skipped);
  *       planned moves are the union of the steps that name some.</li>
  * </ul>
+ * TAC-08: then the side's familiarity with the tactic and its men's understanding (the context's readings) move the
+ * capped multipliers and the variance ({@link #understood}; never more than the catalogue's understanding cap).
  * Pure and deterministic: no dice, no clock, maps in key order, {@code StrictMath}-free arithmetic (products and
  * sums only). The default tactic compiles to exactly neutral instant numbers, so the instant result is bit for bit as
  * before TAC-02.
@@ -36,7 +38,7 @@ public final class TacticCompiler {
 
     /** Reason keys of a fallback ({0}: the season, {1}: the step played). */
     public static final String REASON_UNTIL = "tac_gate_until", REASON_FROM = "tac_gate_from",
-            REASON_UNKNOWN = "tac_gate_unknown";
+            REASON_UNKNOWN = "tac_gate_unknown", REASON_ENGINE = "tac_gate_engine";
 
     private TacticCompiler() {
     }
@@ -61,8 +63,9 @@ public final class TacticCompiler {
         Map<String, double[]> conditions = new TreeMap<>();
         Map<String, Double> knobs = new TreeMap<>();
         Set<String> plans = null;
+        List<String> anachronisms = new ArrayList<>();
         for (Setting setting : catalogue.settings()) {
-            Step step = chosen(t, setting, catalogue, ctx.season(), fallbacks);
+            Step step = chosen(t, setting, catalogue, ctx, fallbacks, anachronisms);
             steps.put(setting.id(), step.id());
             TacticCatalogue.Instant in = step.instant();
             attack *= scaled(in.attack(), adherence);
@@ -100,14 +103,73 @@ public final class TacticCompiler {
         for (Map.Entry<String, double[]> c : conditions.entrySet()) {
             conds.put(c.getKey(), new Factors(c.getValue()[0], c.getValue()[1]));
         }
-        return new TacticEffect(t.getId(), steps, fallbacks, capped(attack, cap), capped(defence, cap), variance,
-                conds, knobs, plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity,
-                cohesion, adherence);
+        TacticEffect.Understood u = understood(t, ctx, steps, catalogue.understanding());
+        double a = capped(attack, cap);
+        double d = capped(defence, cap);
+        if (!u.neutral()) {
+            a *= u.attack();
+            d *= u.defence();
+            variance += u.variance();
+        }
+        return new TacticEffect(t.getId(), steps, fallbacks, a, d, variance, conds, knobs,
+                plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity, cohesion, adherence,
+                anachronisms, u);
+    }
+
+    /**
+     * TAC-08 (C5/C6): what the side's familiarity with this tactic and its men's understanding do to the instant
+     * numbers ({@link TacticCatalogue.Understanding}). A hook left at its FULL default reads nothing (no effect from
+     * it), so a neutral context compiles exactly as before. Pure: products and sums of the readings.
+     */
+    static TacticEffect.Understood understood(Tactic t, TacticContext ctx, Map<String, String> steps,
+            TacticCatalogue.Understanding u) {
+        boolean readF = ctx.familiarity() != TacticContext.FULL_FAMILIARITY;
+        boolean readC = ctx.cohesion() != TacticContext.FULL_COHESION;
+        if (!readF && !readC || u.cap() <= 0) {
+            return TacticEffect.Understood.NEUTRAL;
+        }
+        double sF = readF ? TacticCatalogue.Understanding.score(unit(ctx.familiarity().of(t)), u.neutralFamiliarity())
+                : 0.0;
+        double sA = 0.0;
+        double sD = 0.0;
+        double sC = 0.0;
+        if (readC) {
+            TacticContext.Cohesion c = ctx.cohesion();
+            String passing = steps.get(Tactic.PASSING);
+            double wPass = "combination".equals(passing) || "longShort".equals(passing) ? u.combinationWeight()
+                    : u.otherPassingWeight();
+            double wDef = "combined".equals(steps.get("defence")) ? u.combinedWeight() : u.independentWeight();
+            double fwd = unit(c.line(TacticContext.Line.FORWARDS, t));
+            double back = (unit(c.line(TacticContext.Line.BACKS, t)) + unit(c.line(TacticContext.Line.HALF_BACKS, t)))
+                    / 2;
+            sA = wPass * TacticCatalogue.Understanding.score(fwd, u.neutralCohesion());
+            sD = wDef * TacticCatalogue.Understanding.score(back, u.neutralCohesion());
+            sC = TacticCatalogue.Understanding.score(unit(c.of(t)), u.neutralCohesion());
+        }
+        double fPart = part(sF, u.lossFamiliarity(), u.liftFamiliarity());
+        double attack = bounded(1.0 + fPart + part(sA, u.lossCohesion(), u.liftCohesion()), u);
+        double defence = bounded(1.0 + fPart + part(sD, u.lossCohesion(), u.liftCohesion()), u);
+        double mean = readF && readC ? (sF + sC) / 2 : readF ? sF : sC;
+        double variance = mean < 0 ? -mean * u.varianceLoss() : -mean * u.varianceLift();
+        if (variance == 0.0) {
+            variance = 0.0; // never -0.0: a neutral side adds nothing
+        }
+        return new TacticEffect.Understood(attack, defence, variance, sF, sA, sD);
+    }
+
+    /** A score's share of the multiplier: {@code loss} per unit below neutral, {@code lift} per unit above. */
+    private static double part(double score, double loss, double lift) {
+        return score < 0 ? score * loss : score * lift;
+    }
+
+    private static double bounded(double x, TacticCatalogue.Understanding u) {
+        return Math.max(1.0 - u.cap(), Math.min(1.0 + u.liftCap(), x));
     }
 
     /** The step a setting plays: the tactic's choice, else the default; unknown or era-gated -> default + reason. */
-    private static Step chosen(Tactic t, Setting setting, TacticCatalogue catalogue, int season,
-            List<TacticEffect.Fallback> fallbacks) {
+    private static Step chosen(Tactic t, Setting setting, TacticCatalogue catalogue, TacticContext ctx,
+            List<TacticEffect.Fallback> fallbacks, List<String> anachronisms) {
+        int season = ctx.season();
         Step def = setting.defaultStep();
         String wanted;
         Step step;
@@ -121,14 +183,15 @@ public final class TacticCompiler {
             }
             step = setting.step(wanted);
         }
-        if (step == null) {
-            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), REASON_UNKNOWN, season));
+        // TAC-13: the era (and the engine) decide in one place, TacticEra
+        TacticEra.Check check = TacticEra.checkStep(setting, wanted, step, season, ctx.anachronism());
+        if (!check.allowed()) {
+            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), check.reasonKey(), season,
+                    check.gateSeason(), check.whyKey()));
             return def;
         }
-        if (!step.allowedIn(season)) {
-            String reason = step.untilSeason() != null && season > step.untilSeason() ? REASON_UNTIL : REASON_FROM;
-            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), reason, season));
-            return def;
+        if (check.anachronism()) {
+            anachronisms.add(step.ref());
         }
         return step;
     }

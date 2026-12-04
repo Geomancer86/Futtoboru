@@ -20,7 +20,11 @@ import com.rndmodgames.futtoboru.match.ecs.body.Traits;
  * IQ-06 Football sense, the twentieth trait (S4). An S1 or S2 snapshot is still read, the missing ratings average;
  * an S3 snapshot derives Football sense from its perception, positioning, teamwork and concentration (no dice, as the
  * game does for a player without a sourced value). The ratings are quantised BEFORE the match is played, so
- * the played match and its replay read the same numbers.
+ * the played match and its replay read the same numbers. PITCH-01b: an S4 snapshot may end with the ground's bare
+ * cells at kick-off ({@code PatchPitch} grid, one bit a cell, {@link #BARE_BYTES} bytes); one without them (older)
+ * decodes with {@code bare} null. ENG-SIDE: an S4 snapshot may end (after the bare cells, if any) with each man's
+ * contact-injury factor (TR-3a fatigue knock, {@code AthleteInputs#knock}) in 1/100, home slots then away
+ * ({@link #KNOCK_BYTES} bytes); written only when a man's factor is not 1, so a settled match's snapshot is as before.
  */
 final class EngineSnapshot {
 
@@ -39,18 +43,49 @@ final class EngineSnapshot {
     private static final int RATINGS_V1 = 11;
 
     /** The decoded snapshot. */
-    record Decoded(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet, TeamStyle awayStyle) {
+    record Decoded(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet, TeamStyle awayStyle,
+            boolean[] bare) {
     }
+
+    /** PITCH-01b: cells of the ground's wear grid, and the bytes their bits take. */
+    static final int CELLS = com.rndmodgames.futtoboru.match.ecs.PatchPitch.COLS
+            * com.rndmodgames.futtoboru.match.ecs.PatchPitch.ROWS;
+    static final int BARE_BYTES = (CELLS + 7) / 8;
+    /** ENG-SIDE: one byte a man (knock factor in 1/100), both sides. */
+    static final int KNOCK_BYTES = 22;
 
     private EngineSnapshot() {
     }
 
     static String encode(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet,
             TeamStyle awayStyle) {
-        ByteBuffer b = ByteBuffer.allocate(4 + 2 * sideBytes(RATINGS));
+        return encode(attendance, homeSheet, homeStyle, awaySheet, awayStyle, null);
+    }
+
+    /** PITCH-01b: with the ground's bare cells at kick-off (null: none recorded). */
+    static String encode(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet,
+            TeamStyle awayStyle, boolean[] bare) {
+        if (bare != null && bare.length != CELLS) {
+            throw new IllegalArgumentException("bare cells " + bare.length);
+        }
+        byte[] knocks = knocks(homeSheet, awaySheet);
+        ByteBuffer b = ByteBuffer.allocate(4 + 2 * sideBytes(RATINGS) + (bare == null ? 0 : BARE_BYTES)
+                + (knocks == null ? 0 : KNOCK_BYTES));
         b.putInt(attendance);
         side(b, homeSheet, homeStyle);
         side(b, awaySheet, awayStyle);
+        if (bare != null) {
+            byte[] bits = new byte[BARE_BYTES];
+            for (int k = 0; k < CELLS; k++) {
+                if (bare[k]) {
+                    bits[k >> 3] |= (byte) (1 << (k & 7));
+                }
+            }
+            b.put(bits);
+        }
+        if (knocks != null) {
+            b.put(knocks);
+        }
         return PREFIX + Base64.getEncoder().withoutPadding().encodeToString(b.array());
     }
 
@@ -64,9 +99,14 @@ final class EngineSnapshot {
                 : text.startsWith(PREFIX_V2) ? RATINGS_V2 : RATINGS_V1;
         try {
             ByteBuffer b = ByteBuffer.wrap(Base64.getDecoder().decode(text.substring(PREFIX.length())));
-            if (b.remaining() != 4 + 2 * sideBytes(ratings)) {
+            int base = 4 + 2 * sideBytes(ratings);
+            int extra = b.remaining() - base;
+            boolean withBare = ratings == RATINGS && (extra == BARE_BYTES || extra == BARE_BYTES + KNOCK_BYTES);
+            boolean withKnocks = ratings == RATINGS && (extra == KNOCK_BYTES || extra == BARE_BYTES + KNOCK_BYTES);
+            if (extra != 0 && !withBare && !withKnocks) {
                 return null;
             }
+            int knockAt = base + (withBare ? BARE_BYTES : 0);
             int attendance = b.getInt();
             TeamSheet[] sheets = new TeamSheet[2];
             TeamStyle[] styles = new TeamStyle[2];
@@ -87,13 +127,22 @@ final class EngineSnapshot {
                     double age = b.get() & 0xFF;
                     double condition = (b.get() & 0xFF) / 100.0;
                     int pads = b.get();
+                    int k = withKnocks ? b.get(knockAt + 11 * i + s) & 0xFF : 100;
                     players.add(new AthleteInputs(pos, r[0], r[1], r[2], r[3], r[4], r[5], age, condition,
                             pads == 0 ? null : Boolean.valueOf(pads == 2), r[6], r[7], r[8], r[9], r[10], r[11],
-                            r[12], Traits.of(java.util.Arrays.copyOfRange(r, RATINGS_V2, RATINGS))));
+                            r[12], Traits.of(java.util.Arrays.copyOfRange(r, RATINGS_V2, RATINGS)),
+                            k == 100 ? 1.0 : Math.max(1, k) / 100.0));
                 }
                 sheets[i] = new TeamSheet(shape, players);
             }
-            return new Decoded(attendance, sheets[0], styles[0], sheets[1], styles[1]);
+            boolean[] bare = null;
+            if (withBare) {
+                bare = new boolean[CELLS];
+                for (int k = 0; k < CELLS; k++) {
+                    bare[k] = (b.get(base + (k >> 3)) & (1 << (k & 7))) != 0;
+                }
+            }
+            return new Decoded(attendance, sheets[0], styles[0], sheets[1], styles[1], bare);
         } catch (RuntimeException e) {
             return null;
         }
@@ -107,6 +156,23 @@ final class EngineSnapshot {
         int t = RATINGS_V2;
         return com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator.deriveFootballIq(
                 (float) r[t + 4], (float) r[t + 5], (float) r[t + 6], (float) r[12]);
+    }
+
+    /** ENG-SIDE: the men's knock factors in 1/100 (home then away), or null when every one rounds to 1. */
+    private static byte[] knocks(TeamSheet home, TeamSheet away) {
+        byte[] out = new byte[KNOCK_BYTES];
+        boolean any = false;
+        int n = 0;
+        for (TeamSheet sheet : new TeamSheet[] { home, away }) {
+            for (AthleteInputs a : sheet.players()) {
+                long k = Math.max(1, Math.min(255, Math.round(a.knock() * 100)));
+                any |= k != 100;
+                if (n < KNOCK_BYTES) {
+                    out[n++] = (byte) k;
+                }
+            }
+        }
+        return any && n == KNOCK_BYTES ? out : null;
     }
 
     /** Bytes of one side: shape, style and eleven athletes (position, the ratings, age, condition, pads). */

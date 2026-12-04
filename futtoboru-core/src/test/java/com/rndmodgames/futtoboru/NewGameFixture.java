@@ -91,6 +91,10 @@ public final class NewGameFixture {
         // NewCareerBuilder step 12b (FIX-RED2): every club's committee from day one, as the real new game has it; without
         // it the first load seats them (startLoadedGame) and a save -> load -> save differs (FIX-RED5)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(game, Futtoboru.randomOf(application));
+        // NewCareerBuilder step 12b1 (TAC-11): every AI club's identity, as the real new game (and every load) has it
+        com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(game);
+        // NewCareerBuilder step 12b1a (D60 P6): every club's stature, as the real new game (and every load) has it
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(game, DatabaseLoader.getInstance().getGameData());
         return game;
     }
 

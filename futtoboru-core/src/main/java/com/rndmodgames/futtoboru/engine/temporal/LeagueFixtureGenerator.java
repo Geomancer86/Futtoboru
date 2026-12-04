@@ -33,6 +33,12 @@ public class LeagueFixtureGenerator {
         this.gameInstance = gameInstance;
         this.currentGame = gameInstance.getCurrentGame();
     }
+
+    /** SCO-1890: a generator on one game, without the application (engine code that is handed its game). */
+    public LeagueFixtureGenerator(SaveGame game) {
+        this.gameInstance = null;
+        this.currentGame = game;
+    }
     
     /**
      * Match ids come from the game's allocator (P2-4), read fresh in case the game was replaced
@@ -216,10 +222,11 @@ public class LeagueFixtureGenerator {
         }
 
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
-        scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate);
+        // SCO-1890: on the league's own country calendar (Scotland: August to May); null = England's
+        scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.getCountryDataId());
         // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
         Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
-                SeasonCalendar.forDate(seasonStartDate).getStartYear());
+                SeasonCalendar.forDate(seasonStartDate.toLocalDate(), league.getCountryDataId()).getStartYear());
         
         // Add matches to clubs' scheduledMatches lists
         Log.info(Log.ENGINE_SCHEDULING, "Adding " + allMatches.size() + " matches to clubs' scheduledMatches lists...");
@@ -450,14 +457,15 @@ public class LeagueFixtureGenerator {
      * @param seasonStart Start of the season (any date of it; matches are not scheduled before it)
      * @param seasonEnd The caller's season end (informative)
      */
-    private void scheduleMatchesAcrossSeason(List<Match> matches, int numClubs, LocalDateTime seasonStart, LocalDateTime seasonEnd) {
+    private void scheduleMatchesAcrossSeason(List<Match> matches, int numClubs, LocalDateTime seasonStart,
+            LocalDateTime seasonEnd, String country) {
         if (matches.isEmpty()) {
             return;
         }
         int matchesPerMatchday = Math.max(1, numClubs / 2);
         int numMatchdays = (int) Math.ceil((double) matches.size() / matchesPerMatchday);
 
-        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart);
+        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
         List<LocalDateTime> days = calendar.leagueMatchDays(numMatchdays, seasonStart.toLocalDate());
         Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "Season " + calendar.getStartYear() + "-"
                 + (calendar.getStartYear() + 1) % 100 + ": " + numMatchdays + " match days from " + days.get(0)

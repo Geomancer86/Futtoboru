@@ -111,6 +111,7 @@ public class ShortlistScreenTable extends VisTable {
 
         VisTable top = new VisTable(true);
         VisTextButton back = new VisTextButton(text("shortlist_back"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(back, "tip_ux_shortlist_back");
         back.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -217,6 +218,7 @@ public class ShortlistScreenTable extends VisTable {
                 name.setColor(UiTheme.color("accent"));
             }
             VisTextButton report = new VisTextButton(text("candidates_report"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(report, "tip_ux_candidates_report");
             report.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -301,6 +303,7 @@ public class ShortlistScreenTable extends VisTable {
             }
             if (last != null && last.isOpen()) {
                 VisTextButton withdraw = new VisTextButton(text("offer_withdraw"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(withdraw, "tip_ux_offer_withdraw");
                 withdraw.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
@@ -314,6 +317,7 @@ public class ShortlistScreenTable extends VisTable {
             }
             rows.add(offerCell).left();
             VisTextButton remove = new VisTextButton(text("shortlist_remove"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(remove, "tip_ux_shortlist_remove");
             remove.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

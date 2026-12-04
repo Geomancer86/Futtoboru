@@ -16,7 +16,10 @@ futtoboru-core/src/main/resources/gamedata/
                              contracts.json, economy.json) and reference, never read by play (D17)
     continents.json countries.json professions.json occupations.json names.json
     competitions.json        football-league, fa-cup (type LEAGUE / CUP); optional re-election rule (G-08): reElectionPlaces,
-                             reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence
+                             reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
+                             SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
+                             ids): the founders' squads (in the start season's squads.json) are built as of that day,
+                             after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
     clubs.json               identity only: name, fullName, founded, country, sources
     grounds.json             stadiums: capacity, value, rent, description, sources
     people.json              every real person once: firstName, lastName, born, country, confidence, sources
@@ -311,6 +314,12 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
   `association` (the FA keeps it: 1888-89), `shared` (equal halves), `home` (the club drawn at home). The match
   stores the ground id as `Match.venue` (saved; empty = the home club's ground).
+- **Other countries (MC-03):** `season.json` may add `countryCalendars`: a list of `calendar` blocks, each with
+  `country` (id); a country with none follows `calendar`. Extra fields: `inverted` (calendar-year season, every month
+  in the start year, label `1891` not `1891-92`), `seasonTurns` (MM-DD, month a date starts the next season, default
+  04; January when inverted), `rollover` (MM-DD, the world rollover day, default 05-01; next calendar year when
+  inverted), `league.founding` (MM-DD, the league's founding day when its authority is not founded that year,
+  default 04-17). `SeasonCalendar.forSeason(year, country)`, `startYearOf(date, country)`, `label()`, `rolloverDay()`.
 - Errors (both validators): an unknown field or weekday, a bad month-day, a rule with no or two anchors, two
   calendars for one cup, a round listed twice, a round with no ground, an unknown ground or competition.
 
@@ -335,6 +344,13 @@ and treatment systems: `group` (`drink-habits`, `drink-rumours`, `influenza`, `c
 staging pack first, D42). The code keeps its own defaults (`codeDefaults()`) and uses them when no entry covers the
 season; a test pins the shipped values to those defaults. Validators: known group, id form, eras without overlap or
 gap from 1888 to 1891 (`VicesTuning`, `validate.py` `check_vice_tuning`).
+
+`training/tuning.json` (TR-1, spec `training_tuning`, no runtime ids): the same shape as `health/tuning.json` for the
+numbers of training: `group` (`venues`, `arrivals`, `methods`, `regime`, `fatigue`, `session-lead`, `profiles`), `key`,
+`value`, an optional `text` (a district id, where the value is only a marker), era `from`..`to`, `id` =
+`<group>-<key>-<from>`. All `placeholder` (D30). `TrainingTuning` loads it; the code keeps its constants as defaults
+and uses them when no entry covers the season; a test pins the shipped values to those defaults. Validator:
+`check_training_tuning` (the same id, era and 1888-91 coverage rules as the vice tuning).
 
 `internationals/home_championship.json` (CALL-UP, D44, spec `international_match`, no runtime ids): one record per
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All

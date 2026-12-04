@@ -56,6 +56,42 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      * still on the field takes it. Empty: the nearest outfielder. Fixed before kick-off (an input, not hashed).
      */
     public int[] penaltyOrder = new int[0];
+    /**
+     * TAC-03: the side's tactic as the engine plays it, by {@link TeamInstruction} ordinal: entry 0 is the tactic
+     * picked before the match; entry k the same tactic with order k's setting handed to the order (the order sets
+     * that setting's step and plays it through its own B-17 numbers), so an order changes the active step. Fixed
+     * before kick-off (an input); the one in force is hashed through {@link #knobs()} when not neutral.
+     */
+    private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
+    /**
+     * TAC-05: the captain's book plans by order, by book slot ({@link CaptainBook#PLAN} = {@link #tacticByOrder});
+     * null entries: no such plan (a switch to it keeps the tactic). Fixed before kick-off.
+     */
+    private final TacticKnobs[][] bookTactics = new TacticKnobs[CaptainBook.SLOTS][];
+    /** TAC-05: the book slot in force (the plan until the captain switches), and one held for the era's moment. */
+    private int bookSlot = CaptainBook.PLAN;
+    private int pendingBookSlot = -1;
+    /** TAC-03: a style order was put in force: the brain profiles follow the ordered style, not the passing game. */
+    public boolean styleOrdered;
+    /** TAC-08: how well the side knows its tactics and its men each other (an input, fixed before kick-off). */
+    private TeamUnderstanding understanding = TeamUnderstanding.NEUTRAL;
+    /** TAC-08: the shape and style at kick-off (a change plays the ordered tactic's own familiarity, C8). */
+    private final Shape kickOffShape;
+    private final TeamStyle kickOffStyle;
+    /** TAC-08: the tick a confusion spell ends ("the men lost their places for a spell"); hashed when not neutral. */
+    public long confusedUntil = Long.MIN_VALUE;
+    /** TAC-08: the tick the current spell began (its drift pattern). */
+    public long confusedFrom = Long.MIN_VALUE;
+    /** TAC-08: the confusion spells so far. */
+    public int spells;
+
+    private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
+
+    private static TacticKnobs[] neutralOrders() {
+        TacticKnobs[] n = new TacticKnobs[TeamInstruction.values().length];
+        java.util.Arrays.fill(n, TacticKnobs.NEUTRAL);
+        return n;
+    }
 
     public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends) {
         this(team, shape, style, ends, null);
@@ -76,6 +112,8 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         this.lineup = small != null ? small : Lineup.of(shape);
         this.size = lineup.size();
         this.slotOf = new int[size];
+        this.kickOffShape = shape;
+        this.kickOffStyle = style;
         setEnds(ends);
         for (int k = 0; k < size; k++) {
             slotOf[k] = k;
@@ -107,6 +145,96 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return lineup.keeper() ? playerIn(0) : -1;
     }
 
+    /**
+     * TAC-03: sets the side's tactic by order ({@link TeamInstruction} ordinal; null or short: the missing entries
+     * play the first one, or neutral). Before kick-off only.
+     */
+    public void setTactics(TacticKnobs[] byOrder) {
+        if (byOrder == null || byOrder.length == 0) {
+            tacticByOrder = NEUTRAL_ORDERS;
+            return;
+        }
+        TacticKnobs[] t = new TacticKnobs[TeamInstruction.values().length];
+        for (int k = 0; k < t.length; k++) {
+            TacticKnobs v = k < byOrder.length ? byOrder[k] : null;
+            t[k] = v != null ? v : byOrder[0] != null ? byOrder[0] : TacticKnobs.NEUTRAL;
+        }
+        tacticByOrder = t;
+    }
+
+    /** TAC-08: sets the side's understanding (null: neutral). Before kick-off only. */
+    public void setUnderstanding(TeamUnderstanding u) {
+        understanding = u != null ? u : TeamUnderstanding.NEUTRAL;
+    }
+
+    /** TAC-08: the side's understanding ({@link TeamUnderstanding#NEUTRAL} when none was given). */
+    public TeamUnderstanding understanding() {
+        return understanding;
+    }
+
+    /** TAC-08: familiarity with the tactic in force now (an ordered tactic plays at its own, C8). */
+    public double familiarityNow() {
+        // TAC-05: a book plan in force is a change too (it plays at its shape and style's own familiarity)
+        boolean changed = shape != kickOffShape || style != kickOffStyle || instruction != TeamInstruction.NONE
+                || bookSlot != CaptainBook.PLAN;
+        return understanding.familiarity(shape, style, instruction, changed);
+    }
+
+    /** TAC-08: true while a confusion spell holds at {@code tick}. */
+    public boolean confused(long tick) {
+        return tick < confusedUntil;
+    }
+
+
+    /**
+     * TAC-05: sets a plan of the captain's book ({@link CaptainBook#CHASING} / {@link CaptainBook#HOLDING}) by order,
+     * as {@link #setTactics}; null: no such plan. Before kick-off only.
+     */
+    public void setBookTactics(int slot, TacticKnobs[] byOrder) {
+        if (slot <= CaptainBook.PLAN || slot >= CaptainBook.SLOTS) {
+            return;
+        }
+        if (byOrder == null || byOrder.length == 0) {
+            bookTactics[slot] = null;
+            return;
+        }
+        TacticKnobs[] t = new TacticKnobs[TeamInstruction.values().length];
+        for (int k = 0; k < t.length; k++) {
+            TacticKnobs v = k < byOrder.length ? byOrder[k] : null;
+            t[k] = v != null ? v : byOrder[0] != null ? byOrder[0] : TacticKnobs.NEUTRAL;
+        }
+        bookTactics[slot] = t;
+    }
+
+    /** TAC-05: the book slot in force ({@link CaptainBook#PLAN} until the captain switches). */
+    public int bookSlot() {
+        return bookSlot;
+    }
+
+    /** Read only (view): the book slot held for the era's moment, -1 none. */
+    public int pendingBookSlot() {
+        return pendingBookSlot;
+    }
+
+    /** TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force). */
+    public TacticKnobs knobs() {
+        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
+        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+    }
+
+    /** TAC-03: the tactic picked before the match (no order). */
+    public TacticKnobs pickedTactic() {
+        return tacticByOrder[0];
+    }
+
+    /**
+     * TAC-03: the brain style key the side's men play by: the passing game's when it has profiles of its own and no
+     * style order was put in force; null: the style's own.
+     */
+    public String brainStyle() {
+        return styleOrdered ? null : knobs().passing();
+    }
+
     /** Read only (view): the shape held for the next dead ball, null when none. */
     public Shape pendingShape() {
         return pendingShape;
@@ -129,6 +257,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case STYLE -> pendingStyle = TeamStyle.values()[c.arg()];
             case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
+            case TACTIC -> pendingBookSlot = c.arg();
         }
     }
 
@@ -166,6 +295,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         if (pendingStyle != null) {
             style = pendingStyle;
             pendingStyle = null;
+            styleOrdered = true;
+        }
+        if (pendingBookSlot >= 0) { // TAC-05: a plan of the book is a new shape and passing game: the era's moment
+            bookSlot = pendingBookSlot;
+            pendingBookSlot = -1;
+            if (bookSlot != CaptainBook.PLAN && bookTactics[bookSlot] != null) {
+                styleOrdered = false; // the plan's own passing game drives the brains
+            }
         }
         if (pendingInstruction != null) {
             instruction = pendingInstruction;
@@ -319,6 +456,21 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
             h.mix("tac.instruction", instruction.ordinal());
+        }
+        if (bookSlot != CaptainBook.PLAN) { // TAC-05: a match whose book never switched hashes as before
+            h.mix("tac.book", bookSlot);
+        }
+        if (!understanding.neutral()) { // TAC-08: a side without readings hashes as before
+            understanding.hashInto(h);
+            h.mix("und.confusedUntil", confusedUntil);
+            h.mix("und.confusedFrom", confusedFrom);
+        }
+        TacticKnobs tk = knobs();
+        if (!tk.neutral()) { // TAC-03: the default tactic hashes as before
+            tk.hashInto(h);
+            if (styleOrdered) {
+                h.mix("tac.styleOrdered", 1);
+            }
         }
     }
 }

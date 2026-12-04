@@ -99,7 +99,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private long handballs;
     private MatchEnds ends = new MatchEnds(Team.HOME);
     private boolean homeGround;
+    /** PITCH-01b: shot speed gained per unit of downhill aim along x (gain x grade; 0: a level ground). */
+    private double slopeShot;
     private CrowdSystem crowd;
+    /** TAC-08: each side's understanding (by {@link Team} ordinal) and whether it plays combination at kick-off. */
+    private final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding[] understanding = {
+            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL,
+            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL };
+    private final boolean[] combination = new boolean[2];
     private PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
 
     private final ActionRecord[] records = new ActionRecord[MAX_RECORDS_PER_TICK];
@@ -171,6 +178,28 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     /** A-10 wind: the day's wind the kickers allow for (the launch solver flies it), m/s; not the gust. */
     public void setWind(double airVx, double airVy) {
         solver.setWind(airVx, airVy);
+    }
+
+    /**
+     * PITCH-01b: the ground falls {@code grade} m per m toward the EAST goal (negative: WEST): a shot struck downhill
+     * leaves the foot a shade harder, uphill a shade softer ({@link com.rndmodgames.futtoboru.match.ecs.PhysicsParams#slopeShotGain}).
+     */
+    public void setSlope(double grade) {
+        this.slopeShot = world.params().slopeShotGain * grade;
+    }
+
+    public double slopeShot() {
+        return slopeShot;
+    }
+
+    /**
+     * TAC-08: side {@code team}'s understanding (null: neutral) for the noise of its passes and crosses; {@code
+     * combinationPlay}: the side plays the passing game (it feels a pair's want of understanding most).
+     */
+    public void setUnderstanding(Team team, com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u,
+            boolean combinationPlay) {
+        understanding[team.ordinal()] = u != null ? u : com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL;
+        combination[team.ordinal()] = combinationPlay;
     }
 
     /** The crowd whose mood gives a small confidence effect on the noise (E-18); null: none. */
@@ -729,11 +758,16 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
             if (intent == ActionIntent.SHOT) {
                 factor *= lerp(a.shotNoiseAtSoft, 1, cmd.power); // B-02: placed is truer than struck
+            } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
+                factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
             }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             double kRef = pp.footEffectiveMassKg * (1 + pp.footKickRestitution) / (pp.footEffectiveMassKg + planMass);
             double footMax = lerp(a.footSpeedMin, a.footSpeedMax, s.kicking);
+            if (intent == ActionIntent.SHOT && slopeShot != 0 && d > 1e-9) {
+                footMax *= 1 + slopeShot * (cmd.targetX - ball.x) / d; // PITCH-01b: downhill shots carry more
+            }
             if (intent == ActionIntent.PASS && cmd.targetZ <= 0 && ball.z <= 0) {
                 double plannedRoll = pp.dry.rollDrag + a.groundReading * (surface.rollDrag - pp.dry.rollDrag);
                 solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.groundArrival(cmd.power), plannedRoll); // B-03: the weight
@@ -1187,6 +1221,44 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         }
         lastNoiseFactor = f;
         return f;
+    }
+
+    /**
+     * TAC-08: the noise factor of a pass or cross from cohesion: the pair of the passer and the team-mate nearest the
+     * target (the man it is meant for) under the neutral point plays it less true ("failed to take several passes
+     * intended for him", Preston 1889), over it a little truer. 1 for a side without readings. No draws, no allocation.
+     */
+    private double understandingFactor(int i, double tx, double ty) {
+        BodyComponent b = body[i];
+        int t = b.team.ordinal();
+        com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u = understanding[t];
+        if (u.neutral()) {
+            return 1;
+        }
+        int best = -1;
+        double bd = Double.MAX_VALUE;
+        for (int j = 0; j < cached; j++) {
+            BodyComponent o = body[j];
+            if (j == i || o.team != b.team || injury[j] != null && injury[j].isOff()) {
+                continue;
+            }
+            double dx = o.x - tx;
+            double dy = o.y - ty;
+            double d2 = dx * dx + dy * dy;
+            if (d2 < bd) {
+                bd = d2;
+                best = j;
+            }
+        }
+        if (best < 0) {
+            return 1;
+        }
+        double c = u.pair(b.slot, body[best].slot);
+        double deficit = u.cohesionDeficit(c);
+        if (deficit > 0) {
+            return 1 + a.understandingPassGain * deficit * (combination[t] ? 1 : a.understandingOtherShare);
+        }
+        return 1 - a.understandingPassLift * u.cohesionSurplus(c);
     }
 
     /** Lace strike and cut on a header (BKP §1.5; rare, anecdotal): draws on the {@code action:lace} fork. */

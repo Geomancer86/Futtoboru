@@ -68,6 +68,9 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * hashed on the ball), the captain's relay of phases, appeals heard by the officials, the crowd's noise field
  * (hashed on the crowd), home-umpire lean under pressure, the 1888 bench; all five matches move (dry m1 now 3-2,
  * gale 2-1, unwatched dry 2-2). No tuning.
+ * Re-pinned by TAC-CAL (CAL pass after Tactics Core TAC-08/TAC-11, ecs-0.43): dry roll drag 1.475 to 2.1 and dribble
+ * space 4.7 to 4.5 m in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults
+ * and keep theirs.
  * Re-pinned by CAL-C (FUT-03 CAL pass "team and era", ecs-0.36): voices (emit 0.02, cooldown 2700, hold 240, order
  * gap 3600), era simplicity 0.13, heading readiness x1.3, away noise 0.45 and wet ball noise 0.3 in engine/ticks.json;
  * the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
@@ -94,8 +97,8 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_DRY = 0xafdc0155895a6ad3L;
     static final long GOLDEN_PLAY_RAIN = 0x0c4fe801bf2196daL;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x51309fe465449b7fL;
-    static final long GOLDEN_UNWATCHED_RAIN = 0xedaef8664a09355eL;
+    static final long GOLDEN_UNWATCHED_DRY = 0x89578d6e1eb8862bL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0xcb180349d91cc1eeL;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the

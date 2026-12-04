@@ -47,6 +47,11 @@ public class MatchScheduler {
                 : game.getCurrentGame().getGameDate().toLocalDate();
         price = price.multiply(BigDecimal.valueOf(
                 com.rndmodgames.futtoboru.engine.finances.ExhibitionGate.admissionFactorOf(match))); // E-05
+        if (seller != null && seller.getCommittee() != null && seller.getCommittee().getAdmissionPercent() != 100) {
+            // PRESS-01: a carried admission-price motion
+            price = price.multiply(BigDecimal.valueOf(seller.getCommittee().getAdmissionPercent()))
+                    .divide(BigDecimal.valueOf(100), 6, java.math.RoundingMode.HALF_UP);
+        }
         return com.rndmodgames.futtoboru.system.newgame.Inflation.apply(price,
                 com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game.getCurrentGame(), day));
     }
@@ -279,6 +284,9 @@ public class MatchScheduler {
                 attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.ExhibitionGate
                         .crowdFactorOf(game.getCurrentGame(), scheduled, false);
                 
+                // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
+                attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
                 // Ensure maxPerDay is at least 1 for friendlies (even if capacity is small)

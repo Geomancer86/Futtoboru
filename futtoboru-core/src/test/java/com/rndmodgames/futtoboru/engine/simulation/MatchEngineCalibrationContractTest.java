@@ -32,6 +32,17 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12));
     }
 
+    /**
+     * TAC-08 / TAC-CAL: the same fixtures with familiarity and cohesion as a season grows them from a new game's start
+     * (each club seeded at its first match, read at kick-off, learnt after it): still inside the bands.
+     */
+    @Test
+    void instantResultWithFamiliarityAndCohesionLandsInsideTheBands() throws Exception {
+        MatchEngineCalibration.Report season = MatchEngineCalibration.runSeason(new InstantMatchEngine(), 1888, 12);
+        System.out.println("TAC-CAL instant, readings grown over the season: " + season);
+        assertInsideBands(season);
+    }
+
     /** MATCH-02: every captain an AI captain, choosing his word at the interval by the score: still inside the bands. */
     @Test
     void instantResultWithAiIntervalWordsLandsInsideTheBands() throws Exception {
@@ -91,6 +102,19 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     @Tag("slow")
     void ecsAdapterLandsInsideTheBands() throws Exception {
         assertInsideBands(MatchEngineCalibration.runSeeds(new EcsMatchEngineAdapter(), ECS_SEEDS, 1));
+    }
+
+    /**
+     * TAC-08 / TAC-CAL (slow, about 8 min: a date's matches run together, the dates one after another): the ECS seasons
+     * with familiarity and cohesion grown match by match, each seed one season in date order: still inside the bands.
+     */
+    @Test
+    @Tag("slow")
+    void ecsAdapterWithFamiliarityAndCohesionLandsInsideTheBands() throws Exception {
+        MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeedsSeason(new EcsMatchEngineAdapter(),
+                ECS_SEEDS, 1);
+        System.out.println("TAC-CAL ECS, readings grown over the season: " + p);
+        assertInsideBands(p);
     }
 
     /**

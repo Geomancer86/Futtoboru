@@ -92,6 +92,12 @@ public class ClubCommittee implements Serializable {
     /** GRD-03b: the limited company, null for a members' club (optional in saves). */
     private LimitedCompany company;
 
+    /** PRESS-01: the club's standing with each paper, null until the first statement (optional in saves). */
+    private PressBook press;
+
+    /** PRESS-01: the admission as a percentage of the usual (a carried price motion), null = 100 (optional in saves). */
+    private Integer admissionPercent;
+
     /** GRD-02: the gatemen's honesty 0..100, null until first drawn (optional in saves). */
     private Integer gatemenHonesty;
     /** GRD-02: the day the committee last changed its gatemen, or null. */
@@ -391,6 +397,32 @@ public class ClubCommittee implements Serializable {
 
     public void setGroundLoan(GroundLoan groundLoan) {
         this.groundLoan = groundLoan;
+    }
+
+    /** @return the club's press book, or null when it has never dealt with a paper */
+    public PressBook getPress() {
+        return press;
+    }
+
+    public void setPress(PressBook press) {
+        this.press = press;
+    }
+
+    /** @return the press book, made when there is none */
+    public PressBook press() {
+        if (press == null) {
+            press = new PressBook();
+        }
+        return press;
+    }
+
+    /** @return the admission as a percentage of the usual (100 when no price motion was carried) */
+    public int getAdmissionPercent() {
+        return admissionPercent != null ? admissionPercent : 100;
+    }
+
+    public void setAdmissionPercent(Integer admissionPercent) {
+        this.admissionPercent = admissionPercent;
     }
 
     /** GRD-02: the gatemen's honesty, or null until drawn */

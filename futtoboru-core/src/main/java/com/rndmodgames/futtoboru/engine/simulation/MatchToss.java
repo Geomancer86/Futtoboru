@@ -28,8 +28,17 @@ public record MatchToss(boolean homeWon, Choice choice, Wind wind, boolean acros
         /** the end with the sun at his men's backs (no effect on the result) */
         SUN,
         /** the end playing down the slope (no effect on the result) */
-        SLOPE
+        SLOPE,
+        /**
+         * TAC-03: he took the kick-off ("the winner picks kick-off or ends"); the loser chose the ends and, with a wind
+         * down the ground, took it at his back first
+         */
+        KICK_OFF
     }
+
+    /** TAC-03: the toss steps of the tactics catalogue ({@code toss} setting). */
+    public static final String CAPTAIN_DECIDES = "captainDecides", WIND_FIRST_STEP = "windFirst",
+            WIND_LATER_STEP = "windLater", KICK_OFF_STEP = "kickOff";
 
     /** placeholder (D30): share of winners who take the wind first. */
     static final double WIND_FIRST_SHARE = 0.75;
@@ -53,9 +62,37 @@ public record MatchToss(boolean homeWon, Choice choice, Wind wind, boolean acros
         return new MatchToss(homeWon, choice, weather.wind(), weather.windAcross());
     }
 
-    /** True when the wind favoured one end (a choice of {@link Choice#WIND_FIRST} or {@link Choice#WIND_LATER}). */
+    /**
+     * TAC-03: the toss with each captain's orders from his side's tactic (the {@code toss} setting's step: null or
+     * "captainDecides" leave the drawn choice, so the draw is bit for bit as before). The winner's order decides: with
+     * the wind first or later (only when the wind favours an end; else the captain picks by the sun or slope as drawn),
+     * or the kick-off. Two draws on {@code stream} as {@link #draw(MatchWeather, RandomSource)}, nothing more.
+     */
+    public static MatchToss draw(MatchWeather weather, RandomSource stream, String homeStep, String awayStep) {
+        MatchToss drawn = draw(weather, stream);
+        String order = drawn.homeWon ? homeStep : awayStep;
+        if (order == null || CAPTAIN_DECIDES.equals(order)) {
+            return drawn;
+        }
+        boolean wind = weather.windEdge() > 0;
+        Choice c = drawn.choice;
+        if (WIND_FIRST_STEP.equals(order) && wind) {
+            c = Choice.WIND_FIRST;
+        } else if (WIND_LATER_STEP.equals(order) && wind) {
+            c = Choice.WIND_LATER;
+        } else if (KICK_OFF_STEP.equals(order)) {
+            c = Choice.KICK_OFF;
+        }
+        return c == drawn.choice ? drawn : new MatchToss(drawn.homeWon, c, drawn.wind, drawn.across);
+    }
+
+    /**
+     * True when the wind favoured one end (a choice of {@link Choice#WIND_FIRST} or {@link Choice#WIND_LATER}, or
+     * TAC-03 a kick-off taken on a windy day: the loser took the wind).
+     */
     public boolean windMatters() {
-        return choice == Choice.WIND_FIRST || choice == Choice.WIND_LATER;
+        return choice == Choice.WIND_FIRST || choice == Choice.WIND_LATER
+                || choice == Choice.KICK_OFF && wind.edge > 0 && !across;
     }
 
     /** The edge the wind gave the side with it at its back (0 when it favoured no end). */
@@ -72,7 +109,7 @@ public record MatchToss(boolean homeWon, Choice choice, Wind wind, boolean acros
         if (!windMatters()) {
             return 0;
         }
-        boolean winnerFirst = choice == Choice.WIND_FIRST;
+        boolean winnerFirst = choice == Choice.WIND_FIRST; // TAC-03: KICK_OFF: the loser had it first
         boolean winnerHasIt = half == 1 ? winnerFirst : !winnerFirst;
         boolean home = winnerHasIt == homeWon;
         return home ? 1 : -1;

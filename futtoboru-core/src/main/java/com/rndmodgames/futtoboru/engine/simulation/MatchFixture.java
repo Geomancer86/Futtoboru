@@ -7,6 +7,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
+import com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding;
 
 /**
  * What a {@link MatchEngine} gets to decide a match (E-17a).
@@ -29,11 +30,18 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
  * @param competition   E-19d: data id of the competition (null: a friendly), which picks the clock of a match nobody
  *                      watches ({@link TickProfiles})
  * @param abandonAtMinute E-05 (S10): the minute the referee abandons the match (a total lamp failure), 0 = none
+ * @param anachronism   TAC-13: the world's anachronism option (tactic era gates lifted), false = laws of the day
+ * @param venue         PITCH-01b: data id of the neutral ground the match is played at ({@code Match.getVenue()}), null
+ *                      for the home club's ground; the ECS engine plays on that ground's pitch
+ * @param homeUnderstanding TAC-08: the home side's familiarity and cohesion frozen at kick-off
+ *                      ({@code engine.team.Understanding}); null: none (both engines play as before TAC-08)
+ * @param awayUnderstanding TAC-08: the away side's
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
         List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
-        int abandonAtMinute) {
+        int abandonAtMinute, boolean anachronism, String venue, SideUnderstanding homeUnderstanding,
+        SideUnderstanding awayUnderstanding) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -42,6 +50,59 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
         }
         homeInjuries = homeInjuries == null ? List.of() : homeInjuries;
         awayInjuries = awayInjuries == null ? List.of() : awayInjuries;
+    }
+
+    /** PITCH-01b: at {@code venue}, without understanding readings (TAC-08: both engines as before). */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+            int abandonAtMinute, boolean anachronism, String venue) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue, null, null);
+    }
+
+    /** TAC-08: the same fixture with both sides' familiarity and cohesion readings (null: none). */
+    public MatchFixture withUnderstanding(SideUnderstanding home, SideUnderstanding away) {
+        return new MatchFixture(matchKey, this.home, this.away, kickOff, weather, neutral, homeSheet, awaySheet,
+                homeInjuries, awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism,
+                venue, home, away);
+    }
+
+    /** TAC-08: the readings of the side whose frozen sheet is {@code sheet} (null: none, or not one of the two). */
+    public SideUnderstanding understandingOf(TeamSheet sheet) {
+        return sheet == homeSheet ? homeUnderstanding : sheet == awaySheet ? awayUnderstanding : null;
+    }
+
+    /** Era gates in force, on the home club's ground (or a neutral ground not named). */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+            int abandonAtMinute) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, abandonAtMinute, false, null);
+    }
+
+    /** On the home club's ground (or a neutral ground not named), with the world's anachronism option. */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+            int abandonAtMinute, boolean anachronism) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, null);
+    }
+
+    /** The same fixture with the world's anachronism option (TAC-13). */
+    public MatchFixture withAnachronism(boolean on) {
+        return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
+                awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, on, venue,
+                homeUnderstanding, awayUnderstanding);
+    }
+
+    /** PITCH-01b: the same fixture at the neutral ground {@code venueId} (null: the home club's ground). */
+    public MatchFixture withVenue(String venueId) {
+        return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
+                awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venueId,
+                homeUnderstanding, awayUnderstanding);
     }
 
     /** Not abandoned. */
@@ -55,7 +116,8 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     /** The same fixture abandoned at {@code minute} (0 = not). */
     public MatchFixture withAbandon(int minute) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
-                awayInjuries, injuryRules, engineSnapshot, competition, minute);
+                awayInjuries, injuryRules, engineSnapshot, competition, minute, anachronism, venue,
+                homeUnderstanding, awayUnderstanding);
     }
 
     /** Without a competition (a friendly's clock). */

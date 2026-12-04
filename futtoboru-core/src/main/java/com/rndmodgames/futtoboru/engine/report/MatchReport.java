@@ -180,8 +180,24 @@ public final class MatchReport {
 
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
-        return write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match),
-                MatchOfficials.of(game, match), text);
+        MatchReport report = write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()),
+                MatchFacts.penalties(game, match), MatchOfficials.of(game, match), text);
+        // TRAVEL-01: one line when the away side's long journey ran late (no draw: the minutes were rolled at kick-off)
+        Integer late = match.getAwayLateMinutes();
+        if (late != null && late > 0 && game != null) {
+            com.rndmodgames.futtoboru.data.Club away = game.getClubById(match.getAwayClubId());
+            String line = text.apply("report_travel_late");
+            if (line != null && !line.isBlank() && away != null) {
+                return report.withLine(line.replace("{0}", String.valueOf(away.getName())).replace("{1}",
+                        String.valueOf(late)));
+            }
+        }
+        return report;
+    }
+
+    private MatchReport withLine(String line) {
+        return new MatchReport(headline, paragraph + " " + line, goals, minutesKnown, halfTimeHome, halfTimeAway,
+                sentences, disputed);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {

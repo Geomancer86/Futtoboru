@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
  * Plays one match of the game (P2-2, E-17a): freezes both team sheets on the match at kick-off (G-01,
@@ -39,6 +40,8 @@ public class MatchSimulator {
     private final SaveGame currentGame;
     private final RandomSource root;
     private final MatchEngine engine;
+    /** TRAVEL-01: the travel numbers of the game's data (the code defaults without a database) */
+    private final com.rndmodgames.futtoboru.engine.travel.TravelRules travelRules;
 
     /** Draws from the game's random source ({@code game.random()}) with the selected engine. */
     public MatchSimulator(Futtoboru gameInstance) {
@@ -66,6 +69,8 @@ public class MatchSimulator {
         this.currentGame = gameInstance.getCurrentGame();
         this.root = root;
         this.engine = engine;
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = gameInstance.getDatabase();
+        this.travelRules = com.rndmodgames.futtoboru.engine.travel.TravelRules.of(db != null ? db.getGameData() : null);
     }
 
     /** The engine deciding this simulator's results. */
@@ -146,7 +151,12 @@ public class MatchSimulator {
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
-                abandonMinuteOf(match));
+                abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
+                .withVenue(neutral ? match.getVenue() : null);
+        // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
+                com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
+        fixture = fixture.withUnderstanding(read[0], read[1]);
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -271,8 +281,22 @@ public class MatchSimulator {
         // G-01: the team sheets at kick-off, frozen on the match
         TeamSheet homeSheet = TeamSheets.kickOff(match, homeClub, true, currentGame, root);
         TeamSheet awaySheet = TeamSheets.kickOff(match, awayClub, false, currentGame, root);
+        // TAC-08: both sides' familiarity and cohesion at kick-off, the AI's as the player's (D31); a club's first match
+        // seeds it at the neutral point; frozen on the match so a replay and the report read the same numbers
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding homeUnderstanding =
+                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(currentGame, homeClub, homeSheet);
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding awayUnderstanding =
+                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(currentGame, awayClub, awaySheet);
+        match.setUnderstanding(com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.encodePair(homeUnderstanding,
+                awayUnderstanding));
         // MD-01d: each AI secretary says his word to the men (no draws; it moves spirits on Monday, never the score)
         com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.atKickOff(match, homeClub, awayClub, currentGame);
+
+        // TRAVEL-01: the away side's journey (cost, tiredness, a late arrival): home and neutral matches are untouched
+        boolean neutralTie = NeutralVenues.isNeutral(match);
+        com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
+                InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
+                match.getMatchDateTime());
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
@@ -290,7 +314,9 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
-                null, competitionDataId(currentGame, match), abandonMinuteOf(match));
+                null, competitionDataId(currentGame, match), abandonMinuteOf(match))
+                .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
+                .withUnderstanding(homeUnderstanding, awayUnderstanding);
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 
@@ -458,6 +484,50 @@ public class MatchSimulator {
         match.setAwayGoals(keep[1]);
     }
 
+    /**
+     * WEATHER-01: a match the secretary chose to play on a frozen or waterlogged ground ({@code Match.groundRisk}) hurts
+     * more men with a knock: for each man who took the field, an extra knock with the knock chance times
+     * {@code KNOCK_FACTOR - 1} (the engine's own injuries untouched, so no ECS physics changes), on the stream
+     * {@code groundrisk:<match>}; a man already hurt in play is not hurt twice. Any other match is untouched.
+     */
+    private void groundRiskKnocks(Prepared p, Match match) {
+        double extra = com.rndmodgames.futtoboru.engine.temporal.GroundCalls.knockFactor(match) - 1.0;
+        if (extra <= 0) {
+            return;
+        }
+        InjuryRules base = InjuryRules.current();
+        InjuryRules.Rule k = base.get(com.rndmodgames.futtoboru.data.InjuryKind.KNOCK);
+        InjuryRules knocksOnly = InjuryRules.of(
+                new InjuryRules.Rule(com.rndmodgames.futtoboru.data.InjuryKind.CARRIED_OFF, 0, 1, 1, 0, 1),
+                new InjuryRules.Rule(com.rndmodgames.futtoboru.data.InjuryKind.PASSENGER, 0, 1, 1, 0, 1),
+                new InjuryRules.Rule(com.rndmodgames.futtoboru.data.InjuryKind.KNOCK, k.chancePerMatch * extra,
+                        k.minDays, k.maxDays, 0, 1));
+        RandomSource rng = root.fork("groundrisk:" + p.matchKey);
+        match.setHomeInjuries(withKnocks(match.getHomeInjuries(),
+                MatchInjuries.roll(InstantMatchEngine.onField(p.fixture.homeSheet(), p.homeClub), knocksOnly,
+                        rng.fork("home"))));
+        match.setAwayInjuries(withKnocks(match.getAwayInjuries(),
+                MatchInjuries.roll(InstantMatchEngine.onField(p.fixture.awaySheet(), p.awayClub), knocksOnly,
+                        rng.fork("away"))));
+    }
+
+    private static List<com.rndmodgames.futtoboru.data.MatchInjury> withKnocks(
+            List<com.rndmodgames.futtoboru.data.MatchInjury> hurt,
+            List<com.rndmodgames.futtoboru.data.MatchInjury> knocks) {
+        List<com.rndmodgames.futtoboru.data.MatchInjury> out = new java.util.ArrayList<>(
+                hurt != null ? hurt : List.of());
+        for (com.rndmodgames.futtoboru.data.MatchInjury n : knocks) {
+            boolean already = false;
+            for (com.rndmodgames.futtoboru.data.MatchInjury h : out) {
+                already |= h.getPersonId() != null && h.getPersonId().equals(n.getPersonId());
+            }
+            if (!already) {
+                out.add(n);
+            }
+        }
+        return out;
+    }
+
     /** Step 3 (single thread, in the day's order): writes the outcome and the gate on the match. */
     public void apply(Prepared p, MatchOutcome outcome) {
         Match match = p.match;
@@ -503,6 +573,7 @@ public class MatchSimulator {
         // MATCH-03: the injuries as the second half left them (the interval's call, a worsening), else as kicked off
         match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
         match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
+        groundRiskKnocks(p, match);
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
@@ -538,7 +609,8 @@ public class MatchSimulator {
             // 60-90% attendance for v1.0
             int capacity = ground.getCapacity();
             int attendance = (int)(capacity * (0.6 + gate.nextDouble() * 0.3)
-                    * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match)); // ALL-01e
+                    * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match) // ALL-01e
+                    * com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)); // WEATHER-01
             match.setAttendance(attendance);
         } else {
             // Default attendance if no stadium data

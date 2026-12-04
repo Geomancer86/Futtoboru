@@ -148,6 +148,7 @@ public class ClubDetailScreenTable extends VisTable {
                             continue;
                         } else {
                             applyButton = new VisTextButton(LanguageModLoader.getValue("club_apply"));
+                            com.rndmodgames.futtoboru.ui.UiTooltips.tip(applyButton, "tip_ux_club_apply");
                         }
 
                         // Only add listener if not already applied

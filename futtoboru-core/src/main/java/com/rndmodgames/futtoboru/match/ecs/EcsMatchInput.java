@@ -21,9 +21,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * @param toss           ECS-WIND: the toss the game drew (MATCH-04, {@code MatchToss}); null: the engine tosses its own
  *                       coin (E-23)
  * @param abandonAtMinute E-05 (S10): the match is stopped at this minute (the referee abandons it), 0 = played out
+ * @param slopeGrade     PITCH-01b: the ground's fall along the pitch, metres per metre, positive when it falls toward
+ *                       the EAST goal (+x), negative toward the WEST; 0: level. Fixed to the ground, so the side
+ *                       attacking downhill changes at half time with the ends.
  */
 public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
-        Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute) {
+        Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute, double slopeGrade) {
 
     /**
      * ECS-WIND: the wind over the ground, constant through the match. Down the ground it blows along the pitch toward
@@ -62,7 +65,12 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
             /** against the wind first, to have it after the interval */
             WIND_LATER,
             /** an end for some other reason: the engine draws which */
-            OTHER
+            OTHER,
+            /**
+             * TAC-03: he took the kick-off instead ("the winner picks kick-off or ends"): the loser chooses ends and
+             * takes the wind at his back first; the winner's side kicks off
+             */
+            KICK_OFF
         }
 
         public Toss {
@@ -78,19 +86,64 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
      * @param penaltyOrder ECS-PEN-TAKER: the sheet slots (0..10) in the order they take a penalty kick (the sheet's
      *                     penalty man first, then the fallback by the game's rule); the first man of it still on the
      *                     field takes the kick. Empty: the nearest outfielder takes it, as before the order existed.
+     * @param book         TAC-05: the captain's book ({@code CaptainBook.NONE}: his own B-17 reading, as before)
+     * @param understanding TAC-08: the side's familiarity and cohesion ({@code TeamUnderstanding.NEUTRAL}: as before)
      */
-    public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
+    public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+            java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
+            com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book,
+            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
 
         public Side {
             if (sheet == null || style == null) {
                 throw new IllegalArgumentException("sheet and style are required");
             }
+            tactics = tactics == null ? java.util.List.of() : java.util.List.copyOf(tactics);
+            book = book == null ? com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.NONE : book;
+            understanding = understanding != null ? understanding
+                    : com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL;
             penaltyOrder = penaltyOrder == null ? java.util.List.of() : java.util.List.copyOf(penaltyOrder);
             for (int s : penaltyOrder) {
                 if (s < 0 || s > 10) {
                     throw new IllegalArgumentException("penalty slot " + s);
                 }
             }
+        }
+
+        /** TAC-05: a side with its tactics and book, without understanding readings (TAC-08: neutral). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+                java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
+                com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book) {
+            this(sheet, style, penaltyOrder, tactics, book, null);
+        }
+
+        /** TAC-03: a side with its tactics and no captain's book. */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+                java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
+            this(sheet, style, penaltyOrder, tactics, null, null);
+        }
+
+        /** The default tactic (TAC-03: every knob neutral). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
+            this(sheet, style, penaltyOrder, null);
+        }
+
+        /**
+         * TAC-03: the same side playing {@code tactics} (by {@code TeamInstruction} ordinal: entry 0 the picked
+         * tactic, entry k with order k in force; a shorter list repeats entry 0).
+         */
+        public Side withTactics(java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding);
+        }
+
+        /** TAC-05: the same side with its captain's book. */
+        public Side withBook(com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book) {
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding);
+        }
+
+        /** TAC-08: the same side with its understanding (familiarity and cohesion readings; null: neutral). */
+        public Side withUnderstanding(com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u) {
+            return new Side(sheet, style, penaltyOrder, tactics, book, u);
         }
 
         /** A side with no penalty order (the nearest outfielder takes a penalty kick). */
@@ -117,6 +170,25 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
         if (abandonAtMinute < 0) {
             throw new IllegalArgumentException("abandon " + abandonAtMinute);
         }
+        if (!(Math.abs(slopeGrade) <= MAX_SLOPE_GRADE)) {
+            throw new IllegalArgumentException("slope " + slopeGrade);
+        }
+    }
+
+    /** PITCH-01b: the steepest fall a ground may have (5 m over the shortest Laws pitch of 100 yd, rounded up). */
+    public static final double MAX_SLOPE_GRADE = 0.06;
+
+    /** On a level ground. */
+    public EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
+            Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute) {
+        this(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind, toss, abandonAtMinute,
+                0.0);
+    }
+
+    /** PITCH-01b: the same match on a ground that falls {@code grade} m per m toward the EAST goal (negative: WEST). */
+    public EcsMatchInput withSlope(double grade) {
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
+                toss, abandonAtMinute, grade);
     }
 
     /** Played out (no abandonment). */
@@ -128,7 +200,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** E-05 (S10): the same match stopped at {@code minute} (0 = played out). */
     public EcsMatchInput withAbandon(int minute) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
-                toss, minute);
+                toss, minute, slopeGrade);
     }
 
     /** On a still day, the engine tossing its own coin (E-23). */
@@ -140,7 +212,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** ECS-WIND: the same match with this wind and toss. */
     public EcsMatchInput withWind(Wind w, Toss t) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t,
-                abandonAtMinute);
+                abandonAtMinute, slopeGrade);
     }
 
     /** With the default attendance. */

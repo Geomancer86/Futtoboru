@@ -25,11 +25,12 @@ import com.rndmodgames.futtoboru.data.Position;
  * @param concentration B-16: how rarely he handles a ball that comes at him by instinct; B-14: how sharp his
  *                     reading stays as he tires
  * @param traits       B-14: the other nineteen ratings ({@link Traits}), each with one named engine effect
+ * @param knock        ENG-SIDE: factor on his chance of being hurt in a contact (TR-3a fatigue), 1 = as rated
  */
 public record AthleteInputs(Position position, double speed, double acceleration, double dexterity, double stamina,
         double endurance, double strength, double age, double condition, Boolean shinPads, double kicking,
         double technique, double heading, double handling, double dribbling, double tackling, double concentration,
-        Traits traits) {
+        Traits traits, double knock) {
 
     /** Middle of the 3..23 scale. */
     public static final double AVERAGE = 13;
@@ -44,6 +45,18 @@ public record AthleteInputs(Position position, double speed, double acceleration
         if (traits == null) {
             throw new IllegalArgumentException("traits");
         }
+        if (!(knock > 0)) {
+            throw new IllegalArgumentException("knock " + knock);
+        }
+    }
+
+    /** The B-14 inputs at the rated knock chance ({@code knock} 1). */
+    public AthleteInputs(Position position, double speed, double acceleration, double dexterity, double stamina,
+            double endurance, double strength, double age, double condition, Boolean shinPads, double kicking,
+            double technique, double heading, double handling, double dribbling, double tackling,
+            double concentration, Traits traits) {
+        this(position, speed, acceleration, dexterity, stamina, endurance, strength, age, condition, shinPads,
+                kicking, technique, heading, handling, dribbling, tackling, concentration, traits, 1.0);
     }
 
     /** B-04 / B-16 inputs with the B-14 {@link Traits} {@link Traits#AVERAGE}. */
@@ -77,31 +90,36 @@ public record AthleteInputs(Position position, double speed, double acceleration
 
     public AthleteInputs withSpeed(double rating) {
         return new AthleteInputs(position, rating, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                knock);
     }
 
     public AthleteInputs withShinPads(Boolean pads) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, pads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits);
+                condition, pads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                knock);
     }
 
     /** The same player with these ball skills (E-14), all on the 3..23 scale. */
     public AthleteInputs withSkills(double kicking, double technique, double heading, double handling,
             double dribbling) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                knock);
     }
 
     /** B-04 / B-16: the same player with this tackling and concentration (3..23). */
     public AthleteInputs withDefending(double tackling, double concentration) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                knock);
     }
 
     /** B-14: the same player with these nineteen ratings. */
     public AthleteInputs withTraits(Traits t) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, t);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, t,
+                knock);
     }
 
     /** B-06H IQ-06: Football sense (3..23), the last of the {@link Traits}. */
@@ -109,9 +127,17 @@ public record AthleteInputs(Position position, double speed, double acceleration
         return traits.footballIq();
     }
 
+    /** ENG-SIDE: the same player with this factor on his chance of being hurt in a contact. */
+    public AthleteInputs withKnock(double k) {
+        return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                k);
+    }
+
     /** B-14: the same player at this kick-off condition (0..1). */
     public AthleteInputs withCondition(double c) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age, c,
-                shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits);
+                shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, traits,
+                knock);
     }
 }

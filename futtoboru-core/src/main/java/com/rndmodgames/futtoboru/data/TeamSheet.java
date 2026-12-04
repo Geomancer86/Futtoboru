@@ -57,6 +57,11 @@ public class TeamSheet implements Serializable {
      * fields ({@link Tactic#fromLegacy}), as every sheet before TAC-01. When set, shape and style follow it.
      */
     private Tactic tactic;
+    /**
+     * TAC-05: the captain's book (Plan / Chasing / Holding and the triggers); null = none written: the book the old
+     * {@link #standingOrder} stands for ({@link CaptainsBook#fromStandingOrder}), empty for most sheets.
+     */
+    private CaptainsBook captainsBook;
 
     public TeamSheet() {
     }
@@ -90,6 +95,7 @@ public class TeamSheet implements Serializable {
         c.penaltyTakerId = penaltyTakerId;
         c.selectionMode = selectionMode;
         c.tactic = tactic != null ? tactic.copy() : null;
+        c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
         return c;
     }
 
@@ -342,13 +348,61 @@ public class TeamSheet implements Serializable {
         return ordersCaptainId;
     }
 
-    /** MATCH-02: the standing order for the change of ends, never null ({@link StandingOrder#NONE}: none). */
+    /**
+     * MATCH-02: the standing order for the change of ends, never null ({@link StandingOrder#NONE}: none). TAC-05: with
+     * a book written, the standing order its half-time triggers amount to ({@link CaptainsBook#standingOrder}).
+     */
     public StandingOrder getStandingOrder() {
+        if (captainsBook != null) {
+            return captainsBook.standingOrder();
+        }
         return StandingOrder.orNone(standingOrder);
     }
 
+    /** MATCH-02 / TAC-05: sets the standing order; with a book written, as the book's half-time trigger. */
     public void setStandingOrder(StandingOrder standingOrder) {
+        if (captainsBook != null) {
+            captainsBook.setStandingOrder(StandingOrder.orNone(standingOrder));
+            return;
+        }
         this.standingOrder = standingOrder;
+    }
+
+    /**
+     * TAC-05: the captain's book, never null: the one written on this sheet, or (none written) the book of the old
+     * standing order ({@link CaptainsBook#fromStandingOrder}), a fresh object that is not stored: read it, and write
+     * through {@link #editCaptainsBook()}.
+     */
+    public CaptainsBook getCaptainsBook() {
+        if (captainsBook != null) {
+            return captainsBook;
+        }
+        return CaptainsBook.fromStandingOrder(getStandingOrder());
+    }
+
+    /** TAC-05: true when the sheet carries a book of its own (false: the old standing order's, maybe empty). */
+    public boolean hasCaptainsBook() {
+        return captainsBook != null;
+    }
+
+    /**
+     * TAC-05: the book to write in, stored on the sheet: an old standing order migrates into it as its half-time
+     * trigger (and the old field is cleared), so the order is never lost and never counted twice.
+     */
+    public CaptainsBook editCaptainsBook() {
+        if (captainsBook == null) {
+            captainsBook = CaptainsBook.fromStandingOrder(getStandingOrder());
+            standingOrder = null;
+        }
+        return captainsBook;
+    }
+
+    /** TAC-05: puts a copy of {@code book} on the sheet (null: back to none, the old standing order cleared too). */
+    public void setCaptainsBook(CaptainsBook book) {
+        this.captainsBook = book != null ? book.copy() : null;
+        if (book == null) {
+            standingOrder = null;
+        }
     }
 
     /**

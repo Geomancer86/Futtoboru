@@ -34,7 +34,7 @@
             <!-- ./mvnw -B verify -Pfull: fast + slow (before merging into develop; CI on develop/main and PRs) -->
             <id>full</id>
             <properties>
-                <test.excludedGroups>smoke,soak,drift</test.excludedGroups>
+                <test.excludedGroups>smoke,soak,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -42,7 +42,7 @@
             <id>slow</id>
             <properties>
                 <groups>slow,season</groups>
-                <test.excludedGroups>smoke,soak,drift</test.excludedGroups>
+                <test.excludedGroups>smoke,soak,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -50,7 +50,7 @@
             <id>soak</id>
             <properties>
                 <groups>soak</groups>
-                <test.excludedGroups>smoke,drift</test.excludedGroups>
+                <test.excludedGroups>smoke,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -99,7 +99,7 @@
    		<maven.surefire.plugin.version>3.1.2</maven.surefire.plugin.version>
 
    		<!-- T-01 test tiers (D27): JUnit tags left out of the default (fast) run; -Pfull keeps smoke/soak out; drift (DIV-00) only by -Dtest=DriftProbe -->
-   		<test.excludedGroups>slow,season,smoke,soak,drift</test.excludedGroups>
+   		<test.excludedGroups>slow,season,smoke,soak,drift,sweep</test.excludedGroups>
    		
    		<!-- Java Source Version -->
    		<java.source.version>17</java.source.version>
@@ -154,4 +154,4 @@
         </dependency>
         
     </dependencies>
-</project>
+</project>

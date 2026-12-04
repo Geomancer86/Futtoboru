@@ -513,6 +513,7 @@ public final class NewCareerBuilder {
                 com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId()));
         WorldOptions.recordSeed(currentGame, choices.seedTyped());
         WorldOptions.recordPreset(currentGame, choices.preset());
+        WorldOptions.recordAnachronism(currentGame, choices.anachronism());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());
@@ -530,6 +531,8 @@ public final class NewCareerBuilder {
                 if (club != null && startingClub.getId().equals(club.getId())) {
                     // only the id: the club is not written twice in the save
                     currentGame.getOwner().setCurrentClubId(club.getId());
+                    // TAC-04: the club's tactic library exists from the first day (the plain 2-3-5, in force)
+                    com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.ensure(club, currentGame.getGameDate());
                     assignedClub = startingClub;
                     break;
                 }
@@ -577,6 +580,10 @@ public final class NewCareerBuilder {
 
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+        // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)
+        com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(currentGame);
+        // Step 12b1a (D60 P6): every club's stature, from its standing signals on day one
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(currentGame, database().getGameData());
 
         // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
         // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here

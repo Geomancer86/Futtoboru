@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     private static final double TWO_PI = 2 * StrictMath.PI;
+    private static final Studs[] STUDS = Studs.values();
 
 
     private final MatchWorld world;
@@ -67,6 +68,21 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         this.lungeTicks = world.params().ticks(world.params().action.tackleLungeTicks);
     }
 
+    /** PITCH-01b: top speed gained per unit of downhill heading along x (gain x grade; 0: a level ground). */
+    private double slopeRun;
+
+    /**
+     * PITCH-01b: the ground falls {@code grade} m per m toward the EAST goal (negative: WEST). A man running downhill
+     * reaches a little more of his top speed, uphill a little less ({@link com.rndmodgames.futtoboru.match.ecs.PhysicsParams#slopeRunGain}).
+     */
+    public void setSlope(double grade) {
+        this.slopeRun = world.params().slopeRunGain * grade;
+    }
+
+    public double slopeRun() {
+        return slopeRun;
+    }
+
     /** The pitch, so a man injured off can be helped off beyond the touchline; without it he lies where he fell. */
     public void setPitch(PitchGeometry pitch) {
         if (pitch == null) {
@@ -94,7 +110,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         BodyParams.SurfaceBody uniform = null;
         if (pitch instanceof UniformPitch u) {
             uniform = p.surface(u.surface());
-            for (Studs s : Studs.values()) {
+            for (Studs s : STUDS) { // cached: values() clones an array each tick when the JIT does not elide it
                 uniformGrip[s.ordinal()] = uniform.grip(s) * g;
             }
         }
@@ -248,6 +264,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             hy = b.fy;
         }
         double wanted = Math.sqrt(cmd.targetVx * cmd.targetVx + cmd.targetVy * cmd.targetVy);
+        if (slopeRun != 0 && wanted > 1e-9) {
+            vMax *= 1 + slopeRun * (cmd.targetVx / wanted); // PITCH-01b: downhill is a shade quicker, uphill slower
+        }
         double speedTarget = Math.min(wanted, vMax);
         if (wanted > 1e-9) {
             double dx = cmd.targetVx / wanted;
@@ -308,7 +327,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             a.stamina += p.recoverPerS * a.recovery * (1 - power / aer) * (0.5 + 0.5 * a.reserve) * dt;
         }
         a.stamina = a.stamina < 0 ? 0 : (a.stamina > 1 ? 1 : a.stamina);
-        a.reserve = Math.max(0, a.reserve - p.reserveDrainPerS * power * fatigue / a.recovery * dt);
+        a.reserve = Math.max(0, a.reserve - p.reserveDrainPerS * power * fatigue / a.recovery * dt * a.drainScale);
     }
 
     /** Largest turn in one tick, rad: keeps the series below exact to ~1e-8 even at low tick rates. */

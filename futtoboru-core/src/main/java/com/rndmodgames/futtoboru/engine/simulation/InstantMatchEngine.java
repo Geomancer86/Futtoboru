@@ -53,6 +53,9 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
  *   and defence in each half (the steps, their mud / frost / wind / second-half factors, the counters against the
  *   other side's tactic) and widens its form range by its variance; the default tactic is exactly neutral, so a match
  *   without chosen tactics is drawn bit for bit as before (no new draw in any case)
+ * - TAC-08: each side's familiarity with its tactic and its men's cohesion (the fixture's readings) move its attack
+ *   and defence (at most 6% down, 2% up) and widen or narrow its form range; at the neutral points (a new game's
+ *   start) and without readings exactly as before
  *
  * @author Geomancer86
  */
@@ -117,8 +120,10 @@ public final class InstantMatchEngine implements MatchEngine {
      * {@link IntervalHook} is called once in between with the {@link HalfTime} state.
      */
     public Halves playHalves(MatchFixture fixture, RandomSource random) {
-        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries(), fixture.kickOff());
-        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff());
+        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries(), fixture.kickOff(),
+                fixture.anachronism(), fixture.homeUnderstanding());
+        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff(),
+                fixture.anachronism(), fixture.awayUnderstanding());
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
@@ -139,7 +144,9 @@ public final class InstantMatchEngine implements MatchEngine {
         away.form = awayRandom;
 
         // MATCH-04: the toss, on its own fork (the other draws are untouched); mud lowers both sides' goals
-        MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"));
+        // TAC-03: each captain's toss order (captainDecides, the default, leaves the draw bit for bit)
+        MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"), home.tactic.step("toss"),
+                away.tactic.step("toss"));
         double ground = surface == Surface.MUDDY ? MUD_GOALS : 1.0;
 
         // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)
@@ -165,7 +172,7 @@ public final class InstantMatchEngine implements MatchEngine {
         }
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
-                away.condition);
+                away.condition, toss, random.fork("book")); // TAC-05: the captains read their books on their own fork
         IntervalDecisions decisions = interval.atInterval(state);
         if (decisions == null) {
             decisions = IntervalDecisions.NONE;
@@ -178,6 +185,17 @@ public final class InstantMatchEngine implements MatchEngine {
                 rules(fixture), random.fork("hurt:away"));
         Side home2 = home.afterInterval(homeAfter, decisions.homeCalls());
         Side away2 = away.afterInterval(awayAfter, decisions.awayCalls());
+        // TAC-05: a captain's book that put another tactic in force plays the second half by it (no new draw; with no
+        // tactic changed the factors are the ones worked out at kick-off, bit for bit)
+        if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
+            TacticContext ctx = TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism());
+            TacticEffect h2 = decisions.homeTactic() != null ? TacticCompiler.compile(decisions.homeTactic(), ctx)
+                    : home.tactic;
+            TacticEffect a2 = decisions.awayTactic() != null ? TacticCompiler.compile(decisions.awayTactic(), ctx)
+                    : away.tactic;
+            homeTactic[2] = tactic(h2, 2, mud, frost, windy, h2.against(a2));
+            awayTactic[2] = tactic(a2, 2, mud, frost, windy, a2.against(h2));
+        }
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
@@ -233,11 +251,12 @@ public final class InstantMatchEngine implements MatchEngine {
         final int men;
         final double condition;
         final double spirits;
-        /** TAC-02: the side's compiled tactic (hooks neutral until TAC-05/06/07). */
+        /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
         double form = 1.0;
 
-        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff) {
+        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff,
+                boolean anachronism, com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding understanding) {
             this.sheet = sheet;
             this.club = club;
             this.injuries = injuries;
@@ -248,10 +267,16 @@ public final class InstantMatchEngine implements MatchEngine {
             // TR-3a: ... and so do his fatigue and his rust (a tired side, or one short of work)
             this.condition = Training.sideFactor(onField, TrainingRules.of(DatabaseLoader.getInstance()))
                     * com.rndmodgames.futtoboru.engine.training.Fatigue.sideFactor(onField,
+                            kickOff != null ? kickOff.toLocalDate() : null)
+                    // VH-4b: a drinker's off Saturday, a man just up from illness (no draw; 1 for a sober, well side)
+                    * com.rndmodgames.futtoboru.engine.vices.VicesForm.sideFactor(onField,
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
-            this.tactic = TacticCompiler.compile(sheet.getTactic(), TacticContext.of(kickOff));
+            TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism);
+            // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
+            this.tactic = TacticCompiler.compile(sheet.getTactic(),
+                    understanding != null ? understanding.context(context) : context);
         }
 
         private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {

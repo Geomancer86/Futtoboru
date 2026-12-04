@@ -85,8 +85,21 @@ public class Club implements Serializable {
      * keeps one (an old save gets its sheet's tactic by migration). Optional in saves.
      */
     private List<Tactic> tactics = new ArrayList<>();
+    /** TRAVEL-01: the club's standing travel policy for away matches ({@code TravelPlan.encode}); null: by distance and means. Optional in saves. */
+    private String travelPolicy;
     /** TAC-01: the id of the library tactic in force on the standing sheet; null = none chosen. Optional in saves. */
     private String activeTacticId;
+    /**
+     * TAC-11: the library id of the club's identity (its usual way of playing, {@code engine.team.AiTactics}); null =
+     * none (the committee re-picks shape and style every match). Optional in saves.
+     */
+    private String identityTacticId;
+    /** TAC-11: "sourced" (from evidence, tactics/identities.json) or "derived" (from the eleven). Optional. */
+    private String identityBasis;
+    /** TAC-11: when the club last gave up its passing game after a poor run (null: never). Optional. */
+    private java.time.LocalDateTime identityChanged;
+    /** TAC-11: the passing step it gave up then (for the papers' line). Optional. */
+    private String identityGivenUp;
 
     /** RES-01: the second eleven's last matches, newest last (a few only). Optional in saves. */
     private List<ReserveResult> reserveResults = new ArrayList<>();
@@ -101,6 +114,13 @@ public class Club implements Serializable {
     /** FAN-01: the supporters' mood and its last causes ({@code engine.fans.Supporters}); optional in saves. */
     private SupportersMood supporters;
     private ClubRecords records;
+
+    /**
+     * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
+     * 20/40/60/80). Moved once a season at the rollover. Null in an older save: derived on load
+     * ({@code ClubStature.ensureAll}).
+     */
+    private Double stature;
 
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
@@ -369,6 +389,14 @@ public class Club implements Serializable {
         this.players = players;
     }
 
+    public String getTravelPolicy() {
+        return travelPolicy;
+    }
+
+    public void setTravelPolicy(String travelPolicy) {
+        this.travelPolicy = travelPolicy;
+    }
+
     /** G-01: the standing team sheet, or null when none was picked yet (use {@code TeamSheets.standing}). */
     public TeamSheet getTeamSheet() {
         return teamSheet;
@@ -397,6 +425,38 @@ public class Club implements Serializable {
 
     public void setActiveTacticId(String activeTacticId) {
         this.activeTacticId = activeTacticId;
+    }
+
+    public String getIdentityTacticId() {
+        return identityTacticId;
+    }
+
+    public void setIdentityTacticId(String identityTacticId) {
+        this.identityTacticId = identityTacticId;
+    }
+
+    public String getIdentityBasis() {
+        return identityBasis;
+    }
+
+    public void setIdentityBasis(String identityBasis) {
+        this.identityBasis = identityBasis;
+    }
+
+    public java.time.LocalDateTime getIdentityChanged() {
+        return identityChanged;
+    }
+
+    public void setIdentityChanged(java.time.LocalDateTime identityChanged) {
+        this.identityChanged = identityChanged;
+    }
+
+    public String getIdentityGivenUp() {
+        return identityGivenUp;
+    }
+
+    public void setIdentityGivenUp(String identityGivenUp) {
+        this.identityGivenUp = identityGivenUp;
     }
 
     /** RES-01: the player's second-eleven sheet, null when the committee picks it. */
@@ -435,6 +495,15 @@ public class Club implements Serializable {
     }
 
     /** AN-02: the club's record book, or null before its first competitive match (optional in saves). */
+    /** D60 P6: stature points 0-100; null = not set yet (read it through {@code ClubStature}). */
+    public Double getStature() {
+        return stature;
+    }
+
+    public void setStature(Double stature) {
+        this.stature = stature;
+    }
+
     public ClubRecords getRecords() {
         return records;
     }

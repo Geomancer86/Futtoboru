@@ -121,6 +121,7 @@ public class PlayerDetailScreenTable extends VisTable {
         target = contentTable;
         buildHeaderSection();
         contentTable.row();
+        contentTable.add(compareButton(player)).left().row(); // CMP-UI-01
         buildSeasonSection();
         contentTable.row();
         buildCareerSection();
@@ -639,6 +640,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 save.getGameDate().toLocalDate());
         String why = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.whyNot(mine, man);
         VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(release, "tip_ux_release");
         String reason = why != null ? LanguageModLoader.getValue(why)
                 : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine, pence);
         release.setDisabled(reason != null);
@@ -781,6 +783,21 @@ public class PlayerDetailScreenTable extends VisTable {
             contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
             contractTable.row();
         }
+    }
+
+    /** CMP-UI-01: "Compare with..." on his page; the dialog offers the last man viewed first */
+    private VisTextButton compareButton(Player man) {
+        VisTextButton b = new VisTextButton(LanguageModLoader.getValue("compare_with_button"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "tip_ux_compare_with");
+        b.setName("player_compare_with");
+        b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                com.rndmodgames.futtoboru.tables.recruitment.CompareDialog.open(b.getStage(), futtoboru, man,
+                        menuManager != null ? menuManager.lastViewedBesides(man) : null);
+            }
+        });
+        return b;
     }
 
     /**

@@ -69,7 +69,7 @@ public final class ResponsibilitiesCard {
         // his judging stars: the player picks the responsible man by the same rating form
         if (person.getJudgement() != null) {
             Cards.pair(card, LanguageModLoader.getValue("pd_responsibilities_judging"),
-                    new StarRating(judgingStars(person.getJudgement())));
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(judgingStars(person.getJudgement())));
         }
 
         Observer committee = firstCommitteeMan(save, club);
@@ -99,7 +99,7 @@ public final class ResponsibilitiesCard {
                 PerceptionStars.Rating eye = com.rndmodgames.futtoboru.engine.inbox.DeskRows.judging(save,
                         club.getId(), self, DelegationCatalog.idOf(rule));
                 if (eye.seen()) {
-                    StarRating stars = new StarRating(eye);
+                    StarRating stars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(eye);
                     stars.setName(EYE_NAME + key);
                     controls.add(stars).left().padRight(UiTheme.space("xs"));
                 }
@@ -125,6 +125,7 @@ public final class ResponsibilitiesCard {
             String key, boolean handledByHim, Runnable refresh) {
         if (handledByHim) {
             VisTextButton revoke = new VisTextButton(LanguageModLoader.getValue("pd_responsibilities_revoke"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(revoke, "tip_ux_resp_revoke");
             revoke.setName(REVOKE_NAME + key);
             revoke.addListener(new ChangeListener() {
                 @Override
@@ -138,6 +139,7 @@ public final class ResponsibilitiesCard {
             return revoke;
         }
         VisTextButton assign = new VisTextButton(LanguageModLoader.getValue("pd_responsibilities_assign"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(assign, "tip_ux_resp_assign");
         assign.setName(ASSIGN_NAME + key);
         assign.setDisabled(self == null);
         assign.addListener(new ChangeListener() {
@@ -172,6 +174,7 @@ public final class ResponsibilitiesCard {
             return revoke;
         }
         VisTextButton assign = new VisTextButton(LanguageModLoader.getValue("pd_responsibilities_assign_committee"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(assign, "tip_ux_resp_assign_committee");
         assign.setName(ASSIGN_COMMITTEE_NAME + key);
         assign.setDisabled(committee == null);
         assign.addListener(new ChangeListener() {

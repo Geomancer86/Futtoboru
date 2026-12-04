@@ -74,6 +74,7 @@ public final class RecruitmentLetterActions {
                 }
             });
             VisTextButton ignore = new VisTextButton(LanguageModLoader.getValue("recruit_ignore"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(ignore, "tip_ux_recruit_ignore");
             ignore.addListener(changed(() -> entries.forEach(Shortlists::ignore), refresh));
             t.add(pay).left();
             t.add(ignore).left().row();
@@ -92,6 +93,7 @@ public final class RecruitmentLetterActions {
             t.add(new VisLabel(CandidateSourcesText.name(p.getPerson()))).left().width(UiTheme.size("col.label"));
             if (ShortlistEntry.OFFERED.equals(e.getStatus())) {
                 VisTextButton add = new VisTextButton(LanguageModLoader.getValue("recruit_add"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(add, "tip_ux_recruit_add");
                 add.addListener(changed(() -> Shortlists.accept(e, today), refresh));
                 VisTextButton ignore = new VisTextButton(LanguageModLoader.getValue("recruit_ignore"));
                 ignore.addListener(changed(() -> Shortlists.ignore(e), refresh));

@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.StandingOrder;
+import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
@@ -29,15 +30,22 @@ import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.matchday.OppositionWatch;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers;
+import com.rndmodgames.futtoboru.engine.fans.Derbies;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
+import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.travel.Travel;
+import com.rndmodgames.futtoboru.engine.travel.TravelPlan;
+import com.rndmodgames.futtoboru.engine.travel.TravelRules;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.match.ecs.view.KitColours;
 import com.rndmodgames.futtoboru.match.ecs.view.SpriteIndex;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.Log;
@@ -399,6 +407,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
+        buildTravel(match, home, away, mine); // TRAVEL-01
         // MD-01c: step 3's card, in place under the strip
         boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
         if (ordersOpen && sheet != null && !frozen) {
@@ -408,6 +417,47 @@ public class MatchPreviewScreenTable extends VisTable {
         if (wordOpen) {
             this.row();
             this.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
+        }
+    }
+
+    /** TRAVEL-01: whether the travel card is open under the strip. */
+    private boolean travelOpen;
+
+    /**
+     * TRAVEL-01: before an away match of the player's club (not neutral, journey not yet made), the Travel strip: the
+     * plan in force with its cost and the freshness the men arrive with, and the card of plans opened from it.
+     */
+    private void buildTravel(Match match, Club home, Club away, Club mine) {
+        if (mine != away || Boolean.TRUE.equals(match.getIsPlayed()) || match.getAwayTravelPence() != null
+                || !Travel.awayTrip(match, NeutralVenues.isNeutral(match))) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
+        TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
+        LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        int season = day == null ? 1888 : (day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1);
+        Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,
+                home.getStadium() != null ? home.getStadium().getDataId() : null, season);
+        TravelPlan inForce = Travel.planFor(rules, match, mine, journey);
+        TravelPlan usual = TravelPlan.decode(mine.getTravelPolicy());
+        double base = Fatigue.mean(mine);
+        this.row();
+        this.add(TravelCard.strip(Travel.option(rules, journey, inForce), inForce.equals(usual), base, () -> {
+            travelOpen = !travelOpen;
+            updateDynamicComponents();
+        })).center().padTop(UiTheme.space("xs"));
+        if (travelOpen) {
+            this.row();
+            this.add(TravelCard.choices(home.getStadium() != null && home.getStadium().getName() != null
+                    ? home.getStadium().getName() : home.getName(), Travel.options(rules, journey), inForce, usual, base,
+                    plan -> {
+                        match.setAwayTravel(plan.encode());
+                        travelOpen = false;
+                        updateDynamicComponents();
+                    }, () -> {
+                        mine.setTravelPolicy(inForce.encode());
+                        updateDynamicComponents();
+                    })).center().padTop(UiTheme.space("xs"));
         }
     }
 
@@ -469,6 +519,7 @@ public class MatchPreviewScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 CaptainOrders.setShape(sheet, shapeBox.getSelected());
+                TacticLibrary.followSheet(club, sheet, game.getSession().getGame().getGameDate()); // TAC-04
                 updateDynamicComponents();
             }
         });
@@ -487,6 +538,7 @@ public class MatchPreviewScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 CaptainOrders.setStyle(sheet, styleBox.getSelected());
+                TacticLibrary.followSheet(club, sheet, game.getSession().getGame().getGameDate()); // TAC-04
                 updateDynamicComponents();
             }
         });
@@ -539,6 +591,8 @@ public class MatchPreviewScreenTable extends VisTable {
             card.add(answer).left().width(UiTheme.size("col.xwide")).row();
         }
 
+        card.add(tacticRow(club, sheet)).left().colspan(2).row();
+
         // MATCH-02: the standing order for the change of ends, with the captain's answer
         VisSelectBox<StandingOrder> standingBox = new VisSelectBox<StandingOrder>() {
             @Override
@@ -567,6 +621,10 @@ public class MatchPreviewScreenTable extends VisTable {
         standingAnswer.setWrap(true);
         card.add(standingAnswer).left().width(UiTheme.size("col.xwide")).row();
 
+        // TAC-05: the captain's book (the standing order above is its half-time line)
+        card.add(new com.rndmodgames.futtoboru.tables.tactics.CaptainsBookPanel(club, () -> sheet,
+                game.getSession().getGame().getGameDate(), this::updateDynamicComponents)).colspan(2).left().row();
+
         for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
             VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
             w.setColor(UiTheme.color("state.critical"));
@@ -579,6 +637,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable buttons = new VisTable(true);
         VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
                 UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(confirm, "tip_ux_orders_confirm");
         confirm.setName(ORDERS_CONFIRM_NAME);
         confirm.addListener(new ChangeListener() {
             @Override
@@ -589,6 +648,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         });
         VisTextButton close = new VisTextButton(LanguageModLoader.getValue("orders_close"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(close, "tip_ux_orders_close");
         close.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -600,6 +660,67 @@ public class MatchPreviewScreenTable extends VisTable {
         buttons.add(close).pad(UiTheme.space("xs"));
         card.add(buttons).colspan(2).center();
         return card;
+    }
+
+    /** TAC-04: the orders card's tactic box and its button to the tactic sheet, for the headless flow test. */
+    public static final String ORDERS_TACTIC_NAME = "hub-orders-tactic";
+    public static final String ORDERS_TACTIC_SHEET_NAME = "hub-orders-tactic-sheet";
+
+    /** TAC-04: a library tactic in the orders card's box. */
+    private record TacticChoice(String id, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    /**
+     * TAC-04: the tactic in force, chosen from the club's library (the shape and style boxes above edit it), and the
+     * button to the tactic sheet for everything else.
+     */
+    private VisTable tacticRow(Club club, TeamSheet sheet) {
+        Tactic active = TacticLibrary.reconcile(club, sheet, game.getSession().getGame().getGameDate());
+        com.badlogic.gdx.utils.Array<TacticChoice> items = new com.badlogic.gdx.utils.Array<>();
+        TacticChoice selected = null;
+        for (Tactic t : club.getTactics()) {
+            TacticChoice c = new TacticChoice(t.getId(),
+                    t.getName() != null ? t.getName() : LanguageModLoader.getValue("tac_default_name"));
+            items.add(c);
+            if (t == active) {
+                selected = c;
+            }
+        }
+        VisSelectBox<TacticChoice> box = new VisSelectBox<>();
+        box.setName(ORDERS_TACTIC_NAME);
+        box.setItems(items);
+        if (selected != null) {
+            box.setSelected(selected);
+        }
+        UiTooltips.tip(box, "tip_orders_tactic");
+        box.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                TacticLibrary.setActive(club, box.getSelected().id());
+                updateDynamicComponents();
+            }
+        });
+        VisTextButton open = new VisTextButton(LanguageModLoader.getValue("orders_tactic_sheet"));
+        open.setName(ORDERS_TACTIC_SHEET_NAME);
+        UiTooltips.tip(open, "tip_orders_tactic_sheet");
+        open.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (menu() != null) {
+                    menu().setActiveMainScreen(GameScreenId.TACTICS);
+                }
+            }
+        });
+        VisTable row = new VisTable(true);
+        row.add(CompetitionUi.dim(LanguageModLoader.getValue("orders_tactic"))).left()
+                .width(UiTheme.size("preview.col.pos"));
+        row.add(box).left().width(UiTheme.size("preview.col.name"));
+        row.add(open).left();
+        return row;
     }
 
     /** Name of the word card, and prefix of its choice buttons' names (the kind follows), for the flow test. */
@@ -633,7 +754,8 @@ public class MatchPreviewScreenTable extends VisTable {
                     LanguageModLoader.getValue(last.tookKey())))).colspan(2).left().padBottom(UiTheme.space("xs"))
                     .row();
         }
-        for (String kind : DressingRoomWord.KINDS) {
+        SaveGame save = game.getSession().getGame();
+        for (String kind : DressingRoomWord.kindsFor(Derbies.isDerby(save, match))) { // RIV-01b: "for the town" on a derby
             String label = LanguageModLoader.getValue(DressingRoomWord.nameKey(kind));
             if (kind.equals(chosen)) {
                 label += " " + LanguageModLoader.getValue("word_chosen");
@@ -643,7 +765,7 @@ public class MatchPreviewScreenTable extends VisTable {
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (DressingRoomWord.choose(match, mine, kind)) {
+                    if (DressingRoomWord.chooseIn(save, match, mine, kind)) {
                         wordOpen = false;
                         updateDynamicComponents();
                     }
@@ -746,6 +868,7 @@ public class MatchPreviewScreenTable extends VisTable {
         bar.setBackground(CompetitionUi.card());
         VisTextButton back = new VisTextButton(LanguageModLoader.getValue("hub_back_to_match"),
                 UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(back, "tip_ux_hub_back");
         back.setName(OPPOSITION_BACK_NAME);
         back.addListener(new ChangeListener() {
             @Override

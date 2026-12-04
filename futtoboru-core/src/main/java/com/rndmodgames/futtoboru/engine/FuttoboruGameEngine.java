@@ -918,6 +918,11 @@ public class FuttoboruGameEngine {
         step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
                 newDate));
 
+        // SCO-1890 (D58): a league founded by its data on its day (the Scottish League, 30 April 1890), AI only
+        step("leagues.founding", () -> com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.daily(
+                com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context.of(gameInstance.getSession(),
+                        gameInstance.random(), messageManager), newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(
@@ -970,6 +975,11 @@ public class FuttoboruGameEngine {
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // PRESS-01: Mondays, press relations drift to nothing; on the first Monday the AI secretaries make their statement
+        step("press.ai", () -> com.rndmodgames.futtoboru.engine.messages.PressRelations.aiWeekly(
+                gameInstance.getCurrentGame(),
+                com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
+                com.rndmodgames.futtoboru.engine.messages.PressRules.current()));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
@@ -988,8 +998,11 @@ public class FuttoboruGameEngine {
         step("drink.habits", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkHabits.weekly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // VH-3a: Mondays, every man's constitution drifts (age, illness, drink, a light training week)
-        step("constitution", () -> com.rndmodgames.futtoboru.engine.injuries.Constitution.weekly(
-                gameInstance.getCurrentGame(), newDate));
+        step("constitution", () -> {
+            com.rndmodgames.futtoboru.engine.injuries.Constitution.weekly(gameInstance.getCurrentGame(), newDate);
+            // VH-4b: Mondays, the doctor's week for every club with men abed ill (booked tagged, AI clubs the same)
+            com.rndmodgames.futtoboru.engine.vices.VicesForm.weekly(gameInstance.getCurrentGame(), newDate);
+        });
         // VH-6a: Tuesdays an observer may bring a rumour of a man's drinking; watches end; unanswered rumours lapse (AI clubs answer at once)
         step("drink.rumours", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkRumours.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));

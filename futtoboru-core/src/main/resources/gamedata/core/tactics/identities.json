@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TAC-11 (Tactics Core 5.6, producer C11): each club's starting way of playing. `sourced`: a shape and catalogue steps (tactics/options.json) with the evidence for them (H primary, M good secondary, L single or inferred). `derived`: no evidence found, so the game takes the passing game that suits the club's eleven at the start (TeamStrength best style) and the shape its committee would pick. Steps not named play the catalogue default. Placeholder (D30): the steps chosen from a few words of evidence are a reading, not a quotation.",
+  "clubs": [
+    {
+      "club": "preston-north-end",
+      "basis": "sourced",
+      "name": "The Preston passing game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination", "height": "ground", "centreHalf": "feeder" },
+      "source": { "tag": "H", "ref": "1888-89 match reports (Cricket and Football Field, Liverpool press; bluecorrespondent.co.uk transcriptions): Preston 'persisted in their correct passing game' (1889); docs/design/TACTICS.md section 3" }
+    },
+    {
+      "club": "bootle",
+      "basis": "sourced",
+      "name": "Bootle short passing",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination", "height": "ground" },
+      "source": { "tag": "M", "ref": "1888-89 Liverpool press (bluecorrespondent.co.uk transcriptions): Bootle 'better at short passing'" }
+    },
+    {
+      "club": "everton",
+      "basis": "sourced",
+      "name": "Everton long and short, with a rush",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "longShort", "forwards": "hustle" },
+      "source": { "tag": "M", "ref": "Cricket and Football Field, 29 Dec 1888: a mixed game with kick-and-rush tendencies (bluecorrespondent.co.uk transcription)" }
+    },
+    {
+      "club": "aston-villa",
+      "basis": "sourced",
+      "name": "Villa short passing",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination" },
+      "source": { "tag": "M", "ref": "George Ramsay brought the Scottish short, quick passing game (Wikipedia: History of Aston Villa 1874-1961; docs/data/history/clubs/aston-villa.md); flag: Hunter's memoir (1890) says Ramsay first taught dribbling" }
+    },
+    {
+      "club": "old-carthusians",
+      "basis": "sourced",
+      "name": "Long and short, and switch the play",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "longShort", "wings": "switchPlay" },
+      "source": { "tag": "M", "ref": "W.N. Cobbold (Old Carthusian) in Alcock, Football: The Association Game (1890; 1906 text read): a judicious mixture of long and short with the cross-field switch; club tie inferred" }
+    },
+    {
+      "club": "old-westminsters",
+      "basis": "sourced",
+      "name": "The Westminster passing game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination" },
+      "source": { "tag": "L", "ref": "Westminster cloister football helped shape the passing game (Wikipedia: Old Westminsters F.C.; docs/data/history/clubs/old-westminsters.md)" }
+    },
+    {
+      "club": "linfield",
+      "basis": "sourced",
+      "name": "Linfield passing game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination" },
+      "source": { "tag": "L", "ref": "Known early for a passing game new to Irish football (Wikipedia: Linfield F.C.; docs/data/history/clubs/linfield.md)" }
+    },
+    {
+      "club": "burnley",
+      "basis": "sourced",
+      "name": "The Scotch passing game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination" },
+      "source": { "tag": "L", "ref": "A side almost entirely of Scottish professionals (Wikipedia: Jack Keenan; docs/data/history/clubs/burnley.md); the Scots' close passing inferred (docs/design/TACTICS.md section 3)" }
+    },
+    {
+      "club": "halliwell",
+      "basis": "sourced",
+      "name": "The Scotch passing game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "combination" },
+      "source": { "tag": "L", "ref": "By 1885 more Scots than almost any club in England (docs/data/history/clubs/halliwell.md); the Scots' close passing inferred" }
+    },
+    {
+      "club": "notts-county",
+      "basis": "sourced",
+      "name": "The old dribbling game",
+      "shape": "TWO_THREE_FIVE",
+      "settings": { "passing": "dribbling" },
+      "source": { "tag": "L", "ref": "Their leading amateur Harry Cursham argued for dribbling over combination (Wikipedia: Harry Cursham; docs/data/history/PLAYERS_1888-89.md); one man's view, no team report" }
+    },
+    { "club": "wolverhampton-wanderers", "basis": "derived" },
+    { "club": "blackburn-rovers", "basis": "derived", "note": "Southworth 'Prince of Dribblers' is one man; Olympic's long passing (1883) is another club" },
+    { "club": "bolton-wanderers", "basis": "derived" },
+    { "club": "west-bromwich-albion", "basis": "derived" },
+    { "club": "accrington", "basis": "derived" },
+    { "club": "derby-county", "basis": "derived" },
+    { "club": "stoke", "basis": "derived" },
+    { "club": "swifts", "basis": "derived" },
+    { "club": "old-brightonians", "basis": "derived" },
+    { "club": "wrexham", "basis": "derived" },
+    { "club": "nottingham-forest", "basis": "derived" },
+    { "club": "witton", "basis": "derived" },
+    { "club": "chatham-town", "basis": "derived" },
+    { "club": "south-shore", "basis": "derived" },
+    { "club": "grimsby-town", "basis": "derived" },
+    { "club": "sunderland-albion", "basis": "derived" },
+    { "club": "crewe-alexandra", "basis": "derived" },
+    { "club": "derby-junction", "basis": "derived" },
+    { "club": "notts-rangers", "basis": "derived" },
+    { "club": "sheffield-wednesday", "basis": "derived", "note": "the 'Sheffield passing on' preset name has no source text yet" },
+    { "club": "birmingham-st-georges", "basis": "derived" },
+    { "club": "long-eaton-rangers", "basis": "derived" },
+    { "club": "small-heath", "basis": "derived" },
+    { "club": "walsall", "basis": "derived" },
+    { "club": "heeley", "basis": "derived", "note": "the 'Sheffield passing on' preset name has no source text yet" }
+  ]
+}

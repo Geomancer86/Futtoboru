@@ -41,7 +41,8 @@ class TacticCoreTest {
     void everyStepHasAnEffectACounterAndASource() {
         assertTrue(CAT.settings().size() >= 12, "about 15 settings");
         for (Setting s : CAT.settings()) {
-            assertTrue(s.steps().size() >= 2 && s.steps().size() <= 4, s.id());
+            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 6 : 4; // TAC-03: shapes are formations, not notches
+            assertTrue(s.steps().size() >= 2 && s.steps().size() <= most, s.id());
             for (Step p : s.steps()) {
                 assertNotNull(p.instant(), p.ref());
                 assertNotNull(p.ecs(), p.ref());
@@ -162,6 +163,9 @@ class TacticCoreTest {
     void everyOldShapeAndStyleCompilesNeutralAndNoCounterFires() {
         List<TacticEffect> effects = new ArrayList<>();
         for (TeamShape shape : TeamShape.values()) {
+            if (!shape.usualPick()) {
+                continue; // TAC-03: the one-back 1-3-6 is new (an old sheet never had it) and not neutral
+            }
             for (ClubStyle style : ClubStyle.values()) {
                 TacticEffect e = TacticCompiler.compile(Tactic.fromLegacy("d", shape, style, null),
                         TacticContext.neutral(1888));
@@ -233,7 +237,10 @@ class TacticCoreTest {
         TacticEffect e = TacticCompiler.compile(t, ctx);
         assertEquals(0.4, e.familiarity());
         assertEquals(0.7, e.cohesion());
-        assertTrue(e.instantNeutral(), "a captain who ignores the orders plays the default");
+        // a captain who ignores the orders plays the default steps; TAC-08: the readings still move the numbers
+        assertEquals(e.understood().attack(), e.attack(), 1e-12, "a captain who ignores the orders plays the default");
+        assertEquals(e.understood().defence(), e.defence(), 1e-12);
+        assertTrue(e.understood().defence() < 1.0, "familiarity 0.4, under the neutral point, costs a little");
         TacticEffect half = TacticCompiler.compile(t, TacticContext.neutral(1888).withAdherence(x -> 0.5));
         assertEquals(1.0 + 0.03 * 0.5, half.defence(), 1e-12);
         TacticEffect full = TacticCompiler.compile(t, TacticContext.neutral(1888));

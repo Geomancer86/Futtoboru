@@ -32,9 +32,10 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * bar for the smaller settings (wings, height, backs, closing, forwards, centre half, wing halves, the goalmouth) and
  * the place notes. Alcock: combination is "the outcome of careful thought and constant practice".
  *
- * <p><b>Data only (TAC-06):</b> nothing here feeds a match; {@link #reading} is the read-only accessor TAC-08 will use
- * (for any tactic, so a tactic changed mid-match plays at its own value), and {@link #hook} fills the
- * {@link TacticContext} familiarity slot. No draws: every update is a pure function of what was played.
+ * <p>TAC-08: {@link #reader} feeds the match engines (for any tactic, so a tactic changed mid-match plays at its own
+ * value), through {@code engine.team.Understanding}; {@link #hook} fills the {@link TacticContext} familiarity slot; a
+ * club that never played is {@link #seed}ed at its first match. No draws: every update is a pure function of what was
+ * played.
  *
  * <p>Growth by the minutes each tactic was in force (the frozen sheet's tactic, then each order of the match's log at
  * its tick: shape, style, instruction), concave ({@code v += (100 - v)(1 - e^(-RATE w))}, w = share of a full match):
@@ -175,7 +176,7 @@ public final class Familiarity {
         int length = Cohesion.length(match);
         int goalsFor = nz(home ? match.getHomeGoals() : match.getAwayGoals());
         int goalsAgainst = nz(home ? match.getAwayGoals() : match.getHomeGoals());
-        learn(game, club, segments(match, home, sheet, length), length, goalsFor > goalsAgainst);
+        learn(game, club, segments(match, home, sheet, length, club), length, goalsFor > goalsAgainst);
     }
 
     /**
@@ -285,6 +286,14 @@ public final class Familiarity {
      * match's log for that side at its minute (a shape, a style, an instruction: one instruction holds at a time).
      */
     public static List<Segment> segments(Match match, boolean home, TeamSheet sheet, int length) {
+        return segments(match, home, sheet, length, null);
+    }
+
+    /**
+     * TAC-14: as above, and a switch to the captain's book's chasing or holding plan (a TACTIC order) counts for the
+     * library tactic the book names (found in {@code club}'s library; null club: the switch is not followed).
+     */
+    public static List<Segment> segments(Match match, boolean home, TeamSheet sheet, int length, Club club) {
         List<Segment> out = new ArrayList<>();
         Tactic base = sheet.getTactic();
         List<MatchCommand> orders;
@@ -299,6 +308,7 @@ public final class Familiarity {
         Team side = home ? Team.HOME : Team.AWAY;
         Tactic plan = base.copy(); // shape and style as ordered, without the instruction
         TeamInstruction instruction = TeamInstruction.NONE;
+        Tactic bookPlan = null; // TAC-14: the book plan in force, null on the plan of the sheet
         Tactic current = base;
         int from = 0;
         for (MatchCommand c : orders) {
@@ -320,10 +330,14 @@ public final class Familiarity {
                 case STYLE -> plan.setLegacyStyle(
                         TeamStyle.values()[c.arg()] == TeamStyle.DRIBBLING ? ClubStyle.DRIBBLING : ClubStyle.COMBINATION);
                 case INSTRUCTION -> instruction = TeamInstruction.values()[c.arg()];
+                case TACTIC -> {
+                    bookPlan = com.rndmodgames.futtoboru.engine.tactics.CaptainsBooks.planOfSlot(club, sheet, c.arg());
+                    instruction = TeamInstruction.NONE;
+                }
                 default -> {
                 }
             }
-            current = TacticInstructions.withInstruction(plan, instruction);
+            current = TacticInstructions.withInstruction(bookPlan != null ? bookPlan : plan, instruction);
         }
         if (length > from) {
             out.add(new Segment(current, length - from));
@@ -363,6 +377,55 @@ public final class Familiarity {
         return new Reading(shape, passing, defence, detail, overall);
     }
 
+    /** TAC-08: true when the club has a book in the save (it has played, or was seeded). */
+    public static boolean hasBook(SaveGame game, Club club) {
+        if (game == null || club == null || club.getId() == null) {
+            return false;
+        }
+        String text = game.getFamiliarity().get(String.valueOf(club.getId()));
+        return text != null && !text.isEmpty();
+    }
+
+    /**
+     * TAC-08: the start of a club that has never played in this game: {@code tactic} (its identity tactic) known at
+     * {@code value} in every layer and the detail bar (the 1888 clubs had played their system before the League).
+     * Nothing happens when the club already has a book. No draws.
+     */
+    public static void seed(SaveGame game, Club club, Tactic tactic, double value) {
+        if (game == null || club == null || club.getId() == null || hasBook(game, club)) {
+            return;
+        }
+        Tactic t = tactic != null ? tactic : new Tactic(Tactic.DEFAULT_ID, null, null, null);
+        double v = Math.max(0, Math.min(100, value));
+        Book book = new Book();
+        for (String key : layerKeys(t)) {
+            put(book, key, v, 0);
+        }
+        book.detail = detailSignature(t);
+        put(book, DETAIL_KEY, v, 0);
+        store(game, club, book);
+    }
+
+    /**
+     * TAC-08: the overall reading of any tactic (0..1) from the club's book as it is now, read once (the reader keeps
+     * its own copy: later matches do not change it). For the match engines: a tactic changed mid-match plays at its
+     * own value (C8).
+     */
+    public static java.util.function.ToDoubleFunction<Tactic> reader(SaveGame game, Club club) {
+        if (game == null || club == null || club.getId() == null) {
+            return t -> 0.0;
+        }
+        Book book = load(game, club);
+        return tactic -> {
+            Tactic t = tactic != null ? tactic : new Tactic(Tactic.DEFAULT_ID, null, null, null);
+            List<String> keys = layerKeys(t);
+            double detail = book.value(DETAIL_KEY)
+                    * StrictMath.pow(DETAIL_KEEP, differences(detailSignature(t), book.detail));
+            return (LAYER_WEIGHTS[0] * book.value(keys.get(0)) + LAYER_WEIGHTS[1] * book.value(keys.get(1))
+                    + LAYER_WEIGHTS[2] * book.value(keys.get(2)) + LAYER_WEIGHTS[3] * detail) / 100.0;
+        };
+    }
+
     /** The TacticCompiler's familiarity hook for {@code club}: the overall reading of a tactic, 0..1. */
     public static TacticContext.Familiarity hook(SaveGame game, Club club) {
         return t -> reading(game, club, t).overall() / 100.0;
@@ -370,7 +433,8 @@ public final class Familiarity {
 
     /** The compile context of {@code club}'s match kicking off at {@code kickOff}, the familiarity slot filled. */
     public static TacticContext context(SaveGame game, Club club, LocalDateTime kickOff) {
-        return TacticContext.of(kickOff).withFamiliarity(hook(game, club));
+        return TacticContext.of(kickOff).withFamiliarity(hook(game, club))
+                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game));
     }
 
     /** @return the word for a familiarity 0..100 */

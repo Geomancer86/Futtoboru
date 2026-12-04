@@ -1,8 +1,10 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.HurtCall;
@@ -12,6 +14,9 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.CaptainsBooks;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -23,6 +28,12 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
  * forward; ahead, he keeps it tight; level, he says nothing (the two meet halfway, so the goals a game stay inside the
  * CAL-00 bands). The rule is a <b>placeholder</b> (D30). MATCH-03: each man hurt in the first half who can stand is
  * kept on, sent to the wing or taken off by the secretary's call, else by the trainer's advice ({@link #callsFor}).
+ *
+ * <p>TAC-05: a side whose sheet carries a captain's book (any club, D31) has it read here ({@link #bookAt},
+ * {@code CaptainsBooks.atInterval}): its word replaces the standing order (an old standing order is a book of one
+ * trigger) and the AI captain's reading, its plan or step puts a tactic in force for the second half, and its hurt-man
+ * call stands in for the trainer's advice. The secretary's own word at the interval still wins. An empty book changes
+ * nothing: the old rule above, bit for bit.
  */
 public final class IntervalWords {
 
@@ -57,17 +68,59 @@ public final class IntervalWords {
      *                     order
      */
     public static IntervalWord wordFor(HalfTime state, boolean home, Long playerClubId, IntervalWord said) {
+        return wordFor(state, home, playerClubId, said, bookAt(state, home));
+    }
+
+    /** TAC-05: the word with the side's book already read ({@link #bookAt}). */
+    static IntervalWord wordFor(HalfTime state, boolean home, Long playerClubId, IntervalWord said,
+            CaptainsBooks.AtInterval book) {
         int goalsFor = home ? state.homeGoals() : state.awayGoals();
         int goalsAgainst = home ? state.awayGoals() : state.homeGoals();
         Club club = home ? state.fixture().home() : state.fixture().away();
-        if (playerClubId != null && club != null && playerClubId.equals(club.getId())) {
-            if (said != null) {
-                return said;
-            }
-            TeamSheet sheet = home ? state.fixture().homeSheet() : state.fixture().awaySheet();
-            return sheet != null ? sheet.getStandingOrder().resolve(goalsFor, goalsAgainst) : null;
+        boolean mine = playerClubId != null && club != null && playerClubId.equals(club.getId());
+        if (mine && said != null) {
+            return said;
+        }
+        if (book.active()) {
+            return book.word();
+        }
+        if (mine) {
+            return null; // no book, no standing order: the captain says nothing
         }
         return aiWord(goalsFor, goalsAgainst);
+    }
+
+    /**
+     * TAC-05: the side's captain's book read at the change of ends ({@code CaptainsBooks.atInterval}) on the side's own
+     * book stream; {@code AtInterval.NONE} (no draw) for a side with no book.
+     */
+    public static CaptainsBooks.AtInterval bookAt(HalfTime state, boolean home) {
+        MatchFixture f = state.fixture();
+        TeamSheet sheet = home ? f.homeSheet() : f.awaySheet();
+        if (sheet == null || sheet.getCaptainsBook().isEmpty()) {
+            return CaptainsBooks.AtInterval.NONE;
+        }
+        Club club = home ? f.home() : f.away();
+        List<MatchInjury> hurt = home ? state.homeHurt() : state.awayHurt();
+        // the men gone off by the break: hurt and not standing
+        List<MatchInjury> standing = HurtMen.standingAtInterval(hurt);
+        Set<Long> off = new HashSet<>();
+        for (MatchInjury i : hurt) {
+            if (!standing.contains(i)) {
+                off.add(i.getPersonId());
+            }
+        }
+        int goalsFor = home ? state.homeGoals() : state.awayGoals();
+        int goalsAgainst = home ? state.awayGoals() : state.homeGoals();
+        boolean againstWind = state.toss() != null && state.toss().windWith(2) == (home ? -1 : 1);
+        Surface surface = f.weather() != null ? f.weather().surface() : null;
+        CaptainsBooks.Situation s = new CaptainsBooks.Situation(goalsFor, goalsAgainst, againstWind,
+                surface == Surface.MUDDY, surface == Surface.FROZEN, !hurt.isEmpty(),
+                !(home ? state.awayScorerIds() : state.homeScorerIds()).isEmpty());
+        RandomSource root = state.book() != null ? state.book()
+                : RandomSource.seeded(f.matchKey() != null ? f.matchKey().hashCode() : 0).fork("book");
+        return CaptainsBooks.atInterval(sheet, club, s, CaptainsBooks.captainOf(sheet, club, off),
+                root.fork(home ? "home" : "away"));
     }
 
     /**
@@ -85,9 +138,14 @@ public final class IntervalWords {
      * the trainer's advice, as every man of an AI side does, {@link #callsFor}).
      */
     public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls) {
-        return state -> new IntervalDecisions(wordFor(state, true, playerClubId, said),
-                wordFor(state, false, playerClubId, said), callsFor(state, true, playerClubId, calls),
-                callsFor(state, false, playerClubId, calls));
+        return state -> {
+            CaptainsBooks.AtInterval home = bookAt(state, true);
+            CaptainsBooks.AtInterval away = bookAt(state, false);
+            return new IntervalDecisions(wordFor(state, true, playerClubId, said, home),
+                    wordFor(state, false, playerClubId, said, away),
+                    callsFor(state, true, playerClubId, calls, home.hurtCall()),
+                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic());
+        };
     }
 
     /**
@@ -98,6 +156,12 @@ public final class IntervalWords {
      */
     public static Map<Long, HurtCall> callsFor(HalfTime state, boolean home, Long playerClubId,
             Map<Long, HurtCall> said) {
+        return callsFor(state, home, playerClubId, said, null);
+    }
+
+    /** TAC-05: as {@link #callsFor(HalfTime, boolean, Long, Map)}, the book's call (if any) before the trainer's. */
+    static Map<Long, HurtCall> callsFor(HalfTime state, boolean home, Long playerClubId, Map<Long, HurtCall> said,
+            HurtCall book) {
         List<MatchInjury> hurt = home ? state.homeHurt() : state.awayHurt();
         List<MatchInjury> standing = HurtMen.standingAtInterval(hurt);
         if (standing.isEmpty()) {
@@ -108,6 +172,9 @@ public final class IntervalWords {
         Map<Long, HurtCall> out = new LinkedHashMap<>();
         for (MatchInjury i : standing) {
             HurtCall call = mine && said != null ? said.get(i.getPersonId()) : null;
+            if (call == null) {
+                call = book; // TAC-05: the captain's book
+            }
             out.put(i.getPersonId(), call != null ? call : trainerCall(club, i.getPersonId()));
         }
         return out;

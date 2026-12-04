@@ -572,6 +572,29 @@ public final class GameInvariants {
      * expense per booked week, at its cost) and a tie has at most one week booked. MED-01: the other one-off "other"
      * payments are bone-setter's fees, each matched by its treatment (no payment for a week never booked).
      */
+    /** TRAVEL-01 journey cost on an away match of that day, or a PRESS-01 famous friendly fixed that moment at home. */
+    static boolean travelOrFamousFriendly(Club c, com.rndmodgames.futtoboru.data.ClubExpenses e) {
+        for (List<Match> list : java.util.Arrays.asList(c.getPlayedMatches(), c.getScheduledMatches())) {
+            for (Match m : list == null ? List.<Match>of() : list) {
+                if (m == null) {
+                    continue;
+                }
+                if (c.getId().equals(m.getAwayClubId()) && m.getAwayTravelPence() != null
+                        && m.getMatchDateTime() != null
+                        && m.getMatchDateTime().toLocalDate().equals(e.getPeriodStart().toLocalDate())
+                        && com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(m.getAwayTravelPence())
+                                .compareTo(e.getOtherExpenses()) == 0) {
+                    return true;
+                }
+                if (c.getId().equals(m.getHomeClubId()) && m.getMatchType() != null
+                        && m.getMatchType() == Match.FRIENDLY_MATCH && e.getPeriodStart().equals(m.getProposeDateTime())) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
     public static void training(String where, SaveGame game) {
         java.time.LocalDateTime today = game.getGameDate();
         for (Club c : game.getAllClubs()) {
@@ -633,6 +656,11 @@ public final class GameInvariants {
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
                 if (used.contains(e) || !single(e) || today == null
                         || e.getPeriodStart().isBefore(today.minusDays(TREATMENT_KEEP_DAYS))) {
+                    continue;
+                }
+                // TRAVEL-01: an away journey's cost, booked on the match's own record; PRESS-01: a famous friendly's
+                // guarantee, booked the day it was fixed (SCO-1890 found the invariant did not know either)
+                if (travelOrFamousFriendly(c, e)) {
                     continue;
                 }
                 boolean fee = false;

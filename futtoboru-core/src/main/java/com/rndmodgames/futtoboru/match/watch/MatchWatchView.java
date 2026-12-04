@@ -41,7 +41,6 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
-import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.GroundPlaces;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
@@ -63,6 +62,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -105,6 +105,10 @@ public final class MatchWatchView {
     private final Club awayClub;
     private final MatchTickerText text;
     private final java.util.function.IntFunction<String> surnameOf;
+    /** UX-D9a: the man a ref names (his player page), null when unknown */
+    private final java.util.function.IntFunction<com.rndmodgames.futtoboru.data.Player> playerOf;
+    /** UX-D9a: the page a clicked name opens once the screen has ended (run with the menu manager), null for none */
+    private java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> pendingLink;
     /** saves the feed level the player picks (null in a game without preferences) */
     private final com.rndmodgames.PreferencesManager preferences;
 
@@ -274,6 +278,7 @@ public final class MatchWatchView {
         this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
         MatchFixture fixture = session.prepared().fixture();
         this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
+        this.playerOf = ref -> MatchEvents.player(game.getCurrentGame(), match, ref);
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
                 ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
         this.text.setLevel(GameOptions.feedLevel());
@@ -295,13 +300,10 @@ public final class MatchWatchView {
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
-        // PITCH-01a: the venue's own pitch is drawn (neutral venue included); the engine still plays on its default
-        // pitch (PITCH-01b), so the men are scaled from that one into the drawn one (PitchMap)
-        com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch groundPitch =
-                com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.shared().forMatch(
-                        com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
-                        id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
-                        homeClub.getStadium());
+        // PITCH-01a: the venue's own pitch is drawn (neutral venue included); PITCH-01b: the engine plays on that same
+        // pitch (EcsMatchEngineAdapter.pitchOf), so the sim pitch set below is the drawn one and PitchMap is identity
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch groundPitch =
+                com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchOf(fixture);
         PitchGeometry pitch = groundPitch.geometry();
         GraphicsQuality gfx = GraphicsQuality.load();
         frame = new ViewFrame(gfx);
@@ -312,8 +314,9 @@ public final class MatchWatchView {
         shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.juice().setStrength(shakeAllowed ? 1.0 : 0.0); // C-14: the one setting that scales the juice to 0
         // FIX-SKYLINE: the ground's art (town behind it, pitch grain) is the ground's, the same on every visit
-        frame.setSimPitch(new PitchGeometry(PitchParams.defaults1888()));
-        frame.setPitch(pitch, groundPitch.style(), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
+        frame.setSimPitch(new PitchGeometry(
+                com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchParams(fixture)));
+        frame.setPitch(pitch, com.rndmodgames.futtoboru.match.ecs.view.PitchStyles.of(groundPitch), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium(), fixture.matchKey().hashCode()));
@@ -486,7 +489,8 @@ public final class MatchWatchView {
 
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
     private PreMatchScene buildIntro(Futtoboru game) {
-        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff());
+        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff(),
+                live.tossWinner());
         // E-21-CROWD: the tickets sold for this match over the ground's capacity decide how full the stands are
         int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
                 : live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
@@ -710,7 +714,7 @@ public final class MatchWatchView {
 
     /** WATCH-QOL: the keys line under the controls, small and wrapped to the column */
     static VisLabel dressKeysHint(VisLabel hint, String colour) {
-        hint.setText(LanguageModLoader.getValue("watch_keys_hint"));
+        hint.setText(LanguageModLoader.getValue("uxd9a_keys_hint"));
         hint.setFontScale(UiTheme.fontScale("small"));
         hint.setColor(UiTheme.color(colour));
         hint.setWrap(true);
@@ -932,7 +936,7 @@ public final class MatchWatchView {
                 words.setColor(UiTheme.color("ticker.ink.soft"));
                 tip(words, "watch_order_judged_tip");
                 orderJudgement.add(words).left().padRight(UiTheme.space("xs"));
-                orderJudgement.add(new com.rndmodgames.futtoboru.tables.recruitment.StarRating(OrderAdvice.stars(band)))
+                orderJudgement.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(OrderAdvice.stars(band)))
                         .left();
             }
         }
@@ -1039,7 +1043,7 @@ public final class MatchWatchView {
                 finish();
             }
         });
-        controls.add(resultButton).colspan(4).growX().row();
+        controls.add(tip(resultButton, "tip_ux_watch_result")).colspan(4).growX().row();
         // WATCH-QOL: the keys, so the speed and jump keys are found without the menu
         dressKeysHint(keysHint, themedDock() ? "text.secondary" : "ticker.ink.soft");
         controls.add(keysHint).colspan(4).growX().padTop(UiTheme.space("xxs"));
@@ -1833,6 +1837,11 @@ public final class MatchWatchView {
                     case MAN_FOR_MAN -> LanguageModLoader.getValue("watch_order_man");
                     default -> null;
                 };
+            case TACTIC: // TAC-05: the captain goes over to a plan of his book
+                return arg == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.CHASING
+                        ? LanguageModLoader.getValue("watch_order_book_chasing")
+                        : arg == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.HOLDING
+                                ? LanguageModLoader.getValue("watch_order_book_holding") : null;
             default:
                 return null;
         }
@@ -1904,7 +1913,7 @@ public final class MatchWatchView {
             case HALF_TIME:
                 return "watch_second_half";
             case FULL_TIME:
-                return "watch_continue";
+                return "uxd9a_next";
             default:
                 return "watch_stats_close";
         }
@@ -1932,7 +1941,11 @@ public final class MatchWatchView {
         score.setFontScale(UiTheme.fontScale("subheading"));
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
         statsPanel.add(title).center().padTop(UiTheme.space("xs")).row();
-        statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
+        if (fullTime) { // UX-D9a: both clubs, the scorers with minutes, the gate and the referee, names as links
+            statsPanel.add(fullTimeSummary()).center().padBottom(UiTheme.space("xs")).row();
+        } else {
+            statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
+        }
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
         boolean talks =mode == StatsMode.HALF_TIME && !session.readOnly();
         statsTalks = talks;
@@ -1958,13 +1971,73 @@ public final class MatchWatchView {
                 closeStats();
             }
         });
-        statsPanel.add(go).growX();
+        statsPanel.add(tip(go, "tip_ux_watch_stats_close")).growX();
         if (statsPanel.getStage() == null) {
             stage.addActor(statsPanel);
         }
         statsPanel.setVisible(true);
         statsPanel.pack();
         Log.info(Log.UI_MATCH, "MatchWatchView", mode + " stats shown");
+    }
+
+    /** UX-D9a: the full-time panel's head (the score, the scorers, the gate and the referee) */
+    FullTimeSummary fullTimeSummary() {
+        return new FullTimeSummary(homeClub.getName(), awayClub.getName(), live.homeGoals(), live.awayGoals(),
+                FullTimeSummary.scorersOf(live.events(), surnameOf), gateLine(), crew.referee().name(),
+                new FullTimeSummary.Links() {
+                    @Override
+                    public VisLabel club(boolean home, String text) {
+                        return clubLink(home ? homeClub : awayClub, text);
+                    }
+
+                    @Override
+                    public VisLabel scorer(FullTimeSummary.Scorer scorer, String text) {
+                        return playerLink(scorer.ref(), text);
+                    }
+                }, "ticker.ink", "ticker.ink.soft");
+    }
+
+    /** UX-D9a: "Gate 7,000, takings £312 10s", or just the gate; null when the match keeps neither */
+    String gateLine() {
+        int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
+                : live.input().attendance();
+        java.math.BigDecimal takings = match.getMatchRevenue();
+        boolean money = takings != null && takings.signum() > 0;
+        if (gate > 0 && money) {
+            return LanguageModLoader.format("uxd9a_gate_takings", GameFormat.integer(gate), GameFormat.money(takings));
+        }
+        return gate > 0 ? LanguageModLoader.format("uxd9a_gate", GameFormat.integer(gate)) : null;
+    }
+
+    /** UX-D9a: a name that opens the player's page once the match is over; null (plain words) before, or when unknown */
+    VisLabel playerLink(int ref, String text) {
+        com.rndmodgames.futtoboru.data.Player p = over() ? playerOf.apply(ref) : null;
+        if (p == null) {
+            return null;
+        }
+        return link(text, menu -> com.rndmodgames.futtoboru.tables.widgets.EntityLink.openPlayer(menu, p));
+    }
+
+    /** UX-D9a: a club name that opens the club's page once the match is over */
+    VisLabel clubLink(com.rndmodgames.futtoboru.data.Club club, String text) {
+        if (!over() || club == null) {
+            return null;
+        }
+        return link(text, menu -> com.rndmodgames.futtoboru.tables.widgets.EntityLink.openClub(menu, club));
+    }
+
+    private VisLabel link(String text, java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> open) {
+        return new com.rndmodgames.futtoboru.tables.widgets.EntityLink(text, () -> {
+            pendingLink = open; // the screen ends first (the result is recorded), then the page opens on top
+            finish();
+        }, "ticker.ink");
+    }
+
+    /** UX-D9a: the page a clicked name opens (taken once by the game screen as the watch ends), null for none */
+    public java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> takePendingLink() {
+        java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> link = pendingLink;
+        pendingLink = null;
+        return link;
     }
 
     /** F-16: the half-time team talk, one choice (default: say nothing); it bites from the second half. */
@@ -1982,6 +2055,7 @@ public final class MatchWatchView {
         for (TeamTalk talk : talks) {
             String key = "watch_talk_" + talk.name().toLowerCase();
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(key), UiTheme.style("button.toggle"));
+            tip(b, "tip_ux_watch_talk_" + talk.name().toLowerCase());
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
@@ -2029,7 +2103,8 @@ public final class MatchWatchView {
         if (menView) {
             WatchMenTable men = new WatchMenTable(
                     com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.fromEvents(live.events()),
-                    homeClub.getName(), awayClub.getName(), surnameOf, "ticker.ink", "ticker.ink.soft");
+                    homeClub.getName(), awayClub.getName(), surnameOf, "ticker.ink", "ticker.ink.soft",
+                    (ref, surname) -> playerLink(ref, surname));
             men.pack();
             VisScrollPane pane = new VisScrollPane(men);
             pane.setFadeScrollBars(false);
@@ -2166,6 +2241,7 @@ public final class MatchWatchView {
                 words = LanguageModLoader.getValue(labelsText(frame.labelMode()));
             }
             VisTextButton b = new VisTextButton(PauseMenu.buttonText(words, row.hint()));
+            tip(b, "tip_ux_watch_pausemenu_" + row.id());
             if (rowSpeed > 0) {
                 b.setProgrammaticChangeEvents(false);
                 b.setChecked(rowSpeed == speed);

@@ -115,6 +115,9 @@ public class MainMenuManager {
     // G-04 retained list
     private com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable retainedListScreenTable = null;
 
+    // TAC-04 the tactic sheet
+    private com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable tacticSheetScreenTable = null;
+
     // AGM-01b the annual meeting
     private com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable annualMeetingScreenTable = null;
     private com.rndmodgames.futtoboru.tables.season.SeasonPageScreenTable seasonPageScreenTable = null;
@@ -140,6 +143,9 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.data.Person selectedPerson = null;
     private com.rndmodgames.futtoboru.data.Country selectedCountry = null;
     private com.rndmodgames.futtoboru.tables.country.CountryScreenTable countryScreenTable = null;
+    // MC-05: the governing body a link opened (null = the tree of all of them)
+    private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
+    private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
 
     // Reference to top menu table for button state updates (v1.0)
     private com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable topMenuTable = null;
@@ -168,6 +174,8 @@ public class MainMenuManager {
         // UI-LINKS-A (LINK-03): the read-only country page, reached from any nationality link
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
+        authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
+        authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
         authorityScreenTable.setMenuManager(this);
         inboxScreenTable = new InboxScreenTable(game);
@@ -221,6 +229,11 @@ public class MainMenuManager {
         // G-04 retained list
         retainedListScreenTable = new com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable(game);
         retainedListScreenTable.setMenuManager(this);
+
+        // TAC-04 the tactic sheet
+        tacticSheetScreenTable = new com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable(
+                (com.rndmodgames.futtoboru.game.Futtoboru) game);
+        tacticSheetScreenTable.setMenuManager(this);
 
         // BUG-12 the committee's proposed signings
         signingProposalScreenTable = new com.rndmodgames.futtoboru.tables.contracts.SigningProposalScreenTable(game);
@@ -338,6 +351,9 @@ public class MainMenuManager {
         if (screen == GameScreenId.PERSON_DETAILS) {
             selectedPerson = null; // UI-LINKS-A: the menu entry always shows the player's own page
         }
+        if (screen == GameScreenId.AUTHORITIES) {
+            selectedAuthority = null; // MC-05: the button on the Authority screen opens the whole tree
+        }
         setActiveMainScreen(screen);
     }
 
@@ -390,14 +406,115 @@ public class MainMenuManager {
         if (previous == GameScreenId.NONE) {
             return false;
         }
+        showHistoryPage(history.currentEntry());
+        return true;
+    }
+
+    /** UX-01: Alt+Right, the top bar's Forward and the mouse's forward button: the page Back left last. */
+    public boolean goForward() {
+        NavigationHistory.Entry next = history.forward();
+        if (next == null) {
+            return false;
+        }
+        showHistoryPage(next);
+        return true;
+    }
+
+    /** UX-01: a breadcrumb click: back to the page at history index {@code index} (the ones after wait in Forward). */
+    public boolean goToCrumb(int index) {
+        NavigationHistory.Entry page = history.goTo(index);
+        if (page == null) {
+            return false;
+        }
+        showHistoryPage(page);
+        return true;
+    }
+
+    /** UX-01: shows a page of the history again: its subject selected first, the history itself unchanged */
+    private void showHistoryPage(NavigationHistory.Entry page) {
+        if (page.subject() != null && page.subject().restore() != null) {
+            page.subject().restore().run();
+        }
         goingBack = true;
         try {
-            setActiveMainScreen(previous);
+            setActiveMainScreen(page.screen());
         } finally {
             goingBack = false;
         }
-        return true;
     }
+
+    /** @return true if Forward has somewhere to go */
+    public boolean canGoForward() {
+        return history.canGoForward();
+    }
+
+    /**
+     * UX-01: what an entity page is about (a player, a person, a club, a league, a cup, a country) when it is shown,
+     * for the breadcrumb and so that two pages of one kind are two steps; null for any other screen.
+     */
+    private NavigationHistory.Subject subjectFor(GameScreenId screen) {
+        switch (screen) {
+        case PLAYER_DETAIL:
+            com.rndmodgames.futtoboru.data.Player player = selectedPlayer;
+            return player == null ? null
+                    : new NavigationHistory.Subject(fullName(player.getPerson()), player, () -> setSelectedPlayer(player));
+        case PERSON_DETAILS:
+            com.rndmodgames.futtoboru.data.Person person = selectedPerson != null ? selectedPerson
+                    : currentGame == null ? null : currentGame.getOwner();
+            return person == null ? null
+                    : new NavigationHistory.Subject(fullName(person), person, () -> selectedPerson = person);
+        case CLUB_DETAIL:
+            Club club = selectedClubForDetail;
+            return club == null ? null
+                    : new NavigationHistory.Subject(club.getName(), club, () -> selectedClubForDetail = club);
+        case LEAGUE_DETAIL:
+            com.rndmodgames.futtoboru.data.League league = selectedLeague;
+            return league == null ? null
+                    : new NavigationHistory.Subject(league.getName(), league, () -> selectedLeague = league);
+        case CUP_DETAIL:
+        case CUP_PLAYOFFS:
+            com.rndmodgames.futtoboru.data.Competition cup = selectedCup;
+            return cup == null ? null
+                    : new NavigationHistory.Subject(cup.getName(), cup, () -> selectedCup = cup);
+        case COUNTRY:
+            com.rndmodgames.futtoboru.data.Country country = selectedCountry;
+            return country == null ? null
+                    : new NavigationHistory.Subject(country.getCommonName(), country, () -> selectedCountry = country);
+        default:
+            return null;
+        }
+    }
+
+    private static String fullName(com.rndmodgames.futtoboru.data.Person p) {
+        if (p == null) {
+            return null;
+        }
+        String last = p.getLastname();
+        return last == null || last.isBlank() ? p.getName() : p.getName() + " " + last;
+    }
+
+    /** UX-01: the readable title of a history page: its subject's name, else its screen's word */
+    String pageTitle(NavigationHistory.Entry page) {
+        if (page.subject() != null && page.subject().label() != null && !page.subject().label().isBlank()) {
+            return page.subject().label();
+        }
+        return LanguageModLoader.getValue(Breadcrumb.titleKey(page.screen()));
+    }
+
+    /** UX-01: draws the breadcrumb of the history now */
+    private void refreshBreadcrumb() {
+        if (breadcrumbBar != null) {
+            breadcrumbBar.show(Breadcrumb.crumbs(history.entries(), this::pageTitle, Breadcrumb.MAX_CRUMBS));
+        }
+    }
+
+    /** UX-01: the bar under the top bar that shows the trail (set by the game screen; null in a bare test) */
+    public void setBreadcrumbBar(com.rndmodgames.futtoboru.ui.BreadcrumbBar bar) {
+        this.breadcrumbBar = bar;
+        refreshBreadcrumb();
+    }
+
+    private com.rndmodgames.futtoboru.ui.BreadcrumbBar breadcrumbBar = null;
 
     /** @return true if Back has somewhere to go */
     public boolean canGoBack() {
@@ -418,7 +535,9 @@ public class MainMenuManager {
         }
         if (topMenuTable != null) {
             topMenuTable.setBackButtonVisible(history.canGoBack());
+            topMenuTable.setForwardButtonVisible(history.canGoForward());
         }
+        refreshBreadcrumb();
         refreshInboxBadge();
     }
 
@@ -447,7 +566,7 @@ public class MainMenuManager {
         
         // Set/Change the active screen (the shown one becomes the previous one)
         navigation.show(screen);
-        history.visit(screen);
+        history.visit(screen, subjectFor(screen));
         if (currentGame != null) {
             currentGame.getPreseason().visit(screen.id()); // FS-01: "done" for the screens the August items point to
         }
@@ -670,6 +789,12 @@ public class MainMenuManager {
 
             break;
 
+        // MC-05: the governing bodies
+        case AUTHORITIES:
+            authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
+            parentTable.add(authoritiesScreenTable).grow();
+            break;
+
         // UI-LINKS-A (LINK-03): the read-only country page (a nationality link set the country)
         case COUNTRY:
             if (selectedCountry == null) {
@@ -709,6 +834,17 @@ public class MainMenuManager {
             retainedListScreenTable.setCurrentClub(currentClub);
             retainedListScreenTable.updateDynamicComponents();
             parentTable.add(retainedListScreenTable).grow();
+            break;
+
+        case TACTICS:
+            // TAC-04: the tactic sheet (from the team sheet's tactics card or the match hub's orders)
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            tacticSheetScreenTable.setCurrentClub(currentClub);
+            tacticSheetScreenTable.updateDynamicComponents();
+            parentTable.add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(tacticSheetScreenTable)).grow();
             break;
 
         case SIGNING_PROPOSAL:
@@ -1178,6 +1314,10 @@ public class MainMenuManager {
             retainedListScreenTable.updateDynamicComponents();
             break;
 
+        case TACTICS:
+            tacticSheetScreenTable.updateDynamicComponents();
+            break;
+
         case SIGNING_PROPOSAL:
             signingProposalScreenTable.updateDynamicComponents();
             break;
@@ -1224,6 +1364,10 @@ public class MainMenuManager {
 
         case TRAINING:
             trainingScreenTable.updateDynamicComponents();
+            break;
+
+        case AUTHORITIES:
+            authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
             break;
 
         case COUNTRY:
@@ -1512,7 +1656,22 @@ public class MainMenuManager {
     }
 
     public void setSelectedPlayer(com.rndmodgames.futtoboru.data.Player player) {
+        if (selectedPlayer != null && player != selectedPlayer) {
+            this.previousPlayer = selectedPlayer;
+        }
         this.selectedPlayer = player;
+    }
+
+    private com.rndmodgames.futtoboru.data.Player previousPlayer = null;
+
+    /** CMP-UI-01: the man the secretary looked at last besides {@code man} (offered first when comparing); may be null */
+    public com.rndmodgames.futtoboru.data.Player lastViewedBesides(com.rndmodgames.futtoboru.data.Player man) {
+        return selectedPlayer != null && selectedPlayer != man ? selectedPlayer : previousPlayer;
+    }
+
+    /** CMP-UI-01: the game this menu belongs to (null in a bare test); the compare dialog reads the club through it */
+    public com.rndmodgames.futtoboru.game.Futtoboru futtoboru() {
+        return gameRef instanceof com.rndmodgames.futtoboru.game.Futtoboru f ? f : null;
     }
 
     public com.rndmodgames.futtoboru.data.Player getSelectedPlayer() {
@@ -1531,6 +1690,15 @@ public class MainMenuManager {
     /** UI-LINKS-A (LINK-03): the country a nationality link opened (shown by {@link GameScreenId#COUNTRY}). */
     public void setSelectedCountry(com.rndmodgames.futtoboru.data.Country country) {
         this.selectedCountry = country;
+    }
+
+    /** MC-05: the governing body a link opened (shown by {@link GameScreenId#AUTHORITIES}); null shows the tree. */
+    public void setSelectedAuthority(com.rndmodgames.futtoboru.data.Authority authority) {
+        this.selectedAuthority = authority;
+    }
+
+    public com.rndmodgames.futtoboru.data.Authority getSelectedAuthority() {
+        return selectedAuthority;
     }
 
     public com.rndmodgames.futtoboru.data.Country getSelectedCountry() {

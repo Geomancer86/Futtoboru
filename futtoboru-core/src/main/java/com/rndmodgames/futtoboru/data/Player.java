@@ -309,6 +309,37 @@ public class Player implements Serializable {
      */
     private Double fatigue;
 
+    /**
+     * VH-4b: the day he was last up from an illness (influenza); he plays below himself for a week or two after.
+     * Optional in saves; null = never.
+     */
+    private java.time.LocalDateTime backFromIllnessOn;
+
+    /** VH-6b: a knock or cold he has not reported ({@code knock} / {@code illness}) and since when; null when none. */
+    private String hiddenComplaint;
+    private java.time.LocalDateTime hiddenSince;
+
+    public String getHiddenComplaint() {
+        return hiddenComplaint;
+    }
+
+    public java.time.LocalDateTime getHiddenSince() {
+        return hiddenSince;
+    }
+
+    public void setHiddenComplaint(String hiddenComplaint, java.time.LocalDateTime since) {
+        this.hiddenComplaint = hiddenComplaint;
+        this.hiddenSince = hiddenComplaint == null ? null : since;
+    }
+
+    public java.time.LocalDateTime getBackFromIllnessOn() {
+        return backFromIllnessOn;
+    }
+
+    public void setBackFromIllnessOn(java.time.LocalDateTime backFromIllnessOn) {
+        this.backFromIllnessOn = backFromIllnessOn;
+    }
+
     public Double getFatigue() {
         return fatigue;
     }

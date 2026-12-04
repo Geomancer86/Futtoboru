@@ -59,11 +59,16 @@ public enum GameScreenId {
     SEASON_PAGE(10012),
     // BUG-12: the men the committee would sign on 1 May (from its letter)
     SIGNING_PROPOSAL(10013),
+    // TAC-04: the tactic sheet and the club's tactic library (from the team sheet and the match hub; no menu entry)
+    TACTICS(10020),
     // UI-REG: registrations pending, rivals' approaches, our offers and watch trips (read-only; from the menu)
     REGISTRATIONS(50000),
 
     // UI-LINKS-A (LINK-03): a read-only country/nation page, reached from any nationality link (no menu entry)
-    COUNTRY(50001);
+    COUNTRY(50001),
+
+    // MC-05: the governing bodies, as a tree or one body's page (from the Authority screen and any authority link; no menu entry)
+    AUTHORITIES(50002);
 
     private final int id;
 

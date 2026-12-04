@@ -84,6 +84,18 @@ History has no touchline coaching in 1888: the captain carries out the orders ag
   captain at any dead ball; from 1934 the touchline voice.
 - Replaces the single `StandingOrder`. The secretary sets the book, the captain carries it out, the committee may
   grumble (C12). The AI captain's late-game logic becomes the same data-driven book.
+- Built in TAC-05: `data.CaptainsBook` on the team sheet (chasing/holding library ids, up to 6 `BookTrigger`s); an old
+  standing order is read as a book of one half-time trigger and migrates when the book is first written
+  (`TeamSheet.editCaptainsBook`). An **empty book** is the captain's own reading (B-17 `Captain.order` on ECS, the AI
+  interval word on the instant result): every default match is bit for bit as before. Adherence
+  (`match.ecs.ai.CaptainBook`, placeholders): the armband man while on the field, else the best leader left; a
+  situation in play is misread by low football sense, acted on after a delay and with a chance per dead ball by
+  leadership; a half-time situation is carried out at the break surely. ECS: triggers fire at dead balls / the break as
+  logged orders (`MatchCommand.Kind.TACTIC` switches the book slot, applied by the era bench rule like a shape);
+  steps become their in-match order. Instant: read once at the interval (`CaptainsBooks.atInterval`): chasing = "Go at
+  them", holding = "Keep it tight", a plan or step recompiles the second half's tactic, a hurt-man line sets the call.
+  UI: `CaptainsBookPanel` on the tactic sheet and the hub's orders card. Not yet: "danger man unmarked", AI clubs
+  writing books of their own (TAC-11/12), the ledger counting book plans.
 
 ## 7. Familiarity (the club knows the system)
 - Per club, a value 0-100 for each shape, each passing game and each defensive system; the smaller settings share one
@@ -149,7 +161,21 @@ Catalogue -> compiler (tactic x familiarity x cohesion x captain adherence x era
 -> engine (C14).
 - **ECS (default)**: per-phase knobs in `brains.json` (different per phase at last), utility multipliers, marking
   weight and duties, line height, chasers, loft and pass factors, allowed planned moves, set-piece trees, noise from
-  familiarity and cohesion, book triggers as logged commands (replay-safe).
+  familiarity and cohesion, book triggers as logged commands (replay-safe). Built in TAC-03: the adapter turns the
+  compiled tactic into `match.ecs.ai.TacticKnobs` (one entry per in-match order: an order takes over its setting's
+  step), carried on `TeamTacticsComponent` and hashed when not neutral; `brains.json` profiles may be keyed by a
+  passing step (`longShort`, `longRushes`); the one-back 1-3-6 is a shape step (never an AI committee's pick); the toss
+  setting decides the captain's call on both engines. The default tactic stays bit for bit (no engine version bump).
+  Effects per step: `TacticEcsEffectTest`. Not yet: allowed planned moves (no step names any).
+- **Familiarity and cohesion (TAC-08, `ecs-0.42`)**: `engine.team.Understanding` reads both at kick-off for every club
+  (a club's first match seeds its identity tactic and first eleven at the neutral point 60/60, so a new game plays as
+  before) into a `SideUnderstanding` frozen on the match (`Match.understanding`, replay-safe). Instant: attack/defence
+  at most -6% / +2% and a wider or narrower form range (`options.json` `understanding`); combined marking hangs on the
+  backs' and half-backs' cohesion, combination passing on the forwards'. ECS (`TeamUnderstanding`): pass noise by the
+  pair's cohesion, confusion spells by the familiarity of the tactic in force (each bench order at its own, C8; the best
+  leader protects), combined-marking duties and the offside line by the backs' cohesion (`AiParams`/`ActionParams`
+  `understanding*`, ticks.json tuning). Report: `MatchWhy` lost_places / want_understanding / new_backs / settled.
+  Tests: `TacticUnderstandingTest`, `TacticUnderstandingEffectTest` (slow); calibration advisory in the contract test.
 - **Instant (Classic mode and fallback)**: attack/defence multipliers per setting, conditional factors (wind, mud), a
   variance term, half-specific factors, counters against the opponent's settings.
 - **Other legacy modes**: the same multipliers through `TeamStrength`.

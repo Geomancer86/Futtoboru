@@ -110,17 +110,6 @@
     "notes": "R-563. Unofficial wartime league that replaced the suspended Irish League after 1914-15; 1915-16 six clubs, 18 September to 27 November 1915, 30 matches, all in Belfast (Wikipedia). Belfast Celtic did not play that season."
   },
   {
-    "id": "scottish-league",
-    "name": "Scottish League Division One",
-    "longName": "The Scottish Football League, Division One",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Football_League",
-      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
-    ],
-    "notes": "R-563. Continued through the First World War 'with the aim of maintaining morale' (Wikipedia); Division Two was not played from 1915-16. 20 clubs in 1915-16."
-  },
-  {
     "id": "football-league-lancashire-subsidiary-north",
     "name": "Football League Lancashire Section, Subsidiary Tournament, Northern Division",
     "longName": "Football League Lancashire Section, Subsidiary Tournament, Northern Division (wartime)",

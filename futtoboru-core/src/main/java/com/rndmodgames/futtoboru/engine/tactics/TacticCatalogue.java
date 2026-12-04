@@ -69,7 +69,8 @@ public final class TacticCatalogue {
     /** One notched step of a setting. */
     public record Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
             Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
-            TeamInstruction instruction, Instant instant, Ecs ecs) {
+            TeamInstruction instruction, Instant instant, Ecs ecs, String eraFrom, String eraUntil, String gateKey,
+            boolean needsEngine) {
 
         /** "setting:step", the form the counter table and the ordinal map use. */
         public String ref() {
@@ -80,6 +81,11 @@ public final class TacticCatalogue {
         public boolean allowedIn(int seasonStart) {
             return (fromSeason == null || seasonStart >= fromSeason)
                     && (untilSeason == null || seasonStart <= untilSeason);
+        }
+
+        /** TAC-13: true when the step has an era gate (a first or last season). */
+        public boolean eraGated() {
+            return fromSeason != null || untilSeason != null;
         }
     }
 
@@ -116,6 +122,37 @@ public final class TacticCatalogue {
         }
     }
 
+    /**
+     * TAC-08 (producer C5/C6): what familiarity and cohesion do to the instant result. Each reading (0..1) is scored
+     * against its neutral point: below it the score runs 0..-1 (at 0), above it 0..+1 (at 1). A side's attack moves by
+     * the familiarity score and the forwards' cohesion score (times {@code combinationWeight} when the passing game is
+     * combination or long-and-short, {@code otherPassingWeight} otherwise), its defence by the familiarity score and the
+     * backs' and half-backs' cohesion score (times {@code combinedWeight} with combined marking,
+     * {@code independentWeight} otherwise): {@code loss*} per unit of a negative score, {@code lift*} per unit of a
+     * positive one; each multiplier is kept within {@code [1 - cap, 1 + liftCap]} (C6: about 6% of team strength, a
+     * settled side gains only a little). Variance: {@code varianceLoss} per unit of the mean negative score widens the
+     * form range, {@code varianceLift} per unit of the mean positive score narrows it (C5: an unsettled side is less
+     * predictable). At the neutral points everything is exactly neutral. {@code reportBelow}: a score under minus this
+     * gets a line in the match report. Placeholders (D30).
+     */
+    public record Understanding(double neutralFamiliarity, double neutralCohesion, double lossFamiliarity,
+            double lossCohesion, double liftFamiliarity, double liftCohesion, double cap, double liftCap,
+            double varianceLoss, double varianceLift, double combinationWeight, double otherPassingWeight,
+            double combinedWeight, double independentWeight, double reportBelow) {
+
+        /** No effect at all (a catalogue without an {@code understanding} block). */
+        public static final Understanding NONE = new Understanding(0.6, 0.6, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1);
+
+        /** The score of a reading against its neutral point: -1 at 0, 0 at the point, +1 at 1. */
+        public static double score(double reading, double neutral) {
+            if (reading == neutral) {
+                return 0.0;
+            }
+            return reading < neutral ? (neutral <= 0 ? 0 : (reading - neutral) / neutral)
+                    : (neutral >= 1 ? 0 : (reading - neutral) / (1 - neutral));
+        }
+    }
+
     /** A side playing {@code side} against an opponent playing {@code opponent} gets these factors. */
     public record Counter(String id, String side, String opponent, Factors factors) {
     }
@@ -126,10 +163,12 @@ public final class TacticCatalogue {
     private final Map<String, Setting> settings;
     private final Map<String, PlaceNote> notes;
     private final List<Counter> counters;
+    private final Understanding understanding;
 
     private TacticCatalogue(double instantCap, List<String> knobs, List<Group> groups, Map<String, Setting> settings,
-            Map<String, PlaceNote> notes, List<Counter> counters) {
+            Map<String, PlaceNote> notes, List<Counter> counters, Understanding understanding) {
         this.instantCap = instantCap;
+        this.understanding = understanding != null ? understanding : Understanding.NONE;
         this.knobs = List.copyOf(knobs);
         this.groups = List.copyOf(groups);
         this.settings = Collections.unmodifiableMap(new LinkedHashMap<>(settings));
@@ -158,6 +197,11 @@ public final class TacticCatalogue {
     /** Most an instant attack or defence multiplier may move from 1 once all steps are multiplied. */
     public double instantCap() {
         return instantCap;
+    }
+
+    /** TAC-08: the familiarity and cohesion effect numbers ({@link Understanding#NONE} when the block is absent). */
+    public Understanding understanding() {
+        return understanding;
     }
 
     /** The ECS knob names a step may move. */
@@ -266,13 +310,29 @@ public final class TacticCatalogue {
             counters.add(new Counter(c.getString("id"), c.getString("side"), c.getString("opponent"),
                     new Factors(c.getDouble("attack", 1.0), c.getDouble("defence", 1.0))));
         }
-        TacticCatalogue out = new TacticCatalogue(cap, knobs, groups, settings, notes, counters);
+        TacticCatalogue out = new TacticCatalogue(cap, knobs, groups, settings, notes, counters,
+                understanding(root.get("understanding")));
         for (Counter c : counters) {
             if (out.step(c.side()) == null || out.step(c.opponent()) == null) {
                 throw new IllegalArgumentException("tactics/options.json: counter " + c.id() + " names an unknown step");
             }
         }
         return out;
+    }
+
+    /** TAC-08: the {@code understanding} block (absent: no effect). */
+    private static Understanding understanding(JsonValue u) {
+        if (u == null) {
+            return Understanding.NONE;
+        }
+        Understanding d = Understanding.NONE;
+        return new Understanding(u.getDouble("neutralFamiliarity", d.neutralFamiliarity()),
+                u.getDouble("neutralCohesion", d.neutralCohesion()), u.getDouble("lossFamiliarity", 0),
+                u.getDouble("lossCohesion", 0), u.getDouble("liftFamiliarity", 0), u.getDouble("liftCohesion", 0),
+                u.getDouble("cap", 0), u.getDouble("liftCap", 0), u.getDouble("varianceLoss", 0),
+                u.getDouble("varianceLift", 0), u.getDouble("combinationWeight", 1),
+                u.getDouble("otherPassingWeight", 1), u.getDouble("combinedWeight", 1),
+                u.getDouble("independentWeight", 1), u.getDouble("reportBelow", 1));
     }
 
     private static Step step(String setting, JsonValue p, List<String> knobs) {
@@ -306,7 +366,8 @@ public final class TacticCatalogue {
                 p.has("untilSeason") && !p.get("untilSeason").isNull() ? p.getInt("untilSeason") : null,
                 shape != null ? TeamShape.valueOf(shape) : null, style != null ? ClubStyle.valueOf(style) : null,
                 instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
-                new Ecs(knobs(ecs, knobs, setting + ":" + id), plans));
+                new Ecs(knobs(ecs, knobs, setting + ":" + id), plans), p.getString("eraFrom", null),
+                p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false));
     }
 
     private static Map<String, Double> knobs(JsonValue ecs, List<String> known, String where) {

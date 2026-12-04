@@ -31,4 +31,20 @@ class UiTooltipsKeysTest {
             LanguageBundleKeysTest.assertKeyInAllBundles(key);
         }
     }
+    /** UX-03: the tips whose keys are built at run time (not seen by the source scan). */
+    @Test
+    void uxTooltipKeysBuiltAtRunTimeExist() throws IOException {
+        for (String key : com.rndmodgames.futtoboru.tables.finances.FinancesScreenTable.TIPPED_LABELS) {
+            LanguageBundleKeysTest.assertKeyInAllBundles("tip_ux_" + key);
+        }
+        for (com.rndmodgames.futtoboru.engine.contracts.RetainedTerms.Action action : com.rndmodgames.futtoboru.engine.contracts.RetainedTerms.Action.values()) {
+            LanguageBundleKeysTest.assertKeyInAllBundles("tip_ux_" + action.key());
+        }
+        for (String id : new String[] { "resume", "skip", "settings", "speed1", "speed2", "speed4", "names", "back" }) {
+            LanguageBundleKeysTest.assertKeyInAllBundles("tip_ux_watch_pausemenu_" + id);
+        }
+        for (String talk : new String[] { "praise", "demand_more", "calm", "rouse", "none" }) {
+            LanguageBundleKeysTest.assertKeyInAllBundles("tip_ux_watch_talk_" + talk);
+        }
+    }
 }

@@ -36,26 +36,60 @@ public final class AwayVenues {
             double spiritsMul, double spreeBase, double fullHouse, List<String> resorts) {
     }
 
-    /** placeholder (D30): a booking above this total (stay and wages made good) goes to the committee, pence */
+    /** placeholder (D30): a booking above this total (stay and wages made good) goes to the committee, pence (code default; TR-1: {@code training/tuning.json}) */
     public static final int COMMITTEE_BAND_PENCE = 6720;
+    private static final String G = "venues";
 
-    private static final List<Tier> TIERS = List.of(
+    /** TR-1: the code defaults of the tiers; {@code training/tuning.json} (group venues) overrides them by era. */
+    static final List<Tier> DEFAULTS = List.of(
             new Tier(INN, 32, 8, 0, 1.0, 1.0, 0.004, 0.05, List.of("a country inn near home")),
             new Tier(SEASIDE, 44, 36, 1, 1.0, 1.6, 0.012, 0.30,
                     List.of("Southport", "Lytham", "Blackpool", "Skegness", "St Anne's")),
             new Tier(SPA, 64, 48, 1, 1.5, 1.2, 0.0025, 0.20, List.of("Matlock", "Buxton", "Harrogate", "Droitwich")));
+
+    private static volatile long builtAt = -1;
+    private static volatile List<Tier> built = DEFAULTS;
+
+    private static Tier tuned(Tier d) {
+        String id = d.weekId();
+        return new Tier(id, (int) Math.round(TrainingTuning.num(G, id + "-per-man-day-pence", d.perManDayPence())),
+                (int) Math.round(TrainingTuning.num(G, id + "-fare-pence", d.farePence())),
+                (int) Math.round(TrainingTuning.num(G, id + "-travel-days", d.travelDays())),
+                TrainingTuning.num(G, id + "-condition-mul", d.conditionMul()),
+                TrainingTuning.num(G, id + "-spirits-mul", d.spiritsMul()),
+                TrainingTuning.num(G, id + "-spree-base", d.spreeBase()),
+                TrainingTuning.num(G, id + "-full-house", d.fullHouse()), d.resorts());
+    }
+
+    private static List<Tier> tierList() {
+        long now = TrainingTuning.stamp();
+        if (now != builtAt) {
+            List<Tier> l = new ArrayList<>();
+            for (Tier d : DEFAULTS) {
+                l.add(tuned(d));
+            }
+            built = List.copyOf(l);
+            builtAt = now;
+        }
+        return built;
+    }
+
+    /** @return the committee band in pence (TR-1: from the data, else {@link #COMMITTEE_BAND_PENCE}) */
+    public static int committeeBandPence() {
+        return (int) Math.round(TrainingTuning.num(G, "committee-band-pence", COMMITTEE_BAND_PENCE));
+    }
 
     private AwayVenues() {
     }
 
     /** @return the tiers, cheapest first */
     public static List<Tier> tiers() {
-        return TIERS;
+        return tierList();
     }
 
     /** @return the tier of that week id, or null */
     public static Tier tier(String weekId) {
-        for (Tier t : TIERS) {
+        for (Tier t : tierList()) {
             if (t.weekId().equals(weekId)) {
                 return t;
             }
@@ -76,7 +110,7 @@ public final class AwayVenues {
     /** @return the weeks on offer, the cheapest tier first */
     public static List<TrainingRules.Week> offers(TrainingRules rules) {
         List<TrainingRules.Week> out = new ArrayList<>();
-        for (Tier t : TIERS) {
+        for (Tier t : tierList()) {
             TrainingRules.Week w = week(rules, t.weekId());
             if (w != null) {
                 out.add(w);
@@ -108,7 +142,7 @@ public final class AwayVenues {
 
     public static double spreeBase(String weekId) {
         Tier t = tier(weekId);
-        return t != null ? t.spreeBase() : 0.004;
+        return t != null ? t.spreeBase() : TrainingTuning.num(G, "default-spree-base", 0.004);
     }
 
     /** @return the resort the booking names (stable for the club and tie) */
@@ -127,13 +161,14 @@ public final class AwayVenues {
     /** @return the tie's weight 0..1 (a later cup round counts more; unknown round 0.5) */
     public static double importance(Match tie) {
         Integer r = tie != null ? tie.getRound() : null;
-        return r == null ? 0.5 : Math.max(0, Math.min(1, r / 5.0));
+        return r == null ? 0.5 : Math.max(0, Math.min(1, r / TrainingTuning.num(G, "importance-rounds", 5.0)));
     }
 
     /** @return the dearest tier the tie's weight asks for (spa from 0.75, seaside from 0.4, else the inn) */
     public static String aiWant(Match tie) {
         double imp = importance(tie);
-        return imp >= 0.75 ? SPA : imp >= 0.4 ? SEASIDE : INN;
+        return imp >= TrainingTuning.num(G, "ai-spa-from", 0.75) ? SPA
+                : imp >= TrainingTuning.num(G, "ai-seaside-from", 0.4) ? SEASIDE : INN;
     }
 
     /**
@@ -147,9 +182,10 @@ public final class AwayVenues {
     /** TR-6a: as {@link #aiPick(Club, Match, int, double)}, the tier the tie asks for moved by the club's profile. */
     public static String aiPick(Club club, Match tie, int days, double purseTimes, String profile) {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        int from = TIERS.indexOf(tier(TrainingProfiles.tierFor(profile, aiWant(tie))));
+        List<Tier> tiers = tierList();
+        int from = tiers.indexOf(tier(TrainingProfiles.tierFor(profile, aiWant(tie))));
         for (int i = from; i >= 0; i--) {
-            Tier t = TIERS.get(i);
+            Tier t = tiers.get(i);
             int total = stayPence(club, t, days) + Training.awayWagesPence(club, days);
             if (balance.compareTo(Shortlists.pounds(total).multiply(BigDecimal.valueOf(purseTimes))) >= 0) {
                 return t.weekId();

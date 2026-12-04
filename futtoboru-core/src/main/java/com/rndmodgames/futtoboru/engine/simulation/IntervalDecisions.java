@@ -15,9 +15,12 @@ import com.rndmodgames.futtoboru.data.IntervalWord;
  * @param awayWord  the away side's word at the interval, or null
  * @param homeCalls the home side's hurt men and what is done with each (never null)
  * @param awayCalls the away side's
+ * @param homeTactic TAC-05: the tactic the home captain's book puts in force for the second half, null: unchanged
+ * @param awayTactic TAC-05: the away side's
  */
 public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
-        Map<Long, HurtCall> awayCalls) {
+        Map<Long, HurtCall> awayCalls, com.rndmodgames.futtoboru.data.Tactic homeTactic,
+        com.rndmodgames.futtoboru.data.Tactic awayTactic) {
 
     /** Nothing decided at the interval. */
     public static final IntervalDecisions NONE = new IntervalDecisions(null, null);
@@ -25,6 +28,12 @@ public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Ma
     public IntervalDecisions {
         homeCalls = homeCalls == null ? Map.of() : Map.copyOf(homeCalls);
         awayCalls = awayCalls == null ? Map.of() : Map.copyOf(awayCalls);
+    }
+
+    /** MATCH-03: the words and the hurt men's calls, no tactic changed. */
+    public IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
+            Map<Long, HurtCall> awayCalls) {
+        this(homeWord, awayWord, homeCalls, awayCalls, null, null);
     }
 
     /** MATCH-02: the words alone, nobody's hurt man decided. */

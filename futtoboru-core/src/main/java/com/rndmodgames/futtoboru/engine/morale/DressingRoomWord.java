@@ -24,9 +24,16 @@ public final class DressingRoomWord {
     public static final String STEADY = "steady";
     public static final String MORE = "more";
     public static final String TOWN = "town";
+    /** RIV-01b: the word only a derby offers, "for the town" (spirits only, with a sting on a draw or a defeat). */
+    public static final String DERBY = "derby";
 
     /** The four choices, in the order the card shows them. */
     public static final List<String> KINDS = List.of(NOTHING, STEADY, MORE, TOWN);
+
+    /** RIV-01b: the spirits rules (morale/rules.json) of the derby word: a win, a draw, a defeat (placeholders). */
+    static final String DERBY_WIN_RULE = "derby-word-win";
+    static final String DERBY_DRAW_RULE = "derby-word-draw";
+    static final String DERBY_LOSS_RULE = "derby-word-loss";
 
     /** Spirits per man of the eleven: [win, draw, loss] by word (placeholders, D30). */
     static final double[] STEADY_EFFECT = { 0.5, 0.5, 1.5 };
@@ -44,7 +51,29 @@ public final class DressingRoomWord {
 
     /** @return true when {@code kind} is one of the four */
     public static boolean isKind(String kind) {
-        return kind != null && KINDS.contains(kind);
+        return kind != null && (KINDS.contains(kind) || DERBY.equals(kind));
+    }
+
+    /** RIV-01b: the words the card offers: the four, and "for the town" on a derby only. */
+    public static List<String> kindsFor(boolean derby) {
+        if (!derby) {
+            return KINDS;
+        }
+        List<String> out = new ArrayList<>(KINDS);
+        out.add(DERBY);
+        return out;
+    }
+
+    /**
+     * RIV-01b: {@link #choose} for a match of the save: the derby word is kept only when the match is a derby.
+     *
+     * @return false as {@link #choose}, and when the word is the derby word and the match is no derby
+     */
+    public static boolean chooseIn(SaveGame game, Match match, Club club, String kind) {
+        if (DERBY.equals(kind) && !com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, match)) {
+            return false;
+        }
+        return choose(match, club, kind);
     }
 
     /**
@@ -91,6 +120,7 @@ public final class DressingRoomWord {
             case STEADY -> STEADY_EFFECT;
             case MORE -> MORE_EFFECT;
             case TOWN -> TOWN_EFFECT;
+            case DERBY -> derbyRow();
             default -> null;
         };
         if (row == null) {
@@ -104,6 +134,11 @@ public final class DressingRoomWord {
             d /= 1.0 + STALE * repeats; // no stacking the same speech every week: a lift wears thin, a sting does not
         }
         return d;
+    }
+
+    private static double[] derbyRow() {
+        java.util.Map<String, Double> r = Spirits.rules();
+        return new double[] { r.get(DERBY_WIN_RULE), r.get(DERBY_DRAW_RULE), r.get(DERBY_LOSS_RULE) };
     }
 
     /** How a word went down with the men, for the hub and the trainer's note. */

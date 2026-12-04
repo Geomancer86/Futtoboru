@@ -174,11 +174,14 @@ public final class WeeklyPaper {
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
-                "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
+                "paper_tp_big_win", "paper_tp_derby", "paper_derby", "paper_derby_win", "paper_derby_draw",
+                "paper_derby_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
+                "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
-                "paper_else_signing", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
+                "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
+                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
@@ -226,6 +229,7 @@ public final class WeeklyPaper {
             out.append(resultLine(facts.get(i))).append('\n');
         }
         house(out, week, facts);
+        derbyHeadline(out, own, week, facts);
         table(out, league, own);
         leading(out, league);
         systems(out, league);
@@ -542,6 +546,34 @@ public final class WeeklyPaper {
         }
     }
 
+    /**
+     * RIV-01b: when the player's club played a derby in the week, its result as the paper's headline and a line on how
+     * the terraces took it (the mood word of the club's supporters, FAN-01). Nothing when it played none.
+     */
+    private void derbyHeadline(StringBuilder out, Club own, List<Match> week, List<MatchFacts> facts) {
+        for (int i = 0; i < week.size(); i++) {
+            Match m = week.get(i);
+            if (own.getId() == null || !(own.getId().equals(m.getHomeClubId()) || own.getId().equals(m.getAwayClubId()))
+                    || !com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m)) {
+                continue;
+            }
+            MatchFacts f = facts.get(i);
+            boolean home = own.getId().equals(m.getHomeClubId());
+            int mine = home ? f.homeGoals() : f.awayGoals();
+            int theirs = home ? f.awayGoals() : f.homeGoals();
+            String result = mine > theirs ? "win" : mine == theirs ? "draw" : "loss";
+            out.append('\n');
+            section(out, "paper_derby");
+            out.append(t("paper_derby_" + result, own.getName(), home ? f.away() : f.home(), mine, theirs)).append('\n');
+            if (own.getSupporters() != null) {
+                out.append(t("paper_derby_mood_" + result,
+                        t(com.rndmodgames.futtoboru.engine.fans.Supporters.bandKey(own.getSupporters().getMood()))))
+                        .append('\n');
+            }
+            return;
+        }
+    }
+
     // ------------------------------------------------------------------------------------------- talking points
 
     /** Up to four points from the week's events and ratings, one of each kind, the weightiest kinds first. */
@@ -697,7 +729,7 @@ public final class WeeklyPaper {
         // NP-04: a paper with more appetite for gossip prints more of the same stored lines (never an invented one)
         List<String> lines = new ArrayList<>();
         for (String line : new String[] { lampLine(from), signingLine(own, from), meetingLine(own, from),
-                secretaryMoveLine(from), otherResult(own, week, facts) }) {
+                secretaryMoveLine(from), tacticChangeLine(own, from), otherResult(own, week, facts) }) {
             if (line != null && lines.size() < paper.gossipLines()) {
                 lines.add(line);
             }
@@ -751,16 +783,26 @@ public final class WeeklyPaper {
         List<String> lines = new ArrayList<>();
         boolean favoured = false;
         boolean needled = false;
+        Club own = game.getCurrentClub();
+        PressRelations.Stance stance = own == null ? PressRelations.Stance.PLAIN
+                : PressRelations.stance(own, paper.id(), PressRules.current());
         for (int i = 0; i < week.size() && !(favoured && needled); i++) {
             Match m = week.get(i);
             MatchFacts f = facts.get(i);
             String home = clubData(m.getHomeClubId());
             String away = clubData(m.getAwayClubId());
-            if (!favoured && (has(paper.favours(), home) || has(paper.favours(), away))) {
-                lines.add(houseLine(m, f, has(paper.favours(), home), false));
+            // PRESS-01: a paper warm to the player's club favours it, one soured against it needles it
+            boolean ownHome = own != null && own.getId() != null && own.getId().equals(m.getHomeClubId());
+            boolean ownAway = own != null && own.getId() != null && own.getId().equals(m.getAwayClubId());
+            boolean fav = has(paper.favours(), home) || has(paper.favours(), away)
+                    || ((ownHome || ownAway) && stance == PressRelations.Stance.SOFT);
+            boolean nee = has(paper.needles(), home) || has(paper.needles(), away)
+                    || ((ownHome || ownAway) && stance == PressRelations.Stance.SHARP);
+            if (!favoured && fav) {
+                addLine(lines, houseLine(m, f, has(paper.favours(), home) || ownHome, false));
                 favoured = true;
-            } else if (!needled && (has(paper.needles(), home) || has(paper.needles(), away))) {
-                lines.add(houseLine(m, f, has(paper.needles(), home), true));
+            } else if (!needled && nee) {
+                addLine(lines, houseLine(m, f, has(paper.needles(), home) || ownHome, true));
                 needled = true;
             }
         }
@@ -784,9 +826,18 @@ public final class WeeklyPaper {
                 : mine > theirs ? (needle ? paper.phrasesNeedleWin() : paper.phrasesWin())
                         : (needle ? paper.phrasesNeedleLoss() : paper.phrasesLoss());
         String phrase = paper.pick(set, Objects.hash(paper.id(), m.getId()));
+        if (phrase.isEmpty()) {
+            return null; // a paper with no house phrase for this outcome says nothing
+        }
         String result = phrase.replace("{0}", club).replace("{1}", String.valueOf(mine)).replace("{2}", other)
                 .replace("{3}", String.valueOf(theirs));
         return t("paper_house_row", result);
+    }
+
+    private static void addLine(List<String> lines, String line) {
+        if (line != null) {
+            lines.add(line);
+        }
     }
 
     private static boolean has(List<String> ids, String id) {
@@ -839,6 +890,26 @@ public final class WeeklyPaper {
      * JOB-02: the first AI secretary's move of the week between two clubs (earliest, then lowest man id), from the
      * stored move: "Mr Smith leaves Bolton for Everton; Bolton's committee seeks a secretary."
      */
+    /**
+     * TAC-11: another club that gave up its passing game in the week after a poor run ("Everton are said to have given
+     * up the long-and-short game"); the earliest, then the lowest club id.
+     */
+    private String tacticChangeLine(Club own, LocalDate from) {
+        Club pick = null;
+        for (Club c : game.getAllClubs()) {
+            if (c == null || c.getId() == null || c.getId().equals(own.getId()) || c.getIdentityGivenUp() == null
+                    || !inWeek(c.getIdentityChanged(), from)) {
+                continue;
+            }
+            if (pick == null || c.getIdentityChanged().isBefore(pick.getIdentityChanged())
+                    || c.getIdentityChanged().equals(pick.getIdentityChanged()) && c.getId() < pick.getId()) {
+                pick = c;
+            }
+        }
+        return pick == null ? null
+                : t("paper_else_tactic_change", pick.getName(), t("paper_game_" + pick.getIdentityGivenUp()));
+    }
+
     private String secretaryMoveLine(LocalDate from) {
         com.rndmodgames.futtoboru.data.jobs.SecretaryMove pick = null;
         for (com.rndmodgames.futtoboru.data.jobs.SecretaryMove m : game.getSecretaryMoves()) {

@@ -779,7 +779,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     
                     // Generate fixtures (ALL-01a: from the league's own season start)
                     LocalDateTime seasonStart = seasonStartFor(league);
-                    LocalDateTime seasonEnd = getSeasonEndDate(seasonStart);
+                    LocalDateTime seasonEnd = getSeasonEndDate(league, seasonStart);
                     Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season dates: " + seasonStart + " to " + seasonEnd);
                     List<com.rndmodgames.futtoboru.data.Match> fixtures = 
                         fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
@@ -816,9 +816,31 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Get season end date (typically 9 months after start, around May/June)
      */
-    private LocalDateTime getSeasonEndDate(LocalDateTime seasonStart) {
-        // P2-11: the league's last match day of the era calendar (mid-April)
-        return SeasonCalendar.forDate(seasonStart).leagueEnd();
+    private LocalDateTime getSeasonEndDate(League league, LocalDateTime seasonStart) {
+        // P2-11: the league's last match day of the era calendar (mid-April); SCO-1890: its own country's calendar
+        return SeasonCalendar.forDate(seasonStart.toLocalDate(), league.getCountryDataId()).leagueEnd();
+    }
+
+    /** SCO-1890: true when the league plays on a calendar of its own country (Scotland), not England's. */
+    private static boolean ownCalendar(League league) {
+        return league != null
+                && com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(league.getCountryDataId());
+    }
+
+    /**
+     * SCO-1890: the season a new edition of the league is generated for today: England's leagues the current year (as
+     * before); a league on its own calendar the country's season of today (Scotland turns on 1 June).
+     */
+    private static int nextSeasonYear(League league, LocalDateTime currentDate) {
+        return ownCalendar(league)
+                ? SeasonCalendar.startYearOf(currentDate.toLocalDate(), league.getCountryDataId())
+                : currentDate.getYear();
+    }
+
+    /** SCO-1890: the name fragment of a season of the league ("1891-92"; a calendar-year country's "1891"). */
+    private static String seasonLabel(League league, int startYear) {
+        return ownCalendar(league) ? SeasonCalendar.forSeason(startYear, league.getCountryDataId()).label()
+                : com.rndmodgames.futtoboru.data.Season.label(startYear);
     }
     
     /**
@@ -2197,8 +2219,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
     private boolean needsNextSeasonGeneration(League league, LocalDateTime currentDate) {
         // Find if an edition for the upcoming year already exists
-        int nextYear = currentDate.getYear();
-        String nextSeasonNameFragment = com.rndmodgames.futtoboru.data.Season.label(nextYear); // "1899-00", not "1899-0"
+        int nextYear = nextSeasonYear(league, currentDate);
+        String nextSeasonNameFragment = seasonLabel(league, nextYear); // "1899-00", not "1899-0"
+        // SCO-1890: a league on its own calendar rolls over on its own day (Scotland: 1 June), not England's
+        if (ownCalendar(league) && currentDate.toLocalDate().isBefore(
+                SeasonCalendar.forSeason(nextYear - 1, league.getCountryDataId()).rolloverDay())) {
+            return false;
+        }
 
         for (CompetitionEdition edition : league.getEditions()) {
             // LOAD-02: a data edition of a season other than the start season is reference (D17), never the
@@ -2218,11 +2245,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         CompetitionEdition nextEdition = new CompetitionEdition();
         nextEdition.setId(ids().nextId());
-        int startYear = currentDate.getYear();
-        nextEdition.setName(league.getName() + " " + com.rndmodgames.futtoboru.data.Season.label(startYear));
-        
-        nextEdition.setStartDate(nextSeasonStart(startYear));
-        nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
+        int startYear = nextSeasonYear(league, currentDate);
+        nextEdition.setName(league.getName() + " " + seasonLabel(league, startYear));
+
+        if (ownCalendar(league)) { // SCO-1890: the season on its country's calendar (Scotland: August to May)
+            SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
+            nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
+            nextEdition.setEndDate(own.leagueEnd());
+        } else {
+            nextEdition.setStartDate(nextSeasonStart(startYear));
+            nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
+        }
         
         // The League's clubs now (G-08: after the re-election vote, if there was one), not a copy of the last season
         if (league.getLeagueClubs() != null) {

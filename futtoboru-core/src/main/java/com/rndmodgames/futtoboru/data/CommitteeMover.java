@@ -14,6 +14,9 @@ public class CommitteeMover implements Serializable {
 
     public static final String WIN = "win";
     public static final String DEFEAT = "defeat";
+    /** RIV-01b: the extra weight of a result against a rival (the match's own mover is kept too) */
+    public static final String DERBY_WIN = "derby_win";
+    public static final String DERBY_DEFEAT = "derby_defeat";
     public static final String HEAVY_DEFEAT = "heavy_defeat";
     public static final String PLACE_BELOW = "place_below";
     public static final String PLACE_ON = "place_on";

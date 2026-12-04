@@ -80,6 +80,17 @@ public class ClubExpenses implements Serializable {
     /**
      * Metadata for calculation context
      */
+    /** VH-4b: what a one-off record was for (MEDICAL, FINE), so the finance screen can name it; null otherwise. */
+    private String tag;
+
+    public String getTag() {
+        return tag;
+    }
+
+    public void setTag(String tag) {
+        this.tag = tag;
+    }
+
     private Integer rosterSize; // For scaling calculations
     private Integer stadiumCapacity; // For scaling calculations
     private BigDecimal stadiumValue; // For maintenance calculations

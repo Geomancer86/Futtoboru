@@ -37,10 +37,11 @@ public final class DrinkRumourActions {
         }
         VisTable t = new VisTable(true);
         if (!d.isOpen()) {
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(switch (d.getAnswer()) {
-                case "WORD" -> "rumour_done_word";
-                case "WATCH" -> "rumour_done_watch";
-                default -> "rumour_done_ignore";
+            String pre = d.isHealth() ? "health_rumour_done_" : "rumour_done_"; // VH-6b
+            VisLabel done = new VisLabel(LanguageModLoader.getValue(pre + switch (d.getAnswer()) {
+                case "WORD" -> "word";
+                case "WATCH" -> "watch";
+                default -> "ignore";
             }));
             done.setName(DONE);
             t.add(done).left();
@@ -48,7 +49,7 @@ public final class DrinkRumourActions {
         }
         t.add(new VisLabel(LanguageModLoader.getValue("rumour_trust_label"))).left();
         t.add(new VisLabel(LanguageModLoader.getValue(DrinkRumours.trustKey(d.getTrust())))).left();
-        t.add(new StarRating(DrinkRumours.trustRating(d.getTrust()))).left().row();
+        t.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(DrinkRumours.trustRating(d.getTrust()))).left().row();
         for (DrinkRumours.Answer a : DrinkRumours.Answer.values()) {
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(switch (a) {
                 case WORD -> "rumour_word";
@@ -65,10 +66,11 @@ public final class DrinkRumourActions {
                 }
             });
             t.add(b).left().fillX();
-            VisLabel why = new VisLabel(LanguageModLoader.getValue(switch (a) {
-                case WORD -> "rumour_why_word";
-                case WATCH -> "rumour_why_watch";
-                default -> "rumour_why_ignore";
+            String whyPre = d.isHealth() ? "health_rumour_why_" : "rumour_why_";
+            VisLabel why = new VisLabel(LanguageModLoader.getValue(whyPre + switch (a) {
+                case WORD -> "word";
+                case WATCH -> "watch";
+                default -> "ignore";
             }));
             why.setColor(UiTheme.color("text.secondary"));
             t.add(why).left().colspan(2).row();

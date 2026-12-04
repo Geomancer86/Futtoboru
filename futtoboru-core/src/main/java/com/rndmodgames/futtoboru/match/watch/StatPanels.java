@@ -104,6 +104,7 @@ public final class StatPanels {
         title.setFontScale(UiTheme.fontScale("subheading.minor"));
         title.setEllipsis(true);
         VisTextButton close = new VisTextButton(LanguageModLoader.getValue("watch_panel_hide"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(close, "tip_ux_panel_hide");
         close.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -164,6 +165,7 @@ public final class StatPanels {
         }
         VisTextButton reset = new VisTextButton(LanguageModLoader.getValue("watch_panels_reset"));
         reset.setName("stat-panels-reset");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(reset, "tip_ux_panels_reset");
         reset.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

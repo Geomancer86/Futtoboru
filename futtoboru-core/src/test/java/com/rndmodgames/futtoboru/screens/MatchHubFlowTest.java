@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.tables.match.preview.CaptainOrders;
+import com.rndmodgames.futtoboru.engine.fans.Derbies;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -376,6 +377,23 @@ class MatchHubFlowTest {
             frame(screen);
             assertEquals(had, club.getTeamSheet().getShape());
 
+            // TAC-04: the boxes edit the tactic in force; the card names it and opens the tactic sheet
+            assertEquals(had, com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club).getShape(),
+                    "the tactic in force follows the shape box");
+            assertEquals(other, com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club).legacyStyle(),
+                    "and the style box");
+            assertNotNull(root.findActor(MatchPreviewScreenTable.ORDERS_TACTIC_NAME), "the tactic box");
+            press((Button) root.findActor(MatchPreviewScreenTable.ORDERS_TACTIC_SHEET_NAME));
+            frame(screen);
+            assertEquals(GameScreenId.TACTICS, current(), "the tactic sheet opens from the orders card");
+            assertNotNull(root.findActor(com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable.NAME));
+            menu.showMatchPreview(match);
+            frame(screen);
+            if (root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME) == null) {
+                press(stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS));
+                frame(screen);
+            }
+
             // MATCH-02: the standing order for the change of ends, kept on the sheet, the captain answers it
             ((VisSelectBox<StandingOrder>) root.findActor(MatchPreviewScreenTable.ORDERS_STANDING_NAME))
                     .setSelected(StandingOrder.AHEAD_TIGHT);
@@ -550,6 +568,61 @@ class MatchHubFlowTest {
             match.setHomeWord(null);
             match.setAwayWord(null);
             screen.dispose();
+        }
+    }
+
+    /**
+     * RIV-01b: on a derby the word card offers a fifth word, "for the town", and a press keeps it on the match; on a
+     * match that is no derby the card keeps its four words and no derby button.
+     */
+    @Test
+    void theDerbyWordIsOnTheCardOnlyOnADerby() {
+        Club preston = game.getCurrentClub();
+        Match derby = null;
+        for (Match m : preston.getScheduledMatches()) {
+            if (m != null && m.getHomeClubId() != null && m.getAwayClubId() != null && m.getMatchDateTime() != null
+                    && !Boolean.TRUE.equals(m.getIsPlayed()) && Derbies.isDerby(game, m)) {
+                derby = m;
+                break;
+            }
+        }
+        assertNotNull(derby, "Preston have a derby to come");
+        Match plain = nextMatch(preston);
+        for (Match m : new Match[] { derby, plain }) {
+            boolean isDerby = m == derby;
+            game.setGameDate(m.getMatchDateTime().toLocalDate().atTime(8, 0));
+            application.getSession().navigation().reset();
+            MainGameScreen screen = new MainGameScreen(application);
+            try {
+                screen.resize(1280, 720);
+                frame(screen);
+                MainMenuManager menu = screen.menuManager;
+                menu.openMenuEntry(GameScreenId.HOME);
+                menu.showMatchPreview(m);
+                frame(screen);
+                press(stepButton(screen, MatchHub.Step.WORD_TO_MEN));
+                frame(screen);
+                assertNotNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CARD_NAME), "the card");
+                Button town = screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CHOICE_NAME
+                        + DressingRoomWord.DERBY);
+                if (!isDerby) {
+                    assertNull(town, "no derby word on a plain match");
+                    continue;
+                }
+                assertNotNull(town, "the derby word");
+                assertNotNull(labelStartingWith(screen.stage().getRoot(),
+                        LanguageModLoader.getValue(DressingRoomWord.effectKey(DressingRoomWord.DERBY))),
+                        "it says what it does");
+                press(town);
+                frame(screen);
+                assertEquals(DressingRoomWord.DERBY, DressingRoomWord.wordOf(m, preston));
+                assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.format("hub_word_said",
+                        LanguageModLoader.getValue("word_name_derby"))), "named on the hub");
+            } finally {
+                m.setHomeWord(null);
+                m.setAwayWord(null);
+                screen.dispose();
+            }
         }
     }
 

@@ -54,6 +54,11 @@ public final class Influenza {
     static final double CONDITION_MID = 60;
     static final double CONDITION_MIN = 0.5;
     static final double CONDITION_MAX = 1.5;
+    /** VH-4b placeholder (D30): the chance in a big town (crowded streets, works, tenements) over the country's. */
+    static final double TOWN_FACTOR = 1.25;
+    /** VH-4b placeholder (D30): the pool regions that are towns (the rest are country and small-town clubs). */
+    public static final java.util.Set<String> TOWNS = java.util.Set.of("london", "birmingham", "liverpool", "lancashire",
+            "sheffield", "derby-nottingham", "stoke", "north-east", "scotland-west");
 
     /** A club's region for the waves: the pool region's data id and its name (the why line says it). */
     public record Place(String id, String name) {
@@ -126,7 +131,7 @@ public final class Influenza {
     }
 
     /** The club's pool region (CandidatePools), or null. */
-    static Place placeOf(Club club) {
+    public static Place placeOf(Club club) {
         PoolRegion r = CandidatePools.regionOf(club);
         return r == null ? null : new Place(r.dataId(), r.name());
     }
@@ -155,7 +160,7 @@ public final class Influenza {
                 if (place == null || !wave.inRegion(place.id(), day) || club.getPlayers() == null) {
                     continue;
                 }
-                List<Player> struck = strike(club, wave, day,
+                List<Player> struck = strike(club, wave, day, place,
                         root.fork("influenza:" + wave.id() + ":" + club.getId() + ":" + day));
                 all.addAll(struck);
                 if (messages != null && club == game.getCurrentClub()) {
@@ -191,6 +196,13 @@ public final class Influenza {
 
     /** One club's day under a wave: a draw per man in squad order; at least eleven stay fit. */
     static List<Player> strike(Club club, Wave wave, LocalDate day, RandomSource rng) {
+        return strike(club, wave, day, null, rng);
+    }
+
+    /** VH-4b: as above, worse in a town than in the country. */
+    static List<Player> strike(Club club, Wave wave, LocalDate day, Place place, RandomSource rng) {
+        double town = place != null && TOWNS.contains(place.id())
+                ? VicesTuning.num("influenza", "town-factor", TOWN_FACTOR) : 1.0;
         List<Player> struck = new ArrayList<>();
         int fit = 0;
         for (Player p : club.getPlayers()) {
@@ -204,7 +216,7 @@ public final class Influenza {
             }
             double draw = rng.nextDouble();
             boolean available = Availability.isAvailable(p);
-            if (draw >= chance(wave, p, day) || available && fit <= Availability.SIDE) {
+            if (draw >= chance(wave, p, day) * town || available && fit <= Availability.SIDE) {
                 continue;
             }
             int days = Constitution.scaleDays(p, wave.minDays() + rng.nextInt(wave.maxDays() - wave.minDays() + 1));
@@ -226,6 +238,7 @@ public final class Influenza {
         m.put("condition-mid", (double) CONDITION_MID);
         m.put("condition-min", (double) CONDITION_MIN);
         m.put("condition-max", (double) CONDITION_MAX);
+        m.put("town-factor", TOWN_FACTOR);
         return m;
     }
 

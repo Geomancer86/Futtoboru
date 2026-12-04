@@ -2064,5 +2064,573 @@
       "jabez-cooper-1868": { "position": "full-back", "source": "placeholder" },
       "bernard-baker-1862": { "position": "half-back", "source": "placeholder" }
     }
+  },
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "james-fleming-1865",
+      "andrew-cuthbertson-1865",
+      "david-cuthbertson-1865",
+      "james-johnston-1865",
+      "james-bowie-1865",
+      "john-reid-1865",
+      "alex-wallace-1865",
+      "thomas-nicol-1865",
+      "peter-mclaren-1865",
+      "robert-buchanan-1865",
+      "john-bonnar-1865",
+      "bob-barr-1865",
+      "john-mcintyre-abercorn-1865",
+      "william-clark-abercorn-1865",
+      "john-k-black-abercorn-1865",
+      "james-fulton-abercorn-1865",
+      "george-buchanan-abercorn-1865",
+      "john-goudie-abercorn-1865",
+      "john-paterson-abercorn-1865",
+      "alex-inglis-abercorn-1865",
+      "archie-mcauley-abercorn-1865",
+      "william-fulton-abercorn-1865",
+      "alex-martin-abercorn-1865",
+      "john-allander-abercorn-1865"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(football) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "cambuslang",
+    "ground": "whitefield-park",
+    "players": [
+      "sydney-ross-1865",
+      "william-smith-1865-2",
+      "james-collins-1865",
+      "john-russell-1865",
+      "andrew-jackson-1865",
+      "jimmy-jamieson-1865",
+      "james-low-1865",
+      "john-buchanan-1865",
+      "allan-maxwell-1865",
+      "hugh-gourlay-1865",
+      "robert-brown-1865",
+      "archibald-scoular-1865",
+      "robert-guy-1865",
+      "james-ramsay-1865",
+      "ebenezer-white-1864",
+      "philip-walker-1864"
+    ],
+    "positions": {
+      "ebenezer-white-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "philip-walker-1864": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ebenezer-white-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "philip-walker-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Cambuslang line-ups on the London Hearts pages (14 Feb, 2 May 1891). Not the full squad. Sources: https://londonhearts.com/scores/games/189102141.html, https://londonhearts.com/scores/games/189105021.html.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "james-bell-1865",
+      "jerry-reynolds-1867",
+      "mick-mckeown-1865",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "james-mclaren-1865",
+      "john-madden-1865",
+      "peter-dowds-1871",
+      "michael-dunbar-1865",
+      "bernard-crossan-1865",
+      "patrick-gallacher-1865",
+      "james-boyle-1865",
+      "john-campbell-1872",
+      "jacob-shaw-1868",
+      "ernest-ward-1866",
+      "jabez-martin-1862"
+    ],
+    "positions": {
+      "jacob-shaw-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ernest-ward-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jabez-martin-1862": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jacob-shaw-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ernest-ward-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jabez-martin-1862": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: 3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html. | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1890-91: at West Bromwi) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "cowlairs",
+    "ground": "gourlay-park",
+    "players": [
+      "thomas-duff-1865",
+      "william-mcleod-1865",
+      "james-masterton-1865",
+      "james-mcpherson-1865",
+      "james-binks-1865",
+      "andrew-dickson-1865",
+      "thomas-henderson-1865",
+      "andrew-bishop-1865",
+      "thomas-lyle-1865",
+      "john-shanks-1865",
+      "christopher-wright-1864",
+      "emanuel-lee-1867",
+      "job-lee-1863",
+      "reuben-taylor-1868",
+      "phillip-shaw-1868",
+      "patrick-williams-1869"
+    ],
+    "positions": {
+      "christopher-wright-1864": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "emanuel-lee-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "job-lee-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "reuben-taylor-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "phillip-shaw-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "patrick-williams-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "christopher-wright-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "emanuel-lee-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "job-lee-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "reuben-taylor-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "phillip-shaw-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "patrick-williams-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Last in 1890-91 (4 points docked). Cowlairs line-ups on the London Hearts pages (13 Sep 1890, 7 Mar 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189103071.html.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-mcleod-1866",
+      "john-hannah-1865",
+      "alex-mcdonald-1865",
+      "alex-miller-1865",
+      "daniel-watson-1865",
+      "dickie-boyle-1869",
+      "leitch-keir-1861",
+      "alex-lang-1865",
+      "james-mcnaught-1870",
+      "jack-bell-1868",
+      "james-galbraith-1865",
+      "alex-hutcheson-1865",
+      "hugh-mair-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865",
+      "john-miller-1870",
+      "john-daniel-taylor-1865",
+      "thomas-mcmillan-1865",
+      "duncan-stewart-1860"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season. The page's appearance table was only partly read: 16 of what is probably ~20 players (the rows between Alex Miller and Daniel Watson were missing from the fetch). Jack Taylor (28 goals) is the top scorer. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the l) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "hugh-mackay-1865",
+      "willie-gibson-1865",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "james-cairns-1865",
+      "andrew-foyers-1865",
+      "isaac-begbie-1868",
+      "john-mcpherson-1863",
+      "johnny-hill-1860",
+      "willie-taylor-1869",
+      "willie-mason-1865",
+      "davie-russell-1871",
+      "tommy-jenkinson-1865",
+      "jimmy-common-1865",
+      "george-scott-1865",
+      "davie-baird-1869",
+      "davie-ross-1865",
+      "john-stirling-1865",
+      "john-waterston-1865",
+      "caury-lumsden-1865",
+      "robert-boyd-1867",
+      "robert-somerville-1865",
+      "william-young-1865",
+      "thomas-lamb-1865",
+      "rab-henderson-1865",
+      "james-fraser-1868"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/sc) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-mitchell-1866",
+      "john-mcpherson-1865",
+      "percy-hislop-1865",
+      "david-reid-1865",
+      "donald-gow-1868",
+      "robert-marshall-1865",
+      "andrew-mccreadie-1863",
+      "hugh-mccreadie-1874",
+      "james-henderson-1865",
+      "william-hodge-1865",
+      "james-mcintyre-1865",
+      "john-muir-1865",
+      "thomas-wyllie-1865",
+      "archibald-mckenzie-1865",
+      "john-white-1865",
+      "william-wilson-1865",
+      "neil-kerr-1871"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season. All 17 men of the page's appearance table. Donald Gow is the id staged in incoming/1891-92 (he moved to Sunderland in 1891). Placeholders (1865) are men with no birth year found.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "renton",
+    "ground": "tontine-park",
+    "players": [
+      "james-mcbride-1865",
+      "jesse-cooper-1862",
+      "edgar-bennett-1870",
+      "isaiah-thompson-1866",
+      "abel-evans-1869",
+      "aaron-martin-1861",
+      "jonas-clarke-1870",
+      "levi-moore-1864",
+      "enoch-evans-1871",
+      "ralph-jackson-1864",
+      "francis-williams-1863",
+      "bernard-thomas-1870",
+      "job-jackson-1870",
+      "fred-davies-1864",
+      "jabez-parker-1868",
+      "ellis-harris-1863"
+    ],
+    "positions": {
+      "jesse-cooper-1862": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgar-bennett-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "isaiah-thompson-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "abel-evans-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "aaron-martin-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jonas-clarke-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "levi-moore-1864": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "enoch-evans-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ralph-jackson-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francis-williams-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "bernard-thomas-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "job-jackson-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fred-davies-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jabez-parker-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ellis-harris-1863": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jesse-cooper-1862": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgar-bennett-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaiah-thompson-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abel-evans-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "aaron-martin-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonas-clarke-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "levi-moore-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enoch-evans-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ralph-jackson-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francis-williams-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bernard-thomas-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "job-jackson-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-davies-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jabez-parker-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ellis-harris-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: R-453: Wikipedia James McBride (footballer): Renton 1890-1892 (infobox), born Renton 30 Dec 1873. Not a full squad. Source: https://en.wikipedia.org/wiki/James_McBride_(footballer)) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "james-cameron-1865",
+      "alexander-mcbain-1865",
+      "john-mccartney-1865",
+      "andrew-campbell-brown-1865",
+      "edward-mcbain-1865",
+      "james-morrison-1865",
+      "james-mcaulay-1865",
+      "alex-wylie-1865",
+      "james-dunlop-1865",
+      "john-douglas-1865",
+      "dan-mcphee-1865",
+      "robert-mcfarlane-1865-2",
+      "john-bowles-st-mirren-1865",
+      "harry-brandon-st-mirren-1865",
+      "james-brandon-1865",
+      "john-deans-st-mirren-1865",
+      "tom-dunbar-1865",
+      "joseph-foran-st-mirren-1865",
+      "richard-hunter-1865",
+      "thomas-johnstone-1865",
+      "william-mcbain-1865",
+      "john-paterson-1865",
+      "alex-smith-st-mirren-1865"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html. R-446: only the men added by this lane (f) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "robert-downie-1867",
+      "andrew-thomson-1865",
+      "hugh-fleming-smith-1865",
+      "robert-scott-1865",
+      "william-love-1865",
+      "william-lapsley-1865",
+      "william-thomson-1865-2",
+      "andrew-johnstone-1865",
+      "neil-mcinnes-1865",
+      "james-burke-1865",
+      "robert-mcfarlane-1865",
+      "alex-lochhead-1863",
+      "william-wilson-1865-2",
+      "william-johnstone-1864",
+      "sampson-lewis-1867",
+      "jeremiah-williams-1865"
+    ],
+    "positions": {
+      "sampson-lewis-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jeremiah-williams-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "sampson-lewis-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jeremiah-williams-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: 3rd Lanark 1890-91 (4 points docked). From the 3rd Lanark line-ups on the London Hearts pages (31 Jan, 21 Mar, 18 Apr 1891) and the Wikipedia 3rd Lanark players list (William Johnstone 1884-94, Lochhead 1888-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189101311.html, https://londonhearts.com/scores/games/189103211.html, https://londonhearts.com/scores/games/189104181.ht) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "vale-of-leven",
+    "ground": "millburn-park",
+    "players": [
+      "james-wilson-1865",
+      "andrew-whitelaw-1865",
+      "james-sharp-1865",
+      "robert-mcleod-1865",
+      "john-nicol-1865",
+      "andrew-paterson-1865",
+      "john-cowan-1865",
+      "gilbert-rankin-1870",
+      "thomas-graham-1865",
+      "james-buchanan-1865-2",
+      "daniel-bruce-1865",
+      "malcolm-mcvean-1871",
+      "john-gallacher-1865",
+      "john-darroch-1865",
+      "jimmy-mclachlan-1865-2",
+      "william-jackson-1869"
+    ],
+    "positions": {
+      "william-jackson-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-jackson-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html. R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
   }
 ]

@@ -143,6 +143,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.penaltyAward = world.random().fork("laws:penalty-award");
         this.adjudicator = new Adjudicator(world.random().fork("officials:noise"));
         adjudicator.setLinesmen(lp.linesmanLeanFactor, lp.flagTrust); // ENG-LINESMEN: 1891+ flags
+        adjudicator.setFullControl(rules.refereeFullControl()); // ERA-94: 1895+ no appeal need be heard
         this.offsideNoise = new Adjudicator.Noise(lp.offsideSigmaBaseM, lp.offsideSigmaPerM, lp.offsideSigmaPerLineM,
                 lp.offsideLeanM);
         this.foulNoise = new Adjudicator.Noise(lp.foulSigmaBase, lp.foulSigmaPerM, 0, lp.foulLean);
@@ -381,7 +382,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             return false;
         }
         double chance = m > 0 ? lp.appealOffside : lp.appealNearOffside * (1 + m / near);
-        boolean appeal = appealRandom.nextDouble() < chance;
+        boolean appeal = takenUp(chance, m);
         if (!appeal && !(m > 0)) {
             return false;
         }
@@ -471,7 +472,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             if (dx * dx + dy * dy > (b.radius + reach) * (b.radius + reach) || ball.z > pp.action.handMaxZ) {
                 continue;
             }
-            if (appealRandom.nextDouble() >= lp.appealHandball) {
+            if (!takenUp(lp.appealHandball, 1)) {
                 continue;
             }
             Team wronged = b.team.other();
@@ -493,7 +494,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * umpires decide; upheld, a free kick where he handled it (a penalty from 1891 in the zone). True if play stopped.
      */
     private boolean outfieldHandball(ActionRecord r, long now) {
-        if (appealRandom.nextDouble() >= lp.appealHandball) {
+        if (!takenUp(lp.appealHandball, 1)) {
             return false;
         }
         Team wronged = TEAMS[r.team].other();
@@ -513,7 +514,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     }
 
     private void carrying(ActionRecord r, long now) {
-        if (appealRandom.nextDouble() >= lp.appealCarry) {
+        double evidence = r.carrySteps - pp.action.maxCarrySteps - lp.carryToleranceSteps;
+        if (!takenUp(lp.appealCarry, evidence)) {
             return;
         }
         Team wronged = TEAMS[r.team].other();
@@ -522,7 +524,6 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = r.beforeX;
         rec.y = r.beforeY;
         state.appeals++;
-        double evidence = r.carrySteps - pp.action.maxCarrySteps - lp.carryToleranceSteps;
         if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
                 carryNoise, r.beforeX, r.beforeY, Double.NaN)) {
             state.appealsGiven++;
@@ -580,7 +581,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * upheld, a free kick where it happened (a penalty from 1891 in the zone), very rarely a sending-off.
      */
     private void foul(ContactRecord c, int victim, int offender, int kind, double evidence, double chance, long now) {
-        if (appealRandom.nextDouble() >= chance) {
+        if (!takenUp(chance, evidence)) {
             return;
         }
         int vs = slotOf(victim);
@@ -630,7 +631,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             return;
         }
         double chance = evidence > 0 ? lp.appealFoul : lp.appealFairChargeDown;
-        if (appealRandom.nextDouble() >= chance) {
+        if (!takenUp(chance, evidence)) {
             return;
         }
         int vs = slotOf(victim);
@@ -696,6 +697,16 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
         return new Restart(RestartType.FREE_KICK, team, new Vec3(x, y, 0), rules.offsideFrom(RestartType.FREE_KICK),
                 rules.restartLaws().goalDirectFrom(RestartType.FREE_KICK), false);
+    }
+
+    /**
+     * Whether an infringement is taken up: the wronged side appeals with chance {@code chance} (one draw on the appeal
+     * fork, as always); ERA-94: from the referee's full control (1895) he also stops play himself for a real one
+     * ({@code evidence > 0}) with chance {@link LawsParams#refereeOwnCallShare}, on the same draw.
+     */
+    private boolean takenUp(double chance, double evidence) {
+        double u = appealRandom.nextDouble();
+        return u < chance || rules.refereeFullControl() && evidence > 0 && u < lp.refereeOwnCallShare;
     }
 
     /** An upheld appeal: the ball is dead for {@code restart}. */
