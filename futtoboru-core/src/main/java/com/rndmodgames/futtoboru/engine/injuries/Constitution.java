@@ -1,5 +1,8 @@
 package com.rndmodgames.futtoboru.engine.injuries;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
+
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -12,6 +15,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.discipline.DrinkHabits;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
@@ -68,23 +72,40 @@ public final class Constitution {
         p.setConstitution(Math.max(0, Math.min(100, of(p) + delta)));
     }
 
+    /** VH-2a: the code defaults of the "constitution" tuning group (health/tuning.json overlays them per era). */
+    public static Map<String, Double> codeDefaults() {
+        Map<String, Double> m = new LinkedHashMap<>();
+        m.put("illness-spread", (double) ILLNESS_SPREAD);
+        m.put("recovery-spread", (double) RECOVERY_SPREAD);
+        m.put("knock-spread", (double) KNOCK_SPREAD);
+        m.put("age-30", (double) AGE_30);
+        m.put("age-35", (double) AGE_35);
+        m.put("ill-week", (double) ILL_WEEK);
+        m.put("long-illness", (double) LONG_ILLNESS);
+        m.put("long-illness-days", (double) LONG_ILLNESS_DAYS);
+        m.put("heavy-drink", (double) HEAVY_DRINK);
+        m.put("heavy-drink-at", (double) HEAVY_DRINK_AT);
+        m.put("light-week", (double) LIGHT_WEEK);
+        return m;
+    }
+
     private static double around(Player p, double spread) {
         return 1 + spread * (MID - of(p)) / MID;
     }
 
     /** @return the factor on his chance of an illness (a delicate man is likelier) */
     public static double illnessFactor(Player p) {
-        return around(p, ILLNESS_SPREAD);
+        return around(p, VicesTuning.num("constitution", "illness-spread", ILLNESS_SPREAD));
     }
 
     /** @return the factor on his days out of an injury or abed */
     public static double recoveryFactor(Player p) {
-        return around(p, RECOVERY_SPREAD);
+        return around(p, VicesTuning.num("constitution", "recovery-spread", RECOVERY_SPREAD));
     }
 
     /** @return the factor on his knock chance in a match (no extra draw) */
     public static double knockFactor(Player p) {
-        return around(p, KNOCK_SPREAD);
+        return around(p, VicesTuning.num("constitution", "knock-spread", KNOCK_SPREAD));
     }
 
     /** @return his days out scaled by his constitution (one day or none stays as it is, never below one day) */
@@ -121,6 +142,7 @@ public final class Constitution {
         }
         TrainingRules rules = TrainingRules.of(DatabaseLoader.getInstance());
         LocalDate day = today.toLocalDate();
+        VicesTuning.setDay(day);
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getPlayers() == null) {
                 continue;
@@ -142,14 +164,18 @@ public final class Constitution {
         double d = 0;
         if (p.getPerson() != null && p.getPerson().getBirthDate() != null) {
             long age = ChronoUnit.YEARS.between(p.getPerson().getBirthDate().toLocalDate(), day);
-            d += age >= 35 ? AGE_35 : age >= 30 ? AGE_30 : 0;
+            d += age >= 35 ? VicesTuning.num("constitution", "age-35", AGE_35)
+                    : age >= 30 ? VicesTuning.num("constitution", "age-30", AGE_30) : 0;
         }
         if (p.getInjury() != null && p.getInjury().getKindEnum() == InjuryKind.INFLUENZA) {
-            d += p.getInjury().getDaysOut() != null && p.getInjury().getDaysOut() >= LONG_ILLNESS_DAYS ? LONG_ILLNESS
-                    : ILL_WEEK;
+            d += p.getInjury().getDaysOut() != null && p.getInjury().getDaysOut()
+                    >= VicesTuning.num("constitution", "long-illness-days", LONG_ILLNESS_DAYS)
+                            ? VicesTuning.num("constitution", "long-illness", LONG_ILLNESS)
+                            : VicesTuning.num("constitution", "ill-week", ILL_WEEK);
         }
-        d += DrinkHabits.of(p) >= HEAVY_DRINK_AT ? HEAVY_DRINK : 0;
-        d += lightWeek ? LIGHT_WEEK : 0;
+        d += DrinkHabits.of(p) >= VicesTuning.num("constitution", "heavy-drink-at", HEAVY_DRINK_AT)
+                ? VicesTuning.num("constitution", "heavy-drink", HEAVY_DRINK) : 0;
+        d += lightWeek ? VicesTuning.num("constitution", "light-week", LIGHT_WEEK) : 0;
         return d;
     }
 }

@@ -41,6 +41,7 @@
     "finances/bank_rate.json",
     "grounds.json",
     "health/influenza.json",
+    "health/tuning.json",
     "ids.json",
     "internationals/home_championship.json",
     "inbox/delegation.json",

@@ -487,6 +487,10 @@ SPECS = {
                        "maxDays": ("int", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
     "influenza_arrival": {"region": ("str", True), "date": ("date", True)},
+    # VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years `from`..`to`)
+    "vice_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
@@ -522,6 +526,7 @@ PACK_FILES = {
     "finances/bank_rate.json": ("bank_rate", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
+    "health/tuning.json": ("vice_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
@@ -1048,6 +1053,51 @@ def check_influenza(data, where: str, rep: Report):
                 regions.add(a.get("region"))
 
 
+TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "temperament", "treatments")
+TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
+
+
+def check_vice_tuning(data, where: str, rep: Report):
+    """VH-2a: a known group; the id is `<group>-<key>-<from>` and stable; every number a `placeholder` (D30, gameplay
+    tuning); from <= to; the eras of one group+key do not overlap and cover the 1.0 seasons without a gap."""
+    seen = set()
+    eras: dict[tuple, list] = {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("group") not in TUNING_GROUPS:
+            rep.error(f"{w}.group", f"must be one of {', '.join(TUNING_GROUPS)}")
+        if r.get("confidence") != "placeholder":
+            rep.error(f"{w}.confidence", "a tuning number is `placeholder` (D30) until a source is found")
+        if r.get("id") in seen:
+            rep.error(w, f"tuning `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        frm, to = r.get("from"), r.get("to")
+        if r.get("id") != f"{r.get('group')}-{r.get('key')}-{frm}":
+            rep.error(f"{w}.id", f"must be `<group>-<key>-<from>` (`{r.get('group')}-{r.get('key')}-{frm}`)")
+        if is_num(r.get("value")) and not -1e6 <= r["value"] <= 1e6:
+            rep.error(f"{w}.value", "out of range")
+        if isinstance(frm, int) and not 1800 <= frm <= 2100:
+            rep.error(f"{w}.from", "a season start year from 1800 to 2100")
+        if isinstance(frm, int) and isinstance(to, int) and to < frm:
+            rep.error(w, f"`to` {to} is before `from` {frm}")
+        if isinstance(frm, int) and (to is None or isinstance(to, int)):
+            eras.setdefault((r.get("group"), r.get("key")), []).append((frm, to, w))
+    for (group, key), spans in eras.items():
+        spans.sort(key=lambda s: s[0])
+        end = None  # last covered season; None = open
+        for i, (frm, to, w) in enumerate(spans):
+            if i > 0:
+                if end is None or frm <= end:
+                    rep.error(w, f"`{group}` `{key}`: from {frm} overlaps the era before")
+                elif frm > end + 1:
+                    rep.error(w, f"`{group}` `{key}`: no value for seasons {end + 1}-{frm - 1}")
+            end = to  # None = open to the end: a later era then overlaps (reported above)
+        if spans[0][0] > TUNING_FIRST_SEASON:
+            rep.error(spans[0][2], f"`{group}` `{key}`: no value for the {TUNING_FIRST_SEASON} season")
+        if end is not None and end < TUNING_LAST_SEASON:
+            rep.error(spans[-1][2], f"`{group}` `{key}`: no value after season {end}")
+
+
 def check_internationals(data, where: str, rep: Report):
     """CALL-UP: ids once; two different sides; a source or `placeholder`."""
     seen = set()
@@ -1296,7 +1346,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
-               "health/influenza.json": check_influenza,
+               "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,

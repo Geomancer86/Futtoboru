@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.vices.ViceWording;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -304,7 +305,7 @@ public final class DisciplineCases {
     private static String kindKey(String kind) {
         return switch (kind) {
             case LATE_TRAIN -> "discipline_kind_late_train";
-            case DRINK -> "discipline_kind_drink";
+            case DRINK -> ViceWording.key("discipline_kind_drink");
             case INSOLENCE -> "discipline_kind_insolence";
             default -> "discipline_kind_absence";
         };
@@ -507,13 +508,18 @@ public final class DisciplineCases {
     private static Message drinkLetter(SaveGame game, DisciplineCase c, Player p, LocalDateTime today, Club club,
             String name) {
         StringBuilder text = new StringBuilder(LanguageModLoader.format(
-                c.isRelapse() ? "drink_letter_relapse" : "drink_letter_second", name, day(c.getOffenceDate())));
-        text.append("\n").append(LanguageModLoader.format("drink_note_line", name,
-                LanguageModLoader.getValue(DrinkHabits.noteKey(game, p))));
+                ViceWording.key(c.isRelapse() ? "drink_letter_relapse" : "drink_letter_second"), name,
+                day(c.getOffenceDate())));
+        if (ViceWording.softened()) {
+            text.append("\n").append(LanguageModLoader.format("drink_note_line_soft", name)); // VH-2a: no drink words
+        } else {
+            text.append("\n").append(LanguageModLoader.format("drink_note_line", name,
+                    LanguageModLoader.getValue(DrinkHabits.noteKey(game, p))));
+        }
         text.append("\n").append(LanguageModLoader.format("rules_letter_scale",
                 LanguageModLoader.getValue(RuleBook.scaleKey(RuleBook.scaleOf(club))), Money.format(c.getFine()),
                 GameFormat.integer(c.getNth())));
-        Message m = base(MSG_CASE, LanguageModLoader.format("drink_letter_title", name,
+        Message m = base(MSG_CASE, LanguageModLoader.format(ViceWording.key("drink_letter_title"), name,
                 GameFormat.mediumDate(c.getOffenceDate().toLocalDate())), text.toString(), today);
         m.setActionData(c.getId());
         ReplyMarks.mark(m, c.getReplyBy().toLocalDate());
@@ -527,8 +533,8 @@ public final class DisciplineCases {
         String text = LanguageModLoader.format(switch (a) {
             case FINE -> "discipline_him_fine";
             case LEAVE_OUT -> "discipline_him_leave_out";
-            case PLEDGE -> "discipline_him_pledge";
-            case RETREAT -> "discipline_him_retreat";
+            case PLEDGE -> ViceWording.key("discipline_him_pledge");
+            case RETREAT -> ViceWording.key("discipline_him_retreat");
             case RELEASE -> "discipline_him_release";
             default -> "discipline_him_accept";
         }, name,
