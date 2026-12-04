@@ -248,10 +248,10 @@ class TrainingTests extends BaseTest {
                 p.getPerson().getId(), com.rndmodgames.futtoboru.data.InjuryKind.values()[0], 30, null, 20);
         m.getHomeInjuries().add(hurt);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, m, null);
-        // Re-pinned 2026-12-03 (VH-3a): Constitution.scaleDays applies after the trainer's cut (20 -> 17 -> 16 for
-        // this man's constitution); record and injury still agree, so the S-02 invariant holds at the new value.
-        assertEquals(16, hurt.getDaysOut().intValue(), "the record keeps the trainer's cut");
-        assertEquals(16, (int) p.getInjury().getDaysOut(), "the man is out as long as the record says");
+        // Re-pinned 2026-12-03 (TR-6b re-land): constitution is pinned to 50 above, so Constitution.scaleDays is x1 and
+        // the trainer's cut alone applies (20 -> 17); record and injury still agree (S-02 invariant).
+        assertEquals(17, hurt.getDaysOut().intValue(), "the record keeps the trainer's cut");
+        assertEquals(17, (int) p.getInjury().getDaysOut(), "the man is out as long as the record says");
     }
 
     private double walkOnce(int skill) {

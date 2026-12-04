@@ -241,8 +241,15 @@ class NewGameClubsTests extends BaseTest {
                 float was = before.get(p.getId())[attribute];
                 long age = java.time.temporal.ChronoUnit.YEARS.between(p.getPerson().getBirthDate(), game.getGameDate());
                 if (was >= 4 && was <= 22 && age < 30) { // away from the 3-23 clamp and the age decline
-                    assertEquals((int) (was + change), physical(p)[attribute], 0f,
-                            club.getName() + " " + p.getId() + ": one drift step on " + day);
+                    if (com.rndmodgames.futtoboru.engine.training.TrainingProfiles.of(club) == null) {
+                        assertEquals((int) (was + change), physical(p)[attribute], 0f,
+                                club.getName() + " " + p.getId() + ": one drift step on " + day);
+                    } else {
+                        // TR-6a: a profiled AI club trains on its profile's template, whose share differs from the
+                        // plain week; the guard here is still "one step, never two"
+                        assertTrue(Math.abs(physical(p)[attribute] - (int) was) <= 1f,
+                                club.getName() + " " + p.getId() + ": at most one drift step on " + day);
+                    }
                     checked++;
                 }
             }
