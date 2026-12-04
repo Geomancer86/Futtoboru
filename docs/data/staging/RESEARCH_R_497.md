@@ -43,3 +43,7 @@ Total: 677 crowds, 47 dates. Source cell gets ` att:<url>` / ` date:<url>` appen
 
 ## Next
 - Second Division late-season crowds/dates (Mar-Apr 1895, 1896, Jan-Apr 1897) need another source; 1897-98 both divisions have no stevesfootballstats page.
+
+## Fold (R-497, 2026-12-04)
+- `incoming/R-497/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
