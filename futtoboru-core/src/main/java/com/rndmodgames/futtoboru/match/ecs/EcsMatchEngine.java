@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
+import com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
@@ -154,6 +155,13 @@ public final class EcsMatchEngine {
         /** B-17: the captains' leadership (the best on each sheet at kick-off), by team ordinal. */
         private final double[] captainLead = new double[2];
         private boolean captainOrdering;
+        /** TAC-05: each side's captain's book in play, by team ordinal (null: none, the B-17 reading). */
+        private final BookState[] books = new BookState[2];
+        /** TAC-05: leadership and football sense (shares) by team ordinal and original slot, for the book's captain. */
+        private final double[][] lead = new double[2][MAX_SLOTS];
+        private final double[][] sense = new double[2][MAX_SLOTS];
+        /** TAC-05: the score at the break (-1 until the second half). */
+        private int halfHome = -1, halfAway = -1;
         private boolean talked;
         /** A-14A: ticks with the ball dead (restart pending) and throw-ins awarded; read after each tick, never hashed. */
         private long deadBallTicks;
@@ -177,8 +185,21 @@ public final class EcsMatchEngine {
             for (Entity e : s.world().engine().getEntitiesFor(
                     Families.all(BodyComponent.class, com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class))) {
                 int t = e.getComponent(BodyComponent.class).team.ordinal();
-                double lead = e.getComponent(com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class).leadership;
+                com.rndmodgames.futtoboru.match.ecs.action.SkillComponent skill =
+                        e.getComponent(com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class);
+                double lead = skill.leadership;
                 captainLead[t] = Math.max(captainLead[t], lead);
+                int slot = e.getComponent(BodyComponent.class).slot;
+                if (slot >= 0 && slot < MAX_SLOTS) {
+                    this.lead[t][slot] = lead;
+                    this.sense[t][slot] = skill.sense;
+                }
+            }
+            for (Team side : Team.values()) {
+                CaptainBook book = (side == Team.HOME ? input.home() : input.away()).book();
+                if (!book.isEmpty()) { // TAC-05: its own stream, so no other draw moves
+                    books[side.ordinal()] = new BookState(book, rng.fork("book:" + side.name()));
+                }
             }
         }
 
@@ -275,6 +296,10 @@ public final class EcsMatchEngine {
                 if (managed.contains(side)) {
                     continue;
                 }
+                if (books[side.ordinal()] != null) { // TAC-05: the book in place of the captain's own reading
+                    bookCall(side, books[side.ordinal()], minute, false);
+                    continue;
+                }
                 int diff = side == Team.HOME ? homeGoals() - awayGoals() : awayGoals() - homeGoals();
                 com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction call =
                         com.rndmodgames.futtoboru.match.ecs.ai.Captain.order(diff, minute, captainLead[side.ordinal()]);
@@ -289,6 +314,149 @@ public final class EcsMatchEngine {
                     }
                 }
             }
+        }
+
+        /**
+         * TAC-05: the captain reads his book at a dead ball (or at the break): each trigger not yet carried out whose
+         * situation holds is first read (a misread lets it pass), then acted on after his delay, at a dead ball, with
+         * his chance per dead ball ({@link CaptainBook}); a half-time situation is carried out at the break, surely
+         * (the score at the change is plain to read, and the break is long enough to tell every man). Every
+         * change is ordered now, so it is logged and replays; the era's bench rule decides when it takes hold.
+         */
+        private void bookCall(Team side, BookState b, double minute, boolean atBreak) {
+            int t = side.ordinal();
+            TeamTacticsComponent tc = tacticsOf(side);
+            if (tc == null) {
+                return;
+            }
+            int captain = captainSlot(t, b.book.captainSlot(), tc);
+            double l = captain >= 0 ? lead[t][captain] : 0;
+            double iq = captain >= 0 ? sense[t][captain] : 0;
+            int diff = side == Team.HOME ? homeGoals() - awayGoals() : awayGoals() - homeGoals();
+            List<CaptainBook.Rule> rules = b.book.rules();
+            for (int i = 0; i < rules.size(); i++) {
+                if (b.done[i]) {
+                    continue;
+                }
+                CaptainBook.Rule r = rules.get(i);
+                if (!holds(r, side, tc, b.book, diff, minute)) {
+                    b.dueAt[i] = Double.NaN; // a situation that passed is read afresh when it comes again
+                    continue;
+                }
+                if (r.when().atHalf()) { // the break: the orders are carried onto the field, no draw
+                    b.done[i] = true;
+                    act(side, b.book, r);
+                    continue;
+                }
+                if (Double.isNaN(b.dueAt[i])) {
+                    if (b.rng.nextDouble() < CaptainBook.misreadChance(iq)) {
+                        b.done[i] = true; // he misread it and lets it pass
+                        continue;
+                    }
+                    b.dueAt[i] = minute + CaptainBook.delayMinutes(l);
+                }
+                if (minute < b.dueAt[i]) {
+                    continue;
+                }
+                if (b.rng.nextDouble() >= CaptainBook.actChance(l)) {
+                    continue; // not this dead ball
+                }
+                b.done[i] = true;
+                act(side, b.book, r);
+            }
+        }
+
+        /** TAC-05: the armband man while he is on the field, else the best leader left; -1 with nobody. */
+        private int captainSlot(int t, int armband, TeamTacticsComponent tc) {
+            if (armband >= 0 && armband < tc.size && tc.slotOf[armband] != TeamTacticsComponent.NO_SLOT) {
+                return armband;
+            }
+            int best = -1;
+            for (int k = 0; k < tc.size && k < MAX_SLOTS; k++) {
+                if (tc.slotOf[k] != TeamTacticsComponent.NO_SLOT && (best < 0 || lead[t][k] > lead[t][best])) {
+                    best = k;
+                }
+            }
+            return best;
+        }
+
+        /** TAC-05: does the rule's situation hold now for this side. */
+        private boolean holds(CaptainBook.Rule r, Team side, TeamTacticsComponent tc, CaptainBook book, int diff,
+                double minute) {
+            boolean second = halfHome >= 0;
+            int halfDiff = side == Team.HOME ? halfHome - halfAway : halfAway - halfHome;
+            return switch (r.when()) {
+                case BEHIND_AFTER -> diff < 0 && minute >= r.minute();
+                case BEHIND_BY_TWO_AFTER -> diff <= -2 && minute >= r.minute();
+                case AHEAD_AFTER -> diff > 0 && minute >= r.minute();
+                case AHEAD_BY_TWO_AFTER -> diff >= 2 && minute >= r.minute();
+                case LEVEL_AT_HALF -> second && halfDiff == 0;
+                case AHEAD_AT_HALF -> second && halfDiff > 0;
+                case BEHIND_AT_HALF -> second && halfDiff < 0;
+                case AGAINST_WIND -> second && againstWind(side);
+                case HEAVY_GROUND -> book.heavyGround();
+                case FROZEN_GROUND -> book.frozenGround();
+                case MAN_HURT -> (tc.offMask | tc.passengerMask) != 0;
+            };
+        }
+
+        /** TAC-05: the side plays into a wind down the ground of at least {@link CaptainBook#WIND_AGAINST_MS}. */
+        private boolean againstWind(Team side) {
+            EcsMatchInput.Wind wind = input.wind();
+            if (wind.calm() || wind.across() || wind.speedMs() < CaptainBook.WIND_AGAINST_MS) {
+                return false;
+            }
+            double x = windX();
+            return x != 0 && (x > 0) != (s.play().attackSign(side) > 0);
+        }
+
+        /** TAC-05: carries a rule out: an order, or a plan of the book (its shape and style, then the plan). */
+        private void act(Team side, CaptainBook book, CaptainBook.Rule r) {
+            captainOrdering = true;
+            try {
+                OrderState st = orderState(side);
+                if (r.then() == CaptainBook.Then.ORDER) {
+                    instruct(side, st, r.order());
+                    return;
+                }
+                int slot = r.then() == CaptainBook.Then.CHASING ? CaptainBook.CHASING : CaptainBook.HOLDING;
+                CaptainBook.Plan plan = book.plan(slot);
+                if (plan == null) { // no plan chosen: throw men forward, or keep it tight (B-17's own orders)
+                    instruct(side, st, slot == CaptainBook.CHASING
+                            ? com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction.BACKS_UP
+                            : com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction.STAY_HOME);
+                    return;
+                }
+                int shape = st.pendingShape() >= 0 ? st.pendingShape() : st.shape();
+                if (plan.shape().ordinal() != shape) {
+                    order(side, MatchCommand.Kind.SHAPE, plan.shape().ordinal());
+                }
+                int style = st.pendingStyle() >= 0 ? st.pendingStyle() : st.style();
+                if (plan.style().ordinal() != style) {
+                    order(side, MatchCommand.Kind.STYLE, plan.style().ordinal());
+                }
+                order(side, MatchCommand.Kind.TACTIC, slot);
+            } finally {
+                captainOrdering = false;
+            }
+        }
+
+        private void instruct(Team side, OrderState st,
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction instruction) {
+            int effective = st.pendingInstruction() >= 0 ? st.pendingInstruction() : st.instruction();
+            if (instruction != null && instruction.ordinal() != effective) {
+                order(side, MatchCommand.Kind.INSTRUCTION, instruction.ordinal());
+            }
+        }
+
+        private TeamTacticsComponent tacticsOf(Team side) {
+            for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
+                TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+                if (tc.team == side) {
+                    return tc;
+                }
+            }
+            return null;
         }
 
         /** True once the break has come (second half). */
@@ -435,6 +603,15 @@ public final class EcsMatchEngine {
             if (done % ticksPerMinute == 0) {
                 trail.add(s.world().stateHash());
             }
+            if (halfHome < 0 && s.play().half == 2) { // TAC-05: the break: the score then, and the books read
+                halfHome = play.homeGoals;
+                halfAway = play.awayGoals;
+                for (Team t : autoCaptains) {
+                    if (books[t.ordinal()] != null && !managed.contains(t)) {
+                        bookCall(t, books[t.ordinal()], 45.0, true);
+                    }
+                }
+            }
             if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
                 talked = true;
                 for (Team t : autoTalks) {
@@ -468,6 +645,25 @@ public final class EcsMatchEngine {
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
                     // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
                     com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
+        }
+    }
+
+    /** TAC-05: most men a side can have (original slots). */
+    private static final int MAX_SLOTS = 16;
+
+    /** TAC-05: one side's book in play: its stream, and per rule whether it is done and when he acts on it. */
+    private static final class BookState {
+        final CaptainBook book;
+        final RandomSource rng;
+        final boolean[] done;
+        final double[] dueAt;
+
+        BookState(CaptainBook book, RandomSource rng) {
+            this.book = book;
+            this.rng = rng;
+            this.done = new boolean[book.rules().size()];
+            this.dueAt = new double[book.rules().size()];
+            java.util.Arrays.fill(dueAt, Double.NaN);
         }
     }
 
@@ -506,6 +702,17 @@ public final class EcsMatchEngine {
         PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, kickingOff, input.halfMinutes(),
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
+        for (Entity e : world.engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) { // TAC-05
+            TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+            CaptainBook book = (tc.team == Team.HOME ? input.home() : input.away()).book();
+            for (int slot = CaptainBook.CHASING; slot < CaptainBook.SLOTS; slot++) {
+                CaptainBook.Plan plan = book.plan(slot);
+                if (plan != null) {
+                    tc.setBookTactics(slot,
+                            plan.knobs().toArray(new com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs[0]));
+                }
+            }
+        }
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
         world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
                 .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din

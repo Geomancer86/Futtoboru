@@ -12,11 +12,15 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * play the same match; an unwatched match has none. The change is held by the side's {@link TeamTacticsComponent} and
  * takes effect at the next dead ball (a restart, half-time).
  *
- * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} or {@link TeamTalk} chosen
+ * <p>TAC-05: {@link Kind#TACTIC} switches the side to a plan of its captain's book ({@link CaptainBook#PLAN},
+ * {@link CaptainBook#CHASING}, {@link CaptainBook#HOLDING}); appended last, so every saved log decodes as before.
+ *
+ * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} or {@link TeamTalk} chosen, or
+ *            the book slot of a {@link Kind#TACTIC}
  */
 public record MatchCommand(long tick, Team side, Kind kind, int arg) {
 
-    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK }
+    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK, TACTIC }
 
     public MatchCommand {
         if (tick < 0 || side == null || kind == null || arg < 0) {
@@ -27,6 +31,7 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
             case STYLE -> TeamStyle.values().length;
             case INSTRUCTION -> TeamInstruction.values().length;
             case TALK -> TeamTalk.values().length;
+            case TACTIC -> CaptainBook.SLOTS;
         };
         if (arg >= max) {
             throw new IllegalArgumentException(kind + " has no choice " + arg);
@@ -48,6 +53,11 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
     /** F-16: the half-time team talk; takes hold at the first dead ball of the second half. */
     public static MatchCommand talk(long tick, Team side, TeamTalk talk) {
         return new MatchCommand(tick, side, Kind.TALK, talk.ordinal());
+    }
+
+    /** TAC-05: the captain switches to a plan of his book (a book slot), as the era allows. */
+    public static MatchCommand tactic(long tick, Team side, int bookSlot) {
+        return new MatchCommand(tick, side, Kind.TACTIC, bookSlot);
     }
 
     /** Compact saved form: {@code tick:side:kind:arg}, commands joined by {@code ;}. */

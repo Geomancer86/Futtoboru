@@ -1834,6 +1834,11 @@ public final class MatchWatchView {
                     case MAN_FOR_MAN -> LanguageModLoader.getValue("watch_order_man");
                     default -> null;
                 };
+            case TACTIC: // TAC-05: the captain goes over to a plan of his book
+                return arg == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.CHASING
+                        ? LanguageModLoader.getValue("watch_order_book_chasing")
+                        : arg == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.HOLDING
+                                ? LanguageModLoader.getValue("watch_order_book_holding") : null;
             default:
                 return null;
         }
