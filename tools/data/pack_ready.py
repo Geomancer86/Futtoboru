@@ -12,7 +12,9 @@ from pathlib import Path
 import season_rules
 
 SEASONS = ["1889-90", "1890-91", "1891-92", "1892-93", "1893-94", "1894-95", "1895-96", "1896-97", "1897-98",
-           "1898-99", "1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05"]  # R-501: Pack B
+           "1898-99", "1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05",
+           "1905-06", "1906-07", "1907-08", "1908-09", "1909-10", "1910-11", "1911-12", "1912-13", "1913-14",
+           "1914-15"]  # R-501: Pack B; R-533: Pack C to 1914-15
 # From 1892-93 there are two Leagues (the Second Division is a competition of its own); before, one. The seasons come
 # from each staged season.json (R-410): a `football-league-second` edition means two divisions; this dict is the fallback.
 DIVISIONS = {"1892-93": [("football-league", "_first"), ("football-league-second", "_second")]}

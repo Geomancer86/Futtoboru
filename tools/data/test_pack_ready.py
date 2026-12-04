@@ -15,8 +15,12 @@ CORE_ROOT = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources"
 NEW = ["1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
 
 
-def test_seasons_cover_1889_to_1905():
-    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1904-05" and len(pack_ready.SEASONS) == 16
+def test_seasons_cover_1889_to_1915():
+    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1914-15" and len(pack_ready.SEASONS) == 26
+    assert pack_ready.SEASONS[15:17] == ["1904-05", "1905-06"] and pack_ready.SEASONS[-2] == "1913-14"
+    assert len(set(pack_ready.SEASONS)) == 26
+    for a, b in zip(pack_ready.SEASONS, pack_ready.SEASONS[1:]):  # consecutive seasons, e.g. 1899-1900 then 1900-01
+        assert int(b[:4]) == int(a[:4]) + 1
     assert pack_ready.SEASONS[8] == "1897-98" and pack_ready.SEASONS[9:11] == ["1898-99", "1899-1900"]
 
 
@@ -139,7 +143,35 @@ def test_pack_b_facup_csv_shape(season):
     assert final["attendance"].isdigit() and final["venue"] == "Crystal Palace"
 
 
+@pytest.mark.parametrize("suffix", ["_first", "_second"])
+def test_1905_06_twenty_clubs_reproduce_the_reference_table(suffix):
+    """R-533: both divisions grew to 20 clubs (38 matches each, 380 fixtures); the results rebuild the printed table."""
+    table = _rows(DATA / f"league_table_1905-06{suffix}.csv")
+    results = _rows(DATA / f"results_1905-06{suffix}.csv")
+    assert pack_ready.table_problems(table) == []
+    assert len(table) == 20 and len(results) == 20 * 19
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    calc = pack_ready.table_from_results(results)
+    for r in table:
+        want = [int(r[k]) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
+        assert calc[r["club_id"]] == want, r["club_id"]
+        assert want[0] == 38
+    assert [int(r["pos"]) for r in table] == list(range(1, 21))
+    dated = [r["date"] for r in results if r["date"]]
+    assert dated and all("1905-09-02" <= d <= "1906-04-30" for d in dated)
+
+
+def test_1905_06_facup_has_thirty_two_first_round_ties():
+    rows = _rows(DATA / "facup_1905-06.csv")
+    rounds = [r["round"] for r in rows]
+    for rnd, n in (("R1", 32), ("R2", 16), ("R3", 8), ("R4", 4), ("SF", 2), ("F", 1)):
+        assert rounds.count(rnd) == n, rnd
+    assert all(r["home_goals"].isdigit() and r["away_goals"].isdigit() for r in rows)
+    final = next(r for r in rows if r["round"] == "F")
+    assert final["attendance"] == "75609" and final["date"] == "1906-04-21"
+
+
 def test_a_season_with_no_table_says_so(tmp_path):
-    rep = pack_ready.season_report("1904-05", tmp_path / "data" / "staging", tmp_path / "core_root")
+    rep = pack_ready.season_report("1914-15", tmp_path / "data" / "staging", tmp_path / "core_root")
     assert all(pack_ready._table_state(d) == "not staged yet" for d in rep["divisions"])
     assert any("no league_table row" in b for b in rep["blockers"])
