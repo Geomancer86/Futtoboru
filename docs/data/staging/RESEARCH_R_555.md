@@ -25,3 +25,9 @@ Branch `ws/R-R-555`, 2026-12-04. Fetch tool only (es/pt/ru/sv/da/fi Wikipedia, o
 1. Peru pre-1912 (Liga Peruana of 1912 predecessors, Copa de Honor), Mexico 1902-05 and the Copa Tower finals with dates (es Wikipedia season pages of the Liga Mexicana).
 2. Finnish finals 1908-15 with dates: Finnish-language page title still unknown (RSSSF Finland page 404); Norwegian and Danish club ids.
 3. Minimal club records for champion clubs once a club article gives town and founding (Gimnástico, Lima Cricket, Carcavelos SC, CIF, Nevsky/Sport St Petersburg).
+
+## Fold (R-555, 2026-12-04)
+- `incoming/R-555/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -190764,5 +190764,689 @@
       "https://www.fchd.info/cups/welshcup1912-13.htm"
     ],
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-svenska-masterskapet-orgryte-is",
+    "field": "announced",
+    "old": "1905-12-31",
+    "new": "1905-10-29",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1905"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-svenska-masterskapet-orgryte-is",
+    "field": "effective",
+    "old": "1905-12-31",
+    "new": "1905-10-29",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1905"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-svenska-masterskapet-orgryte-is",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1905"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-svenska-masterskapet-orgryte-is",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1905 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Stockholm. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1905 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Stockholm. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1905-10-29, IFK Stockholm 1-2 Örgryte IS, Idrottsparken, Stockholm as printed (attendance 4 000). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1905"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-svenska-masterskapet-orgryte-is",
+    "field": "announced",
+    "old": "1906-12-31",
+    "new": "1906-10-07",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1906"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-svenska-masterskapet-orgryte-is",
+    "field": "effective",
+    "old": "1906-12-31",
+    "new": "1906-10-07",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1906"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-svenska-masterskapet-orgryte-is",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1906"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-svenska-masterskapet-orgryte-is",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1906 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1906 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1906-10-07, Djurgårdens IF 3-4 Örgryte IS, Idrottsparken, Stockholm as printed (attendance 3 800). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1906"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-svenska-masterskapet-orgryte-is",
+    "field": "announced",
+    "old": "1907-12-31",
+    "new": "1907-10-06",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1907"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-svenska-masterskapet-orgryte-is",
+    "field": "effective",
+    "old": "1907-12-31",
+    "new": "1907-10-06",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1907"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-svenska-masterskapet-orgryte-is",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1907"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-svenska-masterskapet-orgryte-is",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1907 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1907 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1907-10-06, IFK Uppsala 1-4 Örgryte IS, Idrottsparken, Stockholm as printed (attendance 7 000). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1907"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-svenska-masterskapet-ifk-goteborg",
+    "field": "announced",
+    "old": "1908-12-31",
+    "new": "1908-10-11",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1908"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-svenska-masterskapet-ifk-goteborg",
+    "field": "effective",
+    "old": "1908-12-31",
+    "new": "1908-10-11",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1908"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-svenska-masterskapet-ifk-goteborg",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1908"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-svenska-masterskapet-ifk-goteborg",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1908 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1908 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1908-10-11, IFK Göteborg 4-3 IFK Uppsala, Walhalla, Göteborg as printed (attendance 4 500). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1908"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-svenska-masterskapet-orgryte-is",
+    "field": "announced",
+    "old": "1909-12-31",
+    "new": "1909-10-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1909"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-svenska-masterskapet-orgryte-is",
+    "field": "effective",
+    "old": "1909-12-31",
+    "new": "1909-10-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1909"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-svenska-masterskapet-orgryte-is",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1909"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-svenska-masterskapet-orgryte-is",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1909 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1909 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1909-10-17, Örgryte IS 8-2 Djurgårdens IF, Walhalla, Göteborg as printed (attendance 5 888). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1909"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-svenska-masterskapet-ifk-goteborg",
+    "field": "announced",
+    "old": "1910-12-31",
+    "new": "1910-10-16",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1910"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-svenska-masterskapet-ifk-goteborg",
+    "field": "effective",
+    "old": "1910-12-31",
+    "new": "1910-10-16",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1910"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-svenska-masterskapet-ifk-goteborg",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1910"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-svenska-masterskapet-ifk-goteborg",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1910 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1910 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1910-10-16, IFK Göteborg 3-0 Djurgårdens IF, Walhalla idrottsplats, Göteborg as printed (attendance 5 510). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1910"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-svenska-masterskapet-aik",
+    "field": "announced",
+    "old": "1911-12-31",
+    "new": "1911-10-08",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1911"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-svenska-masterskapet-aik",
+    "field": "effective",
+    "old": "1911-12-31",
+    "new": "1911-10-08",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1911"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-svenska-masterskapet-aik",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1911"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-svenska-masterskapet-aik",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1911 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1911 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1911-10-08, AIK 3-2 IFK Uppsala, Råsunda IP, Stockholm as printed (attendance 2 500). The page also prints an unlabelled \"(2-2)\". Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1911"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-svenska-masterskapet-djurgardens-if",
+    "field": "announced",
+    "old": "1912-12-31",
+    "new": "1912-11-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1912"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-svenska-masterskapet-djurgardens-if",
+    "field": "effective",
+    "old": "1912-12-31",
+    "new": "1912-11-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1912"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-svenska-masterskapet-djurgardens-if",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1912"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-svenska-masterskapet-djurgardens-if",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1912 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1912 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1912-11-17, Djurgårdens IF 3-1 Örgryte IS (replay; half-time 1-1), Råsunda, Stockholm as printed (attendance 5 000). Earlier: 13 Oct 1912 0-0 at Stockholms stadion (7 000) and 10 Nov 1912 Örgryte 2-2 Djurgården at Walhalla (2 280). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1912"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-svenska-masterskapet-orgryte-is",
+    "field": "announced",
+    "old": "1913-12-31",
+    "new": "1913-11-02",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1913"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-svenska-masterskapet-orgryte-is",
+    "field": "effective",
+    "old": "1913-12-31",
+    "new": "1913-11-02",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1913"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-svenska-masterskapet-orgryte-is",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1913"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-svenska-masterskapet-orgryte-is",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1913 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1913 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1913-11-02, Örgryte IS 3-2 Djurgårdens IF, Walhalla IP, Göteborg as printed (attendance 5 033). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1913"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-svenska-masterskapet-aik",
+    "field": "announced",
+    "old": "1914-12-31",
+    "new": "1914-11-01",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1914"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-svenska-masterskapet-aik",
+    "field": "effective",
+    "old": "1914-12-31",
+    "new": "1914-11-01",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1914"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-svenska-masterskapet-aik",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1914"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-svenska-masterskapet-aik",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1914 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up Helsingborgs IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1914 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up Helsingborgs IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1914-11-01, AIK 7-2 Hälsingborgs IF, Råsunda IP, Stockholm as printed (attendance 5 313). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1914"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-svenska-masterskapet-djurgardens-if",
+    "field": "announced",
+    "old": "1915-12-31",
+    "new": "1915-10-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1915"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia (was the year placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-svenska-masterskapet-djurgardens-if",
+    "field": "effective",
+    "old": "1915-12-31",
+    "new": "1915-10-17",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1915"
+    ],
+    "notes": "R-555: final date printed on sv Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-svenska-masterskapet-djurgardens-if",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1915"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-svenska-masterskapet-djurgardens-if",
+    "field": "notes",
+    "old": "Svenska Masterskapet 1915 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs).",
+    "new": "Svenska Masterskapet 1915 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs). R-555: final 1915-10-17, Djurgårdens IF 4-1 Örgryte IS, Stadion, Stockholm as printed (attendance 10 000). Page read through a summarising model.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1915"
+    ],
+    "notes": "R-555: final details appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-landsfodboldturneringen-kb",
+    "field": "announced",
+    "old": "1913-12-31",
+    "new": "1913-06-15",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1912-13"
+    ],
+    "notes": "R-555: deciding match date printed on da Wikipedia (was the season placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-landsfodboldturneringen-kb",
+    "field": "effective",
+    "old": "1913-12-31",
+    "new": "1913-06-15",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1912-13"
+    ],
+    "notes": "R-555: deciding match date printed on da Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-landsfodboldturneringen-kb",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1912-13"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-landsfodboldturneringen-kb",
+    "field": "notes",
+    "old": "1912-13 Landsfodboldturneringen (the first Danish national league season): KB (Kjobenhavns Boldklub, first title) champion, runner-up B 1901. The page prints no scores or dates; the season is dated by its second year.",
+    "new": "1912-13 Landsfodboldturneringen (the first Danish national league season): KB (Kjobenhavns Boldklub, first title) champion, runner-up B 1901. The page prints no scores or dates; the season is dated by its second year. R-555: deciding match 1913-06-15, KB 6-2 B 1901 (half-time 2-0), Idrætsparken, København as printed on the da Wikipedia season page (the page also shows a provincial final that is not this match).",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1912-13"
+    ],
+    "notes": "R-555: deciding match appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-landsfodboldturneringen-kb",
+    "field": "announced",
+    "old": "1914-12-31",
+    "new": "1914-06-14",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1913-14"
+    ],
+    "notes": "R-555: deciding match date printed on da Wikipedia (was the season placeholder 31 Dec).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-landsfodboldturneringen-kb",
+    "field": "effective",
+    "old": "1914-12-31",
+    "new": "1914-06-14",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1913-14"
+    ],
+    "notes": "R-555: deciding match date printed on da Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-landsfodboldturneringen-kb",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1913-14"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-landsfodboldturneringen-kb",
+    "field": "notes",
+    "old": "1913-14 Landsfodboldturneringen: KB (second title) champion, runner-up B 93. The page prints no scores or dates; the season is dated by its second year.",
+    "new": "1913-14 Landsfodboldturneringen: KB (second title) champion, runner-up B 93. The page prints no scores or dates; the season is dated by its second year. R-555: deciding match 1914-06-14, KB 4-2 B 93 (an unlabelled \"(2-2)\" is printed beside the score), Idrætsparken, København as printed on the da Wikipedia season page (the page also shows a provincial final that is not this match).",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1913-14"
+    ],
+    "notes": "R-555: deciding match appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1915-landsfodboldturneringen-not-held",
+    "field": "notes",
+    "old": "1914-15 Landsfodboldturneringen: no competition (the page says it was not held because of the war). The page prints no scores or dates; the season is dated by its second year.",
+    "new": "1914-15 Landsfodboldturneringen: no competition (the page says it was not held because of the war). The page prints no scores or dates; the season is dated by its second year. R-555: da Wikipedia Landsfodboldturneringen 1914-15 confirms it: \"Turneringen blev aflyst på grund af 1. Verdenskrig\"; B 93 had qualified as Copenhagen A-Række winner; no final or champion.",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Landsfodboldturneringen_1914-15"
+    ],
+    "notes": "R-555: confirmation appended.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-finnish-championship-final-aifk",
+    "field": "announced",
+    "old": "1910-12-31",
+    "new": "1910-10-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Finnish_football_championship"
+    ],
+    "notes": "R-555: final date printed on the en Wikipedia season page (fi Wikipedia has no season page; every fi title tried returned 404). Venue not printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-finnish-championship-final-aifk",
+    "field": "effective",
+    "old": "1910-12-31",
+    "new": "1910-10-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Finnish_football_championship"
+    ],
+    "notes": "R-555: final date printed (en page; Åbo IFK - Viipurin Reipas 4:2).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-finnish-championship-final-aifk",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Finnish_football_championship"
+    ],
+    "notes": "R-555: day printed.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-finnish-championship-final-aifk",
+    "field": "notes",
+    "old": "Finnish championship 1910: AIFK beat Reipas 4-2 (result as printed in the champions list; no date or venue printed).",
+    "new": "Finnish championship 1910: AIFK beat Reipas 4-2 (result as printed in the champions list; no date or venue printed). R-555: en Wikipedia 1910 season page prints the final on 10 October 1910 (Åbo IFK 4-2 Viipurin Reipas, venue not printed); the 1908 and 1909 season pages print no date (1908 Unitas 4-1 PUS, 1909 PUS 4-0 HIFK); the 1911-15 season pages do not exist.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Finnish_football_championship"
+    ],
+    "notes": "R-555: appended.",
+    "applied": true
   }
 ]
