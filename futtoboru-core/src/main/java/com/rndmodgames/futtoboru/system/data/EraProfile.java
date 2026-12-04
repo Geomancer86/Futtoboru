@@ -51,7 +51,7 @@ public final class EraProfile {
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
             List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
             String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
-            boolean coded) {
+            boolean coded, String affordability) {
     }
 
     /** The activation classes (WORLD_SETTINGS section 2): Q quality of life, V votable, T technology floor, E event, S sandbox. */
@@ -130,11 +130,19 @@ public final class EraProfile {
     private final LocalDate baselineDate;
     private final Map<String, Object> baseline;
     private final List<Event> events;
+    /** W-08: the T events whose scheduled date was lifted to their {@code earliest}: id to the date asked for. */
+    private final Map<String, LocalDate> clamps;
 
     private EraProfile(LocalDate baselineDate, Map<String, Object> baseline, List<Event> events) {
+        this(baselineDate, baseline, events, Map.of());
+    }
+
+    private EraProfile(LocalDate baselineDate, Map<String, Object> baseline, List<Event> events,
+            Map<String, LocalDate> clamps) {
         this.baselineDate = baselineDate;
         this.baseline = baseline;
         this.events = events;
+        this.clamps = clamps;
     }
 
     // ------------------------------------------------------------------------------------------------ loading
@@ -220,7 +228,8 @@ public final class EraProfile {
                 e.get("message").getString("priority", "NORMAL"), e.get("message").getBoolean("mandatory", false),
                 e.get("message").getBoolean("newsOnly", false),
                 e.getString("confidence", null), strings(e.get("sources")), // FILLER-MARK: the source line
-                activation, earliest, pressure, e.getBoolean("coded", false));
+                activation, earliest, pressure, e.getBoolean("coded", false),
+                e.has("affordability") && !e.get("affordability").isNull() ? e.getString("affordability") : null);
     }
 
     private static List<String> strings(JsonValue list) {
@@ -321,10 +330,19 @@ public final class EraProfile {
     public EraProfile withSchedule(Map<String, LocalDate> schedule, LocalDate holdVotesAfter) {
         Map<String, LocalDate> s = schedule == null ? Map.of() : schedule;
         List<Event> out = new ArrayList<>(events.size());
+        Map<String, LocalDate> clamped = new LinkedHashMap<>();
         for (Event e : events) {
+            if ("E".equals(e.activation())) {
+                out.add(e); // W-08: a dated event (a war) happens on its day in every setting; the schedule cannot move it
+                continue;
+            }
             if (s.containsKey(e.id())) {
                 LocalDate date = s.get(e.id());
                 if (date != null) {
+                    if ("T".equals(e.activation()) && e.earliest() != null && date.isBefore(e.earliest())) {
+                        clamped.put(e.id(), date); // W-08: no invention before its floor
+                        date = e.earliest();
+                    }
                     out.add(moved(e, date));
                 }
                 continue; // null: held out
@@ -335,7 +353,13 @@ public final class EraProfile {
             out.add(e);
         }
         out.sort(Comparator.comparing(Event::effective)); // stable: the shipped order within a day
-        return new EraProfile(baselineDate, baseline, Collections.unmodifiableList(out));
+        return new EraProfile(baselineDate, baseline, Collections.unmodifiableList(out),
+                Collections.unmodifiableMap(clamped));
+    }
+
+    /** W-08: the T events whose scheduled date was lifted to their {@code earliest}, id to the date asked for. */
+    public Map<String, LocalDate> clamps() {
+        return clamps;
     }
 
     private static Event moved(Event e, LocalDate effective) {
@@ -346,7 +370,7 @@ public final class EraProfile {
         return new Event(e.id(), e.kind(), e.authority(), e.announced().plusDays(shift), effective, e.countries(),
                 e.competitions(), e.effects(), e.messageKey(), e.requires(), e.messageArgs(), e.priority(),
                 e.mandatory(), e.newsOnly(), e.confidence(), e.sources(), e.activation(), e.earliest(), e.pressure(),
-                e.coded());
+                e.coded(), e.affordability());
     }
 
     /** Events announced after {@code after} (exclusive) and up to {@code upTo} (inclusive), in announcement order. */
