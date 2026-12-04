@@ -1148,3 +1148,4 @@
 - 2026-12-04 · MERGE (research) · R-542 @ fb258135 · squads 1908-10 (279 men; validate 0 errors, age check 0); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-543 @ 92f7dadc · Scottish 1907-10 (two conflicts kept as printed), 1912-13 Second gap stands (validate 0 errors, validate.py 0, pytest subset 75); footballsite dead (403); branch deleted (D49). CLAIM R-545 squads 1910-12, R-546 Scottish 1913-15 + Irish 1905-10.
 - 2026-12-04 · MERGE (research) · R-544 @ 051c15d6 · Scottish 1910-13 + clubs (validate 0 errors, validate.py 0, pytest subset 84); branch deleted (D49). CLAIM R-547 Southern League + Welsh Cup 1905-15.
+- 2026-12-04 · MERGE (research) · R-546 @ d379e04b · Scottish 1913-15 + Irish 1905-10 (test conflict with R-544 resolved, both kept; pack_ready tests 88, validate 0 errors, validate.py 0); branch deleted (D49). CLAIM R-548 Irish 1910-15.

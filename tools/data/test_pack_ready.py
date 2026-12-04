@@ -488,3 +488,156 @@ def test_r544_scottish_division_two_tables_as_printed_are_consistent(season):
         assert 2 * int(w) + int(d) == int(pts), club
     assert sum(int(r[4]) for r in rows) == sum(int(r[5]) for r in rows)
     assert sum(int(r[1]) for r in rows) == sum(int(r[3]) for r in rows)
+
+
+SCOT_TABLES_R546 = {
+    "1913-14": """celtic 30 5 3 81 14
+rangers 27 5 6 79 31
+heart-of-midlothian 23 8 7 70 29
+greenock-morton 26 2 10 76 51
+falkirk 20 9 9 69 51
+airdrieonians 18 12 8 72 43
+dundee 19 5 14 64 53
+third-lanark 13 10 15 42 51
+clyde 11 11 16 44 44
+ayr-united 13 7 18 56 72
+raith-rovers 13 6 19 56 57
+kilmarnock 11 9 18 48 68
+hibernian 12 6 20 58 75
+aberdeen 10 10 18 38 55
+partick-thistle 10 9 19 37 51
+queens-park 10 9 19 52 84
+motherwell 11 6 21 46 65
+hamilton-academical 11 6 21 49 66
+dumbarton 10 7 21 45 87
+st-mirren 8 6 24 38 73""",
+    "1914-15": """celtic 30 5 3 91 25
+heart-of-midlothian 27 7 4 83 32
+rangers 23 4 11 74 47
+greenock-morton 18 12 8 74 48
+ayr-united 20 8 10 55 40
+falkirk 16 7 15 48 48
+hamilton-academical 16 6 16 60 55
+partick-thistle 15 8 15 56 58
+st-mirren 14 8 16 56 65
+airdrieonians 14 7 17 54 60
+hibernian 12 11 15 59 66
+kilmarnock 15 4 19 55 59
+dumbarton 13 8 17 51 66
+aberdeen 11 11 16 39 52
+dundee 12 9 17 43 61
+third-lanark 10 12 16 51 57
+clyde 12 6 20 44 59
+motherwell 10 10 18 49 66
+raith-rovers 9 10 19 53 68
+queens-park 4 5 29 27 90""",
+}
+
+
+@pytest.mark.parametrize("season", ["1913-14", "1914-15"])
+def test_r546_scottish_division_one_grid_reproduces_the_printed_table(season):
+    """R-546: 20 clubs, 380 matches; every club's W D L GF GA from the grid equals the printed row (no known gap)."""
+    results = _rows(DATA / f"scottish_results_{season}.csv")
+    table = SCOT_TABLES_R546[season]
+    assert len(results) == 380 and len({(r["home_id"], r["away_id"]) for r in results}) == 380
+    calc = pack_ready.table_from_results(results)
+    assert len(table.splitlines()) == 20
+    for line in table.splitlines():
+        club, w, d, lo, gf, ga = line.split()
+        assert calc[club] == [38, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+    dated = [r["date"] for r in results if r["date"]]
+    y1 = int(season[:4])
+    if season == "1914-15":  # RSSSF dated list
+        assert len(dated) == 380 and all(f"{y1}-08-01" <= d <= f"{y1 + 1}-05-31" for d in dated)
+    else:  # Wikipedia grid prints no dates
+        assert dated == []
+
+
+def test_r546_scottish_cup_1913_14_last_rounds_and_no_1914_15_cup():
+    rows = _rows(DATA / "scottishcup_1913-14.csv")
+    qf = [r for r in rows if r["round"].startswith("QF")]
+    assert [r["round"] for r in qf] == ["QF", "QF", "QF", "QF", "QFr", "QFr2"]
+    sf_clubs = set().union(*[{r["home_id"], r["away_id"]} for r in rows if r["round"] == "SF"])
+    assert {r["home_id"] for r in rows if r["round"] == "SF"} == {"celtic", "hibernian"}
+    winners = set()
+    for a, b in (("motherwell", "celtic"), ("st-mirren", "partick-thistle"), ("queens-park", "hibernian"), ("third-lanark", "stevenston-united")):
+        t = [r for r in qf if {r["home_id"], r["away_id"]} == {a, b}]
+        last = t[-1]
+        hg, ag = int(last["home_goals"]), int(last["away_goals"])
+        assert hg != ag
+        winners.add(last["home_id"] if hg > ag else last["away_id"])
+    assert winners == sf_clubs
+    final = [r for r in rows if r["round"] in ("F", "Fr")]
+    assert [(r["date"], r["home_goals"], r["away_goals"]) for r in final] == [("1914-04-11", "0", "0"), ("1914-04-16", "4", "1")]
+    assert not (DATA / "scottishcup_1914-15.csv").exists()  # RSSSF: no Scottish Cup 1915-19
+
+
+IRISH_TABLES_R546 = {
+    "1905-06": "cliftonville 7 5 2 19 8;distillery 8 3 3 20 13;linfield 7 3 4 21 14;belfast-celtic 6 3 5 20 18;bohemians 5 2 7 17 20;"
+               "shelbourne 5 2 7 16 18;derry-celtic 4 3 7 13 22;glentoran 2 3 9 13 26",
+    "1906-07": "linfield 10 3 1 30 9;shelbourne 8 3 3 27 21;distillery 6 4 4 27 22;cliftonville 4 6 4 18 16;bohemians 4 5 5 19 22;"
+               "belfast-celtic 4 3 7 18 25;glentoran 2 5 7 18 25;derry-celtic 2 3 9 11 28",
+    "1907-08": "linfield 10 2 2 31 15;cliftonville 6 5 3 22 16;glentoran 7 3 4 27 23;shelbourne 6 2 6 22 17;distillery 6 2 6 21 21;"
+               "belfast-celtic 6 1 7 21 20;derry-celtic 4 1 9 16 30;bohemians 2 2 10 13 31",
+    "1908-09": "linfield 10 1 3 27 13;glentoran 8 3 3 29 22;shelbourne 7 0 7 20 20;distillery 6 1 7 22 19;bohemians 6 1 5 27 24;"
+               "cliftonville 4 2 7 17 19;belfast-celtic 4 2 7 21 32;derry-celtic 4 0 10 12 26",
+    "1909-10": "cliftonville 8 4 2 25 15;belfast-celtic 9 0 5 25 13;linfield 5 5 4 19 20;distillery 5 3 6 14 13;derry-celtic 4 5 5 19 21;"
+               "glentoran 5 1 8 23 23;bohemians 4 3 7 20 31;shelbourne 2 7 5 15 24",
+}
+
+
+@pytest.mark.parametrize("season", list(IRISH_TABLES_R546))
+def test_r546_irish_league_grid_reproduces_the_printed_table(season):
+    """R-546: 8 clubs; every club's W D L GF GA from the grid equals the Wikipedia table (1908-09: Bohemians v Belfast Celtic and v Cliftonville not played)."""
+    results = _rows(DATA / f"irish_results_{season}.csv")
+    assert len(results) == (54 if season == "1908-09" else 56)
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    calc = pack_ready.table_from_results(results)
+    for item in IRISH_TABLES_R546[season].split(";"):
+        club, w, d, lo, gf, ga = item.split()
+        played = {"1908-09": {"bohemians": 12, "cliftonville": 13, "belfast-celtic": 13}}.get(season, {}).get(club, 14)
+        assert calc[club] == [played, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+    if season == "1908-09":
+        pairs = {(r["home_id"], r["away_id"]) for r in results}
+        assert ("belfast-celtic", "bohemians") not in pairs and ("cliftonville", "bohemians") not in pairs
+
+
+IRISH_CUP_R546 = {  # season: (winner, semi-finalists, rows)
+    "1905-06": ("shelbourne", {"belfast-celtic", "bohemians", "shelbourne", "derry-celtic"}, 12),
+    "1906-07": ("cliftonville", {"cliftonville", "linfield", "shelbourne", "belfast-celtic"}, 11),
+    "1907-08": ("bohemians", {"bohemians", "belfast-celtic", "shelbourne", "distillery"}, 14),
+    "1908-09": ("cliftonville", {"bohemians", "glentoran", "cliftonville", "distillery"}, 15),
+    "1909-10": ("distillery", {"cliftonville", "bohemians", "distillery", "glentoran"}, 10),
+}
+
+
+@pytest.mark.parametrize("season", list(IRISH_CUP_R546))
+def test_r546_irish_cup_progression(season):
+    """R-546: the winner of each tie plays the next round (byes and walkovers aside); finals as staged."""
+    winner, sf_clubs, n = IRISH_CUP_R546[season]
+    rows = _rows(DATA / f"irishcup_{season}.csv")
+    assert len(rows) == n
+    order = ["R1", "R2", "QF", "SF", "F"]
+    by = {}
+    for r in rows:
+        base = "F" if r["round"] in ("F", "Fr") else r["round"].split("r")[0]
+        by.setdefault(base, {}).setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+    won = {}
+    for base, ties in by.items():
+        w = set()
+        for t in ties.values():
+            last = t[-1]
+            if last["home_goals"] == "":  # walkover: the winner is named in the source cell
+                continue
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            assert hg != ag, (base, last["home_id"], last["away_id"])
+            w.add(last["home_id"] if hg > ag else last["away_id"])
+        won[base] = w
+    present = [b for b in order if b in by]
+    for i, a in enumerate(present[:-1]):
+        nxt = set().union(*[c for b in present[i + 1:] for c in by[b]])  # a bye in a round puts a winner into a later one
+        known_break = {"royal-irish-regiment"} if season == "1905-06" else set()  # the page lists Bohemians in the QF after their replay defeat
+        assert won[a] - known_break <= nxt, (season, a, won[a] - nxt)
+    assert set().union(*by["SF"]) == sf_clubs
+    assert won["F"] == {winner}
+    assert all(r["date"] for r in rows if r["round"] in ("F", "Fr"))
