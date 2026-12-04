@@ -633441,5 +633441,192 @@
       "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
     ],
     "notes": "Northumberland Senior Cup 1915: winners Blyth Spartans; no runner-up, score, venue or date printed (the page lists single years, not seasons). Match date not printed (the staged date is 1 January 1915 only as a year marker). Clubs: Blyth Spartans [blyth-spartans]."
+  },
+  {
+    "id": "press-1916-lancashire-section-tables-1915-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-04-30",
+    "effective": "1916-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-lancashire-section-tables-1915-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Blackpool_F.C._season"
+    ],
+    "notes": "R-563: Football League Lancashire Section 1915-16, tables as printed by RSSSF (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each). Manchester City won the Principal Tournament (35 pts, Burnley 33); the Subsidiary Tournament was two divisions of six; Everton and Oldham are printed with 25 games. Dated to the season (no closing day printed). Club ids as staged. Football League Lancashire Section, Principal Tournament: 1 ardwick P26 W16 D3 L7 61-35 35; 2 burnley P26 W14 D5 L7 71-43 33; 3 blackpool P26 W14 D3 L9 54-41 31; 4 everton P25 W15 D0 L10 59-42 30; 5 oldham-athletic P25 W13 D3 L9 52-44 29; 6 liverpool P26 W11 D7 L8 48-42 29; 7 stockport-county P26 W13 D3 L10 47-43 29; 8 stoke P26 W10 D7 L9 43-46 27; 9 southport-central P26 W9 D6 L11 41-41 24; 10 bury P26 W10 D3 L13 46-52 23; 11 newton-heath P26 W7 D8 L11 41-51 22; 12 bolton-wanderers P26 W9 D3 L14 48-65 21; 13 rochdale P26 W7 D5 L14 34-56 19; 14 preston-north-end P26 W4 D2 L20 23-67 10 | Football League Lancashire Section, Subsidiary Tournament, Northern Division: 1 burnley P10 W8 D0 L2 29-12 16; 2 blackpool P10 W8 D0 L2 24-13 16; 3 preston-north-end P10 W4 D2 L4 22-19 10; 4 bolton-wanderers P10 W4 D1 L5 16-22 9; 5 bury P10 W3 D0 L7 17-26 6; 6 southport-central P10 W1 D1 L8 12-28 3 | Football League Lancashire Section, Subsidiary Tournament, Southern Division: 1 ardwick P10 W5 D3 L2 23-19 13; 2 everton P10 W6 D1 L3 19-16 13; 3 liverpool P10 W4 D2 L4 21-13 10; 4 oldham-athletic P10 W4 D2 L4 17-21 10; 5 stockport-county P10 W4 D1 L5 19-18 9; 6 newton-heath P10 W2 D1 L7 12-24 5"
+  },
+  {
+    "id": "press-1916-midland-section-tables-1915-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-04-30",
+    "effective": "1916-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-midland-section-tables-1915-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563: Football League Midland Section 1915-16, tables as printed by RSSSF (checked in code as for the Lancashire Section). Nottingham Forest won the Principal Tournament (35 pts, Sheffield United 31); Subsidiary Tournament winners Leeds City (North), Nottingham Forest (South), Grimsby Town (Midland). Dated to the season. Football League Midland Section, Principal Tournament: 1 nottingham-forest P26 W15 D5 L6 48-25 35; 2 sheffield-united P26 W12 D7 L7 51-36 31; 3 huddersfield-town P26 W12 D5 L9 43-36 29; 4 bradford-city P26 W12 D4 L10 52-32 28; 5 leicester-fosse P26 W11 D6 L9 42-34 28; 6 barnsley P26 W12 D4 L10 46-55 28; 7 sheffield-wednesday P26 W11 D5 L10 46-43 27; 8 notts-county P26 W10 D6 L10 39-36 26; 9 lincoln-city P26 W12 D2 L12 54-54 26; 10 leeds-city P26 W10 D5 L11 39-43 25; 11 hull-city P26 W10 D3 L13 42-58 23; 12 bradford-park-avenue P26 W9 D4 L13 46-46 22; 13 grimsby-town P26 W7 D6 L13 31-46 20; 14 derby-county P26 W7 D2 L17 39-74 16 | Football League Midland Section, Subsidiary Tournament, Northern Division: 1 leeds-city P10 W7 D1 L2 21-13 15; 2 bradford-park-avenue P10 W6 D0 L4 27-17 12; 3 huddersfield-town P10 W4 D3 L3 19-15 11; 4 bradford-city P10 W4 D1 L5 18-20 9; 5 rochdale P10 W4 D1 L5 15-21 9; 6 barnsley P10 W2 D0 L8 13-27 4 | Football League Midland Section, Subsidiary Tournament, Southern Division: 1 nottingham-forest P10 W7 D0 L3 28-12 14; 2 notts-county P10 W5 D3 L2 16-12 13; 3 leicester-fosse P10 W3 D3 L4 15-19 9; 4 stoke P10 W4 D0 L6 21-18 8; 5 derby-county P10 W4 D0 L6 23-28 8; 6 chesterfield-town P10 W3 D2 L5 15-29 8 | Football League Midland Section, Subsidiary Tournament, Midland Division: 1 grimsby-town P10 W5 D2 L3 25-10 12; 2 sheffield-united P10 W4 D3 L3 17-11 11; 3 rotherham-county P10 W5 D1 L4 20-24 11; 4 hull-city P10 W5 D0 L5 18-27 10; 5 sheffield-wednesday P10 W3 D3 L4 10-13 9; 6 lincoln-city P10 W2 D3 L5 17-22 7"
+  },
+  {
+    "id": "press-1916-london-combination-tables-1915-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-04-30",
+    "effective": "1916-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-london-combination-tables-1915-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/London_Combination"
+    ],
+    "notes": "R-563: London Combination 1915-16 (12-club Principal Tournament, 14-club Supplementary Tournament incl. Luton Town and Reading) and the South-Western Combination (seven clubs, Swindon and Newport printed with 11 games), tables as printed by RSSSF, checked in code. Chelsea won both London tournaments; Portsmouth the South-Western. Dated to the season. London Combination, Principal Tournament: 1 chelsea P22 W17 D3 L2 71-18 37; 2 millwall-athletic P22 W12 D6 L4 46-24 30; 3 royal-arsenal P22 W10 D5 L7 43-46 25; 4 west-ham-united P22 W10 D4 L8 47-35 24; 5 fulham P22 W10 D4 L8 45-37 24; 6 tottenham-hotspur P22 W8 D8 L6 38-35 24; 7 brentford P22 W6 D8 L8 36-40 20; 8 queens-park-rangers P22 W8 D3 L11 27-41 19; 9 crystal-palace P22 W8 D3 L11 35-55 19; 10 watford P22 W8 D1 L13 37-46 17; 11 clapton-orient P22 W4 D6 L12 22-44 14; 12 croydon-common P22 W3 D5 L14 24-50 11 | London Combination, Supplementary (subsidiary) Tournament: 1 chelsea P14 W10 D1 L3 50-15 21; 2 west-ham-united P14 W9 D2 L3 32-16 20; 3 tottenham-hotspur P14 W8 D3 L3 32-22 19; 4 fulham P14 W9 D0 L5 38-19 18; 5 millwall-athletic P14 W8 D2 L4 30-22 18; 6 crystal-palace P14 W8 D2 L4 41-29 18; 7 watford P14 W5 D3 L6 22-20 13; 8 brentford P14 W5 D2 L7 29-33 12; 9 croydon-common P14 W4 D3 L7 28-27 11; 10 clapton-orient P14 W3 D4 L7 17-27 10; 11 royal-arsenal P14 W3 D4 L7 19-31 10; 12 luton-town P14 W4 D1 L9 31-44 9; 13 queens-park-rangers P14 W2 D5 L7 14-37 9; 14 reading P14 W3 D2 L9 23-64 8 | South-Western Combination: 1 portsmouth P12 W9 D0 L3 29-11 18; 2 southampton P12 W8 D1 L3 37-19 17; 3 cardiff-city P12 W7 D0 L5 21-18 14; 4 bristol-rovers P12 W5 D3 L4 17-20 13; 5 bristol-city P12 W5 D1 L6 13-15 11; 6 swindon-town P11 W2 D2 L7 12-22 6; 7 newport-county P11 W1 D1 L9 8-32 3"
+  },
+  {
+    "id": "press-1916-scottish-league-table-1915-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-04-30",
+    "effective": "1916-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-scottish-league-table-1915-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Football_League"
+    ],
+    "notes": "R-563: Scottish League Division One 1915-16, twenty clubs, table as printed on the Wikipedia page (W D L GF GA; played and points are computed, 2 per win). The 379-match grid in docs/data/scottish_results_1915-16.csv reproduces all 20 rows; the Morton v Hearts cell is blank on the page and both clubs have 37 games in the table. 1 celtic P38 W32 D3 L3 116-23 67; 2 rangers P38 W25 D6 L7 87-39 56; 3 greenock-morton P37 W22 D7 L8 86-35 51; 4 ayr-united P38 W20 D8 L10 72-45 48; 5 heart-of-midlothian P37 W20 D6 L11 66-45 46; 6 partick-thistle P38 W19 D8 L11 65-41 46; 7 hamilton-academical P38 W19 D3 L16 68-76 41; 8 dundee P38 W18 D4 L16 56-49 40; 9 dumbarton P38 W13 D11 L14 54-64 37; 10 kilmarnock P38 W12 D11 L15 46-49 35; 11 aberdeen P38 W11 D12 L15 51-64 34; 12 falkirk P38 W12 D9 L17 45-61 33; 13 st-mirren P38 W13 D4 L21 50-67 30; 14 motherwell P38 W11 D8 L19 55-82 30; 15 airdrieonians P38 W11 D8 L19 44-74 30; 16 third-lanark P38 W9 D11 L18 40-56 29; 17 clyde P38 W11 D7 L20 49-71 29; 18 queens-park P38 W11 D6 L21 53-100 28; 19 hibernian P38 W9 D7 L22 44-71 25; 20 raith-rovers P38 W9 D5 L24 30-65 23. Dated to the season."
+  },
+  {
+    "id": "press-1915-belfast-district-league-table-1915-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-11-27",
+    "effective": "1915-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-belfast-district-league-table-1915-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League",
+      "https://en.wikipedia.org/wiki/Belfast_United_F.C."
+    ],
+    "notes": "R-563: Belfast and District League 1915-16, six clubs, played 18 September to 27 November 1915 (Wikipedia; Belfast United page: first match 18 September 1915, 1-1 at Distillery). Table as printed, 1 linfield P10 W7 D2 L1 17-4 16; 2 glentoran P10 W5 D4 L1 20-10 14; 3 distillery P10 W5 D2 L3 18-9 12; 4 belfast-united P10 W3 D3 L4 14-13 9; 5 cliftonville P10 W2 D4 L4 7-14 8; 6 glenavon P10 W0 D1 L9 7-33 1. The 30-match grid in docs/data/irish_results_1915-16.csv reproduces four rows; Glentoran (printed 5-4-1, 20-10) and Cliftonville (printed 2-4-4, 7-14) differ by one goal and one result from their grid (the cell Cliftonville 1-0 Glentoran re-read raw, same text); kept as printed. Belfast Celtic did not play. Day: the last date of the printed range."
+  },
+  {
+    "id": "press-1915-07-02-league-suspension-announced",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1915-07-02",
+    "effective": "1915-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-07-02-league-suspension-announced",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://leicestershirefootballarchive.com/1915-16-season/"
+    ],
+    "notes": "R-563: the Football League Management Committee 'formally announced on July 2, 1915' the suspension of the Football League and FA Cup (Leicestershire Football Archive); one club-archive source, no meeting place or votes. Wartime leagues began in September 1915. See also league-1915-promotion-relegation-suspension (month only)."
+  },
+  {
+    "id": "press-1915-07-03-blackpool-winter-gardens-conference",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1915-07-03",
+    "effective": "1915-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-07-03-blackpool-winter-gardens-conference",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Blackpool_F.C._season"
+    ],
+    "notes": "R-563: conference in Blackpool's Winter Gardens on 3 July 1915 to consider whether football should be played in 1915-16 (Wikipedia, Blackpool 1915-16 season). A Football League Management Committee meeting followed (no date printed) and decided that football should continue, each league organising its own programme; the registration policy was scrapped and regional leagues replaced the national League."
+  },
+  {
+    "id": "press-1915-07-19-fa-league-agms-wartime-pay",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1915-07-19",
+    "effective": "1915-07-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-07-19-fa-league-agms-wartime-pay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://blog.woolwicharsenal.co.uk/archives/26980"
+    ],
+    "notes": "R-563: on 19 July 1915 the FA and the Football League held their AGMs; the League voted in favour of paying footballers during wartime, the FA against, 'resulting in chaos'; eventually the League conceded; the FA then agreed with the League and the Southern League that there would be no FA Cup but regional leagues in the north-west and midlands (Woolwich Arsenal history blog). One blog source; no votes printed; the London Combination was formed for the London clubs."
   }
 ]

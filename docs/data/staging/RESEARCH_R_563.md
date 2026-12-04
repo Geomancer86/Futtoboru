@@ -25,3 +25,12 @@ Manchester City `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arse
 - No dates in the Scottish grid (club season pages would date Celtic, Rangers, Hearts matches); no match dates for Belfast beyond 18 Sep to 27 Nov.
 - Gold Cup / City Cup 1915-16, Lancashire Section and London Combination results, wartime squads (guest players): nothing free read.
 - Next: Scottish 1915-16 dates (R-541 method); 1916-17 (Lancashire/Midland sections, London Combination, Scottish grid, Belfast and District).
+
+## Fold (R-563, 2026-12-04)
+- `incoming/R-563/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `competitions.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915-16/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915-16/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

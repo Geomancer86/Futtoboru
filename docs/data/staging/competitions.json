@@ -53,5 +53,131 @@
       "https://en.wikipedia.org/wiki/West_Midlands_(Regional)_League"
     ],
     "notes": "RES-03a. Formed 1889 with 12 clubs; the first three seasons were not completed. 1892-93 champions Wolverhampton Wanderers reserves (fchd.info only). Which other League clubs entered a second eleven is not found (placeholder)."
+  },
+  {
+    "id": "football-league-lancashire-section",
+    "name": "Football League Lancashire Section",
+    "longName": "The Football League, Lancashire Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16 (and later wartime seasons): a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of two six-club divisions (10 games each, Northern and Southern). Appearances do not count in players' official records (Wikipedia)."
+  },
+  {
+    "id": "football-league-midland-section",
+    "name": "Football League Midland Section",
+    "longName": "The Football League, Midland Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16: a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of three six-club divisions (Northern, Southern, Midland; 10 games each)."
+  },
+  {
+    "id": "london-combination",
+    "name": "London Combination",
+    "longName": "The London Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London_Combination",
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. Inaugurated in 1915 with twelve founder members (Arsenal, Brentford, Chelsea, Clapton Orient, Croydon Common, Crystal Palace, Fulham, Millwall, Queens Park Rangers, Tottenham Hotspur, Watford, West Ham United); first-team matches until 1919, then reserve teams (Wikipedia). 1915-16: a 12-club Principal Tournament and a 14-club Supplementary Tournament (RSSSF)."
+  },
+  {
+    "id": "south-western-combination",
+    "name": "South-Western Combination",
+    "longName": "The South-Western Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. 1915-16: seven clubs, one tournament, no subsidiary (Portsmouth first, RSSSF; Swindon and Newport printed with 11 games)."
+  },
+  {
+    "id": "belfast-district-league",
+    "name": "Belfast and District League",
+    "longName": "The Belfast and District League (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League",
+      "https://en.wikipedia.org/wiki/Belfast_and_District_League"
+    ],
+    "notes": "R-563. Unofficial wartime league that replaced the suspended Irish League after 1914-15; 1915-16 six clubs, 18 September to 27 November 1915, 30 matches, all in Belfast (Wikipedia). Belfast Celtic did not play that season."
+  },
+  {
+    "id": "scottish-league",
+    "name": "Scottish League Division One",
+    "longName": "The Scottish Football League, Division One",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+    ],
+    "notes": "R-563. Continued through the First World War 'with the aim of maintaining morale' (Wikipedia); Division Two was not played from 1915-16. 20 clubs in 1915-16."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-north",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-south",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-north",
+    "name": "Football League Midland Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-south",
+    "name": "Football League Midland Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-midland",
+    "name": "Football League Midland Section, Subsidiary Tournament, Midland Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Midland Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Midland Division."
+  },
+  {
+    "id": "london-combination-supplementary",
+    "name": "London Combination, Supplementary (subsidiary) Tournament",
+    "longName": "London Combination, Supplementary (subsidiary) Tournament (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): London Combination, Supplementary (subsidiary) Tournament."
   }
 ]

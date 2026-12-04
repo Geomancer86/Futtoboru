@@ -1166,3 +1166,4 @@
 - 2026-12-04 · MERGE (research) · R-562 @ 394cdf48 · 105 county cup finals 1905-15 (validate 0 errors); branch deleted (D49). Pack C research near its free-source ceiling; opening PACK D (D56: 1915-25, start 1915-16). CLAIM R-563 1915-16 foundation.
 - 2026-12-04 · MERGE (research) · R-561 @ f68f32b5 · 54 Scottish births; Frank Pearson pair merged by page (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-564 Pack D 1919-21.
 - 2026-12-04 · MERGE (research) · R-560 @ 3ec74ef8 · 426 Scottish men 1905-15 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-565 Pack D 1921-23.
+- 2026-12-04 · MERGE (research) · R-563 @ 3ab96d94 · Pack D 1915-16 wartime + pack_ready to 1924-25 (validate 0 errors, validate.py 0, pytest 344 in lane); branch deleted (D49). CLAIM R-566 wartime 1916-19.
