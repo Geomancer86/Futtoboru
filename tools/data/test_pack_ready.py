@@ -2736,3 +2736,503 @@ def test_r593_pinned_cross_source_differences():
     cell = r[("motherwell", "rangers")]
     assert (cell["home_goals"], cell["away_goals"], cell["date"]) == ("0", "5", "")
     assert r[("rangers", "aberdeen")]["date"] == "" and (r[("rangers", "aberdeen")]["home_goals"], r[("rangers", "aberdeen")]["away_goals"]) == ("5", "2")
+
+
+# ---- R-592 ----
+# Irish League, Irish Cup, League of Ireland, FAI Cup and Welsh Cup 1925-26 to 1938-39 (Wikipedia grids and cup pages, RSSSF wal1926 to wal1939).
+# Printed tables: "club W D L GF GA", in table order.
+IRISH_TABLES_R592 = {
+    "1925-26": ("belfast-celtic 16 1 5 52 38;glentoran 13 4 5 53 31;larne 11 5 6 45 33;ards 11 4 7 56 42;distillery 10 5 7 37 35;"
+        "queens-island 9 5 8 42 37;glenavon 10 3 9 36 37;linfield 8 5 9 47 46;portadown 7 7 8 43 41;newry-town 5 5 12 33 53;"
+        "cliftonville 4 6 12 29 39;barn 2 2 18 25 66"),
+    "1926-27": ("belfast-celtic 15 7 0 66 26;queens-island 12 6 4 46 34;distillery 12 5 5 56 36;glentoran 11 5 6 56 48;"
+        "ards 9 7 6 42 42;larne 10 4 8 55 50;linfield 8 6 8 41 35;portadown 7 4 11 50 48;newry-town 6 5 11 39 48;"
+        "cliftonville 7 3 12 32 40;glenavon 4 3 15 33 57;barn 2 3 17 35 87"),
+    "1927-28": ("belfast-celtic 20 5 1 101 35;linfield 18 5 3 88 34;newry-town 13 7 6 55 30;larne 13 4 9 63 55;glentoran 12 5 9 63 65;"
+        "coleraine 12 3 11 57 60;distillery 9 7 10 45 44;portadown 10 3 13 61 58;glenavon 9 5 12 63 68;bangor-ni 9 5 12 57 69;"
+        "ards 8 5 13 54 69;queens-island 5 7 14 46 70;barn 5 4 17 38 91;cliftonville 5 3 18 29 72"),
+    "1928-29": ("belfast-celtic 22 4 0 116 23;linfield 19 1 6 88 44;glentoran 15 3 8 82 62;distillery 15 2 9 71 58;"
+        "coleraine 13 4 9 63 53;ballymena 10 8 8 64 54;bangor-ni 10 6 10 49 54;glenavon 8 8 10 61 63;ards 9 5 12 55 64;"
+        "newry-town 9 4 13 47 58;portadown 10 2 14 52 76;larne 8 4 14 51 72;cliftonville 3 4 19 32 73;"
+        "queens-island 2 3 21 53 130"),
+    "1929-30": ("linfield 19 4 3 94 46;glentoran 16 4 6 79 53;coleraine 14 4 8 66 47;belfast-celtic 13 4 9 68 57;"
+        "ballymena 13 3 10 65 46;bangor-ni 12 5 9 61 58;derry-city 12 5 9 52 55;glenavon 12 3 11 70 63;"
+        "distillery 12 3 11 65 61;portadown 7 7 12 68 90;newry-town 9 1 16 51 66;ards 6 6 14 47 77;larne 5 3 18 47 77;"
+        "cliftonville 5 2 19 40 77"),
+    "1930-31": ("glentoran 22 3 1 96 39;linfield 16 6 4 73 42;belfast-celtic 16 4 6 75 52;distillery 15 4 7 82 46;"
+        "ballymena 13 5 8 75 50;ards 11 5 10 68 69;derry-city 10 4 12 50 61;cliftonville 11 2 13 54 70;portadown 7 5 14 63 73;"
+        "bangor-ni 7 5 14 62 75;glenavon 8 3 15 47 75;coleraine 6 6 14 48 56;larne 6 6 14 44 74;newry-town 4 2 20 45 100"),
+    "1931-32": ("linfield 19 3 4 77 34;derry-city 16 6 4 61 30;belfast-celtic 14 5 7 56 35;coleraine 13 6 7 67 54;"
+        "glentoran 12 7 7 73 54;ballymena 12 5 9 67 41;cliftonville 11 5 10 59 55;distillery 8 7 11 57 68;"
+        "portadown 8 6 12 54 63;newry-town 9 4 13 43 53;larne 6 7 13 47 85;ards 7 4 15 52 82;glenavon 6 5 15 42 74;"
+        "bangor-ni 3 6 17 41 68"),
+    "1932-33": ("belfast-celtic 19 3 4 81 34;distillery 18 3 5 75 47;linfield 17 4 5 83 34;derry-city 16 1 9 59 39;"
+        "glentoran 14 4 8 74 61;bangor-ni 13 2 11 60 56;coleraine 11 5 10 69 50;ballymena 11 4 11 56 58;glenavon 7 4 15 56 59;"
+        "portadown 8 2 16 37 72;larne 8 1 17 55 88;ards 6 5 15 51 83;cliftonville 5 6 15 54 74;newry-town 5 4 17 47 102"),
+    "1933-34": ("linfield 22 2 2 88 21;belfast-celtic 17 3 6 74 42;glentoran 16 3 7 59 36;distillery 14 3 9 61 41;"
+        "ballymena 12 6 8 59 46;ards 11 5 10 47 46;portadown 10 5 11 41 52;glenavon 10 4 12 45 54;derry-city 8 7 11 37 38;"
+        "cliftonville 11 0 15 50 78;bangor-ni 7 4 15 43 58;coleraine 7 3 16 40 61;newry-town 5 6 15 37 71;larne 4 5 17 37 74"),
+    "1934-35": ("linfield 21 4 1 76 19;derry-city 18 4 4 64 32;belfast-celtic 17 3 6 96 36;glentoran 16 4 6 70 42;"
+        "portadown 14 5 7 56 38;distillery 11 5 10 47 44;larne 11 5 10 48 52;glenavon 7 7 12 43 55;newry-town 9 1 16 63 73;"
+        "ballymena-united-fc 7 5 14 48 65;cliftonville 8 3 15 45 69;coleraine 7 2 17 43 66;ards 5 3 18 45 91;"
+        "bangor-ni 2 7 17 36 98"),
+    "1935-36": ("belfast-celtic 20 3 3 66 23;derry-city 18 5 3 71 36;linfield 17 4 5 72 28;newry-town 14 5 7 80 50;"
+        "glentoran 12 3 11 57 50;distillery 11 5 10 51 52;larne 11 4 11 49 65;portadown 9 5 12 53 58;cliftonville 9 5 12 49 61;"
+        "ballymena-united-fc 7 5 14 41 59;bangor-ni 8 3 15 47 72;glenavon 6 5 15 40 56;coleraine 5 5 16 28 44;"
+        "ards 5 3 18 44 94"),
+    "1936-37": ("belfast-celtic 20 4 2 86 21;derry-city 20 3 3 85 37;linfield 20 2 4 85 25;portadown 14 4 8 49 38;larne 13 2 11 63 57;"
+        "newry-town 12 3 11 59 48;glentoran 11 3 12 65 65;cliftonville 9 6 11 56 64;glenavon 10 1 15 56 59;"
+        "bangor-ni 8 3 15 40 80;ards 8 2 16 42 73;coleraine 6 5 15 24 61;distillery 6 2 18 36 65;"
+        "ballymena-united-fc 4 2 20 34 87"),
+    "1937-38": ("belfast-celtic 18 5 3 88 24;derry-city 20 1 5 81 40;portadown 16 5 5 67 32;linfield 16 5 5 78 38;"
+        "ballymena-united-fc 14 5 7 72 55;glentoran 15 2 9 64 57;newry-town 10 6 10 63 49;distillery 10 6 10 51 61;"
+        "ards 7 4 15 43 66;glenavon 6 5 15 36 65;bangor-ni 7 2 17 39 62;larne 6 3 17 48 87;coleraine 5 5 16 40 75;"
+        "cliftonville 2 6 18 27 86"),
+    "1938-39": ("belfast-celtic 19 2 5 97 32;ballymena-united-fc 15 5 6 63 54;derry-city 15 3 8 84 47;portadown 15 3 8 84 56;"
+        "linfield 14 2 10 58 40;glentoran 14 1 11 65 69;glenavon 12 4 10 67 57;ards 11 6 9 63 66;newry-town 9 8 9 43 48;"
+        "distillery 9 4 13 53 56;larne 8 4 14 45 73;bangor-ni 6 7 13 37 71;cliftonville 5 2 19 38 81;coleraine 3 3 20 40 87"),
+}
+
+FAI_TABLES_R592 = {
+    "1925-26": ("shelbourne 14 3 1 65 23;shamrock-rovers 13 3 2 62 21;fordsons 12 1 5 58 31;bohemians 10 2 6 50 28;jacobs 7 4 7 40 48;"
+        "brideville 6 4 8 36 53;athlone-town 7 1 10 46 56;st-jamess-gate 4 3 11 33 48;bray-unknowns 4 3 11 34 55;"
+        "pioneers 1 0 17 21 82"),
+    "1926-27": ("shamrock-rovers 14 4 0 60 20;shelbourne 13 3 2 63 24;bohemians 10 5 3 36 24;fordsons 7 3 8 34 32;"
+        "athlone-town 6 5 7 41 43;bray-unknowns 6 1 11 37 58;jacobs 5 3 10 23 47;dundalk-gnr 3 6 9 30 40;"
+        "st-jamess-gate 5 2 11 30 49;brideville 2 6 10 22 39"),
+    "1927-28": ("bohemians 15 1 2 53 20;shelbourne 13 2 3 67 24;shamrock-rovers 9 7 2 41 18;fordsons 9 4 5 46 34;"
+        "dundalk-gnr 9 3 6 44 36;brideville 7 5 6 37 33;st-jamess-gate 5 4 9 28 42;jacobs 2 5 11 20 46;"
+        "bray-unknowns 1 4 13 29 70;athlone-town 2 1 15 19 61"),
+    "1928-29": ("shelbourne 16 1 1 49 12;bohemians 15 2 1 61 23;shamrock-rovers 10 4 4 58 28;drumcondra 7 4 7 28 31;"
+        "dundalk-gnr 7 3 8 43 44;st-jamess-gate 5 4 9 37 44;fordsons 5 3 10 27 36;brideville 4 3 11 28 57;jacobs 2 6 10 26 48;"
+        "bray-unknowns 2 4 12 24 58"),
+    "1929-30": ("bohemians 14 2 2 51 18;shelbourne 14 1 3 59 25;shamrock-rovers 12 2 4 44 22;fordsons 8 3 7 33 33;"
+        "brideville 8 3 7 34 39;dundalk-gnr 6 3 9 38 36;drumcondra 5 5 8 26 37;bray-unknowns 4 5 9 34 48;"
+        "st-jamess-gate 4 3 11 30 38;jacobs 0 3 15 23 76"),
+    "1930-31": ("shelbourne 13 5 4 52 22;dundalk-gnr 11 6 5 64 43;bohemians 10 7 5 45 32;fordsons 12 3 7 55 45;"
+        "dolphin-fc-dublin 11 4 7 51 43;brideville 10 6 6 49 44;shamrock-rovers 9 5 8 54 49;bray-unknowns 8 4 10 41 45;"
+        "waterford-fc 8 3 11 43 52;st-jamess-gate 7 4 11 36 48;drumcondra 5 5 12 33 49;jacobs 1 2 19 21 72"),
+    "1931-32": ("shamrock-rovers 13 6 3 70 34;fordsons 10 9 3 57 27;waterford-fc 12 4 6 64 42;dundalk-gnr 11 5 6 56 31;"
+        "bohemians 12 3 7 43 35;shelbourne 10 6 6 43 34;dolphin-fc-dublin 11 3 8 65 44;bray-unknowns 9 5 8 45 51;"
+        "drumcondra 6 5 11 33 48;brideville 6 3 13 27 47;st-jamess-gate 4 2 16 27 62;jacobs 1 3 18 15 90"),
+    "1932-33": ("dundalk-gnr 13 3 2 44 21;shamrock-rovers 11 2 5 48 32;shelbourne 10 3 5 45 26;fordsons 10 1 7 35 35;"
+        "bray-unknowns 6 7 5 29 29;st-jamess-gate 8 1 9 39 41;cork-bohemians 4 6 8 30 38;dolphin-fc-dublin 5 4 9 28 39;"
+        "bohemians 4 5 9 24 40;drumcondra 1 4 13 22 43"),
+    "1933-34": ("bohemians 11 5 2 38 23;fordsons 11 4 3 47 26;shamrock-rovers 9 4 5 28 23;dundalk-gnr 9 3 6 33 25;"
+        "dolphin-fc-dublin 7 3 8 23 21;shelbourne 6 5 7 22 25;drumcondra 6 4 8 27 28;st-jamess-gate 5 3 10 26 32;"
+        "bray-unknowns 6 1 11 26 44;cork-bohemians 2 4 12 18 41"),
+    "1934-35": ("dolphin-fc-dublin 12 4 2 48 21;st-jamess-gate 12 3 3 46 33;sligo-rovers-fc 8 4 6 44 30;bohemians 9 2 7 44 36;"
+        "dundalk-gnr 8 4 6 37 32;shamrock-rovers 5 6 7 27 33;bray-unknowns 6 3 9 39 56;waterford-fc 4 4 10 43 54;"
+        "drumcondra 4 4 10 22 39;fordsons 3 4 11 30 46"),
+    "1935-36": ("bohemians 17 2 3 73 27;dolphin-fc-dublin 15 3 4 66 38;fordsons 14 3 5 61 38;reds-united 12 1 9 45 47;"
+        "waterford-fc 9 5 8 58 53;shamrock-rovers 10 2 10 61 58;dundalk-gnr 9 3 10 43 39;sligo-rovers-fc 9 3 10 48 47;"
+        "drumcondra 9 2 11 45 53;st-jamess-gate 8 3 11 47 42;brideville 4 3 15 35 64;bray-unknowns 1 0 21 23 99"),
+    "1936-37": ("sligo-rovers-fc 16 2 4 68 30;dundalk-gnr 10 4 8 41 34;waterford-fc 12 0 10 59 49;bray-unknowns 10 4 8 30 39;"
+        "st-jamess-gate 9 5 8 63 43;drumcondra 10 3 9 41 47;bohemians 10 2 10 54 56;shelbourne 9 3 10 53 48;"
+        "shamrock-rovers 8 3 11 46 55;dolphin-fc-dublin 7 4 11 33 59;fordsons 7 3 12 51 60;brideville 6 3 13 32 51"),
+    "1937-38": ("shamrock-rovers 14 4 4 71 47;waterford-fc 13 5 4 76 40;dundalk-gnr 13 4 5 53 29;brideville 12 5 5 51 35;"
+        "st-jamess-gate 13 1 8 65 40;sligo-rovers-fc 7 5 10 55 61;shelbourne 6 6 10 36 47;bray-unknowns 8 2 12 37 56;"
+        "bohemians 7 3 12 55 60;limerick-fc 6 5 11 34 43;fordsons 6 1 15 38 78;drumcondra 5 3 14 32 67"),
+    "1938-39": ("shamrock-rovers 16 4 2 60 32;sligo-rovers-fc 10 7 5 50 31;dundalk-gnr 10 7 5 48 31;st-jamess-gate 10 3 9 59 48;"
+        "limerick-fc 9 4 9 36 38;shelbourne 9 4 9 40 48;bohemians 8 4 10 41 46;drumcondra 6 6 10 38 45;"
+        "bray-unknowns 7 4 11 41 49;brideville 6 6 10 37 49;cork-city-1938 7 3 12 39 49;waterford-fc 4 8 10 36 59"),
+}
+
+# grid-derived W D L GF GA where the page's grid and its own table disagree (the grid and the table are both kept: the cell is noted in the CSV)
+IRISH_BREAKS_R592 = {"1932-33": {"glenavon": [7, 4, 15, 56, 58], "larne": [8, 1, 17, 54, 88]}}
+FAI_BREAKS_R592 = {"1935-36": {"sligo-rovers-fc": [9, 3, 10, 48, 45], "bray-unknowns": [1, 0, 21, 21, 99]}}
+# awarded scoreless result, goals empty in the CSV: 1933-34 Bray Unknowns v Cork Bohemians "+:-", footnote "rated as a goalless win for Bray"
+FAI_AWARDS_R592 = {("1933-34", "bray-unknowns", "cork-bohemians"): "H"}
+IRISH_CHAMPIONS_R592 = {
+    "1925-26": "belfast-celtic", "1926-27": "belfast-celtic", "1927-28": "belfast-celtic", "1928-29": "belfast-celtic", "1929-30": "linfield",
+    "1930-31": "glentoran", "1931-32": "linfield", "1932-33": "belfast-celtic", "1933-34": "linfield", "1934-35": "linfield",
+    "1935-36": "belfast-celtic", "1936-37": "belfast-celtic", "1937-38": "belfast-celtic", "1938-39": "belfast-celtic"}
+FAI_CHAMPIONS_R592 = {
+    "1925-26": "shelbourne", "1926-27": "shamrock-rovers", "1927-28": "bohemians", "1928-29": "shelbourne", "1929-30": "bohemians",
+    "1930-31": "shelbourne", "1931-32": "shamrock-rovers", "1932-33": "dundalk-gnr", "1933-34": "bohemians", "1934-35": "dolphin-fc-dublin",
+    "1935-36": "bohemians", "1936-37": "sligo-rovers-fc", "1937-38": "shamrock-rovers", "1938-39": "shamrock-rovers"}
+
+
+@pytest.mark.parametrize("season", list(IRISH_TABLES_R592))
+def test_r592_irish_league_grid_reproduces_the_printed_table(season):
+    """R-592: Irish League 1925-26..1938-39: every club's W D L GF GA from the grid equals the Wikipedia table (one pinned 1932-33 break)."""
+    _check_league_r569("irish_results", season, IRISH_TABLES_R592, IRISH_BREAKS_R592, {})
+
+
+@pytest.mark.parametrize("season", list(FAI_TABLES_R592))
+def test_r592_league_of_ireland_grid_reproduces_the_printed_table(season):
+    """R-592: League of Ireland 1925-26..1938-39: grid = printed table (pinned 1935-36 break, 1933-34 awarded result applied)."""
+    _check_league_r569("fai_results", season, FAI_TABLES_R592, FAI_BREAKS_R592, FAI_AWARDS_R592)
+
+
+@pytest.mark.parametrize("prefix,tables,champions", [("irish_results", IRISH_TABLES_R592, IRISH_CHAMPIONS_R592),
+                                                     ("fai_results", FAI_TABLES_R592, FAI_CHAMPIONS_R592)])
+def test_r592_league_champions_lead_the_grid(prefix, tables, champions):
+    """The first club of each printed table is the champion and has the most points on the grid (1937-38 Irish League: Belfast Celtic
+    and Derry City both 41, the table lists Belfast Celtic first)."""
+    assert set(tables) == set(champions)
+    for season, champion in champions.items():
+        assert tables[season].split(";")[0].split()[0] == champion
+        calc = _grid_table_r569(season, _rows(DATA / f"{prefix}_{season}.csv"), FAI_AWARDS_R592)
+        best = max(v[6] for v in calc.values())
+        assert calc[champion][6] == best, (season, champion)
+    irish = {c: v[6] for c, v in pack_ready.table_from_results(_rows(DATA / "irish_results_1937-38.csv")).items()}
+    assert irish["belfast-celtic"] == irish["derry-city"] == 41
+
+
+def test_r592_league_of_ireland_awarded_row_and_cork_is_the_old_fordsons():
+    r = next(x for x in _rows(DATA / "fai_results_1933-34.csv") if x["home_id"] == "bray-unknowns" and x["away_id"] == "cork-bohemians")
+    assert r["home_goals"] == "" and r["away_goals"] == "" and "rated as a goalless win for Bray" in r["source"]
+    # Cork F.C. (1930-38) is the former Fordsons F.C. (Cork F.C. page): one id, `fordsons`, in the League and the Cups
+    for season in ("1929-30", "1930-31", "1931-32", "1932-33", "1933-34", "1934-35", "1935-36", "1936-37", "1937-38"):
+        ids = {x["home_id"] for x in _rows(DATA / f"fai_results_{season}.csv")}
+        assert "fordsons" in ids and "cork-fc" not in ids
+    rows = _rows(DATA / "faicup_1933-34.csv")
+    assert [r["source"].count("printed 'Cork'") for r in rows if r["round"] == "F"] == [1]
+    # the 1938-39 side is Cork City (1938-40), a separate record from Cork United and from the 1984 club
+    assert "cork-city-1938" in {x["home_id"] for x in _rows(DATA / "fai_results_1938-39.csv")}
+    assert not ({"cork-city-fc", "cork-united"} & {x["home_id"] for x in _rows(DATA / "fai_results_1938-39.csv")})
+
+
+def test_r592_irish_league_ballymena_names_and_newry_and_bangor_ids():
+    """Ballymena F.C. (1928-34) is `ballymena`, Ballymena United (1934-) is `ballymena-united-fc`; Bangor (County Down) is `bangor-ni`."""
+    for season in ("1928-29", "1932-33", "1933-34"):
+        ids = {x["home_id"] for x in _rows(DATA / f"irish_results_{season}.csv")}
+        assert "ballymena" in ids and "ballymena-united-fc" not in ids
+    for season in ("1934-35", "1938-39"):
+        ids = {x["home_id"] for x in _rows(DATA / f"irish_results_{season}.csv")}
+        assert "ballymena-united-fc" in ids and "ballymena" not in ids
+    assert "bangor-ni" in {x["home_id"] for x in _rows(DATA / "irish_results_1927-28.csv")}
+    for season in IRISH_TABLES_R592:
+        assert "bangor" not in {x["home_id"] for x in _rows(DATA / f"irish_results_{season}.csv")}
+
+
+def test_r592_irish_league_1932_33_break_is_noted_on_the_cell():
+    r = next(x for x in _rows(DATA / "irish_results_1932-33.csv") if x["home_id"] == "glenavon" and x["away_id"] == "larne")
+    assert (r["home_goals"], r["away_goals"]) == ("4", "0") and "kept as printed" in r["source"]
+    r = next(x for x in _rows(DATA / "fai_results_1935-36.csv") if x["home_id"] == "bray-unknowns" and x["away_id"] == "sligo-rovers-fc")
+    assert (r["home_goals"], r["away_goals"]) == ("0", "5") and "kept as printed" in r["source"]
+    r = next(x for x in _rows(DATA / "fai_results_1935-36.csv") if x["home_id"] == "sligo-rovers-fc" and x["away_id"] == "st-jamess-gate")
+    assert (r["home_goals"], r["away_goals"]) == ("5", "0")  # a first read said 5-3; two further reads of the raw line say 5-0
+    r = next(x for x in _rows(DATA / "irish_results_1938-39.csv") if x["home_id"] == "newry-town" and x["away_id"] == "bangor-ni")
+    assert (r["home_goals"], r["away_goals"]) == ("1", "2")  # a first read said 2-3; two further reads of the raw line say 1-2
+    r = next(x for x in _rows(DATA / "irish_results_1934-35.csv") if x["home_id"] == "cliftonville" and x["away_id"] == "coleraine")
+    assert (r["home_goals"], r["away_goals"]) == ("1", "3")  # a first read said 3-1; two further reads say 1-3
+
+
+def _cup_progress_r592(path):
+    """Group rows by round base and tie; an abandoned row (round ending in 'a') is skipped; return (rows, issues) where issues lists
+    blank/drawn ties, a winner who appears in no later round and a loser who plays a later round."""
+    rows = _rows(path)
+    ties, order, present = {}, [], {}
+    for r in rows:
+        base = re.match(r"(R\d|QF|SF|F)", r["round"]).group(1)
+        if base not in order:
+            order.append(base)
+        ties.setdefault((base, frozenset((r["home_id"], r["away_id"]))), []).append(r)
+        present.setdefault(base, set()).update((r["home_id"], r["away_id"]))
+    win, lose, issues = {}, {}, []
+    for (base, pair), ms in ties.items():
+        last = [x for x in ms if not x["round"].endswith("a")][-1]
+        if last["home_goals"] == "" or last["home_goals"] == last["away_goals"]:
+            issues.append(("undecided", base, tuple(sorted(pair))))
+            continue
+        w = last["home_id"] if int(last["home_goals"]) > int(last["away_goals"]) else last["away_id"]
+        win.setdefault(base, set()).add(w)
+        lose.setdefault(base, set()).add([c for c in pair if c != w][0])
+    for i, base in enumerate(order[:-1]):
+        later = set().union(*[present[x] for x in order[i + 1:]])
+        issues += [("winner-absent", base, c) for c in sorted(win.get(base, ())) if c not in later]
+        issues += [("loser-plays-later", base, c) for c in sorted(lose.get(base, ())) if c in later]
+    return rows, issues, win
+
+
+# season: (rows, winner, [(round, date, home, home goals, away goals, away, crowd)], printed breaks kept)
+IRISH_CUP_R592 = {
+    "1925-26": (19, "belfast-celtic", [("F", "1926-03-27", "belfast-celtic", "3", "2", "linfield", "15000")], []),
+    "1926-27": (13, "ards", [("F", "1927-03-26", "ards", "3", "2", "cliftonville", "")], []),
+    "1927-28": (19, "willowfield", [("F", "1928-03-31", "willowfield", "1", "1", "larne", ""), ("Fr", "1928-04-25", "willowfield", "1", "0", "larne", "12000")], []),
+    "1928-29": (18, "ballymena", [("F", "1929-03-30", "ballymena", "2", "1", "belfast-celtic", "")], []),
+    "1929-30": (22, "linfield", [("F", "1930-03-29", "linfield", "4", "3", "ballymena", "")], []),
+    "1930-31": (16, "linfield", [("F", "1931-03-28", "linfield", "3", "0", "ballymena", "20000")], []),
+    "1931-32": (22, "glentoran", [("F", "1932-03-26", "glentoran", "2", "1", "linfield", "")], []),
+    "1932-33": (21, "glentoran", [("F", "1933-04-08", "glentoran", "1", "1", "distillery", "33000"), ("Fr", "1933-04-12", "glentoran", "1", "1", "distillery", "25000"),
+                                  ("Fr2", "1933-04-28", "glentoran", "3", "1", "distillery", "21000")], []),
+    "1933-34": (16, "linfield", [("F", "1934-04-14", "linfield", "5", "0", "cliftonville", "18500")], []),
+    "1934-35": (19, "glentoran", [("F", "1935-04-06", "glentoran", "0", "0", "larne", "15000"), ("Fr", "1935-04-10", "glentoran", "0", "0", "larne", "8000"),
+                                  ("Fr2", "1935-04-30", "glentoran", "1", "0", "larne", "10545")],
+                [("winner-absent", "R1", "glenavon"), ("loser-plays-later", "R1", "newry-town")]),
+    "1935-36": (23, "linfield", [("F", "1936-04-04", "linfield", "0", "0", "derry-city", "22000"), ("Fr", "1936-04-08", "linfield", "2", "1", "derry-city", "14000")],
+                [("winner-absent", "R1", "glenavon"), ("loser-plays-later", "R1", "linfield")]),
+    "1936-37": (20, "belfast-celtic", [("F", "1937-04-10", "belfast-celtic", "3", "0", "linfield", "15540")], []),
+    "1937-38": (23, "belfast-celtic", [("F", "1938-04-09", "belfast-celtic", "0", "0", "bangor-ni", "12000"), ("Fr", "1938-05-07", "belfast-celtic", "2", "0", "bangor-ni", "10000")], []),
+    "1938-39": (17, "linfield", [("F", "1939-04-29", "linfield", "2", "0", "ballymena-united-fc", "17500")], []),
+}
+FAI_CUP_R592 = {
+    "1925-26": (16, "fordsons", [("F", "1926-03-17", "fordsons", "3", "2", "shamrock-rovers", "25000")], []),
+    "1926-27": (12, "drumcondra", [("F", "1927-03-17", "drumcondra", "1", "1", "brideville", "25000"), ("Fr", "1927-04-09", "drumcondra", "1", "0", "brideville", "10000")], []),
+    "1927-28": (19, "bohemians", [("F", "1928-03-17", "bohemians", "2", "1", "drumcondra", "25000")], []),
+    "1928-29": (19, "shamrock-rovers", [("F", "1929-03-18", "shamrock-rovers", "0", "0", "bohemians", "22000"), ("Fr", "1929-04-06", "shamrock-rovers", "3", "0", "bohemians", "15000")], []),
+    "1929-30": (22, "shamrock-rovers", [("F", "1930-03-17", "shamrock-rovers", "1", "0", "brideville", "17000")], []),
+    "1930-31": (19, "shamrock-rovers", [("F", "1931-04-18", "shamrock-rovers", "1", "1", "dundalk-gnr", "20000"), ("Fr", "1931-05-09", "shamrock-rovers", "1", "0", "dundalk-gnr", "10000")], []),
+    "1931-32": (15, "shamrock-rovers", [("F", "1932-04-17", "shamrock-rovers", "1", "0", "dolphin-fc-dublin", "32000")], []),
+    "1932-33": (21, "shamrock-rovers", [("F", "1933-03-17", "shamrock-rovers", "3", "3", "dolphin-fc-dublin", "22000"), ("Fr", "1933-03-26", "shamrock-rovers", "3", "0", "dolphin-fc-dublin", "18000")], []),
+    "1933-34": (23, "fordsons", [("F", "1934-03-17", "fordsons", "2", "1", "st-jamess-gate", "21000")], []),
+    "1934-35": (21, "bohemians", [("F", "1935-04-14", "bohemians", "4", "3", "dundalk-gnr", "22000")], []),
+    "1935-36": (22, "shamrock-rovers", [("F", "1936-04-19", "shamrock-rovers", "2", "1", "fordsons", "30946")], []),
+    "1936-37": (20, "waterford-fc", [("F", "1937-04-18", "waterford-fc", "2", "1", "st-jamess-gate", "24000")], []),
+}
+
+
+def _check_cup_r592(prefix, season, spec):
+    nrows, winner, finals, kept = spec
+    rows, issues, win = _cup_progress_r592(DATA / f"{prefix}_{season}.csv")
+    assert len(rows) == nrows
+    assert sorted(issues) == sorted(kept)
+    assert len([r for r in rows if "inconsistency kept" in r["source"]]) == (1 if kept else 0)
+    got =[(r["round"], r["date"], r["home_id"], r["home_goals"], r["away_goals"], r["away_id"], r["attendance"]) for r in rows if r["round"].startswith("F")]
+    assert got == finals
+    assert win["F"] == {winner}
+    last = finals[-1]
+    assert (last[2] if int(last[3]) > int(last[4]) else last[5]) == winner
+    return rows
+
+
+@pytest.mark.parametrize("season", list(IRISH_CUP_R592))
+def test_r592_irish_cup_progression_and_final(season):
+    """R-592: Irish Cup 1925-26..1938-39: each tie winner plays a later round and each loser does not (the two printed 1934-35 / 1935-36
+    Glenavon breaks are noted on their rows); finals, replays, crowds and the champion as printed; finals match the staged final events."""
+    rows = _check_cup_r592("irishcup", season, IRISH_CUP_R592[season])
+    year = int(season[:4]) + 1
+    events = {e["id"]: e for e in json.loads((DATA / "staging" / "era" / "events.json").read_text(encoding="utf-8"))}
+    ev = [e for k, e in events.items() if k.startswith(f"press-{year}-irish-cup-final-")]
+    assert len(ev) == 1 and ev[0]["effective"] == next(r["date"] for r in rows if r["round"] == "F")
+
+
+@pytest.mark.parametrize("season", list(FAI_CUP_R592))
+def test_r592_fai_cup_progression_dates_and_final(season):
+    """R-592: FAI Cup 1925-26..1936-37 (the 1937-38 and 1938-39 season pages do not exist: HTTP 404): every row dated, ties resolved,
+    finals and replays as printed and equal to the staged final events."""
+    rows = _check_cup_r592("faicup", season, FAI_CUP_R592[season])
+    assert all(r["date"] for r in rows)
+    events = {e["id"]: e for e in json.loads((DATA / "staging" / "era" / "events.json").read_text(encoding="utf-8"))}
+    year = int(season[:4]) + 1
+    first = [e["effective"] for k, e in events.items() if k.startswith(f"press-{year}-fai-cup-final-") and "replay" not in k]
+    assert first == [next(r["date"] for r in rows if r["round"] == "F")]
+
+
+def test_r592_cup_abandoned_refixed_and_misprinted_rows():
+    """Abandoned ties keep their own row (round code ends in 'a') and the refixture follows; 1933-34 Irish Cup 'Cliftonville' with a link to
+    Portadown is read as Portadown (Cliftonville has another first-round tie, Portadown plays the quarter-finals)."""
+    rows = _rows(DATA / "faicup_1929-30.csv")
+    assert [(r["round"], r["date"]) for r in rows if r["home_id"] == "bray-unknowns"][:2] == [("R1a", "1930-01-04"), ("R1", "1930-01-08")]
+    rows = _rows(DATA / "faicup_1932-33.csv")
+    assert [r["round"] for r in rows if {r["home_id"], r["away_id"]} == {"bray-unknowns", "cork-bohemians"}] == ["R1", "R1ra", "R1r", "R1r2"]
+    assert [r["round"] for r in _rows(DATA / "faicup_1935-36.csv") if r["round"] == "R1a"] == ["R1a"]
+    assert [r["round"] for r in _rows(DATA / "faicup_1936-37.csv") if r["round"] == "R2a"] == ["R2a"]
+    r = next(x for x in _rows(DATA / "irishcup_1933-34.csv") if x["home_id"] == "ards")
+    assert r["away_id"] == "portadown" and "linked to Portadown" in r["source"]
+    r = next(x for x in _rows(DATA / "irishcup_1929-30.csv") if x["round"] == "R1r" and x["home_id"] == "cliftonville")
+    assert "Ciftonville" in r["source"]
+
+
+# ---- Welsh Cup 1925-26 to 1938-39 (RSSSF wal1926 to wal1939) ----
+WELSH_R592 = {  # season: (rows, finals (round, date, venue, crowd, home, hg, ag, away))
+    "1925-26": (73, [("F", "1926-04-29", "Ebbw Vale", "2500", "ebbw-vale", "3", "2", "swansea-town")]),
+    "1926-27": (67, [("F", "1927-05-05", "Racecourse Ground, Wrexham", "9690", "cardiff-city", "2", "0", "rhyl-1900")]),
+    "1927-28": (54, [("F", "1928-05-02", "Farrar Road, Bangor", "12000", "bangor", "0", "2", "cardiff-city")]),
+    "1928-29": (49, [("F", "1929-05-01", "Racecourse Ground, Wrexham", "9623", "connahs-quay-shotton", "3", "0", "cardiff-city")]),
+    "1929-30": (56, [("F", "1930-05-03", "Gay Meadow, Shrewsbury", "5892", "rhyl-1900", "0", "0", "cardiff-city"),
+                     ("Fr", "", "Racecourse Ground, Wrexham", "7000", "rhyl-1900", "2", "4", "cardiff-city")]),
+    "1930-31": (59, [("F", "1931-04-27", "Racecourse Ground, Wrexham", "8868", "wrexham", "7", "0", "shrewsbury-town")]),
+    "1931-32": (66, [("F", "1932-05-05", "Racecourse Ground, Wrexham", "8300", "wrexham", "1", "1", "swansea-town"),
+                     ("Fr", "1932-05-06", "Vetch Field, Swansea", "5000", "wrexham", "0", "2", "swansea-town")]),
+    "1932-33": (78, [("F", "1933-05-03", "Sealand Road, Chester", "15000", "chester", "2", "0", "wrexham")]),
+    "1933-34": (72, [("F", "1934-04-24", "Racecourse Ground, Wrexham", "4922", "tranmere-rovers", "1", "1", "bristol-city"),
+                     ("Fr", "1934-05-03", "Sealand Road, Chester", "4000", "tranmere-rovers", "0", "3", "bristol-city")]),
+    "1934-35": (78, [("F", "1935-05-04", "Sealand Road, Chester", "10000", "chester", "0", "1", "tranmere-rovers")]),
+    "1935-36": (75, [("F", "1936-04-30", "Racecourse Ground, Wrexham", "6807", "crewe-alexandra", "2", "0", "chester")]),
+    "1936-37": (86, [("F", "1937-04-29", "Sealand Road, Chester", "", "crewe-alexandra", "1", "1", "rhyl-1900"),
+                     ("Fr", "1937-05-05", "Sealand Road, Chester", "", "crewe-alexandra", "3", "1", "rhyl-1900")]),
+    "1937-38": (84, [("F", "1938-05-04", "Gay Meadow, Shrewsbury", "14500", "shrewsbury-town", "2", "2", "swansea-town"),
+                     ("Fr", "", "Gay Meadow, Shrewsbury", "8000", "shrewsbury-town", "3", "2", "swansea-town")]),
+    "1938-39": (68, [("F", "1939-05-04", "Racecourse Ground, Wrexham", "5000", "south-liverpool", "2", "1", "cardiff-city")]),
+}
+WELSH_CHAMPIONS_R592 = {"1925-26": "ebbw-vale", "1926-27": "cardiff-city", "1927-28": "cardiff-city", "1928-29": "connahs-quay-shotton", "1929-30": "cardiff-city",
+                        "1930-31": "wrexham", "1931-32": "swansea-town", "1932-33": "chester", "1933-34": "bristol-city", "1934-35": "tranmere-rovers",
+                        "1935-36": "crewe-alexandra", "1936-37": "crewe-alexandra", "1937-38": "shrewsbury-town", "1938-39": "south-liverpool"}
+WELSH_ORDER_R592 = {
+    "1925-26": ["RQ3", "RQ5", "R1", "R3", "R4", "R5", "QF", "SF", "F"], "1926-27": ["RP6", "R1", "R3", "R4", "R5", "QF", "SF", "F"],
+    "1927-28": ["RP3", "R3", "R4", "R5", "QF", "SF", "F"], "1928-29": ["RQ3", "RX", "R3", "R4", "R5", "QF", "SF", "F"],
+    "1929-30": ["RQ", "R1", "R3", "R4", "R5", "QF", "SF", "F"], "1930-31": ["R1", "R2", "R3", "R4", "R5", "QF", "SF", "F"],
+    "1931-32": ["R1", "R2", "R3", "R4", "R5", "QF", "SF", "F"], "1932-33": ["R2", "R3", "R4", "R5", "R6", "R7", "QF", "SF", "F"],
+    "1933-34": ["R1", "R2", "R3", "R4", "R5", "R6", "QF", "SF", "F"], "1934-35": ["R1", "R2", "R3", "R4", "R5", "R6", "QF", "SF", "F"],
+    "1935-36": ["R1", "R2", "R3", "R4", "R5", "R6", "QF", "SF", "F"], "1936-37": ["R1", "R2", "R3", "R4", "R5", "R6", "QF", "SF", "F"],
+    "1937-38": ["R1", "R2", "R3", "R4", "R5", "R6", "QF", "SF", "F"], "1938-39": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "SF", "F"]}
+# Printed inconsistencies kept (each noted on its row): (kind, club, round). A winner who appears in no later printed round, or a loser who plays one.
+WELSH_BREAKS_R592 = {
+    "1925-26": [("winner-absent-from-next", "llanfairfechan", "R1"), ("loser-plays-later", "llandudno-junction", "R1"),
+                ("winner-absent-from-next", "oswestry-town", "R3"), ("loser-plays-later", "rhyl-1900", "R3")],
+    "1926-27": [("winner-absent-from-next", "llandudno-junction", "R1"), ("winner-absent-from-next", "new-tredegar", "R1"),
+                ("loser-plays-later", "cardiff-corinthians", "R1"), ("loser-plays-later", "pontlottyn", "R1"),
+                ("loser-plays-later", "buckley-united", "R3"), ("winner-absent-from-next", "llandudno-fc", "R4")],
+    "1927-28": [],
+    "1928-29": [("winner-absent-from-next", "bangor", "QF"), ("loser-plays-later", "rhyl-1900", "QF")],
+    "1929-30": [("winner-absent-from-next", "barmouth", "RQ"), ("loser-plays-later", "aberystwyth-town", "RQ")],
+    "1930-31": [("winner-absent-from-next", "flint-town", "R1"), ("loser-plays-later", "bethesda-victoria", "R2")],
+    "1931-32": [],
+    "1932-33": [("winner-absent-from-next", "colwyn-bay-fc", "R6"), ("loser-plays-later", "oswestry-town", "R6"),
+                ("winner-absent-from-next", "llanelli", "QF"), ("loser-plays-later", "chester", "QF")],
+    "1933-34": [], "1934-35": [],
+    "1935-36": [("winner-absent-from-next", "llandudno-fc", "R2"), ("winner-absent-from-next", "aberystwyth-town", "R3"),
+                ("loser-plays-later", "newport-county", "R4")],
+    "1936-37": [("winner-absent-from-next", "penrhiwceiber", "R1"), ("loser-plays-later", "caerphilly-united", "R1"),
+                ("loser-plays-later", "llanelli", "R4"), ("winner-absent-from-next", "llanelli", "R5")],
+    "1937-38": [], "1938-39": [],
+}
+
+
+def _welsh_breaks_r592(season, rows):
+    ties = {}
+    for r in rows:
+        base = re.sub(r"r\d?$", "", r["round"])
+        ties.setdefault((base, frozenset((r["home_id"], r["away_id"]))), []).append(r)
+    win, lose, present, out = {}, {}, {}, []
+    for (base, pair), ms in ties.items():
+        present.setdefault(base, set()).update(pair)
+        last = ms[-1]
+        adv = re.search(r"advance=([a-z0-9-]+)", last["source"])
+        wo = re.search(r"printed (w/o|o/w) \(walkover\)", last["source"])
+        if adv:
+            w = adv.group(1)
+        elif last["home_goals"] == "":
+            if not wo:
+                continue
+            w = last["home_id"] if wo.group(1) == "w/o" else last["away_id"]
+        else:
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            if hg == ag:
+                out.append(("unresolved-draw", base, tuple(sorted(pair))))
+                continue
+            w = last["home_id"] if hg > ag else last["away_id"]
+        win.setdefault(base, set()).add(w)
+        lose.setdefault(base, set()).add([c for c in pair if c != w][0])
+    rounds = [b for b in WELSH_ORDER_R592[season] if b in present]
+    assert set(present) == set(rounds), (season, set(present) - set(rounds))
+    for i, b in enumerate(rounds[:-1]):
+        later = set().union(*[present[x] for x in rounds[i + 1:]])
+        out += [("winner-absent-from-next", c, b) for c in sorted(win.get(b, ())) if c not in later]
+        out += [("loser-plays-later", c, b) for c in sorted(lose.get(b, ())) if c in later]
+    return out
+
+
+@pytest.mark.parametrize("season", list(WELSH_R592))
+def test_r592_welsh_cup_progression_and_final(season):
+    """R-592: the winner of every tie appears in a later printed round and the loser does not, except the printed inconsistencies listed
+    (each is noted on its row); finals, replays, venues, crowds and the champion as printed (two replay dates have no year and stay blank)."""
+    nrows, finals = WELSH_R592[season]
+    rows = _rows(DATA / f"welshcup_{season}.csv")
+    assert len(rows) == nrows
+    assert sorted(_welsh_breaks_r592(season, rows)) == sorted(WELSH_BREAKS_R592[season])
+    assert sum(r["source"].count("inconsistency kept") for r in rows) == len(WELSH_BREAKS_R592[season])
+    got = [(r["round"], r["date"], r["venue"], r["attendance"], r["home_id"], r["home_goals"], r["away_goals"], r["away_id"]) for r in rows if r["round"] in ("F", "Fr")]
+    assert got == finals
+    last = finals[-1]
+    assert (last[4] if int(last[5]) > int(last[6]) else last[7]) == WELSH_CHAMPIONS_R592[season]
+
+
+def test_r592_welsh_cup_walkovers_abandoned_awards_and_dates():
+    for season in WELSH_R592:
+        y1 = int(season[:4])
+        for r in _rows(DATA / f"welshcup_{season}.csv"):
+            assert r["home_id"] != r["away_id"]
+            if r["home_goals"] == "":
+                assert re.search(r"printed (w/o|o/w|awd) \(walkover\)|printed abd|printed bt|advance=", r["source"]), r
+            if r["date"]:
+                assert f"{y1 + 1}-04-01" <= r["date"] <= f"{y1 + 1}-05-31", r
+    r = next(x for x in _rows(DATA / "welshcup_1929-30.csv") if x["round"] == "R4" and x["home_id"] == "shrewsbury-town")
+    assert "advance=oswestry-town" in r["source"] and "expelled" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1933-34.csv") if x["round"] == "R1" and x["home_id"] == "mold-alexandra")
+    assert (r["home_goals"], r["away_goals"]) == ("3", "2") and "advance=gwersyllt" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1934-35.csv") if x["round"] == "R1" and x["home_id"] == "brymbo-green")
+    assert "advance=mold-alexandra" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1937-38.csv") if x["round"] == "R4" and x["home_id"] == "penrhyn-quarry")
+    assert "disqualified" in r["source"] and "advance=caergwrle-united" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1938-39.csv") if x["round"] == "R3" and x["home_id"] == "hereford-united")
+    assert r["home_goals"] == "" and "printed bt" in r["source"] and "advance=hereford-united" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1930-31.csv") if x["round"] == "R3" and x["home_id"] == "new-tredegar")
+    assert "advance=barry" in r["source"]  # printed w/o with New Tredegar first, kept as printed; Barry play round 4
+    # the 1929-30 and 1937-38 final replays print only "Oct 8" / "Sep 19": no year, so no date and no correction row
+    assert next(x for x in _rows(DATA / "welshcup_1929-30.csv") if x["round"] == "Fr")["date"] == ""
+    assert next(x for x in _rows(DATA / "welshcup_1937-38.csv") if x["round"] == "Fr")["date"] == ""
+
+
+def test_r592_welsh_cup_final_events_are_dated_by_the_corrections():
+    """The staged final events 1926-39 (bar 1930 and 1938, whose replay days have no printed year) get the printed day of the deciding match:
+    correction rows in incoming/R-592 (until folded) or the staged event itself; `old` is the staged value."""
+    stg = DATA / "staging"
+    inc = stg / "incoming" / "R-592" / "proposed" / "staging_corrections.json"
+    corr = json.loads(inc.read_text(encoding="utf-8")) if inc.exists() else []
+    events = {e["id"]: e for e in json.loads((stg / "era" / "events.json").read_text(encoding="utf-8"))}
+    want = {1926: "1926-04-29", 1927: "1927-05-05", 1928: "1928-05-02", 1929: "1929-05-01", 1931: "1931-04-27", 1932: "1932-05-06",
+            1933: "1933-05-03", 1934: "1934-05-03", 1935: "1935-05-04", 1936: "1936-04-30", 1937: "1937-05-05", 1939: "1939-05-04"}
+    for year, day in want.items():
+        eid = next(k for k in events if k.startswith(f"press-{year}-welsh-cup-final-"))
+        ev = events[eid]
+        news = {c["field"]: c for c in corr if c.get("id") == eid}
+        done = (ev["announced"], ev["effective"], ev["dateCertainty"]) == (day, day, "day")
+        if not done:
+            assert news["dateCertainty"]["new"] == "day" and news["dateCertainty"]["old"] == "season", eid
+            for f in ("announced", "effective"):
+                if ev[f] != day:
+                    assert news[f]["new"] == day and news[f]["old"] == ev[f], (eid, f)
+            assert "R-592" in news["notes"]["new"] and news["notes"]["old"] == ev["notes"], eid
+        else:
+            assert "R-592" in ev["notes"] or not corr, eid
+    assert not [c for c in corr if c.get("id") in ("press-1930-welsh-cup-final-cardiff-city", "press-1938-welsh-cup-final-shrewsbury-town")]
+
+
+def test_r592_welsh_cup_read_by_progression_and_ids():
+    rows = _rows(DATA / "welshcup_1934-35.csv")
+    r = next(x for x in rows if x["round"] == "R4" and x["home_id"] == "aberdare-town" and x["away_id"] == "aberaman-athletic")
+    assert "printed 'Aberdare', read as aberdare-town" in r["source"]
+    r = next(x for x in rows if x["round"] == "R4" and x["home_id"] == "rhyl-1900" and x["away_id"] == "mold-alexandra")
+    assert "printed 'Rhyl Athletic', read as rhyl-1900" in r["source"]
+    r = next(x for x in _rows(DATA / "welshcup_1936-37.csv") if x["round"] == "R1" and x["away_id"] == "milford-united")
+    assert "printed 'Milford Haven', read as milford-united" in r["source"]
+    ids = set()
+    for s in WELSH_R592:
+        for x in _rows(DATA / f"welshcup_{s}.csv"):
+            ids |= {x["home_id"], x["away_id"]}
+    assert {"bangor", "llanelli", "llanidloes", "rhyl-1900", "dolgellau", "carnarvon-athletic", "lovells-athletic", "burslem-port-vale"} <= ids
+    assert not {"bangor-ni", "cork-fc", "port-vale", "wrexham-fc"} & ids
+
+
+def test_r592_every_csv_id_has_a_club_record():
+    """Each club id in the R-592 CSVs has a record in staging, the R-592 incoming folder (until folded) or core."""
+    ids = set()
+    for pre in ("irish_results", "irishcup", "fai_results", "faicup", "welshcup"):
+        for p in DATA.glob(f"{pre}_19*.csv"):
+            season = p.stem.split("_")[-1]
+            if "1925-26" <= season <= "1938-39":
+                for r in _rows(p):
+                    ids |= {r["home_id"], r["away_id"]}
+    have = set()
+    for p in (DATA / "staging" / "clubs.json", DATA / "staging" / "incoming" / "R-592" / "clubs.json", CORE_ROOT / "core" / "clubs.json"):
+        if p.exists():
+            d = json.loads(p.read_text(encoding="utf-8"))
+            have |= {c["id"] for c in (d if isinstance(d, list) else d.get("clubs", []))}
+    assert not (ids - have), sorted(ids - have)
+    assert len(ids) > 250
+
+
+def test_r592_staged_final_and_champion_events_already_exist():
+    """Table and final events 1926-39 were staged by R-117/R-125/R-273/R-131: no new events here, so nothing is duplicated."""
+    events = {e["id"] for e in json.loads((DATA / "staging" / "era" / "events.json").read_text(encoding="utf-8"))}
+    for year in range(1926, 1940):
+        season = f"{year - 1}-{str(year)[2:]}"
+        assert f"press-{year}-irish-league-champions-{season}" in events
+        assert f"press-{year}-league-of-ireland-champions-{season}" in events
+        assert any(e.startswith(f"press-{year}-irish-cup-final-") for e in events)
+        assert any(e.startswith(f"press-{year}-welsh-cup-final-") for e in events)
+        assert any(e.startswith(f"press-{year}-fai-cup-final-") for e in events)

@@ -80997,5 +80997,1010 @@
       "https://www.rsssf.org/tabless/scotcuphistfull.html"
     ],
     "notes": "R-593: Wigtown, as printed in the CSV sources (rows: scottishcup _1935-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "aberdovey",
+    "name": "Aberdovey",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ],
+    "notes": "R-592: Aberdovey, as printed in the CSV sources (rows: Welsh Cup 17). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "abergele",
+    "name": "Abergele",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Abergele, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "afongoch",
+    "name": "Afongoch",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Afongoch, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "b-and-i",
+    "name": "B&I",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup"
+    ],
+    "notes": "R-592: B&I, as printed in the CSV sources (rows: FAI Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bala",
+    "name": "Bala",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Bala, as printed in the CSV sources (rows: Welsh Cup 9). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bala-royal-british-legion",
+    "name": "Bala Royal British Legion",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1927.html",
+      "https://www.rsssf.org/tablesw/wal1928.html"
+    ],
+    "notes": "R-592: Bala Royal British Legion, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-ni",
+    "name": "Bangor",
+    "fullName": "Bangor Football Club",
+    "founded": 1918,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_F.C.",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Irish_League"
+    ],
+    "notes": "R-592: Bangor, County Down (Northern Ireland, staged under country ireland); the page prints founded 1918 (infobox; a 1914 origin is called local legend), admission into the Irish League in 1927, Ballyholme Showgrounds from 1923 (moved from Castle Street) to 1934 and Clandeboye Park from 1935; no former names printed. Irish League 1927-28 to 1938-39 and Irish Cup ties in 1927-28 to 1938-39 (rows: Irish League 312; Irish Cup 23). Not the Welsh `bangor` (Bangor City, Gwynedd)."
+  },
+  {
+    "id": "barrackton-united",
+    "name": "Barrackton United",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup"
+    ],
+    "notes": "R-592: Barrackton United, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "belfast-celtic-ii",
+    "name": "Belfast Celtic II",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup"
+    ],
+    "notes": "R-592: Belfast Celtic II, as printed in the CSV sources (rows: Irish Cup 6). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Printed as a second string side; not linked to the first-team club."
+  },
+  {
+    "id": "bendigo",
+    "name": "Bendigo",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup"
+    ],
+    "notes": "R-592: Bendigo, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bethesda-penrhyn-quarry",
+    "name": "Bethesda Penrhyn Quarry",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Bethesda Penrhyn Quarry, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bethesda-victoria",
+    "name": "Bethesda Victoria",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Bethesda Victoria, as printed in the CSV sources (rows: Welsh Cup 16). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bettisfield",
+    "name": "Bettisfield",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ],
+    "notes": "R-592: Bettisfield, as printed in the CSV sources (rows: Welsh Cup 7). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "blaenau-ffestiniog",
+    "name": "Blaenau Ffestiniog",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ],
+    "notes": "R-592: Blaenau Ffestiniog, as printed in the CSV sources (rows: Welsh Cup 14). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bradley-victoria",
+    "name": "Bradley Victoria",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Bradley Victoria, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "broadway-united",
+    "name": "Broadway United",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup"
+    ],
+    "notes": "R-592: Broadway United, as printed in the CSV sources (rows: Irish Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "butchers-cork",
+    "name": "Butchers (Cork)",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup"
+    ],
+    "notes": "R-592: Butchers (Cork), as printed in the CSV sources (rows: FAI Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caerau-athletic",
+    "name": "Caerau Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Caerau Athletic, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caergwrle",
+    "name": "Caergwrle",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Caergwrle, as printed in the CSV sources (rows: Welsh Cup 6). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caergwrle-united",
+    "name": "Caergwrle United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Caergwrle United, as printed in the CSV sources (rows: Welsh Cup 8). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caerphilly-town",
+    "name": "Caerphilly Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Caerphilly Town, as printed in the CSV sources (rows: Welsh Cup 6). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caerphilly-united",
+    "name": "Caerphilly United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Caerphilly United, as printed in the CSV sources (rows: Welsh Cup 8). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cahir-park",
+    "name": "Cahir Park",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup"
+    ],
+    "notes": "R-592: Cahir Park, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "castle-firebrick-works",
+    "name": "Castle Firebrick Works",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Castle Firebrick Works, as printed in the CSV sources (rows: Welsh Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "catholic-ob-connahs-quay",
+    "name": "Catholic OB Conn. Quay",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Catholic OB Conn. Quay, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "chirk-aaa",
+    "name": "Chirk AAA",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html",
+      "https://www.rsssf.org/tablesw/wal1938.html"
+    ],
+    "notes": "R-592: Chirk AAA, as printed in the CSV sources (rows: Welsh Cup 6). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cork-city-1920s",
+    "name": "Cork City",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup"
+    ],
+    "notes": "R-592: Cork City, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Not linked to the 1984 `cork-city-fc` or to Cork City (1938-40); the 1984 club's page says 1920s sides used the name."
+  },
+  {
+    "id": "cork-city-1938",
+    "name": "Cork City",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_League_of_Ireland"
+    ],
+    "notes": "R-592: Cork City (1938-1940), as printed on the 1938-39 League of Ireland page (12th-placed sides: 7 wins, 3 draws, 12 losses); the Cork F.C. Wikipedia page says that club went into voluntary liquidation (announced 8 February 1938) and names Cork City F.C. (1938-1940) as its replacement in the League of Ireland. Founding date not read. A separate club from Cork United (1940) and from the 1984 Cork City (`cork-city-fc`). (rows: League of Ireland 22). confidence placeholder."
+  },
+  {
+    "id": "courtaulds-holywell",
+    "name": "Courtaulds Holywell",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Courtaulds Holywell, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cross-street-gwersyllt",
+    "name": "Cross Street Gwersyllt",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Cross Street Gwersyllt, as printed in the CSV sources (rows: Welsh Cup 30). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "crosville-wrexham",
+    "name": "Crosville Wrexham",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1938.html"
+    ],
+    "notes": "R-592: Crosville Wrexham, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cyfelia",
+    "name": "Cyfelia",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Cyfelia, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "distillery-fai-cup",
+    "name": "Distillery",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup"
+    ],
+    "notes": "R-592: Distillery, as printed in the CSV sources (rows: FAI Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Not linked to the Belfast (Lisburn) `distillery`."
+  },
+  {
+    "id": "dolgelley-albion",
+    "name": "Dolgelley Albion",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ],
+    "notes": "R-592: Dolgelley Albion, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "dunville",
+    "name": "Dunville",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup"
+    ],
+    "notes": "R-592: Dunville, as printed in the CSV sources (rows: Irish Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "edenville",
+    "name": "Edenville",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup"
+    ],
+    "notes": "R-592: Edenville, as printed in the CSV sources (rows: FAI Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "ellesmere-port-town",
+    "name": "Ellesmere Port Town",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Ellesmere Port Town, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "evergreen-united",
+    "name": "Evergreen United",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup"
+    ],
+    "notes": "R-592: Evergreen United, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "ewloe-celtic",
+    "name": "Ewloe Celtic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Ewloe Celtic, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "fearons-athletic",
+    "name": "Fearon's Athletic",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup"
+    ],
+    "notes": "R-592: Fearon's Athletic, as printed in the CSV sources (rows: FAI Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "fermoy",
+    "name": "Fermoy",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup"
+    ],
+    "notes": "R-592: Fermoy, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "flint-amateurs",
+    "name": "Flint Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Flint Amateurs, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "flint-athletic",
+    "name": "Flint Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Flint Athletic, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "flint-town-amateurs",
+    "name": "Flint Town Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Flint Town Amateurs, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gelli-colliery",
+    "name": "Gelli Colliery",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Gelli Colliery, as printed in the CSV sources (rows: Welsh Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "glasnevin",
+    "name": "Glasnevin",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup"
+    ],
+    "notes": "R-592: Glasnevin, as printed in the CSV sources (rows: FAI Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "glentoran-ii",
+    "name": "Glentoran II",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup"
+    ],
+    "notes": "R-592: Glentoran II, as printed in the CSV sources (rows: Irish Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Printed as a second string side; not linked to the first-team club."
+  },
+  {
+    "id": "gsr",
+    "name": "GSR",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup"
+    ],
+    "notes": "R-592: GSR, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gwersyllt-church",
+    "name": "Gwersyllt Church",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html",
+      "https://www.rsssf.org/tablesw/wal1929.html",
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Gwersyllt Church, as printed in the CSV sources (rows: Welsh Cup 7). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gwersyllt-town",
+    "name": "Gwersyllt Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Gwersyllt Town, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gwynfi-colliery",
+    "name": "Gwynfi Colliery",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Gwynfi Colliery, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gwynfi-welfare",
+    "name": "Gwynfi Welfare",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Gwynfi Welfare, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "haverfordwest-athletic",
+    "name": "Haverfordwest Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1938.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Haverfordwest Athletic, as printed in the CSV sources (rows: Welsh Cup 8). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holt",
+    "name": "Holt",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Holt, as printed in the CSV sources (rows: Welsh Cup 8). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holyhead-town",
+    "name": "Holyhead Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Holyhead Town, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holywell-afc",
+    "name": "Holywell AFC",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html"
+    ],
+    "notes": "R-592: Holywell AFC, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holywell-arcadians",
+    "name": "Holywell Arcadians",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1931.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Holywell Arcadians, as printed in the CSV sources (rows: Welsh Cup 10). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "hospitals-trust",
+    "name": "Hospitals Trust",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup"
+    ],
+    "notes": "R-592: Hospitals Trust, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "leeswood",
+    "name": "Leeswood",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Leeswood, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "lindon",
+    "name": "Lindon",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup"
+    ],
+    "notes": "R-592: Lindon, as printed in the CSV sources (rows: FAI Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "linfield-swifts",
+    "name": "Linfield Swifts",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup"
+    ],
+    "notes": "R-592: Linfield Swifts, as printed in the CSV sources (rows: Irish Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. The 1937-38 page links the name to Linfield F.C.; kept as a separate printed name."
+  },
+  {
+    "id": "llanddulas",
+    "name": "Llanddulas",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Llanddulas, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llandrindod-north-end",
+    "name": "Llandrindod North-End",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Llandrindod North-End, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llanerch-celts",
+    "name": "Llanerch Celts",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Llanerch Celts, as printed in the CSV sources (rows: Welsh Cup 28). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llay-st-m",
+    "name": "Llay St M.",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Llay St M., as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llay-united",
+    "name": "Llay United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Llay United, as printed in the CSV sources (rows: Welsh Cup 9). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llay-welfare",
+    "name": "Llay Welfare",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ],
+    "notes": "R-592: Llay Welfare, as printed in the CSV sources (rows: Welsh Cup 18). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llysfaen",
+    "name": "Llysfaen",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ],
+    "notes": "R-592: Llysfaen, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "mancot",
+    "name": "Mancot",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Mancot, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "milford-haven",
+    "name": "Milford Haven",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1938.html"
+    ],
+    "notes": "R-592: Milford Haven, as printed in the CSV sources (rows: Welsh Cup 9). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Not linked to `milford-haven-united`; in 1935-37 the page prints Milford Haven where progression shows Milford United."
+  },
+  {
+    "id": "milford-united",
+    "name": "Milford United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html",
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Milford United, as printed in the CSV sources (rows: Welsh Cup 12). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "mold-alexandra",
+    "name": "Mold Alexandra",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Mold Alexandra, as printed in the CSV sources (rows: Welsh Cup 13). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "mold-amateurs",
+    "name": "Mold Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Mold Amateurs, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "mullingar-celtic",
+    "name": "Mullingar Celtic",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup"
+    ],
+    "notes": "R-592: Mullingar Celtic, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "oakenholt",
+    "name": "Oakenholt",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ],
+    "notes": "R-592: Oakenholt, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "ormeau",
+    "name": "Ormeau",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup"
+    ],
+    "notes": "R-592: Ormeau, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "pontymister-united",
+    "name": "Pontymister United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html",
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Pontymister United, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "porth-town",
+    "name": "Porth Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ],
+    "notes": "R-592: Porth Town, as printed in the CSV sources (rows: Welsh Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "porth-united",
+    "name": "Porth United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ],
+    "notes": "R-592: Porth United, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "queens-park-fai",
+    "name": "Queen's Park",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup"
+    ],
+    "notes": "R-592: Queen's Park, as printed in the CSV sources (rows: FAI Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "reds-united",
+    "name": "Reds United",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_League_of_Ireland"
+    ],
+    "notes": "R-592: Reds United, as printed in the CSV sources (rows: League of Ireland 22; FAI Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rhiwdesin",
+    "name": "Rhiwdesin",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1926.html"
+    ],
+    "notes": "R-592: Rhiwdesin, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rhyl-corinthians",
+    "name": "Rhyl Corinthians",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ],
+    "notes": "R-592: Rhyl Corinthians, as printed in the CSV sources (rows: Welsh Cup 5). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "richmond-united",
+    "name": "Richmond United",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup"
+    ],
+    "notes": "R-592: Richmond United, as printed in the CSV sources (rows: FAI Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rossville",
+    "name": "Rossville",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup"
+    ],
+    "notes": "R-592: Rossville, as printed in the CSV sources (rows: FAI Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "sandycroft",
+    "name": "Sandycroft",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ],
+    "notes": "R-592: Sandycroft, as printed in the CSV sources (rows: Welsh Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "shotton-athletic",
+    "name": "Shotton Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Shotton Athletic, as printed in the CSV sources (rows: Welsh Cup 6). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "sirocco-works",
+    "name": "Sirocco Works",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup"
+    ],
+    "notes": "R-592: Sirocco Works, as printed in the CSV sources (rows: Irish Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "southport-fc",
+    "name": "Southport",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html",
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ],
+    "notes": "R-592: Southport, as printed in the CSV sources (rows: Welsh Cup 13). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder. Not linked to the staged `southport-central`."
+  },
+  {
+    "id": "st-vincents-fai",
+    "name": "St. Vincent's",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup"
+    ],
+    "notes": "R-592: St. Vincent's, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "strandville",
+    "name": "Strandville",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup"
+    ],
+    "notes": "R-592: Strandville, as printed in the CSV sources (rows: FAI Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "stryd-isa",
+    "name": "Stryd Isa",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Stryd Isa, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "summerhill-institute",
+    "name": "Summerhill Institute",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1929.html",
+      "https://www.rsssf.org/tablesw/wal1930.html"
+    ],
+    "notes": "R-592: Summerhill Institute, as printed in the CSV sources (rows: Welsh Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "sunnyside",
+    "name": "Sunnyside",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Irish_Cup"
+    ],
+    "notes": "R-592: Sunnyside, as printed in the CSV sources (rows: Irish Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "towyn-celtic",
+    "name": "Towyn Celtic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Towyn Celtic, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tramore-rookies",
+    "name": "Tramore Rookies",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FAI_Cup"
+    ],
+    "notes": "R-592: Tramore Rookies, as printed in the CSV sources (rows: FAI Cup 4). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tredomen-works",
+    "name": "Tredomen Works",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1938.html"
+    ],
+    "notes": "R-592: Tredomen Works, as printed in the CSV sources (rows: Welsh Cup 2). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "trefechan",
+    "name": "Trefechan",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ],
+    "notes": "R-592: Trefechan, as printed in the CSV sources (rows: Welsh Cup 1). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "troedyrhiw",
+    "name": "Troedyrhiw",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html",
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ],
+    "notes": "R-592: Troedyrhiw, as printed in the CSV sources (rows: Welsh Cup 20). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "vron-united",
+    "name": "Vron United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1930.html",
+      "https://www.rsssf.org/tablesw/wal1932.html",
+      "https://www.rsssf.org/tablesw/wal1933.html",
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ],
+    "notes": "R-592: Vron United, as printed in the CSV sources (rows: Welsh Cup 10). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "waterford-celtic",
+    "name": "Waterford Celtic",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup"
+    ],
+    "notes": "R-592: Waterford Celtic, as printed in the CSV sources (rows: FAI Cup 3). Placeholder: no club page read; record is the name as printed, no town or founding year stated. confidence placeholder."
   }
 ]

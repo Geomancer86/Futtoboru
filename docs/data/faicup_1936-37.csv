@@ -1,0 +1,21 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1937-01-09,fearons-athletic,bray-unknowns,4,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-09,shelbourne,st-jamess-gate,1,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1r,1937-01-13,st-jamess-gate,shelbourne,4,2,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-10,fordsons,queens-park-fai,3,2,,,"https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1,1937-01-10,drumcondra,brideville,1,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1r,1937-01-13,drumcondra,brideville,3,2,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-10,longford-town-fc,evergreen-united,2,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-10,shamrock-rovers,dolphin-fc-dublin,1,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-10,sligo-rovers-fc,bohemians,6,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R1,1937-01-10,waterford-fc,dundalk-gnr,3,3,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; printed 'Dundalk'
+R1r,1937-01-14,dundalk-gnr,waterford-fc,1,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; printed 'Dundalk'
+R1r2,1937-01-21,waterford-fc,dundalk-gnr,3,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; printed 'Dundalk'
+R2a,1937-02-07,fordsons,fearons-athletic,0,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; abandoned after 55 minutes in bad weather (page note); refixed 10 February; printed 'Cork'
+R2,1937-02-10,fordsons,fearons-athletic,0,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; printed as the refixture; printed 'Cork'
+R2,1937-02-07,longford-town-fc,drumcondra,2,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R2,1937-02-07,st-jamess-gate,sligo-rovers-fc,6,2,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+R2,1937-02-07,waterford-fc,shamrock-rovers,2,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup
+SF,1937-03-10,waterford-fc,longford-town-fc,4,1,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; page: O'Keeffe, Arrigan, J. Walsh, Phelan for Waterford; P. Clarke for Longford Town"
+SF,1937-03-21,st-jamess-gate,fearons-athletic,4,0,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; page: W. Byrne (3), Comerford"
+F,1937-04-18,waterford-fc,st-jamess-gate,2,1,24000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1936%E2%80%9337_FAI_Cup; page: Noonan 35, O'Keeffe 75 for Waterford; Merry 80 for St James's Gate; referee not printed"

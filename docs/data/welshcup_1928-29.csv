@@ -1,0 +1,50 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RQ3,,gwersyllt-church,summerhill-institute,2,6,,,https://www.rsssf.org/tablesw/wal1929.html
+RQ3,,rhayader,builth-wells,5,1,,,https://www.rsssf.org/tablesw/wal1929.html
+RQ3,,aberystwyth-university-college,barmouth,,,,,https://www.rsssf.org/tablesw/wal1929.html;printed w/o (walkover)
+RX,,aberystwyth-town,machynlleth,4,1,,,https://www.rsssf.org/tablesw/wal1929.html
+RX,,aberystwyth-university-college,newtown,4,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,penmaenmawr,llandudno-fc,0,7,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,shrewsbury-town,druids,6,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,carnarvon-athletic,colwyn-bay-fc,4,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,mold-town,holywell,2,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,holyhead,llanfairfechan,3,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,welshpool,aberystwyth-town,4,2,,,"https://www.rsssf.org/tablesw/wal1929.html;printed 'Abwerystwyth Town', read as aberystwyth-town by progression"
+R3,,connahs-quay-shotton,denbigh-town,5,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,summerhill-institute,oak-alyn-rovers,4,3,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,llanelli,llandrindod-wells-fc,2,4,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,llanidloes,aberystwyth-university-college,7,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,buckley-united,flint-town,6,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,chester,oswestry-town,1,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,new-tredegar,cardiff-corinthians,3,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,llanfyllin,rhayader,1,5,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,ebbw-vale,lovells-athletic,3,5,,,https://www.rsssf.org/tablesw/wal1929.html
+R3,,penrhiwceiber,barry,0,2,,,"https://www.rsssf.org/tablesw/wal1929.html;printed 'Penriwceiber', read as penrhiwceiber by progression"
+R3r,,chester,oswestry-town,5,4,,,https://www.rsssf.org/tablesw/wal1929.html;page: aet
+R4,,shrewsbury-town,llandudno-fc,2,1,,,"https://www.rsssf.org/tablesw/wal1929.html;printed 'Shrewsbuty Town', read as shrewsbury-town by progression"
+R4,,connahs-quay-shotton,summerhill-institute,11,0,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,chester,buckley-united,2,5,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,mold-town,carnarvon-athletic,0,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,welshpool,holyhead,6,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,llandrindod-wells-fc,llanidloes,4,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,barry,lovells-athletic,1,5,,,https://www.rsssf.org/tablesw/wal1929.html
+R4,,rhayader,new-tredegar,1,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R4r,,rhayader,new-tredegar,0,4,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,merthyr-town,new-tredegar,4,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,wrexham,rhyl-1900,2,4,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,buckley-united,llandrindod-wells-fc,1,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,cardiff-city,lovells-athletic,3,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,connahs-quay-shotton,welshpool,6,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,newport-county,swansea-town,5,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,shrewsbury-town,bangor,1,1,,,https://www.rsssf.org/tablesw/wal1929.html
+R5,,carnarvon-athletic,new-brighton,3,0,,,"https://www.rsssf.org/tablesw/wal1929.html;printed 'Caernbarvon Athletic', read as carnarvon-athletic by progression"
+R5r,,buckley-united,llandrindod-wells-fc,0,2,,,https://www.rsssf.org/tablesw/wal1929.html
+R5r,,shrewsbury-town,bangor,1,3,,,https://www.rsssf.org/tablesw/wal1929.html
+QF,,bangor,rhyl-1900,0,0,,,https://www.rsssf.org/tablesw/wal1929.html
+QF,,connahs-quay-shotton,carnarvon-athletic,3,0,,,https://www.rsssf.org/tablesw/wal1929.html
+QF,,llandrindod-wells-fc,merthyr-town,1,4,,,"https://www.rsssf.org/tablesw/wal1929.html;printed 'MerthyTown', read as merthyr-town by progression"
+QF,,newport-county,cardiff-city,0,1,,,https://www.rsssf.org/tablesw/wal1929.html
+QFr,,bangor,rhyl-1900,4,1,,,https://www.rsssf.org/tablesw/wal1929.html;page inconsistency kept: bangor win this tie but appear in no later printed round;page inconsistency kept: rhyl-1900 lose this tie but play a later printed round
+SF,,connahs-quay-shotton,merthyr-town,7,0,,,https://www.rsssf.org/tablesw/wal1929.html;page: at Rhyl
+SF,,rhyl-1900,cardiff-city,1,2,,,https://www.rsssf.org/tablesw/wal1929.html;page: at Rhyl
+F,1929-05-01,connahs-quay-shotton,cardiff-city,3,0,9623,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1929.html

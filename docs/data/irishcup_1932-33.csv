@@ -1,0 +1,22 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ballymena,cliftonville,2,4,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,bangor-ni,belfast-celtic,0,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,distillery,ards,6,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,dunmurry-recreation,portadown,1,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,dunville,glentoran,4,4,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,larne,derry-city,1,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,linfield,glenavon,3,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1,,newry-town,coleraine,2,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1r,,coleraine,newry-town,2,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1r,,derry-city,larne,4,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+R1r,,glentoran,dunville,6,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+QF,,cliftonville,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+QF,,coleraine,linfield,1,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+QF,,derry-city,distillery,1,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+QF,,glentoran,portadown,4,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+QFr,,linfield,coleraine,1,3,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+SF,,distillery,cliftonville,2,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+SF,,glentoran,coleraine,2,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup
+F,1933-04-08,glentoran,distillery,1,1,33000,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup; page: Roberts 87 for Glentoran; Storer 27 for Distillery; referee W. McLean
+Fr,1933-04-12,glentoran,distillery,1,1,25000,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup; page: McNeill 7 for Glentoran; Kirby 10 for Distillery; referee W. McLean
+Fr2,1933-04-28,glentoran,distillery,3,1,21000,"Windsor Park, Belfast","https://en.wikipedia.org/wiki/1932%E2%80%9333_Irish_Cup; page: Roberts 43, Doherty 48, Crooks 75 for Glentoran; McLarnon 20 for Distillery; referee W. McLean; the printed date 28 April 1933 sits beside a report link whose URL carries 19310328, kept as printed"
