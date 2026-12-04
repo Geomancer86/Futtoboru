@@ -21,9 +21,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * @param toss           ECS-WIND: the toss the game drew (MATCH-04, {@code MatchToss}); null: the engine tosses its own
  *                       coin (E-23)
  * @param abandonAtMinute E-05 (S10): the match is stopped at this minute (the referee abandons it), 0 = played out
+ * @param slopeGrade     PITCH-01b: the ground's fall along the pitch, metres per metre, positive when it falls toward
+ *                       the EAST goal (+x), negative toward the WEST; 0: level. Fixed to the ground, so the side
+ *                       attacking downhill changes at half time with the ends.
  */
 public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
-        Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute) {
+        Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute, double slopeGrade) {
 
     /**
      * ECS-WIND: the wind over the ground, constant through the match. Down the ground it blows along the pitch toward
@@ -117,6 +120,25 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
         if (abandonAtMinute < 0) {
             throw new IllegalArgumentException("abandon " + abandonAtMinute);
         }
+        if (!(Math.abs(slopeGrade) <= MAX_SLOPE_GRADE)) {
+            throw new IllegalArgumentException("slope " + slopeGrade);
+        }
+    }
+
+    /** PITCH-01b: the steepest fall a ground may have (5 m over the shortest Laws pitch of 100 yd, rounded up). */
+    public static final double MAX_SLOPE_GRADE = 0.06;
+
+    /** On a level ground. */
+    public EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
+            Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute) {
+        this(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind, toss, abandonAtMinute,
+                0.0);
+    }
+
+    /** PITCH-01b: the same match on a ground that falls {@code grade} m per m toward the EAST goal (negative: WEST). */
+    public EcsMatchInput withSlope(double grade) {
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
+                toss, abandonAtMinute, grade);
     }
 
     /** Played out (no abandonment). */
@@ -128,7 +150,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** E-05 (S10): the same match stopped at {@code minute} (0 = played out). */
     public EcsMatchInput withAbandon(int minute) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
-                toss, minute);
+                toss, minute, slopeGrade);
     }
 
     /** On a still day, the engine tossing its own coin (E-23). */
@@ -140,7 +162,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** ECS-WIND: the same match with this wind and toss. */
     public EcsMatchInput withWind(Wind w, Toss t) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t,
-                abandonAtMinute);
+                abandonAtMinute, slopeGrade);
     }
 
     /** With the default attendance. */

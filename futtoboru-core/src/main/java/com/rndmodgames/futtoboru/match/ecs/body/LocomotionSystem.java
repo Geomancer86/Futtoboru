@@ -67,6 +67,21 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         this.lungeTicks = world.params().ticks(world.params().action.tackleLungeTicks);
     }
 
+    /** PITCH-01b: top speed gained per unit of downhill heading along x (gain x grade; 0: a level ground). */
+    private double slopeRun;
+
+    /**
+     * PITCH-01b: the ground falls {@code grade} m per m toward the EAST goal (negative: WEST). A man running downhill
+     * reaches a little more of his top speed, uphill a little less ({@link com.rndmodgames.futtoboru.match.ecs.PhysicsParams#slopeRunGain}).
+     */
+    public void setSlope(double grade) {
+        this.slopeRun = world.params().slopeRunGain * grade;
+    }
+
+    public double slopeRun() {
+        return slopeRun;
+    }
+
     /** The pitch, so a man injured off can be helped off beyond the touchline; without it he lies where he fell. */
     public void setPitch(PitchGeometry pitch) {
         if (pitch == null) {
@@ -248,6 +263,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             hy = b.fy;
         }
         double wanted = Math.sqrt(cmd.targetVx * cmd.targetVx + cmd.targetVy * cmd.targetVy);
+        if (slopeRun != 0 && wanted > 1e-9) {
+            vMax *= 1 + slopeRun * (cmd.targetVx / wanted); // PITCH-01b: downhill is a shade quicker, uphill slower
+        }
         double speedTarget = Math.min(wanted, vMax);
         if (wanted > 1e-9) {
             double dx = cmd.targetVx / wanted;

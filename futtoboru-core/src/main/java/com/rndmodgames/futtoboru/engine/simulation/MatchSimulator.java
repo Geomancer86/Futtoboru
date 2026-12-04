@@ -146,7 +146,7 @@ public class MatchSimulator {
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
-                abandonMinuteOf(match));
+                abandonMinuteOf(match), neutral ? match.getVenue() : null);
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -290,7 +290,7 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
-                null, competitionDataId(currentGame, match), abandonMinuteOf(match));
+                null, competitionDataId(currentGame, match), abandonMinuteOf(match), neutral ? match.getVenue() : null);
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 

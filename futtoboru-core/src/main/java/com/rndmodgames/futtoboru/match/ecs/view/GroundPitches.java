@@ -18,8 +18,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 /**
  * PITCH-01a: each ground's own pitch as the match viewer draws it: size (yards, within the 1888 Laws), slope and
  * surface from {@link #PATH} (view-side data; {@code gamedata/core/grounds.json} is not edited, D42). Most entries are
- * placeholders (D30); the file says which fields are sourced. View only: the engine keeps its default pitch until
- * PITCH-01b, and {@link PitchMap} scales the simulated men into the drawn pitch.
+ * placeholders (D30); the file says which fields are sourced. PITCH-01b: the ECS engine plays on the same pitch
+ * ({@code EcsMatchEngineAdapter.pitchOf}): size, slope and turf, so the drawn and simulated pitches agree.
  */
 public final class GroundPitches {
 
@@ -42,6 +42,11 @@ public final class GroundPitches {
         Surface(PitchArt.Turf turf, double wear) {
             this.turf = turf;
             this.wear = wear;
+        }
+
+        /** How fast this turf wears (grass 0.6; PITCH-01b: a rough pitch goes bare sooner), placeholder. */
+        public double wear() {
+            return wear;
         }
     }
 

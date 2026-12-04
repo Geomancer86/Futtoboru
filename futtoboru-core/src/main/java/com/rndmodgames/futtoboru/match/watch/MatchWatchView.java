@@ -41,7 +41,6 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
-import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.GroundPlaces;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
@@ -295,13 +294,10 @@ public final class MatchWatchView {
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
-        // PITCH-01a: the venue's own pitch is drawn (neutral venue included); the engine still plays on its default
-        // pitch (PITCH-01b), so the men are scaled from that one into the drawn one (PitchMap)
+        // PITCH-01a: the venue's own pitch is drawn (neutral venue included); PITCH-01b: the engine plays on that same
+        // pitch (EcsMatchEngineAdapter.pitchOf), so the sim pitch set below is the drawn one and PitchMap is identity
         com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch groundPitch =
-                com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.shared().forMatch(
-                        com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
-                        id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
-                        homeClub.getStadium());
+                com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchOf(fixture);
         PitchGeometry pitch = groundPitch.geometry();
         GraphicsQuality gfx = GraphicsQuality.load();
         frame = new ViewFrame(gfx);
@@ -312,7 +308,8 @@ public final class MatchWatchView {
         shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.juice().setStrength(shakeAllowed ? 1.0 : 0.0); // C-14: the one setting that scales the juice to 0
         // FIX-SKYLINE: the ground's art (town behind it, pitch grain) is the ground's, the same on every visit
-        frame.setSimPitch(new PitchGeometry(PitchParams.defaults1888()));
+        frame.setSimPitch(new PitchGeometry(
+                com.rndmodgames.futtoboru.engine.simulation.EcsMatchEngineAdapter.pitchParams(fixture)));
         frame.setPitch(pitch, groundPitch.style(), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),

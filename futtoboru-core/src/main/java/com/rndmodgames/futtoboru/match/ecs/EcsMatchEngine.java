@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.40"; // CAL-E: 1891+ penalty only for intentional fouls, cover tightens from 1890 (1888-90 unchanged)
+    public static final String ENGINE_VERSION = "ecs-0.41"; // PITCH-01b: each ground's size, slope and season wear
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -221,6 +221,14 @@ public final class EcsMatchEngine {
         public double windY() {
             return s.world().engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).physics()
                     .windY();
+        }
+
+        /**
+         * PITCH-01b: the side attacking down the slope now (the ends change at half time), null on a level ground.
+         */
+        public Team downhillAttacker() {
+            double grade = input.slopeGrade();
+            return grade == 0 ? null : s.play().ends().attackerOf(grade > 0 ? PitchEnd.EAST : PitchEnd.WEST);
         }
 
         /** The ends of the first half as the engine set them (valid before the first tick). */
@@ -492,6 +500,12 @@ public final class EcsMatchEngine {
         PitchEnd winnerDefends = (call != null ? rng.fork("toss:ends").nextBoolean() : coinEnd) ? PitchEnd.WEST
                 : PitchEnd.EAST;
         windOver(world, input, call, winnerDefends, rng);
+        if (input.slopeGrade() != 0) {
+            // PITCH-01b: the ground's fall is fixed to the ground; the side going downhill changes with the ends
+            world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.body.LocomotionSystem.class)
+                    .setSlope(input.slopeGrade());
+            world.engine().getSystem(ActionSystem.class).setSlope(input.slopeGrade());
+        }
         Team kickingOff = tossWinner.other();
         MatchEnds ends = new MatchEnds(winnerDefends == PitchEnd.WEST ? tossWinner : kickingOff);
         BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,

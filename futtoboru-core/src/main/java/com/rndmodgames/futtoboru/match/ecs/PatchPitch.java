@@ -40,12 +40,12 @@ public final class PatchPitch implements PitchConditions {
     private final Patch[] patches;
     private final Surface[] surfaces;
 
-    private PatchPitch(PitchConditions day, long groundSeed, double halfLength, double halfWidth) {
+    private PatchPitch(PitchConditions day, long groundSeed, double halfLength, double halfWidth, boolean[] bare) {
         this.day = day;
         this.groundSeed = groundSeed;
         this.halfLength = halfLength;
         this.halfWidth = halfWidth;
-        this.patches = layout(groundSeed);
+        this.patches = bare == null ? layout(groundSeed) : layout(groundSeed, bare);
         Surface base = day.surfaceAt(0, 0);
         this.surfaces = new Surface[patches.length];
         for (int k = 0; k < patches.length; k++) {
@@ -59,13 +59,27 @@ public final class PatchPitch implements PitchConditions {
      * Only a {@link UniformPitch} day is patched; any other conditions are returned as they are.
      */
     public static PitchConditions of(PitchConditions day, long groundSeed, double halfLength, double halfWidth) {
+        return of(day, groundSeed, halfLength, halfWidth, null);
+    }
+
+    /**
+     * PITCH-01b: as {@link #of(PitchConditions, long, double, double)} on a ground whose season wear is known:
+     * {@code bare[r * COLS + c]} says which cells are worn bare (WEAR-01's {@code Turf}, same grid). Those cells are
+     * the WORN ones, wherever they are; the rest keep the ground's hollows, crowns and firm turf. Null: the A-10
+     * layout (goalmouths and centre worn).
+     */
+    public static PitchConditions of(PitchConditions day, long groundSeed, double halfLength, double halfWidth,
+            boolean[] bare) {
+        if (bare != null && bare.length != COLS * ROWS) {
+            throw new IllegalArgumentException("bare cells " + bare.length);
+        }
         if (day == null || !(halfLength > 0 && halfWidth > 0)) {
             throw new IllegalArgumentException("day " + day + ", " + halfLength + " x " + halfWidth);
         }
         if (!(day instanceof UniformPitch u) || u.surface() == Surface.DRY || u.surface() == Surface.FROZEN) {
             return day;
         }
-        return new PatchPitch(day, groundSeed, halfLength, halfWidth);
+        return new PatchPitch(day, groundSeed, halfLength, halfWidth, bare);
     }
 
     /** The cell layout of a ground, row by row (row 0 at y = -halfWidth, column 0 at the WEST goal). */
@@ -89,6 +103,22 @@ public final class PatchPitch implements PitchConditions {
                     }
                 }
                 out[r * COLS + c] = p;
+            }
+        }
+        return out;
+    }
+
+    /**
+     * PITCH-01b: the cell layout of a ground with its season's wear: a bare cell is WORN, any other is the A-10
+     * layout's hollow, crown or firm turf (its goalmouths and centre count as firm until they are worn bare).
+     */
+    public static Patch[] layout(long groundSeed, boolean[] bare) {
+        Patch[] out = layout(groundSeed);
+        for (int k = 0; k < out.length; k++) {
+            if (bare[k]) {
+                out[k] = Patch.WORN;
+            } else if (out[k] == Patch.WORN) {
+                out[k] = Patch.FIRM;
             }
         }
         return out;
