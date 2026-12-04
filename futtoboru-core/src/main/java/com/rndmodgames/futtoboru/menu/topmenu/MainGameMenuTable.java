@@ -158,6 +158,7 @@ public class MainGameMenuTable extends VisTable {
         gameSettingsSelectBox.setItems(LanguageModLoader.getValue("options"),
                                        LanguageModLoader.getValue("save_game"),
                                        LanguageModLoader.getValue("load_game"),
+                                       LanguageModLoader.getValue("holiday_option"), // S2-HOLIDAY
                                        LanguageModLoader.getValue("settings"),
                                        LanguageModLoader.getValue("quit_to_menu"),
                                        LanguageModLoader.getValue("quit_to_desktop"));
@@ -450,9 +451,11 @@ public class MainGameMenuTable extends VisTable {
     static final int OPTION_NONE = 0;
     static final int OPTION_SAVE = 1;
     static final int OPTION_LOAD = 2;
-    static final int OPTION_SETTINGS = 3;
-    static final int OPTION_QUIT_TO_MENU = 4;
-    static final int OPTION_QUIT_TO_DESKTOP = 5;
+    /** S2-HOLIDAY: "Let the committee run the club..." */
+    static final int OPTION_HOLIDAY = 3;
+    static final int OPTION_SETTINGS = 4;
+    static final int OPTION_QUIT_TO_MENU = 5;
+    static final int OPTION_QUIT_TO_DESKTOP = 6;
 
     /**
      * Runs one Options entry (U-04d): Save and Settings at once; Load and both Quits first ask what to do with
@@ -477,6 +480,10 @@ public class MainGameMenuTable extends VisTable {
             });
             break;
 
+        case OPTION_HOLIDAY:
+            openHoliday(stage);
+            break;
+
         case OPTION_SETTINGS:
             // the game stays in memory; Settings' Back (or Esc) returns to this game on the same screen
             Gdx.app.postRunnable(() -> futtoboru.setScreen(new SettingsScreen(game, Futtoboru.GAME_SCREEN)));
@@ -493,6 +500,52 @@ public class MainGameMenuTable extends VisTable {
         default:
             // OPTION_NONE: the "Options" title itself
             break;
+        }
+    }
+
+    /**
+     * S2-HOLIDAY: the "Let the committee run the club until..." dialog; Hand over starts the holiday, played day by day
+     * under a progress dialog (Stop / Esc between days). At the end the inbox opens on the summary letter.
+     */
+    private void openHoliday(Stage stage) {
+        Futtoboru futtoboru = (Futtoboru) game;
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (busy.busy() || autoAdvancing || save == null || save.getCurrentClub() == null || save.getGameDate() == null) {
+            return;
+        }
+        UiDialogs.show(stage, new CommitteeHolidayDialog(save.getGameDate().toLocalDate(), (until, picked) -> {
+            if (busy.busy() || !beginBusy()) {
+                return;
+            }
+            com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday holiday = futtoboru.getGameEngine()
+                    .startHoliday(until, picked);
+            continueGameButton.setDisabled(true);
+            setMainContainerButton();
+            inputShield.remove(); // the progress dialog is modal and keeps its Stop
+            UiDialogs.show(stage, new CommitteeHolidayProgress(holiday, save, this::holidayDone));
+        }));
+    }
+
+    /** S2-HOLIDAY: back from the holiday: the bar refreshed, the inbox open on the summary letter. */
+    private void holidayDone(com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday holiday) {
+        dateTimeWidget.updateDynamicComponents();
+        resetProcessingState("Committee holiday over: " + holiday.end());
+        if (mainMenuManager == null) {
+            return;
+        }
+        mainMenuManager.updateDynamicComponents();
+        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+        com.rndmodgames.futtoboru.data.Message letter = holiday.letter();
+        if (letter != null) {
+            Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
+                @Override
+                public void run() {
+                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
+                    if (inbox != null) {
+                        inbox.selectMessage(letter);
+                    }
+                }
+            }, 0.1f);
         }
     }
 
