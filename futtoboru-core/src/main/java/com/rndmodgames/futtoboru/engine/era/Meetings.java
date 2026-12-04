@@ -43,7 +43,8 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * <li><b>Vote</b>: each member's support is the pressure + his own state (a club in the red favours a solvency or
  * wage law) - the body's conservatism (laws already passed at this meeting) + a draw within {@code voteBand}; he votes
  * for at 0.5 or more. The weight for over the weight cast at or above the body's majority carries; a passed law is
- * scheduled and recorded as "vote". A simple stance: W-07 refines it.</li>
+ * scheduled and recorded as "vote". Each seat's stance is {@link Stances} (W-07): a club reads how the law hits it, an
+ * association its era outlook; the reasons go to the log as "{@code date body why event}" lines.</li>
  * <li><b>Bounds</b> (D63 Q3): never more than {@code boundSeasons} before the anchor; at anchor + bound the law carries
  * "by custom"; at most {@code lawsPerBodyYear} motions carried per body per meeting (long stops first, then urgent,
  * then by pressure), the rest wait a year. Neutral events are history, not motions, and are not counted.</li>
@@ -62,7 +63,12 @@ public final class Meetings {
 
     /** One motion (or neutral law) treated at a meeting. */
     public record Motion(String eventId, String outcome, double forWeight, double cast, boolean urgent,
-            boolean narrowly, LocalDate inForce) {
+            boolean narrowly, LocalDate inForce, List<String> why) {
+
+        Motion(String eventId, String outcome, double forWeight, double cast, boolean urgent, boolean narrowly,
+                LocalDate inForce) {
+            this(eventId, outcome, forWeight, cast, urgent, narrowly, inForce, List.of());
+        }
 
         public boolean carried() {
             return PASSED.equals(outcome) || CUSTOM.equals(outcome) || ANCHOR.equals(outcome);
@@ -148,7 +154,7 @@ public final class Meetings {
         List<String> out = new ArrayList<>();
         for (Body body : data.bodies()) {
             if (today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
-                for (Motion m : meet(game, body, today, root, data.constants(), base).motions()) {
+                for (Motion m : meet(game, body, today, root, data.constants(), base, data).motions()) {
                     if (m.carried()) {
                         out.add(m.eventId());
                     }
@@ -161,6 +167,12 @@ public final class Meetings {
     /** One meeting of {@code body} on {@code date}: candidates, neutral laws, motions, votes, the cap and the log. */
     public static Meeting meet(SaveGame game, Body body, LocalDate date, RandomSource root, Constants c,
             EraProfile base) {
+        return meet(game, body, date, root, c, base, data());
+    }
+
+    /** {@link #meet(SaveGame, Body, LocalDate, RandomSource, Constants, EraProfile)} with explicit stance data. */
+    public static Meeting meet(SaveGame game, Body body, LocalDate date, RandomSource root, Constants c,
+            EraProfile base, LivingHistoryData data) {
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         LocalDate start = game.getGameStartDate() == null ? null : game.getGameStartDate().toLocalDate();
         EraProfile scheduled = base.withSchedule(dates, start);
@@ -200,6 +212,8 @@ public final class Meetings {
                 .thenComparing(x -> -x.pressure).thenComparing(x -> x.event.id()));
         int carried = 0;
         List<Voter> voters = null;
+        Map<Long, Stances.ClubState> states = null;
+        double meanInjury = 0;
         for (Candidate cand : candidates) {
             String id = cand.event.id();
             if (carried >= c.lawsPerBodyYear()) {
@@ -214,16 +228,24 @@ public final class Meetings {
             }
             if (voters == null) {
                 voters = voters(game, body, date);
+                states = Stances.states(game, date);
+                meanInjury = Stances.meanInjury(states);
             }
             RandomSource rng = root.fork("meetings").fork(body.id()).fork(String.valueOf(date.getYear())).fork(id);
             double forWeight = 0;
             double cast = 0;
+            List<String> why = new ArrayList<>();
             for (Voter v : voters) {
-                double support = cand.pressure + stance(v, cand.event.pressure(), c) - c.conservatism() * carried
+                Stances.Stance st = stance(v, cand.event.pressure(), c, states, meanInjury, data);
+                double support = cand.pressure + st.value() - c.conservatism() * carried
                         + (rng.nextDouble() * 2 - 1) * c.voteBand();
                 cast += v.weight();
-                if (support >= FOR_LINE) {
+                boolean yes = support >= FOR_LINE;
+                if (yes) {
                     forWeight += v.weight();
+                }
+                if (!st.why().isEmpty()) {
+                    why.add(v.id() + (yes ? " for " : " against ") + Stances.label(st.value()) + " " + st.why());
                 }
             }
             double share = cast <= 0 ? 0 : forWeight / cast;
@@ -234,7 +256,7 @@ public final class Meetings {
                 carried++;
             }
             motions.add(new Motion(id, passed ? PASSED : FAILED, forWeight, cast, cand.urgent, narrowly,
-                    passed ? cand.inForce : null));
+                    passed ? cand.inForce : null, why));
         }
         log(game, body, date, motions);
         return new Meeting(body.id(), date, motions);
@@ -314,13 +336,10 @@ public final class Meetings {
         return true;
     }
 
-    /** A voter's own state: a club in the red favours a solvency or wage law (W-07 refines the stance). */
-    static double stance(Voter v, String word, Constants c) {
-        if (v.club() != null && v.club().getClubBalance() != null && v.club().getClubBalance().signum() < 0
-                && (PressureLedger.SOLVENCY.equals(word) || PressureLedger.WAGES.equals(word))) {
-            return c.ownState();
-        }
-        return 0;
+    /** A voter's stance on a law driven by {@code word} (W-07: {@link Stances}). */
+    static Stances.Stance stance(Voter v, String word, Constants c, Map<Long, Stances.ClubState> states,
+            double meanInjury, LivingHistoryData data) {
+        return Stances.of(v, word, states, meanInjury, c.ownState(), data);
     }
 
     /** The members of a body: its listed seats, else its member clubs (by id), else anonymous equal seats. */
@@ -396,6 +415,11 @@ public final class Meetings {
             }
         }
         game.getMeetingLog().put(date + " " + body.id(), sb.toString());
+        for (Motion m : motions) {
+            if (!m.why().isEmpty()) { // W-06's minutes: "<date> <body> why <event>" -> the seats with a stake
+                game.getMeetingLog().put(date + " " + body.id() + " why " + m.eventId(), String.join(" | ", m.why()));
+            }
+        }
     }
 
     private static String fmt(double w) {

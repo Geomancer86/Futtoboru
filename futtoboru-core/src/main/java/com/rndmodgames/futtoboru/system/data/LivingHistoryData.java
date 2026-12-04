@@ -44,6 +44,22 @@ public final class LivingHistoryData {
             double ownState, double conservatism, double narrowly) {
     }
 
+    /**
+     * W-07 stance and adaptation numbers (placeholder, D30): {@code outlook}: association seat id to pressure word to the
+     * seat's lean (+ favours a law on that pressure, - resists it); {@code purchaseLagMonths}: the longest a poorest
+     * club waits to buy a T invention; {@code roughPlayEase}: how much rougher play eases once a keeper-charge law holds.
+     */
+    public record Tuning(Map<String, Map<String, Double>> outlook, int purchaseLagMonths, double roughPlayEase) {
+
+        public double outlook(String seat, String word) {
+            Map<String, Double> m = outlook.get(seat);
+            Double v = m == null ? null : m.get(word);
+            return v == null ? 0 : v;
+        }
+    }
+
+    public static final Tuning NO_TUNING = new Tuning(Map.of(), 24, 0.5);
+
     /** The design's numbers (WORLD_SETTINGS 4.4, D63 Q3), used when no file is loaded. */
     public static final Constants DEFAULTS = new Constants(0.60, 0.80, 3, 12, 10, 8, 3, 0.05, 0.25, 0.10, 0.05, 0.05);
 
@@ -54,8 +70,14 @@ public final class LivingHistoryData {
 
     private final Map<String, Body> bodies;
     private final Constants constants;
+    private final Tuning tuning;
 
     public LivingHistoryData(Map<String, Body> bodies, Constants constants) {
+        this(bodies, constants, null);
+    }
+
+    public LivingHistoryData(Map<String, Body> bodies, Constants constants, Tuning tuning) {
+        this.tuning = tuning == null ? NO_TUNING : tuning;
         this.bodies = Collections.unmodifiableMap(new LinkedHashMap<>(bodies));
         this.constants = constants == null ? DEFAULTS : constants;
     }
@@ -72,6 +94,10 @@ public final class LivingHistoryData {
 
     public Constants constants() {
         return constants;
+    }
+
+    public Tuning tuning() {
+        return tuning;
     }
 
     /** The shipped core files from the classpath (once). */
@@ -99,7 +125,8 @@ public final class LivingHistoryData {
                 out.put(body.id(), body);
             }
         }
-        return new LivingHistoryData(out, constantsJson == null ? null : constants(new JsonReader().parse(constantsJson)));
+        JsonValue c = constantsJson == null ? null : new JsonReader().parse(constantsJson);
+        return new LivingHistoryData(out, c == null ? null : constants(c), c == null ? null : tuning(c));
     }
 
     private static Body body(JsonValue b) {
@@ -114,6 +141,21 @@ public final class LivingHistoryData {
                 Integer.parseInt(meets.substring(3, 5)), LocalDate.parse(b.getString("from")),
                 Collections.unmodifiableList(members), b.getString("memberClubs", null), b.getInt("seats", 1),
                 b.getDouble("majority"));
+    }
+
+    private static Tuning tuning(JsonValue c) {
+        Map<String, Map<String, Double>> outlook = new LinkedHashMap<>();
+        if (c.has("outlook")) {
+            for (JsonValue a = c.get("outlook").child; a != null; a = a.next) {
+                Map<String, Double> words = new LinkedHashMap<>();
+                for (JsonValue w = a.child; w != null; w = w.next) {
+                    words.put(w.name(), w.asDouble());
+                }
+                outlook.put(a.name(), words);
+            }
+        }
+        return new Tuning(outlook, c.getInt("purchaseLagMonths", NO_TUNING.purchaseLagMonths()),
+                c.getDouble("roughPlayEase", NO_TUNING.roughPlayEase()));
     }
 
     private static Constants constants(JsonValue c) {
