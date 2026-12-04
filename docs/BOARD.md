@@ -16,7 +16,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
 | TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
-| ECON-01: D61 F5 money by season: tools/data economy builder (proposed era_money/gates/R-604 -> staged seasons/<s>/economy.json + contracts.json, £sd as printed), validator rules, pack_gate economy = sourced; data-side, on `research` | WORKSTATION | `ws/ECON-01` | 2026-12-04 |
+| ECON-01: D61 F5 money by season: tools/data economy builder (proposed era_money/gates/R-704 -> staged seasons/<s>/economy.json + contracts.json, £sd as printed), validator rules, pack_gate economy = sourced; data-side, on `research` | WORKSTATION | `ws/ECON-01` | 2026-12-04 |
 | CAL-R1: D61 F8 realism suite: CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
 | PACKS-CI: D61 F10: Jenkins job "Futtoboru Packs" (nightly pack_gate --all --json + chained promotion dry run on `research`, archived) | WORKSTATION | (Jenkins) | 2026-12-04 |
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
@@ -28,7 +28,7 @@ BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for 
 | RULE-DIV | `league.divisions` / `league.promotion` read where SecondDivision/TestMatches use other params today (one source of truth, 1892 two divisions, 1898 automatic promotion) | Opus | none |
 | GRD-01 | D61 F4: grounds through time: schema (capacity by season, works, record gate, moved/closed) in DATA_MODEL + loader + validate.py; core reads capacity for the save's season | Sonnet | none |
 | PLACE-01 | D61 F7: places (city/town, area, population by year) as a core kind: spec, loader, validate.py, club -> town link | Sonnet | none |
-| RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-602 merged on `research` |
+| RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
