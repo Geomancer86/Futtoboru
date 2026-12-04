@@ -43,6 +43,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UX-03: D60 P4: tooltip pass over screens lacking tips | WORKSTATION | `ws/UX-03` | 2026-12-04 |
 | PRESS-01: D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds | WORKSTATION | `ws/PRESS-01` | 2026-12-04 |
 | WEATHER-01: D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work | WORKSTATION | `ws/WEATHER-01` | 2026-12-04 |
+| PACK-GATE: D61 F10: `tools/data/pack_gate.py <season> --level L1/L2/L3`: Sonar-style G1-G3 table (pack_ready + positions, exact births, placeholders, grounds, places, economy, rule events) with the D61 thresholds; data-side, on `research` | WORKSTATION | `ws/PACK-GATE` | 2026-12-04 |
+| PROMO-01: D61 F1: chained dry-run promotion 1889-90..1893-94 to 0 errors (1892 sixteen-club era fix, 1893-94 two divisions), -1865 placeholder ids renamed at promotion (STAGING_SCHEMA_PROPOSALS), repeatable report; no core writes before 16 Dec; on `research` | WORKSTATION | `ws/PROMO-01` | 2026-12-04 |
+| RATINGS-D: D61 F2 design: docs/design/RATINGS_FROM_EVIDENCE.md: evidence (R-602 shape) to per-season ratings on the game's attribute set, age curve, confidence, generator fill, top-30 review, check against 1888-89 core ratings | WORKSTATION | `ws/RATINGS-D` | 2026-12-04 |
+| ACT-01: D61 F6/F9 prep: activation classes Q/V/T/E/S: spec proposal (DATA_MODEL/STAGING_SCHEMA_PROPOSALS), triage of the 316 staged rule events + 50 core events into `proposed/activation_ACT-01.json` (class, earliest, code-or-news); data-side, on `research` | WORKSTATION | `ws/ACT-01` | 2026-12-04 |
 | TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)

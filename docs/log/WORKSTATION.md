@@ -1147,3 +1147,9 @@
 - 2026-12-04 · MERGE · TRAVEL-01 @ cc537239 · away travel plans (rail distance, 6 plans, cost, journey fatigue, late line, hub strip, standing policy; AI same); GameData/validate.py spec conflicts with STATURE resolved keeping both
 - 2026-12-04 · MERGE · FIX-RED @ 537eebb7d · part 2: POST-01 closing-day postponement stretches the edition; SoakTests waits for every league; job board columns fit 1280x720 (1052 of 1058) Branch deleted (D49).
 - 2026-12-04 · CLAIM · WEATHER-01 · D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work
+
+- 2026-12-04 · DECISION · D61 · season/pack release plan recorded (dccad77c9); research queue R-601..R-608 (gate deficits) added on research
+- 2026-12-04 · CLAIM · PACK-GATE · D61 F10 pack_gate.py Sonar-style gate report (research)
+- 2026-12-04 · CLAIM · PROMO-01 · D61 F1 chained dry-run promotion 1889-90..1893-94, -1865 id rename at promotion (research)
+- 2026-12-04 · CLAIM · RATINGS-D · D61 F2 design: ratings from evidence (develop, docs)
+- 2026-12-04 · CLAIM · ACT-01 · D61 F6/F9 prep: activation classes spec + rule-event triage (research)
