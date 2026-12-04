@@ -21,11 +21,11 @@ R1,1934-11-24,bedford-town,dartford,2,3,,,SRC:https://en.wikipedia.org/wiki/1934
 R1,1934-11-24,mansfield-town,accrington-stanley,6,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,cardiff-city,reading,1,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,burton-town,york-city,2,3,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
-R1,1934-11-24,barry-1929,northampton-town,0,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
+R1,1934-11-24,barry,northampton-town,0,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup NOTE PM: id barry (barry-1929 merged into barry by R-584)
 R1,1934-11-24,halifax-town,hartlepools-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,charlton-athletic,exeter-city,2,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,southport-central,new-brighton,1,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
-R1,1934-11-24,yeovil-and-petters-united,crystal-palace,3,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
+R1,1934-11-24,yeovil-town,crystal-palace,3,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R1,1934-11-24,dulwich-hamlet,torquay-united,1,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,workington,birmingham-corporation-tramways,2,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R1,1934-11-24,rotherham-united,spennymoor-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
@@ -53,7 +53,7 @@ R2,1934-12-08,clapton-orient,chester,1,3,,,SRC:https://en.wikipedia.org/wiki/193
 R2,1934-12-08,wimbledon-old-centrals,southend-united,1,5,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R2,1934-12-08,hartlepools-united,coventry-city,0,4,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R2,1934-12-08,mansfield-town,tranmere-rovers,4,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
-R2,1934-12-08,yeovil-and-petters-united,exeter-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
+R2,1934-12-08,yeovil-town,exeter-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R2,1934-12-08,york-city,new-brighton,1,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R2,1934-12-08,rotherham-united,bristol-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R2,1934-12-08,wigan-athletic,torquay-united,3,2,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
@@ -86,7 +86,7 @@ R3,1935-01-12,hull-city,newcastle-united,1,5,,,SRC:https://en.wikipedia.org/wiki
 R3,1935-01-12,chelsea,luton-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R3,1935-01-12,southend-united,sheffield-united,0,4,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R3,1935-01-12,swansea-town,stoke,4,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
-R3,1935-01-12,yeovil-and-petters-united,liverpool,2,6,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
+R3,1935-01-12,yeovil-town,liverpool,2,6,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup NOTE PM: id yeovil-town (merged by R-584)
 R3,1935-01-12,leeds-united,bradford-park-avenue,4,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R3,1935-01-12,york-city,derby-county,0,1,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup
 R3,1935-01-12,aldershot,reading,0,0,,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup

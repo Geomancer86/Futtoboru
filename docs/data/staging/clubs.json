@@ -80442,9 +80442,10 @@
       "https://en.wikipedia.org/wiki/Spennymoor_United_F.C.",
       "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup",
       "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
-      "https://en.wikipedia.org/wiki/Spennymoor_United_A.F.C."
+      "https://en.wikipedia.org/wiki/Spennymoor_United_A.F.C.",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
     ],
-    "notes": "R-584: Spennymoor, County Durham. The 1927-28 and 1928-29 FA Cup pages print Spennymoor United and link Spennymoor United F.C.: formed in 1904 as an amalgamation of Spennymoor Town (1890, two church teams) and Weardale Ironopolis (1901); folded in 2005 over debts (up to 360,000 pounds), reborn as Spennymoor Town. The staged `spennymoor` (1890) is the Town side; both kept, no page says the club carried one id. The pages' ties (1927-28 drew 1-1 with Rotherham United and lost the replay 2-4; 1928-29 beat Hartlepools United 5-2) are in the CSVs; no `dissolved` field: 2005 in notes. | R-587: 1932-33 and 1933-34 pages print Spennymoor United and link Spennymoor United A.F.C.: their CSV rows were repointed here from spennymoor."
+    "notes": "R-584: Spennymoor, County Durham. The 1927-28 and 1928-29 FA Cup pages print Spennymoor United and link Spennymoor United F.C.: formed in 1904 as an amalgamation of Spennymoor Town (1890, two church teams) and Weardale Ironopolis (1901); folded in 2005 over debts (up to 360,000 pounds), reborn as Spennymoor Town. The staged `spennymoor` (1890) is the Town side; both kept, no page says the club carried one id. The pages' ties (1927-28 drew 1-1 with Rotherham United and lost the replay 2-4; 1928-29 beat Hartlepools United 5-2) are in the CSVs; no `dissolved` field: 2005 in notes. | R-587: 1932-33 and 1933-34 pages print Spennymoor United and link Spennymoor United A.F.C.: their CSV rows were repointed here from spennymoor. R-585: table-only record: Spennymoor United as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   },
   {
     "id": "cork-celtic-1905",
@@ -80528,5 +80529,75 @@
       "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
     "notes": "R-587: Enfield, Middlesex. The 1931-32 FA Cup page prints Enfield and links Enfield F.C., whose article says the original club (founded August 1893 as Enfield Spartans, Enfield from 1900) disbanded after the First World War and members of Grange Park took the name Enfield: a post-1919 side with its own id (staged `enfield` is the 1893 club). Lost 0-8 at Cardiff City in the 1931-32 first round (docs/data/facup_1931-32.csv). The article: liquidated 2007, re-formed as Enfield 1893 (a different record). Founding year not printed for this side."
+  },
+  {
+    "id": "bedford-town",
+    "name": "Bedford Town",
+    "fullName": "Bedford Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Bedford Town as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "birmingham-corporation-tramways",
+    "name": "Birmingham Corporation Tramways",
+    "fullName": "Birmingham Corporation Tramways",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Birmingham Corporation Tramways as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "dinnington-athletic",
+    "name": "Dinnington Athletic",
+    "fullName": "Dinnington Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Dinnington Athletic as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "golders-green",
+    "name": "Golders Green",
+    "fullName": "Golders Green",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Golders Green as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "ferryhill-athletic",
+    "name": "Ferryhill Athletic",
+    "fullName": "Ferryhill Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Ferryhill Athletic as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "kells-united",
+    "name": "Kells United",
+    "fullName": "Kells United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Kells United as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "newport-iow",
+    "name": "Newport (IOW)",
+    "fullName": "Newport (IOW)",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Newport (IOW) as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   }
 ]

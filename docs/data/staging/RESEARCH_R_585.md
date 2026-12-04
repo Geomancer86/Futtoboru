@@ -25,3 +25,13 @@ Branch `ws/R-R-585`, 2026-12-04. Files: `docs/data/results_<s>_first/second/thir
 1. Pack E 1936-37 onwards (same method; quote `match_XXX_YYY` lines for any cell two reads disagree on; section numbers shift by season).
 2. Third Division dates from club pages (Wrexham archive for Third North); Second Division dates from more club pages.
 3. Tranmere 13-4 Oldham (26 Dec 1935) and Chester 12-0 York City (1935-36 grid) as era records if a page prints their dates.
+
+## Fold (R-585, 2026-12-04)
+- `incoming/R-585/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1934-35/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935-36/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935-36/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `spennymoor-united` differs from the top-level record (top-level kept, sources/notes merged)
