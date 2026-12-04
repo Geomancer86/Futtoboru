@@ -8,13 +8,19 @@ a simulation you can watch. One page; if a plan contradicts it, the plan changes
 A pure open-source project: players, modders and contributors who like football history and simulation. No product
 plan, no sales target. Marketing and business notes stay in the private repository (D2, `PRIVACY.md`).
 
-## Three pillars
+## Four pillars
 1. **Era truth.** The laws, money, contracts, registration and calendar of the season being played (D7, D19-11,
    `era/` data), with a source and a confidence on every record (D14).
 2. **History is the start, never the script.** Real tables, squads and fixtures begin the world and calibrate the
    engine; they never decide, script or nudge a match you play (D17).
 3. **One living world.** AI clubs use the same systems as you (D31), and every result comes from a simulation you
    can watch (D5, D20, D30), not from an author's dice.
+4. **Tactics are the manager's craft.** A side plays a way that is chosen, learned and remembered. The secretary sets a
+   shape and a manner of play in the words of the day; the captain carries it out and follows the agreed book when the
+   game turns. The men grow into a system and into each other: a settled side plays truer, a chopped-and-changed side is
+   a lottery. Every option is sourced to its era or labelled an anachronism, states what it does and what beats it, and
+   works on every match engine. The AI plays by the same rules. Tactics are saved, carried from season to season and
+   judged by their record (D59, `docs/design/TACTICS.md`).
 
 ## What 1.0 is
 **Playable seasons 1888-89 to 1892-93**: the 1891 laws (penalty kick, goal nets, the referee on the pitch), then the

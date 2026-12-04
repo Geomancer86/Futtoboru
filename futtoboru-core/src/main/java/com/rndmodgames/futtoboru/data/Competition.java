@@ -62,6 +62,26 @@ public class Competition implements Serializable {
      */
     private List<CompetitionEdition> editions = new ArrayList<>();
     
+    /**
+     * FIX-CUPSHARE: a deep copy for one game. A game writes to its competitions (edition dates, participants, exempt
+     * lists, qualifying rounds, draws, standings); the loaded data must stay as loaded, so each new game (and a second
+     * game in the same session) starts from its own copy. Same ids and data ids as the original.
+     */
+    public Competition copyForGame() {
+        try {
+            java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+            try (java.io.ObjectOutputStream out = new java.io.ObjectOutputStream(bytes)) {
+                out.writeObject(this);
+            }
+            try (java.io.ObjectInputStream in = new java.io.ObjectInputStream(
+                    new java.io.ByteArrayInputStream(bytes.toByteArray()))) {
+                return (Competition) in.readObject();
+            }
+        } catch (java.io.IOException | ClassNotFoundException e) {
+            throw new IllegalStateException("cannot copy competition " + dataId, e);
+        }
+    }
+
     //
     public Long getId() {
         return id;

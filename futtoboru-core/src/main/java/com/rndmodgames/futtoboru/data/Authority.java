@@ -36,7 +36,26 @@ public class Authority implements Serializable {
     @Deprecated
     private List<League> leagues = new ArrayList<>();
 
-    // 
+    /**
+     * FIX-CUPSHARE: the game's own authority: same fields (country and parent stay the loaded objects), its own list
+     * of leagues, so the leagues one game creates never reach the loaded data or a second game of the session.
+     */
+    public Authority copyForGame() {
+        Authority copy = new Authority();
+        copy.id = id;
+        copy.name = name;
+        copy.shortName = shortName;
+        copy.description = description;
+        copy.sourceUrl = sourceUrl;
+        copy.foundingDate = foundingDate;
+        copy.country = country;
+        copy.level = level;
+        copy.parent = parent;
+        copy.leagues = leagues != null ? new ArrayList<>(leagues) : new ArrayList<>();
+        return copy;
+    }
+
+    //
     public Long getId() {
         return id;
     }

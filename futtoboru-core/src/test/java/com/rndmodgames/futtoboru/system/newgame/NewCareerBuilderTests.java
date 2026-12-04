@@ -176,7 +176,7 @@ class NewCareerBuilderTests extends BaseTest {
         SaveGame game = new SaveGame();
         app.setCurrentGame(game);
         game.setOwner(owner);
-        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
         List<Country> selected = new ArrayList<>();
         selected.add(england);
         game.setSelectedCountries(selected);

@@ -10,21 +10,20 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| FIX-CUPSHARE (D31, found at the FIX-CUPBOT re-pin): a game's cup editions share objects with the loaded game data (DatabaseLoader), so a game's changes (start dates, FIX-CUPBOT entrants/exempt list, draws) leak into the data, into a second new game in the same session and into later tests (CompetitionsLoaderTests 32 → 35 after the cup tests); give each game its own copy | BOOK3PRO | `b3/FIX-CUPSHARE` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| PITCH-01b feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
-| FRIENDLY-MOTIVE (playtest QoL lever, pulled forward; RUNNING, PRICE-AI merged): give the friendly arranger (DELEG-EXT FriendlyArranger) a MOTIVE — earn money/gate (big-draw opponents) vs match-fitness (sensible strength) — player-set; coordinate with b3/G-13 (WIP AI friendlies) to avoid overlap | WORKSTATION | `ws/FRIENDLY-MOTIVE` | 2026-12-03 |
+| PITCH-01b (RUNNING, CAL-E on develop) feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 | TAC-00: Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision | WORKSTATION | `ws/TAC-00` | 2026-12-03 |
 | TAC-CORE: Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save | WORKSTATION | `ws/TAC-CORE` | 2026-12-03 |
 | TAC-07: Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty | WORKSTATION | `ws/TAC-07` | 2026-12-03 |
+| FIX-TRAINUI (playtest bug, producer live 3 Dec, D31): Training screen content overflows horizontally past the left edge (TrainingScreenTable; MainMenuManager.fitContent disables X-scroll) — headless bounds test at 1280x720/2560x1440 + layout fit | WORKSTATION | `ws/FIX-TRAINUI` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-| WORKSTATION | FRIENDLY-MOTIVE | DELEG-EXT friendly path (FriendlyArranger, delegation.json) + `engine/finances` gate signal — until FRIENDLY-MOTIVE merges |
+| WORKSTATION | FIX-TRAINUI | `tables/club/TrainingScreenTable` + `menu/MainMenuManager` fitContent — until FIX-TRAINUI merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
 **Plan of record:** [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (56 lane cards, dated schedule, sittings, tags), from review FUT-02 ([`analysis/COUNCIL_FUT-02_2026-12-01.md`](analysis/COUNCIL_FUT-02_2026-12-01.md)). **Producer answered 2026-12-01: D41 = R-FUT-D10..D31 all A.** Lanes running. First lanes: WORKSTATION A LP-01b → BUG-01 → DESK-01b/c; WORKSTATION B SAVE-01 → BUG-02 → BUG-03 → BUG-04; BOOK3PRO PT-C02a → TR-2t → FS-01c → BUG-07a. Package ownership until 15 Dec: plan §5.3.

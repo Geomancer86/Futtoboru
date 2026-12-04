@@ -401,7 +401,7 @@ public class GameData {
         spec("training_activity", "id", "str!", "group", "enum:training_group!", "attributes", "strs!", "condition",
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("training_intensity", "id", "str!", "trainedShare", "num!", "up", "num!", "down", "num!", "condition",
-                "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "num!", "injury", "num!", "drain", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("training_plan", "id", "str!", "from", "int!", "until", "int", "monday", "ref:training-activity!",
                 "tuesday", "ref:training-activity!", "wednesday", "ref:training-activity!", "thursday",
                 "ref:training-activity!", "friday", "ref:training-activity!", "saturday", "ref:training-activity!",

@@ -782,6 +782,17 @@ public class SaveGame implements Serializable {
     /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
     private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
 
+    /** TAC-07: each club's cohesion matrix, packed, by club id (engine/team/Cohesion). Optional in saves, no bump. */
+    private java.util.Map<String, String> cohesion = new java.util.TreeMap<>();
+
+    /** TAC-07: the clubs' cohesion matrices, packed text by club id (never null; read through engine/team/Cohesion) */
+    public java.util.Map<String, String> getCohesion() {
+        if (cohesion == null) {
+            cohesion = new java.util.TreeMap<>();
+        }
+        return cohesion;
+    }
+
     /** @return the recent secretaries' moves between clubs (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
         if (secretaryMoves == null) {

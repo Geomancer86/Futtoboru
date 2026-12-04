@@ -485,6 +485,8 @@ public class FriendlyArranger {
         java.util.Collections.shuffle(seekers, random.asRandom());
         if (!playerDelegates) {
             invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
+        } else {
+            arrangeByMotive(g, player, seekers, day, fixed);
         }
         while (seekers.size() >= 2) {
             Club own = seekers.remove(0);
@@ -525,6 +527,43 @@ public class FriendlyArranger {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " AI friendlies fixed for " + day);
         }
         return fixed;
+    }
+
+    /**
+     * FRIENDLY-MOTIVE: when the player has handed his friendlies to the committee and set a motive, it picks his
+     * opponent from the day's seekers to best serve that aim ({@link FriendlyMotive}) instead of the generic pairing,
+     * and writes a one-line reason naming the motive on the fixture. The player and the chosen opponent leave the
+     * seekers so the AI clubs pair among the rest. Nothing happens when no motive is set (default arranging) or the
+     * player is not seeking a friendly that day. A dedicated stream ({@code friendly-motive:<day>}) draws the ground, so
+     * the AI pairings that follow are unchanged. On the same offer path as any club (D31): send, counter, settle.
+     */
+    private void arrangeByMotive(SaveGame g, Club player, List<Club> seekers, LocalDate day, List<Match> fixed) {
+        if (player == null) {
+            return;
+        }
+        FriendlyMotive.Motive motive = FriendlyMotive.motiveOf(player);
+        if (motive == null || !seekers.remove(player)) {
+            return;
+        }
+        Club opponent = FriendlyMotive.bestOpponent(g, player, seekers, day, motive);
+        if (opponent == null) {
+            return;
+        }
+        seekers.remove(opponent);
+        RandomSource motiveRandom = Futtoboru.randomOf(app).fork("friendly-motive:" + day);
+        boolean atHome = FriendlyMotive.prefersHome(motive) || motiveRandom.nextBoolean();
+        Match match = FixtureOffers.send(g, Futtoboru.randomOf(app), player, opponent, day, atHome);
+        match.setMotiveWhyKey(FriendlyMotive.whyKey(motive));
+        boolean accepts = FixtureOffers.aiAccepts(opponent, match);
+        if (accepts) {
+            FixtureOffers.aiCounters(g, Futtoboru.randomOf(app), match); // FC-01b
+        }
+        settle(g, player, opponent, match, accepts);
+        if (Boolean.TRUE.equals(match.getIsAccepted())) {
+            fixed.add(match);
+        }
+        Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", player.getName() + " arrange a friendly with "
+                + opponent.getName() + " on " + day + " (motive " + motive + ")");
     }
 
     /** FS-01c: practice matches a club gets before its first League match, at least and at most (placeholder, D30). */

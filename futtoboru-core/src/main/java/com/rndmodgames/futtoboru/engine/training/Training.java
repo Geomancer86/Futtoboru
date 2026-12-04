@@ -527,7 +527,7 @@ public final class Training {
                     * (technical ? fx.technicalGain() : fx.physicalGain()));
             chance = rest ? 0 : activity.injury() * in.injury() * (technical ? fx.technicalInjury()
                     : fx.physicalInjury());
-            drain = rest ? 0 : rules.value("condition-session-drain") * in.injury();
+            drain = rest ? 0 : rules.value("condition-session-drain") * in.drain(); // FIX-HARDWEEK
             if (!rest) {
                 strain = in.injury() * ("sprints".equals(activity.id()) ? Fatigue.SPRINT_LOAD : 1.0);
                 if (physicalWork && ground == Fatigue.Ground.FROST) { // runs soften on hard ground

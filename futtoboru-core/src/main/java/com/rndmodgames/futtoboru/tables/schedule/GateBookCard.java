@@ -253,6 +253,13 @@ final class GateBookCard {
             head.setName("gate-line");
             head.setWrap(true);
             lines.add(head).growX().minWidth(UiTheme.space("none")).row();
+            // FRIENDLY-MOTIVE: the one-line reason the committee arranged this friendly, naming the motive
+            Match fixture = matchById(club, row.matchId());
+            if (fixture != null && fixture.getMotiveWhyKey() != null) {
+                VisLabel why = small(LanguageModLoader.getValue(fixture.getMotiveWhyKey()), "text.muted");
+                why.setName("gate-motive");
+                lines.add(why).growX().minWidth(UiTheme.space("none")).row();
+            }
             if (row.expected() != null && row.home()) {
                 lines.add(small(GateBook.describe(row.expected()), "text.secondary")).growX()
                         .minWidth(UiTheme.space("none")).row();
@@ -278,6 +285,24 @@ final class GateBookCard {
             card.add(lines).growX().padBottom(UiTheme.space("xs")).row();
         }
         return card;
+    }
+
+    /** FRIENDLY-MOTIVE: the club's match of this id, from its scheduled then played lists, or null. */
+    private static Match matchById(Club club, Long id) {
+        if (club == null || id == null) {
+            return null;
+        }
+        for (Match m : club.getScheduledMatches()) {
+            if (m != null && id.equals(m.getId())) {
+                return m;
+            }
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && id.equals(m.getId())) {
+                return m;
+            }
+        }
+        return null;
     }
 
     private static VisLabel small(String text, String colour) {
