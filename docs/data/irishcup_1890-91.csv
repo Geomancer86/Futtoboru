@@ -1,0 +1,47 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,down-athletics,distillery-rovers,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Distillery Rovers (bold in source)
+R1,,distillery,ulster,1,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,cliftonville,black-watch-belfast,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;after extra time; ordered replayed after Black Watch protested it was too dark
+R1,,glentoran,oldpark,3,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,hilden,whiteabbey,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Hilden (bold in source)
+R1,,donacloney,clarence,4,8,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,linfield,milford,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Linfield (bold in source)
+R1,,moyola-park,magherafelt,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Moyola Park (bold in source)
+R1,,coleraine-ymca,kilrea,1,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,young-ireland,sentinel,2,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,glendermott,st-columbs-court-swifts,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Glendermott (bold in source)
+R1,,young-volunteers,st-columbs-court-wanderers,0,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,limavady,limavady-reserves,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Limavady (bold in source)
+R1,,st-columbs-hall-celtic,buncrana,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: St Columb's Hall (bold in source)
+R1,,rosemount,rock,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Rock (bold in source)
+R1,,clooney-park,olympic,3,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,st-columbs-court,ivy,12,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,city-factory,victoria-ric,1,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,strabane,omagh-wanderers,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1,,sion-mills,newtownstewart,4,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;after extra time
+R1r,,omagh-wanderers,strabane,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;ordered replayed as no touchline had been drawn
+R1r,,kilrea,coleraine-ymca,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R1r,,black-watch-belfast,cliftonville,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover Cliftonville scratched (claimed 24 hours' notice of the replay was insufficient)
+R1r2,,strabane,omagh-wanderers,0,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,hilden,ulster,1,12,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,distillery-rovers,black-watch-belfast,0,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,linfield,oldpark,9,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,dublin-university,gordon-highlanders-belfast,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Gordon Highlanders (bold in source)
+R2,,kilrea,moyola-park,1,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,limavady,st-columbs-court-wanderers,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Limavady (bold in source)
+R2,,glendermott,clooney-park,1,8,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,young-ireland,st-columbs-hall-celtic,2,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R2,,glendermott,st-columbs-swifts,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Glendermott (bold in source); Glendermott also plays Clooney Park in this round (as printed)
+R2,,st-columbs-court,victoria-ric,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: St Columb's Court (bold in source)
+R2,,omagh-wanderers,sion-mills,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: Omagh Wanderers (bold in source)
+R3,,moyola-park,clarence,2,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R3,,ulster,gordon-highlanders-belfast,6,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R3,,linfield,black-watch-belfast,4,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R3,,rock,st-columbs-hall-celtic,,,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;walkover advanced: St Columb's Hall (bold in source)
+R3,,clooney-park,omagh-wanderers,1,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;after extra time
+R3,,st-columbs-court,limavady,2,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R4,,omagh-wanderers,st-columbs-court,0,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+R4,,st-columbs-hall-celtic,ulster,0,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+SF,,linfield,st-columbs-court,9,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+SF,,ulster,clarence,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup
+F,1891-03-14,linfield,ulster,4,2,5000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup;goals: Hill, Torrans, Gaffiken, Flanelly (o.g.) for Linfield; Tierney, McIlvenny for Ulster"

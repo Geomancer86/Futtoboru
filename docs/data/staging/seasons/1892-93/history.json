@@ -143,5 +143,33 @@
       "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
     ],
     "notes": "Reference only (D17); test match. See docs/data/staging/proposed/league_1892-93_reference.json; the venue conflict is in docs/data/history/SEASON_1892-93.md."
+  },
+  {
+    "id": "history-preston-limited-company-1893",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "preston-north-end"
+    ],
+    "summary": "In 1893 William Sudell lost his control of Preston North End and the club was established as a limited liability company.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
+  },
+  {
+    "id": "history-notts-county-board-resigns-1893",
+    "kind": "other",
+    "date": "1893",
+    "clubs": [
+      "notts-county"
+    ],
+    "summary": "After Notts County's relegation at the end of 1892-93 the chairman and four directors resigned (unnamed on the page); the club considered the Midland Football League instead of the Second Division.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
   }
 ]

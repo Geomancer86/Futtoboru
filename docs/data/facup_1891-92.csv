@@ -1,4 +1,144 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Q1,1891-10-03,fairfield-droylsden,south-shore,3,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;home team disqualified
+Q1,1891-10-03,darlington,port-clarence,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,bury,witton,3,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,matlock-town,beeston-fc-nottinghamshire,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,reading,newbury,2,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,shankhouse,birtley,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,folkestone,old-st-marks,3,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 10 Oct 1891
+Q1,1891-10-03,maidenhead,watford-rovers,0,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,old-etonians,hunts-county-fc,6,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,rochester,millwall-athletic,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,staveley,notts-olympic,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,grimsby-town,long-eaton-rangers,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,macclesfield-town,newtown,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,old-westminsters,ipswich-town,5,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,newark-fc,eckington-works,3,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,casuals,clapton,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,lincoln-city,doncaster-rovers,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,higher-walton,blackpool,4,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,burslem-port-vale,burton-wanderers,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,luton-town,swindon-town,4,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,gainsborough-trinity,grantham-town,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,attercliffe-fc,rotherham-town,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,london-caledonians,chesham-town,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,newton-heath,ardwick,5,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,scarborough,west-hartlepool-ner,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,boston,sheffield-fc,5,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,whitburn-fc-england,sunderland-olympic,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,heywood-central,mossbay-exchange,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,nantwich-town,chester-st-oswalds,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,gorton-villa,leek,6,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,walsall,wednesbury-old-athletic,7,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,thorpe,old-wykehamists,1,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,norwich-ceyms,marlow,1,9,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,gateshead-ner,ashington,7,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,bishop-auckland,southwick-fc,4,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,darlington-st-augustines,south-bank,3,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,clifton-association,poole,5,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,leicester-fosse,small-heath,2,6,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,hednesford-town,brierley-hill-alliance-fc,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,middlesbrough-ironopolis,hurworth,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,rhosllanerchrugog,chester,0,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,ilford,chatham-town,0,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,mansfield-town,riddings,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,grantham-rovers,heeley,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,warmley,southampton,1,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,wolverton-lnwr,swifts,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,hereford,kettering,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1891-10-03,spennymoor,whitby-town,4,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;home team disqualified
+Q1,1891-10-03,tow-law,newcastle-east-end,1,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,prescot,crewe-alexandra,1,7,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,1st-highland-light-infantry,maidstone,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,old-cranleighans,gravesend,2,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,crouch-end,ashford-united,6,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,royton,halliwell,6,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;home team disqualified (as printed)
+Q1,1891-10-03,somerset-rovers,bristol-st-george,6,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,barrow,fleetwood-rangers,1,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,tranmere-rovers,northwich-victoria,1,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,greenhalghs,heanor-town,1,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1,1891-10-03,heywood,north-meols,6,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q1r,1891-10-10,old-st-marks,folkestone,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 3-3 tie
+Q2,1891-10-24,blackpool,fleetwood-rangers,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,chester,wrexham,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,darlington,scarborough,13,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,south-bank,stockton,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,old-wykehamists,marlow,0,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,old-carthusians,old-etonians,4,6,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,grimsby-town,boston,10,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,northwich-victoria,liverpool-stanley,9,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,south-shore,halliwell,8,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,rotherham-town,kilnhurst-fc,5,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,derby-junction,newark-fc,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,luton-town,windsor-phoenix-athletic,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,burton-wanderers,small-heath,1,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 31 Oct 1891
+Q2,1891-10-24,gainsborough-trinity,grantham-rovers,4,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,newcastle-west-end,newcastle-east-end,1,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,london-caledonians,watford-rovers,2,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,newton-heath,heywood,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q2,1891-10-24,old-st-marks,casuals,1,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,whitburn-fc-england,gateshead-ner,4,10,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,heywood-central,bury,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,nantwich-town,macclesfield-town,3,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,gorton-villa,crewe-alexandra,2,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,walsall,burton-swifts,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,loughborough,hereford,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,sheffield-united,lincoln-city,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,heanor-town,staveley,2,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,bishop-auckland,rendel,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,millwall-athletic,1st-highland-light-infantry,3,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,clifton-association,somerset-rovers,8,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,middlesbrough-ironopolis,whitby-town,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,gravesend,old-brightonians,0,8,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,mansfield-town,matlock-town,4,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,wolverton-lnwr,old-westminsters,0,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,rothwell,leeds-albion,1,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 31 Oct 1891
+Q2,1891-10-24,buxton,gedling-grove,6,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,crouch-end,chatham-town,0,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,willington-athletic,shankhouse,2,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 31 Oct 1891
+Q2,1891-10-24,stourbridge,brierley-hill-alliance-fc,0,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q2,1891-10-24,southampton,reading,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;home team disqualified (as printed)
+Q2,1891-10-24,bedminster,93rd-highland-regiment,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q2r,1891-10-31,small-heath,burton-wanderers,2,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 1-1 tie
+Q2r,1891-10-31,leeds-albion,rothwell,2,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 1-1 tie
+Q2r,1891-10-31,shankhouse,willington-athletic,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 2-2 tie
+Q3,1891-11-14,darlington,leeds-albion,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;walkover to home side
+Q3,1891-11-14,bury,blackpool,5,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 25 Nov 1891
+Q3,1891-11-14,old-etonians,london-caledonians,2,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,chatham-town,old-brightonians,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,grimsby-town,sheffield-united,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,northwich-victoria,macclesfield-town,5,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,south-shore,newton-heath,0,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,old-westminsters,marlow,6,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,crewe-alexandra,wrexham,3,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,newark-fc,heanor-town,0,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 21 Nov 1891
+Q3,1891-11-14,gainsborough-trinity,rotherham-town,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,newcastle-east-end,shankhouse,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,small-heath,burton-swifts,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,bishop-auckland,gateshead-ner,3,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,clifton-association,reading,8,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,middlesbrough-ironopolis,stockton,1,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 21 Nov 1891
+Q3,1891-11-14,mansfield-town,buxton,0,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replayed 21 Nov 1891
+Q3,1891-11-14,brierley-hill-alliance-fc,loughborough,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,1st-highland-light-infantry,casuals,1,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q3,1891-11-14,bedminster,luton-town,1,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;score printed with a hyphen
+Q3r,1891-11-21,stockton,middlesbrough-ironopolis,1,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 1-1 tie; second replay followed
+Q3r,1891-11-21,heanor-town,newark-fc,6,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 0-0 tie
+Q3r,1891-11-21,mansfield-town,buxton,2,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 0-0 tie
+Q3r,1891-11-25,blackpool,bury,4,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 5-5 tie
+Q3r2,1891-11-28,stockton,middlesbrough-ironopolis,2,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;second replay of 1-1 tie
+Q4,1891-12-05,darlington,middlesbrough-ironopolis,0,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,casuals,chatham-town,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;Chatham disqualified
+Q4,1891-12-05,newton-heath,blackpool,3,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,newcastle-east-end,bishop-auckland,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,small-heath,brierley-hill-alliance-fc,6,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,sheffield-united,gainsborough-trinity,1,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,clifton-association,luton-town,0,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-05,mansfield-town,heanor-town,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds
+Q4,1891-12-12,london-caledonians,old-westminsters,2,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;printed 12 Dec 1891; replayed 19 Dec 1891
+Q4,1891-12-19,crewe-alexandra,northwich-victoria,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;printed 19 Dec 1891; game void; replayed 29 Dec 1891
+Q4r,1891-12-19,london-caledonians,old-westminsters,0,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of 2-2 tie
+Q4r,1891-12-29,crewe-alexandra,northwich-victoria,6,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds;replay of voided 1-2 tie
 R1,1892-01-16,blackpool,sheffield-united,0,3,,,WP-FAC92
 R1,1892-01-23,preston-north-end,middlesbrough-ironopolis,6,0,,,WP-FAC92
 R1,1892-01-16,stoke,casuals,3,0,,,WP-FAC92;match void (replayed)
@@ -9,34 +149,34 @@ R1,1892-01-16,aston-villa,heanor-town,4,1,,,WP-FAC92
 R1,1892-01-16,sheffield-wednesday,bolton-wanderers,2,1,,,WP-FAC92;match void (replayed)
 R1R,1892-01-23,sheffield-wednesday,bolton-wanderers,4,1,,,WP-FAC92
 R1,1892-01-16,bootle,darwen,0,2,,,WP-FAC92
-R1,1892-01-16,old-westminsters,west-bromwich-albion,2,3,,,WP-FAC92
+R1,1892-01-16,old-westminsters,west-bromwich-albion,2,3,10000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
 R1,1892-01-16,wolverhampton-wanderers,crewe-alexandra,2,2,,,WP-FAC92
 R1R,1892-01-23,crewe-alexandra,wolverhampton-wanderers,1,4,,,WP-FAC92
 R1,1892-01-16,sunderland,notts-county,3,0,,,WP-FAC92;match void (replayed)
-R1R,1892-01-23,sunderland,notts-county,4,0,,,WP-FAC92
+R1R,1892-01-23,sunderland,notts-county,4,0,12000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season
 R1,1892-01-16,luton-town,middlesbrough,0,3,,,WP-FAC92
 R1,1892-01-16,crusaders,accrington,1,4,,,WP-FAC92
 R1,1892-01-16,everton,burnley,2,4,,,WP-FAC92;match void (replayed)
-R1R,1892-01-23,everton,burnley,1,3,,,WP-FAC92
+R1R,1892-01-23,everton,burnley,1,3,8000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season
 R1,1892-01-16,sunderland-albion,birmingham-st-georges,1,2,,,WP-FAC92;match void (replayed)
 R1R,1892-01-23,sunderland-albion,birmingham-st-georges,4,0,,,WP-FAC92
 R1,1892-01-16,small-heath,royal-arsenal,5,1,,,WP-FAC92
-R2,1892-01-30,burnley,stoke,1,3,,,WP-FAC92
+R2,1892-01-30,burnley,stoke,1,3,6000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season
 R2,1892-01-30,aston-villa,darwen,2,0,,,WP-FAC92
 R2,1892-01-30,sheffield-wednesday,small-heath,2,0,,,WP-FAC92
 R2,1892-01-30,accrington,sunderland,1,0,,,WP-FAC92;match void (replayed)
-R2R,1892-02-06,accrington,sunderland,1,3,,,WP-FAC92
+R2R,1892-02-06,accrington,sunderland,1,3,8000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season
 R2,1892-01-30,wolverhampton-wanderers,sheffield-united,3,1,,,WP-FAC92
 R2,1892-01-30,middlesbrough,preston-north-end,1,2,,,WP-FAC92
-R2,1892-01-30,west-bromwich-albion,blackburn-rovers,3,1,,,WP-FAC92
+R2,1892-01-30,west-bromwich-albion,blackburn-rovers,3,1,12135,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
 R2,1892-01-30,sunderland-albion,nottingham-forest,0,1,,,WP-FAC92
-R3,1892-02-13,stoke,sunderland,2,2,,,WP-FAC92
-R3R,1892-02-20,sunderland,stoke,4,0,,,WP-FAC92
+R3,1892-02-13,stoke,sunderland,2,2,9000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season
+R3R,1892-02-20,sunderland,stoke,4,0,9000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season
 R3,1892-02-13,nottingham-forest,preston-north-end,2,0,,,WP-FAC92
 R3,1892-02-13,wolverhampton-wanderers,aston-villa,1,3,,,WP-FAC92
-R3,1892-02-13,west-bromwich-albion,sheffield-wednesday,2,1,,,WP-FAC92
-SF,1892-02-27,aston-villa,sunderland,4,1,,,WP-FAC92
-SF,1892-02-27,west-bromwich-albion,nottingham-forest,1,1,,,WP-FAC92
-SFR,1892-03-05,nottingham-forest,west-bromwich-albion,1,1,,Molineux (per Wikipedia),WP-FAC92
-SFR,1892-03-09,west-bromwich-albion,nottingham-forest,6,2,,Derby (neutral; per Wikipedia),WP-FAC92
+R3,1892-02-13,west-bromwich-albion,sheffield-wednesday,2,1,10477,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
+SF,1892-02-27,aston-villa,sunderland,4,1,28000,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season
+SF,1892-02-27,west-bromwich-albion,nottingham-forest,1,1,21076,,WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
+SFR,1892-03-05,nottingham-forest,west-bromwich-albion,1,1,15930,Molineux (per Wikipedia),WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
+SFR,1892-03-09,west-bromwich-albion,nottingham-forest,6,2,8024,Derby (neutral; per Wikipedia),WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season
 F,1892-03-19,west-bromwich-albion,aston-villa,3,0,32810,Kennington Oval,"WP-FAC92;scorers Geddes 4, Nicholls 27, Reynolds 55; referee J.C. Clegg"

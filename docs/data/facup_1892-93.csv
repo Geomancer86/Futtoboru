@@ -1,4 +1,165 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Q0,1892-09-22,fleetwood-rangers,ardwick,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;replayed 5 Oct 1892
+Q0,1892-10-01,old-etonians,norwich-ceyms,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q0,1892-10-01,old-westminsters,thorpe,11,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q0,1892-10-01,old-wykehamists,old-harrovians,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q0,1892-10-01,west-manchester,halliwell,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q0r,1892-10-05,ardwick,fleetwood-rangers,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,ashton-under-lyne,higher-walton,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,attercliffe-fc,grimsby-town,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,barnton-rovers,flint,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,barrow,fairfield-droylsden,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,beeston-fc-nottinghamshire,gedling-grove,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,bishop-auckland,seaham-harbour,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,blyth,shankhouse,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,bootle,gorton-villa,10,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,brierley-hill-alliance-fc,wellington-st-georges,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,bristol-st-george,chesham-town,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,burslem-port-vale,burton-swifts,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,bury,southport-central,9,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,chatham-town,2nd-west-kent-regiment,2,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,chesham-generals,maidenhead,2,6,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,city-ramblers,old-cranleighans,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,clapton,rochester,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,crouch-end,sheppey-united,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,cowes,swindon-town,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time
+Q1,1892-10-15,darlington,scarborough,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Scarborough scratched
+Q1,1892-10-15,doncaster-rovers,mansfield-town,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,fleetwood-rangers,workington,9,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,gainsborough-trinity,chesterfield-town,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time; match declared void
+Q1,1892-10-15,grantham-town,belper-town,2,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,greenhalghs,eckington-works,5,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,hereford,hednesford-town,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,heywood-central,blackpool,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,hunts-county-fc,swifts,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,hurworth,west-hartlepool-rovers,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,ilford,erith,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,ipswich-town,old-wykehamists,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,ironbridge,burton-wanderers,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,kettering,langley-mill-rangers,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-22,kilnhurst-fc,sheffield-fc,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time
+Q1,1892-10-15,kimberley-athletic-club,sutton-town-afc,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time
+Q1,1892-10-15,leek,long-eaton-rangers,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Long Eaton Rangers disqualified
+Q1,1892-10-15,leicester-fosse,rushden,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,liverpool-caledonians,wrexham,7,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,liverpool-stanley,chester,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,loughborough,riddings,8,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,luton-town,old-st-marks,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,maidstone,ashford-united,2,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,marlow,somerset-rovers,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Somerset Rovers scratched
+Q1,1892-10-15,matlock-town,heanor-town,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,millwall-athletic,folkestone,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,nantwich-town,liverpool,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-27,newark-fc,lincoln-city,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,newtown,tranmere-rovers,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Tranmere Rovers scratched
+Q1,1892-10-15,north-meols,oswaldtwistle-rovers,0,6,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,northwich-victoria,macclesfield-town,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,notts-olympic,finedon-revellers,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,old-etonians,1st-sherwood-foresters,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,old-hill-wanderers,wednesbury-old-athletic,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,old-westminsters,old-brightonians,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,port-clarence,wakefield,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Wakefield scratched
+Q1,1892-10-15,reading,clifton-association,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,rhosllanerchrugog,prescot,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Rhosllanerchrugog disqualified
+Q1,1892-10-22,rotherham-town,grantham-rovers,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,rothwell,scarborough-rangers,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Scarborough Rangers scratched
+Q1,1892-10-15,south-shore,rossendale,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;match declared void
+Q1,1892-10-15,southampton,newbury,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,southwick-fc,gateshead-ner,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;declared void after protest
+Q1,1892-10-15,stockport-county,halliwell,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;match declared void
+Q1,1892-10-15,stockton,whitby-town,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;page prints 0-0; Whitby scratched
+Q1,1892-10-15,stourbridge,crewe-alexandra,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,surbiton-hill,polytechnic,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,tow-law,ashington,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Ashington disqualified
+Q1,1892-10-15,uxbridge,bedminster,7,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,walsall,derby-junction,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time
+Q1,1892-10-15,warmley,windsor-and-eton,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,wellingborough-town,buxton,2,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,west-herts,crusaders,2,6,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,wolverton-lnwr,casuals,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1,1892-10-15,royal-arsenal,1st-highland-light-infantry,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-22,chatham-town,2nd-west-kent-regiment,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-22,gateshead-ner,southwick-fc,0,5,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-22,heanor-town,matlock-town,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-24,gainsborough-trinity,chesterfield-town,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-24,rossendale,south-shore,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,1892-10-25,stockport-county,halliwell,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time
+Q1r2,1892-10-25,chatham-town,2nd-west-kent-regiment,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q1r,,higher-walton,ashton-under-lyne,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Ashton-under-Lyne scratched; date not printed
+Q2,1892-10-29,ashford-united,sheppey-united,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,bishop-auckland,mickley,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,blackpool,oswaldtwistle-rovers,8,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,bootle,liverpool-caledonians,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,bristol-st-george,marlow,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,burton-wanderers,brierley-hill-alliance-fc,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,bury,stockport-county,8,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,casuals,crusaders,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,chester,prescot,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,darlington,darlington-st-augustines,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,doncaster-rovers,grimsby-town,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;abandoned in extra time; replayed
+Q2,1892-10-29,gainsborough-trinity,belper-town,13,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,greenhalghs,lincoln-city,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,hednesford-town,wednesbury-old-athletic,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,higher-walton,fleetwood-rangers,1,5,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,hurworth,rothwell,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,ilford,clapton,0,6,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,kettering,beeston-fc-nottinghamshire,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,kilnhurst-fc,rotherham-town,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,kimberley-athletic-club,buxton,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,leek,burton-swifts,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,leicester-fosse,notts-olympic,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;abandoned in extra time; replayed
+Q2,1892-10-29,liverpool,newtown,9,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,loughborough,heanor-town,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,luton-town,old-etonians,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,millwall-athletic,2nd-west-kent-regiment,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,northwich-victoria,flint,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,old-westminsters,ipswich-town,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,port-clarence,loftus,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,rendel,southwick-fc,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,rossendale,barrow,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,shankhouse,willington-athletic,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,south-bank,stockton,0,9,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,southampton,maidenhead,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,swifts,polytechnic,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;replayed
+Q2,1892-10-29,swindon-town,warmley,8,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,tow-law,leadgate-park,5,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,uxbridge,reading,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,walsall,stourbridge,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2,1892-10-29,royal-arsenal,city-ramblers,10,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2r,1892-11-05,leicester-fosse,notts-olympic,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2r,1892-11-05,polytechnic,swifts,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q2r,1892-11-10,grimsby-town,doncaster-rovers,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,burton-wanderers,hednesford-town,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,darlington,hurworth,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Hurworth scratched
+Q3,1892-11-19,fleetwood-rangers,blackpool,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,grimsby-town,gainsborough-trinity,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,kettering,loughborough,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,leicester-fosse,buxton,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,lincoln-city,rotherham-town,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,liverpool-caledonians,chester,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,marlow,maidenhead,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,northwich-victoria,liverpool,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,old-westminsters,casuals,2,5,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,polytechnic,luton-town,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,rendel,bishop-auckland,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,rossendale,bury,7,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,sheppey-united,clapton,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,stockton,loftus,,,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;Loftus scratched
+Q3,1892-11-19,swindon-town,reading,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,tow-law,shankhouse,4,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;after extra time; Tow Law disqualified
+Q3,1892-11-19,walsall,burton-swifts,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q3,1892-11-19,royal-arsenal,millwall-athletic,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,blackpool,rossendale,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,burton-swifts,burton-wanderers,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,buxton,loughborough,0,6,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html;declared void after protest; replayed
+Q4,1892-12-10,casuals,polytechnic,5,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,darlington,stockton,1,5,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,grimsby-town,lincoln-city,5,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,liverpool-caledonians,northwich-victoria,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,marlow,swindon-town,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,shankhouse,bishop-auckland,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4,1892-12-10,royal-arsenal,clapton,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
+Q4r,1892-12-31,buxton,loughborough,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1892-93.html
 R1,1893-01-21,blackpool,sheffield-united,1,3,,,WP-FAC93
 R1,1893-01-21,darwen,aston-villa,5,4,,,WP-FAC93
 R1,1893-01-21,burnley,small-heath,2,0,,,WP-FAC93
@@ -14,8 +175,8 @@ R1,1893-01-21,bolton-wanderers,wolverhampton-wanderers,1,1,,,WP-FAC93
 R1R,1893-01-28,wolverhampton-wanderers,bolton-wanderers,2,1,,,WP-FAC93
 R1,1893-01-21,accrington,stoke,2,1,,,WP-FAC93
 R1,1893-01-21,grimsby-town,stockton,5,0,,,WP-FAC93
-R1,1893-01-21,sunderland,royal-arsenal,6,0,,,WP-FAC93
-R1,1893-01-21,everton,west-bromwich-albion,4,1,,,WP-FAC93
+R1,1893-01-21,sunderland,royal-arsenal,6,0,3000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
+R1,1893-01-21,everton,west-bromwich-albion,4,1,23867,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 R1,1893-01-21,loughborough,northwich-victoria,1,2,,,WP-FAC93
 R1,1893-01-21,newcastle-united,middlesbrough,2,3,,,WP-FAC93
 R2,1893-02-04,darwen,grimsby-town,2,0,,,WP-FAC93
@@ -23,16 +184,16 @@ R2,1893-02-04,blackburn-rovers,northwich-victoria,4,1,,,WP-FAC93
 R2,1893-02-04,sheffield-wednesday,burnley,1,0,,,WP-FAC93
 R2,1893-02-04,accrington,preston-north-end,1,4,,,WP-FAC93
 R2,1893-02-04,wolverhampton-wanderers,middlesbrough,2,1,,,WP-FAC93
-R2,1893-02-04,everton,nottingham-forest,4,2,,,WP-FAC93
-R2,1893-02-04,sheffield-united,sunderland,1,3,,,WP-FAC93
+R2,1893-02-04,everton,nottingham-forest,4,2,25000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
+R2,1893-02-04,sheffield-united,sunderland,1,3,14769,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
 R2,1893-02-04,middlesbrough-ironopolis,notts-county,3,2,,,WP-FAC93
 R3,1893-02-18,preston-north-end,middlesbrough-ironopolis,2,2,,,WP-FAC93
 R3R,1893-02-25,middlesbrough-ironopolis,preston-north-end,0,7,,,WP-FAC93
-R3,1893-02-18,blackburn-rovers,sunderland,3,0,,,WP-FAC93
+R3,1893-02-18,blackburn-rovers,sunderland,3,0,26000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
 R3,1893-02-18,wolverhampton-wanderers,darwen,5,0,,,WP-FAC93
-R3,1893-02-18,everton,sheffield-wednesday,3,0,,,WP-FAC93
+R3,1893-02-18,everton,sheffield-wednesday,3,0,30000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 SF,1893-03-04,wolverhampton-wanderers,blackburn-rovers,2,1,,,WP-FAC93
 SF,1893-03-04,everton,preston-north-end,2,2,,,WP-FAC93
-SFR,1893-03-16,preston-north-end,everton,0,0,,,WP-FAC93
-SFR,1893-03-20,everton,preston-north-end,2,1,,,WP-FAC93
+SFR,1893-03-16,preston-north-end,everton,0,0,30000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
+SFR,1893-03-20,everton,preston-north-end,2,1,20000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 F,1893-03-25,wolverhampton-wanderers,everton,1,0,45000,Fallowfield Stadium,WP-FAC93

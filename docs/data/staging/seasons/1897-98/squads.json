@@ -58,7 +58,17 @@
       "robert-archibald-1865",
       "andrew-mcguigan-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709011.html, https://londonhearts.com/scores/games/189709181.html, https://londonhearts.com/scores/games/189712181.html, https://londonhearts.com/scores/games/189801011.html, https://londonhearts.com/scores/games/189802121.html, https://londonhearts.com/scores/games/189803261.html, https://londonhearts.com/scores/games/189805211.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709011.html, https://londonhearts.com/scores/games/189709181.html, https://londonhearts.com/scores/games/189712181.html, https://londonhearts.com/scores/games/189801011.html, https://londonhearts.com/scores/games/189802121.html, https://londonhearts.com/scores/games/189803261.html, https://londonhearts.com/scores/games/189805211.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-atherton-1865-2: text: signed for Hibernian at the start of the 1897-98 season",
+    "ground": null,
+    "moves": [
+      {
+        "person": "bobby-atherton-1865-2",
+        "from": "heart-of-midlothian",
+        "to": "hibernian",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Atherton"
+      }
+    ]
   },
   {
     "club": "leith-athletic",
@@ -135,7 +145,24 @@
       "harry-ritchie-1865",
       "joseph-allan-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709061.html, https://londonhearts.com/scores/games/189710091.html, https://londonhearts.com/scores/games/189711201.html, https://londonhearts.com/scores/games/189803121.html, https://londonhearts.com/scores/games/189804021.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709061.html, https://londonhearts.com/scores/games/189710091.html, https://londonhearts.com/scores/games/189711201.html, https://londonhearts.com/scores/games/189803121.html, https://londonhearts.com/scores/games/189804021.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alan-maxwell-1865: infobox: Stoke 1895-97, St Bernard's 1897-98 | duncan-mcnicol-1865: infobox: Clyde 1894-97, St Bernard's 1897-99",
+    "ground": null,
+    "moves": [
+      {
+        "person": "alan-maxwell-1865",
+        "from": "stoke",
+        "to": "st-bernards",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Allan_Maxwell"
+      },
+      {
+        "person": "duncan-mcnicol-1865",
+        "from": "clyde",
+        "to": "st-bernards",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Duncan_McNicol"
+      }
+    ]
   },
   {
     "club": "celtic",
@@ -156,7 +183,59 @@
       "sandy-mcmahon-1870",
       "davie-russell-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-reynolds-1865: infobox boundary R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-orr-1865: infobox: Preston 1894-97, Celtic 1897-1908 | adam-henderson-1865: infobox: Preston 1894-97, Celtic 1897-1900s | hugh-goldie-1865-3: infobox: Everton 1895-97, Celtic 1897-99 | james-welford-1865: infobox: Aston Villa to 1897, Celtic 1897-1900 | john-campbell-1872: infobox: Aston Villa 1895-97, Celtic 1897-1903 | george-allan-1865: text: Celtic May 1897; duplicate of george-allan-1865-3 (same article)",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jack-reynolds-1865",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+      },
+      {
+        "person": "william-orr-1865",
+        "from": "preston-north-end",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Willie_Orr"
+      },
+      {
+        "person": "adam-henderson-1865",
+        "from": "preston-north-end",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Adam_Henderson_(footballer)"
+      },
+      {
+        "person": "hugh-goldie-1865-3",
+        "from": "everton",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+      },
+      {
+        "person": "james-welford-1865",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Welford"
+      },
+      {
+        "person": "john-campbell-1872",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1871)"
+      },
+      {
+        "person": "george-allan-1865",
+        "from": "liverpool",
+        "to": "celtic",
+        "date": "1897-05",
+        "source": "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)"
+      }
+    ]
   },
   {
     "club": "rangers",
@@ -181,7 +260,31 @@
       "jimmy-oswald-1868",
       "neil-kerr-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: text: joined Rangers in 1897 R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-glen-1865-3: infobox: Renton 1893-97, Rangers 1897-98 | neil-kerr-1871: infobox: Falkirk 1896-97, Rangers 1897-98; month from a reference title (Falkirk to Rangers, 11 September 1897)",
+    "ground": null,
+    "moves": [
+      {
+        "person": "bobby-neil-1865",
+        "from": "liverpool",
+        "to": "rangers",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Neil"
+      },
+      {
+        "person": "robert-glen-1865-3",
+        "from": "renton",
+        "to": "rangers",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Robert_Glen"
+      },
+      {
+        "person": "neil-kerr-1871",
+        "from": "falkirk",
+        "to": "rangers",
+        "date": "1897-09",
+        "source": "https://en.wikipedia.org/wiki/Neil_Kerr"
+      }
+    ]
   },
   {
     "club": "st-mirren",
@@ -224,7 +327,24 @@
       "robert-stormont-1865",
       "richard-allan-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189710161.html, https://londonhearts.com/scores/games/189710301.html, https://londonhearts.com/scores/games/189802051.html, https://londonhearts.com/scores/games/189803051.html, https://londonhearts.com/scores/games/189804271.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189710161.html, https://londonhearts.com/scores/games/189710301.html, https://londonhearts.com/scores/games/189802051.html, https://londonhearts.com/scores/games/189803051.html, https://londonhearts.com/scores/games/189804271.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-battles-1865: text: joined Dundee in April 1897 (Liverpool loan 1896 between, not staged as a move) | william-longair-1865: infobox: Burnley 1896-97, Dundee 1897-98",
+    "ground": null,
+    "moves": [
+      {
+        "person": "bernard-battles-1865",
+        "from": "celtic",
+        "to": "dundee",
+        "date": "1897-04",
+        "source": "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+      },
+      {
+        "person": "william-longair-1865",
+        "from": "burnley",
+        "to": "dundee",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/William_Longair"
+      }
+    ]
   },
   {
     "club": "clyde",
@@ -256,13 +376,13 @@
       "james-simpson-1865",
       "george-mccue-1865",
       "alex-fallow-1865",
-      "james-gillespie-1865-2",
+      "james-gillespie-1865",
       "robert-beveridge-1865",
       "herbert-ernest-banks-1865",
       "james-smith-1865-3",
       "robert-johnstone-1865-2",
       "john-haugh-1865",
-      "james-hannah-1865"
+      "jimmy-hannah-1868"
     ],
     "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189711131.html, https://londonhearts.com/scores/games/189712111.html"
   },
@@ -288,7 +408,7 @@
       "jack-cox-1865",
       "billy-dunlop-1865-2",
       "pat-finnerhan-1865",
-      "fred-geary-1865",
+      "fred-geary-1868",
       "abe-hartley-1865",
       "johnny-holmes-1865",
       "rabbi-howell-1865",
@@ -300,8 +420,17 @@
       "thomas-robertson-1865-2",
       "william-walker-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189801031.html, https://londonhearts.com/scores/games/189804231.html R-65: 1897-98 Liverpool squad table (First Division, 9th on 28 points, manager Tom Watson; John Walker and William Walker are separate men in the table). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, bobby-colvin-1865, daniel-cunliffe-1865, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, bill-goldie-1865, johnny-holmes-1865, joe-lumsden-1865, bobby-marshall-1865, john-mccartney-1865, andrew-mccowie-1865, joe-mcque-1873, matt-mcqueen-1865, hugh-morgan-1865, thomas-robertson-1865-2, harry-storer-1865, john-walker-1865-4, tom-wilkie-1865-2, charlie-wilson-1865. Tie between staged ids, picked the first: frank-becton-1865 (also frank-becton-1873); matt-mcqueen-1865 (also matthew-mcqueen-1865); hugh-morgan-1865 (also hugh-morgan-1865-2). Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season",
-    "ground": "anfield"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189801031.html, https://londonhearts.com/scores/games/189804231.html R-65: 1897-98 Liverpool squad table (First Division, 9th on 28 points, manager Tom Watson; John Walker and William Walker are separate men in the table). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, bobby-colvin-1865, daniel-cunliffe-1865, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, bill-goldie-1865, johnny-holmes-1865, joe-lumsden-1865, bobby-marshall-1865, john-mccartney-1865, andrew-mccowie-1865, joe-mcque-1873, matt-mcqueen-1865, hugh-morgan-1865, thomas-robertson-1865-2, harry-storer-1865, john-walker-1865-4, tom-wilkie-1865-2, charlie-wilson-1865. Tie between staged ids, picked the first: frank-becton-1865 (also frank-becton-1873); matt-mcqueen-1865 (also matthew-mcqueen-1865); hugh-morgan-1865 (also hugh-morgan-1865-2). Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alex-raisbeck-1865: text: Liverpool transfer completed 6 May 1898",
+    "ground": "anfield",
+    "moves": [
+      {
+        "person": "alex-raisbeck-1865",
+        "from": "hibernian",
+        "to": "liverpool",
+        "date": "1898-05",
+        "source": "https://en.wikipedia.org/wiki/Alex_Raisbeck"
+      }
+    ]
   },
   {
     "club": "greenock-morton",
@@ -387,7 +516,16 @@
       "william-wardrope-1865"
     ],
     "ground": "st-james-park-newcastle",
-    "notes": "R-65: 1897-98 Newcastle United squad table (Second Division, 2nd on 45 points, promoted via the test matches; selection committee overseen by Frank Watt; nationality from the page flags). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): charlie-watts-1865, james-jackson-1865, thomas-stewart-1865-2, john-white-1865-3, andy-aitken-1865, jack-carr-1865, jack-ostler-1865, johnny-harvey-1865, malcolm-lennox-1865, william-milne-1865, tommy-niblo-1865, james-stott-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+    "notes": "R-65: 1897-98 Newcastle United squad table (Second Division, 2nd on 45 points, promoted via the test matches; selection committee overseen by Frank Watt; nationality from the page flags). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): charlie-watts-1865, james-jackson-1865, thomas-stewart-1865-2, john-white-1865-3, andy-aitken-1865, jack-carr-1865, jack-ostler-1865, johnny-harvey-1865, malcolm-lennox-1865, william-milne-1865, tommy-niblo-1865, james-stott-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-jackson-1865-2: text: Newcastle United May 1897",
+    "moves": [
+      {
+        "person": "jimmy-jackson-1865-2",
+        "from": "rangers",
+        "to": "newcastle-united",
+        "date": "1897-05",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+      }
+    ]
   },
   {
     "club": "stoke",
@@ -419,14 +557,23 @@
       "jack-shaffery-1865"
     ],
     "ground": "victoria-ground",
-    "notes": "R-65: 1897-98 Stoke squad table (First Division, 16th on 24 points, test-match winners; secretary-manager Horace Austerberry from September 1897; nationality from the page flags, two St Patrick's saltire flags read as Ireland; Andrew Smith skipped, 0 appearances). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): zeke-johnston-1865, fred-sheldon-1865, peter-durber-1865, jack-eccles-1865, tom-robertson-1865-2, jimmy-grewer-1865, arthur-rowley-1865, alf-wood-1865-2, jimmy-hill-1865-2, jim-hingerty-1865, freddie-johnson-1865, william-maxwell-1865-2, joe-schofield-1865. Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+    "notes": "R-65: 1897-98 Stoke squad table (First Division, 16th on 24 points, test-match winners; secretary-manager Horace Austerberry from September 1897; nationality from the page flags, two St Patrick's saltire flags read as Ireland; Andrew Smith skipped, 0 appearances). Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): zeke-johnston-1865, fred-sheldon-1865, peter-durber-1865, jack-eccles-1865, tom-robertson-1865-2, jimmy-grewer-1865, arthur-rowley-1865, alf-wood-1865-2, jimmy-hill-1865-2, jim-hingerty-1865, freddie-johnson-1865, william-maxwell-1865-2, joe-schofield-1865. Sources: https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. john-kennedy-1865: text: Stoke joined April 1898",
+    "moves": [
+      {
+        "person": "john-kennedy-1865",
+        "from": "hibernian",
+        "to": "stoke",
+        "date": "1898-04",
+        "source": "https://en.wikipedia.org/wiki/Jack_Kennedy_(footballer,_born_1873)"
+      }
+    ]
   },
   {
     "club": "ardwick",
     "players": [
       "tommy-chappell-1865",
       "charlie-williams-1873",
-      "tommy-clare-1865-2",
+      "tommy-clare-1865",
       "dick-ray-1865",
       "stuart-munn-1865",
       "walter-bowman-1865",
@@ -539,7 +686,6 @@
       "tom-bradshaw-1865",
       "adrian-capes-1865-2",
       "bob-parkinson-1865",
-      "john-mcpherson-1867-2",
       "fred-forman-1873"
     ],
     "ground": "town-ground-nottingham",
@@ -560,14 +706,31 @@
       "samuel-meston-1865",
       "willie-naughton-1870",
       "tom-nicol-1870",
-      "bob-petrie-1865",
+      "robert-petrie-1865",
       "jack-reynolds-1865",
       "victor-smith-1865",
       "david-steven-1878",
       "joe-turner-1865-2",
       "jimmy-yates-1865-2"
     ],
-    "notes": "R-408: Southampton St Mary's 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season."
+    "notes": "R-408: Southampton St Mary's 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: 1897 close season | bob-brown-1869: infobox boundary",
+    "ground": null,
+    "moves": [
+      {
+        "person": "tom-nicol-1870",
+        "from": "blackburn-rovers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Tom_Nicol"
+      },
+      {
+        "person": "bob-brown-1869",
+        "from": "burton-wanderers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1869)"
+      }
+    ]
   },
   {
     "club": "tottenham-hotspur",
@@ -589,7 +752,17 @@
       "bill-joyce-1877",
       "jimmy-hartley-1876"
     ],
-    "notes": "R-408: Tottenham Hotspur 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season."
+    "notes": "R-408: Tottenham Hotspur 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-stormont-1865: infobox: Dundee 1896-97, Tottenham 1897-1901",
+    "ground": null,
+    "moves": [
+      {
+        "person": "robert-stormont-1865",
+        "from": "dundee",
+        "to": "tottenham-hotspur",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Robert_Stormont"
+      }
+    ]
   },
   {
     "club": "millwall-athletic",
@@ -607,11 +780,14 @@
       "jimmy-durrant-1865",
       "tom-mcinnes-1869",
       "willie-stewart-1870",
-      "bob-donaldson-luton-town-1865",
       "bob-donaldson-1868",
-      "jimmy-durrant-1878"
+      "jimmy-durrant-1878",
+      "james-docherty-1865",
+      "tommy-little-1865",
+      "sam-davies-1865",
+      "george-perrins-1873"
     ],
-    "notes": "R-408: Luton Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record). R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-408: Luton Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record). R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Luton Town in 1897-98: James Docherty (1897-98, 30 apps), Tommy Little (1897-98, 22 apps), Sam Davies (1897-98, 25 apps), George Perrins (1896-98, 6 apps); ids reused for Little, Davies and Perrins (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/James_Docherty_(1890s_footballer), https://en.wikipedia.org/wiki/Tommy_Little_(footballer,_born_1872), https://en.wikipedia.org/wiki/Sam_Davies_(footballer,_born_1870), https://en.wikipedia.org/wiki/George_Perrins"
   },
   {
     "club": "reading",
@@ -676,7 +852,7 @@
       "billy-ball-1876",
       "peter-chambers-1878",
       "ted-killean-1874",
-      "tom-brandon-1869",
+      "tom-brandon-1867",
       "tom-booth-1874",
       "tommy-briercliffe-1874"
     ],
@@ -695,7 +871,7 @@
       "jim-cassidy-1865",
       "jocky-wright-1865",
       "john-somerville-1865",
-      "willie-tatham-bolton-wanderers-1865"
+      "willie-tatham-burnley-1865"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
@@ -716,7 +892,17 @@
       "tommy-morrison-1865",
       "wilf-toman-1874"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-hillman-1871: text: returned to Burnley March 1898",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jack-hillman-1871",
+        "from": "dundee",
+        "to": "burnley",
+        "date": "1898-03",
+        "source": "https://en.wikipedia.org/wiki/Jack_Hillman"
+      }
+    ]
   },
   {
     "club": "bury",
@@ -754,7 +940,7 @@
       "jack-bell-1869",
       "dickie-boyle-1869",
       "billy-balmer-1877",
-      "edgar-chadwick-1865",
+      "edgar-chadwick-1869",
       "jack-taylor-1872",
       "peter-meehan-1865",
       "johnny-holt-1865"
@@ -839,7 +1025,7 @@
     "club": "notts-county",
     "players": [
       "charlie-bramley-1865",
-      "alec-stewart-1868",
+      "alec-stewart-1865",
       "george-toone-1868",
       "harry-fletcher-1865",
       "billy-langham-1876",
@@ -848,12 +1034,22 @@
       "david-calderhead-1864",
       "tom-boucher-1873"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alec-stewart-1868: infobox: Forest 1893-97, Notts County 1897-98; duplicate of alec-stewart-1865 (same article)",
+    "ground": null,
+    "moves": [
+      {
+        "person": "alec-stewart-1865",
+        "from": "nottingham-forest",
+        "to": "notts-county",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+      }
+    ]
   },
   {
     "club": "preston-north-end",
     "players": [
-      "bob-blyth-1865",
+      "robert-f-blyth-1865",
       "bob-howarth-1865",
       "moses-sanders-1873",
       "james-trainer-1863",
@@ -911,7 +1107,17 @@
       "jack-aston-1865",
       "caesar-jenkyns-1866"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "caesar-jenkyns-1866",
+        "from": "newton-heath",
+        "to": "walsall",
+        "date": "1897-11",
+        "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns"
+      }
+    ]
   },
   {
     "club": "west-bromwich-albion",
@@ -945,7 +1151,17 @@
       "jack-miller-1865",
       "walter-bunch-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jack-chadburn-1873",
+        "from": "notts-county",
+        "to": "wolverhampton-wanderers",
+        "date": "1897-10",
+        "source": "https://en.wikipedia.org/wiki/Jack_Chadburn"
+      }
+    ]
   },
   {
     "club": "burton-swifts",

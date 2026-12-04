@@ -1,0 +1,2135 @@
+{
+  "status": "R-418 (D57): crowds 1888-93. leagueMatchCrowds: League fixtures whose attendance the staged results CSVs (docs/data/results_*.csv) lack (status new) or print differently (status conflict); every figure is the number printed in a Wikipedia club-season table (a modern compilation from the press); rows whose date or home/away on the page does not match the CSV are in excludedForDateConflict, not proposed. seasonAverages: Wikipedia League season pages' per-club averages. cupCrowds: FA Cup crowds (docs/data/facup_*.csv has no attendance at all). Secondary sources only; confidence unverified.",
+  "leagueMatchCrowds": [
+    {
+      "date": "1889-09-07",
+      "home": "everton",
+      "away": "blackburn-rovers",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-14",
+      "home": "everton",
+      "away": "burnley",
+      "printed": [
+        11000,
+        12000
+      ],
+      "csvNow": 12000,
+      "status": "conflict",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-16",
+      "home": "wolverhampton-wanderers",
+      "away": "everton",
+      "printed": [
+        2000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-21",
+      "home": "bolton-wanderers",
+      "away": "everton",
+      "printed": [
+        4500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-28",
+      "home": "everton",
+      "away": "bolton-wanderers",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-30",
+      "home": "everton",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-05",
+      "home": "derby-county",
+      "away": "everton",
+      "printed": [
+        2500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-19",
+      "home": "notts-county",
+      "away": "everton",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-26",
+      "home": "everton",
+      "away": "accrington",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-02",
+      "home": "everton",
+      "away": "stoke",
+      "printed": [
+        7500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-09",
+      "home": "stoke",
+      "away": "everton",
+      "printed": [
+        1500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-16",
+      "home": "everton",
+      "away": "preston-north-end",
+      "printed": [
+        18000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-23",
+      "home": "aston-villa",
+      "away": "everton",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-07",
+      "home": "everton",
+      "away": "notts-county",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-21",
+      "home": "preston-north-end",
+      "away": "everton",
+      "printed": [
+        7000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-28",
+      "home": "blackburn-rovers",
+      "away": "everton",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-01-04",
+      "home": "everton",
+      "away": "aston-villa",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-02-08",
+      "home": "burnley",
+      "away": "everton",
+      "printed": [
+        6000,
+        6500
+      ],
+      "csvNow": 6500,
+      "status": "conflict",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-02-22",
+      "home": "accrington",
+      "away": "everton",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-03-08",
+      "home": "everton",
+      "away": "west-bromwich-albion",
+      "printed": [
+        8400
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-03-15",
+      "home": "everton",
+      "away": "derby-county",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-03-22",
+      "home": "west-bromwich-albion",
+      "away": "everton",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-06",
+      "home": "west-bromwich-albion",
+      "away": "everton",
+      "printed": [
+        5600
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-13",
+      "home": "everton",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-20",
+      "home": "bolton-wanderers",
+      "away": "everton",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-27",
+      "home": "accrington",
+      "away": "everton",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-04",
+      "home": "everton",
+      "away": "derby-county",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-11",
+      "home": "aston-villa",
+      "away": "everton",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-18",
+      "home": "everton",
+      "away": "bolton-wanderers",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-25",
+      "home": "everton",
+      "away": "west-bromwich-albion",
+      "printed": [
+        9200
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-01",
+      "home": "notts-county",
+      "away": "everton",
+      "printed": [
+        13000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-08",
+      "home": "blackburn-rovers",
+      "away": "everton",
+      "printed": [
+        15000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-15",
+      "home": "everton",
+      "away": "sunderland",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-22",
+      "home": "preston-north-end",
+      "away": "everton",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-29",
+      "home": "everton",
+      "away": "blackburn-rovers",
+      "printed": [
+        11000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-06",
+      "home": "wolverhampton-wanderers",
+      "away": "everton",
+      "printed": [
+        6500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-13",
+      "home": "derby-county",
+      "away": "everton",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-20",
+      "home": "sunderland",
+      "away": "everton",
+      "printed": [
+        6500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-26",
+      "home": "everton",
+      "away": "accrington",
+      "printed": [
+        14000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-27",
+      "home": "everton",
+      "away": "burnley",
+      "printed": [
+        8000,
+        12000
+      ],
+      "csvNow": null,
+      "status": "pages-disagree",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-01",
+      "home": "everton",
+      "away": "aston-villa",
+      "printed": [
+        9000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-03",
+      "home": "everton",
+      "away": "notts-county",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-10",
+      "home": "everton",
+      "away": "preston-north-end",
+      "printed": [
+        16000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-14",
+      "home": "burnley",
+      "away": "everton",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-13",
+      "home": "sunderland",
+      "away": "burnley",
+      "printed": [
+        5000,
+        6500
+      ],
+      "csvNow": null,
+      "status": "pages-disagree",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-15",
+      "home": "sunderland",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-20",
+      "home": "west-bromwich-albion",
+      "away": "sunderland",
+      "printed": [
+        8537,
+        8557
+      ],
+      "csvNow": null,
+      "status": "pages-disagree",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-27",
+      "home": "burnley",
+      "away": "sunderland",
+      "printed": [
+        8000,
+        10000
+      ],
+      "csvNow": null,
+      "status": "pages-disagree",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-11",
+      "home": "blackburn-rovers",
+      "away": "sunderland",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-18",
+      "home": "sunderland",
+      "away": "accrington",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-25",
+      "home": "bolton-wanderers",
+      "away": "sunderland",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-01",
+      "home": "sunderland",
+      "away": "blackburn-rovers",
+      "printed": [
+        14000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-08",
+      "home": "sunderland",
+      "away": "west-bromwich-albion",
+      "printed": [
+        3400,
+        6000
+      ],
+      "csvNow": null,
+      "status": "pages-disagree",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-22",
+      "home": "accrington",
+      "away": "sunderland",
+      "printed": [
+        1000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-15",
+      "home": "notts-county",
+      "away": "sunderland",
+      "printed": [
+        2000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-26",
+      "home": "aston-villa",
+      "away": "sunderland",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-27",
+      "home": "wolverhampton-wanderers",
+      "away": "sunderland",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-10",
+      "home": "sunderland",
+      "away": "aston-villa",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-24",
+      "home": "sunderland",
+      "away": "notts-county",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-07",
+      "home": "derby-county",
+      "away": "sunderland",
+      "printed": [
+        3500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-10",
+      "home": "sunderland",
+      "away": "bolton-wanderers",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-21",
+      "home": "preston-north-end",
+      "away": "sunderland",
+      "printed": [
+        3500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-14",
+      "home": "sunderland",
+      "away": "preston-north-end",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-21",
+      "home": "sunderland",
+      "away": "derby-county",
+      "printed": [
+        3000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-06",
+      "home": "accrington",
+      "away": "burnley",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-20",
+      "home": "burnley",
+      "away": "aston-villa",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-04",
+      "home": "west-bromwich-albion",
+      "away": "burnley",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-11",
+      "home": "burnley",
+      "away": "bolton-wanderers",
+      "printed": [
+        7500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-18",
+      "home": "burnley",
+      "away": "blackburn-rovers",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-08",
+      "home": "aston-villa",
+      "away": "burnley",
+      "printed": [
+        5000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-15",
+      "home": "burnley",
+      "away": "derby-county",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-22",
+      "home": "blackburn-rovers",
+      "away": "burnley",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-29",
+      "home": "burnley",
+      "away": "accrington",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-06",
+      "home": "burnley",
+      "away": "west-bromwich-albion",
+      "printed": [
+        5500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-20",
+      "home": "burnley",
+      "away": "notts-county",
+      "printed": [
+        4500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-10",
+      "home": "notts-county",
+      "away": "burnley",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-07",
+      "home": "burnley",
+      "away": "preston-north-end",
+      "printed": [
+        7000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-21",
+      "home": "bolton-wanderers",
+      "away": "burnley",
+      "printed": [
+        4500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-14",
+      "home": "derby-county",
+      "away": "west-bromwich-albion",
+      "printed": [
+        6000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-21",
+      "home": "notts-county",
+      "away": "west-bromwich-albion",
+      "printed": [
+        6200
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-09-28",
+      "home": "west-bromwich-albion",
+      "away": "aston-villa",
+      "printed": [
+        10122
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-05",
+      "home": "preston-north-end",
+      "away": "west-bromwich-albion",
+      "printed": [
+        10000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-19",
+      "home": "west-bromwich-albion",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        1550
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-10-26",
+      "home": "aston-villa",
+      "away": "west-bromwich-albion",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-04",
+      "home": "west-bromwich-albion",
+      "away": "bolton-wanderers",
+      "printed": [
+        4813
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-09",
+      "home": "west-bromwich-albion",
+      "away": "derby-county",
+      "printed": [
+        5100
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-16",
+      "home": "stoke",
+      "away": "west-bromwich-albion",
+      "printed": [
+        3900
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-11-30",
+      "home": "blackburn-rovers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        6600
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-07",
+      "home": "bolton-wanderers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        3500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-21",
+      "home": "west-bromwich-albion",
+      "away": "accrington",
+      "printed": [
+        3500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-26",
+      "home": "west-bromwich-albion",
+      "away": "preston-north-end",
+      "printed": [
+        10065
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1889-12-28",
+      "home": "wolverhampton-wanderers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        8500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-01-04",
+      "home": "west-bromwich-albion",
+      "away": "notts-county",
+      "printed": [
+        4700
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-01-11",
+      "home": "west-bromwich-albion",
+      "away": "blackburn-rovers",
+      "printed": [
+        5100
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-02-08",
+      "home": "accrington",
+      "away": "west-bromwich-albion",
+      "printed": [
+        2100
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-03-15",
+      "home": "west-bromwich-albion",
+      "away": "stoke",
+      "printed": [
+        1600
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-13",
+      "home": "preston-north-end",
+      "away": "west-bromwich-albion",
+      "printed": [
+        8500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-09-27",
+      "home": "aston-villa",
+      "away": "west-bromwich-albion",
+      "printed": [
+        12000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-11",
+      "home": "notts-county",
+      "away": "west-bromwich-albion",
+      "printed": [
+        4900
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-18",
+      "home": "west-bromwich-albion",
+      "away": "notts-county",
+      "printed": [
+        7367
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-01",
+      "home": "west-bromwich-albion",
+      "away": "aston-villa",
+      "printed": [
+        8000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-03",
+      "home": "west-bromwich-albion",
+      "away": "bolton-wanderers",
+      "printed": [
+        1506
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-22",
+      "home": "derby-county",
+      "away": "west-bromwich-albion",
+      "printed": [
+        4000
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-11-29",
+      "home": "west-bromwich-albion",
+      "away": "derby-county",
+      "printed": [
+        405
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-13",
+      "home": "west-bromwich-albion",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        3400
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-12-20",
+      "home": "blackburn-rovers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        5500
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-03",
+      "home": "wolverhampton-wanderers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        9300
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-07",
+      "home": "west-bromwich-albion",
+      "away": "preston-north-end",
+      "printed": [
+        4300
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-07",
+      "home": "west-bromwich-albion",
+      "away": "accrington",
+      "printed": [
+        800
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-09",
+      "home": "west-bromwich-albion",
+      "away": "blackburn-rovers",
+      "printed": [
+        2700
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-03-14",
+      "home": "bolton-wanderers",
+      "away": "west-bromwich-albion",
+      "printed": [
+        5200
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-04-18",
+      "home": "accrington",
+      "away": "west-bromwich-albion",
+      "printed": [
+        3300
+      ],
+      "csvNow": null,
+      "status": "new",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ]
+    }
+  ],
+  "cupCrowds": [
+    {
+      "date": "1889-03-16",
+      "round": "FA Cup semi-final",
+      "home": "preston-north-end",
+      "away": "west-bromwich-albion",
+      "attendance": 22688,
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season",
+      "notes": "Preston season page table"
+    },
+    {
+      "date": "1889-03-30",
+      "round": "FA Cup final 1889",
+      "home": "preston-north-end",
+      "away": "wolverhampton-wanderers",
+      "attendance": 25000,
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season",
+      "notes": "Preston season page prints 25,000; List of FA Cup finals prints 22,000 for the same final: PAGES DISAGREE"
+    },
+    {
+      "date": "1889-03-30",
+      "round": "FA Cup final 1889",
+      "home": "preston-north-end",
+      "away": "wolverhampton-wanderers",
+      "attendance": 22000,
+      "source": "https://en.wikipedia.org/wiki/List_of_FA_Cup_finals",
+      "notes": "List of FA Cup finals table"
+    },
+    {
+      "date": "1888-03-24",
+      "round": "FA Cup final 1888",
+      "home": "west-bromwich-albion",
+      "away": "preston-north-end",
+      "attendance": 19000,
+      "source": "https://en.wikipedia.org/wiki/List_of_FA_Cup_finals",
+      "notes": "List of FA Cup finals table (date not on that page: from the year)"
+    },
+    {
+      "date": "1890-03-29",
+      "round": "FA Cup final 1890",
+      "home": "blackburn-rovers",
+      "away": "sheffield-wednesday",
+      "attendance": 20000,
+      "source": "https://en.wikipedia.org/wiki/List_of_FA_Cup_finals",
+      "notes": "List of FA Cup finals table (date not on that page)"
+    },
+    {
+      "date": "1891-03-21",
+      "round": "FA Cup final 1891",
+      "home": "blackburn-rovers",
+      "away": "notts-county",
+      "attendance": 23000,
+      "source": "https://en.wikipedia.org/wiki/List_of_FA_Cup_finals",
+      "notes": "List of FA Cup finals table (date not on that page)"
+    },
+    {
+      "date": "1892-03-19",
+      "round": "FA Cup final 1892",
+      "home": "west-bromwich-albion",
+      "away": "aston-villa",
+      "attendance": 32810,
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup",
+      "notes": "'Attendance: 32,810', Kennington Oval"
+    },
+    {
+      "date": "1893-03-25",
+      "round": "FA Cup final 1893",
+      "home": "wolverhampton-wanderers",
+      "away": "everton",
+      "attendance": 45000,
+      "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+      "notes": "'Attendance: 45,000', Fallowfield Stadium"
+    },
+    {
+      "date": "1889-02-02",
+      "round": "FA Cup R1",
+      "home": "bootle",
+      "away": "preston-north-end",
+      "attendance": 1000,
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season",
+      "notes": "Preston season page"
+    },
+    {
+      "date": "1889-02-16",
+      "round": "FA Cup R2",
+      "home": "grimsby-town",
+      "away": "preston-north-end",
+      "attendance": 8000,
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season",
+      "notes": "Preston season page"
+    },
+    {
+      "date": "1889-03-02",
+      "round": "FA Cup R3",
+      "home": "preston-north-end",
+      "away": "birmingham-st-georges",
+      "attendance": 8000,
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season",
+      "notes": "Preston season page"
+    },
+    {
+      "date": "1890-01-18",
+      "round": "FA Cup R1",
+      "home": "everton",
+      "away": "derby-county",
+      "attendance": 10000,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
+      "notes": "Everton season page"
+    },
+    {
+      "date": "1890-02-03",
+      "round": "FA Cup R2",
+      "home": "stoke",
+      "away": "everton",
+      "attendance": 7000,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
+      "notes": "Everton season page"
+    },
+    {
+      "date": "1890-01-18",
+      "round": "FA Cup R1",
+      "home": "sheffield-united",
+      "away": "burnley",
+      "attendance": 2000,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+      "notes": "Burnley season page (Sheffield United (A))"
+    },
+    {
+      "date": "1890-01-18",
+      "round": "FA Cup R1",
+      "home": "accrington",
+      "away": "west-bromwich-albion",
+      "attendance": 3400,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season",
+      "notes": "WBA season page (Accrington (A))"
+    },
+    {
+      "date": "1890-01-25",
+      "round": "FA Cup R1 replay",
+      "home": "accrington",
+      "away": "west-bromwich-albion",
+      "attendance": 5300,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season",
+      "notes": "WBA season page (Accrington (A))"
+    },
+    {
+      "date": "1891-01-17",
+      "round": "FA Cup R1",
+      "home": "sunderland",
+      "away": "everton",
+      "attendance": 21000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "notes": "Sunderland and Everton season pages both print 21,000 (also Newcastle Road page: 'a then English record football attendance of 21,000')"
+    },
+    {
+      "date": "1891-01-31",
+      "round": "FA Cup R2",
+      "home": "darwen",
+      "away": "sunderland",
+      "attendance": 5000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "notes": "Sunderland season page"
+    },
+    {
+      "date": "1891-01-31",
+      "round": "FA Cup R2",
+      "home": "notts-county",
+      "away": "burnley",
+      "attendance": 9500,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+      "notes": "Burnley season page (Notts County (A))"
+    },
+    {
+      "date": "1891-01-31",
+      "round": "FA Cup R2",
+      "home": "birmingham-st-georges",
+      "away": "west-bromwich-albion",
+      "attendance": 7000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season",
+      "notes": "WBA season page"
+    },
+    {
+      "date": "1891-01-17",
+      "round": "FA Cup R1",
+      "home": "stoke",
+      "away": "preston-north-end",
+      "attendance": 8000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season",
+      "notes": "Stoke season page (Stoke 3-0 Preston (H))"
+    },
+    {
+      "date": "1891-01-31",
+      "round": "FA Cup R2",
+      "home": "stoke",
+      "away": "aston-villa",
+      "attendance": 7000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season",
+      "notes": "Stoke season page"
+    },
+    {
+      "date": "1891-02-14",
+      "round": "FA Cup R3",
+      "home": "notts-county",
+      "away": "stoke",
+      "attendance": 16000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season",
+      "notes": "Stoke season page (Notts County (A))"
+    },
+    {
+      "date": "1891-02-14",
+      "round": "FA Cup R3",
+      "home": "sheffield-wednesday",
+      "away": "west-bromwich-albion",
+      "attendance": 16871,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season",
+      "notes": "WBA season page, 14 Feb 1891 (R3)"
+    },
+    {
+      "date": "1891-02-28",
+      "round": "FA Cup semi-final",
+      "home": "west-bromwich-albion",
+      "away": "blackburn-rovers",
+      "attendance": 21774,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season",
+      "notes": "WBA season page (neutral)"
+    },
+    {
+      "date": "1891-02-14",
+      "round": "FA Cup (round not on page)",
+      "home": "sunderland",
+      "away": "nottingham-forest",
+      "attendance": 17500,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "notes": "Sunderland season page prints 'Sunderland v Nottingham Forest 14 Feb 1891, 17,500' and ALSO 'Notts County v Sunderland (Semi-Final) 14 Feb 17,500': the semi-final date looks wrong on that page; dates here as printed, attendance NOT proposed for the semi-final"
+    },
+    {
+      "date": "1891-03-11",
+      "round": "FA Cup semi-final replay",
+      "home": "notts-county",
+      "away": "sunderland",
+      "attendance": 16000,
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "notes": "Sunderland season page 'Notts County v Sunderland (Semi-Final Replay) 11 March 1891'"
+    }
+  ],
+  "seasonAverages": [
+    {
+      "season": "1888-89",
+      "source": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+      "originalSource": "worldfootball.net attendance page",
+      "leagueAverage": null,
+      "clubs": [
+        {
+          "club": "everton",
+          "averageHomeAttendance": 7545
+        },
+        {
+          "club": "preston-north-end",
+          "averageHomeAttendance": 6273
+        },
+        {
+          "club": "blackburn-rovers",
+          "averageHomeAttendance": 5273
+        },
+        {
+          "club": "bolton-wanderers",
+          "averageHomeAttendance": 5273
+        },
+        {
+          "club": "aston-villa",
+          "averageHomeAttendance": 5182
+        },
+        {
+          "club": "burnley",
+          "averageHomeAttendance": 4500
+        },
+        {
+          "club": "notts-county",
+          "averageHomeAttendance": 3909
+        },
+        {
+          "club": "west-bromwich-albion",
+          "averageHomeAttendance": 3833
+        },
+        {
+          "club": "stoke",
+          "averageHomeAttendance": 3727
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "averageHomeAttendance": 3727
+        },
+        {
+          "club": "accrington",
+          "averageHomeAttendance": 3364
+        },
+        {
+          "club": "derby-county",
+          "averageHomeAttendance": 3045
+        }
+      ],
+      "notes": "Wikipedia 'Attendances' table, a modern compilation (average of home League gates; the 1888-89 table prints 11 home games). Clubs' ids as in the staged clubs; Sheffield Wednesday, Nottingham Forest, Newton Heath, Darwen ids to be checked on folding."
+    },
+    {
+      "season": "1889-90",
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+      "originalSource": "european-football-statistics.co.uk (403 to the fetch tool; read through Wikipedia)",
+      "leagueAverage": 5466,
+      "clubs": [
+        {
+          "club": "everton",
+          "averageHomeAttendance": 10110
+        },
+        {
+          "club": "preston-north-end",
+          "averageHomeAttendance": 7650
+        },
+        {
+          "club": "blackburn-rovers",
+          "averageHomeAttendance": 7205
+        },
+        {
+          "club": "aston-villa",
+          "averageHomeAttendance": 5870
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "averageHomeAttendance": 5530
+        },
+        {
+          "club": "burnley",
+          "averageHomeAttendance": 5400
+        },
+        {
+          "club": "bolton-wanderers",
+          "averageHomeAttendance": 5325
+        },
+        {
+          "club": "west-bromwich-albion",
+          "averageHomeAttendance": 4870
+        },
+        {
+          "club": "derby-county",
+          "averageHomeAttendance": 3900
+        },
+        {
+          "club": "notts-county",
+          "averageHomeAttendance": 3400
+        },
+        {
+          "club": "stoke",
+          "averageHomeAttendance": 3275
+        },
+        {
+          "club": "accrington",
+          "averageHomeAttendance": 3055
+        }
+      ],
+      "notes": "Wikipedia 'Attendances' table, a modern compilation (average of home League gates; the 1888-89 table prints 11 home games). Clubs' ids as in the staged clubs; Sheffield Wednesday, Nottingham Forest, Newton Heath, Darwen ids to be checked on folding."
+    },
+    {
+      "season": "1890-91",
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+      "originalSource": "european-football-statistics.co.uk (403 to the fetch tool; read through Wikipedia)",
+      "leagueAverage": 6413,
+      "clubs": [
+        {
+          "club": "everton",
+          "averageHomeAttendance": 11375
+        },
+        {
+          "club": "blackburn-rovers",
+          "averageHomeAttendance": 7805
+        },
+        {
+          "club": "burnley",
+          "averageHomeAttendance": 7580
+        },
+        {
+          "club": "notts-county",
+          "averageHomeAttendance": 7580
+        },
+        {
+          "club": "preston-north-end",
+          "averageHomeAttendance": 7225
+        },
+        {
+          "club": "bolton-wanderers",
+          "averageHomeAttendance": 7190
+        },
+        {
+          "club": "aston-villa",
+          "averageHomeAttendance": 6240
+        },
+        {
+          "club": "sunderland",
+          "averageHomeAttendance": 5950
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "averageHomeAttendance": 5845
+        },
+        {
+          "club": "west-bromwich-albion",
+          "averageHomeAttendance": 3920
+        },
+        {
+          "club": "derby-county",
+          "averageHomeAttendance": 3270
+        },
+        {
+          "club": "accrington",
+          "averageHomeAttendance": 2980
+        }
+      ],
+      "notes": "Wikipedia 'Attendances' table, a modern compilation (average of home League gates; the 1888-89 table prints 11 home games). Clubs' ids as in the staged clubs; Sheffield Wednesday, Nottingham Forest, Newton Heath, Darwen ids to be checked on folding."
+    },
+    {
+      "season": "1891-92",
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "originalSource": "european-football-statistics.co.uk (403 to the fetch tool; read through Wikipedia)",
+      "leagueAverage": 6193,
+      "clubs": [
+        {
+          "club": "everton",
+          "averageHomeAttendance": 10730
+        },
+        {
+          "club": "sunderland",
+          "averageHomeAttendance": 8225
+        },
+        {
+          "club": "bolton-wanderers",
+          "averageHomeAttendance": 7500
+        },
+        {
+          "club": "aston-villa",
+          "averageHomeAttendance": 7045
+        },
+        {
+          "club": "preston-north-end",
+          "averageHomeAttendance": 6225
+        },
+        {
+          "club": "west-bromwich-albion",
+          "averageHomeAttendance": 6195
+        },
+        {
+          "club": "burnley",
+          "averageHomeAttendance": 6125
+        },
+        {
+          "club": "notts-county",
+          "averageHomeAttendance": 6100
+        },
+        {
+          "club": "derby-county",
+          "averageHomeAttendance": 5965
+        },
+        {
+          "club": "blackburn-rovers",
+          "averageHomeAttendance": 5105
+        },
+        {
+          "club": "darwen",
+          "averageHomeAttendance": 4920
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "averageHomeAttendance": 4850
+        },
+        {
+          "club": "stoke",
+          "averageHomeAttendance": 3950
+        },
+        {
+          "club": "accrington",
+          "averageHomeAttendance": 3770
+        }
+      ],
+      "notes": "Wikipedia 'Attendances' table, a modern compilation (average of home League gates; the 1888-89 table prints 11 home games). Clubs' ids as in the staged clubs; Sheffield Wednesday, Nottingham Forest, Newton Heath, Darwen ids to be checked on folding."
+    },
+    {
+      "season": "1892-93 First Division",
+      "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "originalSource": "european-football-statistics.co.uk (403 to the fetch tool; read through Wikipedia)",
+      "leagueAverage": 6920,
+      "clubs": [
+        {
+          "club": "everton",
+          "averageHomeAttendance": 13230
+        },
+        {
+          "club": "sheffield-wednesday",
+          "averageHomeAttendance": 10500
+        },
+        {
+          "club": "nottingham-forest",
+          "averageHomeAttendance": 8075
+        },
+        {
+          "club": "sunderland",
+          "averageHomeAttendance": 7815
+        },
+        {
+          "club": "aston-villa",
+          "averageHomeAttendance": 7605
+        },
+        {
+          "club": "notts-county",
+          "averageHomeAttendance": 7475
+        },
+        {
+          "club": "newton-heath",
+          "averageHomeAttendance": 7080
+        },
+        {
+          "club": "burnley",
+          "averageHomeAttendance": 6805
+        },
+        {
+          "club": "preston-north-end",
+          "averageHomeAttendance": 6675
+        },
+        {
+          "club": "derby-county",
+          "averageHomeAttendance": 5990
+        },
+        {
+          "club": "blackburn-rovers",
+          "averageHomeAttendance": 5970
+        },
+        {
+          "club": "bolton-wanderers",
+          "averageHomeAttendance": 5790
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "averageHomeAttendance": 5520
+        },
+        {
+          "club": "stoke",
+          "averageHomeAttendance": 5070
+        },
+        {
+          "club": "west-bromwich-albion",
+          "averageHomeAttendance": 4665
+        },
+        {
+          "club": "accrington",
+          "averageHomeAttendance": 4000
+        }
+      ],
+      "notes": "Wikipedia 'Attendances' table, a modern compilation (average of home League gates; the 1888-89 table prints 11 home games). Clubs' ids as in the staged clubs; Sheffield Wednesday, Nottingham Forest, Newton Heath, Darwen ids to be checked on folding."
+    }
+  ],
+  "seasonHighestFuchsBlog": {
+    "source": "https://gottfriedfuchs.blogspot.com/2014/06/19th-century-attendances.html",
+    "rows": [
+      {
+        "season": "1888-89",
+        "highestAverage": 7260,
+        "highestSingleLeagueCrowd": 15000,
+        "note": "Fuchs table: 15,000 for Preston at Anfield (the same table's highest-average value 7,260 differs from the Wikipedia 7,545 for Everton 1888-89)"
+      },
+      {
+        "season": "1889-90",
+        "highestAverage": 10110,
+        "highestSingleLeagueCrowd": 18000,
+        "note": "18,000 Everton v Preston North End 16 Nov 1889 (Everton season page, same figure)"
+      },
+      {
+        "season": "1890-91",
+        "highestAverage": 11375,
+        "highestSingleLeagueCrowd": 16000,
+        "note": "16,000 Everton v Preston 10 Jan 1891 (Everton season page)"
+      },
+      {
+        "season": "1891-92",
+        "highestAverage": 10730,
+        "highestSingleLeagueCrowd": 16000,
+        "note": "Fuchs: Blackburn, Accrington and Preston visits to Anfield"
+      },
+      {
+        "season": "1892-93",
+        "highestAverage": 13230,
+        "highestSingleLeagueCrowd": 27500,
+        "note": "Fuchs: Preston at Goodison Park (unchecked on a match page)"
+      }
+    ]
+  },
+  "excludedForDateConflict": [
+    {
+      "date": "1890-11-01",
+      "home": "burnley",
+      "away": "wolverhampton-wanderers",
+      "printed": [
+        3000
+      ],
+      "csv": "",
+      "datesOnPages": [
+        "1890-10-25"
+      ],
+      "pages": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1890-10-25",
+      "home": "wolverhampton-wanderers",
+      "away": "burnley",
+      "printed": [
+        3500
+      ],
+      "csv": "",
+      "datesOnPages": [
+        "1890-11-01"
+      ],
+      "pages": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-01-24",
+      "home": "derby-county",
+      "away": "burnley",
+      "printed": [
+        2500
+      ],
+      "csv": "",
+      "datesOnPages": [
+        "1891-01-25"
+      ],
+      "pages": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    },
+    {
+      "date": "1891-02-05",
+      "home": "preston-north-end",
+      "away": "burnley",
+      "printed": [
+        3000
+      ],
+      "csv": "",
+      "datesOnPages": [
+        "1891-02-02"
+      ],
+      "pages": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      ]
+    }
+  ]
+}
