@@ -16037,5 +16037,147 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1885-07-13 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "frank-pearson-1865",
+    "drop": "frank-pearson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Pearson_(footballer)"
+    ],
+    "notes": "PM (R-561 fold): the article prints one man (Frank Holt Pearson, b. 1882-05-18) at Manchester City 1903-05 and Chelsea 1905-06; both staged ids are that man.",
+    "applied": true
+  },
+  {
+    "keep": "donald-greenlees-1865",
+    "drop": "donald-greenlees-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/190709071.html",
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-01-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "martin-moran-1865",
+    "drop": "martin-moran-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://www.londonhearts.com/scores/games/190911201.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1873-12-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "james-buchan-1865",
+    "drop": "james-buchan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191210261.html",
+      "https://en.wikipedia.org/wiki/James_Buchan_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-04-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "andrew-richmond-1865",
+    "drop": "andrew-richmond-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191009191.html",
+      "https://en.wikipedia.org/wiki/Andrew_Richmond_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-01-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-paul-1886",
+    "drop": "harold-mcdonald-paul-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/190509301.html",
+      "https://www.londonhearts.com/scores/games/191208241.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-08-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-thompson-1885",
+    "drop": "francis-william-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191309201.html",
+      "https://en.wikipedia.org/wiki/Frank_Thompson_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-10-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "james-reid-1865-4",
+    "drop": "james-greig-reid-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191209071.html",
+      "https://www.londonhearts.com/scores/games/191308161.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1890-05-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "duncan-ritchie-1865",
+    "drop": "duncan-ritchie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/190705251.html",
+      "https://www.londonhearts.com/scores/games/190709161.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-02-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-mctavish-1885",
+    "drop": "john-kay-mctavish-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191310111.html",
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-06-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-mcconnell-1865-3",
+    "drop": "john-mcconnell-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191210191.html",
+      "https://en.wikipedia.org/wiki/John_McConnell_(footballer,_born_1885)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-11-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "thomas-mcateer-1865",
+    "drop": "thomas-mcateer-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191109301.html",
+      "https://en.wikipedia.org/wiki/Tom_McAteer"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1876-03-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "william-morrison-1865-3",
+    "drop": "william-morrison-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191310041.html",
+      "https://en.wikipedia.org/wiki/Billy_Morrison_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-06-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

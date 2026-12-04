@@ -1164,3 +1164,4 @@
 - 2026-12-04 · MERGE (research) · R-557 @ e48964b5 · 78 births + 16 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-561 Scottish births from articles.
 - 2026-12-04 · MERGE (research) · R-559 @ 07d345c3 · short Second Division squads 1907-14 (21 men, ~150 placements; validate 0 errors, age check 0); branch deleted (D49). CLAIM R-562 FA Cup qualifying + county cups 1905-15.
 - 2026-12-04 · MERGE (research) · R-562 @ 394cdf48 · 105 county cup finals 1905-15 (validate 0 errors); branch deleted (D49). Pack C research near its free-source ceiling; opening PACK D (D56: 1915-25, start 1915-16). CLAIM R-563 1915-16 foundation.
+- 2026-12-04 · MERGE (research) · R-561 @ f68f32b5 · 54 Scottish births; Frank Pearson pair merged by page (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-564 Pack D 1919-21.

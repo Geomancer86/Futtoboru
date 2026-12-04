@@ -34,3 +34,8 @@ No birth printed: Thomas Brown, Robert Stewart, Neil Moreland, Charles Hallwood,
 1. Category passes for the clubs not reached (Motherwell, Dundee, Falkirk, Third Lanark, Rangers, Aberdeen, Ayr, Celtic, Dumbarton, St Bernard's, Port Glasgow): same method; Hearts/QP/St Mirren second sweep with the Wikipedia `born` disambiguation titles.
 2. Producer rule decision: accept a nickname/short staged name when the article title equals it and the career box matches (about 30 men listed above).
 3. Merge pairs: Morrison, Pearson, Waugh, Murray.
+
+## Fold (R-561, 2026-12-04)
+- `incoming/R-561/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 108 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
