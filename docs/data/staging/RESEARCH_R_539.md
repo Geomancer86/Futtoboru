@@ -143,3 +143,48 @@ Nickname-only forenames (Jock, Ginger, Kilty, Kelly, Geordie, English, Jackery) 
 - 1907-08 hull-city: two staged men named Joe Smith at this club, skipped
 - 1907-08 barnsley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
 - 1907-08 stockport-county: two staged men named Joe Butler at this club, skipped
+
+## Fold (R-539, 2026-12-04)
+- `incoming/R-539/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 352 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/squads.json`: 8 new, 0 identical, 30 differing, 30 squads unioned
+- `seasons/1907-08/squads.json`: 28 new, 0 identical, 8 differing, 8 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1906-07/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `middlesbrough` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `bristol-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `blackpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `bradford-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)

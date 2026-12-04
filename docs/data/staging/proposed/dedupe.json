@@ -13427,5 +13427,192 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1879-06-01 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "mark-bell-1881",
+    "drop": "mark-bell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190011031.html",
+      "https://londonhearts.com/scores/games/190011101.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1881-02-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "alex-leake-1871",
+    "drop": "alex-leake-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1871-07-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "james-comrie-1881",
+    "drop": "james-comrie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190404091.html",
+      "https://en.wikipedia.org/wiki/James_Comrie"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1881-03-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "robert-dalrymple-1880",
+    "drop": "robert-dalrymple-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/sea/1902-03.html",
+      "https://en.wikipedia.org/wiki/Robert_Dalrymple"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-01-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-wilcox-1878",
+    "drop": "harry-wilcox-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Wilcox"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-01-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-leech-1875",
+    "drop": "billy-leech-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1875-07-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-harrison-1880",
+    "drop": "fred-harrison-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-07-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-bevan-1879",
+    "drop": "fred-bevan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Fred_Bevan"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1879-02-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "robert-carter-1880",
+    "drop": "robert-carter-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Robert_Carter_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-12-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "proctor-hall-1882",
+    "drop": "proctor-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/Proctor_Hall"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-12-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-ross-1881",
+    "drop": "harry-ross-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+      "https://en.wikipedia.org/wiki/Harry_Ross"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1881-04-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bernard-donaghy-1882",
+    "drop": "bernard-donaghy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Manchester_United_F.C._season",
+      "https://www.londonhearts.com/scores/games/190410291.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-12-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-mackie-1882",
+    "drop": "bob-mackie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_Mackie_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-08-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gemmell-1880",
+    "drop": "jimmy-gemmell-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4135156"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-11-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bert-crossthwaite-1887",
+    "drop": "bert-crossthwaite-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-04-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-millington-1884",
+    "drop": "charlie-millington-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5085248"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-04-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-betteley-1880",
+    "drop": "dick-betteley-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4154",
+      "https://en.wikipedia.org/wiki/Dick_Betteley"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-07-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
