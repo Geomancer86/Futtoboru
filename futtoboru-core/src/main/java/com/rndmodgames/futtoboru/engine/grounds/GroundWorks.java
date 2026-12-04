@@ -38,6 +38,8 @@ public final class GroundWorks {
     public static final String PRESS = "ground_press";
     /** GRD-02: turnstiles at the gate; they add no room but less of the gate goes missing ({@link GateLeakage}) */
     public static final String TURNSTILES = "ground_turnstiles";
+    /** WEATHER-01: drains and straw cover: a frozen or flooded ground is found unfit less often (Postponements) */
+    public static final String DRAINAGE = "ground_drainage";
 
     /**
      * One line of the price list.
@@ -58,8 +60,10 @@ public final class GroundWorks {
             new Work(PRESS, 80 * 240, 200, 2),
             // GRD-02: turnstiles (sourced purchase: Gregory Ground's fencing and turnstiles came to nearly 400 pounds,
             // Everton fitted them 1889-90; the turnstiles' own price is a placeholder)
-            new Work(TURNSTILES, 60 * 240, 0, 3));
-    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES);
+            new Work(TURNSTILES, 60 * 240, 0, 3),
+            // WEATHER-01: drains and cover (placeholder price, D30); adds no room
+            new Work(DRAINAGE, 120 * 240, 0, 4));
+    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES, DRAINAGE);
 
     /** the close season, in months of the year (May to August; placeholder) */
     public static final int CLOSE_SEASON_FROM = 5;
@@ -84,7 +88,8 @@ public final class GroundWorks {
     public static String nameKey(String kind) {
         return STAND.equals(kind) ? "motion_kind_ground_stand" : BANKING.equals(kind) ? "motion_kind_ground_banking"
                 : FENCING.equals(kind) ? "motion_kind_ground_fencing"
-                : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles" : "motion_kind_ground_press";
+                : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles"
+                : DRAINAGE.equals(kind) ? "motion_kind_ground_drainage" : "motion_kind_ground_press";
     }
 
     /** @return the bundle key naming a side of the ground ({@code GroundBuilt#getSide}) */

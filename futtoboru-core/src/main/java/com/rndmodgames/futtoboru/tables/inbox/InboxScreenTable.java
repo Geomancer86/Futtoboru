@@ -824,6 +824,13 @@ public class InboxScreenTable extends VisTable {
         if (rumour != null) {
             messageDetailTable.add(rumour).left().pad(UiTheme.space("xs")).row();
         }
+        // WEATHER-01: a frozen or waterlogged ground on a home match day (Play / Ask the referee to inspect / Call it off)
+        VisTable groundCall = com.rndmodgames.futtoboru.tables.match.GroundCallActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), ((Futtoboru) game).random(),
+                () -> displayMessageDetail(message));
+        if (groundCall != null) {
+            messageDetailTable.add(groundCall).left().pad(UiTheme.space("xs")).row();
+        }
         // MED-01: the injury letter's treatments (sponge and rest / bone-setter / play him through it)
         VisTable treatment = com.rndmodgames.futtoboru.tables.injuries.TreatmentLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));

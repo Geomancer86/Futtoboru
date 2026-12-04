@@ -176,7 +176,7 @@ class PostponementsTests extends BaseTest {
         Club b = club(game, "Derby", "elsewhere");
         Club c = club(game, "Wolves", frozen);
         Club d = club(game, "Notts", "elsewhere-2");
-        playerManages(game, c);
+        playerManages(game, d); // WEATHER-01: away at the frozen friendly, so the call-off is the old rule
         Match tie = match(Match.CUP_MATCH, a, b, FROSTY_SATURDAY);
         match(Match.FRIENDLY_MATCH, a, d, FROSTY_SATURDAY.plusDays(1 + 1)); // Monday: not free
         Match nextRound = new Match();
@@ -198,7 +198,7 @@ class PostponementsTests extends BaseTest {
 
         assertFalse(c.getScheduledMatches().contains(friendly), "the friendly is cancelled");
         assertFalse(d.getScheduledMatches().contains(friendly));
-        assertEquals(1, letters.size(), "the player's club (Wolves) only");
+        assertEquals(1, letters.size(), "the player club (Notts, the visitors) only");
         assertTrue(letters.get(0).getPlainTextMessage().contains("cancelled"), letters.get(0).getPlainTextMessage());
     }
 

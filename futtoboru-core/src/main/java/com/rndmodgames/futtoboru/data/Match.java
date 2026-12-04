@@ -236,6 +236,9 @@ public class Match implements Serializable {
     /** POST-01: why it was last called off ("frost" or "flood"); null: never postponed. */
     private String postponedWhy;
 
+    /** WEATHER-01: played on a frozen or waterlogged ground the secretary chose to play on: more knocks, a smaller gate. */
+    private Boolean groundRisk;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -853,5 +856,13 @@ public class Match implements Serializable {
 
     public void setPostponedWhy(String postponedWhy) {
         this.postponedWhy = postponedWhy;
+    }
+
+    public Boolean getGroundRisk() {
+        return groundRisk;
+    }
+
+    public void setGroundRisk(Boolean groundRisk) {
+        this.groundRisk = groundRisk;
     }
 }

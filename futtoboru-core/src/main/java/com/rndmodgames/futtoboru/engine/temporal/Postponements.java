@@ -60,6 +60,8 @@ public final class Postponements {
     static final double FLOOD_UNFIT = 0.3;
     /** placeholder (D30): share of call-offs made by the home committee in the morning (else the referee on the day). */
     static final double CLUB_CALLS = 0.6;
+    /** WEATHER-01 placeholder (D30): a ground with drains and cover is found unfit this share as often. */
+    static final double DRAINED_UNFIT = 0.5;
     /** placeholder (D30): the League's rule gives this many days' notice of a rearranged match. */
     static final int NOTICE_DAYS = 2;
     /** placeholder (D30): a cup tie is replayed within this many days. */
@@ -104,11 +106,16 @@ public final class Postponements {
      * waterlogged ground can be called off.
      */
     public static CallOff calledOff(RandomSource root, LocalDate date, String ground) {
+        return calledOff(root, date, ground, 1.0);
+    }
+
+    /** WEATHER-01: the same verdict with the ground's unfit odds scaled (drainage: {@link #DRAINED_UNFIT}); 1 changes nothing. */
+    public static CallOff calledOff(RandomSource root, LocalDate date, String ground, double unfitFactor) {
         if (root == null || date == null || ground == null) {
             return null;
         }
         Ground g = groundOn(root, date, ground);
-        CallOff c = verdict(g.weather(), root.fork("postpone:" + date + ":" + ground));
+        CallOff c = verdict(g.weather(), root.fork("postpone:" + date + ":" + ground), unfitFactor);
         return c != null && g.hardFrost() && c.cause() == Cause.FROST ? new CallOff(c.cause(), c.byReferee(), true) : c;
     }
 
@@ -149,17 +156,24 @@ public final class Postponements {
 
     /** The verdict for a known weather, drawing from {@code rng}. */
     static CallOff verdict(MatchWeather weather, RandomSource rng) {
-        Cause cause;
-        double unfit;
+        return verdict(weather, rng, 1.0);
+    }
+
+    /** WEATHER-01: what can make a ground unfit: frost on a frozen one, flood on a waterlogged one; null for the rest. */
+    static Cause causeOf(MatchWeather weather) {
         if (weather.surface() == Surface.FROZEN) {
-            cause = Cause.FROST;
-            unfit = FROST_UNFIT;
-        } else if (weather.surface() == Surface.MUDDY && weather.wetness() >= PitchConditions.WATERLOGGED) {
-            cause = Cause.FLOOD;
-            unfit = FLOOD_UNFIT;
-        } else {
+            return Cause.FROST;
+        }
+        return weather.surface() == Surface.MUDDY && weather.wetness() >= PitchConditions.WATERLOGGED ? Cause.FLOOD
+                : null;
+    }
+
+    static CallOff verdict(MatchWeather weather, RandomSource rng, double unfitFactor) {
+        Cause cause = causeOf(weather);
+        if (cause == null) {
             return null;
         }
+        double unfit = (cause == Cause.FROST ? FROST_UNFIT : FLOOD_UNFIT) * unfitFactor;
         if (rng.nextDouble() >= unfit) {
             return null;
         }
@@ -193,7 +207,20 @@ public final class Postponements {
             if (before >= MAX_POSTPONEMENTS) {
                 continue;
             }
-            CallOff callOff = calledOff(root, today, groundOf(match, home));
+            boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+            Club me = game.getCurrentClub();
+            if (letters != null && me != null && me.getId().equals(home.getId()) && !NeutralVenues.isNeutral(match)
+                    && !(cup && cupCannotWait(game, match, today))) {
+                // WEATHER-01: the player's own ground is frozen or waterlogged: the secretary makes the call
+                Ground g = groundOn(root, today, groundOf(match, home));
+                Cause cause = causeOf(g.weather());
+                if (cause != null) {
+                    GroundCalls.open(game, match, home, away, cause, g.hardFrost() && cause == Cause.FROST, today,
+                            letters);
+                    continue;
+                }
+            }
+            CallOff callOff = calledOff(root, today, groundOf(match, home), drainFactor(match, home));
             if (callOff == null) {
                 continue;
             }
@@ -217,6 +244,12 @@ public final class Postponements {
         return out;
     }
 
+    /** WEATHER-01: the factor on a home ground's unfit odds: {@link #DRAINED_UNFIT} with drains and cover, else 1. */
+    static double drainFactor(Match match, Club home) {
+        return !NeutralVenues.isNeutral(match) && com.rndmodgames.futtoboru.engine.grounds.GroundWorks.built(home,
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.DRAINAGE) ? DRAINED_UNFIT : 1.0;
+    }
+
     /** The day's unplayed matches with both clubs known, each once, in id order. */
     static List<Match> todaysMatches(SaveGame game, LocalDate today) {
         Map<Long, Match> found = new LinkedHashMap<>();
@@ -237,7 +270,7 @@ public final class Postponements {
         return list;
     }
 
-    private static Postponed putOff(SaveGame game, Match match, Club home, Club away, CallOff callOff, LocalDate today,
+    static Postponed putOff(SaveGame game, Match match, Club home, Club away, CallOff callOff, LocalDate today,
             int before) {
         LocalDateTime from = match.getMatchDateTime();
         if (match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {

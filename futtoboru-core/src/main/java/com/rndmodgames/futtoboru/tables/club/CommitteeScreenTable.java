@@ -504,7 +504,7 @@ public class CommitteeScreenTable extends VisTable {
                         .padLeft(UiTheme.space("lg")).row();
             }
             if (GroundWorks.STAND.equals(kind) || GroundWorks.FENCING.equals(kind) || GroundWorks.PRESS.equals(kind)
-                    || GroundWorks.TURNSTILES.equals(kind)) {
+                    || GroundWorks.TURNSTILES.equals(kind) || GroundWorks.DRAINAGE.equals(kind)) {
                 card.add(Cards.prose(LanguageModLoader.getValue(GroundWorks.effectKey(kind)), "text.secondary"))
                         .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
             }
