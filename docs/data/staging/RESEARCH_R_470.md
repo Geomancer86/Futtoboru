@@ -17,3 +17,7 @@ Club ids are the staged ids (`third-lanark` for "3rd LRV", `heart-of-midlothian`
 ## Conflicts list
 1. 1891-92 Abercorn/St Mirren grid vs table.
 2. 1892-93 Third Lanark v Clyde one goal.
+
+## Fold (R-470, 2026-12-03)
+- `incoming/R-470/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
