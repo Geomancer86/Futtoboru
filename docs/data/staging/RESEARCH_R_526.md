@@ -32,3 +32,12 @@ Branch `ws/R-R-526`, 2026-12-04. Sources (fetch tool only, `action=raw` wikitext
 1. Club pages for the new placeholders (Old Boys Basel, Anglo-American, Fortuna Basel, Skill, Verviers, Hercules, Velocitas, U.D., Quick 1890, MUE, Műegyetemi AFC, Fővárosi TC, Østerbros, Dana) for founding dates and places (en/nl/de Wikipedia).
 2. Bohemia (Czech Wikipedia/RSSSF, Prague championship 1896-1905) and Austria's regional leagues; Berlin DFuCB/VDB 1898-1905 and Hamburg-Altona tables 1898-1905.
 3. RSSSF cross-check of the ten failing tables (Belgium, Switzerland, Hungary 1902, Argentina 1899/1902/1904).
+
+## Fold (R-526, 2026-12-04)
+- `incoming/R-526/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 27 new, 0 identical, 3 differing, 0 squads unioned
+- `era/events.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `budapesti-sc` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `magyar-uszo-egylet` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `muegyetemi-afc` differs from the top-level record (top-level kept, sources/notes merged)

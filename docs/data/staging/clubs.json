@@ -2514,9 +2514,10 @@
     "origin": "school",
     "sources": [
       "https://en.wikipedia.org/wiki/M%C5%B1egyetemi_AFC",
-      "https://en.wikipedia.org/wiki/Football_in_Hungary"
+      "https://en.wikipedia.org/wiki/Football_in_Hungary",
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
     ],
-    "notes": "Founded 1 Nov 1897 as Műegyetemi Football Csapat by Technical University students Alfréd Hajós and Ferenc Gillemot; oldest active club in Hungary. First official match v another Hungarian club: 5-0 win over BTC on 6 Feb 1898 (BTC had trained its players). First statute 1900. Played the 1901 championship, 4th of 5 with 5 points, withdrew after four matches (the page also says third)."
+    "notes": "Founded 1 Nov 1897 as Műegyetemi Football Csapat by Technical University students Alfréd Hajós and Ferenc Gillemot; oldest active club in Hungary. First official match v another Hungarian club: 5-0 win over BTC on 6 Feb 1898 (BTC had trained its players). First statute 1900. Played the 1901 championship, 4th of 5 with 5 points, withdrew after four matches (the page also says third). R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
   },
   {
     "id": "ferencvarosi-tc",
@@ -2597,9 +2598,10 @@
     "country": "hungary",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
     ],
-    "notes": "Hungarian Swimming Club; runner-up of the first championship 1901 (5 wins, 3 defeats, 10 points, 17-20). Founding year not read."
+    "notes": "Hungarian Swimming Club; runner-up of the first championship 1901 (5 wins, 3 defeats, 10 points, 17-20). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
   },
   {
     "id": "budapesti-sc",
@@ -2608,9 +2610,10 @@
     "country": "hungary",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
     ],
-    "notes": "Fifth of five in the first championship 1901 (1 win, 7 defeats, 2 points, 7-31). Founding year not read."
+    "notes": "Fifth of five in the first championship 1901 (1 win, 7 defeats, 2 points, 7-31). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
   },
   {
     "id": "valparaiso-fc",
@@ -76008,5 +76011,248 @@
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds"
     ],
     "notes": "R-523: 1 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ajax-sportman-combinatie",
+    "name": "Ajax Sportman Combinatie",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "american-wanderers-zuerich",
+    "name": "American Wanderers Zürich",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "anglo-american-club-zuerich",
+    "name": "Anglo-American Club Zürich",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "blue-stars-st-gallen",
+    "name": "Blue Stars St. Gallen",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "boldklubben-dana",
+    "name": "Boldklubben Dana",
+    "country": "denmark",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "excelsior-basel",
+    "name": "Excelsior Basel",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "fc-genf",
+    "name": "FC Genf",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "fc-neuchatel-ch",
+    "name": "FC Neuchâtel",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "fire-flies-zuerich",
+    "name": "Fire Flies Zürich",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "floria-biel",
+    "name": "Floria Biel/Bienne",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "fortuna-basel",
+    "name": "Fortuna Basel",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "fovarosi-tc",
+    "name": "Fővárosi TC",
+    "country": "hungary",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "hercules-nl",
+    "name": "Hercules",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "international-zuerich",
+    "name": "International Zürich",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "kickers-zuerich",
+    "name": "Kickers Zürich",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "old-boys-basel",
+    "name": "BSC Old Boys Basel",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "olympia-club-de-bruxelles",
+    "name": "Olympia Bruxelles",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "osterbros-boldklub",
+    "name": "Østerbros Boldklub",
+    "country": "denmark",
+    "sources": [
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "quick-1890-nl",
+    "name": "Quick 1890",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "rkvv-wilhelmina",
+    "name": "RKVV Wilhelmina",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "skill-fc-de-bruxelles",
+    "name": "Skill Bruxelles",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Belgian_First_Division"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "teutonia-montevideo",
+    "name": "Teutonia",
+    "country": "uruguay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "ud-nl",
+    "name": "U.D.",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "velocitas-nl",
+    "name": "Velocitas",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "vereinigte-fc-st-gallen",
+    "name": "Vereinigte FC St. Gallen",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "verviers-fc",
+    "name": "Verviers F.C.",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+  },
+  {
+    "id": "weissenbuehl-bern",
+    "name": "Weissenbühl Bern",
+    "country": "switzerland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+    ],
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
   }
 ]
