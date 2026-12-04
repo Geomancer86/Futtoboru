@@ -85,6 +85,8 @@ public class Club implements Serializable {
      * keeps one (an old save gets its sheet's tactic by migration). Optional in saves.
      */
     private List<Tactic> tactics = new ArrayList<>();
+    /** TRAVEL-01: the club's standing travel policy for away matches ({@code TravelPlan.encode}); null: by distance and means. Optional in saves. */
+    private String travelPolicy;
     /** TAC-01: the id of the library tactic in force on the standing sheet; null = none chosen. Optional in saves. */
     private String activeTacticId;
     /**
@@ -378,6 +380,14 @@ public class Club implements Serializable {
 
     public void setPlayers(List<Player> players) {
         this.players = players;
+    }
+
+    public String getTravelPolicy() {
+        return travelPolicy;
+    }
+
+    public void setTravelPolicy(String travelPolicy) {
+        this.travelPolicy = travelPolicy;
     }
 
     /** G-01: the standing team sheet, or null when none was picked yet (use {@code TeamSheets.standing}). */

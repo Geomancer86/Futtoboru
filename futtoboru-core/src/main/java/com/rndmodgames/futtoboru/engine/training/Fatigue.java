@@ -192,6 +192,13 @@ public final class Fatigue {
         return p != null && p.getFatigue() != null ? p.getFatigue() : start();
     }
 
+    /** TRAVEL-01: a journey tires a man (more when {@code delta} is positive), kept within 0..100. */
+    public static void add(Player p, double delta) {
+        if (p != null && delta != 0) {
+            set(p, of(p) + delta);
+        }
+    }
+
     static void set(Player p, double f) {
         p.setFatigue(Math.round(Math.max(0, Math.min(100, f)) * 100) / 100.0);
     }

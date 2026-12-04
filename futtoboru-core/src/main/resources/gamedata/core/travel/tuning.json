@@ -1,0 +1,282 @@
+[
+ {
+  "id": "travel-rail-from-season-1888",
+  "group": "travel",
+  "key": "rail-from-season",
+  "value": 1888,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): first season (start year) a League town can be reached by train; all League towns by 1888; estimate"
+ },
+ {
+  "id": "travel-rail-factor-1888",
+  "group": "travel",
+  "key": "rail-factor",
+  "value": 1.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): track distance as a multiple of the great-circle distance; estimate"
+ },
+ {
+  "id": "travel-train-kmh-1888",
+  "group": "travel",
+  "key": "train-kmh",
+  "value": 38,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): average train speed with stops and changes, km/h; estimate"
+ },
+ {
+  "id": "travel-brake-kmh-1888",
+  "group": "travel",
+  "key": "brake-kmh",
+  "value": 10,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a horse brake, km/h; estimate"
+ },
+ {
+  "id": "travel-brake-max-km-1888",
+  "group": "travel",
+  "key": "brake-max-km",
+  "value": 25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): the longest trip a club will make by brake; estimate"
+ },
+ {
+  "id": "travel-unknown-km-1888",
+  "group": "travel",
+  "key": "unknown-km",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): journey length when a ground has no known place; estimate"
+ },
+ {
+  "id": "travel-party-1888",
+  "group": "travel",
+  "key": "party",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): men travelling: the eleven, reserves, trainer and secretary; estimate"
+ },
+ {
+  "id": "travel-fare-third-pence-per-km-1888",
+  "group": "travel",
+  "key": "fare-third-pence-per-km",
+  "value": 0.45,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): third class, single, per man, pence per km; estimate"
+ },
+ {
+  "id": "travel-fare-saloon-mul-1888",
+  "group": "travel",
+  "key": "fare-saloon-mul",
+  "value": 2.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon carriage as a multiple of the third-class fare; estimate"
+ },
+ {
+  "id": "travel-brake-hire-pence-per-km-1888",
+  "group": "travel",
+  "key": "brake-hire-pence-per-km",
+  "value": 28,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): two brakes hired, pence per km one way; estimate"
+ },
+ {
+  "id": "travel-hotel-pence-per-man-1888",
+  "group": "travel",
+  "key": "hotel-pence-per-man",
+  "value": 72,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a night at a hotel, supper, bed and breakfast, per man; estimate"
+ },
+ {
+  "id": "travel-fatigue-per-hour-third-1888",
+  "group": "travel",
+  "key": "fatigue-per-hour-third",
+  "value": 2.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fatigue per hour of the journey above the free hours, third class; estimate"
+ },
+ {
+  "id": "travel-fatigue-saloon-mul-1888",
+  "group": "travel",
+  "key": "fatigue-saloon-mul",
+  "value": 0.6,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon tires less; estimate"
+ },
+ {
+  "id": "travel-fatigue-per-hour-brake-1888",
+  "group": "travel",
+  "key": "fatigue-per-hour-brake",
+  "value": 3.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fatigue per hour in a brake; estimate"
+ },
+ {
+  "id": "travel-fatigue-free-hours-1888",
+  "group": "travel",
+  "key": "fatigue-free-hours",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): hours of journey that cost nothing; estimate"
+ },
+ {
+  "id": "travel-overnight-keep-1888",
+  "group": "travel",
+  "key": "overnight-keep",
+  "value": 0.25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): share of the fatigue that remains when the side travels the night before; estimate"
+ },
+ {
+  "id": "travel-fatigue-max-1888",
+  "group": "travel",
+  "key": "fatigue-max",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): most fatigue a journey adds; estimate"
+ },
+ {
+  "id": "travel-late-min-hours-1888",
+  "group": "travel",
+  "key": "late-min-hours",
+  "value": 3.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): same-day journeys of at least this many hours may arrive late; estimate"
+ },
+ {
+  "id": "travel-late-base-1888",
+  "group": "travel",
+  "key": "late-base",
+  "value": 0.03,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): chance of a late arrival at the minimum journey; estimate"
+ },
+ {
+  "id": "travel-late-per-hour-1888",
+  "group": "travel",
+  "key": "late-per-hour",
+  "value": 0.03,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): added chance per hour beyond the minimum; estimate"
+ },
+ {
+  "id": "travel-late-cap-1888",
+  "group": "travel",
+  "key": "late-cap",
+  "value": 0.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): highest chance of a late arrival; estimate"
+ },
+ {
+  "id": "travel-late-saloon-mul-1888",
+  "group": "travel",
+  "key": "late-saloon-mul",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon is rarely late; estimate"
+ },
+ {
+  "id": "travel-late-minutes-min-1888",
+  "group": "travel",
+  "key": "late-minutes-min",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fewest minutes late; estimate"
+ },
+ {
+  "id": "travel-late-minutes-span-1888",
+  "group": "travel",
+  "key": "late-minutes-span",
+  "value": 25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): minutes late range above the least; estimate"
+ },
+ {
+  "id": "travel-late-fatigue-1888",
+  "group": "travel",
+  "key": "late-fatigue",
+  "value": 2.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): extra fatigue when the side came in late and hurried; estimate"
+ },
+ {
+  "id": "travel-ai-overnight-hours-1888",
+  "group": "travel",
+  "key": "ai-overnight-hours",
+  "value": 3.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): an AI club stays the night before beyond this many hours, when it can pay; estimate"
+ },
+ {
+  "id": "travel-ai-comfort-pounds-1888",
+  "group": "travel",
+  "key": "ai-comfort-pounds",
+  "value": 150,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): balance an AI club needs to stay the night; estimate"
+ },
+ {
+  "id": "travel-ai-rich-pounds-1888",
+  "group": "travel",
+  "key": "ai-rich-pounds",
+  "value": 600,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): balance an AI club needs to travel by saloon; estimate"
+ }
+]

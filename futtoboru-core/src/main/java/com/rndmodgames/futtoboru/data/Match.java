@@ -84,6 +84,12 @@ public class Match implements Serializable {
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
     private String awayWord;
+    /** TRAVEL-01: the away side's travel plan ({@code TravelPlan.encode}); null: the club's standing policy. */
+    private String awayTravel;
+    /** TRAVEL-01: what the away side's journey cost, pence; null until it was made (kick-off) */
+    private Integer awayTravelPence;
+    /** TRAVEL-01: minutes the away side came in late (0: on time); null until the journey was made */
+    private Integer awayLateMinutes;
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
@@ -379,6 +385,30 @@ public class Match implements Serializable {
 
     public void setHomeWord(String homeWord) {
         this.homeWord = homeWord;
+    }
+
+    public String getAwayTravel() {
+        return awayTravel;
+    }
+
+    public void setAwayTravel(String awayTravel) {
+        this.awayTravel = awayTravel;
+    }
+
+    public Integer getAwayTravelPence() {
+        return awayTravelPence;
+    }
+
+    public void setAwayTravelPence(Integer awayTravelPence) {
+        this.awayTravelPence = awayTravelPence;
+    }
+
+    public Integer getAwayLateMinutes() {
+        return awayLateMinutes;
+    }
+
+    public void setAwayLateMinutes(Integer awayLateMinutes) {
+        this.awayLateMinutes = awayLateMinutes;
     }
 
     public String getAwayWord() {

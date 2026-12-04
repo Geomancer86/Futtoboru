@@ -40,6 +40,8 @@ public class MatchSimulator {
     private final SaveGame currentGame;
     private final RandomSource root;
     private final MatchEngine engine;
+    /** TRAVEL-01: the travel numbers of the game's data (the code defaults without a database) */
+    private final com.rndmodgames.futtoboru.engine.travel.TravelRules travelRules;
 
     /** Draws from the game's random source ({@code game.random()}) with the selected engine. */
     public MatchSimulator(Futtoboru gameInstance) {
@@ -67,6 +69,8 @@ public class MatchSimulator {
         this.currentGame = gameInstance.getCurrentGame();
         this.root = root;
         this.engine = engine;
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = gameInstance.getDatabase();
+        this.travelRules = com.rndmodgames.futtoboru.engine.travel.TravelRules.of(db != null ? db.getGameData() : null);
     }
 
     /** The engine deciding this simulator's results. */
@@ -287,6 +291,12 @@ public class MatchSimulator {
                 awayUnderstanding));
         // MD-01d: each AI secretary says his word to the men (no draws; it moves spirits on Monday, never the score)
         com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.atKickOff(match, homeClub, awayClub, currentGame);
+
+        // TRAVEL-01: the away side's journey (cost, tiredness, a late arrival): home and neutral matches are untouched
+        boolean neutralTie = NeutralVenues.isNeutral(match);
+        com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
+                InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
+                match.getMatchDateTime());
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
