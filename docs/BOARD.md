@@ -17,11 +17,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 | **TR-6a-RELAND (BOOK3PRO, owed):** WORKSTATION reverted b3/TR-6a on develop (8bf2ff1c) — it broke `NewGameClubsTests.weeklyExpensesSnapshotsAndTheDailyAttributeDriftRunOncePerClub` (Swifts drift 17→16, un-re-pinned seeded expectation; D31). **b3/TR-6b depends on TR-6a — re-land TR-6a first, with that drift-model test updated to the new AI training `share`.** VH-3a was KEPT (its one test, TrainingTests days-out, re-pinned 17→16 by WS); VH-7a is safe | BOOK3PRO | `b3/TR-6a-reland` | 2026-12-03 |
+| TRAIN-AUTO (playtest 12-03, pulled-forward lever): add a TRAINING delegation category on DELEG-EXT's standing-policy — set the trainer to run training/fitness automatically (player-side only; does NOT touch TR-6a AI TrainingProfiles, which B3 re-lands) | WORKSTATION | `ws/TRAIN-AUTO` | 2026-12-03 |
+| HOME-WIDGETS (playtest 12-03, non-lever clarity): enrich the home screen — opponent perceived stars on the next fixture, a slice of the league table (expandable to full), balance indicators, richer last-result | WORKSTATION | `ws/HOME-WIDGETS` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
+| WORKSTATION | TRAIN-AUTO | the delegation/standing-policy path (InboxDelegate, Responsibilities card, training delegation) — until TRAIN-AUTO merges |
+| WORKSTATION | HOME-WIDGETS | `tables/main/HomeDashboard` + the home screen widgets — until HOME-WIDGETS merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
 **Plan of record:** [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (56 lane cards, dated schedule, sittings, tags), from review FUT-02 ([`analysis/COUNCIL_FUT-02_2026-12-01.md`](analysis/COUNCIL_FUT-02_2026-12-01.md)). **Producer answered 2026-12-01: D41 = R-FUT-D10..D31 all A.** Lanes running. First lanes: WORKSTATION A LP-01b → BUG-01 → DESK-01b/c; WORKSTATION B SAVE-01 → BUG-02 → BUG-03 → BUG-04; BOOK3PRO PT-C02a → TR-2t → FS-01c → BUG-07a. Package ownership until 15 Dec: plan §5.3.
