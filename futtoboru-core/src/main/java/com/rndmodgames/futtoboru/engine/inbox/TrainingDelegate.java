@@ -50,6 +50,7 @@ public final class TrainingDelegate {
             return;
         }
         InboxDelegate.clearPolicy(game, club, SCOPE, KEY);
+        com.rndmodgames.futtoboru.engine.training.Training.of(club).setSettled(true); // playtest 4 Dec, bug 5
         Person trainer = StaffRoles.trainerOf(game, club);
         Long personId = trainer != null ? trainer.getId() : null;
         game.getDelegationPolicies().add(new DelegationPolicy(club.getId(), SCOPE, KEY, DelegationPolicy.ROLE_TRAINER,

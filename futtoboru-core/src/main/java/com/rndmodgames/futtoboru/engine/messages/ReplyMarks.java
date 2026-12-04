@@ -122,8 +122,10 @@ public final class ReplyMarks {
             return com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.answered(game, m); // TRN-01: a trainer is engaged
         }
         if (type.startsWith(Preseason.MSG_PREFIX)) {
+            // playtest 4 Dec, bug 5: answered the moment the action is done, not only at the next day's clearing
+            // (Continue stops on an unanswered letter, so the day never came)
             return game.getPreseason().getCleared().contains(type.substring(Preseason.MSG_PREFIX.length())
-                    .toLowerCase(java.util.Locale.ROOT));
+                    .toLowerCase(java.util.Locale.ROOT)) || Preseason.doneNow(game, type);
         }
         return Boolean.TRUE.equals(m.getIsRead());
     }

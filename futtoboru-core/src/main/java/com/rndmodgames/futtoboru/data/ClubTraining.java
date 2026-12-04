@@ -26,6 +26,8 @@ public class ClubTraining implements Serializable {
     private String intensity;
     /** True once the player set this club's plan (AI clubs never do). */
     private Boolean chosen;
+    /** True once the secretary settled the week in any way ({@link #isSettled()}). */
+    private Boolean settled;
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
@@ -84,6 +86,19 @@ public class ClubTraining implements Serializable {
 
     public void setChosen(boolean chosen) {
         this.chosen = chosen;
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 5): true once the secretary settled the week in any way: his own plan, a template,
+     * the week handed back to the trainer, the grid edited. The pre-season letter "The training of the men" is answered
+     * by any of these, not only by a hand-made plan (optional: an older save reads null).
+     */
+    public boolean isSettled() {
+        return Boolean.TRUE.equals(settled);
+    }
+
+    public void setSettled(boolean settled) {
+        this.settled = settled;
     }
 
     public String getTemplate() {

@@ -129,6 +129,7 @@ public final class Training {
         t.setDays(days);
         t.setIntensity(intensity);
         t.setChosen(true);
+        t.setSettled(true);
         t.setTemplate(null);
         t.setGrid(null); // TR-2: a plan of single sessions; the grid adds its afternoons after (TrainingGrids.setGrid)
         t.setWeekGrid(null, null);
@@ -190,6 +191,7 @@ public final class Training {
     public static void useEraPlan(Club club) {
         ClubTraining t = of(club);
         t.setChosen(false);
+        t.setSettled(true); // handing the week to the trainer settles it too (playtest 4 Dec, bug 5)
         t.setDays(null);
         t.setIntensity(null);
         t.setGrid(null);

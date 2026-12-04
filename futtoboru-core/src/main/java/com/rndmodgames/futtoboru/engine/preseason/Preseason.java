@@ -9,6 +9,7 @@ import java.util.function.Predicate;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.ClubTraining;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
@@ -67,7 +68,7 @@ public final class Preseason {
             new Item("register", 1, GameScreenId.MAIN_SQUAD,
                     c -> c.visited(GameScreenId.MAIN_SQUAD) || c.visited(GameScreenId.RETAINED_LIST)),
             new Item("training", 3, GameScreenId.TRAINING,
-                    c -> c.club().getTraining() != null && c.club().getTraining().isChosen()),
+                    Preseason::trainingSettled),
             new Item("friendlies", 5, GameScreenId.SCHEDULE, c -> friendlies(c.club()) >= FRIENDLIES_ASKED),
             new Item("candidates", 8, GameScreenId.CANDIDATES,
                     c -> c.visited(GameScreenId.CANDIDATES) || c.visited(GameScreenId.SHORTLIST)),
@@ -213,6 +214,31 @@ public final class Preseason {
             }
             messages.deliverMessage(item(game, club, item, today, firstMatch));
         }
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 5): the week is settled when the secretary set it in any way (his plan, a template,
+     * the week handed back to the trainer, the grid) or let the trainer run training from now on. Was: only a hand-made
+     * plan, so handing it to the trainer left the letter waiting for ever.
+     */
+    static boolean trainingSettled(Context c) {
+        ClubTraining t = c.club().getTraining();
+        return (t != null && (t.isChosen() || t.isSettled()))
+                || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(c.game(), c.club());
+    }
+
+    /** True when the pre-season letter of {@code messageType} asks for something already done (live, not at the next clearing). */
+    public static boolean doneNow(SaveGame game, String messageType) {
+        Club club = game != null ? game.getCurrentClub() : null;
+        if (club == null || messageType == null) {
+            return false;
+        }
+        for (Item item : ITEMS) {
+            if (item.type().equals(messageType)) {
+                return item.done().test(new Context(game, club, null));
+            }
+        }
+        return false;
     }
 
     private static void clear(SaveGame game, Item item) {
