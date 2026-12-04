@@ -849,6 +849,11 @@ public class InboxScreenTable extends VisTable {
         if (petition != null) {
             messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
         }
+        // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
+        VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (delegate != null) {
+            messageDetailTable.add(delegate).left().pad(UiTheme.space("xs")).row();
+        }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
             VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));

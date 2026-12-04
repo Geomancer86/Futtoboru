@@ -55,7 +55,7 @@ Lookups left in `engine/` (`getCurrentGame(` + `DatabaseLoader.getInstance(`, 2 
 the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_order.txt) (`DayOrderTest`, ORD-01).
 1. `startDay` (today): `settleInterval` (a match left at the half), `deliverScheduledMessages(today)`; stop if a
    mandatory draw letter is unread; `matches.simulate` collects the day's matches (the instant engine plays them here).
-2. inishDay: matches.apply (MatchResultRecorder), then date + 1 and, on the new date: era meetings (W-05, Living History only), era announce, injuries, influenza (FLU-01), call-ups (internationals.callups, CALL-UP),
+2. inishDay: matches.apply (MatchResultRecorder), then date + 1 and, on the new date: era meetings (W-05, Living History only), era delegate (W-13: the club delegate's letter before a meeting), era announce, injuries, influenza (FLU-01), call-ups (internationals.callups, CALL-UP),
    scripts, authority schedule, postponements (POST-01: frost/flood), Alliance founding (ALL-01b), committee, preseason, job openings, month reset (1st), contracts, recruitment,
    candidate sources, signings, opponent watches (`matchday.watch`, OPP-WATCH), training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, `press.ai`, discipline,
    unrest, supporters' petitions (DEL-01a), `deliverScheduledMessages(newDate)`, weekly paper, reply marks, inbox delegation (DELEG-01/DEL-01a), inbox trust (DEL-01d: delegated answers judged by their outcome), inbox budget (NP-03: weekly cap + digest, quiet week).

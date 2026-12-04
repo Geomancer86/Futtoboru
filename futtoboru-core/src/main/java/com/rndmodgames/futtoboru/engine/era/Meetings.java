@@ -60,6 +60,8 @@ public final class Meetings {
     public static final String DEFERRED = "deferred";
     public static final String CUSTOM = "custom";
     public static final String ANCHOR = "anchor";
+    /** W-13: a motion the club's delegate tabled that found no seconder (never voted). */
+    public static final String LAPSED = "lapsed";
 
     /** One motion (or neutral law) treated at a meeting. */
     public record Motion(String eventId, String outcome, double forWeight, double cast, boolean urgent,
@@ -85,6 +87,11 @@ public final class Meetings {
 
     private record Candidate(EraProfile.Event event, LocalDate inForce, boolean forced, double pressure,
             boolean urgent) {
+    }
+
+    /** W-13: one pending law that a body may treat at a meeting (formed, or only tableable when not formed). */
+    public record AgendaItem(EraProfile.Event event, double pressure, boolean urgent, boolean forced,
+            boolean formed) {
     }
 
     private static final double FOR_LINE = 0.5;
@@ -173,10 +180,120 @@ public final class Meetings {
     /** {@link #meet(SaveGame, Body, LocalDate, RandomSource, Constants, EraProfile)} with explicit stance data. */
     public static Meeting meet(SaveGame game, Body body, LocalDate date, RandomSource root, Constants c,
             EraProfile base, LivingHistoryData data) {
+        List<Motion> motions = new ArrayList<>();
+        List<Candidate> candidates = gather(game, body, date, c, base, false, motions);
+        // W-13: the club's delegate may have tabled a pending law for this meeting, below the pressure threshold
+        Club mine = Delegate.seatClub(game, body, date);
+        String tabledId = mine == null ? null : Delegate.tabledEvent(game, date.getYear());
+        Candidate tabled = null;
+        if (tabledId != null) {
+            for (Candidate x : gather(game, body, date, c, base, true, null)) {
+                if (x.event.id().equals(tabledId)) {
+                    tabled = x;
+                }
+            }
+        }
+        candidates.sort(Comparator.comparing((Candidate x) -> !x.forced).thenComparing(x -> !x.urgent)
+                .thenComparing(x -> -x.pressure).thenComparing(x -> x.event.id()));
+        int carried = 0;
+        List<Voter> voters = null;
+        Map<Long, Stances.ClubState> states = null;
+        double meanInjury = 0;
+        if (!candidates.isEmpty() || tabled != null) {
+            voters = voters(game, body, date);
+            states = Stances.states(game, date);
+            meanInjury = Stances.meanInjury(states);
+        }
+        boolean tabledFormed = false;
+        for (Candidate x : candidates) {
+            tabledFormed |= tabled != null && x.event.id().equals(tabledId);
+        }
+        if (tabled != null && !tabledFormed) {
+            String second = Delegate.seconder(voters, tabled.event.pressure(), tabled.pressure, c, states, meanInjury,
+                    data, mine);
+            if (second == null) {
+                Delegate.tabledLapsed(game, date.getYear());
+                motions.add(new Motion(tabledId, LAPSED, 0, 0, false, false, null));
+            } else {
+                Delegate.tabledSeconded(game, date.getYear(), second);
+                candidates.add(0, tabled);
+            }
+        } else if (tabled != null) {
+            Delegate.tabledSeconded(game, date.getYear(), "formed");
+        }
+        for (Candidate cand : candidates) {
+            String id = cand.event.id();
+            if (carried >= c.lawsPerBodyYear()) {
+                motions.add(new Motion(id, DEFERRED, 0, 0, cand.urgent, false, null));
+                continue;
+            }
+            if (cand.forced) {
+                pass(game, id, cand.inForce, EraSchedule.How.CUSTOM);
+                motions.add(new Motion(id, CUSTOM, 0, 0, true, false, cand.inForce));
+                carried++;
+                continue;
+            }
+            RandomSource rng = root.fork("meetings").fork(body.id()).fork(String.valueOf(date.getYear())).fork(id);
+            double forWeight = 0;
+            double cast = 0;
+            List<String> why = new ArrayList<>();
+            Delegate.Choice seatChoice = null;
+            boolean isTabled = id.equals(tabledId);
+            for (Voter v : voters) {
+                Stances.Stance st = stance(v, cand.event.pressure(), c, states, meanInjury, data);
+                double support = cand.pressure + st.value() - c.conservatism() * carried
+                        + (rng.nextDouble() * 2 - 1) * c.voteBand();
+                boolean yes = support >= FOR_LINE;
+                if (mine != null && v.club() != null && mine.getId().equals(v.club().getId())) {
+                    // W-13: the club's seat votes as its delegate chose (his own motion: for); no answer abstains
+                    seatChoice = isTabled ? Delegate.Choice.FOR : Delegate.choice(game, body.id(), date.getYear(), id);
+                    if (seatChoice == Delegate.Choice.ABSTAIN) {
+                        why.add(v.id() + " abstains (your delegate)");
+                        continue;
+                    }
+                    yes = seatChoice == Delegate.Choice.FOR;
+                    why.add(v.id() + (yes ? " for " : " against ") + "(your delegate)");
+                    cast += v.weight();
+                    if (yes) {
+                        forWeight += v.weight();
+                    }
+                    continue;
+                }
+                cast += v.weight();
+                if (yes) {
+                    forWeight += v.weight();
+                }
+                if (!st.why().isEmpty()) {
+                    why.add(v.id() + (yes ? " for " : " against ") + Stances.label(st.value()) + " " + st.why());
+                }
+            }
+            double share = cast <= 0 ? 0 : forWeight / cast;
+            boolean passed = share >= body.majority();
+            boolean narrowly = Math.abs(share - body.majority()) < c.narrowly();
+            if (passed) {
+                pass(game, id, cand.inForce, EraSchedule.How.VOTE);
+                carried++;
+            }
+            if (seatChoice != null) {
+                Delegate.judge(game, date.getYear(), seatChoice, passed, isTabled);
+            }
+            motions.add(new Motion(id, passed ? PASSED : FAILED, forWeight, cast, cand.urgent, narrowly,
+                    passed ? cand.inForce : null, why));
+        }
+        log(game, body, date, motions);
+        return new Meeting(body.id(), date, motions);
+    }
+
+    /**
+     * The pending laws of {@code body} the meeting of {@code date} may treat, inside the bounds. A law whose pressure
+     * has not formed a motion is listed only when {@code unformed} (the delegate may table it, W-13). When
+     * {@code neutral} is not null, neutral laws are decided at their anchor and added to it, as the meeting does.
+     */
+    private static List<Candidate> gather(SaveGame game, Body body, LocalDate date, Constants c, EraProfile base,
+            boolean unformed, List<Motion> neutral) {
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         LocalDate start = game.getGameStartDate() == null ? null : game.getGameStartDate().toLocalDate();
         EraProfile scheduled = base.withSchedule(dates, start);
-        List<Motion> motions = new ArrayList<>();
         List<Candidate> candidates = new ArrayList<>();
         for (EraProfile.Event e : base.events()) {
             if (!"V".equals(e.activation()) || !body.id().equals(e.authority()) || !dates.containsKey(e.id())
@@ -185,9 +302,9 @@ public final class Meetings {
             }
             if (!votable(e)) {
                 // D63 Q9: neutral, follows its anchor; decided at the last meeting before it
-                if (e.effective().isBefore(date.plusYears(1))) {
+                if (neutral != null && e.effective().isBefore(date.plusYears(1))) {
                     pass(game, e.id(), e.effective(), EraSchedule.How.HISTORICAL);
-                    motions.add(new Motion(e.id(), ANCHOR, 0, 0, false, false, e.effective()));
+                    neutral.add(new Motion(e.id(), ANCHOR, 0, 0, false, false, e.effective()));
                 }
                 continue;
             }
@@ -203,63 +320,46 @@ public final class Meetings {
             }
             double bonus = failures(game, e.id()) * c.returnBonus();
             List<Double> levels = levels(game, e.pressure(), bonus);
+            double p = levels.isEmpty() ? PressureLedger.NEUTRAL : levels.get(levels.size() - 1);
             if (formed(levels, c)) {
-                double p = levels.get(levels.size() - 1);
                 candidates.add(new Candidate(e, inForce, false, p, p > c.urgent()));
+            } else if (unformed) {
+                candidates.add(new Candidate(e, inForce, false, p, false));
             }
         }
-        candidates.sort(Comparator.comparing((Candidate x) -> !x.forced).thenComparing(x -> !x.urgent)
+        return candidates;
+    }
+
+    /**
+     * W-13: what the meeting of {@code body} on {@code date} would treat, as the delegate's letter lists it: the
+     * formed motions first (the order of the vote), then, with {@code unformed}, the other pending laws he may table.
+     */
+    public static List<AgendaItem> agenda(SaveGame game, Body body, LocalDate date, boolean unformed) {
+        return agenda(game, body, date, unformed, data(), EraRules.loadedProfile());
+    }
+
+    static List<AgendaItem> agenda(SaveGame game, Body body, LocalDate date, boolean unformed, LivingHistoryData data,
+            EraProfile era) {
+        Constants c = data.constants();
+        List<Candidate> all = gather(game, body, date, c, era, unformed, null);
+        all.sort(Comparator.comparing((Candidate x) -> !x.forced).thenComparing(x -> !x.urgent)
                 .thenComparing(x -> -x.pressure).thenComparing(x -> x.event.id()));
-        int carried = 0;
-        List<Voter> voters = null;
-        Map<Long, Stances.ClubState> states = null;
-        double meanInjury = 0;
-        for (Candidate cand : candidates) {
-            String id = cand.event.id();
-            if (carried >= c.lawsPerBodyYear()) {
-                motions.add(new Motion(id, DEFERRED, 0, 0, cand.urgent, false, null));
-                continue;
-            }
-            if (cand.forced) {
-                pass(game, id, cand.inForce, EraSchedule.How.CUSTOM);
-                motions.add(new Motion(id, CUSTOM, 0, 0, true, false, cand.inForce));
-                carried++;
-                continue;
-            }
-            if (voters == null) {
-                voters = voters(game, body, date);
-                states = Stances.states(game, date);
-                meanInjury = Stances.meanInjury(states);
-            }
-            RandomSource rng = root.fork("meetings").fork(body.id()).fork(String.valueOf(date.getYear())).fork(id);
-            double forWeight = 0;
-            double cast = 0;
-            List<String> why = new ArrayList<>();
-            for (Voter v : voters) {
-                Stances.Stance st = stance(v, cand.event.pressure(), c, states, meanInjury, data);
-                double support = cand.pressure + st.value() - c.conservatism() * carried
-                        + (rng.nextDouble() * 2 - 1) * c.voteBand();
-                cast += v.weight();
-                boolean yes = support >= FOR_LINE;
-                if (yes) {
-                    forWeight += v.weight();
-                }
-                if (!st.why().isEmpty()) {
-                    why.add(v.id() + (yes ? " for " : " against ") + Stances.label(st.value()) + " " + st.why());
-                }
-            }
-            double share = cast <= 0 ? 0 : forWeight / cast;
-            boolean passed = share >= body.majority();
-            boolean narrowly = Math.abs(share - body.majority()) < c.narrowly();
-            if (passed) {
-                pass(game, id, cand.inForce, EraSchedule.How.VOTE);
-                carried++;
-            }
-            motions.add(new Motion(id, passed ? PASSED : FAILED, forWeight, cast, cand.urgent, narrowly,
-                    passed ? cand.inForce : null, why));
+        List<AgendaItem> out = new ArrayList<>();
+        for (Candidate x : all) {
+            boolean formed = x.forced
+                    || formed(levels(game, x.event.pressure(), failures(game, x.event.id()) * c.returnBonus()), c);
+            out.add(new AgendaItem(x.event, x.pressure, x.urgent, x.forced, formed));
         }
-        log(game, body, date, motions);
-        return new Meeting(body.id(), date, motions);
+        return out;
+    }
+
+    /** W-13: the newest stored pressure level of an event's word (0..1), the baseline when it has none. */
+    static double levelOf(SaveGame game, EraProfile.Event e) {
+        if (e.pressure() == null || !PressureLedger.WORDS.contains(e.pressure())) {
+            return PressureLedger.NEUTRAL;
+        }
+        List<Double> l = levels(game, e.pressure(), 0);
+        return l.isEmpty() ? PressureLedger.NEUTRAL : l.get(l.size() - 1);
     }
 
     /** True when a V event can be voted: coded, and its pressure word has a reader. */

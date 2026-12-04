@@ -61,6 +61,8 @@ public final class ClubFrontPage {
 
     /** F-18: the name of the current-league link on the front page, for the links test (LINK-04). */
     public static final String LEAGUE_LINK_NAME = "club-front-league";
+    /** W-13: the name of the delegate's Standing row on the managed club's front page. */
+    public static final String DELEGATE_STANDING_NAME = "club-front-delegate-standing";
     /** LINK-04: the name of a result row's opponent link. */
     public static final String RESULT_OPPONENT_NAME = "club-front-result-opponent";
 
@@ -106,6 +108,19 @@ public final class ClubFrontPage {
         info.add(new Image(VisUI.getSkin().newDrawable("white", shirt))).size(UiTheme.size("preview.chip")).left().row();
         if (data.secretary != null) {
             line(info, "club_secretary", data.secretary);
+        }
+        if (save.getCurrentClub() != null && club.getId() != null && club.getId().equals(save.getCurrentClub().getId())
+                && (save.getDelegateStanding() != null || !save.getDelegateBook().isEmpty())) {
+            // W-13: the club delegate's Standing in the room, in words and stars (D46)
+            com.rndmodgames.futtoboru.engine.era.Delegate.Standing standing =
+                    com.rndmodgames.futtoboru.engine.era.Delegate.standing(save);
+            VisLabel k = new VisLabel(LanguageModLoader.getValue("club_delegate_standing"));
+            k.setColor(UiTheme.color("text.secondary"));
+            info.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
+            VisTable verdict = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard
+                    .verdict(LanguageModLoader.getValue(standing.wordKey()), standing.rating(), null, false);
+            verdict.setName(DELEGATE_STANDING_NAME);
+            info.add(verdict).left().row();
         }
         com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(save, club);
         if (inLeague != null && inLeague.getName() != null && com.rndmodgames.futtoboru.engine.season.Leagues.all(save).size() > 1) {
