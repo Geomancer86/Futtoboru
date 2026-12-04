@@ -173,6 +173,37 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * FIX-INCOME (playtest 4 Dec, bug 8): an away cup tie counts in Matches ("0 + 1 away") with the note that the home
+     * club keeps the gate; whatever the club booked and no line names shows as its own line, so each table adds up.
+     */
+    @Test
+    void awayTiesCountAndEveryTableAddsUpToTheBookedSeason() {
+        Club club = world.club(0);
+        com.rndmodgames.futtoboru.data.Match tie = new com.rndmodgames.futtoboru.data.Match();
+        tie.setMatchType(com.rndmodgames.futtoboru.data.Match.CUP_MATCH);
+        tie.setHomeClubId(world.club(1).getId());
+        tie.setAwayClubId(club.getId());
+        tie.setMatchDateTime(LocalDateTime.of(1888, 10, 2, 15, 0));
+        tie.setIsPlayed(true);
+        club.getPlayedMatches().add(tie);
+        Stage stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            assertEquals(1, screen.awayPlayed(club, com.rndmodgames.futtoboru.data.Match.CUP_MATCH));
+            String all = text(screen);
+            assertTrue(all.contains(LanguageModLoader.format("finances_matches_away", "0", "1")), "0 + 1 away");
+            assertNotNull(screen.findActor("finance-away-note"), "why an away tie brings no gate");
+            // the world books 300 income and 200 expenditure with no records behind most of it: both show as lines
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_unitemised_receipts")), all);
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_unitemised_payments")), all);
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_expense_travel")));
+            assertFalse(all.contains("Season Total"), "no side line: the table's own total is the season's");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void theHeadLineReadsSoundWithStarsAndWhyAtTwoSizes() {
         for (float[] size : SIZES) {
