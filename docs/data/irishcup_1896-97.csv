@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,st-columbs-court,bright-stars,0,5,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R1,,st-columbs-hall-celtic,limavady,8,0,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R1,,royal-inniskilling-fusiliers,strabane,,,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup;walkover advanced: Royal Inniskilling Fusiliers (bold in source)
+R2,,bright-stars,st-columbs-hall-celtic,0,4,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R2,,north-end,royal-inniskilling-fusiliers,,,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup;walkover advanced: North End (bold in source)
+R2,,glentoran,distillery,0,4,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R2,,linfield,north-staffordshire-regiment,5,3,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R2,,cliftonville,belfast-celtic,7,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R2,,sherwood-foresters-belfast,hibernians-1895,8,0,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R3,,north-end,st-columbs-hall-celtic,2,2,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R3,,cliftonville,linfield,2,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R3,,bohemians,sherwood-foresters-belfast,0,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R3r,,st-columbs-hall-celtic,north-end,4,3,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+SF,,cliftonville,distillery,2,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+SF,,sherwood-foresters-belfast,st-columbs-hall-celtic,3,2,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+F,1897-03-20,cliftonville,sherwood-foresters-belfast,3,1,5000,"Grosvenor Park, Belfast",https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
