@@ -176,3 +176,29 @@ League clubs per season, men per club-season before > after (changed clubs, then
 
 ## Next
 1. lfchistory 3467-3507 and 3508-3549 (Liverpool 1921-22 and 1922-23, opposition XIs); 2. Wikipedia "List of <club> players" spans for the Third Division clubs still under 11; 3. births for the new 1865 men (Wikidata exact label + club).
+
+## Fold (R-573, 2026-12-04)
+- `incoming/R-573/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 973 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 30 new, 0 identical, 5 differing, 5 squads unioned
+- `seasons/1920-21/squads.json`: 39 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1921-22/squads.json`: 78 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1922-23/squads.json`: 78 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1919-20/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `tottenham-hotspur` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1920-21/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1921-22/squads.json: `southampton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1921-22/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1921-22/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1921-22/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1922-23/squads.json: `west-ham-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1922-23/squads.json: `nelson` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1922-23/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1922-23/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)

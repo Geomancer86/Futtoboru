@@ -16201,5 +16201,676 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1893-12-02 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "john-maconnachie-1885",
+    "drop": "john-maconnachie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190308251.html",
+      "https://londonhearts.com/scores/games/190310101.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-05-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-wall-1885",
+    "drop": "george-wall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-02-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-allman-1883",
+    "drop": "dick-allman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-04-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dusty-rhodes-1882",
+    "drop": "dusty-rhodes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
+      "https://en.wikipedia.org/wiki/Dusty_Rhodes_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-08-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-halley-1887",
+    "drop": "george-halley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/190810101.html",
+      "https://www.londonhearts.com/scores/games/190910021.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-10-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "herbert-lock-1887",
+    "drop": "herbert-lock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191001081.html",
+      "https://www.londonhearts.com/scores/games/191009191.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-01-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-frew-1892",
+    "drop": "jimmy-frew-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/sea/1913-14.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Frew_(footballer,_born_1892)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-05-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ellis-hall-1889",
+    "drop": "ellis-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Ellis_Hall_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-06-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-smith-1884",
+    "drop": "walter-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Smith_(footballer,_born_1884)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-03-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-travers-1888",
+    "drop": "george-travers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5545301"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-11-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tom-lyons-1885",
+    "drop": "tom-lyons-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q10461369"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-07-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-hodson-1880",
+    "drop": "jimmy-hodson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Oldham_Athletic_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Hodson"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-09-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "william-cope-1884",
+    "drop": "william-cope-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8007107"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-11-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "archie-mitchell-1885",
+    "drop": "archie-mitchell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Archie_Mitchell_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-12-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-harrison-1886",
+    "drop": "billy-harrison-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4912678"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-12-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-wynn-1886",
+    "drop": "george-wynn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-10-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "robert-firth-1887",
+    "drop": "robert-firth-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4483159"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-02-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-dorsett-1888",
+    "drop": "joe-dorsett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-04-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "james-bagshaw-1885",
+    "drop": "james-bagshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+      "https://www.wikidata.org/wiki/Q6129229"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-12-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-graham-1887",
+    "drop": "harry-graham-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5669207"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-12-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-pursell-1889",
+    "drop": "bob-pursell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Liverpool_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-03-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sid-hoad-1890",
+    "drop": "sid-hoad-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-12-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-jones-1887",
+    "drop": "joe-jones-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=115"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-01-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-weston-1890",
+    "drop": "tommy-weston-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-08-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ben-shearman-1884",
+    "drop": "ben-shearman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4886447"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-12-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-morgan-1891",
+    "drop": "billy-morgan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-11-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-herbert-1888",
+    "drop": "billy-herbert-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4912700"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-08-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "henry-martin-1891",
+    "drop": "henry-martin-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Henry_Martin_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-12-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-hanney-1889",
+    "drop": "ted-hanney-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-01-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-fairclough-1891",
+    "drop": "albert-fairclough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-10-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "thomas-elliott-1890",
+    "drop": "thomas-elliott-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-04-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "wilf-woodcock-1892",
+    "drop": "wilf-woodcock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-02-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ernie-edwards-1892",
+    "drop": "ernie-edwards-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-02-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-hodges-1891",
+    "drop": "frank-hodges-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-01-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-walker-1893",
+    "drop": "billy-walker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-05-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-bettridge-1886",
+    "drop": "walter-bettridge-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-10-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jim-baker-1891",
+    "drop": "jim-baker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5564436"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-11-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-reid-1887",
+    "drop": "bob-reid-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4933755"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-05-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "james-wood-1893",
+    "drop": "james-wood-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6145772"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-03-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-english-1886",
+    "drop": "jack-english-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-12-13 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-hawley-1890",
+    "drop": "fred-hawley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-07-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-hall-1893",
+    "drop": "harry-hall-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-10-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-thompson-1892",
+    "drop": "jack-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-07-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-walmsley-1885",
+    "drop": "albert-walmsley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4354",
+      "https://www.wikidata.org/wiki/Q4711424"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-10-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ellis-crompton-1886",
+    "drop": "ellis-crompton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4354",
+      "https://www.wikidata.org/wiki/Q5365870"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-07-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-batty-1886",
+    "drop": "billy-batty-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4340",
+      "https://www.wikidata.org/wiki/Q16067230"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-07-13 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-graham-1887",
+    "drop": "harry-graham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3864",
+      "https://www.wikidata.org/wiki/Q5669207"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-12-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-mercer-1889",
+    "drop": "joe-mercer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3867",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-07-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-greaves-1892",
+    "drop": "tommy-greaves-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3890",
+      "https://www.lfchistory.net/games/3908"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-03-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "levy-thorpe-1889",
+    "drop": "levy-thorpe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q6535898"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-11-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-carney-1891",
+    "drop": "jimmy-carney-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q16009218"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-12-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-fenwick-1891",
+    "drop": "alf-fenwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q106406771"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-03-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bobby-beale-1884",
+    "drop": "bobby-beale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-01-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-mcilvenny-1892",
+    "drop": "jimmy-mcilvenny-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3978"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-05-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-barnshaw-1889",
+    "drop": "bob-barnshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q4931738"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-03-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "herbert-blake-1894",
+    "drop": "herbert-blake-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/",
+      "https://www.wikidata.org/wiki/Q10467850"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1894-08-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-spratt-1892",
+    "drop": "walter-spratt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4028",
+      "https://www.wikidata.org/wiki/Q7966177"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-10-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-broad-1891",
+    "drop": "jimmy-broad-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.wikidata.org/wiki/Q6199675"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-11-10 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-lennon-1889",
+    "drop": "george-ferguson-lennon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191404111.html",
+      "https://en.wikipedia.org/wiki/George_Lennon_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-05-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "andy-ducat-fulham-1886",
+    "drop": "andy-ducat-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q504527"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-02-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-smith-1880",
+    "drop": "percy-smith-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3866",
+      "https://www.lfchistory.net/games/3906"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-11-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

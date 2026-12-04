@@ -204,7 +204,7 @@
       "robert-alexander-graham-aitken-1865",
       "daniel-armour-1865",
       "james-mitchell-1865",
-      "george-halley-1865",
+      "george-halley-1887",
       "alex-barrie-1865-2",
       "james-glass-1865",
       "andrew-armour-1865-2",
@@ -351,7 +351,7 @@
       "jack-quin-1865",
       "james-turnbull-1865",
       "sandy-turnbull-1865-2",
-      "george-wall-1865",
+      "george-wall-1885",
       "alec-downie-newton-heath-1865",
       "charlie-roberts-newton-heath-1865"
     ],
@@ -362,7 +362,7 @@
     "ground": "hyde-road",
     "players": [
       "herbert-broomfield-1865",
-      "walter-smith-1865",
+      "walter-smith-1884",
       "james-buchan-1865",
       "frank-buckley-1865",
       "charlie-burgess-1865",
@@ -393,7 +393,7 @@
       "frank-booth-1882",
       "herbert-burgess-1883",
       "james-conlin-1881",
-      "joe-dorsett-1865",
+      "joe-dorsett-1888",
       "john-wilkinson-ardwick-1865",
       "lot-jones-1865"
     ],
@@ -403,7 +403,7 @@
     "club": "liverpool",
     "ground": "anfield",
     "players": [
-      "dick-allman-1865",
+      "dick-allman-1883",
       "arthur-berry-1888",
       "sam-bowyer-1865",
       "james-bradley-1865",
@@ -463,7 +463,7 @@
       "george-moore-1865",
       "arthur-mounteney-1865",
       "billy-smith-1865",
-      "george-travers-1865",
+      "george-travers-1888",
       "jack-wilcox-1865",
       "james-williams-1865",
       "josiah-preston-1865"
@@ -509,7 +509,7 @@
       "edmund-eyre-1865",
       "arthur-layton-1865",
       "frank-cornan-1865",
-      "george-travers-1865",
+      "george-travers-1888",
       "len-skiller-1865",
       "john-kearns-1865",
       "arthur-cartlidge-1865-2",
@@ -604,7 +604,7 @@
       "alf-gittins-1865",
       "billy-barnes-1865",
       "john-mcdonald-queens-park-rangers-1865",
-      "archie-mitchell-1865"
+      "archie-mitchell-1885"
     ],
     "notes": "R-89: ten of the eleven QPR men of the Charity Shield replay (29 Aug 1908, Stamford Bridge, lost 0-4 to Manchester United); the eleventh (J. MacNaught, initial only; the page printed Fred Pentland in the first match) is left out. Not the season squad. Source: https://en.wikipedia.org/wiki/1908_FA_Charity_Shield R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
   },
@@ -825,7 +825,7 @@
   {
     "club": "blackburn-rovers",
     "players": [
-      "albert-walmsley-1865",
+      "albert-walmsley-1885",
       "archie-kyle-1865",
       "arthur-cowell-1886",
       "bill-davies-1865",
@@ -834,7 +834,7 @@
       "bob-crompton-1865",
       "dicky-wombwell-1865",
       "eddie-latheron-1887",
-      "ellis-crompton-1865",
+      "ellis-crompton-1886",
       "george-chapman-1865",
       "hugh-stephenson-1865",
       "james-ferguson-blackburn-rovers-1865",
@@ -1026,7 +1026,7 @@
       "harry-maskrey-1880",
       "horace-barnes-1865",
       "jack-atkin-1883",
-      "james-bagshaw-1865",
+      "james-bagshaw-1885",
       "ted-garry-1885"
     ],
     "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
@@ -1295,7 +1295,7 @@
       "howard-matthews-1865",
       "jack-shufflebotham-1865",
       "joe-donnachie-1885",
-      "william-cope-1865-2"
+      "william-cope-1884"
     ],
     "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
   },
@@ -1327,7 +1327,7 @@
     "club": "royal-arsenal",
     "players": [
       "albert-beney-1865",
-      "andy-ducat-1865",
+      "andy-ducat-fulham-1886",
       "archie-cross-1865",
       "archie-gray-1878",
       "charles-satterthwaite-royal-arsenal-1865",
@@ -1350,7 +1350,7 @@
     "players": [
       "albert-sturgess-1882",
       "bernard-wilkinson-1878",
-      "billy-batty-1865",
+      "billy-batty-1886",
       "billy-parker-sheffield-united-1865",
       "bob-benson-1883",
       "ernest-needham-1865",
@@ -1434,7 +1434,7 @@
       "george-baddeley-1865-2",
       "hubert-pearson-1865",
       "jesse-pennington-1883",
-      "joe-dorsett-1865",
+      "joe-dorsett-1888",
       "ross-fielding-1865",
       "sid-bowser-1865",
       "ted-pheasant-1877"
@@ -1447,7 +1447,7 @@
       "alf-bishop-1865",
       "bert-hoskins-1885",
       "billy-blunt-1886",
-      "billy-harrison-1865",
+      "billy-harrison-1886",
       "billy-wooldridge-1865",
       "jack-shelton-1865",
       "kenneth-hunt-1884",

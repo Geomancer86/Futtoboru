@@ -219,7 +219,7 @@
       "neil-stevenson-1865",
       "david-kirkwood-1865",
       "james-mitchell-1865",
-      "george-halley-1865",
+      "george-halley-1887",
       "alex-barrie-1865-2",
       "robert-anderson-1865-3",
       "andrew-armour-1865-2",
@@ -339,7 +339,7 @@
     "club": "rangers",
     "ground": "ibrox-park-1887",
     "players": [
-      "herbert-lock-1865",
+      "herbert-lock-1887",
       "george-law-1885",
       "jock-mckenzie-1865",
       "george-waddell-1888",
@@ -483,7 +483,7 @@
   {
     "club": "newton-heath",
     "players": [
-      "george-wall-1865",
+      "george-wall-1885",
       "james-turnbull-1865",
       "sandy-turnbull-1865-2",
       "charles-roberts-1883",
@@ -512,7 +512,7 @@
     "players": [
       "frank-davies-1865",
       "jack-lyall-1865",
-      "walter-smith-1865",
+      "walter-smith-1884",
       "john-swann-1865",
       "james-buchan-1865",
       "charlie-burgess-1865",
@@ -524,7 +524,7 @@
       "davie-ross-1865-2",
       "george-stewart-1865-2",
       "irvine-thornley-1883",
-      "george-wynn-1865",
+      "george-wynn-1886",
       "harry-chapelhow-1865",
       "james-blair-1883",
       "bill-bottomley-1865-2",
@@ -617,7 +617,7 @@
       "james-bumphrey-1865",
       "john-burton-1865",
       "frederick-chapple-1865-2",
-      "robert-firth-1865",
+      "robert-firth-1887",
       "walter-freeman-1865",
       "harry-king-1886",
       "harry-lappin-1865",
@@ -663,7 +663,7 @@
       "ted-birnie-1865",
       "tommy-mair-1865",
       "vivian-woodward-1865",
-      "walter-bettridge-1865"
+      "walter-bettridge-1886"
     ],
     "notes": "R-92: partial: the 1909-10 Chelsea page names only top scorer Jimmy Windridge (6 league goals); no squad table. Source: https://en.wikipedia.org/wiki/1909%E2%80%9310_Chelsea_F.C._season R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1909.htm, https://www.lfchistory.net/games/4398, https://www.lfchistory.net/games/4419",
     "ground": "stamford-bridge"
@@ -783,7 +783,7 @@
   {
     "club": "blackburn-rovers",
     "players": [
-      "albert-walmsley-1865",
+      "albert-walmsley-1885",
       "arthur-cowell-1886",
       "bill-davies-1865",
       "billy-bradshaw-blackburn-rovers-1865",
@@ -810,7 +810,7 @@
       "harry-dawson-1886",
       "jack-cox-1865",
       "jack-parkinson-1865",
-      "sid-hoad-1865",
+      "sid-hoad-1890",
       "walter-miller-1885",
       "william-fiske-1885",
       "jimmy-connor-1865",
@@ -889,8 +889,8 @@
     "players": [
       "alan-foster-1865",
       "arthur-spear-1865",
-      "ben-shearman-1865",
-      "billy-batty-1865",
+      "ben-shearman-1884",
+      "billy-batty-1886",
       "fred-staniforth-1865",
       "harry-clay-1865",
       "jack-cowell-1865",
@@ -988,7 +988,7 @@
       "george-thompson-1884",
       "horace-barnes-1865",
       "jack-atkin-1883",
-      "james-bagshaw-1865",
+      "james-bagshaw-1885",
       "jimmy-bauchop-1886",
       "ted-garry-1885"
     ],
@@ -1242,10 +1242,10 @@
       "joe-donnachie-1885",
       "robert-carmichael-1885",
       "tommy-broad-1887",
-      "william-cope-1865-2",
+      "william-cope-1884",
       "jimmy-fay-1865",
       "james-hamilton-1865-5",
-      "jimmy-hodson-1865",
+      "jimmy-hodson-1880",
       "billy-cook-1865",
       "bill-montgomery-oldham-athletic-1865",
       "stan-miller-1865"
@@ -1281,7 +1281,7 @@
   {
     "club": "royal-arsenal",
     "players": [
-      "andy-ducat-1865",
+      "andy-ducat-fulham-1886",
       "angus-mckinnon-1865",
       "archie-cross-1865",
       "archie-gray-1878",
@@ -1416,7 +1416,7 @@
       "george-baddeley-1865-2",
       "hubert-pearson-1865",
       "jesse-pennington-1883",
-      "joe-dorsett-1865",
+      "joe-dorsett-1888",
       "sid-bowser-1865",
       "ted-pheasant-1877",
       "sammy-timmins-1865-2"
@@ -1430,7 +1430,7 @@
       "alf-bishop-1865",
       "bert-hoskins-1885",
       "billy-blunt-1886",
-      "billy-harrison-1865",
+      "billy-harrison-1886",
       "billy-wooldridge-1865",
       "george-garratly-1888",
       "jack-shelton-1865",
