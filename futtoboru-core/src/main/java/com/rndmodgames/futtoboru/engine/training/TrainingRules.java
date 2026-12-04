@@ -90,6 +90,8 @@ public final class TrainingRules {
         a.put("ball-practice", new Activity("ball-practice", TECHNICAL,
                 List.of("passing", "dribbling", "kicking", "trickShots", "oneTwos", "heading"), 4, 0.002));
         a.put(REST_DAY, new Activity(REST_DAY, REST, List.of(), 40, 0));
+        a.put("practice-combination", new Activity("practice-combination", TECHNICAL, // TAC-06
+                List.of("passing", "oneTwos"), 4, 0.0025));
         Map<String, Intensity> i = new LinkedHashMap<>();
         i.put("light", new Intensity("light", 0.35, 0.36, 0.30, 0.7, 0.5));
         i.put("normal", new Intensity("normal", 0.5, 0.38, 0.30, 1.0, 1.0));

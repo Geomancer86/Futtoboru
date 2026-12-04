@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1196,
+  "next": 1197,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1230,7 +1230,8 @@
       "sprints": 1037,
       "skipping": 1038,
       "ball-practice": 1039,
-      "rest": 1040
+      "rest": 1040,
+      "practice-combination": 1196
     },
     "training-intensity": {
       "light": 1041,
