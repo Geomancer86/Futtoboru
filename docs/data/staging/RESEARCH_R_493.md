@@ -13,3 +13,8 @@ portmadoc, overton, ellesmere-volunteers, cardiff, wrexham-victoria (RSSF Amateu
 ## Next
 1. Wrexham AFC Archive head-to-head ids are opaque (id=407 Gresford, 415 Rhosllanerchrugog formed 1889 ceased 1896, 398 Caergwrle Wanderers formed 1892 ceased 1899); a lane could walk ids 380-450 for Welsh Cup placeholders.
 2. Welsh Newspapers Online (newspapers.library.wales) for 1890s ties.
+
+## Fold (R-493, 2026-12-04)
+- `incoming/R-493/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

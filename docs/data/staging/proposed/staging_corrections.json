@@ -185904,5 +185904,17 @@
     ],
     "notes": "R-490: as printed on the cited RSSF page (page read through the fetch tool)",
     "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "gresford",
+    "field": "notes",
+    "old": "R-481: Gresford, as printed on the Welsh Cup pages (1890-91 (3), 1891-92 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Gresford, as printed on the Welsh Cup pages (1890-91 (3), 1891-92 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-493: Wrexham AFC Archive head-to-head page prints Gresford: Formed 1886, Ceased 1923; ground field 'TBC'; 'Hampered by the lack of an enclosed ground' it was not until 1890 that Gresford gained admittance into the Welsh Cup; joined the Chester & District Junior League about five years later, won one game and resigned part way through the season; won the Chester & Runcorn League Cup in 1919-20 (4-0 v Pentre United); Welsh Cup quarter-final 1920-21 lost 3-1 to Wrexham. The page prints no town field, so town stays unstated.",
+    "sources": [
+      "https://www.wrexhamafcarchive.co.uk/headtohead.php?id=407"
+    ],
+    "notes": "R-493: page read through the fetch tool; founded 1886 and ceased 1923 as printed",
+    "applied": false
   }
 ]
