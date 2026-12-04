@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "person",
+  "id": "allan-maxwell-1870",
+  "field": "born",
+  "old": "1870-01-01",
+  "new": "1869-04-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Allan_Maxwell",
+   "https://efcheritagesociety.com/the-allan-maxwell-story-by-tony-onslow/"
+  ],
+  "notes": "R-733: Wikipedia (Darwen 1893-95, cites Matthews, Encyclopaedia of Stoke City) and the Everton Heritage Society 'The Allan Maxwell Story' (Tony Onslow) both print 2 April 1869 (Dalziel, Lanarkshire). Ages 15-45 in every season the id appears."
+ }
+]
