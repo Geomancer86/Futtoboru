@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.ReElection;
@@ -128,6 +129,17 @@ public class AnnualMeetingTests extends BaseTest {
         assertTrue(AnnualMeeting.reengages(5L, 40, false));
         assertFalse(AnnualMeeting.reengages(5L, 40, true), "a member voted out of the League asks for more");
         assertTrue(AnnualMeeting.reengages(5L, 55, true));
+    }
+
+    @Test
+    void aSecretaryHiredMidSeasonIsReengagedWhateverTheConfidence() {
+        // DISMISS-1891: his own weeks already moved the confidence; the meeting does not turn him away on them
+        ClubCommittee c = committee(20, 5);
+        c.setSecretaryId(5L);
+        c.setSecretarySince(NOW.minusDays(100));
+        assertTrue(AnnualMeeting.build(busyClub("Busy"), c, null, null, null, 1888, FROM, NOW).isReengaged());
+        c.setSecretarySince(NOW.minusDays(CommitteeManager.NEW_MAN_DAYS + 30));
+        assertFalse(AnnualMeeting.build(busyClub("Busy"), c, null, null, null, 1888, FROM, NOW).isReengaged());
     }
 
     @Test

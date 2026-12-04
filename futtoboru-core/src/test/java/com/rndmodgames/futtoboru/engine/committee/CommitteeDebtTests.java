@@ -103,6 +103,8 @@ class CommitteeDebtTests extends BaseTest {
         LocalDateTime review = LocalDateTime.of(1889, 4, 24, 12, 0);
         c.setSecretarySince(review.minusDays(13));
         assertTrue(CommitteeManager.newMan(c, review));
+        c.setSecretarySince(review.minusDays(120)); // DISMISS-1891: hired mid-season, judged on his own weeks only
+        assertTrue(CommitteeManager.newMan(c, review));
         c.setSecretarySince(review.minusDays(CommitteeManager.NEW_MAN_DAYS + 1));
         assertFalse(CommitteeManager.newMan(c, review));
         c.setSecretarySince(null);
