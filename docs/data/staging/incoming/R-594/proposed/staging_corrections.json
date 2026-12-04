@@ -1,0 +1,4820 @@
+[
+  {
+    "kind": "person",
+    "id": "rollo-jack-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-04-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7361289"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q7361289; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "rollo-jack-bolton-wanderers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7361289"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "james-mitchell-ardwick-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-11-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6139840"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester City F.C.) of item Q6139840; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "james-mitchell-ardwick-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6139840"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "fred-baron-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-12-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q31828380"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q31828380; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-baron-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q31828380"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-walsh-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-05-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201491"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6201491; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-walsh-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201491"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "james-garner-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-07-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6134504"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6134504; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "james-garner-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6134504"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "david-mcmullan-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5237439"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q5237439; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1901-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "david-mcmullan-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5237439"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-riley-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-12-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4388983"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q4388983; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-riley-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4388983"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "cyril-oxley-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-05-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5200834"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q5200834; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "cyril-oxley-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5200834"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tom-scott-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-04-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817506"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q7817506; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-scott-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817506"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "gordon-hodgson-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-04-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q966944"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q966944; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "gordon-hodgson-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q966944"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-shears-liverpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-05-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4711212"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q4711212; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-shears-liverpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4711212"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-hooper-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-08-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5669794"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q5669794; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-hooper-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5669794"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-newton-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-05-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28835062"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q28835062; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-newton-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28835062"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-bamber-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-04-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3157122"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q3157122; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-bamber-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3157122"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-carr-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-01-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537711"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q5537711; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-carr-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537711"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harold-wadsworth-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073083"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q16073083; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harold-wadsworth-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073083"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "reg-osborne-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-07-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7307832"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q7307832; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "reg-osborne-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7307832"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lochhead-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-12-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4266021"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q4266021; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lochhead-leicester-fosse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4266021"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "norman-dinsdale-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-06-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19872661"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Notts County F.C.) of item Q19872661; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "norman-dinsdale-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19872661"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-carter-west-ham-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-10-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537721"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Ham United F.C.) of item Q5537721; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-carter-west-ham-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537721"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-cadwell-west-ham-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-11-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3608037"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Ham United F.C.) of item Q3608037; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-cadwell-west-ham-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3608037"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "stan-earle-west-ham-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-09-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597619"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Ham United F.C.) of item Q7597619; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "stan-earle-west-ham-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597619"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-yews-west-ham-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-02-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7820030"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Ham United F.C.) of item Q7820030; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-yews-west-ham-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7820030"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-milne-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-11-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913039"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q4913039; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-milne-royal-arsenal-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913039"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "andy-neil-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-11-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56070657"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q56070657; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "andy-neil-royal-arsenal-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56070657"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-harper-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-01-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909311"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Arsenal F.C.) of item Q4909311; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bill-harper-royal-arsenal-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909311"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "alf-steward-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-09-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436805"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q3436805; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "alf-steward-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436805"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tom-smith-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-10-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817626"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q7817626; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-smith-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817626"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "charlie-rennox-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-02-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085444"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5085444; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-rennox-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085444"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-thomas-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-02-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1586858"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q1586858; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-thomas-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1586858"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-haslam-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-03-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5540302"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q5540302; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-haslam-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5540302"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "eric-sweeney-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1905-10-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1351669"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q1351669; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "eric-sweeney-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1351669"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-pape-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-06-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q4710960; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-pape-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "richard-iddon-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-06-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7326667"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Manchester United F.C.) of item Q7326667; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "richard-iddon-newton-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7326667"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "hunter-hart-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-03-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5944350"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5944350; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "hunter-hart-everton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5944350"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-irvine-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-04-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935165"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Everton F.C.) of item Q4935165; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-irvine-everton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935165"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "fred-kennedy-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-10-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q580005"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Everton F.C.) of item Q580005; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-kennedy-everton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q580005"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "david-bain-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-08-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5231056"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Everton F.C.) of item Q5231056; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "david-bain-everton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5231056"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "andy-mccluggage-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-09-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761013"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q4761013; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "andy-mccluggage-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761013"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-waterfield-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-06-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5546065"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q5546065; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-waterfield-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5546065"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-hill-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-03-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10402170"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q10402170; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-hill-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10402170"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-armitage-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-08-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111038"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q6111038; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-armitage-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111038"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-parkin-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-08-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543202"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q5543202; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-parkin-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543202"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-roberts-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-11-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819810"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q7819810; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-roberts-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819810"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-beel-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-02-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5536852"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q5536852; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-beel-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5536852"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "john-steel-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10490321"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q10490321; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "john-steel-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10490321"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-bruton-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-11-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111450"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q6111450; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-bruton-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111450"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-tonner-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-03-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201433"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Burnley F.C.) of item Q6201433; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-tonner-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201433"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-menzies-leeds-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-09-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5984674"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leeds United F.C.) of item Q5984674; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bill-menzies-leeds-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5984674"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "willis-edwards-leeds-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-04-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q362448"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leeds United F.C.) of item Q362448; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "willis-edwards-leeds-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q362448"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tom-townsley-leeds-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-04-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6214487"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leeds United F.C.) of item Q6214487; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-townsley-leeds-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6214487"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-hinton-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-12-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909440"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q4909440; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bill-hinton-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909440"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-skitt-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-06-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10462239"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q10462239; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-skitt-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10462239"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "frank-osborne-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-10-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488819"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q5488819; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-osborne-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488819"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-smith-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-11-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201311"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Tottenham Hotspur F.C.) of item Q6201311; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-smith-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201311"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "warney-cresswell-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-11-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3566357"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q3566357; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "warney-cresswell-sunderland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3566357"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-marshall-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-04-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935326"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q4935326; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1920-21, 1921-22, 1922-23, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-marshall-sunderland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935326"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "dave-halliday-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-12-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1998363"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q1998363; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "dave-halliday-sunderland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1998363"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-hawes-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-10-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798988"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q4798988; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-hawes-sunderland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798988"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-mcinroy-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-04-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710824"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sunderland A.F.C.) of item Q4710824; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-mcinroy-sunderland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710824"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-ashmore-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-05-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q654445"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q654445; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-ashmore-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q654445"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "stan-davies-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-04-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597610"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q7597610; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "stan-davies-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597610"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "charlie-wilson-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1905-07-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085716"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q5085716; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-wilson-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085716"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-fitton-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-05-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798692"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q4798692; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-fitton-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798692"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-james-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-02-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5541055"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q5541055; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-james-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5541055"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-byers-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111507"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club West Bromwich Albion F.C.) of item Q6111507; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26). Year only (Wikidata gives 1897-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-byers-west-bromwich-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111507"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "dickie-dale-small-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-03-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273681"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q5273681; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "dickie-dale-small-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273681"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "aubrey-scriven-small-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-07-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10431333"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q10431333; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "aubrey-scriven-small-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10431333"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-hunter-small-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-08-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909532"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Birmingham City F.C.) of item Q4909532; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bill-hunter-small-heath-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4909532"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-turner-bury-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-12-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911193"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bury F.C.) of item Q4911193; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bill-turner-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911193"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "david-robbie-bury-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-10-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5239099"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bury F.C.) of item Q5239099; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "david-robbie-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5239099"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ronnie-sewell-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-07-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7365986"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q7365986; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1919-20, 1920-21, 1921-22, 1922-23, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ronnie-sewell-blackburn-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7365986"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "david-rollo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-08-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5239185"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q5239185; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1920-21, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "david-rollo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5239185"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "johnny-mcintyre-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-01-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10470595"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q10470595; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "johnny-mcintyre-blackburn-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10470595"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-hulme-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-08-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q603466"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q603466; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-hulme-blackburn-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q603466"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ted-harper-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-08-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1999634"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q1999634; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ted-harper-blackburn-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1999634"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-alderson-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-11-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1990898"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q1990898; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-alderson-sheffield-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1990898"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "len-birks-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-10-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521683"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q6521683; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "len-birks-sheffield-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521683"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-waugh-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-08-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17422000"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q17422000; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-waugh-sheffield-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17422000"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bert-menlove-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-12-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55979139"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q55979139; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bert-menlove-sheffield-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55979139"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-sampy-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-03-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16008448"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield United F.C.) of item Q16008448; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-sampy-sheffield-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16008448"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "hughie-gallacher-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-02-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q958040"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Newcastle United F.C.) of item Q958040; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "hughie-gallacher-newcastle-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q958040"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "cecil-harris-aston-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-09-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28549764"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q28549764; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "cecil-harris-aston-villa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28549764"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-stephenson-aston-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-09-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544832"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q5544832; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-stephenson-aston-villa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544832"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "teddy-bowen-aston-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-11-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3982522"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q3982522; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "teddy-bowen-aston-villa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3982522"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "reg-chester-aston-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-11-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7307746"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Aston Villa F.C.) of item Q7307746; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "reg-chester-aston-villa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7307746"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-smith-chelsea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-06-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544647"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5544647; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-smith-chelsea-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544647"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "alfred-bower-chelsea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-11-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4722355"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q4722355; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "alfred-bower-chelsea-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4722355"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jackie-crawford-chelsea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-09-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6116307"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q6116307; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jackie-crawford-chelsea-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6116307"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harold-miller-chelsea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-05-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5661804"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q5661804; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harold-miller-chelsea-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5661804"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "seth-plum-chelsea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-07-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7456581"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q7456581; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "seth-plum-chelsea-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7456581"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-walker-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073484"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q16073484; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26). Year only (Wikidata gives 1903-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-walker-bradford-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073484"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ralph-burkinshaw-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-03-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10417913"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q10417913; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ralph-burkinshaw-bradford-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10417913"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "reuben-butler-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7317421"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q7317421; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26). Year only (Wikidata gives 1890-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "reuben-butler-bradford-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7317421"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "sam-gallacher-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-12-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16077731"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q16077731; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "sam-gallacher-bradford-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16077731"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-wright-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-04-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5673565"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5673565; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-wright-bradford-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5673565"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bob-wallace-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-01-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10494407"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q10494407; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bob-wallace-nottingham-forest-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10494407"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "randolph-galloway-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-12-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3418829"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q3418829; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "randolph-galloway-nottingham-forest-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3418829"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "len-langford-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-05-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521856"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of item Q6521856; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "len-langford-nottingham-forest-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521856"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tom-fern-burslem-port-vale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-04-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7815773"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Port Vale F.C.) of item Q7815773; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-fern-burslem-port-vale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7815773"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "sidney-blunt-burslem-port-vale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-04-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7508966"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Port Vale F.C.) of item Q7508966; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "sidney-blunt-burslem-port-vale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7508966"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-tempest-burslem-port-vale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-01-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913377"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Port Vale F.C.) of item Q4913377; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-tempest-burslem-port-vale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913377"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arden-maddison-burslem-port-vale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-02-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4787928"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Port Vale F.C.) of item Q4787928; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arden-maddison-burslem-port-vale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4787928"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "laurie-barnett-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-05-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6501490"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Barnsley F.C.) of item Q6501490; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "laurie-barnett-barnsley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6501490"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-johnson-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-12-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4799277"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Barnsley F.C.) of item Q4799277; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-johnson-barnsley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4799277"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "peter-gavigan-clapton-orient-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-12-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16736275"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q16736275; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "peter-gavigan-clapton-orient-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16736275"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "charlie-hannaford-clapton-orient-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-01-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1066905"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q1066905; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-hannaford-clapton-orient-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1066905"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "donald-cock-clapton-orient-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-07-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5294178"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q5294178; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "donald-cock-clapton-orient-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5294178"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "reg-dyer-fulham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-04-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q66823506"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q66823506; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "reg-dyer-fulham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q66823506"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "len-oliver-fulham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1905-08-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521904"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q6521904; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "len-oliver-fulham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521904"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ernie-beecham-fulham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1906-07-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q40663014"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q40663014; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ernie-beecham-fulham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q40663014"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-harris-fulham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-11-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3157199"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q3157199; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-harris-fulham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3157199"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-pape-fulham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-06-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Fulham F.C.) of item Q4710960; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-pape-fulham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "mick-o-brien-hull-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-08-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6838375"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q6838375; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "mick-o-brien-hull-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6838375"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-richardson-hull-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-12-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543864"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q5543864; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-richardson-hull-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543864"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "chris-swan-hull-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-12-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q110633710"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q110633710; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "chris-swan-hull-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q110633710"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "william-cowan-hull-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-11-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8007195"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Hull City A.F.C.) of item Q8007195; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "william-cowan-hull-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8007195"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "murdoch-mckenzie-darlington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-11-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21517121"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Darlington F.C.) of item Q21517121; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "murdoch-mckenzie-darlington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21517121"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-little-darlington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-01-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20818851"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Darlington F.C.) of item Q20818851; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-little-darlington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20818851"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "john-maughan-darlington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-07-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16937412"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Darlington F.C.) of item Q16937412; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "john-maughan-darlington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16937412"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-race-darlington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-02-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20646288"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Darlington F.C.) of item Q20646288; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-race-darlington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20646288"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-scott-darlington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-03-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18127857"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Darlington F.C.) of item Q18127857; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-scott-darlington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18127857"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-thirlaway-south-shields-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-10-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913381"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club South Shields F.C.) of item Q4913381; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-thirlaway-south-shields-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913381"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "dick-parker-south-shields-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-09-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20712281"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club South Shields F.C.) of item Q20712281; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "dick-parker-south-shields-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20712281"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "james-phizacklea-preston-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-09-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6141249"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q6141249; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "james-phizacklea-preston-north-end-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6141249"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "cecil-eastwood-preston-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-05-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5056055"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q5056055; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "cecil-eastwood-preston-north-end-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5056055"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "alex-james-preston-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-09-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2304069"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Preston North End F.C.) of item Q2304069; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "alex-james-preston-north-end-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2304069"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-naylor-oldham-athletic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-03-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10422574"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q10422574; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-naylor-oldham-athletic-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10422574"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-pynegar-oldham-athletic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-09-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4711052"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q4711052; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-pynegar-oldham-athletic-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4711052"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-ormston-oldham-athletic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-06-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26220758"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q26220758; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-ormston-oldham-athletic-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26220758"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "horace-barnes-oldham-athletic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-01-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5901509"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Oldham Athletic A.F.C.) of item Q5901509; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "horace-barnes-oldham-athletic-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5901509"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-whitcombe-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-01-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5546209"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q5546209; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-whitcombe-stockport-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5546209"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ernie-simms-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-07-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5394737"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q5394737; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ernie-simms-stockport-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5394737"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-blood-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-03-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934782"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stockport County F.C.) of item Q4934782; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-blood-stockport-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934782"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-mitton-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-11-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6114154"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q6114154; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-mitton-wolverhampton-wanderers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6114154"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "sam-charnley-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-11-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7407309"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q7407309; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "sam-charnley-wolverhampton-wanderers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7407309"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-bradford-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-04-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111370"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q6111370; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-bradford-wolverhampton-wanderers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6111370"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "syd-homer-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-01-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7659695"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q7659695; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "syd-homer-wolverhampton-wanderers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7659695"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "evan-edwards-swansea-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-12-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16991664"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Swansea City A.F.C.) of item Q16991664; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "evan-edwards-swansea-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16991664"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ben-williams-swansea-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-10-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4886702"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Swansea City A.F.C.) of item Q4886702; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ben-williams-swansea-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4886702"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ernie-morley-swansea-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-09-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991670"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Swansea City A.F.C.) of item Q23991670; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ernie-morley-swansea-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991670"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-marsden-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-11-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912947"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q4912947; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-marsden-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912947"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "rees-williams-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7306974"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q7306974; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26). Year only (Wikidata gives 1900-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "rees-williams-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7306974"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "matt-barrass-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-02-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6788318"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q6788318; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "matt-barrass-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6788318"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-trotter-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-11-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3179136"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q3179136; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-trotter-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3179136"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-walker-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073484"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q16073484; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1903-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-walker-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073484"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-wilkinson-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-06-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10557254"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) of item Q10557254; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-wilkinson-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10557254"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "dick-johnson-stoke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273061"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q5273061; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26). Year only (Wikidata gives 1895-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "dick-johnson-stoke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273061"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-archibald-stoke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-11-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934723"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q4934723; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-archibald-stoke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934723"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "peter-jackson-stoke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1905-08-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7174913"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q7174913; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "peter-jackson-stoke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7174913"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joey-williams-stoke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-06-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6214601"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q6214601; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joey-williams-stoke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6214601"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "charlie-wilson-stoke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-03-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085715"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Stoke City F.C.) of item Q5085715; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-wilson-stoke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085715"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-clough-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-05-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18810975"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q18810975; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-clough-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18810975"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "robert-ferguson-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-01-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q50365586"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q50365586; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-ferguson-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q50365586"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "maurice-webster-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-11-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6793532"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q6793532; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "maurice-webster-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6793532"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "don-ashman-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-10-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23806399"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q23806399; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "don-ashman-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23806399"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-mcclelland-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-05-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200747"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q6200747; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-mcclelland-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200747"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "owen-williams-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-09-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7114697"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q7114697; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "owen-williams-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7114697"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-bissett-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-06-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16072997"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q16072997; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-bissett-middlesbrough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16072997"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-clifford-portsmouth-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-02-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537974"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Portsmouth F.C.) of item Q5537974; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-clifford-portsmouth-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5537974"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "len-crompton-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-03-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521731"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q6521731; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "len-crompton-blackpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521731"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "sid-binks-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-07-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7507744"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7507744; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "sid-binks-blackpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7507744"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gill-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-11-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q6200187; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gill-blackpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bert-fishwick-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895060"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q4895060; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1899-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "bert-fishwick-blackpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895060"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "percy-downes-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1905-09-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167315"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7167315; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "percy-downes-blackpool-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167315"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-thornewell-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-07-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5545208"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q5545208; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1919-20, 1920-21, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-thornewell-derby-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5545208"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-bedford-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-10-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5667236"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q5667236; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-bedford-derby-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5667236"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gill-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-11-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q6200187; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gill-derby-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "fred-forbes-plymouth-argyle-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-08-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5495158"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Plymouth Argyle F.C.) of item Q5495158; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-forbes-plymouth-argyle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5495158"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-cock-plymouth-argyle-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-11-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3805562"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Plymouth Argyle F.C.) of item Q3805562; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-cock-plymouth-argyle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3805562"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-little-crystal-palace-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-01-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16003869"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Crystal Palace F.C.) of item Q16003869; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-little-crystal-palace-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16003869"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "percy-cherrett-crystal-palace-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-09-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167278"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Crystal Palace F.C.) of item Q7167278; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "percy-cherrett-crystal-palace-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167278"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "alfred-hawkins-crystal-palace-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q35389405"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Crystal Palace F.C.) of item Q35389405; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1904-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "alfred-hawkins-crystal-palace-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q35389405"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-clarke-crystal-palace-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1900-07-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19654782"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Crystal Palace F.C.) of item Q19654782; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-clarke-crystal-palace-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19654782"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "frank-matthews-southampton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-12-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488215"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Southampton F.C.) of item Q5488215; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-matthews-southampton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488215"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-hannah-norwich-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-11-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210188"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Norwich City F.C.) of item Q6210188; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-hannah-norwich-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210188"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "charles-dennington-norwich-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-10-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073176"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Norwich City F.C.) of item Q16073176; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "charles-dennington-norwich-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16073176"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bob-archer-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-03-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4931673"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Swindon Town F.C.) of item Q4931673; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bob-archer-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4931673"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-eggleton-watford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-08-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q62022526"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Watford F.C.) of item Q62022526; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-eggleton-watford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q62022526"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "frank-smith-watford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-10-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5489675"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Watford F.C.) of item Q5489675; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-smith-watford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5489675"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "paul-mooney-brighton-and-hove-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-04-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56253825"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Brighton & Hove Albion F.C.) of item Q56253825; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "paul-mooney-brighton-and-hove-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56253825"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "stan-webb-brighton-and-hove-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1906-01-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60790905"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Brighton & Hove Albion F.C.) of item Q60790905; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "stan-webb-brighton-and-hove-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60790905"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-jenkins-brighton-and-hove-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-03-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25206973"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Brighton & Hove Albion F.C.) of item Q25206973; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-jenkins-brighton-and-hove-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25206973"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-cook-brighton-and-hove-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-01-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3531397"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Brighton & Hove Albion F.C.) of item Q3531397; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-cook-brighton-and-hove-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3531397"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-curran-brighton-and-hove-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56254158"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Brighton & Hove Albion F.C.) of item Q56254158; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1898-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-curran-brighton-and-hove-albion-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56254158"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "norman-smith-charlton-athletic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-09-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q65083128"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Charlton Athletic F.C.) of item Q65083128; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "norman-smith-charlton-athletic-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q65083128"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-williams-northampton-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25207080"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Northampton Town F.C.) of item Q25207080; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26). Year only (Wikidata gives 1896-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-williams-northampton-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25207080"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "fred-hawley-queens-park-rangers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-07-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10469972"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Queens Park Rangers F.C.) of item Q10469972; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-hawley-queens-park-rangers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10469972"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "percy-varco-queens-park-rangers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-04-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167623"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Queens Park Rangers F.C.) of item Q7167623; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "percy-varco-queens-park-rangers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7167623"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-broome-chesterfield-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-01-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28378343"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chesterfield F.C.) of item Q28378343; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-broome-chesterfield-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28378343"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "horace-wass-chesterfield-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-08-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16006675"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Chesterfield F.C.) of item Q16006675; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "horace-wass-chesterfield-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16006675"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bob-mclean-doncaster-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-06-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4933362"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Doncaster Rovers F.C.) of item Q4933362; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bob-mclean-doncaster-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4933362"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-bowman-doncaster-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-11-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6208743"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Doncaster Rovers F.C.) of item Q6208743; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-bowman-doncaster-rovers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6208743"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-carmichael-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-12-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27831175"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q27831175; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-carmichael-grimsby-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27831175"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "hughie-jacobson-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-02-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28595316"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28595316; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "hughie-jacobson-grimsby-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28595316"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "frank-mckenna-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-12-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28816293"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28816293; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-mckenna-grimsby-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28816293"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-marshall-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1898-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28816420"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q28816420; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-marshall-grimsby-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28816420"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-robson-rochdale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-10-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10558774"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Rochdale A.F.C.) of item Q10558774; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-robson-rochdale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10558774"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "albert-pearson-rochdale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-09-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710994"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Rochdale A.F.C.) of item Q4710994; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-pearson-rochdale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4710994"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "ernie-braidwood-rochdale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-04-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10503265"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Rochdale A.F.C.) of item Q10503265; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "ernie-braidwood-rochdale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10503265"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bob-chambers-rotherham-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-12-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4932048"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Rotherham United F.C.) of item Q4932048; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "bob-chambers-rotherham-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4932048"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "joe-myerscough-bradford-park-avenue-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-08-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6211501"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Bradford (Park Avenue) A.F.C.) of item Q6211501; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-myerscough-bradford-park-avenue-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6211501"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "alf-dark-halifax-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-08-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4721653"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Halifax Town A.F.C.) of item Q4721653; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "alf-dark-halifax-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4721653"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harold-crockford-walsall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-09-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10468157"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Walsall F.C.) of item Q10468157; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harold-crockford-walsall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10468157"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-torrance-walsall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-07-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10525931"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Walsall F.C.) of item Q10525931; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-torrance-walsall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10525931"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "tommy-matthias-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-11-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991667"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q23991667; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-matthias-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991667"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "george-godding-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-05-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991147"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q23991147; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1921-22, 1922-23, 1923-24, 1924-25, 1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "george-godding-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991147"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-jones-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007314"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q24007314; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1895-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-jones-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007314"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "hywel-davies-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-11-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007287"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q24007287; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "hywel-davies-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007287"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "eddie-lawrence-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1907-08-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007358"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q24007358; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "eddie-lawrence-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24007358"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "frank-williams-wrexham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1906-03-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5490382"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Wrexham A.F.C.) of item Q5490382; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-williams-wrexham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5490382"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-randall-ashington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16077751"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Ashington A.F.C.) of item Q16077751; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1904-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-randall-ashington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16077751"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "laurence-lunn-barrow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6500703"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Barrow A.F.C.) of item Q6500703; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26). Year only (Wikidata gives 1896-01-01)."
+  },
+  {
+    "kind": "person",
+    "id": "laurence-lunn-barrow-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6500703"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "harry-roberts-barrow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1907-09-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5671981"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Barrow A.F.C.) of item Q5671981; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-roberts-barrow-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5671981"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-allen-crewe-alexandra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-10-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6110988"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Crewe Alexandra F.C.) of item Q6110988; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-allen-crewe-alexandra-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6110988"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "johnny-dent-durham-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-01-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421881"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Durham City A.F.C.) of item Q10421881; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "johnny-dent-durham-city-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421881"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "billy-cowell-hartlepools-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-12-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912397"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Hartlepool United F.C.) of item Q4912397; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-cowell-hartlepools-united-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912397"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "stan-sayer-new-brighton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-02-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16010119"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club New Brighton A.F.C.) of item Q16010119; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "stan-sayer-new-brighton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16010119"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jack-ball-southport-central-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1907-09-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421467"
+    ],
+    "notes": "R-594: birth from Wikidata full P54 statement (club Southport F.C.) of item Q10421467; Wikidata label equals the staged name; one birth statement; age plausible (15-45) in every squad season of the id (1925-26)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-ball-southport-central-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421467"
+    ],
+    "notes": "R-594: birth now sourced (Wikidata), placeholder -> unverified"
+  }
+]
