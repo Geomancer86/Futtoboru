@@ -1,0 +1,110 @@
+[
+  {
+    "keep": "arthur-gale-bury-1865",
+    "drop": "arthur-gale-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Gale"
+    ],
+    "notes": "R-719: one page (Arthur Reuben Gale, b. 1904-11-16) lists West Bromwich Albion 1931-1936, covering staged 1932-33 and 1935-36; staged name equals the printed name"
+  },
+  {
+    "keep": "arthur-gale-bury-1865",
+    "drop": "arthur-gale-chester-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Gale"
+    ],
+    "notes": "R-719: one page lists Chester 1936-1938, covering staged 1937-38; same page as the Bury 1925-1930 id"
+  },
+  {
+    "keep": "cyril-matthews-bury-1865",
+    "drop": "cyril-matthews-stockport-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyril_Matthews"
+    ],
+    "notes": "R-719: one page (Cyril Henry Matthews, b. 1897-08-09) lists Stockport County 1930-1931, covering staged 1930-31"
+  },
+  {
+    "keep": "cyril-matthews-bury-1865",
+    "drop": "cyril-matthews-chester-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyril_Matthews"
+    ],
+    "notes": "R-719: one page lists Chester 1931-1932, covering staged 1931-32"
+  },
+  {
+    "keep": "bobby-turnbull-leeds-united-1865",
+    "drop": "bobby-turnbull-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Turnbull"
+    ],
+    "notes": "R-719: one page (title Bobby Turnbull, infobox Robert Turnbull, b. 1895-12-17) lists Bradford Park Avenue 1918-1925, covering staged 1919-20 and 1920-21"
+  },
+  {
+    "keep": "billy-mcleod-notts-county-1865",
+    "drop": "billy-mcleod-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_McLeod"
+    ],
+    "notes": "R-719: one page (William McLeod, b. 1887-06-04) lists Lincoln City 1906-1907, covering staged 1906-07 Lincoln; title form Billy McLeod"
+  },
+  {
+    "keep": "tommy-gibson-notts-county-1865",
+    "drop": "tommy-gibson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibson"
+    ],
+    "notes": "R-719: one page (title Tommy Gibson, Thomas Gibson, b. 1888-12-23) lists Nottingham Forest 1907-1919, covering staged 1907-08 and 1910-11 to 1914-15"
+  },
+  {
+    "keep": "jackie-stephenson-durham-city-1865",
+    "drop": "john-stephenson-durham-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jackie_Stephenson"
+    ],
+    "notes": "R-719: one page prints both forms (title Jackie Stephenson, full name John Stephenson, b. 1899-06-01); Durham City 1924-1928 covers the staged 1925-26 to 1927-28 of both ids, identical in club and years"
+  },
+  {
+    "keep": "bobby-turnbull-leeds-united-1865",
+    "drop": "robert-turnbull-1895",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Turnbull"
+    ],
+    "notes": "R-719: staged robert-turnbull-1895 (England international, Wikidata b. 1895-12-17, RSSSF 'Robert Turnbull' Bradford City 1919) has the same name form as the page infobox and the same full birth date; no staged squad season to check against, and RSSSF club differs from the page (Bradford Park Avenue), so not certain"
+  },
+  {
+    "keep": "tom-adamson-1901",
+    "drop": "thomas-adamson-bury-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Adamson"
+    ],
+    "notes": "R-719: the page (Tom Adamson, Thomas Kay Adamson, left back) lists Bury 1920-1928 and Brentford 1929-1934, matching tom-adamson-1901 (Bury 1921-23, Brentford 1929-34) and staged Bury 1924-25 to 1927-28; staged 1928-29 is one season past the printed Bury years and no other Adamson is staged at Bury; birth conflict on the page (infobox 1897-02-12, categories 1901; tom-adamson-1901 carries 1901-02-12, same day and month)"
+  },
+  {
+    "keep": "billy-mcleod-notts-county-1865",
+    "drop": "billy-mcleod-leeds-city-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_McLeod"
+    ],
+    "notes": "R-719: page lists Leeds City 1907-1919 (staged 1907-08 to 1914-15 covered) but the id also carries staged 1906-07 Leeds City, where the page has Lincoln City 1906-07; one season mismatch, so not certain"
+  },
+  {
+    "keep": "tommy-gibson-notts-county-1865",
+    "drop": "thomas-gibson-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibson"
+    ],
+    "notes": "R-719: staged 'Thomas Gibson' at Hearts 1916-17; the page prints Thomas Gibson and a Hearts loan dated '1916' only, so the season is not fixed"
+  }
+]
