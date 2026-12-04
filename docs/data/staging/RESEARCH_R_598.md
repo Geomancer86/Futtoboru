@@ -69,3 +69,10 @@ As R-580: nickname forenames (Jock, Dixie, Paddy, Sandy, Dai, Digger, Bunny, Rai
 - york-city: 'Dai Jones' left out (nickname/initial)
 - accrington-stanley: 'Tim Williamson' left out (nickname/initial)
 - crewe-alexandra: Harold Morris ~ staged ['harry-morris-crewe-alexandra-1865'] (other form of forename): not added
+
+## Fold (R-598, 2026-12-04)
+- `incoming/R-598/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1014 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 82 new, 0 identical, 0 differing, 3 squads unioned
+- `seasons/1931-32/squads.json`: 83 new, 0 identical, 0 differing, 2 squads unioned
+- No conflicts.

@@ -25,7 +25,7 @@
       "billy-watson-1865-2",
       "joey-williams-1902",
       "charlie-wilson-1895",
-      "tom-wilson-1865-2",
+      "tom-wilson-1896",
       "jacky-slicer-1902"
     ],
     "ground": "leeds-road",
@@ -455,7 +455,7 @@
       "ralph-cornwell-notts-county-1865",
       "horace-cope-1899",
       "billy-flint-1865",
-      "norman-dinsdale-notts-county-1865",
+      "norman-dinsdale-1898",
       "haydn-kemp-notts-county-1865",
       "joe-daly-notts-county-1865",
       "chris-staniforth-notts-county-1865",
@@ -500,7 +500,7 @@
       "jimmy-brain-1900",
       "andy-neil-royal-arsenal-1865",
       "samson-haden-royal-arsenal-1865",
-      "bill-harper-royal-arsenal-1865",
+      "bill-harper-1897",
       "bob-john-1899",
       "alf-baker-1898"
     ]
@@ -526,7 +526,7 @@
       "christopher-taylor-newton-heath-1865",
       "charles-hannaford-newton-heath-1865",
       "john-hall-newton-heath-1865",
-      "eric-sweeney-newton-heath-1865",
+      "eric-sweeney-1905",
       "albert-pape-1897",
       "richard-iddon-newton-heath-1865",
       "joe-astley-newton-heath-1865",
@@ -558,7 +558,7 @@
       "andy-mccluggage-1900",
       "george-waterfield-1901",
       "jack-hill-1897",
-      "jack-armitage-burnley-1865",
+      "jack-armitage-1897",
       "george-parkin-1903",
       "bob-kelly-1893",
       "benny-cross-1898",
@@ -598,7 +598,7 @@
       "tommy-clay-1865",
       "matt-forster-1900",
       "bert-smith-1865",
-      "harry-skitt-tottenham-hotspur-1865",
+      "harry-skitt-1901",
       "arthur-grimsdell-1894",
       "andy-thompson-1899",
       "jimmy-seed-1895",
@@ -636,12 +636,12 @@
       "harry-dutton-west-bromwich-albion-1865",
       "tommy-glidden-1902",
       "stan-davies-west-bromwich-albion-1865",
-      "charlie-wilson-west-bromwich-albion-1865",
+      "charlie-wilson-1905",
       "arthur-fitton-west-bromwich-albion-1865",
       "bob-finch-west-bromwich-albion-1865",
       "tommy-magee-1899",
       "edward-rooke-west-bromwich-albion-1865",
-      "george-james-west-bromwich-albion-1865",
+      "george-james-1899",
       "len-darnell-west-bromwich-albion-1865",
       "jack-byers-west-bromwich-albion-1865"
     ]
@@ -654,12 +654,12 @@
       "jack-jones-1891",
       "george-liddell-1895",
       "jimmy-cringan-1904",
-      "dickie-dale-small-heath-1865",
+      "dickie-dale-1896",
       "wallace-harris-small-heath-1865",
       "johnny-crosbie-1896",
       "john-bradford-small-heath-1865",
       "george-briggs-1903",
-      "aubrey-scriven-small-heath-1865",
+      "aubrey-scriven-1904",
       "bill-hunter-small-heath-1865"
     ]
   },
@@ -708,7 +708,7 @@
       "wally-webster-sheffield-united-1865",
       "len-birks-1896",
       "harry-pantling-1865",
-      "jimmy-waugh-sheffield-united-1865",
+      "jimmy-waugh-1898",
       "george-green-1901",
       "harry-johnson-1899",
       "bert-menlove-sheffield-united-1865",
@@ -853,7 +853,7 @@
       "charles-sanderson-barnsley-1865",
       "fred-bedford-barnsley-1865",
       "frank-eaton-barnsley-1865",
-      "arthur-johnson-barnsley-1865"
+      "arthur-johnson-1903"
     ]
   },
   {
@@ -922,7 +922,7 @@
       "joe-little-1902",
       "john-maughan-darlington-1865",
       "billy-robinson-1903",
-      "billy-race-darlington-1865",
+      "billy-race-1896",
       "joe-scott-1901",
       "mark-hooper-1901"
     ]
@@ -972,7 +972,7 @@
       "tommy-heaton-oldham-athletic-1865",
       "jimmy-naylor-1901",
       "george-douglas-1893",
-      "albert-pynegar-oldham-athletic-1865",
+      "albert-pynegar-1895",
       "arthur-ormston-oldham-athletic-1865",
       "ernie-kirkpatrick-oldham-athletic-1865",
       "bert-watson-oldham-athletic-1865",
@@ -989,7 +989,7 @@
       "bill-bocking-stockport-county-1865",
       "billy-richardson-stockport-county-1865",
       "john-blunt-stockport-county-1865",
-      "george-whitcombe-stockport-county-1865",
+      "george-whitcombe-1902",
       "jack-wilson-1897",
       "ernie-simms-stockport-county-1865",
       "bobby-blood-1894",
@@ -1017,7 +1017,7 @@
       "tommy-bowen-wolverhampton-wanderers-1865",
       "john-hampton-wolverhampton-wanderers-1865",
       "syd-tyler-1904",
-      "syd-homer-wolverhampton-wanderers-1865",
+      "syd-homer-1903",
       "tom-phillipson-1898",
       "harry-lees-wolverhampton-wanderers-1865"
     ]
@@ -1055,7 +1055,7 @@
       "harold-hill-sheffield-wednesday-1865",
       "arthur-prince-1902",
       "tommy-walker-sheffield-wednesday-1865",
-      "jack-wilkinson-sheffield-wednesday-1865"
+      "jack-wilkinson-1902"
     ]
   },
   {
@@ -1084,7 +1084,7 @@
       "robert-ferguson-middlesbrough-1865",
       "maurice-webster-1899",
       "don-ashman-middlesbrough-1865",
-      "jackie-carr-1865",
+      "jackie-carr-1892",
       "jimmy-mcclelland-middlesbrough-1865",
       "owen-williams-middlesbrough-1865",
       "sandy-cochrane-middlesbrough-1865",
@@ -1115,7 +1115,7 @@
   {
     "club": "blackpool",
     "players": [
-      "len-crompton-blackpool-1865",
+      "len-crompton-1902",
       "jimmy-leaver-1898",
       "percy-thorpe-1899",
       "albert-watson-1903",
@@ -1127,7 +1127,7 @@
       "jimmy-gill-1894",
       "george-mee-blackpool-1865",
       "bert-fishwick-blackpool-1865",
-      "percy-downes-blackpool-1865"
+      "percy-downes-1905"
     ]
   },
   {
@@ -1544,7 +1544,7 @@
       "joe-edwards-queens-park-rangers-1865",
       "george-goddard-queens-park-rangers-1865",
       "jimmy-lofthouse-queens-park-rangers-1865",
-      "percy-varco-queens-park-rangers-1865",
+      "percy-varco-1902",
       "dick-burgess-queens-park-rangers-1865",
       "joe-wilcox-queens-park-rangers-1865",
       "sid-smith-queens-park-rangers-1865",
@@ -1880,7 +1880,7 @@
       "john-mooney-barrow-1865",
       "tom-hatch-barrow-1865",
       "billy-ritchie-barrow-1865",
-      "harry-roberts-barrow-1865",
+      "harry-roberts-1907",
       "jim-skillen-barrow-1865",
       "albert-sheldon-barrow-1865",
       "harold-clark-barrow-1865",
@@ -2070,7 +2070,7 @@
       "tommy-sinclair-southport-central-1865",
       "jimmy-bimson-southport-central-1865",
       "ernie-brown-southport-central-1865",
-      "jack-ball-southport-central-1865",
+      "jack-ball-1907",
       "jack-sambrook-southport-central-1865",
       "jim-briscoe-southport-central-1865",
       "jimmy-marshall-southport-central-1865",
