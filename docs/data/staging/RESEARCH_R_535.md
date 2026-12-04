@@ -40,3 +40,13 @@ No crowds (footballsite prints none). Qualifying rounds are not staged (the page
 1. Remaining dates from stevesfootballstats.uk or club pages once found (undated rows).
 2. 1908-09 and 1909-10 (Pack C continues); qualifying rounds and crowds of the proper rounds.
 3. AGM days/votes from a free printed source (newspaper transcriptions).
+
+## Fold (R-535, 2026-12-04)
+- `incoming/R-535/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

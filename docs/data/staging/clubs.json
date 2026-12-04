@@ -76559,5 +76559,15 @@
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
     ],
     "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder."
+  },
+  {
+    "id": "woking",
+    "name": "Woking",
+    "fullName": "Woking Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+    ],
+    "notes": "R-535: table-only record, no founding date or ground read. Woking qualified for the first round proper of the 1907-08 FA Cup through the fifth qualifying round (Wikipedia 1907-08 FA Cup) and lost 0-5 to Bolton Wanderers on 11 January 1908 (Bolton named first, that page)."
   }
 ]
