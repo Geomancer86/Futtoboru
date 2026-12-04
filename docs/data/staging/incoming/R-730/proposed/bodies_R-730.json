@@ -1,0 +1,780 @@
+[
+  {
+    "id": "ifab",
+    "name": "International Football Association Board",
+    "founded": "1886-06-02",
+    "dissolved": null,
+    "parents": [],
+    "seats": "Founding members: the FA, SFA, FAW and IFA, 'each had equal voting rights' (Wikipedia). FIFA admitted 25 January 1913 as fifth member with two votes (1913), excluded 1920-23, back from 1924. Seat counts per delegate not printed on the page read: null.",
+    "majorityRule": "Wikipedia prints the statute 'three-quarters of the vote, or at least six of the eight votes' for TODAY (one vote per home association, four for FIFA, system adopted 1958). The 1886-1913 rule is not printed: null.",
+    "meetings": "Early meetings in June; the 1893 minutes fixed later meetings for 'the third Monday in June' (Wikipedia). Staged IFAB meeting dates: 2 June 1890 (deferred McCrum penalty), 2 June 1891 (penalty kick adopted), 13 June 1892, June 1893-1898 (day not found).",
+    "powers": [
+      {
+        "power": "laws",
+        "from": "1886-06-02",
+        "to": null,
+        "text": "Maintains the Laws of the Game; changes were adopted at the annual meeting (staged ifab-* events 1890-1898: penalty kick 1891, referee full power 1895, laws re-codified 1897).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/International_Football_Association_Board",
+          "docs/data/staging/era/events.json#ifab-1891-penalty-area-markings",
+          "docs/data/staging/era/events.json#ifab-1897-laws-recodified-pitch-dimensions"
+        ]
+      },
+      {
+        "power": "discipline",
+        "from": "1895-06-01",
+        "to": null,
+        "text": "Referee given 'full power'; only the national association in whose competition an offence occurs sets the punishment, so the referee reports it to that association (staged event).",
+        "sources": [
+          "docs/data/staging/era/events.json#ifab-1895-referee-full-power"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board",
+      "futtoboru-core gamedata/core/authorities.json (id ifab, founded 1886-06-02T19:30)"
+    ],
+    "notes": "Wikipedia infobox says founded at Manchester but body text says initial meeting at The FA's offices in London: place conflict, not resolved, no place stored. No dated name changes printed for IFAB (an 1882 meeting is called 'International Football Conference'). Core authorities.json already has id ifab; reuse id."
+  },
+  {
+    "id": "football-association",
+    "name": "The Football Association",
+    "founded": "1863-10-26",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "ifab",
+        "from": "1886-06-02",
+        "to": null
+      }
+    ],
+    "seats": "Not printed on the pages read for 1863-1900 (council/committee structure not covered): null.",
+    "majorityRule": null,
+    "meetings": "Annual general meeting: month not printed for 1863-1900 on the page read; staged event fa-1900-maximum-wage-statute places the 1900 AGM around May (placeholder date, disputed). Special meeting 20 July 1885 legalised payment (staged, verified).",
+    "powers": [
+      {
+        "power": "professionalism",
+        "from": "1885-07-20",
+        "to": null,
+        "text": "FA 'initially tried to outlaw professionalism' but 'by 1885 was forced to permit payments to players'; special meeting 20 July 1885 after a threat of breakaway by 31 clubs (staged).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association",
+          "docs/data/staging/era/events.json#fa-1885-professionalism-legalised"
+        ]
+      },
+      {
+        "power": "registration",
+        "from": "1885-07-20",
+        "to": null,
+        "text": "All professionals had to be registered with the FA; a registered man could not play for another club in the same season without FA and club permission (staged).",
+        "sources": [
+          "docs/data/staging/era/events.json#fa-1885-professionals-must-register"
+        ]
+      },
+      {
+        "power": "competition",
+        "from": "1871-01-01",
+        "to": null,
+        "text": "Runs the FA Challenge Cup (first final 16 March 1872 at The Oval).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Football_Association"
+        ]
+      },
+      {
+        "power": "wages",
+        "from": "1900-05-01",
+        "to": null,
+        "text": "AGM adds a 4 pound weekly maximum for League professionals to its statutes, at Stoke's urging; confidence disputed in staged data (AFU page: 1900, removed 1901 per other source).",
+        "sources": [
+          "docs/data/staging/era/events.json#fa-1900-maximum-wage-statute"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Football_Association",
+      "docs/data/staging/era/events.json#fa-1885-professionalism-legalised"
+    ],
+    "notes": "Wikipedia infobox/article: 'does not use the national name English'. Lord Kinnaird president 1890 succeeding Major Francis Marindin (staged fa-1890-kinnaird-succeeds-marindin, unverified). Council, county seats, AGM calendar, majority rules: not on pages read, null. Core id football-association."
+  },
+  {
+    "id": "scottish-fa",
+    "name": "Scottish Football Association",
+    "founded": "1873-03-13",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "ifab",
+        "from": "1886-06-02",
+        "to": null
+      }
+    ],
+    "seats": "Eight clubs listed as founders: Queen's Park, Clydesdale, Vale of Leven, Dumbreck, Third Lanark, Eastern, Granville, Kilmarnock (seven attended, Kilmarnock sent a letter). Later seats: null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1873-03-13",
+        "to": null,
+        "text": "Founders resolved clubs would 'subscribe for a challenge cup to be played for annually': the Scottish Cup.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_Association"
+        ]
+      },
+      {
+        "power": "professionalism",
+        "from": null,
+        "to": null,
+        "text": "Scottish Cup entries to the FA Cup stopped in 1887 'due to hostility towards professionalism'; Wikipedia says Scottish football 'became officially professional in 1893' (560 players registered), subject unclear; SFA relaxed 'home-based player only rule' in 1896. SFA's own rule wording not printed.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_football_in_Scotland"
+        ]
+      },
+      {
+        "power": "discipline",
+        "from": "1890-04-30",
+        "to": null,
+        "text": "Renton expelled after five games of the first Scottish League season for playing St Bernard's (found guilty of concealed professionalism); Renton won in the Court of Session and were restored (who expelled them is not stated: SFA/SFL not distinguished).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_Association",
+      "https://en.wikipedia.org/wiki/History_of_football_in_Scotland",
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "notes": "Committee, AGM, council rules not on pages read: null. Core id scottish-fa."
+  },
+  {
+    "id": "fa-wales",
+    "name": "Football Association of Wales",
+    "founded": "1876-02-02",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "ifab",
+        "from": "1886-06-02",
+        "to": null
+      }
+    ],
+    "seats": "Not printed for 1876-1900 (council of nineteen is the present day): null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1877-01-01",
+        "to": null,
+        "text": "Ran the inaugural Welsh Cup in 1877; no national league because of the north-south divide.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ],
+    "notes": "First meeting 2 February 1876 at Wynnstay Arms Hotel, Wrexham, convened to arrange the match against Scotland; name 'Football Association of Wales' agreed at May 1876 meeting at Wynnstay Arms, Ruabon (day not printed). Llewelyn Kenrick first chairman and hon. secretary; in 1897 secretary charged with fraud, Kenrick returned briefly. IFAB affiliation 1886 (infobox). Founders not listed. Core id fa-wales."
+  },
+  {
+    "id": "irish-fa",
+    "name": "Irish Football Association",
+    "founded": "1880-11-18",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "ifab",
+        "from": "1886-06-02",
+        "to": null
+      }
+    ],
+    "seats": "Seven founding clubs, mostly Belfast: Alexander, Avoniel, Cliftonville, Distillery, Knock, Moyola Park, Oldpark. Later seats: null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1880-11-18",
+        "to": null,
+        "text": "First decision was to form an annual challenge cup (Irish Cup).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irish_Football_Association"
+        ]
+      },
+      {
+        "power": "laws",
+        "from": "1890-06-02",
+        "to": null,
+        "text": "Put William McCrum's penalty-kick idea to the 1890 IFAB meeting; deferred (staged).",
+        "sources": [
+          "docs/data/staging/era/events.json#ifab-1890-mccrum-penalty-deferred"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "Page read does not cover name changes ('Irish Football Association Ltd'), professionalism, County Antrim FA, committee. IFAB affiliation 1886 (infobox). Core id irish-fa."
+  },
+  {
+    "id": "football-league",
+    "name": "The Football League",
+    "founded": "1888-04-17",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": "1888-04-17",
+        "to": null
+      }
+    ],
+    "seats": "Founder members twelve clubs: Accrington, Aston Villa, Blackburn Rovers, Bolton Wanderers, Burnley, Derby County, Everton, Notts County, Preston North End, Stoke, West Bromwich Albion, Wolverhampton Wanderers. Per-club votes and management committee composition not printed on pages read: null. Staged: McGregor chairman of management committee until 1892, then honorary president 1892-94; Sudell hon. treasurer first years, Lockett secretary (staged league-1892-mcgregor-president-lockett-treasurer).",
+    "majorityRule": "Not printed. Staged 1891 ballot shows club votes (e.g. Accrington 8, Aston Villa 8, Darwen 7) but no majority rule found.",
+    "meetings": "Founding: 23 March 1888 Anderton's Hotel London (eve of FA Cup final; the Football League page also says 22 March per another page: dates conflict by one day), 17 April 1888 Royal Hotel Manchester. Annual meeting in May/June each year, day often not found: 13 May 1892, 31 May 1893, 25 May 1900 (staged).",
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1888-09-08",
+        "to": null,
+        "text": "League season began 8 September 1888; name chosen by majority vote after Sudell proposed 'The Football League' (McGregor had proposed 'Association Football Union').",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League",
+          "https://en.wikipedia.org/wiki/Football_League_Second_Division"
+        ]
+      },
+      {
+        "power": "promotion",
+        "from": "1888-09-08",
+        "to": null,
+        "text": "Bottom club(s) had to reapply for election: re-election system; test matches between First and Second Division clubs 1892-98, abolished 1898 after Burnley-Stoke 0-0.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League",
+          "https://en.wikipedia.org/wiki/Football_League_Second_Division",
+          "docs/data/staging/era/events.json#league-1893-first-test-matches"
+        ]
+      },
+      {
+        "power": "wages",
+        "from": "1893-06-01",
+        "to": null,
+        "text": "One secondary article says the League first restricted pay in 1893 to 140 pounds a year with optional close-season payments capped at 1 pound a week: not found in a primary page.",
+        "sources": [
+          "docs/data/staging/era/events.json#league-1893-wage-guideline-140-pounds"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "season": "1888-89",
+        "members": [
+          "Accrington",
+          "Aston Villa",
+          "Blackburn Rovers",
+          "Bolton Wanderers",
+          "Burnley",
+          "Derby County",
+          "Everton",
+          "Notts County",
+          "Preston North End",
+          "Stoke",
+          "West Bromwich Albion",
+          "Wolverhampton Wanderers"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League"
+        ],
+        "note": "names as printed, not club ids"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Second_Division",
+      "docs/data/staging/era/events.json#league-1888-royal-hotel-meeting"
+    ],
+    "notes": "Management committee composition, AGM rules, transfer rules: not on pages read, null. Wikipedia Second Division page: 22 March 1888 London meeting; Football League page: 23 March at Anderton's Hotel: dates conflict. 1892: League absorbed Alliance as Second Division (resolved 23 March 1892 at a Birmingham meeting, staged). Core id football-league."
+  },
+  {
+    "id": "football-alliance",
+    "name": "Football Alliance",
+    "founded": "1889-05-01",
+    "dissolved": "1892-05-01",
+    "parents": [],
+    "seats": "Founding: nine clubs agreed; Wikipedia names eight bolded (Birmingham St George's, Bootle, Darwen, Grimsby Town, Newton Heath, Small Heath, Sunderland Albion, The Wednesday), ninth not named. Crewe Alexandra, Nottingham Forest, Walsall Town Swifts elected later. Officers: John Holmes president, Harry Mitchell (Mitchell St George's) chairman with a casting vote that settled Long Eaton Rangers v Witton.",
+    "majorityRule": null,
+    "meetings": "May 1889 meeting at Midland Hotel, Derby arranged fixtures (Wikipedia). Annual election: bottom four re-elected except Long Eaton Rangers replaced by Stoke (1890).",
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1889-09-01",
+        "to": "1892-05-01",
+        "text": "Ran the Alliance league 1889-90 to 1891-92, first called Northern Counties League.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Alliance"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "season": "1891-92",
+        "members": [
+          "ardwick",
+          "birmingham-st-georges",
+          "bootle",
+          "burton-swifts",
+          "crewe-alexandra",
+          "grimsby-town",
+          "lincoln-city",
+          "newton-heath",
+          "nottingham-forest",
+          "small-heath",
+          "walsall-town-swifts",
+          "sheffield-wednesday"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+        ],
+        "note": "walsall-town-swifts is not a staged/core club id (core has 'walsall'); the page prints twelve clubs, The Wednesday = sheffield-wednesday id"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "docs/data/staging/era/events.json#press-1889-football-alliance-formed"
+    ],
+    "notes": "Founding day not printed; 'founded' 1889-05-01 is the staged placeholder (certainty season), 'dissolved' likewise (1892 merger into League Second Division, 23 March 1892 resolution staged). Bootle and others failed election to the League in 1890. Stoke joined Alliance for 1890-91."
+  },
+  {
+    "id": "scottish-football-league",
+    "name": "Scottish Football League",
+    "founded": "1890-04-30",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "scottish-fa",
+        "from": "1890-04-30",
+        "to": null
+      }
+    ],
+    "seats": "Eleven founder members: Abercorn, Cambuslang, Celtic, Cowlairs, Dumbarton, Heart of Midlothian, Rangers, Renton, St Mirren, Third Lanark, Vale of Leven; St Bernard's not elected. Thirteen clubs invited by Renton's secretary in March 1890; all accepted except Queen's Park (fear professionalism squeezes small clubs) and Clyde. Votes/committee: null.",
+    "majorityRule": "Not printed. Promotion to the 1893 second tier initially decided by club ballot; automatic promotion not until 1922.",
+    "meetings": "Inaugurated 30 April 1890 (day and venue of meeting: venue null). Annual meeting calendar not printed.",
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1890-08-16",
+        "to": null,
+        "text": "Ran the league; Dumbarton and Rangers joint champions of the first season after drawn play-off.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_League",
+          "https://en.wikipedia.org/wiki/History_of_football_in_Scotland"
+        ]
+      },
+      {
+        "power": "promotion",
+        "from": "1893-06-01",
+        "to": null,
+        "text": "Second division formed 1893 admitting Scottish Football Alliance clubs; promotion by ballot.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "season": "1890-91",
+        "members": [
+          "abercorn",
+          "cambuslang",
+          "celtic",
+          "cowlairs",
+          "dumbarton",
+          "heart-of-midlothian",
+          "rangers",
+          "renton",
+          "st-mirren",
+          "third-lanark",
+          "vale-of-leven"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ]
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "docs/data/staging/era/events.json#press-1890-scottish-league-formed"
+    ],
+    "notes": "Name 'Scottish Football League' printed; president and management committee not on page read. Renton expelled after five games and reinstated via Court of Session. Six founder members left before 1900."
+  },
+  {
+    "id": "southern-league",
+    "name": "Southern Football League",
+    "founded": "1894-01-01",
+    "dissolved": null,
+    "parents": [],
+    "seats": "Sixteen founder members printed. Division One: Chatham, Clapton, Ilford, Luton Town, Millwall Athletic, Reading, Royal Ordnance Factories, 2nd Scots Guards (withdrew, replaced by Southampton St Mary's), Swindon Town. Division Two: Bromley, Chesham, Maidenhead, New Brompton, Old St Stephen's, Sheppey United, Uxbridge. Votes null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1894-09-01",
+        "to": null,
+        "text": "League of professional and amateur clubs, founded on Millwall Athletic's initiative; planned as one division, became two.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southern_Football_League",
+          "docs/data/staging/era/events.json#press-1894-southern-league-founded"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "season": "1894-95",
+        "members": [
+          "millwall-athletic",
+          "clapton",
+          "ilford",
+          "luton-town",
+          "reading",
+          "swindon-town"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southern_Football_League"
+        ],
+        "note": "only founders with staged/core ids; the other founders are listed in seats by name"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "docs/data/staging/era/events.json#press-1894-southern-league-founded"
+    ],
+    "notes": "Founding day/month and meeting not printed (founded date is a placeholder, year only). Relation to the FA not stated. An earlier Woolwich Arsenal attempt failed against the London FA. Southern Alliance 1892 was a separate amateur league that folded."
+  },
+  {
+    "id": "midland-league",
+    "name": "Midland Football League",
+    "founded": "1889-01-01",
+    "dissolved": "1982-01-01",
+    "parents": [],
+    "seats": "Eleven clubs in the first season from six counties; names not on the page read: null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1889-09-01",
+        "to": null,
+        "text": "League; champions 1889-1900 printed: Lincoln City 1889-90, Gainsborough Trinity 1890-91, Rotherham Town 1891-93, Burton Wanderers 1893-94, Loughborough 1894-95, Kettering 1895-96, Doncaster Rovers 1896-97 and 1898-99, Mexborough 1897-98, Kettering 1899-1900.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+    ],
+    "notes": "Founded 'in 1889'; dissolved 1982 merging into Northern Counties East League (day/month not printed; dates are year placeholders). Closed once in 1960 and re-formed 1961 as Midland Counties League. Derby County first league club to place a reserve side, 1894-95."
+  },
+  {
+    "id": "northern-league",
+    "name": "Northern League",
+    "founded": "1889-01-01",
+    "dissolved": null,
+    "parents": [],
+    "seats": "Ten clubs in first season, professional and amateur, not named on the page read: null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1889-09-01",
+        "to": null,
+        "text": "League; champions: Darlington St Augustine's 1889-90, Middlesbrough Ironopolis three straight in the early 1890s. Two divisions 1897 to 1900.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Northern_League_(football)"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_League_(football)"
+    ],
+    "notes": "Article titled Northern Football League. Amateur-only from 1906 (professional section split 1905). Founding day, founders and any link with the 1888 Northern Football Association not on page read. Date is a year placeholder."
+  },
+  {
+    "id": "lancashire-fa",
+    "name": "Lancashire Football Association",
+    "founded": "1878-09-28",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": "Today the county is divided into nine areas, each with one member on the LFA council; 1878 seat rule not printed: null.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Football_Association"
+    ],
+    "notes": "Formed 28 September 1878 at The Volunteer Inn, Bromley Cross. Date of affiliation to the FA not printed. Founders not listed. Also called Lancashire County FA."
+  },
+  {
+    "id": "birmingham-county-fa",
+    "name": "Birmingham County Football Association",
+    "founded": "1875-01-01",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": null,
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1875-09-01",
+        "to": null,
+        "text": "Birmingham Senior Cup dating to 1875/76.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_County_Football_Association"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_County_Football_Association"
+    ],
+    "notes": "Originally named 'Birmingham District and Counties Football Association' (rename date not printed). Formed 1875 after a request from 10 local teams (day not printed; date is a year placeholder). First president Charles Crump, first secretary John Campbell Orr. Brief says 'Birmingham & District/Staffordshire': Staffordshire is a separate row."
+  },
+  {
+    "id": "staffordshire-fa",
+    "name": "Staffordshire Football Association",
+    "founded": "1877-01-01",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": null,
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_County_Football_Association"
+    ],
+    "notes": "Infobox year 1877 only; page is a stub with no history. Senior Cup not mentioned."
+  },
+  {
+    "id": "sheffield-and-hallamshire-fa",
+    "name": "Sheffield and Hallamshire County Football Association",
+    "founded": "1867-01-01",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": "1871-01-01",
+        "to": null
+      }
+    ],
+    "seats": "Rival 'Sheffield New' body formed 1877 in protest at a membership rule: rule not printed.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "laws",
+        "from": "1867-03-06",
+        "to": "1878-01-01",
+        "text": "Member teams played under the Sheffield Rules until 1878 when they were merged with the FA's rules; own first rules issued 6 March 1867.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
+        ]
+      },
+      {
+        "power": "competition",
+        "from": "1876-09-01",
+        "to": null,
+        "text": "Sheffield Association Challenge Cup began 1876-77 (Wednesday first winners).",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
+    ],
+    "notes": "Names: Sheffield Football Association (1867; Harry Chambers of Sheffield FC first president), rival 'Sheffield New' 1877 became the Hallamshire FA, the two merged at end of 1886-87 as Sheffield and Hallamshire. Exact dates of renaming not printed. FA affiliation 1871 (infobox). Founded date year placeholder (end of January 1867 per text)."
+  },
+  {
+    "id": "northumberland-fa",
+    "name": "Northumberland Football Association",
+    "founded": "1883-05-11",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": "Founding meeting 11 May 1883, 40 clubs at the Alexandra Hotel, Newcastle.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Football_Association"
+    ],
+    "notes": "Joint Durham and Northumberland FA existed from 1879. 1888 'country clubs' formed the rival Northern Football Association, based in Morpeth, short-lived after the FA refused to recognise it. Aleck Peters first secretary; Lord Bishop of Newcastle first president."
+  },
+  {
+    "id": "durham-fa",
+    "name": "Durham County Football Association",
+    "founded": "1883-05-25",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "football-association",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": "Nine clubs met at Three Tuns Hotel, Durham City.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": null,
+        "to": null,
+        "text": "Durham Challenge Cup: 18 clubs in the second season, described as 'the only county cup competition in the country at that time'.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Durham_County_Football_Association"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_County_Football_Association"
+    ],
+    "notes": "Wikipedia gives both 25 March 1883 (lead) and 25 May 1883 (history): conflict, 25 May stored with low confidence. Split from the joint 1879 body because of travel problems."
+  },
+  {
+    "id": "glasgow-fa",
+    "name": "Glasgow Football Association",
+    "founded": "1883-03-06",
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "scottish-fa",
+        "from": "1883-03-06",
+        "to": null
+      }
+    ],
+    "seats": "Seven founders on 6 March 1883; six named: Rangers, Clyde, Queen's Park, Northern, Partick, Pollokshields Athletic. Thirteen clubs by end 1883.",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [
+      {
+        "power": "competition",
+        "from": "1888-01-01",
+        "to": null,
+        "text": "Glasgow Cup first contested 1888.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Glasgow_Football_Association"
+        ]
+      },
+      {
+        "power": "internationals",
+        "from": "1883-03-06",
+        "to": null,
+        "text": "Took over management of Glasgow's representative team (Glasgow v Sheffield challenge matches 1874-1960); before 1883 the SFA selected that team.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Glasgow_Football_Association"
+        ]
+      }
+    ],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Football_Association"
+    ],
+    "notes": "Formed to compete with the older Edinburgh Association (1877). Seventh founder not named."
+  },
+  {
+    "id": "east-of-scotland-fa",
+    "name": "East of Scotland Football Association",
+    "founded": null,
+    "dissolved": null,
+    "parents": [
+      {
+        "id": "scottish-fa",
+        "from": null,
+        "to": null
+      }
+    ],
+    "seats": null,
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [],
+    "memberships": [],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NOT RESEARCHED: Wikipedia pages tried (East_of_Scotland_Football_Association, Edinburgh_Football_Association) returned 404. Glasgow FA page mentions an 'Edinburgh Association (1877)': not matched to this body, no fact stored. Name, founding and affiliation all null."
+  },
+  {
+    "id": "northern-fa",
+    "name": "Northern Football Association",
+    "founded": "1888-01-01",
+    "dissolved": null,
+    "parents": [],
+    "seats": "'Country clubs' (Northumberland, 1888).",
+    "majorityRule": null,
+    "meetings": null,
+    "powers": [],
+    "memberships": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Football_Association"
+    ],
+    "notes": "Rival body formed 1888 by Northumberland 'country clubs', based in Morpeth, 'short-lived' after the FA in London refused to recognise it. No dates beyond 1888, no source beyond one sentence; extra row because it is a governing-body conflict with the FA."
+  }
+]
