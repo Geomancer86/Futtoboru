@@ -30,3 +30,7 @@ Method: sum the CSV rows, count each awarded fixture as a played goalless win to
 ## Next
 - Date the rows from per-club season pages (Linfield, Glentoran, Cliftonville, Distillery on Wikipedia/clubs' archives) or a Belfast press archive that the fetch tool can read.
 - Resolve the three goal conflicts with the Irish League Archive per-match pages when the fetch tool can reach them.
+
+## Fold (R-473, 2026-12-03)
+- `incoming/R-473/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
