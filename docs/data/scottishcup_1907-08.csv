@@ -1,0 +1,40 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdeen,albion-rovers,5,3,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,airdrieonians,dundee,0,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,celtic,peebles-rovers,4,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,dumfries,motherwell,0,4,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,dunblane,elgin-city-fc,8,3,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,falkirk,rangers,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,galston,uphall-1892,6,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,heart-of-midlothian,st-johnstone,4,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,hibernian,abercorn,5,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,kilmarnock,hamilton-academical,2,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,greenock-morton,vale-of-atholl,7,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,partick-thistle,boness,4,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,ayr-parkhouse,7,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,raith-rovers,inverness-thistle,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-bernards,queens-park,1,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-mirren,third-lanark,3,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,queens-park,st-bernards,1,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R1r,,rangers,falkirk,4,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R1r2,,queens-park,st-bernards,1,0,,Cathkin Park,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R2,,aberdeen,dundee,0,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,heart-of-midlothian,port-glasgow-athletic,4,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,hibernian,greenock-morton,3,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,kilmarnock,dunblane,3,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,motherwell,st-mirren,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,partick-thistle,raith-rovers,1,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,queens-park,galston,6,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,rangers,celtic,1,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,dundee,aberdeen,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R2r,,raith-rovers,partick-thistle,2,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R2r,,st-mirren,motherwell,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+R2r2,,aberdeen,dundee,3,1,,Hampden Park,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed
+QF,,aberdeen,queens-park,3,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,hibernian,kilmarnock,0,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,raith-rovers,celtic,0,3,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,st-mirren,heart-of-midlothian,3,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+SF,1908-03-21,aberdeen,celtic,0,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;date printed on the page
+SF,1908-03-28,kilmarnock,st-mirren,0,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;date printed on the page
+SFr,1908-04-11,st-mirren,kilmarnock,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;date printed on the page
+F,1908-04-18,celtic,st-mirren,5,1,58000,"Hampden Park, Glasgow","https://en.wikipedia.org/wiki/1907%E2%80%9308_Scottish_Cup;referee J. Ferguson; Bennett 2, Quinn, Hamilton, Somers (Celtic); Cunningham (St Mirren); date printed on the page"
