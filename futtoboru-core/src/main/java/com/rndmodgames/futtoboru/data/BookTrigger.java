@@ -38,7 +38,9 @@ public class BookTrigger implements Serializable {
         /** A frozen ground. */
         FROZEN_GROUND(false),
         /** A man hurt or gone off. */
-        MAN_HURT(false);
+        MAN_HURT(false),
+        /** TAC-14: the other side's most dangerous man has scored or had two shots (a man to mark). */
+        DANGER_MAN_UNMARKED(false);
 
         private final boolean minute;
 

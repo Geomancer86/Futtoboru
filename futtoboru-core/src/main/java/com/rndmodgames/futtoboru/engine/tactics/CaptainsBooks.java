@@ -124,9 +124,14 @@ public final class CaptainsBooks {
      *
      * @param againstWind it plays the second half against the wind
      * @param manHurt     a man of it was hurt by the break
+     * @param dangerMan   TAC-14: the other side's most dangerous man has scored (the instant result knows goals only)
      */
     public record Situation(int goalsFor, int goalsAgainst, boolean againstWind, boolean heavyGround,
-            boolean frozenGround, boolean manHurt) {
+            boolean frozenGround, boolean manHurt, boolean dangerMan) {
+        public Situation(int goalsFor, int goalsAgainst, boolean againstWind, boolean heavyGround,
+                boolean frozenGround, boolean manHurt) {
+            this(goalsFor, goalsAgainst, againstWind, heavyGround, frozenGround, manHurt, false);
+        }
     }
 
     /**
@@ -160,6 +165,7 @@ public final class CaptainsBooks {
             case HEAVY_GROUND -> s.heavyGround();
             case FROZEN_GROUND -> s.frozenGround();
             case MAN_HURT -> s.manHurt();
+            case DANGER_MAN_UNMARKED -> s.dangerMan();
         };
     }
 
@@ -234,6 +240,19 @@ public final class CaptainsBooks {
             acted.add(t);
         }
         return new AtInterval(true, word, tactic, call, acted);
+    }
+
+    /**
+     * TAC-14: the plan a book slot of a TACTIC order stands for ({@code CaptainBook.CHASING} / {@code HOLDING}), the
+     * club's library tactic the sheet's book names; null for the plan slot, a missing plan or no club (the ledger and
+     * familiarity count a switch under the tactic actually played).
+     */
+    public static Tactic planOfSlot(Club club, TeamSheet sheet, int slot) {
+        CaptainsBook book = sheet != null ? sheet.getCaptainsBook() : null;
+        if (club == null || book == null || (slot != CaptainBook.CHASING && slot != CaptainBook.HOLDING)) {
+            return null;
+        }
+        return TacticLibrary.find(club, slot == CaptainBook.CHASING ? book.getChasingId() : book.getHoldingId());
     }
 
     // ------------------------------------------------------------------------------------ the short lists
