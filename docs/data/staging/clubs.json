@@ -73797,5 +73797,338 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup"
     ],
     "notes": "R-481 (unverified): Clydebank; formed 17 January 1888; Hamilton Park (lost end of 1892); last match 1893-94, scratched from the 1894-95 Scottish Cup, dissolved 1895. Separate from the staged table-only `clydebank` (formed 1914). Scottish Cup ties in 1888-89 (1), 1889-90 (1), 1890-91 (5), 1891-92 (5), 1892-93 (1) (rows; the CSV slug `clydebank` is repointed here)."
+  },
+  {
+    "id": "4th-vb-scottish-rifles",
+    "name": "4th VB Scottish Rifles",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): 4th Volunteer Battalion Scottish Rifles, as printed; grounds printed Cyprus Park (Shettleston), Maxwell Park, Gourlay Park (Glasgow); Scottish Cup 1893-94 (P1, P2), 1894-95 (P1). Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "6th-galloway-rv",
+    "name": "6th Galloway RV",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): 6th Galloway Rifle Volunteers, as printed; Scottish Cup 1893-94, 1894-95 (P1), 1897-98 (R1). No ground printed. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "argyll-and-sutherland-highlanders",
+    "name": "Argyll and Sutherland Highlanders",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): regimental side; Scottish Cup 1893-94 P1 (ground printed Volunteer Park, Armadale). The English Wikipedia title \"Argyll and Sutherland Highlanders F.C.\" redirects to the article \"93rd Highland Regiment F.C.\" (founded 1872 as a rugby club, ground varied with stationing); this lane links by that redirect only and does not state that the 1893-94 side is that club. Distinct from the staged `1st-argyll-rv`/`10th-argyll-rv`. confidence placeholder."
+  },
+  {
+    "id": "barholm-rovers",
+    "name": "Barholm Rovers",
+    "country": "scotland",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barholm_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Creetown (printed ground Barholm Park, Creetown); article: Barholm Rovers F.C., Creetown, Dumfries and Galloway, founded 1884, dissolved 1905, Cassencarrie Park 1884-94 then Barholm Park 1894-1905. Scottish Cup 1893-94 and 1894-95 (P1)."
+  },
+  {
+    "id": "black-watch",
+    "name": "Black Watch",
+    "country": "scotland",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Watch_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): the Scottish regimental side (not the staged `black-watch-belfast`); article: Black Watch F.C., football side of the 3rd Battalion of the Royal Regiment of Scotland, founded 1876, ground varied according to stationing. Scottish Cup 1893-94 (P1 to P3, grounds printed Hamilton, Glasgow, Coatbridge, Edinburgh)."
+  },
+  {
+    "id": "blantyre",
+    "name": "Blantyre",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/Blantyre_Victoria_F.C."
+    ],
+    "notes": "R-492 (unverified): Blantyre (the name states the town); Scottish Cup 1895-96 R1, 1896-97 R1/R2. Not the later Blantyre Victoria (a different name; its article, founded 1890, names no club called plain Blantyre). Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "bridge-of-weir",
+    "name": "Bridge of Weir",
+    "country": "scotland",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Weir_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Bridge of Weir F.C., village of Bridge of Weir, Renfrewshire, founded 1887, dissolved 1902, Crofthead Park. Scottish Cup 1893-94, 1894-95 (P1)."
+  },
+  {
+    "id": "carfin",
+    "name": "Carfin",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carfin_Shamrock_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Carfin, Lanarkshire (printed ground Byres Knowe Park, Carfin). The article Carfin Shamrock F.C. says that after a split the clubs merged under the name Carfin at the Byresknowes ground (about 1894) and that the club was struck off in 1895; this record is that merged side, Scottish Cup 1894-95 (P1, P2). The staged `carfin-shamrock` and `carfin-hibernians` stay separate records."
+  },
+  {
+    "id": "cartvale-1892",
+    "name": "Cartvale",
+    "country": "scotland",
+    "founded": 1892,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cartvale_F.C._(1892)",
+      "https://en.wikipedia.org/wiki/Cartvale_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Cartvale F.C. (1892), Busby, East Renfrewshire, founded 1892 as Busby Victoria, dissolved 1909, Cartsbridge Park; \"a constant entrant to the Scottish Cup from 1892 to 1909\". The 1893-95 cup rows (ground printed Cartsbridge Park, Busby) are linked here, because the earlier Cartvale (1878-c.1890, same ground) had wound up by 1890; the article gives no organisational link between the two. The earlier club has no record here. Dated id: the cup slug `cartvale` is repointed to this id."
+  },
+  {
+    "id": "cathcart-volunteers",
+    "name": "Cathcart Volunteers",
+    "country": "scotland",
+    "founded": 1893,
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Cathcart, Renfrewshire (printed ground Hazelwood Park, Cathcart); list entry: founded 1893, dissolved 1895, Hazelwood Park. Scottish Cup 1893-94 P1, 1894-95 P1."
+  },
+  {
+    "id": "dumfries-hibernians",
+    "name": "Dumfries Hibernians",
+    "country": "scotland",
+    "founded": 1897,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumfries_Hibernians_F.C.",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): article: Dumfries Hibernians F.C., Dumfries, founded 1897, dissolved 1901, Castledykes Park. Scottish Cup 1897-98 R1 (the only season in the cup files)."
+  },
+  {
+    "id": "dunach",
+    "name": "Dunach",
+    "country": "scotland",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): list entry: Dunach F.C., Oban, Argyllshire, founded 1889, dissolved 1894, ground Kilmore (printed ground Mossfield Park, Oban). Scottish Cup 1893-94 P1, P2."
+  },
+  {
+    "id": "duncrub-park",
+    "name": "Duncrub Park",
+    "country": "scotland",
+    "founded": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncrub_Park_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Duncrub Park F.C., village of Dunning, Perthshire, founded 1885, dissolved 1910, Croft Park; no later club of the name. Scottish Cup 1894-95 P1, 1896-97 R1."
+  },
+  {
+    "id": "fairfield",
+    "name": "Fairfield",
+    "country": "scotland",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fairfield_F.C._(Scotland)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): article: Fairfield F.C. (Scotland), Govan, Glasgow, founded 1884, expelled from the SFA August 1894, Argyle Park (Lorne Park earlier); entered the cup from 1889-90, and in 1891-92 to 1893-94 withdrew before playing a tie (the 1892-93 and 1893-94 rows are walkovers). NOT the English `fairfield-droylsden` (Fairfield, Droylsden, 1886-1897)."
+  },
+  {
+    "id": "fraserburgh-wanderers",
+    "name": "Fraserburgh Wanderers",
+    "country": "scotland",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): Fraserburgh (the name states the town); list entry: founded 1890, dissolved 1905, ground Bellslea Park (the cup page prints Chanonry Grounds, Aberdeen for the tie). Scottish Cup 1893-94 P1."
+  },
+  {
+    "id": "gaelic",
+    "name": "Gaelic",
+    "country": "scotland",
+    "founded": 1894,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaelic_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Gaelic F.C., Coatdyke, Coatbridge, founded August 1894, dissolved 1895, Cliftonhill (\"the Irishmen\"). Scottish Cup 1894-95 P1 (tie printed at New Monkland, Airdrie)."
+  },
+  {
+    "id": "garlieston",
+    "name": "Garlieston",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/Garlieston_F.C."
+    ],
+    "notes": "R-492 (unverified): Garlieston (the name states the village, Wigtownshire). Scottish Cup 1894-95 P1. The Wikipedia article Garlieston F.C. is a club founded 1926 (dissolved 1939), so it is NOT this club; no article for the 1894 side was found. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "gordon-highlanders",
+    "name": "Gordon Highlanders",
+    "country": "scotland",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Highlanders_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): the Scottish regimental side (not the staged `gordon-highlanders-belfast`); article: Gordon Highlanders F.C., football side of the regiment, founded 1884, dissolved 1939, ground varied according to stationing. Scottish Cup 1894-95 P1 (ground printed Hyde Park, Glasgow)."
+  },
+  {
+    "id": "grasshoppers",
+    "name": "Grasshoppers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Scottish Cup 1893-94 P1, 1894-95 P1; grounds printed Slamannan, Grangemouth, Bonnybridge. Not the staged Grasshopper Club Zurich. No article read. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "hawthorn",
+    "name": "Hawthorn",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/List_of_minor_Scottish_Cup_entrants_(1873%E2%80%931894)"
+    ],
+    "notes": "R-492 (unverified): printed ground Cattofield, Aberdeen (Scottish Cup 1893-94 P1). The list of minor entrants has a Hawthorn (founded 1888, dissolved 1896, ground \"the Links\", no place given); it is not stated that the two are the same, so no founding year is set. Not the Melbourne club. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "kelso",
+    "name": "Kelso",
+    "country": "scotland",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelso_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Kelso F.C., Kelso, Roxburghshire, founded 1889 (the rugby club formed the association side in 1890), dissolved 1914, Springwood Park (the ground printed for the 1894-95 tie); did not re-emerge after the First World War. The earlier Kelso Athletic is not stated to be the same club. Scottish Cup 1894-95 P1."
+  },
+  {
+    "id": "kilsyth-hibernians",
+    "name": "Kilsyth Hibernians",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/Smithstone_Hibs_F.C."
+    ],
+    "notes": "R-492 (unverified): Kilsyth (the name states the town); printed ground Haugh Park, Kilsyth. The English Wikipedia title \"Kilsyth Hibernians F.C.\" returned the article Smithstone Hibs F.C. (Kilsyth, founded 1889, dissolved 1897, Haugh Park; sometimes \"Smithstone Hibernian\"); the staged `smithstone-hibs` is that record. Not stated here whether the cup side is that club; kept apart. Scottish Cup 1893-94 P1, 1894-95 P1. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "kilwinning-eglinton",
+    "name": "Kilwinning Eglinton",
+    "country": "scotland",
+    "founded": 1893,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilwinning_Eglinton_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Kilwinning Eglinton F.C., Kilwinning, Ayrshire, founded 1893, dissolved 1936, Blacklands Park (\"the Furnacemen\"). Scottish Cup 1893-94 P1, 1894-95 P1."
+  },
+  {
+    "id": "loch-rangers",
+    "name": "Loch Rangers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lassodie_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): the article Lassodie F.C. (Lassodie, Fife; the staged `lassodie`) says the club was renamed Loch Rangers in August 1894 and moved to Kingseat, and was struck off in August 1895; the cup page prints the tie at Shamrock Park, Broxburn. This record is the name as printed (Scottish Cup 1894-95 P1); the link to `lassodie` rests on that article. confidence placeholder."
+  },
+  {
+    "id": "newton-thistle",
+    "name": "Newton Thistle",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Scottish Cup 1894-95 P1; ground printed Forthbank Park, Stirling. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "paisley-academicals",
+    "name": "Paisley Academicals",
+    "country": "scotland",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley_Academical_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Paisley Academical F.C., Paisley, Renfrewshire, founded 1890, dissolved 1953, Greenlaw Park (the ground printed for the tie). Scottish Cup 1893-94 P1, 1894-95 P1 to P3. Linked by the name and ground."
+  },
+  {
+    "id": "paisley-celtic",
+    "name": "Paisley Celtic",
+    "country": "scotland",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley_Celtic_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): article: Paisley Celtic F.C., Paisley, founded 1890 as Cartvale (playing as Paisley Celtic by April 1892), dissolved 1896, Celtic Park (the ground printed for the tie). Scottish Cup 1893-94 P1, P2, 1894-95 P1, P2."
+  },
+  {
+    "id": "rob-roy",
+    "name": "Rob Roy",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds",
+      "https://en.wikipedia.org/wiki/Rob_Roy_F.C."
+    ],
+    "notes": "R-492 (unverified): grounds printed Balhousie Park and Recreation Grounds, Perth (Scottish Cup 1894-95 P1, P2). The Wikipedia article Rob Roy F.C. is a Callander club (1878-1900); the cup page does not say that is this side, so it is kept apart. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "thistle-lochmaben",
+    "name": "Thistle (Lochmaben)",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): \"Thistle\", printed ground Innerfield Park, Lochmaben (Scottish Cup 1893-94 P1 v 5th Kirkcudbright RV); the slug names the ground. A different club from `thistle-glasgow`. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
+  },
+  {
+    "id": "uphall-1892",
+    "name": "Uphall",
+    "country": "scotland",
+    "founded": 1892,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uphall_F.C._(1892)",
+      "https://en.wikipedia.org/wiki/Uphall_F.C.",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Cup"
+    ],
+    "notes": "R-492 (unverified): article: Uphall F.C. (1892), Uphall, West Lothian, formed 12 September 1892, struck off in August 1896, Crossgreen Park (the ground printed for the 1893-95 ties, formerly the Uphall Bluebell ground). Dated id: a second Uphall club existed 1907-09 (Uphall F.C.); the cup slug `uphall` is repointed here. Scottish Cup 1893-94 P1, 1894-95 P1, P2."
+  },
+  {
+    "id": "west-end",
+    "name": "West End",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Cup_preliminary_rounds"
+    ],
+    "notes": "R-492 (unverified): Scottish Cup 1894-95 P1; no ground printed, no place stated. The Dundee West End article (1880-86) is a different era and is not linked. Placeholder: name as printed on the Scottish Cup pages; no club article read; no founding year, confidence placeholder."
   }
 ]

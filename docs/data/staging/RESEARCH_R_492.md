@@ -16,3 +16,8 @@ Branch `ws/R-R-492`. Sources: English Wikipedia club articles, the "List of mino
 - 1894-95 SF Dundee 1-2 Renton NOT filled: the Dundee page prints 1-1 (16 Feb); score disagrees. Its replay (23 Feb) and second replay (9 Mar) are filled.
 - The Rangers 1896-97 page prints "1896" for every date (typo against its own final line 20 March 1897); the day/month fit the CSV, year taken from the season.
 - Not reached (no page read): Kilmarnock, St Bernard's, Third Lanark, Renton, Queen's Park, St Mirren, Raith, Morton, Abercorn pages; rows only involving those clubs remain undated.
+
+## Fold (R-492, 2026-12-04)
+- `incoming/R-492/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
