@@ -40,16 +40,6 @@
     "notes": "G-09: practice with the ball: about 1.5 hours of football in Villa's 1887 week; ball work light in Needham's 1901 routine; Watson let Liverpool see no ball all week in 1899. Everton practised on weekday evenings at Belmont Road (1888). Numbers are gameplay estimates. CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   },
   {
-    "id": "practice-combination",
-    "group": "technical",
-    "attributes": ["passing", "oneTwos"],
-    "condition": 4,
-    "injury": 0.0025,
-    "confidence": "estimate",
-    "sources": ["Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack: combination is 'the outcome of careful thought and constant practice'", "docs/design/RECRUITMENT_AND_TRIALS.md (R 2.1): August practice matches", "https://spartacus-educational.com/Fcoaching.htm"],
-    "notes": "TAC-06: practice the combination, a practice match among the club's own men at the plan in force; available from 1888. Builds tactical familiarity with the tactic in force (engine/team/Familiarity.SESSION_SHARE, a quarter of a match) and trains passing and one-twos like ball practice. condition and injury are gameplay estimates: ball practice's condition, a few more knocks (it is a match)."
-  },
-  {
     "id": "rest",
     "group": "rest",
     "attributes": [],
@@ -58,5 +48,15 @@
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm"],
     "notes": "G-09: a day off: rubbing down and baths 'according to condition' (6.3, 1899). No trained drift, no training injury, a little condition back. Numbers are gameplay estimates; Turkish and brine baths in 1880s football are not sourced (6.6 gap). CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
+  },
+  {
+    "id": "practice-combination",
+    "group": "technical",
+    "attributes": ["passing", "oneTwos"],
+    "condition": 4,
+    "injury": 0.0025,
+    "confidence": "estimate",
+    "sources": ["Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack: combination is 'the outcome of careful thought and constant practice'", "docs/design/RECRUITMENT_AND_TRIALS.md (R 2.1): August practice matches", "https://spartacus-educational.com/Fcoaching.htm"],
+    "notes": "TAC-06: practice the combination, a practice match among the club's own men at the plan in force; available from 1888. Builds tactical familiarity with the tactic in force (engine/team/Familiarity.SESSION_SHARE, a quarter of a match) and trains passing and one-twos like ball practice. condition and injury are gameplay estimates: ball practice's condition, a few more knocks (it is a match)."
   }
 ]

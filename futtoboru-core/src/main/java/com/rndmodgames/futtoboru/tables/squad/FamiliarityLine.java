@@ -27,8 +27,8 @@ public class FamiliarityLine extends VisTable {
         setName(NAME);
         left();
         Familiarity.Reading reading = Familiarity.reading(game, club, tactic);
-        add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("familiarity_heading")), "tip_familiarity_heading"))
-                .left().width(UiTheme.size("col.number"));
+        VisLabel heading = new VisLabel(LanguageModLoader.getValue("familiarity_heading"));
+        add(UiTooltips.tip(heading, "tip_familiarity_heading")).left().width(UiTheme.size("col.number"));
         VisLabel word = new VisLabel(LanguageModLoader.getValue(Familiarity.word(reading.overall()).key()));
         word.setName(WORD_NAME);
         VisTable cell = new VisTable();

@@ -9,7 +9,6 @@ import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -35,7 +34,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  * TAC-06, headless: the player's team sheet shows the Familiarity line on the tactics card at 1280x720 inside the
  * window, "new to it" at the start of a career, its word rising after matches at the plan; the hover names every layer.
  */
-@Tag("slow") // a new game: over 2 s
 class FamiliarityLineLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

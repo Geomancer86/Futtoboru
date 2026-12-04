@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * matches, the compiler's hook, the save round trip, the recorder (both sides, D31) and a seeded season: a constant
  * tactic becomes second nature while a side that switches every match never gets fluent.
  */
-@Tag("slow") // new games: over 2 s
+@Tag("slow") // new games: over 2 s cold
 class FamiliarityTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 9, 8, 15, 0);
