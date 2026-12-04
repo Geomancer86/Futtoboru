@@ -231,7 +231,7 @@ public class JobBoardScreenTable extends VisTable {
      */
     static VisTable standing(SaveGame game, Club observer, Club club) {
         ClubHearsay.Facts facts = ClubHearsay.factsOf(game, observer, club);
-        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(facts);
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(game, observer, club); // D60 P6: stature behind it
         VisTable cell = PerceptionCard.verdict(LanguageModLoader.getValue(ClubHearsay.wordKey(r)),
                 PerceptionStars.onScale(r, ClubHearsay.CUTS),
                 r.seen() ? com.rndmodgames.localization.GameFormat.integer(Math.round(r.centre())) : null, false);

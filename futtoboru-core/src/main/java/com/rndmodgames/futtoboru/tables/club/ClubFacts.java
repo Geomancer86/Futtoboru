@@ -79,6 +79,21 @@ final class ClubFacts {
         if (club.getYear() != null) {
             Cards.fact(table, t("club_founded"), club.getYear().toString());
         }
+        // D60 P6: the club's stature as a word and stars (the figure only with "Show figures", D46)
+        if (com.rndmodgames.futtoboru.engine.club.ClubStature.pointsOrNull(club) != null) {
+            Cards.fact(table, t("club_stature"), stature(club));
+        }
+    }
+
+    /** D60 P6 / D46: the club's stature as its word, the figure after it with "Show figures", and its stars */
+    static VisTable stature(Club club) {
+        double points = com.rndmodgames.futtoboru.engine.club.ClubStature.points(club);
+        VisTable cell = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                t(com.rndmodgames.futtoboru.engine.club.ClubStature.wordKey(
+                        com.rndmodgames.futtoboru.engine.club.ClubStature.of(club))),
+                com.rndmodgames.futtoboru.engine.club.ClubStature.stars(club),
+                com.rndmodgames.localization.GameFormat.integer(Math.round(points)), false);
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tipText(cell, t("club_stature_why"));
     }
 
     /** the ground card: name, capacity, built, value, ownership, land value or rent, total asset value; null without */

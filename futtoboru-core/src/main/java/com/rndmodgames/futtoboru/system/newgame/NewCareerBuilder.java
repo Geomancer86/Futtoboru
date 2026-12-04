@@ -582,6 +582,8 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(currentGame);
+        // Step 12b1a (D60 P6): every club's stature, from its standing signals on day one
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(currentGame, database().getGameData());
 
         // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
         // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here

@@ -162,7 +162,21 @@ public final class ClubHearsay {
 
     /** @return the standing of {@code club} as the secretary of {@code observer} hears it (observer null: no contact) */
     public static Perception.Range of(SaveGame game, Club observer, Club club) {
-        return of(factsOf(game, observer, club));
+        return withStature(of(factsOf(game, observer, club)), club);
+    }
+
+    /**
+     * D60 P6: a club with a stature has a true standing behind the hearsay: the range is centred on it and keeps the
+     * observer's spread (the facts he lacks still widen it; contact narrows it). A club with none, or one he knows
+     * nothing of, keeps the facts' own reading.
+     */
+    static Perception.Range withStature(Perception.Range r, Club club) {
+        Double stature = com.rndmodgames.futtoboru.engine.club.ClubStature.pointsOrNull(club);
+        if (r == null || !r.seen() || stature == null) {
+            return r;
+        }
+        double half = (r.hi() - r.lo()) / 2.0;
+        return Perception.seen((float) clamp(stature - half), (float) clamp(stature + half), stature.floatValue());
     }
 
     /**

@@ -113,6 +113,13 @@ public class Club implements Serializable {
     private SupportersMood supporters;
     private ClubRecords records;
 
+    /**
+     * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
+     * 20/40/60/80). Moved once a season at the rollover. Null in an older save: derived on load
+     * ({@code ClubStature.ensureAll}).
+     */
+    private Double stature;
+
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
     
@@ -478,6 +485,15 @@ public class Club implements Serializable {
     }
 
     /** AN-02: the club's record book, or null before its first competitive match (optional in saves). */
+    /** D60 P6: stature points 0-100; null = not set yet (read it through {@code ClubStature}). */
+    public Double getStature() {
+        return stature;
+    }
+
+    public void setStature(Double stature) {
+        this.stature = stature;
+    }
+
     public ClubRecords getRecords() {
         return records;
     }
