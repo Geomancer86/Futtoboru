@@ -41,7 +41,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li>a League match is rearranged by the League's rule (placeholder, D30): the first Monday-Thursday or Saturday at
  * least {@link #NOTICE_DAYS} ahead, not a cup day of the calendar, on which both clubs are free and rested (no match the
  * day before or after), before the league closes; no rested day: any free day; none at all: the first free day
- * after the closing (the fixture is never lost, so every pair still meets twice);</li>
+ * after the closing (the fixture is never lost, so every pair still meets twice; the season's edition then ends on
+ * that day);</li>
  * <li>a cup tie is played on the next day both clubs are free (not a Sunday), before the next round when it can;</li>
  * <li>a friendly is cancelled.</li>
  * </ul>
@@ -255,7 +256,47 @@ public final class Postponements {
         match.setPostponements(before + 1);
         match.setPostponedWhy(callOff.cause().id);
         match.setMatchDateTime(newDate);
+        if (match.getMatchType() == Match.LEAGUE_MATCH) {
+            stretchSeason(game, match, from, newDate);
+        }
         return new Postponed(match, callOff, today, newDate);
+    }
+
+    /**
+     * FIX-RED: a League match rearranged after its season's closing (no free day before it) still belongs to that
+     * season: the edition's end moves to the new day, so the season's table, its fixture count and the edition's
+     * matches all keep it (it used to fall outside the edition: the season counted one match short).
+     */
+    static void stretchSeason(SaveGame game, Match match, LocalDateTime from, LocalDateTime newDate) {
+        if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null || from == null) {
+            return;
+        }
+        for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
+            if (league == null || league.getEditions() == null || !lists(league, match.getHomeClubId())
+                    || !lists(league, match.getAwayClubId())) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getEndDate() != null && !from.isBefore(e.getStartDate())
+                        && !from.isAfter(e.getEndDate()) && newDate.isAfter(e.getEndDate())) {
+                    e.setEndDate(newDate.toLocalDate().atTime(23, 59));
+                    Log.info(Log.ENGINE_SCHEDULING, "Postponements", league.getName() + ": season stretched to "
+                            + newDate.toLocalDate() + " for rearranged match " + match.getId());
+                }
+            }
+        }
+    }
+
+    private static boolean lists(com.rndmodgames.futtoboru.data.League league, Long clubId) {
+        if (league.getLeagueClubs() == null || clubId == null) {
+            return false;
+        }
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && clubId.equals(c.getId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** True on a day the League's rule allows a rearranged match: Monday to Thursday or Saturday. */
