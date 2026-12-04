@@ -187,6 +187,12 @@ public class Match implements Serializable {
     /** FC-01c: the gate book's forecast, fixed when the fixture was agreed; null for older saves and other matches. */
     private ExpectedGate expectedGate;
 
+    /**
+     * FRIENDLY-MOTIVE: the bundle key of the one-line reason the committee arranged this friendly (naming the motive);
+     * null when the fixture was not motive-arranged, and for older saves.
+     */
+    private String motiveWhyKey;
+
     /** GATE-01: the admission charged on the last day of sale, in pounds; null before a ticket was sold and for older saves. */
     private java.math.BigDecimal admissionCharged;
 
@@ -609,6 +615,15 @@ public class Match implements Serializable {
 
     public void setFriendlyTerms(FriendlyTerms friendlyTerms) {
         this.friendlyTerms = friendlyTerms;
+    }
+
+    /** FRIENDLY-MOTIVE: the bundle key of why the committee arranged this friendly, or null. */
+    public String getMotiveWhyKey() {
+        return motiveWhyKey;
+    }
+
+    public void setMotiveWhyKey(String motiveWhyKey) {
+        this.motiveWhyKey = motiveWhyKey;
     }
 
     public java.math.BigDecimal getAdmissionCharged() {

@@ -173,6 +173,13 @@ public class Club implements Serializable {
     /** GATE-01: the admission chosen for each kind of home match; null until the club chooses (older saves, AI clubs). */
     private AdmissionChoice admissionChoice;
 
+    /**
+     * FRIENDLY-MOTIVE: the aim the secretary sets for auto-arranged friendlies ({@code earn_money} /
+     * {@code match_fitness}); null = no preference (the default, arranging unchanged). Optional on the save, so older
+     * saves load with none and {@code SAVE_VERSION} stays unchanged.
+     */
+    private String friendlyMotive;
+
     private Integer matchesPlayed = 0;
     private Integer matchesWon = 0;
     private Integer matchesDrawn = 0;
@@ -199,6 +206,15 @@ public class Club implements Serializable {
 
     public void setAdmissionChoice(AdmissionChoice admissionChoice) {
         this.admissionChoice = admissionChoice;
+    }
+
+    /** FRIENDLY-MOTIVE: the stored motive for auto-arranged friendlies, or null when none is set. */
+    public String getFriendlyMotive() {
+        return friendlyMotive;
+    }
+
+    public void setFriendlyMotive(String friendlyMotive) {
+        this.friendlyMotive = friendlyMotive;
     }
 
     public Long getId() {

@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.finances.GateBook;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyMotive;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -48,6 +49,9 @@ public class ArrangeFriendlyTable extends VisTable {
     /** The Saturdays behind the open select box (index 0 is "Choose a Saturday") */
     private final List<LocalDate> openDays = new ArrayList<>();
     private boolean refreshing;
+    /** FRIENDLY-MOTIVE: the aim the committee arranges friendlies for (No preference / Earn money / Match fitness). */
+    private final VisSelectBox<String> motiveSelectBox = new VisSelectBox<>();
+    private final VisLabel motiveNote = new VisLabel("", UiTheme.style("label.small"));
     private final VisLabel statusLabel = new VisLabel();
     /** FC-01c: what the fixture should bring at the gate, once the day and the ground are known */
     private final VisLabel expectedLabel = new VisLabel("", UiTheme.style("label.small"));
@@ -71,6 +75,27 @@ public class ArrangeFriendlyTable extends VisTable {
         VisLabel title = new VisLabel(text("arrange_friendly"));
         title.setFontScale(UiTheme.fontScale("subheading"));
         this.add(title).colspan(2).left().padBottom(UiTheme.space("xs"));
+
+        // FRIENDLY-MOTIVE: the aim the committee arranges friendlies for; "No preference" leaves arranging unchanged
+        motiveSelectBox.setItems(text("friendly_motive_none"), text("friendly_motive_money"),
+                text("friendly_motive_fitness"));
+        motiveSelectBox.setName("friendly-motive");
+        this.row();
+        this.add(fieldLabel("friendly_motive_label")).left().minWidth(UiTheme.size("col.number"));
+        this.add(motiveSelectBox).growX().minWidth(UiTheme.space("none"));
+        motiveSelectBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!refreshing) {
+                    applyMotive();
+                }
+            }
+        });
+        motiveNote.setWrap(true);
+        motiveNote.setName("friendly-motive-note");
+        motiveNote.setColor(UiTheme.color("text.muted"));
+        this.row();
+        this.add(motiveNote).colspan(2).left().growX();
 
         this.row();
         // UX-SWEEP: the label column is at least col.number wide and grows to its longest label (never clipped)
@@ -184,6 +209,28 @@ public class ArrangeFriendlyTable extends VisTable {
         VisLabel label = new VisLabel(text(key));
         label.setColor(UiTheme.color("text.secondary"));
         return label;
+    }
+
+    /** FRIENDLY-MOTIVE: stores the picked aim on the club; "No preference" (index 0) clears it. */
+    private void applyMotive() {
+        if (currentClub == null) {
+            return;
+        }
+        FriendlyMotive.Motive motive = motiveOf(motiveSelectBox.getSelectedIndex());
+        FriendlyMotive.set(currentClub, motive);
+        updateMotiveNote(motive);
+    }
+
+    private static FriendlyMotive.Motive motiveOf(int index) {
+        return index == 1 ? FriendlyMotive.Motive.EARN_MONEY
+                : index == 2 ? FriendlyMotive.Motive.MATCH_FITNESS : null;
+    }
+
+    private void updateMotiveNote(FriendlyMotive.Motive motive) {
+        String key = motive == FriendlyMotive.Motive.EARN_MONEY ? "friendly_motive_note_money"
+                : motive == FriendlyMotive.Motive.MATCH_FITNESS ? "friendly_motive_note_fitness"
+                        : "friendly_motive_note_none";
+        motiveNote.setText(text(key));
     }
 
     private Club selectedOpponent() {
@@ -317,6 +364,11 @@ public class ArrangeFriendlyTable extends VisTable {
                 : text("select_a_date"));
 
         refreshing = true;
+        // FRIENDLY-MOTIVE: reflect the club's stored aim in the picker (and keep the note in step)
+        FriendlyMotive.Motive motive = currentClub != null ? FriendlyMotive.motiveOf(currentClub) : null;
+        motiveSelectBox.setSelectedIndex(motive == FriendlyMotive.Motive.EARN_MONEY ? 1
+                : motive == FriendlyMotive.Motive.MATCH_FITNESS ? 2 : 0);
+        updateMotiveNote(motive);
         Club kept = selectedOpponent();
         opponents.clear();
         opponents.add(null);
