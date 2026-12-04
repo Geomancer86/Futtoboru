@@ -1,8 +1,8 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,1932-11-26,chester,rotherham-united,4,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,darlington,boston-town-1932,1,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1,1932-11-26,dartford,yeovil-and-petters-united,0,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1R,1932-12-01,yeovil-and-petters-united,dartford,4,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
+R1,1932-11-26,dartford,yeovil-town,0,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup NOTE PM (R-584 fold): id yeovil-town (Yeovil & Petters United merged into yeovil-town by R-584, one article)
+R1R,1932-12-01,yeovil-town,dartford,4,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup NOTE PM (R-584 fold): id yeovil-town (Yeovil & Petters United merged into yeovil-town by R-584, one article)
 R1,1932-11-26,barrow,south-shields,0,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,bristol-city,romford-1932,4,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,rochdale,stockport-county,0,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
@@ -42,7 +42,7 @@ R1R,1932-12-05,torquay-united,afc-bournemouth,3,2,,,SRC:https://en.wikipedia.org
 R1,1932-11-26,workington,scunthorpe-united,5,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,york-city,scarborough,1,3,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,guildford-city,coventry-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R2,1932-12-10,chester,yeovil-and-petters-united,2,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
+R2,1932-12-10,chester,yeovil-town,2,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup NOTE PM (R-584 fold): id yeovil-town (Yeovil & Petters United merged into yeovil-town by R-584, one article)
 R2,1932-12-10,bristol-city,tranmere-rovers,2,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R2R,1932-12-14,tranmere-rovers,bristol-city,3,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R2,1932-12-10,reading,coventry-city,2,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup

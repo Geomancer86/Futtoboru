@@ -1,6 +1,6 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,,alloa-athletic,st-mirren,2,2,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
-R1,,broxburn-1902,beith,1,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,broxburn,beith,1,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only) NOTE PM: id broxburn (existing placeholder for this printed name; broxburn-1902 had no record)
 R1,,clyde,dykehead,4,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R1,,dundee,ayr-parkhouse,9,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R1,,falkirk,east-stirlingshire,2,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
@@ -16,13 +16,13 @@ R1,,third-lanark,brechin-city,5,1,,,https://en.wikipedia.org/wiki/1908%E2%80%930
 R1,,vale-of-leven,airdrieonians,8,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R1,,west-calder-swifts,partick-thistle,0,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R1r,,airdrieonians,vale-of-leven,1,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed
-R1r,,beith,broxburn-1902,0,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed
+R1r,,beith,broxburn,0,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed NOTE PM: id broxburn (existing placeholder for this printed name; broxburn-1902 had no record)
 R1r,,partick-thistle,west-calder-swifts,,,,,"https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed; walkover; Partick Thistle advanced, no score printed"
 R1r,,queens-park,hamilton-academical,2,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed
 R1r,,st-mirren,alloa-athletic,5,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed
-R1r2,,beith,broxburn-1902,1,1,,Ibrox Park,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed; after extra time
-R1r3,,beith,broxburn-1902,1,1,,Ibrox Park,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed; after extra time
-R1r4,,beith,broxburn-1902,4,2,,Love Street,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed
+R1r2,,beith,broxburn,1,1,,Ibrox Park,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed; after extra time NOTE PM: id broxburn (existing placeholder for this printed name; broxburn-1902 had no record)
+R1r3,,beith,broxburn,1,1,,Ibrox Park,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed; after extra time NOTE PM: id broxburn (existing placeholder for this printed name; broxburn-1902 had no record)
+R1r4,,beith,broxburn,4,2,,Love Street,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed NOTE PM: id broxburn (existing placeholder for this printed name; broxburn-1902 had no record)
 R2,,airdrieonians,heart-of-midlothian,2,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R2,,celtic,port-glasgow-athletic,4,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
 R2,,clyde,hibernian,1,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)

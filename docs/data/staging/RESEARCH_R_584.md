@@ -34,3 +34,9 @@ Fetch tool answers are model readings of the pages; link targets were quoted fro
 
 ## Checks
 `python tools/data/validate.py` 0 errors (PLACEHOLDERS.md side effect reverted); `staging.py validate --incoming R-584` 0 errors, 0 batch warnings; `pytest tools/data -k "facup or csv"` 18 passed. Proposed corrections (82 rows) checked by hand only (not applied by validate).
+
+## Fold (R-584, 2026-12-04)
+- `incoming/R-584/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
