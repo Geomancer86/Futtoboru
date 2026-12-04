@@ -248,7 +248,6 @@
       "jock-rutherford-1884",
       "matt-kingsley-1865",
       "jim-tildesley-newcastle-united-1865",
-      "andrew-aitken-1865",
       "alec-gardner-newcastle-united-1865",
       "colin-veitch-1865",
       "jimmy-howie-newcastle-united-1865",
@@ -501,7 +500,6 @@
       "albert-hall-1865",
       "mart-watkins-1865-2",
       "billy-matthews-1865",
-      "joe-bache-1865",
       "michael-noon-aston-villa-1865"
     ],
     "notes": "R-82: Wikipedia season page appearance list (all competitions, apps 1 to 34; positions not given); manager George Ramsay, captain Howard Spencer; Villa Park is the venue of the home League matches listed (the page names no ground). Zero-appearance men none. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4191, https://www.lfchistory.net/games/4207). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
@@ -659,7 +657,7 @@
       "tommy-morrison-1865",
       "dick-pegg-1865",
       "sandy-robertson-1865",
-      "tom-robertson-1865-2",
+      "thomas-robertson-1865-2",
       "alf-schofield-1865-2",
       "joseph-schofield-1865",
       "harry-wilkinson-1865",
@@ -839,14 +837,12 @@
       "adam-bowman-1865",
       "billy-bradshaw-blackburn-rovers-1865",
       "bob-evans-1865",
-      "bob-crompton-1865",
       "tom-riley-blackburn-rovers-1865",
       "jimmy-moir-blackburn-rovers-1865",
       "walter-whittaker-1878",
       "george-smith-blackburn-rovers-1865",
       "fred-pentland-blackburn-rovers-1865",
       "lionel-watson-blackburn-rovers-1865",
-      "fred-blackburn-1865",
       "jack-dewhurst-blackburn-rovers-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4195, https://www.lfchistory.net/games/4211). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
@@ -1012,7 +1008,6 @@
       "ross-fielding-1865",
       "arthur-hartshorne-1865",
       "harry-benson-1865",
-      "jimmy-bradley-1865",
       "martin-watkins-stoke-1865",
       "teddy-holdcroft-stoke-1865",
       "arthur-capes-1865-2",
@@ -1040,7 +1035,6 @@
       "jimmy-mcewen-bury-1865",
       "duncan-ronaldson-bury-1865",
       "willie-wood-1865",
-      "charles-sagar-1865",
       "hugh-monteith-1865",
       "julius-gregory-bury-1865"
     ],
@@ -1143,7 +1137,6 @@
       "ben-hall-1865",
       "walter-whittaker-derby-county-1865",
       "charlie-morris-derby-county-1865",
-      "johnny-may-1865",
       "john-mercer-derby-county-1865",
       "william-hodgkinson-derby-county-1865"
     ],
@@ -1239,7 +1232,7 @@
   {
     "club": "blackpool",
     "players": [
-      "bob-birkett-1865",
+      "bob-birket-1865",
       "jack-scott-1865",
       "jack-parkinson-1865",
       "william-anderton-1865",

@@ -1315,3 +1315,4 @@
 - 2026-12-04 · MERGE (research) · R-740 @ b5e1b84b · 168 positions, 1898-99 0 → 33.1% (validate 0 errors); branch deleted (D49). CLAIM R-745.
 - 2026-12-04 · MERGE (research) · R-743 @ 769aba80 + R-744 @ 0f799eb0 · 159 positions (1919-20 17.8%); 47 statscrew births, 1925-26 exact births 70.2% (L2 passed; pre-set applied flags reset) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-746.
 - 2026-12-04 · CHECK (research) · 107 corrections flagged applied but not in people.json (drift); blind restore → 12 implausible ages, reverted; listed in proposed/corrections_drift_review.json. CLAIM R-747 (review).
+- 2026-12-04 · MERGE (research) · R-745 @ b74aa73e + R-747 @ 399cd776 · 1898-99 positions 50.5%; drift fixed (78 restored, 29 superseded, 55 re-merged, 0 implausible); TOOL staging.fold guards: refuses re-minted dropped ids, strips incoming applied flags (+2 tests) (validate 0 errors); branches deleted (D49). CLAIM R-748.

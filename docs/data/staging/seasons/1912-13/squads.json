@@ -25,7 +25,6 @@
       "eli-bradley-1865",
       "alfie-briggs-1865",
       "charles-hallwood-1865",
-      "jimmy-low-1865",
       "walter-scott-1865"
     ],
     "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1912-13 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1912-13.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1912-13 (191209281, 191210051, 191210191, 191211231, 191211301, 191212071, 191212141, 191212211, 191212281, 191301011, 191301041, 191301181, 191302081, 191302221, 191303081, 191303291); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/191208311.html, https://www.londonhearts.com/scores/games/191301111.html, https://www.londonhearts.com/scores/games/191302011.html, https://www.londonhearts.com/scores/games/191302151.html, https://www.londonhearts.com/scores/games/191303011.html, https://www.londonhearts.com/scores/games/191304051.html, https://www.londonhearts.com/scores/games/191304161.html, https://www.londonhearts.com/scores/games/191304211.html, https://www.londonhearts.com/scores/games/191304231.html"
@@ -278,7 +277,7 @@
       "thomas-adams-1865",
       "willie-bulloch-1865",
       "robert-wilson-1865-3",
-      "alex-raisbeck-1865-2",
+      "alex-raisbeck-1865",
       "john-stevenson-1865-5",
       "thomas-callaghan-1865",
       "john-king-1865",
@@ -521,7 +520,6 @@
       "william-wallace-1865-4",
       "billy-jones-ardwick-1865",
       "teddy-hughes-ardwick-1865",
-      "lot-jones-1865",
       "paddy-mcguire-1865"
     ],
     "notes": "R-93: Manchester City 1912-13 (staged as ardwick): the page's squad table (21 men; 'Webb', surname only, left out). Ground Hyde Road. R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3924, https://www.lfchistory.net/games/3943",
@@ -648,7 +646,7 @@
       "clem-stephenson-1865",
       "harry-hampton-1885",
       "harold-halse-1865",
-      "joe-bache-1865",
+      "joe-bache-1880",
       "andy-ducat-fulham-1886",
       "andy-mclachlan-1865",
       "arthur-dobson-1865",
@@ -912,7 +910,7 @@
       "george-hunter-1865-2",
       "david-wilson-1865-3",
       "ollie-tummon-oldham-athletic-1865",
-      "joe-walters-oldham-athletic-1865",
+      "joe-walters-1865",
       "gilbert-kemp-1865",
       "joe-donnachie-1885",
       "alf-toward-1865",
@@ -934,7 +932,7 @@
       "percy-sands-1865",
       "angus-mckinnon-1865",
       "david-greenaway-1865",
-      "alf-common-1865",
+      "alf-common-1880",
       "joseph-mclaughlan-1865",
       "pat-flanagan-1889",
       "hugh-mcdonald-1865-2",
@@ -967,7 +965,7 @@
       "george-dodd-chelsea-1865",
       "norrie-fairgray-1865",
       "jack-whitley-chelsea-1865",
-      "jimmy-sharp-1865",
+      "jimmy-sharp-royal-arsenal-1865",
       "fred-taylor-1865",
       "george-hunter-1865-2",
       "bob-whittingham-1865",
@@ -1006,7 +1004,7 @@
       "frank-orourke-1865",
       "alex-biggar-1865",
       "billy-chesser-1893",
-      "frank-thompson-1865"
+      "frank-thompson-1885"
     ],
     "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3923, https://www.lfchistory.net/games/3942"
   },
@@ -1102,7 +1100,7 @@
     "club": "blackburn-rovers",
     "players": [
       "alfred-robinson-1865",
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "arthur-cowell-1886",
       "albert-walmsley-1885",
       "percy-smith-1880",
@@ -1156,7 +1154,7 @@
       "arthur-grimsdell-1894",
       "jimmy-elliott-1865",
       "bert-bliss-1890",
-      "john-joyce-1865",
+      "john-joyce-1877",
       "jack-curtis-1865",
       "ernie-newman-1865",
       "jabez-darnell-1865",

@@ -379,7 +379,6 @@
       "andy-aitken-1877",
       "ned-allen-newcastle-united-1865",
       "thomas-ghee-1865",
-      "andrew-aitken-1865",
       "alec-gardner-newcastle-united-1865",
       "james-laidlaw-newcastle-united-1865",
       "charles-burgess-newcastle-united-1865",
@@ -489,9 +488,7 @@
       "mart-watkins-1865",
       "frank-whitehouse-1865-2",
       "billy-capewell-stoke-1865",
-      "teddy-parsons-1865",
-      "jimmy-bradley-1865",
-      "billy-maxwell-1865"
+      "teddy-parsons-1865"
     ],
     "ground": "victoria-ground",
     "notes": "R-74: 1900-01 Stoke squad table (First Division 16th, 27 points; manager Horace Austerberry; top scorer William Maxwell 16). Men with at least one appearance; nationalities from the page flags. Skipped (0 appearances): Tom Simpson. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): arthur-cartlidge-1865, tom-wilkes-1865, bill-capewell-1865, peter-durber-1865, jack-eccles-1865, john-bowman-1865-3, james-bradley-1865, tom-holford-1865, edward-parsons-1865, alf-wood-1865-2, sam-higginson-1865, freddie-johnson-1865, jimmy-jones-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4077, https://www.lfchistory.net/games/4095). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
@@ -615,9 +612,7 @@
       "tommy-wilson-1865",
       "arthur-millar-1865",
       "michael-noon-aston-villa-1865",
-      "jack-devey-1866",
-      "steve-smith-1865",
-      "joe-bache-1865"
+      "jack-devey-1866"
     ],
     "notes": "R-74: 1900-01 Aston Villa player list (First Division 15th, 30 points); every man with an appearance; nationalities from the page flags; positions and goals not on the page. Not copied from another season: only men the page places in 1900-01. Reused ids (same club already had the man): jack-devey-1866, albert-evans-1865, jimmy-cowan-1868, charlie-athersmith-1865, howard-spencer-1875, jimmy-crabtree-1865, albert-brown-1862. Sources: https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4086, https://www.lfchistory.net/games/4101). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "villa-park"
@@ -681,7 +676,7 @@
   {
     "club": "blackpool",
     "players": [
-      "bob-birkett-1865",
+      "bob-birket-1865",
       "harry-stirzaker-1865",
       "jack-parkinson-1865",
       "jack-scott-1865",
@@ -717,7 +712,7 @@
     "club": "blackburn-rovers",
     "players": [
       "arnie-whittaker-1865",
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "allan-hardy-blackburn-rovers-1865",
       "james-hosie-blackburn-rovers-1865",
       "bob-haworth-1865",
@@ -731,7 +726,7 @@
       "sammy-mcclure-1865",
       "walter-whittaker-1878",
       "jack-dewhurst-blackburn-rovers-1865",
-      "fred-blackburn-1865"
+      "fred-blackburn-1878"
     ],
     "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4076, https://www.lfchistory.net/games/4094). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "ewood-park"
@@ -804,7 +799,7 @@
       "harry-bromage-derby-county-1865",
       "jimmy-methven-1868",
       "joe-blackett-derby-county-1865",
-      "johnny-may-1865",
+      "john-may-1878",
       "archie-goodall-derby-county-1865",
       "charles-leckie-1865",
       "james-crawford-derby-county-1865",
@@ -930,10 +925,10 @@
       "george-ross-1865",
       "billy-richards-1865",
       "jasper-mcluckie-1865",
-      "charles-sagar-1865",
+      "charlie-sagar-1865",
       "jack-plant-1871",
       "archie-montgomery-1865",
-      "jack-darroch-1865",
+      "johnny-darroch-1865",
       "john-berry-bury-1865"
     ],
     "notes": "R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4091, https://www.lfchistory.net/games/4106). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",

@@ -209,6 +209,18 @@ class Result:
         self.errors: list[str] = []
 
 
+def dropped_ids(staging: Path) -> dict:
+    """{drop: keep} for every applied merge in proposed/dedupe.json (not `remove-squad-entries-only`)."""
+    dpath = staging / "proposed" / "dedupe.json"
+    if not dpath.exists():
+        return {}
+    entries = read(dpath)
+    if isinstance(entries, dict):
+        entries = list(entries.get("pairs") or entries.get("dedupe") or entries.get("corrections") or entries.get("rows") or [])
+    return {e["drop"]: e.get("keep") for e in entries if isinstance(e, dict) and e.get("applied")
+            and e.get("mode") != "remove-squad-entries-only" and e.get("drop")}
+
+
 def fold(staging: Path, fid: str) -> Result:
     """Compute the fold of staging/incoming/<fid>; writes nothing."""
     res = Result()
@@ -216,6 +228,7 @@ def fold(staging: Path, fid: str) -> Result:
     if not inc.is_dir():
         res.errors.append(f"no incoming folder: {inc}")
         return res
+    dropped = dropped_ids(staging)
     for f in sorted(inc.rglob("*.json")):
         rel = f.relative_to(inc).as_posix()
         stats = res.stats[rel] = {"new": 0, "identical": 0, "differing": 0, "merged": 0}
@@ -232,6 +245,18 @@ def fold(staging: Path, fid: str) -> Result:
                 data = data["corrections"]
             if isinstance(top, dict) and isinstance(top.get("corrections"), list):
                 top = top["corrections"]
+            # An incoming correction is never applied yet: a lane copying "applied": true from its scratch run made
+            # `corrections` skip it (R-508, R-744; R-747 drift review, 2026-12-04).
+            if isinstance(data, list):
+                data = [{k: v for k, v in r.items() if k != "applied"} if isinstance(r, dict) and "field" in r and "new" in r
+                        else r for r in data]
+        # A person whose id an applied dedupe merge dropped must not come back: the fold used to append it as new,
+        # orphaning the merged man's corrections (105 of the 107 drifted rows, R-747). The lane must use the keep id.
+        if rel == "people.json" and isinstance(data, list):
+            for r in data:
+                if isinstance(r, dict) and r.get("id") in dropped:
+                    res.errors.append(f"people.json: `{r['id']}` was dropped by an applied dedupe merge; "
+                                      f"use the kept id `{dropped[r['id']]}`")
         if rel.startswith("text/") and isinstance(data, dict):
             new = fold_text(top if isinstance(top, dict) else {}, data, rel, res.conflicts, stats)
         elif isinstance(data, list):

@@ -56,6 +56,27 @@ def test_new_identical_and_differing_records(staging):
     assert len(res.conflicts) == 1 and "diff-man-1860" in res.conflicts[0]
 
 
+def test_fold_refuses_a_person_dropped_by_an_applied_merge(staging):
+    """R-747 (2026-12-04): a re-minted id of a merged man came back as a new 1865 placeholder and orphaned his corrections."""
+    put(staging, "people.json", [person("bob-crompton-1879")])
+    put(staging, "proposed/dedupe.json", [{"keep": "bob-crompton-1879", "drop": "bob-crompton-1865",
+                                           "confidence": "certain", "applied": True}])
+    put(staging, "incoming/x/people.json", [person("bob-crompton-1865", born="1865", confidence="placeholder")])
+    res = fi.fold(staging, "x")
+    assert res.errors and "bob-crompton-1865" in res.errors[0] and "bob-crompton-1879" in res.errors[0]
+    put(staging, "incoming/y/people.json", [person("other-man-1865")])
+    assert not fi.fold(staging, "y").errors
+
+
+def test_fold_strips_applied_from_incoming_corrections(staging):
+    """R-508 / R-744 rows arrived with "applied": true and `corrections` skipped them."""
+    row = {"kind": "person", "id": "a-1865", "field": "born", "old": "1865", "new": "1870-02-03",
+           "sources": ["https://example.org/a"], "applied": True}
+    put(staging, "incoming/x/proposed/staging_corrections.json", [row])
+    out = fi.fold(staging, "x").outputs["proposed/staging_corrections.json"]
+    assert out[0]["new"] == "1870-02-03" and "applied" not in out[0]
+
+
 def test_squads_union_players_and_append_clubs(staging):
     put(staging, "seasons/1891-92/squads.json", [{"club": "a", "players": ["p1", "p2"]}])
     put(staging, "incoming/x/seasons/1891-92/squads.json",

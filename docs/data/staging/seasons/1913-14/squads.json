@@ -28,8 +28,7 @@
       "george-poole-1865",
       "albert-holmes-1865",
       "neil-moreland-1865",
-      "william-aitken-1865",
-      "jimmy-low-1865"
+      "william-aitken-1865"
     ],
     "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1913-14 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1913-14.html); not every match page was read, so not a full-season squad. R-88: men printed in 18 further londonhearts.com match page(s) of 1913-14 (191308271, 191309061, 191310181, 191310251, 191311011, 191311081, 191312061, 191401031, 191401101, 191401241, 191402071, 191402141, 191402211, 191403071, 191403241, 191404041, 191404111, 191404251); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/191312201.html, https://www.londonhearts.com/scores/games/191312271.html, https://www.londonhearts.com/scores/games/191401311.html, https://www.londonhearts.com/scores/games/191402281.html, https://www.londonhearts.com/scores/games/191403281.html, https://www.londonhearts.com/scores/games/191404011.html, https://www.londonhearts.com/scores/games/191404181.html"
   },
@@ -170,7 +169,7 @@
       "robert-brown-1865-3",
       "alec-smith-1865",
       "tommy-cairns-1890",
-      "alec-craig-1865",
+      "alexander-craig-1865",
       "scott-duncan-1865",
       "james-ferguson-1865-rangers",
       "john-fulton-1865-rangers",
@@ -278,7 +277,7 @@
       "archibald-mckenzie-1865-2",
       "willie-bulloch-1865",
       "james-mccaig-1865",
-      "alex-raisbeck-1865-2",
+      "alex-raisbeck-1865",
       "joseph-harris-1865",
       "george-rae-1865-2",
       "john-mctavish-1885",
@@ -550,7 +549,7 @@
     "players": [
       "harry-hampton-1885",
       "clem-stephenson-1865",
-      "joe-bache-1865",
+      "joe-bache-1880",
       "sammy-whittaker-1865",
       "tommy-barber-1888",
       "charlie-wallace-1865",
@@ -611,7 +610,7 @@
     "players": [
       "harold-halse-1865",
       "walter-bettridge-1886",
-      "jimmy-sharp-1865",
+      "jimmy-sharp-royal-arsenal-1865",
       "fred-taylor-1865",
       "sam-downing-chelsea-1865",
       "harry-ford-1865",
@@ -1094,7 +1093,7 @@
     "club": "blackburn-rovers",
     "players": [
       "alfred-robinson-1865",
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "arthur-cowell-1886",
       "albert-walmsley-1885",
       "percy-smith-1880",
@@ -1231,10 +1230,10 @@
       "jimmy-hodson-1880",
       "billy-cook-1865",
       "hugh-moffat-oldham-athletic-1865",
-      "charlie-roberts-1865",
+      "charles-roberts-1883",
       "david-wilson-1865-3",
       "ollie-tummon-oldham-athletic-1865",
-      "joe-walters-oldham-athletic-1865",
+      "joe-walters-1865",
       "arthur-gee-1865",
       "joe-donnachie-1885",
       "arthur-dixon-oldham-athletic-1865",
@@ -1319,7 +1318,7 @@
       "bert-middlemiss-1865",
       "tom-collins-1865",
       "billy-minter-1865",
-      "john-joyce-1865",
+      "john-joyce-1877",
       "john-fleming-tottenham-hotspur-1865",
       "jabez-darnell-1865",
       "teddy-lightfoot-1865",
@@ -1675,7 +1674,7 @@
       "ted-bassett-1889",
       "teddy-emberton-1865",
       "arthur-clamp-1865",
-      "bert-morley-1865"
+      "bert-morley-1882"
     ],
     "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1913-14 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
   },

@@ -3108,7 +3108,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
     ],
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a Middlesbrough 1910-14 man (R-545); the correction is for the 1889-90 man (John Weir, b. 1865), who was merged away; age 45-48 if restored. History: the original record was dropped as a duplicate in 49e4dde4d (Fold R-445 on research) into john-weir-1865 and the id was minted again in 2"
   },
   {
     "id": "james-weir-1865",
@@ -3118,7 +3119,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
     ],
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a Middlesbrough 1910-14 man (R-545); the correction is for the 1889-90 man (John Weir, b. 1865), who was merged away; age 45-48 if restored. History: the original record was dropped as a duplicate in 49e4dde4d (Fold R-445 on research) into john-weir-1865 and the id was minted again in 2"
   },
   {
     "id": "william-locker-1865",
@@ -11835,7 +11837,8 @@
       "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
     ],
     "notes": "Born Montrose; Montrose, Third Lanark, Scotland.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Dundee 1900-01 man (R-50, kept apart from george-bowman-1872); the source page names only Montrose, Third Lanark and Scotland, no Dundee. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into george-bowman-1872 and the id was minted again in e1f47ecdb (Fold"
   },
   {
     "kind": "person",
@@ -11846,7 +11849,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
     ],
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Dundee 1900-01 man (R-50, kept apart from george-bowman-1872); the source page names only Montrose, Third Lanark and Scotland, no Dundee. History: the original record was dropped as a duplicate in b181bfebe (Fold R-39) into george-bowman-1872 and the id was minted again in e1f47ecdb (Fold"
   },
   {
     "kind": "person",
@@ -11858,7 +11862,8 @@
       "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
     ],
     "notes": "Third Lanark category member; page gives birth only (the St Bernard's james-cleland-1865-2 is not shown to be him).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a Hull City 1914-15 man (R-554); the source man (b. 1869, Third Lanark/St Bernard's 1890s) would be 45; the correction notes already doubted the match. History: the original record was dropped as a duplicate in 5fe4b6d02 (Fold R-190) into james-cleland-1865-2 and the id was minted again"
   },
   {
     "kind": "person",
@@ -12009,7 +12014,8 @@
       "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
     ],
     "notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)').",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a QPR 1911-12 man (R-93); the source man (b. 1871) played for Hearts 1895-96 and Celtic 1896-1900, nothing that covers QPR 1911-12. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into alexander-king-1865 and the id was minted again in 8483b1d4a (Fold R-"
   },
   {
     "kind": "person",
@@ -12021,7 +12027,8 @@
       "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
     ],
     "notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)').",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a QPR 1911-12 man (R-93); the source man (b. 1871) played for Hearts 1895-96 and Celtic 1896-1900, nothing that covers QPR 1911-12. History: the original record was dropped as a duplicate in a3c2f72e2 (Fold R-49) into alexander-king-1865 and the id was minted again in 8483b1d4a (Fold R-"
   },
   {
     "kind": "person",
@@ -19028,7 +19035,8 @@
       "https://en.wikipedia.org/wiki/Bob_Houston"
     ],
     "notes": "R-59: matched to the Wikipedia page by surname, first name and the Hearts player category / extract (Bob_Houston), never by name alone.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Partick Thistle 1912-13 man (R-88); the source page (Bob Houston b. 1877) ends at Tottenham 1902-03 and East Fife, no Partick Thistle. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into robert-houston-1865 and the id was minted again in 460f26005 (Fold R"
   },
   {
     "kind": "person",
@@ -19040,7 +19048,8 @@
       "https://en.wikipedia.org/wiki/Bob_Houston"
     ],
     "notes": "",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Partick Thistle 1912-13 man (R-88); the source page (Bob Houston b. 1877) ends at Tottenham 1902-03 and East Fife, no Partick Thistle. History: the original record was dropped as a duplicate in 3936d5386 (Fold R-66) into robert-houston-1865 and the id was minted again in 460f26005 (Fold R"
   },
   {
     "kind": "person",
@@ -41428,7 +41437,8 @@
       "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
     ],
     "notes": "R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Leicester City goalkeeper capped for Scotland in 1954 (R-158); the source man (b. 1881, Dunfermline/Hearts/Falkirk) was merged into john-anderson-1865-3. History: the original record was dropped as a duplicate in 460f26005 (Fold R-88) into john-anderson-1865-3 and the id was minted "
   },
   {
     "kind": "person",
@@ -42890,7 +42900,8 @@
       "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
     ],
     "notes": "R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds the Clyde 1892-93 Robert Templeton, whose own note says he is not Bobby Templeton b. 1880 (age 12 then). History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into bobby-templeton-1865-2 and the id was minted again in 77454c9"
   },
   {
     "kind": "person",
@@ -42900,7 +42911,8 @@
     "new": "unverified",
     "sources": [],
     "notes": "R-88: sourced birth",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds the Clyde 1892-93 Robert Templeton, whose own note says he is not Bobby Templeton b. 1880 (age 12 then). History: the original record was dropped as a duplicate in f9e1bab0c (Apply R-187 duplicate review: 208 certain merges) into bobby-templeton-1865-2 and the id was minted again in 77454c9"
   },
   {
     "kind": "person",
@@ -50918,7 +50930,8 @@
     "old": "1865",
     "new": "1878-02-15",
     "notes": "R-90: Wikipedia player page matched by exact name and club (everton); birth from the linked Wikidata item (precision kept: day); birthplace Hereford.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Hearts 1916-19 man (R-279); the source man (Everton/England, b. 1878) retired in 1910 and was never at Hearts. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into jack-sharp-1878 and the id was minted aga"
   },
   {
     "kind": "person",
@@ -50930,7 +50943,8 @@
     "old": "placeholder",
     "new": "unverified",
     "notes": "R-90: sourced birth (Wikipedia/Wikidata), see the born row.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Hearts 1916-19 man (R-279); the source man (Everton/England, b. 1878) retired in 1910 and was never at Hearts. History: the original record was dropped as a duplicate in 053f3725c (RS-89: 1889-90 results, FA Cup entry, 1889 League votes, Acc) into jack-sharp-1878 and the id was minted aga"
   },
   {
     "kind": "person",
@@ -60093,7 +60107,8 @@
     "old": "1865",
     "new": "1876-11-10",
     "notes": "R-97 Wikidata: John Fraser (Q6234045), club st-mirren",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Hibernian 1957-58 outside-right (R-163); the source man (b. 1876, St Mirren/Dundee) was merged into john-fraser-1865-4; age 81 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-fraser-1865-4 and the id was minted again in d6e42f8"
   },
   {
     "kind": "person",
@@ -61461,7 +61476,8 @@
     "old": "1865",
     "new": "1880-12-03",
     "notes": "R-97 Wikidata: Alexander Hall (Q522801), club st-bernards",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a Sunderland 1930-38 full-back (R-121); the source man (b. 1880, St Bernard's/Dunfermline) was merged into alexander-hall-1880; age 50-57 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into alexander-hall-1880 and the id was minted again in"
   },
   {
     "kind": "person",
@@ -61473,7 +61489,8 @@
     "old": "placeholder",
     "new": "unverified",
     "notes": "R-97 Wikidata: Alexander Hall (Q522801), club st-bernards",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds a Sunderland 1930-38 full-back (R-121); the source man (b. 1880, St Bernard's/Dunfermline) was merged into alexander-hall-1880; age 50-57 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into alexander-hall-1880 and the id was minted again in"
   },
   {
     "kind": "person",
@@ -63045,7 +63062,8 @@
     "old": "1865",
     "new": "1886-06-17",
     "notes": "R-97 Wikidata: Joe Smith (Q6212405), club hull-city",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Derby County 1914-15 man (R-554); the source page (Joe Smith b. 1886) has Hull, Everton, Distillery, Bury 1913-14, West Stanley 1914-: no Derby. History: the original record was dropped as a duplicate in 49ee930c4 (Fold R-549) into joe-smith-1886 and the id was minted again in c8f83c52b ("
   },
   {
     "kind": "person",
@@ -65615,7 +65633,8 @@
     "old": "1865",
     "new": "1878-04-06",
     "notes": "R-97 Wikidata: John Hunter (Q3181793), club clyde",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Kilmarnock goalkeeper of the 1938 final (R-125); the source man (b. 1878, Liverpool/Hearts/Dundee/Clyde) was merged into john-hunter-1865-2; age 59 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-hunter-1865-2 and the id was mi"
   },
   {
     "kind": "person",
@@ -65627,7 +65646,8 @@
     "old": "placeholder",
     "new": "unverified",
     "notes": "R-97 Wikidata: John Hunter (Q3181793), club clyde",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Kilmarnock goalkeeper of the 1938 final (R-125); the source man (b. 1878, Liverpool/Hearts/Dundee/Clyde) was merged into john-hunter-1865-2; age 59 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into john-hunter-1865-2 and the id was mi"
   },
   {
     "kind": "person",
@@ -67692,7 +67712,8 @@
     "old": "1865",
     "new": "1882-01-30",
     "notes": "R-97 Wikidata: Geordie Reid (Q20877246), club clyde",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Kilmarnock inside right of the 1938 final (R-125); the source man (b. 1882, Clyde/St Mirren) was merged into george-reid-1865-2; age 55 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into george-reid-1865-2 and the id was minted again i"
   },
   {
     "kind": "person",
@@ -67704,7 +67725,8 @@
     "old": "placeholder",
     "new": "unverified",
     "notes": "R-97 Wikidata: Geordie Reid (Q20877246), club clyde",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id now holds the Kilmarnock inside right of the 1938 final (R-125); the source man (b. 1882, Clyde/St Mirren) was merged into george-reid-1865-2; age 55 if restored. History: the original record was dropped as a duplicate in e12e7971f (Fold R-97) into george-reid-1865-2 and the id was minted again i"
   },
   {
     "kind": "person",
@@ -115013,7 +115035,8 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-09-13 (day precision).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: deliberate PM split: R-351 set the 2004 birth of the modern namesake; the modern man now lives at james-mcconnell-2004 and this id is the 1889-90 Burnley placeholder."
   },
   {
     "kind": "person",
@@ -115026,7 +115049,8 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: deliberate PM split: R-351 set the 2004 birth of the modern namesake; the modern man now lives at james-mcconnell-2004 and this id is the 1889-90 Burnley placeholder."
   },
   {
     "kind": "person",
@@ -115793,7 +115817,8 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-12-02 (day precision).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder."
   },
   {
     "kind": "person",
@@ -115806,7 +115831,8 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder."
   },
   {
     "kind": "person",
@@ -115819,7 +115845,8 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: deliberate PM split: R-351 values belong to the modern namesake, now james-wright-2004; this id is the 1910-11 Huddersfield placeholder."
   },
   {
     "kind": "person",
@@ -191947,7 +191974,8 @@
       "https://www.wikidata.org/wiki/Q7176494"
     ],
     "notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7176494; Wikidata label equals the staged name.",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds a Bradford City 1919-20 man (R-571); the Peter Quinn b. 1892 of the correction (Wikidata, Blackpool) has no Bradford City on his Wikipedia page (Spennymoor 1910-20). History: the original record was dropped as a duplicate in a0935fe36 (Fold R-553) into peter-quinn-1892 and the id was minted"
   },
   {
     "kind": "person",
@@ -194287,7 +194315,8 @@
       "https://www.wikidata.org/wiki/Q6247639"
     ],
     "notes": "R-553: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6247639; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
-    "applied": true
+    "applied": true,
+    "superseded": "R-747: id holds the Newcastle 1895-96 / Rangers 1902-09 man; the 1886 birth belongs to another man (PM note in the R-553 fold, McDonald split); age 9 in 1895-96 if restored."
   },
   {
     "kind": "person",

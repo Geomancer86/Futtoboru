@@ -23,3 +23,8 @@ None; en.wikipedia.org answered every fetch (404 for guessed titles only).
 - 88 rows (burton-swifts 9, grimsby 6, darwen 6, derby 5, barnsley 5, lincoln 5, small heath 4, gainsborough 4, luton 4, sheffield united 3, new brighton tower 3, walsall 3, and 1-2 at 21 other clubs).
 - Scratch measure (pack_gate.measure, 1898-99): men with a position 33.1% to 50.5%; L1 needs 60. About 50 more rows needed.
 - Not reached: the ~110 men without their own article in staging (staged source is a season page, club list or a numbered site page); direct-title guesses mostly 404 or hit disambiguation pages, so they need a search step.
+
+## Fold (R-745, 2026-12-04)
+- `incoming/R-745/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-745.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

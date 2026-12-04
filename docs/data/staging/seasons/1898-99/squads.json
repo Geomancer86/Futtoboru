@@ -195,7 +195,7 @@
       "alexander-king-1865",
       "peter-somers-1865",
       "john-divers-1865",
-      "harry-marshall-1865-2",
+      "harry-marshall-1865",
       "johnny-hodge-1865",
       "barney-battles-celtic-1865",
       "john-campbell-celtic-1865",
@@ -346,10 +346,8 @@
       "billy-reid-1865",
       "william-wardrope-1865",
       "thomas-ghee-1865",
-      "willie-wardrope-1865",
       "jock-peddie-1865",
       "sandy-higgins-1865",
-      "andrew-aitken-1865",
       "william-reid-newcastle-united-1865"
     ],
     "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189901031.html R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): andy-aitken-1865, billy-lindsay-1865, jack-ostler-1865, jack-peddie-1865, james-jackson-1865, james-stott-1865, jim-lockley-1865, jimmy-stevenson-1865, joe-rogers-1865, john-campbell-1865-3, johnny-harvey-1865, matt-kingsley-1865, sandy-macfarlane-1865, tommy-ghee-1865, tommy-niblo-1865, william-higgins-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4621 https://www.lfchistory.net/games/4635",
@@ -403,7 +401,6 @@
       "billy-macdonald-1865",
       "harry-allen-1865",
       "harry-linacre-1880",
-      "johnny-may-1865",
       "john-goodall-1863",
       "fred-richards-1865"
     ],
@@ -535,10 +532,8 @@
       "george-tooth-1865",
       "jimmy-turner-1865-2",
       "joe-turner-1865",
-      "billy-maxwell-1865",
       "jack-robertson-stoke-1865",
-      "teddy-parsons-1865",
-      "jimmy-bradley-1865"
+      "teddy-parsons-1865"
     ],
     "ground": "victoria-ground",
     "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alf-wood-1865-2, arthur-rowley-1865, edward-parsons-1865, fred-molyneux-1865, freddie-johnson-1865, george-clawley-1865, harry-mellor-1865, jack-eccles-1865, jack-farrell-1865, jack-kennedy-1865, jimmy-turner-1865-2, joe-murphy-1865, joe-schofield-1865, tom-robertson-1865-2, tommy-hyslop-1865, william-maxwell-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4622 https://www.lfchistory.net/games/4637"
@@ -627,17 +622,17 @@
     "players": [
       "archie-montgomery-1865",
       "joe-leeming-1865",
-      "tommy-davidson-1865",
+      "tommy-davidson-1873",
       "jack-pray-1872",
       "joe-clegg-1869",
       "george-ross-1865",
       "william-brimblecombe-1865",
       "jimmy-settle-1875",
       "jasper-mcluckie-1865",
-      "charles-sagar-1865",
+      "charlie-sagar-1865",
       "michael-kelly-1865",
       "fred-thompson-1865-3",
-      "jack-darroch-1865",
+      "johnny-darroch-1865",
       "willie-wood-1865"
     ],
     "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4611 https://www.lfchistory.net/games/4629"
@@ -646,7 +641,7 @@
     "club": "burnley",
     "players": [
       "jack-hillman-1871",
-      "jeremiah-reynolds-1865",
+      "jerry-reynolds-1867",
       "tom-mclintock-burnley-1865",
       "fred-barron-1865",
       "joe-taylor-1865",
@@ -666,9 +661,9 @@
     "players": [
       "james-carter-1865",
       "tom-brandon-1867",
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "tom-booth-1874",
-      "geordie-anderson-1865",
+      "george-anderson-1865",
       "peter-chambers-1878",
       "william-williams-blackburn-rovers-1865",
       "ben-hulse-1865",
@@ -677,7 +672,7 @@
       "lorenzo-evans-1878",
       "bob-haworth-1865",
       "tommy-briercliffe-1874",
-      "fred-blackburn-1865",
+      "fred-blackburn-1878",
       "daniel-hurst-1865"
     ],
     "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4614 https://www.lfchistory.net/games/4631"
@@ -688,7 +683,7 @@
       "willie-muir-1865",
       "william-balmer-1865",
       "george-molyneux-1865-2",
-      "richard-boyle-1865",
+      "dickie-boyle-1869",
       "billy-owen-everton-1865",
       "jack-taylor-1872",
       "harold-clarke-1865",
@@ -772,7 +767,7 @@
       "jack-devey-1866",
       "billy-garraty-1865",
       "fred-wheldon-1869",
-      "steve-smith-1865",
+      "steve-smith-1874",
       "charlie-aston-burton-united-1865",
       "george-johnson-1865",
       "walter-leigh-1865",
@@ -874,7 +869,7 @@
       "jim-leslie-1865",
       "jock-brown-sunderland-1865",
       "colin-mclatchie-1865",
-      "hugh-wilson-1865",
+      "hughie-wilson-1869",
       "arthur-saxton-1865"
     ],
     "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4608 https://www.lfchistory.net/games/4638"
