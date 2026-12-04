@@ -1129,3 +1129,4 @@
 - 2026-12-04 · MERGE (research) · R-523 @ 3114023f · 115 qualifying clubs 1900-03 (validate 0 errors); branch deleted (D49). CLAIM R-526 new countries 1898-1905.
 - 2026-12-04 · MERGE (research) · R-525 @ f9fd30ce · 16 Pack B dedupes (Harry Johnson held probable; validate 0 errors); branch deleted (D49). CLAIM R-527 Scottish Cup 1898-1905.
 - 2026-12-04 · MERGE (research) · R-524 @ 943fc0b4 · 82 Second Division men 1899-1904, 41 born-dupe merges (validate 0 errors); branch deleted (D49). CLAIM R-528 Scottish scorers 1898-1905.
+- 2026-12-04 · MERGE (research) · R-527 @ 9e282d1a · Scottish Cup 1898-1905 CSVs (validate.py 0 errors, pytest 23 passed); branch deleted (D49). CLAIM R-529 minor English leagues 1898-1905.

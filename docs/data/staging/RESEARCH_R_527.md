@@ -43,3 +43,7 @@ Slugs with no staged record (11, none created): `auchterarder-thistle`, `crieff-
 - Club records for the 11 slugs.
 - A second source for scores (RSSSF) and tie dates for the undated rows (Kilmarnock, St Mirren, Third Lanark, Queen's Park, Partick Thistle season pages).
 - Correct the date of the 1900 final event (item 1).
+
+## Fold (R-527, 2026-12-04)
+- `incoming/R-527/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
