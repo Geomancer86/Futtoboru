@@ -20,3 +20,8 @@ Branch `ws/R-R-759`, 2026-12-04. Output: `proposed/positions_R-759.json` (80 row
 
 ## Where I stopped
 All 129 listed articles read; the list is finished except James Main (no article found). The 1905-06 own-article route is exhausted for the staged sources; the rest of the men need a season page or squad table with positions.
+
+## Fold (R-759, 2026-12-04)
+- `incoming/R-759/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-759.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
