@@ -211056,5 +211056,126 @@
       "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
     ],
     "applied": true
+  },
+  {
+    "id": "tom-chambers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-25",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h00296.html"
+    ],
+    "notes": "londonhearts page: Tom Chambers, born 25-Dec-1872 Holygate Broxburn; Hearts 1891, Burnley 1892, Hearts 1893 (Wikipedia Thomas Chambers: Burnley 1892-93, Hearts 1893-96). Note: his page puts him at Burnley in 1892-93, but the staged Hearts 1892-93 squad lists him",
+    "applied": true
+  },
+  {
+    "id": "charles-amos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-09-20",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h02559.html"
+    ],
+    "notes": "londonhearts page: Charles Amos, born 20-Sep-1871 Edinburgh; Hearts 1-Jul-1892 to 8-Jan-1894 (then Hibernian)",
+    "applied": true
+  },
+  {
+    "id": "willie-michael-1865",
+    "field": "born",
+    "old": "1874",
+    "new": "1874-01-05",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h00316.html"
+    ],
+    "notes": "londonhearts page: Willie Michael, born 5-Jan-1874 Wishaw; Hearts (age 18 in 1892-93)",
+    "applied": true
+  },
+  {
+    "id": "robert-baird-moyes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-12-13",
+    "sources": [
+      "https://londonhearts.com/scores/newplayers/h02514.html"
+    ],
+    "notes": "londonhearts page: Robert Baird Moyes, born 13-Dec-1870 Leith; Hearts 1-Jul-1891 to 26-Sep-1893 then St Bernards",
+    "applied": true
+  },
+  {
+    "id": "walter-arnott-1861",
+    "field": "born",
+    "old": "1861-05",
+    "new": "1861-05-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Arnott"
+    ],
+    "notes": "Wikipedia: Walter Arnott born 12 May 1861 (staged 1861-05 month-level); right back, Queen's Park, St Bernard's 1893-94",
+    "applied": true
+  },
+  {
+    "id": "william-gulliland-1871",
+    "field": "born",
+    "old": "1871-02",
+    "new": "1871-02-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gulliland"
+    ],
+    "notes": "Wikipedia: William Gulliland born 3 February 1871 (staged 1871-02), Queen's Park, Scotland caps from 1891",
+    "applied": true
+  },
+  {
+    "id": "robert-smellie-1867",
+    "field": "born",
+    "old": "1867-12",
+    "new": "1867-12-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
+    ],
+    "notes": "Wikipedia (title Bob Smellie, text Robert Smellie): born 22 December 1867 (staged 1867-12); left back, Queen's Park 1885-1895. bob-smellie-1865 is a probable duplicate (not merged here)",
+    "applied": true
+  },
+  {
+    "id": "donald-sillars-1868",
+    "field": "born",
+    "old": "1868-10",
+    "new": "1868-10-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Sillars"
+    ],
+    "notes": "Wikipedia: Donald Currie Sillars born 30 October 1868 (staged 1868-10), Queen's Park then Rangers",
+    "applied": true
+  },
+  {
+    "id": "andrew-baird-1866",
+    "field": "born",
+    "old": "1866-06",
+    "new": "1866-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Baird_(footballer)"
+    ],
+    "notes": "Wikipedia: Andrew Baird born 11 June 1866 (staged 1866-06), goalkeeper, Queen's Park 1890-1894",
+    "applied": true
+  },
+  {
+    "id": "thomas-waddell-1870",
+    "field": "born",
+    "old": "1870-09",
+    "new": "1870-09-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Waddell_(footballer)"
+    ],
+    "notes": "Wikipedia: Thomas Smith Waddell born 9 September 1870 (staged 1870-09), Queen's Park 1891-1895",
+    "applied": true
+  },
+  {
+    "id": "james-hamilton-1869",
+    "field": "born",
+    "old": "1869-06",
+    "new": "1869-06-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Hamilton_(footballer,_born_1869)"
+    ],
+    "notes": "Wikipedia: James Hamilton born 7 June 1869 Glasgow (staged 1869-06), centre forward, Queen's Park 1884-1894",
+    "applied": true
   }
 ]

@@ -7725,7 +7725,7 @@
     "id": "robert-baird-moyes-1865",
     "firstName": "Robert Baird",
     "lastName": "Moyes",
-    "born": "1865",
+    "born": "1870-12-13",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -7752,7 +7752,8 @@
       "https://londonhearts.com/scores/games/189204161.html",
       "https://londonhearts.com/scores/games/189204301.html",
       "https://londonhearts.com/scores/games/189205071.html",
-      "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._players",
+      "https://londonhearts.com/scores/newplayers/h02514.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: heart-of-midlothian 1891-92."
   },
@@ -10302,7 +10303,7 @@
     "id": "andrew-baird-1866",
     "firstName": "Andrew",
     "lastName": "Baird",
-    "born": "1866-06",
+    "born": "1866-06-11",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -10310,7 +10311,8 @@
       "https://www.londonhearts.com/scotland/games/18920319.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Andrew_Baird_(footballer)"
     ],
     "notes": "Full name as sourced: Andrew Baird. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Wales (Rugby Park) for Queen's Park."
   },
@@ -10433,7 +10435,7 @@
     "id": "donald-sillars-1868",
     "firstName": "Donald",
     "lastName": "Sillars",
-    "born": "1868-10",
+    "born": "1868-10-30",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -10446,7 +10448,8 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Donald_Sillars"
     ],
     "notes": "Full name as sourced: Donald Currie Sillars. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 28 Mar 1891 v Ireland (2-1, Glasgow); 2 Apr 1892 v England (1-4, Glasgow). Debut for Scotland on 28 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 18 Mar 1893 v Wales (Racecourse Ground) for Queen's Park; 7 Apr 1894 v England (Celtic Park) for Queen's Park; 23 Mar 1895 v Wales (Racecourse Ground) for Queen's Park."
   },
@@ -10614,7 +10617,7 @@
     "id": "james-hamilton-1869",
     "firstName": "James",
     "lastName": "Hamilton",
-    "born": "1869-06",
+    "born": "1869-06-07",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -10624,9 +10627,12 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/James_Hamilton_(footballer,_born_1869)",
+      "https://londonhearts.com/scores/games/190112281.html",
+      "https://londonhearts.com/scores/games/190204191.html"
     ],
-    "notes": "Full name as sourced: James Hamilton. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 26 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park."
+    "notes": "Full name as sourced: James Hamilton. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 26 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park. Merged duplicate james-hamilton-1865-2. R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: rangers 1901-02. Kept apart from same-name men at other clubs (not merged by name alone): james-hamilton-1869, james-hamilton-1865."
   },
   {
     "id": "james-hepburn-1865",
@@ -10912,7 +10918,7 @@
     "id": "robert-smellie-1867",
     "firstName": "Robert",
     "lastName": "Smellie",
-    "born": "1867-12",
+    "born": "1867-12-22",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -10924,9 +10930,11 @@
       "https://www.londonhearts.com/scotland/games/18910404.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Bob_Smellie",
+      "https://londonhearts.com/scores/games/189602221.html"
     ],
-    "notes": "Full name as sourced: Robert Smellie. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 4 Apr 1891 v England (1-2, Blackburn). Cap 3 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park.",
+    "notes": "Full name as sourced: Robert Smellie. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 4 Apr 1891 v England (1-2, Blackburn). Cap 3 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park. Merged duplicate robert-j-smellie-1865-2. R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder).",
     "knownAs": "Bob Smellie"
   },
   {
@@ -11022,7 +11030,7 @@
     "id": "thomas-waddell-1870",
     "firstName": "Thomas",
     "lastName": "Waddell",
-    "born": "1870-09",
+    "born": "1870-09-09",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -11034,7 +11042,8 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Tom_Waddell_(footballer)"
     ],
     "notes": "Full name as sourced: Thomas Smith Waddell. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 28 Mar 1891 v Ireland (2-1, Glasgow); 2 Apr 1892 v England (1-4, Glasgow). Debut for Scotland on 28 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (4): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park; 30 Mar 1895 v Ireland (Celtic Park) for Queen's Park; 6 Apr 1895 v England (Goodison Park) for Queen's Park.",
     "knownAs": "Tom Waddell"
@@ -11085,7 +11094,7 @@
     "id": "walter-arnott-1861",
     "firstName": "Walter",
     "lastName": "Arnott",
-    "born": "1861-05",
+    "born": "1861-05-12",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -11103,7 +11112,8 @@
       "https://www.londonhearts.com/scotland/games/18920402.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Walter_Arnott"
     ],
     "notes": "Full name as sourced: Walter Arnott. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (4): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow); 4 Apr 1891 v England (1-2, Blackburn); 2 Apr 1892 v England (1-4, Glasgow). Cap 10 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park.",
     "knownAs": "Wally Arnott"
@@ -11183,7 +11193,7 @@
     "id": "william-gulliland-1871",
     "firstName": "William",
     "lastName": "Gulliland",
-    "born": "1871-02",
+    "born": "1871-02-03",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -11196,7 +11206,8 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/William_Gulliland"
     ],
     "notes": "Full name as sourced: William Gulliland. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 21 Mar 1891 v Wales (4-3, Wrexham); 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 7 Apr 1894 v England (Celtic Park) for Queen's Park; 6 Apr 1895 v England (Goodison Park) for Queen's Park."
   },
@@ -14833,12 +14844,13 @@
     "id": "tom-chambers-1865",
     "firstName": "Tom",
     "lastName": "Chambers",
-    "born": "1865",
+    "born": "1872-12-25",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189209101.html",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://londonhearts.com/scores/newplayers/h00296.html"
     ],
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1892-93); full name as printed, no birth source found (1865 placeholder). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Wales (Rugby Park) for Heart of Midlothian."
   },
@@ -15620,11 +15632,12 @@
     "id": "charles-amos-1865",
     "firstName": "Charles",
     "lastName": "Amos",
-    "born": "1865",
+    "born": "1871-09-20",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189305061.html"
+      "https://londonhearts.com/scores/games/189305061.html",
+      "https://londonhearts.com/scores/newplayers/h02559.html"
     ],
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -15632,12 +15645,13 @@
     "id": "willie-michael-1865",
     "firstName": "Willie",
     "lastName": "Michael",
-    "born": "1874",
+    "born": "1874-01-05",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189305271.html",
-      "https://en.wikipedia.org/wiki/Willie_Michael"
+      "https://en.wikipedia.org/wiki/Willie_Michael",
+      "https://londonhearts.com/scores/newplayers/h00316.html"
     ],
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -22588,19 +22602,6 @@
       "https://londonhearts.com/scores/games/189602151.html"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
-    "id": "robert-j-smellie-1865-2",
-    "firstName": "Robert J",
-    "lastName": "Smellie",
-    "born": "1867-12-22",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189602221.html",
-      "https://en.wikipedia.org/wiki/Bob_Smellie"
-    ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "isaac-wark-1865",
@@ -38194,20 +38195,6 @@
       "https://londonhearts.com/scores/games/190112281.html"
     ],
     "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: rangers 1901-02."
-  },
-  {
-    "id": "james-hamilton-1865-2",
-    "firstName": "James",
-    "lastName": "Hamilton",
-    "born": "1869-06-07",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190112281.html",
-      "https://londonhearts.com/scores/games/190204191.html",
-      "https://en.wikipedia.org/wiki/James_Hamilton_(footballer,_born_1869)"
-    ],
-    "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: rangers 1901-02. Kept apart from same-name men at other clubs (not merged by name alone): james-hamilton-1869, james-hamilton-1865."
   },
   {
     "id": "andrew-mcgeachan-1865",

@@ -18665,5 +18665,27 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1900-12-04 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "james-hamilton-1869",
+    "drop": "james-hamilton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190112281.html",
+      "https://londonhearts.com/scores/games/190204191.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-06-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "robert-smellie-1867",
+    "drop": "robert-j-smellie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1867-12-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
