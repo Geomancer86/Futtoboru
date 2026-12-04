@@ -105,6 +105,38 @@
       }
     }
   ],
+  "countryCalendars": [
+    {
+      "country": "scotland",
+      "seasonTurns": "06-01",
+      "rollover": "06-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "08-16",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+          "notes": "The first Scottish League Saturday was 16 Aug 1890 (Rangers 5-2 Hearts, Cambuslang 8-2 Vale of Leven)."
+        },
+        "closes": {
+          "onOrBefore": "05-09",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tabless/scot1891.html",
+          "notes": "The last 1890-91 League Saturday was 9 May 1891 (one match on Tuesday 12 May; the play-off for the title on 21 May)."
+        },
+        "midweek": "wednesday",
+        "founding": "04-30",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ],
+        "notes": "SCO-1890 (D58, D60 P2): Scotland's own calendar. The season ran 16 August 1890 to 21 May 1891, so it turns (and the Scottish League rolls over to its next season) on 1 June, after the play-off; the June annual meeting day itself is a placeholder (1892: 3 June). The League was founded on 30 April 1890 (docs/data/staging/RESEARCH_SCOTLAND_IRELAND.md)."
+      },
+      "cups": [],
+      "notes": "SCO-1890: no Scottish cup is played in the game yet (the Scottish Cup and the charity cups are later work), so no cup dates block League Saturdays."
+    }
+  ],
   "calendar": {
     "league": {
       "opens": {

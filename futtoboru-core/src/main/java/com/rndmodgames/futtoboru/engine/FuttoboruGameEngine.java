@@ -918,6 +918,11 @@ public class FuttoboruGameEngine {
         step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
                 newDate));
 
+        // SCO-1890 (D58): a league founded by its data on its day (the Scottish League, 30 April 1890), AI only
+        step("leagues.founding", () -> com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.daily(
+                com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context.of(gameInstance.getSession(),
+                        gameInstance.random(), messageManager), newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(

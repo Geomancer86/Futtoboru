@@ -234,7 +234,9 @@ SPECS = {
                     # GD-PACK2: the level of the competition in the pyramid (1 = top); wins over the rule file
                     "level": ("int", False),
                     # MC-01 (D58): the country and the authority (authorities.json id) that run it
-                    "country": ("ref:country", False), "authority": ("str", False)},
+                    "country": ("ref:country", False), "authority": ("str", False),
+                    # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
+                    "founded": ("datetime", False), "founders": ("refs:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True)},

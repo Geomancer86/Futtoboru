@@ -273,7 +273,9 @@ public class GameData {
         spec("competition", "id", "str!", "name", "str!", "longName", "str", "type", "enum:competition_type!",
                 "sources", "strs!", "notes", "str", "reElectionPlaces", "int", "reElectionFrom", "int",
                 "reElectionUntil", "int", "annualMeetingAfterDays", "int", "annualMeetingConfidence",
-                "enum:confidence", "level", "int", "country", "ref:country", "authority", "str");
+                "enum:confidence", "level", "int", "country", "ref:country", "authority", "str",
+                // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
+                "founded", "datetime", "founders", "refs:club");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!");

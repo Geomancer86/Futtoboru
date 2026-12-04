@@ -667,5 +667,180 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley_F.C."
     ]
+  },
+  {
+    "id": "abercorn",
+    "name": "Abercorn",
+    "fullName": "Abercorn Football Club",
+    "founded": 1877,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abercorn_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 10 November 1877 in Paisley with 200 members ('the Abbies'). League founder member: 7th in 1890-91, 9th in 1891-92. Moved to Division Two in 1893 because it stayed amateur; defunct 1920-21. | Colours 1882-1908 (R-456): white shirts, navy blue shorts (1880-82 navy shirts; 1877-80 royal blue and white hoops)"
+  },
+  {
+    "id": "cambuslang",
+    "name": "Cambuslang",
+    "fullName": "Cambuslang Football and Athletic Club",
+    "founded": 1874,
+    "country": "scotland",
+    "nameHistory": [
+      {
+        "name": "Excelsior",
+        "from": 1874,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambuslang_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 1874 in Cambuslang, Lanarkshire as Excelsior, renamed after a 6-0 win over Halfway. Scottish Cup finalists 1888 (lost 1-6 to Renton), first Glasgow Cup winners 1888. League founder member: 4th in 1890-91, last in 1891-92 and not re-elected. Dissolved 1897. | Colours (R-456): dark blue with varying white: knickers 1874, knickers and socks 1879 to 1886, knickers again 1893 to the club's end (1888-92 no white listed, by implication); white change shirts"
+  },
+  {
+    "id": "celtic",
+    "name": "Celtic",
+    "fullName": "The Celtic Football Club",
+    "founded": 1887,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+    ],
+    "notes": "Formally constituted 6 November 1887 at St Mary's church hall, East Rose Street, Calton, Glasgow, by Brother Walfrid (Marist) to raise funds for the Poor Children's Dinner Table in the East End; origin 'other' (a charity club, not a church side proper). Third in 1890-91 after a 4-point deduction (ineligible players), second in 1891-92. Left the first Celtic Park in 1892. | R-77: Scottish League champions 1904-05 to 1909-10 (six in a row), 1913-14; Scottish Cup winners 1907, 1908, 1911, 1912, 1914; the 1909 Cup final was drawn twice with Rangers and withheld. | Colours (R-456), change mid-period: first kit (28 May 1888) white shirt with green collar, black shorts, emerald green socks (also 'white top, black shorts, black and green hooped socks'); in 1889 changed to green and white vertical stripes (shorts alternated white and black)"
+  },
+  {
+    "id": "cowlairs",
+    "name": "Cowlairs",
+    "fullName": "Cowlairs Football Club",
+    "founded": 1876,
+    "country": "scotland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowlairs_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 1876 in Springburn, Glasgow by craftsmen of the Hyde Park and Cowlairs railway works. League founder member; bottom in 1890-91 (6 points after a 4-point deduction) and voted out for Leith Athletic; won the Scottish Alliance 1892-93; dissolved 1896. | Colours (R-456), changes mid-period: 1886-88 chocolate and light blue halved shirts; 1888-92 white shirts, dark blue shorts, dark blue socks; 1892 red shirts, white shorts; 1893-95 red shirts, navy blue shorts, navy blue socks"
+  },
+  {
+    "id": "dumbarton",
+    "name": "Dumbarton",
+    "fullName": "Dumbarton Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 23 December 1872 (Wikipedia). Scottish Cup winners 1882-83; joint champions of the first League season 1890-91 and outright champions 1891-92 (37 points). Origin and former names not stated by the page."
+  },
+  {
+    "id": "heart-of-midlothian",
+    "name": "Heart of Midlothian",
+    "fullName": "Heart of Midlothian Football Club",
+    "founded": 1874,
+    "country": "scotland",
+    "nameHistory": [
+      {
+        "name": "Heart of Mid-Lothian",
+        "from": 1874,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1906_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1907_Scottish_Cup_final"
+    ],
+    "notes": "Founded 1874 in Edinburgh (exact date never recorded; a founder claimed 1873) by friends from the Heart of Midlothian Quadrille Assembly Club; written 'Heart of Mid-Lothian' in 1874. Suspended two years after 1884-85 over professionalism. Scottish Cup winners 1891; 6th in 1890-91, 3rd in 1891-92 (34 points). | R-77: Scottish Cup winners 1906 (1-0 v Third Lanark at Ibrox), finalists 1907 (0-3 v Celtic); 2nd in Division One 1905-06 (43 points). Tynecastle: tynecastle-park."
+  },
+  {
+    "id": "rangers",
+    "name": "Rangers",
+    "fullName": "Rangers Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rangers_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+      "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+    ],
+    "notes": "Founded March 1872 by Moses and Peter McNeil, Peter Campbell and William McBeath. League founder member; joint champions 1890-91 (29 points, 2-2 play-off with Dumbarton), 5th in 1891-92. First League match 16 August 1890, a 5-2 win over Hearts. Origin not stated. | R-77: Scottish League champions 1910-11, 1911-12 and 1912-13; Scottish Cup finalists 1905 (0-0, 1-3 v Third Lanark) and 1909 (2-2, 1-1 v Celtic, cup withheld); second Ibrox (ibrox-park-1899) opened 30 Dec 1899."
+  },
+  {
+    "id": "renton",
+    "name": "Renton",
+    "fullName": "Renton Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 1872 in Renton, West Dunbartonshire by employees of William Stirling & Sons' dye works. Scottish Cup winners 1888 and winners of the 1888 'World Championship' match v West Bromwich Albion. League founder member; expelled 30 September 1890 for professionalism (record expunged), readmitted for 1891-92 (6th of 12, 21 points). Folded 1922. Exact founding date not stated."
+  },
+  {
+    "id": "st-mirren",
+    "name": "St Mirren",
+    "fullName": "St Mirren Football Club",
+    "founded": 1877,
+    "country": "scotland",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Mirren_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1908_Scottish_Cup_final"
+    ],
+    "notes": "Founded 1877 in Paisley; began as a gentlemen's club playing cricket and rugby before choosing association football in 1877; named after St Mirin. League founder member: 8th in 1890-91 (re-elected), 10th in 1891-92 (re-elected). West March ground 1883-94. | R-77: 1908 Scottish Cup finalists (1-5 v Celtic); last in Division One 1911-12 (24 points) and 20th in 1913-14 (22). | Colours (R-456): black and white vertical stripes first played in 1884 (all seasons 1888-93); first strip scarlet and blue for one season (undated)"
+  },
+  {
+    "id": "third-lanark",
+    "name": "Third Lanark",
+    "fullName": "3rd Lanark Rifle Volunteers",
+    "founded": 1872,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1905_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1906_Scottish_Cup_final"
+    ],
+    "notes": "Football club of the 3rd Lanarkshire Rifle Volunteers (military, which no club_origin value covers, so none staged), formally founded 12 December 1872 at the Regimental Orderly Room, Howard Street, Glasgow. Listed '3rd LRV' in the League; Third Lanark AC from 1903. Scottish Cup winners 1889; docked 4 points in 1890-91 for ineligible players; played at the original Cathkin Park (not staged: opening year not sourced). | R-77: took over Queen's Park's second Hampden in 1903 as New Cathkin Park (hampden-park-1884); champions 1903-04 and Scottish Cup winners 1905 (replay 3-1 v Rangers); 1906 finalists (0-1 v Hearts)."
+  },
+  {
+    "id": "vale-of-leven",
+    "name": "Vale of Leven",
+    "fullName": "Vale of Leven Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Founded 1872 at Alexandria, Vale of Leven, backed by Archibald Orr-Ewing's dye works (the page says the works gave players time and facilities; 'works' origin is an interpretation). Scottish Cup winners 1877, 1878, 1879. League founder member; re-elected 1891; last in 1891-92 with 5 points and not re-elected. Exact founding date not stated."
   }
 ]

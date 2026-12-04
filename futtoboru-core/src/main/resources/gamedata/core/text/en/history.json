@@ -515,6 +515,138 @@
       "seasons": {
         "1888-89": "Wrexham won four qualifying rounds at the Racecourse and away, beating Davenham 3-0, Northwich Victoria 3-2 and Chirk 2-1, and then winning 3-2 at Chester, to reach the first round proper for the first time. On 2 February 1889 they travelled to the Swifts at Slough and lost 1-3. The season was one of recovery for the old Welsh club, which had been expelled from the Cup in 1883 and would join The Combination only in 1890."
       }
+    },
+    "abercorn": {
+      "hook": "An amateur Paisley club of the Abbies.",
+      "history": [
+        "Abercorn were formed on 10 November 1877 in Paisley and moved to Underwood Park in 1889. They were founder members of the League.",
+        "They finished seventh in 1890-91 and ninth in 1891-92, and went to Division Two in 1893 because they stayed amateur."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abercorn_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "cambuslang": {
+      "hook": "Lanarkshire cup-finalists who lasted two League seasons.",
+      "history": [
+        "Cambuslang began in 1874 as Excelsior, moved to Whitefield Park in 1887 and lost the 1888 Scottish Cup final 6-1 to Renton. They won the first Glasgow Cup that year.",
+        "Fourth in the first League season, they finished last in 1891-92 and were not re-elected. The club dissolved in 1897."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cambuslang_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "celtic": {
+      "hook": "A charity club of Glasgow's East End, already a League power.",
+      "history": [
+        "Celtic were constituted on 6 November 1887 in a church hall in Calton by Brother Walfrid, to raise money for the Poor Children's Dinner Table. Their first Celtic Park opened in Parkhead in 1888.",
+        "In 1890-91 they finished third despite a four-point deduction for ineligible players, and in 1891-92 second behind Dumbarton. They left the first Celtic Park in 1892 when the rent was raised from 50 pounds to 450."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Celtic_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "cowlairs": {
+      "hook": "A railway-works club from Springburn.",
+      "history": [
+        "Cowlairs were formed in 1876 by craftsmen of the Hyde Park and Cowlairs railway works and played at Gourlay Park.",
+        "They finished last in 1890-91 after a four-point deduction, and Leith Athletic took their League place. They won the Scottish Alliance in 1892-93."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowlairs_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "dumbarton": {
+      "hook": "The Sons of the Rock: Scottish Cup winners and, in 1891-92, the League's first outright champions.",
+      "history": [
+        "Dumbarton were founded on 23 December 1872 and have played at Boghead Park since 1879. They reached two Scottish Cup finals before winning it in 1882-83.",
+        "In the first League season, 1890-91, they finished level with Rangers on 29 points and the 2-2 play-off on 21 May 1891 left the title shared. A year later they won it outright with 37 points, clinching it with a 1-1 draw at Abercorn on 7 May 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumbarton_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "heart-of-midlothian": {
+      "hook": "Edinburgh's Gorgie club, Scottish Cup holders of 1891.",
+      "history": [
+        "Hearts began in 1874 among friends from a quadrille assembly club and have played at Tynecastle since 1886. They were suspended for two years after 1884-85 over professionalism.",
+        "They won the Scottish Cup in 1891, finished sixth in the first League season and third in 1891-92 with 34 points."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "rangers": {
+      "hook": "A Glasgow club with a first Ibrox ground and a shared League title.",
+      "history": [
+        "Rangers were founded in March 1872 by four young men who met at West End Park. They moved to the first Ibrox ground in 1887, opening it with a heavy defeat by Preston North End.",
+        "They won their first League match 5-2 over Hearts on 16 August 1890 and shared the first title with Dumbarton. In 1891-92 they finished fifth."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "renton": {
+      "hook": "Scottish Cup winners of 1888, expelled for professionalism and let back in.",
+      "history": [
+        "Renton were formed in 1872 by workers of a Vale of Leven dye factory and beat West Bromwich Albion in 1888 in a match billed as the championship of the world.",
+        "Founder members of the League, they were suspended by the SFA on 30 September 1890 for professionalism and expelled, but won their case in court and returned for 1891-92, finishing sixth."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Renton_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "st-mirren": {
+      "hook": "A Paisley club founded by cricketers and rugby men.",
+      "history": [
+        "St Mirren began in 1877 as a gentlemen's club playing cricket and rugby before choosing football, and took the name of St Mirin. They have played at West March since 1883.",
+        "They finished eighth in 1890-91 and had to be re-elected, and again in 1892 after a tenth place."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Mirren_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "third-lanark": {
+      "hook": "The football side of the 3rd Lanarkshire Rifle Volunteers.",
+      "history": [
+        "Third Lanark were formed on 12 December 1872 by the 3rd Lanarkshire Rifle Volunteers in Glasgow and won the Scottish Cup in 1889. The League listed them as 3rd LRV.",
+        "They lost four points in 1890-91 for fielding ineligible players and finished fifth; in 1891-92 they tied on 21 points with Renton."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "vale-of-leven": {
+      "hook": "Three-times Scottish Cup winners fading in the new League.",
+      "history": [
+        "Vale of Leven, of Alexandria, were Scottish Cup winners in 1877, 1878 and 1879, backed by the Orr-Ewing dye works. They laid out Millburn Park in 1888.",
+        "They had to be re-elected after 1890-91 and in 1891-92 finished last without a win, with five points. They were not re-elected."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
     }
   },
   "person": {

@@ -28,6 +28,11 @@ public class League implements Serializable {
      * while it plays. A lapsed league keeps its history but has no clubs, seasons or meetings. Additive save field.
      */
     private Integer lapsedYear;
+    /**
+     * SCO-1890 (D58): the country data id of a league that plays on its own country's season calendar
+     * ({@code scotland}); null for England's leagues (England's calendar). Additive save field.
+     */
+    private String countryDataId;
     private String sourceLink;
     
     private List<Club> leagueClubs;
@@ -54,6 +59,15 @@ public class League implements Serializable {
 
     public Long getId() {
         return id;
+    }
+
+    /** SCO-1890: the country whose season calendar the league plays on, or null (England's). */
+    public String getCountryDataId() {
+        return countryDataId;
+    }
+
+    public void setCountryDataId(String countryDataId) {
+        this.countryDataId = countryDataId;
     }
 
     public void setId(Long id) {
