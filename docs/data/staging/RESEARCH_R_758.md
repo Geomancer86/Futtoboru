@@ -6,3 +6,8 @@ Rows: proposed/economy_R-758.json (club league; admission 4 rows, wage-max 3 row
 - prize-money: not found for any season (no page prints League prize money or its absence).
 - Dead/empty: wikipedia Maximum_wage_in_English_football and History_of_the_Football_League 404; nationalfootballmuseum 403; bluecorrespondent pages for 1905-06, 1919-20, 1925-26 404; 1901-02 pages hold no rule text.
 - Quotes are as returned by the fetch tool's summariser; confidence unverified.
+
+## Fold (R-758, 2026-12-04)
+- `incoming/R-758/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_R-758.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
