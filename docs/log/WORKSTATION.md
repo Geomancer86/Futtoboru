@@ -1072,3 +1072,4 @@
 - 2026-12-03 · MERGE (research) · R-483 @ 18c10b98 (811 Pack A results dated; 1895-96 Arsenal v Loughborough set to footballsite's printed 5-0, table reproduces — Pack A research blockers cleared), R-487 @ 39c9fcb6 (1897-98 Scottish dates); validate.py 0 errors, pytest 28 passed; branches deleted (D49). CLAIM R-488 remaining Pack A dates, R-489 Scottish Cup 1893-98.
 - 2026-12-03 · MERGE (research) · R-486 @ 14a88fad · 7 cup clubs sourced, 2 name-only rows held; branch deleted (D49). CLAIM R-490 Irish/Welsh history sites.
 - 2026-12-03 · MERGE (research) · R-488 @ 06bce713 · 24 Pack A cells (validate.py 0 errors); branch deleted (D49). CLAIM R-491 Irish League + Irish/Welsh Cups 1893-98.
+- 2026-12-03 · MERGE (research) · R-489 @ 0a9d9c43 · Scottish Cup 1893-98 CSVs (120 round-only dates cleared, Fairfield 1892-93 repointed; validate.py 0 errors); branch deleted (D49). CLAIM R-492 Scottish cup clubs + tie dates.

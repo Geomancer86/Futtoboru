@@ -45,3 +45,7 @@ Not mapped to similar staged records: `black-watch` and `gordon-highlanders` (st
 - A second source for scores (RSSSF, stevesfootballstats) to proofread the tool-converted tables; tie dates for 1894-95 to 1897-98 (the main pages print round dates only).
 - Club records for the 31 slugs above, starting with those reaching R1 (Blantyre, Cartvale, Duncrub Park, Dumfries Hibernians, Paisley Academicals).
 - Scottish Qualifying Cup 1895-96 onward as an own file once a free source prints the ties.
+
+## Fold (R-489, 2026-12-03)
+- `incoming/R-489/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
