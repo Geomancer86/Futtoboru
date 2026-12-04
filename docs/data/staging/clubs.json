@@ -1234,7 +1234,7 @@
       "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Athletics and rugby club of 1877, merged with Clarence RFC in July 1880 as Kidderminster Harriers and Football Club; association rules from 1886-87 (first game 18 Sept 1886, won 2-1 at Wilden). Played Chester Road, White Wickets (Franche Road), then Aggborough from 1887-88 (the page also says the whole history was at Aggborough). Olympic founded 1887 as a rival; both in the Birmingham and District League 1889; merged 1890 as Kidderminster FC and joined the Midland League. 1890-91 FA Cup: four qualifying wins, lost 3-1 at Darwen, protest upheld, replay lost 13-0. Debts of 369 pounds: resigned and wound up March 1891."
+    "notes": "Athletics and rugby club of 1877, merged with Clarence RFC in July 1880 as Kidderminster Harriers and Football Club; association rules from 1886-87 (first game 18 Sept 1886, won 2-1 at Wilden). Played Chester Road, White Wickets (Franche Road), then Aggborough from 1887-88 (the page also says the whole history was at Aggborough). Olympic founded 1887 as a rival; both in the Birmingham and District League 1889; merged 1890 as Kidderminster FC and joined the Midland League. 1890-91 FA Cup: four qualifying wins, lost 3-1 at Darwen, protest upheld, replay lost 13-0. Debts of 369 pounds: resigned and wound up March 1891. | R-591: The 1935-36, 1937-38 and 1938-39 pages link Kidderminster Harriers (Kidderminster Harriers F.C., the staged source article). The article reads as one club: formed 1886; merged with Kidderminster Olympic as Kidderminster F.C. in 1890, wound up in March 1891 with debts of 369 pounds; \"the following season\" it reverted to amateur status as Kidderminster Harriers in the Birmingham and District League (year not printed). It prints no continuity statement and no 1930s Cup tie text; kept as one id by the page. Staged `kidderminster` (1890) is the Olympic merger side."
   },
   {
     "id": "luton-town",
@@ -3082,7 +3082,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Chester_City_F.C."
     ],
-    "notes": "Formed August 1885 by the merger of Chester Rovers and Old King's Scholars at Faulkner Street. Only friendlies and cup ties for the first years; joined The Combination in 1890. This is the 1885 club (the page names no nickname for this era). Capped men for Wales: Bob Lee Roberts and Sam Jones (1890), Ben Lewis (1891)."
+    "notes": "Formed August 1885 by the merger of Chester Rovers and Old King's Scholars at Faulkner Street. Only friendlies and cup ties for the first years; joined The Combination in 1890. This is the 1885 club (the page names no nickname for this era). Capped men for Wales: Bob Lee Roberts and Sam Jones (1890), Ben Lewis (1891). | R-591: The 1934-35, 1935-36 and 1938-39 pages print Chester and link Chester City F.C. (the staged source article): \"founded in August 1885 as Chester F.C.\", \"known as Chester City, having added the suffix in 1983\", dissolved 10 March 2010; the phoenix Chester F.C. was established in May 2010 (a different club; no `dissolved` field). The 1930s ties are this 1885 club; the id is right. League side, so the page labels are not a Chester City name of that era.",
+    "nameHistory": [
+      {
+        "name": "Chester City",
+        "from": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chester_City_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "kilbirnie",
@@ -4832,9 +4841,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Bromley_F.C."
     ],
-    "notes": "R-63: table-only record. Founder member of Division Two 1894 (fifth in 1894-95); left after 1895-96 (ninth of ten)."
+    "notes": "R-63: table-only record. Founder member of Division Two 1894 (fifth in 1894-95); left after 1895-96 (ninth of ten). | R-591: The 1937-38 and 1938-39 pages link Bromley F.C. (Bromley, Kent): \"established in 1892\"; founder member of Southern League Division Two in 1894, left after finishing bottom in 1895-96 for the London League (so the 1894-96 table-only record is the same article); first reached the FA Cup first round in 1937-38 (beat King's Lynn 4-0, lost 1-4 at Scarborough in round two), 1938-39 lost 1-8 at Lincoln City in round two. No name history or dissolution printed. Name-only reuse settled: one club.",
+    "founded": 1892
   },
   {
     "id": "shepherds-bush",
@@ -8344,7 +8355,7 @@
       "https://en.wikipedia.org/wiki/Telford_United_F.C.",
       "https://en.wikipedia.org/wiki/Wellington_Town"
     ],
-    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record. | R-578: Wellington, Shropshire (page Wellington_Town / Telford United); 1925-26 first round proper was its first; dissolved 2004 (AFC Telford United is a supporters club). R-578 (PM fold): dissolved 2004 as printed on the club page cited (no `dissolved` field in the schema).",
+    "notes": "R-105: Shropshire club (Wellington, now Telford): Welsh Cup winners 1901-02 (1-0 v Wrexham) and 1905-06 (3-2 v Whitchurch); Welsh Cup clubs from the English border counties entered the competition. Table-only record. | R-578: Wellington, Shropshire (page Wellington_Town / Telford United); 1925-26 first round proper was its first; dissolved 2004 (AFC Telford United is a supporters club). R-578 (PM fold): dissolved 2004 as printed on the club page cited (no `dissolved` field in the schema). | R-591: The 1936-37, 1937-38 and 1938-39 pages link Wellington Town, a redirect to the Telford United F.C. article (the staged source): Parish Church Institute 1872, Wellington Town from 1879 to 1969, Telford United from 1969; folded in 2004 (AFC Telford United formed by supporters). Name, town and era tie; kept.",
     "founded": 1872,
     "nameHistory": [
       {
@@ -68952,7 +68963,7 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
     ],
-    "notes": "R-431: Folkestone, Kent (town from the name). Identity unverified: Wikipedia's 1890-91 and 1891-92 qualifying pages link 'Folkestone' to Folkestone F.C., but that article prints a founding of 1894 (infobox; maybe reformed 1945), after these ties, so the 1890s side is not established from it. confidence placeholder. | R-578: The 1925-26 FA Cup page links Folkestone to Folkestone_F.C.; the article prints a Folkestone F.C. founded 1894 (Kent League) that returned to the Southern League in 1923 and folded in 1990, and says it is unclear whether a Folkestone Town side (from 1945) was connected. Folkestone Invicta (1936) is a different club. R-578 (PM fold): dissolved 1990 as printed on the club page cited (no `dissolved` field in the schema).",
+    "notes": "R-431: Folkestone, Kent (town from the name). Identity unverified: Wikipedia's 1890-91 and 1891-92 qualifying pages link 'Folkestone' to Folkestone F.C., but that article prints a founding of 1894 (infobox; maybe reformed 1945), after these ties, so the 1890s side is not established from it. confidence placeholder. | R-578: The 1925-26 FA Cup page links Folkestone to Folkestone_F.C.; the article prints a Folkestone F.C. founded 1894 (Kent League) that returned to the Southern League in 1923 and folded in 1990, and says it is unclear whether a Folkestone Town side (from 1945) was connected. Folkestone Invicta (1936) is a different club. R-578 (PM fold): dissolved 1990 as printed on the club page cited (no `dissolved` field in the schema). | R-591: The 1934-35 to 1938-39 pages link Folkestone F.C., the staged source article (the Kent League club founded 1894, Southern League from 1923, folded 1990). The link ties the 1930s name and era; kept.",
     "founded": 1894
   },
   {
@@ -75051,9 +75062,28 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Hemel_Hempstead_Town_F.C."
     ],
-    "notes": "R-523: 1 FA Cup tie rows in 1901-02, 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Apsley (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+    "notes": "R-523: 1 FA Cup tie rows in 1901-02, 2 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Apsley (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-591: The 1938-39 page prints Apsley and links Hemel Hempstead Town F.C. (Hemel Hempstead, Hertfordshire): \"established in 1885 as Apsley End\", Apsley Football Club from 1893, renamed Hemel Hempstead after the 1945-46 season (year not printed) and Hemel Hempstead Town later (the page reading gave 1955 and 1999 for later names: not set), merged in 1971 with Hemel Hempstead United; first FA Cup first round 1938-39, lost 1-2 at Bromley. The 1901-03 qualifying rows (placeholder) are the same article by name and town only. Tied for 1938-39.",
+    "founded": 1885,
+    "nameHistory": [
+      {
+        "name": "Apsley End",
+        "from": 1885,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hemel_Hempstead_Town_F.C."
+        ]
+      },
+      {
+        "name": "Apsley",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hemel_Hempstead_Town_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "avalon-rovers",
@@ -75541,9 +75571,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Harwich_%26_Parkeston_F.C."
     ],
-    "notes": "R-523: 3 FA Cup tie rows in 1900-01, 3 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Harwich and Parkeston (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+    "notes": "R-523: 3 FA Cup tie rows in 1900-01, 3 FA Cup tie rows in 1901-02 as printed on the Wikipedia qualifying pages. Harwich and Parkeston (town from the name). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-591: The 1934-35 and 1936-37 pages link Harwich & Parkeston F.C. (Harwich, Essex): \"established in 1875\" (text and infobox; the page categories say 1877); nickname The Shrimpers. The article prints first rounds in 1934-35 (lost 0-3 at Bristol Rovers) and 1936-37 (lost 1-5 at Bournemouth & Boscombe Athletic) and cites \"Harwich and Parkeston\" in a 1900 Amateur Cup match, so the page ties name, town and era for 1900-02 and 1934-37; it prints no dissolution or reformation. Placeholder replaced by an article-backed tie; year of the 1875/1877 conflict left to the page.",
+    "founded": 1875
   },
   {
     "id": "haydock",
@@ -75622,9 +75654,11 @@
       "https://en.wikipedia.org/wiki/King%27s_Lynn_Town_F.C.",
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/King%27s_Lynn_F.C."
     ],
-    "notes": "R-523: 4 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Wikipedia King%27s_Lynn_Town_F.C. (read 2026-12-04): the page is the 2010 phoenix club; it names the predecessor King's Lynn F.C. (formation year 1881 printed, wound up 2009). The 1900-03 club is taken to be that predecessor by name only; no page read states its 1900-03 ties."
+    "notes": "R-523: 4 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Wikipedia King%27s_Lynn_Town_F.C. (read 2026-12-04): the page is the 2010 phoenix club; it names the predecessor King's Lynn F.C. (formation year 1881 printed, wound up 2009). The 1900-03 club is taken to be that predecessor by name only; no page read states its 1900-03 ties. | R-591: The 1937-38 page links King's Lynn F.C.: the article of the club formed on 30 August 1881, wound up at the High Court on 25 November 2009 with debts of 77,000 pounds (no `dissolved` field: 2009 in notes), re-formed in January 2010 as Lynn F.C., later King's Lynn Town (the staged source article of this record, a different tie). It prints Norfolk Senior Cup wins in 1936-37 and 1938-39 and the Eastern Counties League founder membership of 1935; no 1937-38 Cup tie text. Name, town and era tie through the link; the 1900-03 ties are the same article.",
+    "founded": 1881
   },
   {
     "id": "kirkley",
@@ -79973,7 +80007,7 @@
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup",
       "https://en.wikipedia.org/wiki/Shildon_A.F.C."
     ],
-    "notes": "R-577: table-only record: Shildon as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shildon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1927-28 and 1929-30 pages link Shildon A.F.C. (Shildon, County Durham, \"The Railwaymen\"): established 1890 as Shildon Town (Auckland and District League 1892), folded in 1900 over money and re-formed as Shildon Athletic in 1903, Shildon from 1923 until 1933, Shildon A.F.C. later; first round proper in 1927-28 (beat York City after a replay). The article's lead gives 1890 for the whole line; staged shildon-athletic (R-532) and shildon-united not tied here. Kept.",
+    "notes": "R-577: table-only record: Shildon as printed on the FA Cup page (1927-28 (R1) in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-579: table-only record: Shildon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1927-28 and 1929-30 pages link Shildon A.F.C. (Shildon, County Durham, \"The Railwaymen\"): established 1890 as Shildon Town (Auckland and District League 1892), folded in 1900 over money and re-formed as Shildon Athletic in 1903, Shildon from 1923 until 1933, Shildon A.F.C. later; first round proper in 1927-28 (beat York City after a replay). The article's lead gives 1890 for the whole line; staged shildon-athletic (R-532) and shildon-united not tied here. Kept. | R-591: The 1934-35 and 1936-37 pages link Shildon A.F.C. (the staged source article). It prints Shildon from 1923 until 1933 \"when they re-joined the Northern League\" and gives no other name for 1933-39; its Records list the second round in 1936-37 (the staged 1936-37 tie: beat Stalybridge Celtic 4-2, lost 0-3 to Dartford). Kept; the id also covers the 1927-30 rows.",
     "founded": 1890,
     "nameHistory": [
       {
@@ -80394,9 +80428,10 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup",
-      "https://en.wikipedia.org/wiki/Romford_F.C."
+      "https://en.wikipedia.org/wiki/Romford_F.C.",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
     ],
-    "notes": "R-583: table-only record: Romford as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `romford` is the Southern League 1909-10 table-only record; no page read ties it to this side. | R-587: 1932-33 page prints Romford and links Romford F.C.: the article says the original Romford (1876) played one Southern League season (1909-10), was expelled from the South Essex League in 1910-11 and folded; Romford United (1909 breakaway) became Romford Town, which withdrew in December 1920; \"Romford\" was re-established in 1929 (London League) and won the Essex Senior Cup in 1931-32 and 1933-34. So the 1932 side is the 1929 club, not the 1909-10 side: CLOSED, kept apart from romford. No founding year set (re-established 1929 is printed, not a founding)."
+    "notes": "R-583: table-only record: Romford as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `romford` is the Southern League 1909-10 table-only record; no page read ties it to this side. | R-587: 1932-33 page prints Romford and links Romford F.C.: the article says the original Romford (1876) played one Southern League season (1909-10), was expelled from the South Essex League in 1910-11 and folded; Romford United (1909 breakaway) became Romford Town, which withdrew in December 1920; \"Romford\" was re-established in 1929 (London League) and won the Essex Senior Cup in 1931-32 and 1933-34. So the 1932 side is the 1929 club, not the 1909-10 side: CLOSED, kept apart from romford. No founding year set (re-established 1929 is printed, not a founding). | R-591: The 1935-36 page prints Romford and links Romford F.C.; the article says the 1876 club folded in 1910-11 and a Romford was re-established in 1929, so the 1935-36 first round (3-3 v Folkestone, replay lost 1-2) belongs to this id, repointed from `romford` (R-587 verdict for 1930s Romford)."
   },
   {
     "id": "ryde-sports",
@@ -80536,9 +80571,11 @@
     "fullName": "Bedford Town",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+      "https://en.wikipedia.org/wiki/Bedford_Town_F.C."
     ],
-    "notes": "R-585: table-only record: Bedford Town as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Bedford Town as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1934-35 page links Bedford Town F.C.: \"a new Bedford Town was formed\" on 31 July 1908 at the Association Rooms; infobox dissolved 1982, reformed by supporters in 1989 (refounded 5 May 1989; no `dissolved` field: 1982 in notes). The article also names earlier Bedford Town clubs (to 1887 and a 1894 renaming of Swifts that disappeared about 1900) which it does not tie to the 1908 club. Kept as the 1908 club.",
+    "founded": 1908
   },
   {
     "id": "birmingham-corporation-tramways",
@@ -80546,9 +80583,20 @@
     "fullName": "Birmingham Corporation Tramways",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+      "https://en.wikipedia.org/wiki/Birmingham_Corporation_Tramways_F.C."
     ],
-    "notes": "R-585: table-only record: Birmingham Corporation Tramways as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Birmingham Corporation Tramways as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1934-35 page links Birmingham Corporation Tramways F.C. (Birmingham): set up in 1905 as a representative side for the city's tram workers (the founding year as the page reading gave it); renamed Birmingham City Transport for 1937-38; continued until at least 1970 and was then absorbed into West Midlands Travel F.C. (no `dissolved` field). Its greatest success was the 1934-35 FA Cup: through the qualifying rounds to the first round proper, lost 0-2 away to Workington.",
+    "founded": 1905,
+    "nameHistory": [
+      {
+        "name": "Birmingham City Transport",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_Corporation_Tramways_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "dinnington-athletic",
@@ -80556,9 +80604,11 @@
     "fullName": "Dinnington Athletic",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+      "https://en.wikipedia.org/wiki/Dinnington_Athletic_F.C."
     ],
-    "notes": "R-585: table-only record: Dinnington Athletic as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Dinnington Athletic as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1934-35 page links Dinnington Athletic F.C. (Dinnington, Rotherham, South Yorkshire): \"formed in 1928\" (text and infobox); infobox dissolved 1974 (text: resigned from the competition and disbanded; no `dissolved` field, 1974 in notes); no name history printed; reached the 1934-35 first round, lost 1-3 to Chester. Kept: the link ties name, town and era.",
+    "founded": 1928
   },
   {
     "id": "golders-green",
@@ -80566,9 +80616,45 @@
     "fullName": "Golders Green",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+      "https://en.wikipedia.org/wiki/Hendon_F.C."
     ],
-    "notes": "R-585: table-only record: Golders Green as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Golders Green as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1934-35 page prints Golders Green and links Hendon F.C. (north-west London), whose article gives: established as Christchurch Hampstead in 1908, Hampstead Town at the start of 1909-10, Hampstead in 1926, Golders Green in 1933, renamed in 1946 to its current name Hendon; first round of the FA Cup for the first time in 1934-35, lost 1-10 at Southend United. Not the staged `hendon` (Hendon F.C. (1876), a different article) and not the staged `hampstead` (1900-02 qualifying placeholder, no page ties it).",
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Christchurch Hampstead",
+        "from": 1908,
+        "to": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hendon_F.C."
+        ]
+      },
+      {
+        "name": "Hampstead Town",
+        "from": 1909,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hendon_F.C."
+        ]
+      },
+      {
+        "name": "Hampstead",
+        "from": 1926,
+        "to": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hendon_F.C."
+        ]
+      },
+      {
+        "name": "Golders Green",
+        "from": 1933,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hendon_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "ferryhill-athletic",
@@ -80576,9 +80662,11 @@
     "fullName": "Ferryhill Athletic",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup",
+      "https://en.wikipedia.org/wiki/Ferryhill_Athletic_F.C."
     ],
-    "notes": "R-585: table-only record: Ferryhill Athletic as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Ferryhill Athletic as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1935-36 page prints Ferryhill Athletic; the Ferryhill Athletic F.C. article (Ferryhill, County Durham; a stub) says \"founded in 1921\" (its infobox gives 2021 for the revived club and its categories 1923: conflict, 1921 taken from the text), \"the original club folded in 2006\", a 2021 side (Durham F.C.) took the name in January 2022; its Records list \"first round, 1935-36\". Page text, town and era tie; no `dissolved` field (2006 in notes).",
+    "founded": 1921
   },
   {
     "id": "kells-united",
@@ -80586,9 +80674,10 @@
     "fullName": "Kells United",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup",
+      "https://en.wikipedia.org/wiki/Kells_United_F.C."
     ],
-    "notes": "R-585: table-only record: Kells United as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Kells United as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The Kells United F.C. article (stub; Cumbria category, town not printed in the page text) says the club reached the 1st round of the FA Cup in 1935, losing 0-4 to Stalybridge Celtic (its Records: 1st round, 1935-36); that is the 1935-36 page tie (Stalybridge Celtic 4-0 Kells United, 30 Nov 1935). No founding year, name history or dissolution printed; none set."
   },
   {
     "id": "newport-iow",
@@ -80596,9 +80685,11 @@
     "fullName": "Newport (IOW)",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup",
+      "https://en.wikipedia.org/wiki/Newport_(IW)_F.C."
     ],
-    "notes": "R-585: table-only record: Newport (IOW) as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-585: table-only record: Newport (IOW) as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1935-36 page links Newport (IW) F.C. (Newport, Isle of Wight; full name Newport (Isle of Wight) Football Club): \"established on 27 January 1888\"; the article prints the 1935-36 run (first round 1-0 over Yeovil & Petters United, second round 0-8 at Southall) as its best FA Cup performance; no name history or dissolution printed.",
+    "founded": 1888
   },
   {
     "id": "frickley-colliery",
@@ -80606,9 +80697,11 @@
     "fullName": "Frickley Colliery",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup"
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup",
+      "https://en.wikipedia.org/wiki/Frickley_Athletic_F.C."
     ],
-    "notes": "R-586: table-only record: Frickley Colliery as printed on the FA Cup page (1936-37 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-586: table-only record: Frickley Colliery as printed on the FA Cup page (1936-37 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1936-37 page prints Frickley Colliery and links Frickley Athletic F.C. (South Elmsall, West Yorkshire): formed 30 July 1908 (the page cites a \"Frickley Colliery Athletic\" press name for 1908; the change to Frickley Athletic is not dated in the page, \"two years before\" its 1976 admission to the Northern Premier League, which is not read as a year here); out of league football for a year in 1933 and back in 1934; reached the first round proper for the first time in 1936-37, lost 0-2 to Southport. The link ties town and era.",
+    "founded": 1908
   },
   {
     "id": "south-liverpool",
@@ -80617,9 +80710,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1936%E2%80%9337_FA_Cup",
-      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup",
+      "https://en.wikipedia.org/wiki/South_Liverpool_F.C."
     ],
-    "notes": "R-586: table-only record: South Liverpool as printed on the FA Cup page (1936-37, 1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The 1890s club is the separate staged record south-liverpool-1890s (no page read ties it to the 1930s side)."
+    "notes": "R-586: table-only record: South Liverpool as printed on the FA Cup page (1936-37, 1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The 1890s club is the separate staged record south-liverpool-1890s (no page read ties it to the 1930s side). | R-591: The 1936-37 and 1937-38 pages link South Liverpool F.C., whose article covers the club founded in 1935 (second South Liverpool, Holly Park, Garston; merged 1992-93 as Cheshire Lines South Liverpool, South Liverpool again from 1995; the limited company folded after 1990-91 and a committee took over the name in 1991; no `dissolved` field). Its Records list the second round in 1936-37 and 1937-38. The 1890s club (African Royal, later New Brighton A.F.C. in 1921) stays the separate `south-liverpool-1890s`, the article's Predecessor section.",
+    "founded": 1935
   },
   {
     "id": "walker-celtic",
@@ -80627,9 +80722,11 @@
     "fullName": "Walker Celtic",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup",
+      "https://en.wikipedia.org/wiki/Walker_Celtic_F.C."
     ],
-    "notes": "R-586: table-only record: Walker Celtic as printed on the FA Cup page (1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-586: table-only record: Walker Celtic as printed on the FA Cup page (1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The 1937-38 page links Walker Celtic F.C. (Walker, Newcastle upon Tyne; Walker Celtic A.F.C.): infobox founded 1896, dissolved 1939 (expelled in 1939, did not play after 1939-40; no `dissolved` field); the only first round proper was 1937-38: 1-1 at home to Bradford City, then 3-11 in the replay at Valley Parade. No name history printed.",
+    "founded": 1896
   },
   {
     "id": "westbury-united",
@@ -80637,9 +80734,11 @@
     "fullName": "Westbury United",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup",
+      "https://en.wikipedia.org/wiki/Westbury_United_F.C."
     ],
-    "notes": "R-586: table-only record: Westbury United as printed on the FA Cup page (1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-586: table-only record: Westbury United as printed on the FA Cup page (1937-38 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). | R-591: The Westbury United F.C. article (Westbury, Wiltshire): \"started in 1920 when two local sides amalgamated\"; reached the first round proper in 1937-38, losing 1-3 at home to Walthamstow Avenue (its history section says 1936, its Records 1937-38; the page ties the 1937-38 tie). The page prints the name unlinked; the article names the tie, so name, town and era tie. No name change or dissolution printed.",
+    "founded": 1920
   },
   {
     "id": "runcorn",
@@ -80664,5 +80763,18 @@
     ],
     "notes": "R-588: Chelmsford City as printed in the 1938-39 FA Cup page (round 1 beat Kidderminster Harriers 4-0, round 2 beat Darlington 3-1, round 3 beat Southampton 4-1, round 4 lost 0-6 at Birmingham; docs/data/facup_1938-39.csv). Chelmsford City F.C. article: the club traces its roots to Chelmsford Football Club (1878; staged as `chelmsford`), which was closed down in 1938 and reformed as Chelmsford City; the current club is dated to 1938; the article prints the fourth-round defeat 6-0 at Birmingham City in the first season. A separate record from `chelmsford` (the 1878 club) as the article describes a closure and a reformation.",
     "founded": 1938
+  },
+  {
+    "id": "ashford-town-kent",
+    "name": "Ashford Town",
+    "fullName": "Ashford Football Club",
+    "country": "england",
+    "founded": 1930,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashford_Town_F.C._(Kent)",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-591: Ashford, Kent. The 1934-35 page prints Ashford and links Ashford Town F.C. (Kent), whose article gives: Ashford Railway Works 1907-1928, no senior club after 1927-28, Ashford F.C. founded in 1930, called Ashford Town from the 1950-51 season, dissolved in 2010; the 2011 Ashford United is a phoenix club. Lost 1-4 to Clapton Orient in the 1934-35 first round (docs/data/facup_1934-35.csv). The staged `ashford-united` (South Eastern Rangers 1881, Ashford United 1891-1907) is the earlier club of the Ashford United F.C. article and is not this 1930 club."
   }
 ]

@@ -29,3 +29,9 @@ open: none left among the 67 for id purposes.
 
 ## Checks
 See the commit message: `python tools/data/validate.py`, `staging.py validate --incoming R-591`, `pytest -q tools/data -k "facup or csv"`.
+
+## Fold (R-591, 2026-12-04)
+- `incoming/R-591/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 55 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
