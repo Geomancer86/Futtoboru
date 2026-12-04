@@ -1,0 +1,270 @@
+[
+ {
+  "matchKey": {
+   "season": "1899-1900",
+   "competition": "football-league",
+   "date": "1899-09-16",
+   "homeId": "west-bromwich-albion",
+   "awayId": "liverpool",
+   "teamId": "west-bromwich-albion"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Garfield",
+    "minute": 2
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Garfield",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Garfield",
+    "minute": null
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+  "note": "page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+ },
+ {
+  "matchKey": {
+   "season": "1899-1900",
+   "competition": "football-league",
+   "date": "1899-12-23",
+   "homeId": "liverpool",
+   "awayId": "glossop-north-end",
+   "teamId": "liverpool"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Hunter",
+    "minute": 3
+   },
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": null
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Hunter",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Hunter",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Hunter",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": null
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+  "note": "page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+ },
+ {
+  "matchKey": {
+   "season": "1899-1900",
+   "competition": "football-league",
+   "date": "1900-02-03",
+   "homeId": "liverpool",
+   "awayId": "blackburn-rovers",
+   "teamId": "liverpool"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Cox",
+    "minute": 2
+   },
+   {
+    "nameAsPrinted": "Robertson",
+    "minute": null
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Cox",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Cox",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Robertson",
+    "minute": null
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
+  "note": "page prints repeated empty {{goal}} markers (one per goal, no minute); R-511 read the count as a minute"
+ },
+ {
+  "matchKey": {
+   "season": "1901-02",
+   "competition": "football-league",
+   "date": "1901-11-09",
+   "homeId": "liverpool",
+   "awayId": "wolverhampton-wanderers",
+   "teamId": "liverpool"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": 2
+   },
+   {
+    "nameAsPrinted": "Robertson",
+    "minute": 46
+   },
+   {
+    "nameAsPrinted": "McGuigan",
+    "minute": 81
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Satterthwaite",
+    "minute": 2
+   },
+   {
+    "nameAsPrinted": "Robertson",
+    "minute": 46
+   },
+   {
+    "nameAsPrinted": "McGuigan",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "McGuigan",
+    "minute": 81
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+  "note": "page prints McGuigan {{goal|?||81}} = two goals (first minute unknown, second 81); R-511 kept one"
+ },
+ {
+  "matchKey": {
+   "season": "1901-02",
+   "competition": "football-league",
+   "date": "1902-01-11",
+   "homeId": "everton",
+   "awayId": "liverpool",
+   "teamId": "everton"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Bell",
+    "minute": 10
+   },
+   {
+    "nameAsPrinted": "Young",
+    "minute": 15
+   },
+   {
+    "nameAsPrinted": "Settle",
+    "minute": 88
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Bell",
+    "minute": 10
+   },
+   {
+    "nameAsPrinted": "Young",
+    "minute": 15
+   },
+   {
+    "nameAsPrinted": "Settle",
+    "minute": 88
+   },
+   {
+    "nameAsPrinted": "Settle",
+    "minute": 88
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+  "note": "page prints Settle {{goal| 88||88}} = two goals, both minute 88 as printed; CSV 4-0; R-511 kept one"
+ },
+ {
+  "matchKey": {
+   "season": "1901-02",
+   "competition": "football-league",
+   "date": "1902-03-01",
+   "homeId": "liverpool",
+   "awayId": "ardwick",
+   "teamId": "liverpool"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Cox",
+    "minute": 58
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Cox",
+    "minute": 58
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+  "note": "page prints Raybould {{goal| ?||?||?}} = three goals, minutes unknown; CSV 4-0; R-511 kept one"
+ },
+ {
+  "matchKey": {
+   "season": "1901-02",
+   "competition": "football-league",
+   "date": "1902-04-21",
+   "homeId": "liverpool",
+   "awayId": "grimsby-town",
+   "teamId": "liverpool"
+  },
+  "old": [
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   }
+  ],
+  "new": [
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   },
+   {
+    "nameAsPrinted": "Raybould",
+    "minute": null
+   }
+  ],
+  "source": "https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+  "note": "page prints Raybould {{goal| ?||?|pen.}} = two goals (second a penalty), minutes unknown; CSV 2-2; R-511 kept one"
+ }
+]
