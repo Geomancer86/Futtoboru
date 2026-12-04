@@ -1189,3 +1189,4 @@
 - 2026-12-04 · MERGE (research) · R-580 @ f7cfd9d9 · 259 men 1925-26, 60/88 clubs ≥ 11 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-582 1925-26 short clubs, R-583 Pack E 1932-34.
 - 2026-12-04 · MERGE (research) · R-581 @ 24b422dc · Pack E 1930-32 (exceptions union; validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-584 FA Cup non-league ids 1926-34.
 - 2026-12-04 · MERGE (research) · R-582 @ 35f795a7 · 278 men, 85/88 clubs ≥ 11 in 1925-26 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-585 Pack E 1934-36.
+- 2026-12-04 · MERGE (research) · R-583 @ fe50ebd1 · Pack E 1932-34, all tables exact (validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-586 Pack E 1936-38.

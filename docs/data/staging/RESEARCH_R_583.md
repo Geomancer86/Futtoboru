@@ -31,3 +31,13 @@ League clubs as in R-579 (`ardwick`, `newton-heath`, `royal-arsenal`, `small-hea
 1. Pack E 1934-35 onwards (same method; `&section=N` reads from the start, re-read failing rows raw with opponent codes).
 2. Second Division dates from more club season pages; Third Division dates from club pages that print them.
 3. FA Cup qualifying rounds 1932-34 and cup-only club ties by page link.
+
+## Fold (R-583, 2026-12-04)
+- `incoming/R-583/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1932-33/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `hayes` differs from the top-level record (top-level kept, sources/notes merged)

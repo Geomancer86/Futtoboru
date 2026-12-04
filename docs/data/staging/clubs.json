@@ -80066,9 +80066,10 @@
     "fullName": "Hayes",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
     ],
-    "notes": "R-581: table-only record: Hayes as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+    "notes": "R-581: table-only record: Hayes as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). R-583: table-only record: Hayes as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
   },
   {
     "id": "jarrow-fc",
@@ -80140,5 +80141,125 @@
       "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
     "notes": "R-581: table-only record: Yorkshire Amateur as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "altrincham-1933",
+    "name": "Altrincham",
+    "fullName": "Altrincham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Altrincham as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `altrincham` is a 1905-15 Cheshire Senior Cup placeholder with no town or era tie."
+  },
+  {
+    "id": "boston-town-1932",
+    "name": "Boston Town",
+    "fullName": "Boston Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Boston Town as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `boston-town` is the 1964 club, `boston` the 1878 club dissolved 1892 and `boston-fc` the name Boston as printed in 1926-27; no page read ties this side to any of them."
+  },
+  {
+    "id": "epsom-town",
+    "name": "Epsom Town",
+    "fullName": "Epsom Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Epsom Town as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "london-paper-mills",
+    "name": "London Paper Mills",
+    "fullName": "London Paper Mills",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: London Paper Mills as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "lloyds-sittingbourne",
+    "name": "Lloyds (Sittingbourne)",
+    "fullName": "Lloyds (Sittingbourne)",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Lloyds (Sittingbourne) as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "marine",
+    "name": "Marine",
+    "fullName": "Marine",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Marine as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "north-shields",
+    "name": "North Shields",
+    "fullName": "North Shields",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: North Shields as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `north-shields-athletic` is a 1905-15 Northumberland Senior Cup placeholder; no page read ties the two."
+  },
+  {
+    "id": "romford-1932",
+    "name": "Romford",
+    "fullName": "Romford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Romford as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `romford` is the Southern League 1909-10 table-only record; no page read ties it to this side."
+  },
+  {
+    "id": "ryde-sports",
+    "name": "Ryde Sports",
+    "fullName": "Ryde Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Ryde Sports as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `ryde` is the Southern League 1898-99 table-only record; no page read ties it to this side."
+  },
+  {
+    "id": "south-bank-st-peters",
+    "name": "South Bank St Peters",
+    "fullName": "South Bank St Peters",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: South Bank St Peters as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `south-bank` is the 1868-claim club of a different name."
+  },
+  {
+    "id": "sutton-town",
+    "name": "Sutton Town",
+    "fullName": "Sutton Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Sutton Town as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `sutton-town-afc` is a 1888-89 qualifying-round placeholder; no page read ties the two."
+  },
+  {
+    "id": "wycombe-wanderers-1932",
+    "name": "Wycombe Wanderers",
+    "fullName": "Wycombe Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-583: table-only record: Wycombe Wanderers as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `wycombe-wanderers` is the Southern League 1896-1901 table-only record; no page read ties it to this side."
   }
 ]
