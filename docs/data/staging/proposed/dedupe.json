@@ -11895,5 +11895,49 @@
     ],
     "notes": "PM (R-508 fold): same man — both records cite the Phil Bach article and share the birth 1872-09-01.",
     "applied": true
+  },
+  {
+    "keep": "peter-mccracken-1869",
+    "drop": "peter-mccracken-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/188911231.html",
+      "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-10-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "john-joyce-1877",
+    "drop": "john-joyce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Joyce_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1877-06-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "len-hyde-1876",
+    "drop": "len-hyde-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Len_Hyde"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-05-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tom-chorlton-1882",
+    "drop": "tom-chorlton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Chorlton"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-04-09 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

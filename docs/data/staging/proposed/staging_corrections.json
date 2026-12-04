@@ -33414,9 +33414,10 @@
     "new": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Joe_Bache",
-      "https://www.wikidata.org/wiki/Q2314274"
+      "https://www.wikidata.org/wiki/Q2314274",
+      "https://www.lfchistory.net/games/4158"
     ],
-    "notes": "R-81: sourced birth",
+    "notes": "R-81: sourced birth R-517: printed with his full name at aston-villa in 1902-03 on the cited lfchistory.net game page",
     "applied": true
   },
   {
@@ -186070,9 +186071,10 @@
     "old": "placeholder",
     "new": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season",
+      "https://www.lfchistory.net/games/4222"
     ],
-    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page",
+    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page",
     "applied": true
   },
   {
@@ -186082,9 +186084,286 @@
     "old": "placeholder",
     "new": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season",
+      "https://www.lfchistory.net/games/4235"
     ],
-    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page",
+    "notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-wilson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4236"
+    ],
+    "notes": "R-517: printed with his full name at bradford-city in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-graham-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4236"
+    ],
+    "notes": "R-517: printed with his full name at bradford-city in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-stokes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4240"
+    ],
+    "notes": "R-517: printed with his full name at bolton-wanderers in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-hogg-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4235"
+    ],
+    "notes": "R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-waddington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4235"
+    ],
+    "notes": "R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-pollock-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4232"
+    ],
+    "notes": "R-517: printed with his full name at leicester-fosse in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-watson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4231"
+    ],
+    "notes": "R-517: printed with his full name at lincoln-city in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marshall-mcewan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4222"
+    ],
+    "notes": "R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-forrest-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4146"
+    ],
+    "notes": "R-517: printed with his full name at stoke in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-young-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4147"
+    ],
+    "notes": "R-517: printed with his full name at everton in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-pennington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4150"
+    ],
+    "notes": "R-517: printed with his full name at notts-county in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-taylor-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4151"
+    ],
+    "notes": "R-517: printed with his full name at bolton-wanderers in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-hogg-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4152"
+    ],
+    "notes": "R-517: printed with his full name at middlesbrough in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-ramsay-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4152"
+    ],
+    "notes": "R-517: printed with his full name at middlesbrough in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-smith-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4152"
+    ],
+    "notes": "R-517: printed with his full name at middlesbrough in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sammy-timmins-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4159"
+    ],
+    "notes": "R-517: printed with his full name at nottingham-forest in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sammy-mcclure-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4163"
+    ],
+    "notes": "R-517: printed with his full name at blackburn-rovers in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-clark-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4164"
+    ],
+    "notes": "R-517: printed with his full name at stoke in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-york-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4169"
+    ],
+    "notes": "R-517: printed with his full name at derby-county in 1902-03 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-bennie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4135"
+    ],
+    "notes": "R-517: printed with his full name at newcastle-united in 1901-02 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-orr-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4132"
+    ],
+    "notes": "R-517: printed with his full name at ardwick in 1901-02 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-hosie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4132"
+    ],
+    "notes": "R-517: printed with his full name at ardwick in 1901-02 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-threlfall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4132"
+    ],
+    "notes": "R-517: printed with his full name at ardwick in 1901-02 on the cited lfchistory.net game page",
     "applied": true
   }
 ]

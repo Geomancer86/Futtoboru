@@ -1012,7 +1012,7 @@
       "thomas-hamilton-1872",
       "neil-mccallum-1868",
       "alexander-barbour-1862",
-      "peter-mccracken-1865"
+      "peter-mccracken-1869"
     ],
     "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Smith (1892-1893); Arthur Shaw (1892-1897); Alex Higgins (1890-1894). Items: https://www.wikidata.org/wiki/Q4717180 https://www.wikidata.org/wiki/Q4800269 https://www.wikidata.org/wiki/Q8018553 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/694/1892_1/Nottingham_Forest.html | PREP-DEDUPE2: Harry Daft left Notts County in January 1893 (refused to travel to Scotland) and played four games for Forest, then returned to Notts County in the close season. | PREP-DEDUPE3: namesake split: tom-mcinnes-1869 (Notts County, b. 1869 Glasgow) is not the Forest man; tom-mcinnes-1873 (b. 8 Jul 1873 Bowling, Forest 1892-99) replaces him here. Source: https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873) PM (R-451): ground gregory-ground → town-ground-nottingham: Wikipedia (Gregory Ground): Forest there 1885-1890; the staged Town Ground opened 2 October 1890 (Forest left it for the City Ground in September 1898). Sources: https://en.wikipedia.org/wiki/Gregory_Ground https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)",
     "ground": "town-ground-nottingham",
@@ -1024,7 +1024,7 @@
         "source": "https://en.wikipedia.org/wiki/Harry_Daft"
       },
       {
-        "person": "peter-mccracken-1865",
+        "person": "peter-mccracken-1869",
         "from": "sunderland-albion",
         "to": "nottingham-forest",
         "date": "1892",

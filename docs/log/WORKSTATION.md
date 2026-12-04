@@ -1122,3 +1122,4 @@
 - 2026-12-04 · MERGE (research) · R-514 @ 250f0fd9 · scorers 1902-05 check (2 fixes applied), +431 rows, 50 results dated (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-517 lfchistory Pack B squads.
 - 2026-12-04 · MERGE (research) · R-515 @ d2158207 · 7 scorer fixes applied, +182 rows, 7 dates (validate 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-518 Pack B county cups.
 - 2026-12-04 · MERGE (research) · R-516 @ c74fb988 · Irish/Welsh 1898-1905 CSVs; 7 Welsh finals dated (validate 0 errors); branch deleted (D49). CLAIM R-519 Irish/Welsh clubs 1898-1905.
+- 2026-12-04 · MERGE (research) · R-518 @ e590a1fd (109 county cup finals 1898-1905), R-517 @ e4e74b0b (324 men from lfchistory, 4 dedupes); branches deleted (D49). CLAIM R-520 lfchistory 1899-1901/1903-04, R-521 Pack B births + pairs.
