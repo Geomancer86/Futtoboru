@@ -1136,3 +1136,4 @@
 - 2026-12-04 · MERGE · MC-01 @ 7b599fe5a · authorities.json (IFAB, FA, SFA, FAW, IFA, Football League); competitions carry country + authority Branch deleted (D49).
 - 2026-12-04 · MERGE · RIV-01 @ b0553ef6a · RIV-01b derby days: derby-week letter, heavier committee weight on derby results (AI same), 'Play for the town' word, The Derby paper section Branch deleted (D49).
 - 2026-12-04 · MERGE · UX-02 @ 68df7fa93 · SortableList helper: club list + registrations sortable/filterable (words+stars sort on hidden value) Branch deleted (D49).
+- 2026-12-04 · MERGE · UX-D9a @ 9b8c745f5 · watch screen full-time panel: scorers with minutes, links to clubs/men, Next button, O-orders hint Branch deleted (D49).
