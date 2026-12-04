@@ -20,11 +20,11 @@ R1,,greenock-rangers,pollokshaws-harp,,,,,https://en.wikipedia.org/wiki/1888%E2%
 R1,1888-09-01,renton,bowling,8,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,dumbarton,kirkintilloch-central,13,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,jamestown,vale-of-leven-hibernian,1,6,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
-R1,1888-09-01,clydebank,vale-of-leven-wanderers,3,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
+R1,1888-09-01,clydebank-1888,vale-of-leven-wanderers,3,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,methlan-park,kirkintilloch-athletic,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,dumbarton-athletic,dumbarton-union,15,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,mossend-swifts,hibernian,2,1,2000,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
-R1,1888-09-01,armadale,champfleurie,12,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
+R1,1888-09-01,armadale-1880,champfleurie,12,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,bellstane-birds,norton-park,2,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,st-bernards,leith-athletic,7,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,linlithgow-athletic,adventurers,2,6,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
@@ -66,7 +66,7 @@ R1,,oban,campbeltown-athletic,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_
 R1,1888-09-01,queen-of-the-south-wanderers,5th-kirkcudbright-rv,9,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,newton-stewart-athletic,nithsdale,13,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,thornhill,vale-of-nith,2,2,,,"https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup;abandoned after 80 minutes, replay ordered (note B)"
-R1,,mid-annandale,moffat,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup;walkover (table does not mark which side advanced); date not printed
+R1,,mid-annandale-1877,moffat,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup;walkover (table does not mark which side advanced); date not printed
 R1,1888-09-01,rangers,partick-thistle,4,2,3000,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,linthouse,clyde,2,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R1,1888-09-01,kelvinside-athletic,govan-athletic,16,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
@@ -120,7 +120,7 @@ R2,1888-09-22,dundee-our-boys,lochee,4,2,,,https://en.wikipedia.org/wiki/1888%E2
 R2,1888-09-22,oban,lochgilphead,4,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R2,1888-09-22,coupar-angus,erin-rovers-perth,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R2,1888-09-22,fair-city-athletic,crieff,7,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
-R2,1888-09-22,vale-of-nith,mid-annandale,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
+R2,1888-09-22,vale-of-nith,mid-annandale-1877,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R2,1888-09-22,queen-of-the-south-wanderers,newton-stewart-athletic,14,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R2r,1888-09-29,maybole,2nd-ayrshire-rv,6,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R2r,1888-10-06,hurlford,annbank,2,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
@@ -137,7 +137,7 @@ R3,1888-10-13,third-lanark,queens-park,2,1,,,"https://en.wikipedia.org/wiki/1888
 R3,1888-10-13,uddingston,glasgow-university,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup;walkover (table does not mark which side advanced)
 R3,1888-10-13,kirkcaldy-wanderers,st-bernards,1,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R3,1888-10-13,broxburn,heart-of-midlothian,2,2,2000,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
-R3,1888-10-13,mossend-swifts,armadale,5,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
+R3,1888-10-13,mossend-swifts,armadale-1880,5,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R3,1888-10-13,falkirk,campsie,2,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R3,1888-10-13,east-stirlingshire,kings-park,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
 R3,1888-10-13,lanemark,maybole,4,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Scottish_Cup
