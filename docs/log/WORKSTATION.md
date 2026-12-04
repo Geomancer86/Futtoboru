@@ -1112,3 +1112,4 @@
 - 2026-12-04 · DECISION · D57 amended (producer, 'keep going as recommended'): research opens Pack B (1898-1905), start season 1898-99. CLAIM R-501 Pack B reference data + pack-ready, R-502 season/history 1898-1901, R-503 1898-99 start squads.
 - 2026-12-04 · MERGE (research) · R-502 @ 7a462c92 · Pack B season/history 1898-1901; branch deleted (D49). CLAIM R-504 season/history 1901-05.
 - 2026-12-04 · MERGE (research) · R-501 @ efa4f386 (Pack B reference data 1898-1900, pack-ready to 1904-05; pytest tools/data 268 passed), R-503 @ d29233e7 (1898-99 squads, 24/36 clubs ≥ 11; 10 dedupes); branches deleted (D49). CLAIM R-505 short 1898-99 clubs, R-506 reference data 1900-02.
+- 2026-12-04 · MERGE (research) · R-504 @ a9e7594a · Pack B season/history 1901-05; branch deleted (D49). CLAIM R-507 reference data 1902-05.

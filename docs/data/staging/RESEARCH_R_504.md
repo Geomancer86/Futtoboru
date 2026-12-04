@@ -38,3 +38,16 @@ Already staged/core (not repeated): league-1901-maximum-wage, ifab-1901-keeper-h
 1. Votes and meeting days of 1902-05 from a free printed source (newspaper transcriptions, club histories).
 2. Goal records (GF/GA, goal average tie-breaks) of the 1901-05 tables for the tie order.
 3. Qualifying-round clubs and intermediate-round ties of the four Cups.
+
+## Fold (R-504, 2026-12-04)
+- `incoming/R-504/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1901-02/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1901-02/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902-03/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902-03/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

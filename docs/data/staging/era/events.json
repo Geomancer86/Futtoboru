@@ -618712,5 +618712,61 @@
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
     ],
     "notes": "R-502: the 1900-01 FA Cup page prints an intermediate round on Saturday 5 January 1901 (replays 9 and 14 January) between the fifth qualifying round (8 December 1900) and round 1 proper (9 February 1901). The page does not say it was newly introduced or who decided it; the 1898-99 and 1899-1900 pages show no such round, so it is staged as a format change seen in the pages, dated by its first printed matches. Byes into that round: Liverpool and Stoke (First Division), Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal (Second Division), Portsmouth and Bristol City (Southern League); its ten winners joined the 22 clubs on byes in round 1 proper. News only: effects empty (the cup format lives in the season pack)."
+  },
+  {
+    "id": "ifab-1902-penalty-area-modern",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1902-06-01",
+    "effective": "1902-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1902-penalty-area-modern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/Penalty_area"
+    ],
+    "notes": "R-504: the Laws of the Game page prints, under 1902: \"The goal area and penalty area assume their modern dimensions\" and \"The penalty spot is introduced\". CONFLICT: the Penalty area page says the penalty area (once the full width of the field) was reduced \"to their current dimensions in 1901\" and prints only a pitch plan captioned \"1902\"; neither page gives a day, a meeting or measurements. The 1891 markings are staged as ifab-1891-penalty-area-markings. Year only: the announced and effective days are placeholders (1 June / 1 September, the IFAB convention in core). News only: effects empty."
+  },
+  {
+    "id": "fa-1904-maximum-wage-removed",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1904-06-01",
+    "effective": "1904-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1904-maximum-wage-removed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_Footballers%27_Union"
+    ],
+    "notes": "R-504: Wikipedia (Association Footballers' Union): the maximum wage \"was removed from the Football Association's statutes in 1904\" (year only; the 1900 statute is staged as fa-1900-maximum-wage-statute). The League's own 4-pound maximum of 1901 stays in force (core league-1901-maximum-wage). The day is a placeholder (1 June). News only: effects empty."
+  },
+  {
+    "id": "fa-1905-joins-fifa",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1905-06-01",
+    "effective": "1905-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1905-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Football_Association",
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "R-504: Wikipedia (The Football Association): \"The Football Association first joined FIFA in 1905\" (year only; the section is marked as lacking citations; the infobox lists 1905-1920 as the first affiliation). FIFA was founded 21 May 1904 (press-1904-fifa-founded). The day is a placeholder (1 June). News only: effects empty."
   }
 ]
