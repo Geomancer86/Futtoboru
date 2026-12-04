@@ -1,0 +1,134 @@
+[
+ {
+  "id": "john-charles-ditchfield-1870",
+  "firstName": "John Charles",
+  "lastName": "Ditchfield",
+  "born": "1870-07-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlie_Ditchfield"
+  ],
+  "notes": "R-731: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row 1892-1893 Accrington, 29 apps. Staged short forms charlie-ditchfield-1865 and charlie-ditchfield-1865-2 (same birth, Ardwick 1895-97 = Manchester City row) not merged on name (R-716): possible later merge. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-kay-horne-1862",
+  "firstName": "John Kay",
+  "lastName": "Horne",
+  "born": "1862-01-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Horne_(footballer)"
+  ],
+  "notes": "R-731: full name and birth as printed (lead, infobox); infobox row 1892-1893 Accrington, 3 apps. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-clegg-1869",
+  "firstName": "Joseph",
+  "lastName": "Clegg",
+  "born": "1869-05-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Clegg"
+  ],
+  "notes": "R-731: full name and birth as printed (lead, infobox); infobox row 1891-1894 Accrington (covers 1892-93). Staged short form joe-clegg-1869 (same birth, Accrington 1891-92) not merged on name (R-716): possible later merge. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-stevenson-1861",
+  "firstName": "John",
+  "lastName": "Stevenson",
+  "born": "1861-12-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Stevenson_(footballer,_born_1861)"
+  ],
+  "notes": "R-731: name and birth as printed (infobox); row 1888-1893 Accrington, 81 apps. Eight staged men of the exact name John Stevenson, none tied to Accrington: not reused. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-lea-accrington-1865",
+  "firstName": "Harry",
+  "lastName": "Lea",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Lea"
+  ],
+  "notes": "R-731: name as printed; infobox row 1892-1893 Accrington, 28 apps. Staged placeholder harry-lea-1865 (no squad) is the only staged Harry Lea but not tied to a club: not merged, possible later merge. Birth not printed: the year in born and id is a placeholder. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-lea-1865",
+  "firstName": "Thomas",
+  "lastName": "Lea",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Lea_(footballer)"
+  ],
+  "notes": "R-731: full name as printed in the lead; infobox row 1892-1893 Accrington, 29 apps. Staged tom-lea-1865 (placeholder, short form) not merged on name (R-716). Birth not printed: the year in born and id is a placeholder. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joseph-hilrick-barr-1868",
+  "firstName": "Joseph Hilrick",
+  "lastName": "Barr",
+  "born": "1868",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Barr_(footballer)"
+  ],
+  "notes": "R-731: full name and birth year as printed (lead, infobox); infobox rows 1891 Accrington, 1891-1893 Northwich Victoria (covers 1892-93). Two staged Joe Barr (joe-barr-1868, joe-barr-1865) not reused: more than one of the exact name; possible later merge. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-longden-1866",
+  "firstName": "William",
+  "lastName": "Longden",
+  "born": "1866",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Longden"
+  ],
+  "notes": "R-731: full name as printed in the lead; birth year 1866 (infobox birth year template, Q1 1866); infobox row 1890-1893 Northwich Victoria. Staged billy-longden-doncaster-rovers-1865 (short form) not merged on name (R-716). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "charles-richard-shaw-1862",
+  "firstName": "Charles Richard",
+  "lastName": "Shaw",
+  "born": "1862-11-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlie_Shaw_(footballer,_born_1862)"
+  ],
+  "notes": "R-731: full name and birth as printed (lead, infobox); infobox row 1888-1893 Walsall (Walsall Town Swifts; covers 1892-93). Staged charles-shaw-1865 (placeholder, Port Glasgow 1906-07) and charles-shaw-1865-2 (1885) are other men. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-richard-yates-1861",
+  "firstName": "Harry Richard",
+  "lastName": "Yates",
+  "born": "1861-10-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Yates_(footballer,_born_1861)"
+  ],
+  "notes": "R-731: full name and birth as printed (lead, infobox); infobox row 1890-1898 Walsall (covers 1892-93), 4 apps. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joe-turner-walsall-1865",
+  "firstName": "Joe",
+  "lastName": "Turner",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._seasons"
+  ],
+  "notes": "R-731: name as printed in the top goalscorer cell of the 1892-93 row (Norman Forsyth, Sammy Holmes, Joe Turner; 7 goals printed beside Forsyth only). Several staged Joe Turner men, none tied to Walsall: not reused. Birth not printed: the year in born and id is a placeholder. Nationality unsourced: England used as the staged default."
+ }
+]
