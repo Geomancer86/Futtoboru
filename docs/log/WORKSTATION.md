@@ -1218,3 +1218,5 @@
 - 2026-12-04 · DECISION · D65 generated fill counts at L1/L2 (pilot gates; free sources exhausted)
 - 2026-12-04 · CLAIM · GATE-GEN (D65)
 - 2026-12-04 · CLAIM · CAREER-D (producer: fame, languages, tactics learning, RPG elements, offers from other clubs)
+- 2026-12-04 · MERGE · CAREER-D @ 7c2d2026 · docs/design/SECRETARY_CAREER.md (audit + model + cards CAREER-01..11, R). Branch deleted.
+- 2026-12-04 · CLAIM · CAREER-01 (D31 bug: secretary reputation frozen, dead end for leading jobs)
