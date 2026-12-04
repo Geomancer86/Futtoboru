@@ -48,8 +48,6 @@ public final class TacticSheetView {
     /** at most this many sentences in the captain's comment */
     public static final int COMMENT_LINES = 2;
 
-    /** Gate reason keys ({0}: the season's start year). */
-    public static final String GATE_FROM = "tac_sheet_gate_from", GATE_UNTIL = "tac_sheet_gate_until";
 
     /**
      * A rating in a word and stars.
@@ -95,26 +93,15 @@ public final class TacticSheetView {
         tactic.setStep(step.setting(), setting != null && step.id().equals(setting.defaultId()) ? null : step.id());
     }
 
-    /** @return the reason key a step cannot be chosen in the season starting {@code season}, or null when allowed */
-    public static String gateKey(Step step, int season) {
-        if (step == null || step.allowedIn(season)) {
-            return null;
-        }
-        return step.fromSeason() != null && season < step.fromSeason() ? GATE_FROM : GATE_UNTIL;
-    }
-
-    /** @return the year a gated step's reason names (its first or last season) */
-    public static int gateYear(Step step, int season) {
-        return GATE_FROM.equals(gateKey(step, season)) ? step.fromSeason() : step.untilSeason();
-    }
-
-    /** @return the settings whose chosen step the laws of {@code season} do not allow (they play the default) */
-    public static List<Step> anachronisms(Tactic tactic, TacticCatalogue catalogue, int season) {
-        List<Step> out = new ArrayList<>();
-        for (Setting s : catalogue.settings()) {
-            Step step = stepOf(tactic, s, catalogue);
-            if (!step.allowedIn(season)) {
-                out.add(step);
+    /**
+     * TAC-13: the steps of {@code tactic} the laws of {@code season} deny ({@link TacticEra#check}, the game's
+     * anachronism option read): they play the default.
+     */
+    public static List<TacticEra.Check> denied(Tactic tactic, int season, SaveGame game) {
+        List<TacticEra.Check> out = new ArrayList<>();
+        for (TacticEra.Check c : TacticEra.check(tactic, season, game)) {
+            if (!c.allowed()) {
+                out.add(c);
             }
         }
         return out;
@@ -233,8 +220,7 @@ public final class TacticSheetView {
         if ("allOut".equals(tactic.getStep("effort"))) {
             lines.add(new Line("tac_capt_all_out", List.of()));
         }
-        if (!anachronisms(tactic, catalogue, TacticContext.seasonOf(game != null ? game.getGameDate() : null))
-                .isEmpty()) {
+        if (!denied(tactic, TacticContext.seasonOf(game != null ? game.getGameDate() : null), game).isEmpty()) {
             lines.add(new Line("tac_capt_not_allowed", List.of()));
         }
         if (lines.isEmpty()) {

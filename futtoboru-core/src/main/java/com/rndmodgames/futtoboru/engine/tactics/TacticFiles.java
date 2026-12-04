@@ -55,9 +55,9 @@ public final class TacticFiles {
      * @param tactic       the tactic read (no id), or null when refused
      * @param refusedKey   why it was refused (a {@code REFUSE_*} key), or null
      * @param refusedArg   the name the refusal is about
-     * @param defaulted    the steps the season's laws do not allow, set back to the setting's default
+     * @param defaulted    the steps the season's laws deny ({@link TacticEra}, with the reason), set back to the default
      */
-    public record Imported(Tactic tactic, String refusedKey, String refusedArg, List<Step> defaulted) {
+    public record Imported(Tactic tactic, String refusedKey, String refusedArg, List<TacticEra.Check> defaulted) {
         public boolean refused() {
             return tactic == null;
         }
@@ -133,9 +133,11 @@ public final class TacticFiles {
     }
 
     /** Reads a file and checks it ({@link #fromJson}); an unreadable file is refused. */
-    public static Imported read(File file, TacticCatalogue catalogue, int season, LocalDateTime today) {
+    public static Imported read(File file, TacticCatalogue catalogue, int season, boolean anachronism,
+            LocalDateTime today) {
         try {
-            return fromJson(Files.readString(file.toPath(), StandardCharsets.UTF_8), catalogue, season, today);
+            return fromJson(Files.readString(file.toPath(), StandardCharsets.UTF_8), catalogue, season, anachronism,
+                    today);
         } catch (IOException e) {
             return refuse(REFUSE_READ, file.getName());
         }
@@ -146,6 +148,15 @@ public final class TacticFiles {
      * starting in {@code season} (a step they do not allow: set back to the default and listed).
      */
     public static Imported fromJson(String text, TacticCatalogue catalogue, int season, LocalDateTime today) {
+        return fromJson(text, catalogue, season, false, today);
+    }
+
+    /**
+     * As {@link #fromJson(String, TacticCatalogue, int, LocalDateTime)}, the era judged by {@link TacticEra#checkStep}
+     * ({@code anachronism}: the game's option that lifts the windows).
+     */
+    public static Imported fromJson(String text, TacticCatalogue catalogue, int season, boolean anachronism,
+            LocalDateTime today) {
         JsonValue root;
         try {
             root = new JsonReader().parse(text);
@@ -167,12 +178,13 @@ public final class TacticFiles {
         if (shapeId != null && (shape == null || shape.shape() == null)) {
             return refuse(REFUSE_SHAPE, shapeId);
         }
-        List<Step> defaulted = new ArrayList<>();
+        List<TacticEra.Check> defaulted = new ArrayList<>();
         if (shape != null) {
-            if (shape.allowedIn(season)) {
+            TacticEra.Check c = TacticEra.checkStep(shapes, shape.id(), shape, season, anachronism);
+            if (c.allowed()) {
                 t.setShape(shape.shape());
             } else {
-                defaulted.add(shape);
+                defaulted.add(c);
             }
         }
         JsonValue steps = root.get("steps");
@@ -185,10 +197,11 @@ public final class TacticFiles {
             if (step == null) {
                 return refuse(REFUSE_STEP, s.name + ":" + s.asString());
             }
-            if (step.allowedIn(season)) {
+            TacticEra.Check c = TacticEra.checkStep(setting, step.id(), step, season, anachronism);
+            if (c.allowed()) {
                 TacticSheetView.choose(t, step, catalogue);
             } else {
-                defaulted.add(step);
+                defaulted.add(c);
             }
         }
         JsonValue notes = root.get("notes");

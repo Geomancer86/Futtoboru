@@ -79,19 +79,15 @@ class TacticSheetTests {
     void anEraGatedStepCarriesItsReason() {
         Step always = CAT.step("rushKeeper", "always");
         Step corners = CAT.step("rushKeeper", "atCorners");
-        int season1888 = 1888;
-        if (always.fromSeason() != null) {
-            assertEquals(TacticSheetView.GATE_FROM, TacticSheetView.gateKey(always, always.fromSeason() - 1));
-            assertEquals((int) always.fromSeason(), TacticSheetView.gateYear(always, always.fromSeason() - 1));
-            assertNull(TacticSheetView.gateKey(always, always.fromSeason()));
-        }
-        if (always.untilSeason() != null) {
-            assertNull(TacticSheetView.gateKey(always, season1888));
-            assertEquals(TacticSheetView.GATE_UNTIL, TacticSheetView.gateKey(always, always.untilSeason() + 1));
-            assertEquals((int) always.untilSeason(), TacticSheetView.gateYear(always, always.untilSeason() + 1));
-        }
-        assertNull(TacticSheetView.gateKey(corners, season1888), "an ungated step is always allowed");
         assertTrue(always.fromSeason() != null || always.untilSeason() != null, "the catalogue gates one step");
+        int outside = always.fromSeason() != null ? always.fromSeason() - 1 : always.untilSeason() + 1;
+        Tactic t = new Tactic("t1", null, TeamShape.TWO_THREE_FIVE, DAY);
+        TacticSheetView.choose(t, always, CAT);
+        List<TacticEra.Check> denied = TacticSheetView.denied(t, outside, null);
+        assertEquals(1, denied.size());
+        assertFalse(denied.get(0).reasonText().isBlank(), "the reason in words");
+        TacticSheetView.choose(t, corners, CAT);
+        assertTrue(TacticSheetView.denied(t, outside, null).isEmpty(), "an ungated step is always allowed");
     }
 
     @Test
@@ -188,7 +184,7 @@ class TacticSheetTests {
         String text = Files.readString(f.toPath(), StandardCharsets.UTF_8);
         assertTrue(text.contains("\"catalogue\": 1") || text.contains("\"catalogue\":1"), text);
 
-        TacticFiles.Imported in = TacticFiles.read(f, CAT, 1888, DAY);
+        TacticFiles.Imported in = TacticFiles.read(f, CAT, 1888, false, DAY);
         assertFalse(in.refused(), String.valueOf(in.refusedKey()));
         assertTrue(in.defaulted().isEmpty());
         Tactic back = in.tactic();
@@ -220,7 +216,11 @@ class TacticSheetTests {
         TacticFiles.Imported in = TacticFiles.fromJson(head + "\"steps\":{\"rushKeeper\":\"always\",\"passing\":"
                 + "\"dribbling\"}}", CAT, outside, DAY);
         assertFalse(in.refused());
-        assertEquals(List.of(gated), in.defaulted(), "flagged");
+        assertEquals(1, in.defaulted().size(), "flagged");
+        assertEquals("always", in.defaulted().get(0).step());
+        assertFalse(in.defaulted().get(0).reasonText().isBlank());
+        assertTrue(TacticFiles.fromJson(head + "\"steps\":{\"rushKeeper\":\"always\"}}", CAT, outside, true, DAY)
+                .defaulted().isEmpty(), "the anachronism option lets it through");
         assertNull(in.tactic().getStep("rushKeeper"), "set back to the default");
         assertEquals("dribbling", in.tactic().getStep("passing"), "the rest is kept");
     }
@@ -252,8 +252,7 @@ class TacticSheetTests {
 
     @Test
     void everyNewKeyIsInAllFourLanguages() {
-        List<String> keys = new java.util.ArrayList<>(List.of(TacticSheetView.GATE_FROM, TacticSheetView.GATE_UNTIL,
-                "tac_fit_none", "tac_capt_no_captain", "tac_capt_combined_gamble", "tac_capt_playup_new",
+        List<String> keys = new java.util.ArrayList<>(List.of("tac_sheet_anachronism_step", "tac_fit_none", "tac_capt_no_captain", "tac_capt_combined_gamble", "tac_capt_playup_new",
                 "tac_capt_poor_fit", "tac_capt_busy", "tac_capt_all_out", "tac_capt_not_allowed", "tac_capt_plain",
                 "tac_capt_content", TacticFiles.REFUSE_FORMAT, TacticFiles.REFUSE_SETTING, TacticFiles.REFUSE_STEP,
                 TacticFiles.REFUSE_SHAPE, TacticFiles.REFUSE_NOTE, TacticFiles.REFUSE_CATALOGUE,

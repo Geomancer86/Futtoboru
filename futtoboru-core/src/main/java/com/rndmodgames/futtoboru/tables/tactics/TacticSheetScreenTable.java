@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
 import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
 import com.rndmodgames.futtoboru.engine.tactics.TacticPresets;
@@ -37,6 +38,8 @@ import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.squad.FamiliarityLine;
+import com.rndmodgames.futtoboru.tables.squad.TacticLedgerView;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -64,7 +67,7 @@ public class TacticSheetScreenTable extends VisTable {
             NAME_FIELD = "tac-name", SAVE = "tac-save", SAVE_AS = "tac-save-as", NEW = "tac-new", DELETE = "tac-delete",
             RENAME = "tac-rename", SET_ACTIVE = "tac-set-active", PRESETS = "tac-presets", PRESET_LOAD = "tac-preset-load",
             EXPORT = "tac-export", IMPORT_LIST = "tac-import-list", IMPORT = "tac-import", SETTINGS = "tac-settings",
-            SIDE = "tac-side", BAR = "tac-bar";
+            SIDE = "tac-side", BAR = "tac-bar", LEDGER = "tac-ledger";
 
     private final Futtoboru game;
     private final TacticCatalogue catalogue = TacticCatalogue.loadDefault();
@@ -334,6 +337,7 @@ public class TacticSheetScreenTable extends VisTable {
         }
         three.add(fileBox).width(UiTheme.size("col.wide"));
         three.add(importButton);
+        three.add(button(LEDGER, "ledger_open", "tip_ledger_open", this::openLedger));
         bar.add(three).left();
         return bar;
     }
@@ -385,15 +389,19 @@ public class TacticSheetScreenTable extends VisTable {
         Step current = TacticSheetView.stepOf(t, s, catalogue);
         float gap = UiTheme.space("xs");
         for (Step step : s.steps()) {
-            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(step.labelKey()),
-                    UiTheme.style("button.toggle"));
+            // TAC-13: the era's verdict; an anachronism (the world option) is playable and labelled
+            TacticEra.Check era = TacticEra.checkStep(s, step.id(), step, season, TacticEra.anachronism(save));
+            String label = LanguageModLoader.getValue(step.labelKey());
+            if (era.anachronism()) {
+                label = LanguageModLoader.format("tac_sheet_anachronism_step", label,
+                        LanguageModLoader.getValue("tac_anachronism_tag"));
+            }
+            VisTextButton b = new VisTextButton(label, UiTheme.style("button.toggle"));
             b.setName(STEP + s.id() + "-" + step.id());
             b.setChecked(step == current);
-            String gate = TacticSheetView.gateKey(step, season);
-            if (gate != null) {
+            if (!era.allowed()) {
                 b.setDisabled(true);
-                UiTooltips.tipText(b, LanguageModLoader.format(gate, String.valueOf(TacticSheetView.gateYear(step,
-                        season))));
+                UiTooltips.tipText(b, era.reasonText());
             } else {
                 UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", LanguageModLoader.getValue(
                         step.doesKey()), LanguageModLoader.getValue(step.counterKey())));
@@ -460,9 +468,14 @@ public class TacticSheetScreenTable extends VisTable {
         col.setName(SIDE);
         float w = UiTheme.size("tactics.side.w");
         TeamSheet sheet = sheet();
-        TacticSheetView.Rated fam = TacticSheetView.familiarity(save, club, t);
-        rated(col, "tac_sheet_familiarity", fam.wordKey() != null ? LanguageModLoader.getValue(fam.wordKey())
-                : LanguageModLoader.getValue("tac_sheet_no_value"), fam, FAMILIARITY, "tip_tac_sheet_familiarity");
+        if (save != null) { // TAC-06: the familiarity line (word, stars, the layers on hover)
+            FamiliarityLine fam = new FamiliarityLine(save, club, t);
+            fam.setName(FAMILIARITY);
+            col.add(fam).left().row();
+        } else {
+            rated(col, "tac_sheet_familiarity", LanguageModLoader.getValue("tac_sheet_no_value"), null, FAMILIARITY,
+                    "tip_tac_sheet_familiarity");
+        }
         TacticSheetView.Rated fit = TacticSheetView.fit(club, sheet, t, catalogue);
         rated(col, "tac_sheet_fit", LanguageModLoader.getValue(fit.wordKey()), fit, FIT, "tip_tac_sheet_fit");
         TacticSheetView.Rated cx = TacticSheetView.complexityRating(t, catalogue);
@@ -609,6 +622,22 @@ public class TacticSheetScreenTable extends VisTable {
 
     // --------------------------------------------------------------------------------------------- actions
 
+    /** TAC-10: the club's record of the systems in a window of its own (as from the team sheet). */
+    void openLedger() {
+        if (getStage() == null || save == null) {
+            return;
+        }
+        com.kotcrab.vis.ui.widget.VisDialog dialog = new com.kotcrab.vis.ui.widget.VisDialog(
+                LanguageModLoader.getValue("ledger_heading"));
+        dialog.setModal(true);
+        float width = getStage().getWidth() - 2 * UiTheme.space("xl");
+        float height = getStage().getHeight() - 3 * UiTheme.space("xl");
+        dialog.getContentTable().add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(new TacticLedgerView(save, club)))
+                .width(width).height(height);
+        dialog.button(LanguageModLoader.getValue("ledger_close"));
+        UiDialogs.show(getStage(), dialog);
+    }
+
     void save() {
         TacticLibrary.save(club, editing);
         dirty = false;
@@ -704,7 +733,8 @@ public class TacticSheetScreenTable extends VisTable {
         if (choice == null) {
             return;
         }
-        TacticFiles.Imported in = TacticFiles.read(choice.file(), catalogue, season(), today());
+        TacticFiles.Imported in = TacticFiles.read(choice.file(), catalogue, season(), TacticEra.anachronism(save),
+                today());
         if (in.refused()) {
             status = LanguageModLoader.format("tac_sheet_import_refused",
                     LanguageModLoader.format(in.refusedKey(), in.refusedArg()));
@@ -713,11 +743,8 @@ public class TacticSheetScreenTable extends VisTable {
         }
         Tactic kept = TacticLibrary.add(club, in.tactic());
         StringBuilder sb = new StringBuilder(LanguageModLoader.format("tac_sheet_imported", nameOf(kept)));
-        for (Step s : in.defaulted()) {
-            Setting setting = catalogue.setting(s.setting());
-            sb.append(' ').append(LanguageModLoader.format("tac_sheet_import_defaulted",
-                    LanguageModLoader.getValue(s.labelKey()), LanguageModLoader.getValue(setting.defaultStep()
-                            .labelKey())));
+        for (TacticEra.Check c : in.defaulted()) {
+            sb.append(' ').append(c.reasonText());
         }
         status = sb.toString();
         select(kept.getId());

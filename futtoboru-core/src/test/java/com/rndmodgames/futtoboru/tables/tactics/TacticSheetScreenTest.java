@@ -215,12 +215,12 @@ class TacticSheetScreenTest extends BaseTest {
                     }
                 }
                 for (String n : new String[] { TacticSheetScreenTable.FIT, TacticSheetScreenTable.COMPLEXITY,
-                        TacticSheetScreenTable.CAPTAIN, TacticSheetScreenTable.FAMILIARITY }) {
+                        TacticSheetScreenTable.CAPTAIN, com.rndmodgames.futtoboru.tables.squad.FamiliarityLine.WORD_NAME }) {
                     Label l = find(sheet, n);
                     assertFalse(l.getText().toString().isBlank(), n);
                 }
-                assertNotEquals("-", ((Label) find(sheet, TacticSheetScreenTable.FAMILIARITY)).getText().toString(),
-                        "TAC-06 fills the familiarity slot");
+                find(sheet, TacticSheetScreenTable.FAMILIARITY); // TAC-06's familiarity line
+                find(sheet, TacticSheetScreenTable.LEDGER); // TAC-10's record of the systems
                 for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
                     find(sheet, TacticSheetScreenTable.PLACE + slot);
                 }
