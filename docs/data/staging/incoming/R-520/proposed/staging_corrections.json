@@ -1,0 +1,105 @@
+[
+  {
+    "kind": "person",
+    "id": "herbert-dartnell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4090"
+    ],
+    "notes": "R-520: printed with his full name at ardwick in 1900-01 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4101",
+      "https://www.lfchistory.net/games/4191",
+      "https://www.lfchistory.net/games/4207"
+    ],
+    "notes": "R-520: printed with his full name at aston-villa in 1900-01; aston-villa in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "fred-heywood-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4103"
+    ],
+    "notes": "R-520: printed with his full name at newcastle-united in 1900-01 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "george-simpson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4179"
+    ],
+    "notes": "R-520: printed with his full name at sheffield-wednesday in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "johnny-mcmahon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4187",
+      "https://www.lfchistory.net/games/4204"
+    ],
+    "notes": "R-520: printed with his full name at ardwick in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "sammy-frost-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4187",
+      "https://www.lfchistory.net/games/4204"
+    ],
+    "notes": "R-520: printed with his full name at ardwick in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "billy-lyon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4187"
+    ],
+    "notes": "R-520: printed with his full name at ardwick in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "harry-cooch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4207"
+    ],
+    "notes": "R-520: printed with his full name at aston-villa in 1903-04 on the cited lfchistory.net game page"
+  },
+  {
+    "kind": "person",
+    "id": "freddie-miles-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4207"
+    ],
+    "notes": "R-520: printed with his full name at aston-villa in 1903-04 on the cited lfchistory.net game page"
+  }
+]
