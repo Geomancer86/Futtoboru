@@ -227,3 +227,23 @@ No free line-up source reached for these (no Liverpool/Chelsea games against the
 - 1909-10 west-bromwich-albion: Charlie Hewitt reused charlie-hewitt-1865 (same name, same Wikidata birth year; staged at other clubs)
 - 1909-10 west-bromwich-albion: two staged men named Dick Betteley at this club, skipped
 - 1909-10 west-bromwich-albion: Joe Dorsett reused joe-dorsett-1865 (same name, same Wikidata birth year; staged at other clubs)
+
+## Fold (R-542, 2026-12-04)
+- `incoming/R-542/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 279 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 33 new, 0 identical, 6 differing, 6 squads unioned
+- `seasons/1909-10/squads.json`: 33 new, 0 identical, 7 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1908-09/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `bristol-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)

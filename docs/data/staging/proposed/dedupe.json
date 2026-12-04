@@ -13614,5 +13614,104 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1880-07-14 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "andy-aitken-1877",
+    "drop": "andy-aitken-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189704171.html",
+      "https://en.wikipedia.org/wiki/Andy_Aitken_(footballer,_born_1877)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1877-04-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-thompson-1884",
+    "drop": "george-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190404251.html",
+      "https://en.wikipedia.org/wiki/George_Thompson_(footballer,_born_1884)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-03-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-henderson-1880",
+    "drop": "george-henderson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Henderson_(footballer,_born_1880)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-05-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-kirwan-1878",
+    "drop": "jack-kirwan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-02-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-smith-1887",
+    "drop": "albert-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+      "https://en.wikipedia.org/wiki/Albert_Smith_(footballer,_born_1887)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-04-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-newton-1883",
+    "drop": "frank-newton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Oldham_Athletic_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10429790"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-10-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-kirwan-1878",
+    "drop": "jack-kirwan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4615",
+      "https://www.lfchistory.net/games/4630"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-02-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-brown-1883",
+    "drop": "harry-brown-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4233",
+      "https://en.wikipedia.org/wiki/Harry_Brown_(footballer,_born_1883)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-11-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-hogan-bolton-wanderers-1882",
+    "drop": "jimmy-hogan-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4245",
+      "https://en.wikipedia.org/wiki/Jimmy_Hogan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-10-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

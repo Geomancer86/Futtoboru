@@ -238,9 +238,9 @@
       "jack-carr-1865",
       "bob-bennie-1865",
       "alex-gardner-1865",
-      "andy-aitken-1865",
+      "andy-aitken-1877",
       "peter-mcwilliam-1879",
-      "george-thompson-1865",
+      "george-thompson-1884",
       "james-howie-1865",
       "bill-appleyard-1865",
       "ronald-orr-1865-2",
@@ -1000,7 +1000,7 @@
       "george-dorsett-1865",
       "arthur-randle-west-bromwich-albion-1865",
       "billy-lee-1878",
-      "harry-brown-west-bromwich-albion-1865"
+      "harry-brown-1883"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4181, https://www.lfchistory.net/games/4200). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "the-hawthorns"
@@ -1227,7 +1227,7 @@
   {
     "club": "chesterfield-town",
     "players": [
-      "frank-newton-1865",
+      "frank-newton-1883",
       "willie-wragg-1865"
     ],
     "notes": "R-524: men placed at chesterfield-town in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10429790, https://www.wikidata.org/wiki/Q8021908)"
