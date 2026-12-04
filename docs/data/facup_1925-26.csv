@@ -6,7 +6,7 @@ R1,1925-12-03,south-bank,stockton,1,4,,,SRC:https://en.wikipedia.org/wiki/1925%E
 R1,1925-11-28,weymouth,newport-county,0,1,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,walsall,grimsby-town,0,1,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,new-brompton,southall,6,0,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
-R1,1925-11-28,leyton,st-albans,1,0,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
+R1,1925-11-28,leyton,st-albans-city,1,0,,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup repoint:https://en.wikipedia.org/wiki/St_Albans_City_F.C. (R-578: printed St Albans City, formed 1908)"
 R1,1925-11-28,chatham-town,sittingbourne,0,3,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,luton-town,folkestone,3,0,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,london-caledonians,ilford,1,2,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
@@ -41,7 +41,7 @@ R1R,1925-12-09,hartlepools-united,blyth-spartans,1,2,,,SRC:https://en.wikipedia.
 R1,1925-11-28,halifax-town,rotherham-united,0,3,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,charlton-athletic,windsor-and-eton,4,2,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-12-02,durham-city,ashington,4,1,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
-R1,1925-11-28,southport-central,mold-town,1,0,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
+R1,1925-11-28,southport-central,mold,1,0,,,"SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup repoint:https://en.wikipedia.org/wiki/Mold_F.C. (R-578: printed Mold Town, linked to Mold F.C. 1886-1930)"
 R1,1925-11-28,aberdare-athletic,bristol-rovers,4,1,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,new-brighton,barrow,2,0,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
 R1,1925-11-28,torquay-united,reading,1,1,,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup
