@@ -40,3 +40,9 @@ aberdare-athletic 6, merthyr-town 10, newport-county 10
 
 ## Next
 - Wrexham archive ids outside 5463-5506; Aberdare/Merthyr/Newport from a club history page; Wikipedia 'List of X players' multi-line spans.
+
+## Fold (R-582, 2026-12-04)
+- `incoming/R-582/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 278 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 0 new, 0 identical, 0 differing, 28 squads unioned
+- No conflicts.

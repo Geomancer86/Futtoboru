@@ -17114,5 +17114,16 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1890-09-11 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "walter-tinsley-1891",
+    "drop": "walter-tinsley-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3973"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1891-08-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

@@ -517,8 +517,23 @@
       "arthur-lochhead-1897",
       "charlie-rennox-newton-heath-1865",
       "frank-mcpherson-1901",
-      "jim-hanson-newton-heath-1865"
-    ]
+      "jim-hanson-newton-heath-1865",
+      "harry-thomas-newton-heath-1865",
+      "james-mccrae-newton-heath-1865",
+      "george-haslam-newton-heath-1865",
+      "samuel-bennion-newton-heath-1865",
+      "william-inglis-newton-heath-1865",
+      "christopher-taylor-newton-heath-1865",
+      "charles-hannaford-newton-heath-1865",
+      "john-hall-newton-heath-1865",
+      "eric-sweeney-newton-heath-1865",
+      "albert-pape-newton-heath-1865",
+      "richard-iddon-newton-heath-1865",
+      "joe-astley-newton-heath-1865",
+      "lancelot-richardson-newton-heath-1865",
+      "jack-silcock-1898"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "everton",
@@ -1193,8 +1208,18 @@
       "tommy-maskill-1903",
       "jimmy-dougall-coventry-city-1865",
       "jerry-best-coventry-city-1865",
-      "fred-herbert-coventry-city-1865"
-    ]
+      "fred-herbert-coventry-city-1865",
+      "charlie-houldey-coventry-city-1865",
+      "jackie-randle-coventry-city-1865",
+      "william-watson-coventry-city-1865",
+      "joe-rowley-coventry-city-1865",
+      "willie-paterson-coventry-city-1865",
+      "james-walker-coventry-city-1865",
+      "jack-bellas-coventry-city-1865",
+      "michael-mcilvanney-coventry-city-1865",
+      "tommy-breslin-coventry-city-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "luton-town",
@@ -1226,8 +1251,13 @@
       "charles-bradbrook-norwich-city-1865",
       "joe-hannah-norwich-city-1865",
       "charles-dennington-norwich-city-1865",
-      "james-jackson-norwich-city-1865"
-    ]
+      "james-jackson-norwich-city-1865",
+      "joe-clark-1890",
+      "john-duthie-1903",
+      "len-featherby-1905",
+      "harry-wingham-1895"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "reading",
@@ -1239,8 +1269,14 @@
       "george-irwin-1891",
       "harry-graham-1887",
       "joe-duckworth-1898",
-      "ted-braithwaite-1902"
-    ]
+      "ted-braithwaite-1902",
+      "ben-marsden-1898",
+      "walter-tinsley-1891",
+      "billy-mcconnell-1901",
+      "bert-eggo-1895",
+      "jack-robson-1906"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "swindon-town",
@@ -1270,8 +1306,11 @@
       "harry-morris-watford-1865",
       "george-prior-watford-1865",
       "reg-slade-watford-1865",
-      "frank-smith-watford-1865"
-    ]
+      "frank-smith-watford-1865",
+      "john-bell-1891",
+      "jack-papworth-1894"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "brentford",
@@ -1383,8 +1422,18 @@
       "leonard-graham-1901",
       "wally-battiste-1892",
       "wilf-phillips-1895",
-      "william-bryant-1899"
-    ]
+      "william-bryant-1899",
+      "jack-landells-1904",
+      "william-burley-1899",
+      "james-dillimore-1894",
+      "joe-lansdale-1894",
+      "reg-wade-1907",
+      "arthur-pembleton-1895",
+      "alf-black-1902",
+      "archie-gomm-1897",
+      "jack-conner-1891"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "exeter-city",
@@ -1393,8 +1442,17 @@
       "andy-flynn-1895",
       "harold-blackmore-1904",
       "henry-bailey-1897",
-      "wilfred-lievesley-1902"
-    ]
+      "wilfred-lievesley-1902",
+      "frank-newman-1898",
+      "walter-casson-1895",
+      "george-shelton-1899",
+      "billy-compton-1896",
+      "wilf-lowton-1899",
+      "stan-charlton-1900",
+      "bob-pollard-1899",
+      "albert-potter-1897"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "new-brompton",
@@ -1421,8 +1479,13 @@
       "jimmy-carney-1891",
       "jimmy-drinnan-1906",
       "jimmy-maidment-1901",
-      "stan-bowsher-1899"
-    ]
+      "stan-bowsher-1899",
+      "wilf-james-1907",
+      "walter-coates-1895",
+      "frank-mckenzie-1896",
+      "ted-smith-1902"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "northampton-town",
@@ -1436,8 +1499,14 @@
       "frank-brett-northampton-town-1865",
       "ernie-cockle-northampton-town-1865",
       "ralph-hoten-northampton-town-1865",
-      "len-hammond-northampton-town-1865"
-    ]
+      "len-hammond-northampton-town-1865",
+      "percy-allen-1895",
+      "billy-pease-northampton-town-1865",
+      "willie-page-1896",
+      "leslie-robinson-1898",
+      "harry-smith-1894"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "queens-park-rangers",
@@ -1447,8 +1516,44 @@
       "tommy-cable-1900",
       "reg-john-queens-park-rangers-1865",
       "william-pierce-queens-park-rangers-1865",
-      "sydney-sweetman-queens-park-rangers-1865"
-    ]
+      "sydney-sweetman-queens-park-rangers-1865",
+      "joey-cunningham-queens-park-rangers-1865",
+      "george-hebden-queens-park-rangers-1865",
+      "bill-field-queens-park-rangers-1865",
+      "bill-pierce-queens-park-rangers-1865",
+      "john-young-queens-park-rangers-1865",
+      "george-harris-queens-park-rangers-1865",
+      "cecil-gough-queens-park-rangers-1865",
+      "jack-middleton-queens-park-rangers-1865",
+      "ernie-symes-1892",
+      "adam-plunkett-queens-park-rangers-1865",
+      "john-thompson-queens-park-rangers-1865",
+      "charlie-campbell-queens-park-rangers-1865",
+      "steve-munden-queens-park-rangers-1865",
+      "andy-kerr-queens-park-rangers-1865",
+      "joe-spottiswood-queens-park-rangers-1865",
+      "billy-barr-queens-park-rangers-1865",
+      "hugh-richmond-queens-park-rangers-1865",
+      "george-charlesworth-queens-park-rangers-1865",
+      "fred-hawley-queens-park-rangers-1865",
+      "harry-salt-queens-park-rangers-1865",
+      "bill-pigg-queens-park-rangers-1865",
+      "harry-hirst-queens-park-rangers-1865",
+      "john-hamilton-queens-park-rangers-1865",
+      "bill-young-queens-park-rangers-1865",
+      "joe-edwards-queens-park-rangers-1865",
+      "george-goddard-queens-park-rangers-1865",
+      "jimmy-lofthouse-queens-park-rangers-1865",
+      "percy-varco-queens-park-rangers-1865",
+      "dick-burgess-queens-park-rangers-1865",
+      "joe-wilcox-queens-park-rangers-1865",
+      "sid-smith-queens-park-rangers-1865",
+      "jimmy-birch-1865",
+      "ewart-ford-queens-park-rangers-1865",
+      "alf-rowe-queens-park-rangers-1865",
+      "bill-whitehead-queens-park-rangers-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "southend-united",
@@ -1547,8 +1652,23 @@
       "henry-martin-1891",
       "harry-moody-rochdale-1865",
       "willie-brown-rochdale-1865",
-      "billy-bertram-rochdale-1865"
-    ]
+      "billy-bertram-rochdale-1865",
+      "bobby-willis-rochdale-1865",
+      "harry-anstiss-1899",
+      "billy-fergusson-rochdale-1865",
+      "billy-smith-rochdale-1865",
+      "joe-robson-rochdale-1865",
+      "albert-pearson-rochdale-1865",
+      "john-hillhouse-rochdale-1865",
+      "joe-campbell-rochdale-1865",
+      "jack-cawthra-rochdale-1865",
+      "levy-thorpe-1889",
+      "fred-mason-rochdale-1865",
+      "cecil-halkyard-rochdale-1865",
+      "ernie-braidwood-rochdale-1865",
+      "joe-quinn-rochdale-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "rotherham-united",
@@ -1556,8 +1676,23 @@
       "jackie-bestall-1900",
       "joe-scott-1900",
       "john-bramley-1898",
-      "tom-fenoughty-1905"
-    ]
+      "tom-fenoughty-1905",
+      "john-mehaffy-rotherham-united-1865",
+      "richard-jackson-rotherham-united-1865",
+      "herbert-yates-rotherham-united-1865",
+      "herbert-emmett-rotherham-united-1865",
+      "bob-chambers-rotherham-united-1865",
+      "tom-brelsford-rotherham-united-1865",
+      "joseph-glew-rotherham-united-1865",
+      "john-harrison-rotherham-united-1865",
+      "fred-lievesley-rotherham-united-1865",
+      "james-turner-rotherham-united-1865",
+      "walter-picken-rotherham-united-1865",
+      "hedley-bailey-rotherham-united-1865",
+      "charlie-ramsden-rotherham-united-1865",
+      "jack-lee-rotherham-united-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "bradford-park-avenue",
@@ -1565,8 +1700,20 @@
       "alf-quantrill-1897",
       "george-mclean-1897",
       "harry-peel-1900",
-      "willis-walker-1892"
-    ]
+      "willis-walker-1892",
+      "joe-potts-bradford-park-avenue-1865",
+      "harold-schofield-bradford-park-avenue-1865",
+      "harold-taylor-bradford-park-avenue-1865",
+      "gerry-fell-bradford-park-avenue-1865",
+      "bill-rogers-bradford-park-avenue-1865",
+      "billy-poyntz-bradford-park-avenue-1865",
+      "ken-mcdonald-bradford-park-avenue-1865",
+      "joe-myerscough-bradford-park-avenue-1865",
+      "bert-duffield-bradford-park-avenue-1865",
+      "hugh-hubbert-bradford-park-avenue-1865",
+      "martin-johnson-bradford-park-avenue-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "halifax-town",
@@ -1574,8 +1721,19 @@
       "alf-fenwick-1891",
       "donald-duckett-1894",
       "jim-mccafferty-1900",
-      "john-whalley-halifax-town-1865"
-    ]
+      "john-whalley-halifax-town-1865",
+      "jack-newton-halifax-town-1865",
+      "jack-lees-halifax-town-1865",
+      "ernie-gadsden-halifax-town-1865",
+      "alf-dark-halifax-town-1865",
+      "syd-waites-halifax-town-1865",
+      "billy-howson-halifax-town-1865",
+      "alec-smeaton-halifax-town-1865",
+      "george-kennie-halifax-town-1865",
+      "andy-martin-halifax-town-1865",
+      "arthur-seabrook-halifax-town-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "nelson",
@@ -1634,8 +1792,23 @@
       "george-smith-1901",
       "harry-beck-1901",
       "sid-bowser-1891",
-      "teddy-groves-1900"
-    ]
+      "teddy-groves-1900",
+      "harry-wait-walsall-1865",
+      "tommy-holt-walsall-1865",
+      "billy-adams-walsall-1865",
+      "fred-binks-walsall-1865",
+      "evan-felix-walsall-1865",
+      "john-clark-walsall-1865",
+      "harold-crockford-walsall-1865",
+      "harry-alcock-walsall-1865",
+      "david-bowen-walsall-1865",
+      "charles-raynes-walsall-1865",
+      "jimmy-torrance-walsall-1865",
+      "john-potter-walsall-1865",
+      "bert-white-walsall-1865",
+      "fred-walters-walsall-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "wrexham",
@@ -1649,8 +1822,29 @@
       "george-godding-wrexham-1865",
       "ted-regan-wrexham-1865",
       "archie-longmuir-wrexham-1865",
-      "bert-lumberg-wrexham-1865"
-    ]
+      "bert-lumberg-wrexham-1865",
+      "algy-wilkinson-wrexham-1865",
+      "ted-bennett-wrexham-1865",
+      "albert-lumberg-wrexham-1865",
+      "tom-parker-wrexham-1865",
+      "jimmy-lyons-wrexham-1865",
+      "jimmy-jones-wrexham-1865",
+      "jack-nock-wrexham-1865",
+      "rowland-bailey-wrexham-1865",
+      "alf-beevor-wrexham-1865",
+      "frank-weaver-wrexham-1865",
+      "jack-holland-wrexham-1865",
+      "frank-jones-wrexham-1865",
+      "arthur-hughes-wrexham-1865",
+      "howard-pitt-wrexham-1865",
+      "hywel-davies-wrexham-1865",
+      "frank-roberts-wrexham-1865",
+      "eddie-lawrence-wrexham-1865",
+      "frank-williams-wrexham-1865",
+      "eric-williams-wrexham-1865",
+      "william-brown-wrexham-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "ashington",
@@ -1660,14 +1854,43 @@
       "george-thompson-1895",
       "james-price-1896",
       "ralph-ridley-1904",
-      "ted-ferguson-1895"
-    ]
+      "ted-ferguson-1895",
+      "john-elliott-ashington-1865",
+      "george-hamilton-ashington-1865",
+      "tom-coutts-ashington-1865",
+      "frank-chipperfield-ashington-1865",
+      "billy-turnbull-ashington-1865",
+      "george-johnson-ashington-1865",
+      "bill-gardner-1893",
+      "jimmy-randall-ashington-1865",
+      "joe-dalkin-ashington-1865",
+      "john-carlton-ashington-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "barrow",
     "players": [
-      "bob-hutchinson-1894"
-    ]
+      "bob-hutchinson-1894",
+      "laurence-lunn-barrow-1865",
+      "wilf-bennett-barrow-1865",
+      "ben-brelsford-barrow-1865",
+      "tom-atkinson-barrow-1865",
+      "albert-tubb-barrow-1865",
+      "john-mooney-barrow-1865",
+      "tom-hatch-barrow-1865",
+      "billy-ritchie-barrow-1865",
+      "harry-roberts-barrow-1865",
+      "jim-skillen-barrow-1865",
+      "albert-sheldon-barrow-1865",
+      "harold-clark-barrow-1865",
+      "john-conlin-barrow-1865",
+      "jimmy-payne-barrow-1865",
+      "roland-clayton-barrow-1865",
+      "lawrence-hullock-barrow-1865",
+      "thomas-rawlinson-barrow-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "crewe-alexandra",
@@ -1680,15 +1903,38 @@
       "jim-mackey-1897",
       "jim-sullivan-1904",
       "john-aitken-1897",
-      "leigh-collins-1901"
-    ]
+      "leigh-collins-1901",
+      "ben-davies-crewe-alexandra-1865",
+      "wilf-yates-crewe-alexandra-1865",
+      "jack-allen-crewe-alexandra-1865",
+      "harold-kay-crewe-alexandra-1865",
+      "harry-morris-crewe-alexandra-1865",
+      "eli-turner-crewe-alexandra-1865",
+      "john-foy-crewe-alexandra-1865",
+      "reuben-butler-crewe-alexandra-1865",
+      "jack-holland-crewe-alexandra-1865",
+      "william-hardy-crewe-alexandra-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "durham-city",
     "players": [
       "john-gurkin-1895",
-      "lewis-botto-1898"
-    ]
+      "lewis-botto-1898",
+      "bill-kirby-durham-city-1865",
+      "john-stephenson-durham-city-1865",
+      "jim-gallagher-durham-city-1865",
+      "joe-lamb-durham-city-1865",
+      "bob-woodhouse-durham-city-1865",
+      "jimmy-stokoe-durham-city-1865",
+      "jack-parkin-durham-city-1865",
+      "johnny-dent-durham-city-1865",
+      "jackie-stephenson-durham-city-1865",
+      "tommy-parkin-durham-city-1865",
+      "george-hart-durham-city-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "hartlepools-united",
@@ -1696,8 +1942,21 @@
       "alf-young-1900",
       "charlie-dixon-1891",
       "george-kell-1896",
-      "george-richardson-1901"
-    ]
+      "george-richardson-1901",
+      "billy-cowell-hartlepools-united-1865",
+      "tom-lilley-hartlepools-united-1865",
+      "jack-jobson-hartlepools-united-1865",
+      "jack-foster-hartlepools-united-1865",
+      "bobby-best-hartlepools-united-1865",
+      "harry-wensley-hartlepools-united-1865",
+      "tommy-carr-hartlepools-united-1865",
+      "cecil-hardy-hartlepools-united-1865",
+      "syd-hardy-hartlepools-united-1865",
+      "john-craig-hartlepools-united-1865",
+      "billy-robinson-hartlepools-united-1865",
+      "ernie-butler-hartlepools-united-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "wigan-borough",
@@ -1710,14 +1969,32 @@
       "jimmy-barrington-1901",
       "john-callagher-1898",
       "peter-pursell-1894",
-      "stan-sayer-1895"
-    ]
+      "stan-sayer-1895",
+      "ernie-salt-wigan-borough-1865",
+      "tom-helsby-wigan-borough-1865",
+      "james-keen-wigan-borough-1865",
+      "john-dunn-wigan-borough-1865",
+      "tom-fenner-wigan-borough-1865",
+      "pat-nelis-wigan-borough-1865",
+      "herbie-simpson-wigan-borough-1865",
+      "tom-fleming-wigan-borough-1865",
+      "ronald-blake-wigan-borough-1865",
+      "jim-riddell-wigan-borough-1865",
+      "bob-scorer-wigan-borough-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "aberdare-athletic",
     "players": [
-      "jack-walsh-1901"
-    ]
+      "jack-walsh-1901",
+      "arthur-brown-1903",
+      "joe-miller-aberdare-athletic-1865",
+      "james-martin-1898",
+      "william-wood-1900",
+      "tom-brophy-aberdare-athletic-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "accrington-stanley",
@@ -1729,8 +2006,19 @@
       "jimmy-jepson-1899",
       "joe-kasher-1894",
       "john-greenhalgh-1898",
-      "john-walmsley-1903"
-    ]
+      "john-walmsley-1903",
+      "tom-holden-accrington-stanley-1865",
+      "tom-whittaker-accrington-stanley-1865",
+      "dick-field-accrington-stanley-1865",
+      "billy-rooks-accrington-stanley-1865",
+      "tommy-wyper-accrington-stanley-1865",
+      "jimmy-gee-accrington-stanley-1865",
+      "walter-gummery-accrington-stanley-1865",
+      "albert-bell-accrington-stanley-1865",
+      "jim-tomlinson-accrington-stanley-1865",
+      "george-shaw-accrington-stanley-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "merthyr-town",
@@ -1739,8 +2027,14 @@
       "bill-pickering-1901",
       "gilbert-brookes-1895",
       "harry-sillito-1901",
-      "philip-pedlar-1899"
-    ]
+      "philip-pedlar-1899",
+      "joe-hodnett-1896",
+      "jack-phillips-1903",
+      "billy-richards-1905",
+      "jerry-murphy-1907",
+      "jack-rumney-1898"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "new-brighton",
@@ -1748,8 +2042,18 @@
       "allan-mathieson-1897",
       "bobby-booth-1890",
       "campbell-mcmurray-1893",
-      "ted-wade-1901"
-    ]
+      "ted-wade-1901",
+      "bert-mehaffy-new-brighton-1865",
+      "ted-worrall-new-brighton-1865",
+      "max-reid-new-brighton-1865",
+      "jack-reid-new-brighton-1865",
+      "ernie-whitter-new-brighton-1865",
+      "stan-sayer-new-brighton-1865",
+      "peter-kelly-new-brighton-1865",
+      "alf-duggins-new-brighton-1865",
+      "peter-gaffney-new-brighton-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "southport-central",
@@ -1759,8 +2063,22 @@
       "george-bellis-1904",
       "harry-marshall-1905",
       "teddy-glover-1902",
-      "tommy-white-1908"
-    ]
+      "tommy-white-1908",
+      "billy-halsall-southport-central-1865",
+      "billy-tyler-southport-central-1865",
+      "jimmy-mulligan-southport-central-1865",
+      "tommy-sinclair-southport-central-1865",
+      "jimmy-bimson-southport-central-1865",
+      "ernie-brown-southport-central-1865",
+      "jack-ball-southport-central-1865",
+      "jack-sambrook-southport-central-1865",
+      "jim-briscoe-southport-central-1865",
+      "jimmy-marshall-southport-central-1865",
+      "jack-marshall-southport-central-1865",
+      "roy-davies-southport-central-1865",
+      "george-sapsford-southport-central-1865"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   },
   {
     "club": "afc-bournemouth",
@@ -1769,7 +2087,14 @@
       "bert-bliss-1890",
       "jim-buchanan-1898",
       "jimmy-armstrong-1899",
-      "len-butt-1893"
-    ]
+      "len-butt-1893",
+      "george-collin-1905",
+      "les-roberts-1901",
+      "frank-stringfellow-1888",
+      "joe-readman-1901",
+      "billy-leitch-1895",
+      "edmund-lowson-1895"
+    ],
+    "notes": "R-582: men a fetched page places at the club in 1925-26 (sources on each man's record); merged with the staged squad."
   }
 ]
