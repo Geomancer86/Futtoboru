@@ -169,7 +169,10 @@ data and Python, 4-5 touch core loading.
 
 Total: about 14 lane-units; critical path RAT-E1 then E3 then E4.
 
-## 8. Open questions for the producer
+## 8. Questions for the producer (answered 2026-12-04, ROADMAP D62: all as recommended)
+
+Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after the 1892-93 pilot · 4 `captain` column added to R-602 · 5 amateur and professional priors by sourced club status · 6 hand review 30 per start season, 15 per follow-on · 7 club finish never an input.
+
 
 1. **Continuous or tiered?** Is the player-visible rating still five tiers (a number 1-5), with R only underneath
    (my default), or do we show a finer rating (1-100 or half stars)? This sets RAT-E4 and E8.
