@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1911-09-02,bristol-city,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-09-02,chelsea,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-09-02,gainsborough-trinity,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-02,glossop-north-end,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-09-02,grimsby-town,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-02,nottingham-forest,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-09-04,burnley,leeds-city,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-09-04,leicester-fosse,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-04,wolverhampton-wanderers,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-09,burnley,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-09-09,fulham,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-09-09,hull-city,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-09-09,leeds-city,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-09-09,leicester-fosse,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-09,wolverhampton-wanderers,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-11,burnley,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-11,chelsea,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-09-16,chelsea,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-16,clapton-orient,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-09-16,glossop-north-end,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-09-16,grimsby-town,gainsborough-trinity,3,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-09-16,huddersfield-town,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-09-16,hull-city,burnley,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-09-16,nottingham-forest,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-09-23,bradford-park-avenue,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-09-23,burnley,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-09-23,fulham,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-09-23,gainsborough-trinity,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-09-23,leeds-city,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-09-23,leicester-fosse,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-23,wolverhampton-wanderers,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-30,barnsley,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-09-30,bristol-city,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-09-30,chelsea,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-09-30,clapton-orient,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-09-30,glossop-north-end,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-09-30,nottingham-forest,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-09-30,small-heath,leeds-city,4,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-10-07,burnley,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-10-07,derby-county,glossop-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-10-07,fulham,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-10-07,gainsborough-trinity,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-10-07,grimsby-town,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-10-07,leeds-city,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-10-07,leicester-fosse,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-10-07,wolverhampton-wanderers,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-10-14,barnsley,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-10-14,blackpool,leeds-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-10-14,bradford-park-avenue,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-10-14,bristol-city,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-10-14,chelsea,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-10-14,glossop-north-end,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-10-14,huddersfield-town,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-10-14,small-heath,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-10-21,burnley,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-10-21,fulham,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-10-21,gainsborough-trinity,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-10-21,leeds-city,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-10-21,leicester-fosse,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-10-21,nottingham-forest,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-10-21,wolverhampton-wanderers,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-10-25,gainsborough-trinity,hull-city,0,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-10-28,blackpool,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-10-28,bristol-city,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-10-28,clapton-orient,chelsea,1,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-10-28,fulham,burnley,3,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-10-28,glossop-north-end,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-10-28,huddersfield-town,gainsborough-trinity,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-10-28,hull-city,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-11-04,burnley,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-11-04,chelsea,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-11-04,derby-county,fulham,6,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-11-04,gainsborough-trinity,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-11-04,leeds-city,barnsley,3,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-11-04,leicester-fosse,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-11-04,nottingham-forest,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-11-04,wolverhampton-wanderers,hull-city,8,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-11-11,barnsley,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-11-11,bradford-park-avenue,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-11-11,fulham,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-11-11,glossop-north-end,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-11-11,huddersfield-town,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-11-11,hull-city,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-11-11,small-heath,chelsea,1,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-11-18,burnley,bristol-city,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-11-18,chelsea,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-11-18,leeds-city,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-11-18,leicester-fosse,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-11-18,nottingham-forest,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-11-18,wolverhampton-wanderers,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-11-25,barnsley,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-11-25,blackpool,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-11-25,bradford-park-avenue,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-11-25,derby-county,leeds-city,5,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-11-25,fulham,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-11-25,glossop-north-end,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-11-25,stockport-county,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-12-02,burnley,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-12-02,chelsea,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-02,leicester-fosse,fulham,2,5,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-12-02,nottingham-forest,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-02,wolverhampton-wanderers,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-04,leeds-city,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-12-06,derby-county,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-12-09,barnsley,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-09,derby-county,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-12-09,fulham,gainsborough-trinity,7,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-12-09,glossop-north-end,clapton-orient,3,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-09,hull-city,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-12-09,leeds-city,burnley,1,5,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-12-09,stockport-county,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-16,bristol-city,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-16,chelsea,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-12-16,gainsborough-trinity,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-12-16,grimsby-town,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-12-16,huddersfield-town,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-12-16,leicester-fosse,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-12-16,nottingham-forest,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-16,wolverhampton-wanderers,leeds-city,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-23,bradford-park-avenue,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-12-23,burnley,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-23,fulham,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-23,glossop-north-end,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-23,leeds-city,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1911-12-23,stockport-county,gainsborough-trinity,0,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1911-12-25,burnley,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1911-12-25,fulham,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-12-25,huddersfield-town,glossop-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-25,leeds-city,gainsborough-trinity,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-12-25,leicester-fosse,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-25,stockport-county,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-26,chelsea,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-12-26,gainsborough-trinity,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1911-12-26,glossop-north-end,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-26,nottingham-forest,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-26,wolverhampton-wanderers,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1911-12-30,burnley,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1911-12-30,fulham,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1911-12-30,leeds-city,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1911-12-30,stockport-county,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1911-12-30,wolverhampton-wanderers,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-01-01,blackpool,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-01-06,chelsea,leeds-city,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-01-06,gainsborough-trinity,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-01-06,glossop-north-end,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-01-06,grimsby-town,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-01-06,nottingham-forest,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-01-06,small-heath,fulham,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-01-20,burnley,hull-city,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-01-20,fulham,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-01-20,gainsborough-trinity,grimsby-town,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-01-20,leeds-city,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-01-20,wolverhampton-wanderers,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-01-23,grimsby-town,leeds-city,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-01-27,blackpool,fulham,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-01-27,bristol-city,leeds-city,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-01-27,chelsea,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-01-27,clapton-orient,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-01-27,glossop-north-end,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-01-27,grimsby-town,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-01-27,nottingham-forest,gainsborough-trinity,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-02-03,small-heath,gainsborough-trinity,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-02-10,bristol-city,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-02-10,chelsea,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-02-10,clapton-orient,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-02-10,glossop-north-end,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-02-10,huddersfield-town,leeds-city,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-02-10,hull-city,fulham,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-02-10,nottingham-forest,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-02-10,small-heath,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-02-12,burnley,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-02-17,burnley,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-02-17,fulham,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-02-17,gainsborough-trinity,bristol-city,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-02-17,leeds-city,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-02-17,leicester-fosse,small-heath,5,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-02-17,nottingham-forest,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-02-17,stockport-county,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-02-17,wolverhampton-wanderers,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-02-24,chelsea,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-02-24,clapton-orient,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-02-24,glossop-north-end,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-02-24,huddersfield-town,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-02-29,leicester-fosse,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-02,burnley,fulham,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-03-02,chelsea,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-03-02,gainsborough-trinity,huddersfield-town,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-03-02,leeds-city,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-03-02,leicester-fosse,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-03-02,nottingham-forest,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-02,wolverhampton-wanderers,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-03-09,blackpool,gainsborough-trinity,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-03-09,bristol-city,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-03-09,clapton-orient,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-03-09,glossop-north-end,leicester-fosse,6,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-03-09,hull-city,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-03-09,small-heath,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-16,burnley,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-03-16,chelsea,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-03-16,gainsborough-trinity,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-03-16,leeds-city,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-03-16,leicester-fosse,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-03-16,nottingham-forest,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-16,stockport-county,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-03-16,wolverhampton-wanderers,barnsley,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-03-20,gainsborough-trinity,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-03-21,grimsby-town,nottingham-forest,1,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-23,barnsley,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-03-23,blackpool,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-23,bradford-park-avenue,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-03-23,bristol-city,burnley,0,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-03-23,fulham,leeds-city,7,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-03-23,glossop-north-end,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-03-23,huddersfield-town,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-03-23,hull-city,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-03-27,bradford-park-avenue,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-03-30,burnley,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-03-30,leeds-city,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-03-30,leicester-fosse,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-03-30,nottingham-forest,glossop-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-03-30,wolverhampton-wanderers,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-01,fulham,glossop-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-05,blackpool,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-04-05,fulham,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-04-05,gainsborough-trinity,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-05,glossop-north-end,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-05,leeds-city,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-04-06,bradford-park-avenue,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-06,derby-county,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-06,fulham,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-06,glossop-north-end,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-06,hull-city,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-06,leeds-city,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-04-06,small-heath,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-04-08,clapton-orient,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-04-08,derby-county,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-04-08,grimsby-town,glossop-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-08,leicester-fosse,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-08,nottingham-forest,stockport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-08,wolverhampton-wanderers,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-09,derby-county,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-09,leicester-fosse,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-10,gainsborough-trinity,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-11,barnsley,leeds-city,3,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-04-13,chelsea,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-04-13,clapton-orient,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-13,gainsborough-trinity,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-13,leicester-fosse,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-13,nottingham-forest,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-13,wolverhampton-wanderers,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-15,fulham,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-04-15,stockport-county,leeds-city,3,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html
+1912-04-17,blackpool,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-20,bradford-park-avenue,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-20,burnley,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html
+1912-04-20,derby-county,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-20,fulham,grimsby-town,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html
+1912-04-20,glossop-north-end,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-20,leeds-city,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-20,stockport-county,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-22,chelsea,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-04-24,gainsborough-trinity,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-25,barnsley,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-04-27,chelsea,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Chelsea.html
+1912-04-27,gainsborough-trinity,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Gainsborough.html
+1912-04-27,leicester-fosse,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.LeicesterFosse.html
+1912-04-27,nottingham-forest,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.NottinghamForest.html
+1912-04-27,small-heath,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+1912-04-27,wolverhampton-wanderers,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Wolves.html
+1912-04-29,barnsley,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1911-12/ClubResults/1911-12.Glossop.html
+,barnsley,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,bristol-city,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,barnsley,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,bradford-park-avenue,0,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,hull-city,3,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,blackpool,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bradford-park-avenue,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,bristol-city,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,bristol-city,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,hull-city,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,clapton-orient,stockport-county,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,clapton-orient,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,hull-city,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,derby-county,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,derby-county,0,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,grimsby-town,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,small-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,huddersfield-town,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,bradford-park-avenue,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,clapton-orient,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,hull-city,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,barnsley,1,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,clapton-orient,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,derby-county,0,4,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,hull-city,5,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,small-heath,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+,stockport-county,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
