@@ -1182,3 +1182,4 @@
 - 2026-12-04 · MERGE (research) · R-573 @ 8897c0f0 · 973 men 1919-23, 61 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-576 squads 1921-23 finish.
 - 2026-12-04 · MERGE (research) · R-574 @ 3339039e · Pack E 1925-26 foundation, pack_ready to 1938-39 (validate 0 errors, validate.py 0, full pytest tools/data green); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-575 @ d6d77460 · 1,150 men 1923-25, 21 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-577 Pack E 1926-28, R-578 FA Cup non-league id check 1919-26.
+- 2026-12-04 · MERGE (research) · R-576 @ b84ab48b · 140 men 1921-23 (one nickname entry removed; validate 0 errors, age check 0); branch deleted (D49). CLAIM R-579 Pack E 1928-30.
