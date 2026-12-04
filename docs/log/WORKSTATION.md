@@ -1124,3 +1124,4 @@
 - 2026-12-04 · MERGE (research) · R-516 @ c74fb988 · Irish/Welsh 1898-1905 CSVs; 7 Welsh finals dated (validate 0 errors); branch deleted (D49). CLAIM R-519 Irish/Welsh clubs 1898-1905.
 - 2026-12-04 · MERGE (research) · R-518 @ e590a1fd (109 county cup finals 1898-1905), R-517 @ e4e74b0b (324 men from lfchistory, 4 dedupes); branches deleted (D49). CLAIM R-520 lfchistory 1899-1901/1903-04, R-521 Pack B births + pairs.
 - 2026-12-04 · MERGE (research) · R-519 @ 450d2d3e · 40 Irish/Welsh clubs 1898-1905, 4 links (validate 0 errors); branch deleted (D49). CLAIM R-522 FA Cup qualifying 1898-1905.
+- 2026-12-04 · MERGE (research) · R-520 @ 73af1c1b (147 men from lfchistory), R-522 @ a7dfee4f (664 FA Cup qualifying rows 1900-03; validate.py 0 errors, pytest 23 passed); branches deleted (D49). CLAIM R-523 qualifying clubs, R-524 Second Division squads 1899-1904.

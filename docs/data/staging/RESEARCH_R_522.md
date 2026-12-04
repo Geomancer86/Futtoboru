@@ -37,3 +37,7 @@ Close but different staged records, not used: `birkenhead-lnwr`, `west-hartlepoo
 1. Qualifying ties for 1897-98, 1898-1900 and 1903-05 from any free page that prints them (club histories, FCHD if the fetch tool is allowed).
 2. Club records for slug clubs that played several ties (Sunderland Royal Rovers, Thornaby, Hudsons, Luton Amateur, St Helens Recreation).
 3. A second-source check of the 1900-03 scores.
+
+## Fold (R-522, 2026-12-04)
+- `incoming/R-522/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
