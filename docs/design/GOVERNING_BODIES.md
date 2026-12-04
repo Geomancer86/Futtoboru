@@ -72,7 +72,7 @@ A body decides only what it holds a power over, on that date. Powers move (§2.4
 
 Membership (admitting a club or an association) is not a power: it is how `members` changes, voted by the body itself.
 
-### 2.4 Powers move over time (examples, all to verify in R-709)
+### 2.4 Powers move over time (examples, all to verify in R-730)
 
 | Power | Before | After | Turn |
 |---|---|---|---|
@@ -95,7 +95,7 @@ country on the meeting date**; the `authority` field stays as the sourced owner 
 | `league-1888-points-system`, `-1891-fourteen-clubs`, `-1892-second-division`, `-1898-automatic-promotion`, `-1905-twenty-clubs`, `-1920-third-division` | `competition` | Football League AGM | promotion 1898 replaced test matches |
 | `league-1891-goal-nets`, `league-1939-numbered-shirts` (T) | `competition` | Football League | technology floor first |
 | `league-1893-retain-and-transfer` | `wages-transfers` | Football League | |
-| `league-1901-maximum-wage` | `wages-transfers` | **FA** *(verify)* | sources point to an FA rule at the League's request; re-attribute after R-709 |
+| `league-1901-maximum-wage` | `wages-transfers` | **FA** *(verify)* | sources point to an FA rule at the League's request; re-attribute after R-730 |
 | `league-1908-transfer-fee-cap`, `-1909-...-withdrawn` | `wages-transfers` | **FA** *(verify)* | the £350 limit was an FA rule of 1908 |
 | `league-1910/1920/1922-maximum-wage-*` | `wages-transfers` | Football League (with FA consent) *(verify)* | |
 | `fa-1904-knees-uncovered` (T) | `eligibility`/kit | FA | |
@@ -230,18 +230,18 @@ every V event's power has an owner on its anchor date in its country.
 | 1 (GBH-01) | `fa.memberClubs` = `{"country": "england"}` | bug fix: Scottish clubs leave the FA vote; English meetings otherwise identical |
 | 2 (GBH-02) | loader reads the new optional fields; absent = today | W-05 seeded meeting test and W-13 tests pass unchanged |
 | 3 (GBH-03) | add `sfa`, `faw`, `ifa` as full bodies (today they are only IFAB seats) and `scottish-league`; `authority` links; powers on the existing three | no V event names them yet, so no new meeting fires in England; the Scottish League's competition gets its own authority record |
-| 4 (GBH-04) | router: owner by power, fallback `authority` | a test resolves every core event to today's body for 1888-1939 until R-709 re-attributes |
+| 4 (GBH-04) | router: owner by power, fallback `authority` | a test resolves every core event to today's body for 1888-1939 until R-730 re-attributes |
 
-### 5.4 Research for the staging pack (rows from R-709, `docs/data/staging/proposed/bodies_R-7xx.json`)
+### 5.4 Research for the staging pack (R-730 is queued for Britain 1888-1900 as one batch, `docs/data/staging/proposed/bodies_R-730.json`; later rows get ids from the research loop)
 
 | Row | Pack | Bodies and facts |
 |---|---|---|
-| R-709 | 1888-1900 Britain (first) | IFAB annual meetings 1886-1900, its voting rule; FA, SFA, FAW, IFA: AGM dates, council make-up (divisional and county seats), officers by year, professionalism dates and registration rules, who made the 1901 wage and 1908 fee rules |
-| R-710 | 1888-1900 Britain | county and district associations with founding dates and powers: Sheffield, Birmingham, Staffordshire, Lancashire, Cheshire, Liverpool, Manchester, London, Northumberland, Durham, Notts, Derbyshire; Glasgow, Renfrewshire, Ayrshire, East of Scotland, Forfarshire; North and South Wales; County Antrim |
-| R-711 | 1888-1900 Britain | leagues: Football League (committee members, AGM and re-election votes by year), Combination, Alliance, Northern, Midland, Lancashire League, Birmingham and District, Scottish League (committee, re-election), Scottish Alliance, Irish League, Southern League 1894, Scottish Second Division 1893 |
-| R-712 | 1898-99 and 1905-06 packs | FIFA 1904 founders and joins, FA 1905, the Amateur FA split 1907-1914, Southern League powers, players' union (a pressure source, not a body) |
-| R-713 | Europe and South America packs | DBU, KNVB, Belgium, Switzerland, Italy, DFB, Chile, Uruguay, Argentina (1891 league, 1893 association, splits), USFSA and the French federations to FFF 1919, Spain 1913, Brazil |
-| R-714 | 1919-20 and 1925-26 packs | British withdrawals from FIFA 1920/1928, Third Division 1920, CONMEBOL 1916 and its members, FIFA's IFAB seats |
+| R-730 (a) | 1888-1900 Britain (first) | IFAB annual meetings 1886-1900, its voting rule; FA, SFA, FAW, IFA: AGM dates, council make-up (divisional and county seats), officers by year, professionalism dates and registration rules, who made the 1901 wage and 1908 fee rules |
+| R-730 (b) | 1888-1900 Britain | county and district associations with founding dates and powers: Sheffield, Birmingham, Staffordshire, Lancashire, Cheshire, Liverpool, Manchester, London, Northumberland, Durham, Notts, Derbyshire; Glasgow, Renfrewshire, Ayrshire, East of Scotland, Forfarshire; North and South Wales; County Antrim |
+| R-730 (c) | 1888-1900 Britain | leagues: Football League (committee members, AGM and re-election votes by year), Combination, Alliance, Northern, Midland, Lancashire League, Birmingham and District, Scottish League (committee, re-election), Scottish Alliance, Irish League, Southern League 1894, Scottish Second Division 1893 |
+| later (1) | 1898-99 and 1905-06 packs | FIFA 1904 founders and joins, FA 1905, the Amateur FA split 1907-1914, Southern League powers, players' union (a pressure source, not a body) |
+| later (2) | Europe and South America packs | DBU, KNVB, Belgium, Switzerland, Italy, DFB, Chile, Uruguay, Argentina (1891 league, 1893 association, splits), USFSA and the French federations to FFF 1919, Spain 1913, Brazil |
+| later (3) | 1919-20 and 1925-26 packs | British withdrawals from FIFA 1920/1928, Third Division 1920, CONMEBOL 1916 and its members, FIFA's IFAB seats |
 
 ## 6. Build cards (45-minute lanes, dependency order)
 
@@ -252,8 +252,8 @@ tests green; new numbers are `placeholder` (D30).
 |---|---|---|---|---|
 | GBH-01 | FA member clubs by country (bug) | S | none | country scope on `memberClubs`; `fa` = England; test: a Scottish League club is not an FA voter in 1890-91 |
 | GBH-02 | Body schema v2 at load | S | GBH-01 | optional `kind`, `country`, `authority`, `parents`, dated `members`, `powers`, `offices`, `dissolved`, `founding`, majority per power; `tools/data/validate.py` checks of §5.2; old file parses identical |
-| GBH-03 | Core bodies for 1888-1893 Britain | S | GBH-02, R-709 | `sfa`, `faw`, `ifa`, `scottish-league` bodies; powers on the existing three; `scottish-league` authority record (core edits after 16 Dec, Scotland rows under the D60 P2 exception) |
-| GBH-04 | Power router | M | GBH-02 | `Bodies.owner(power, country, date)`; events gain optional `power`; Meetings picks the owner; identity test over all core events; re-attribution rows from R-709 |
+| GBH-03 | Core bodies for 1888-1893 Britain | S | GBH-02, R-730 | `sfa`, `faw`, `ifa`, `scottish-league` bodies; powers on the existing three; `scottish-league` authority record (core edits after 16 Dec, Scotland rows under the D60 P2 exception) |
+| GBH-04 | Power router | M | GBH-02 | `Bodies.owner(power, country, date)`; events gain optional `power`; Meetings picks the owner; identity test over all core events; re-attribution rows from R-730 |
 | GBH-05 | Authorities screen: the tree | S | GBH-02 | the Authorities page shows parents, members, powers by date and next meeting; headless layout test (D46) |
 | GBH-06 | Living: foundings and power moves | M | GBH-04, W-04 | founding motions and power-transfer motions with anchor ±8, the 3-a-year cap, long stop; `internationals` reader; seeded determinism test |
 | GBH-07 | Ladder data and invitations | M | GBH-02, W-13 | `offices`, thresholds, re-election at the AGM, skip missing levels, two-route rule, AI officers; GB-1b county seat; W-14/W-15 build on it |
@@ -262,7 +262,7 @@ tests green; new numbers are `placeholder` (D30).
 | GBH-10 | Splits | M | GBH-06, W-10 | Historical dated splits (AFA 1907-1914); Living schism hazard; affiliation of clubs; FIFA admits one side |
 
 Order: GBH-01 now (bug), GBH-02, then GBH-03, GBH-04 and GBH-05 in parallel, GBH-07 before W-14, GBH-06 after W-04,
-GBH-08 after W-11, GBH-09 and GBH-10 with the packs that need them. Research rows R-709..R-711 run beside GBH-01..02.
+GBH-08 after W-11, GBH-09 and GBH-10 with the packs that need them. Research batch R-730 runs beside GBH-01..02.
 
 ## 7. Open questions for the producer (recommended answer first)
 
