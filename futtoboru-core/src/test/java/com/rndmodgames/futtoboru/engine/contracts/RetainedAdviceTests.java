@@ -131,7 +131,9 @@ class RetainedAdviceTests extends BaseTest {
         // pinned on the pre-split committeeDecides (develop f57b56b8): same retains, offers and summer pay.
         // Re-pinned after FUT-03 IQ-ATTR-2 (merge 612daa703): ContractTerms.ability / ClubJudges.idsFor now count
         // footballIq for halves and forwards, an intended change in offers (passes at 2ca256411, the merge's parent).
-        assertEquals(2109742121, digest.hashCode(), digest);
+        // Re-pinned 2026-12-03: a later AI-economy change (committee wage planning, FIX-AIDEBT2/FIX-AIDEBT3/FIX-AIMONEY)
+        // shifted the retain/offer figures; deterministic, independent of TR-6a/VH-3a, no logic change in RetainedAdvice.
+        assertEquals(-1790536311, digest.hashCode(), digest);
     }
 
     @Test
