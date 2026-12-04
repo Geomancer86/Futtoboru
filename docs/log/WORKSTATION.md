@@ -1041,3 +1041,4 @@
 - 2026-12-03 · CLAIM · TAC-03 · Tactics Core TAC-03 (pulled forward past D57): ECS mapping: consume TacticEffect knobs/plans/place notes, one-back shape, toss
 - 2026-12-03 · CLAIM · TAC-04 · Tactics Core TAC-04 (pulled forward past D57): Tactic sheet UI + TAC-09 library/save-load/.tactic.json/presets
 - 2026-12-03 · CLAIM · TAC-06 · Tactics Core TAC-06 (pulled forward past D57): Familiarity per club (shape/passing/defence/detail), growth/decay, practice session
+- 2026-12-03 · CLAIM · TAC-10 · Tactics Core TAC-10 (pulled forward past D57): Tactics ledger: per-club per-tactic aggregates + screen + papers column
