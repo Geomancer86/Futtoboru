@@ -221,7 +221,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
 1895-03-30,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Small_Heath_F.C._season
 1895-04-13,everton,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
-1895-04-08,everton,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
+1895-04-08,everton,wolverhampton-wanderers,2,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season att:https://www.bluecorrespondent.co.uk/1894-95/april1895.html
 1895-04-20,liverpool,preston-north-end,2,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
 1895-03-30,liverpool,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
 1894-09-22,nottingham-forest,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
