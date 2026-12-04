@@ -31,3 +31,44 @@ Neil Kerr's September 1897 month comes from a reference title on the page (Falki
 1. Birth/identity dedupe lane for the pairs above; Tom Brandon 1867/1869 needs a second source for the birth.
 2. Hearts and St Bernard's men with no Wikipedia article (the rest of the squads): club-history pages for 1896-98.
 3. 1898-99 moves for Battles (Celtic Oct 1898), Turner (Stoke 1898), Hartley (Rangers 1903 out of range).
+
+## Fold (R-463, 2026-12-03)
+- `incoming/R-463/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 0 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 0 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 9 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 0 new, 0 identical, 11 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `dundee` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `st-bernards` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `dundee` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `tottenham-hotspur` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `st-bernards` differs from the top-level record (top-level kept, sources/notes merged)

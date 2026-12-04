@@ -203,7 +203,7 @@
       "willie-maley-1868",
       "sandy-mcmahon-1870"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189511231.html R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189511231.html R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move.  R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-battles-1865: infobox: Hearts 1894-95, Celtic 1895-97",
     "ground": null,
     "moves": [
       {
@@ -212,6 +212,13 @@
         "to": "celtic",
         "date": "1895-05",
         "source": "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+      },
+      {
+        "person": "bernard-battles-1865",
+        "from": "heart-of-midlothian",
+        "to": "celtic",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
       }
     ]
   },
@@ -237,8 +244,17 @@
       "john-campbell-1865-3",
       "jimmy-hartley-1876"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189604181.html R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
-    "ground": "newcastle-road"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189604181.html R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-hartley-1876: infobox: Dumbarton 1894-95, Sunderland 1895-96",
+    "ground": "newcastle-road",
+    "moves": [
+      {
+        "person": "jimmy-hartley-1876",
+        "from": "dumbarton",
+        "to": "sunderland",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Hartley"
+      }
+    ]
   },
   {
     "club": "dundee",
@@ -416,7 +432,16 @@
       "charlie-williams-1873",
       "james-mcbride-1865"
     ],
-    "notes": "R-60: Manchester City (staged club id ardwick) 1895-96 squad table with apps (Second Division, 2nd on 46 points, level with Liverpool; manager Sam Ormerod; lost the test matches to West Bromwich Albion and Small Heath). Reused ids: walter-bowman-1865, joe-davies-1870, frank-dyer-1865, pat-finnerhan-1872, tommy-little-1865, george-mann-1865-2, james-mcbride-1865-2, wally-mcreddie-1871, billy-meredith-1874, bob-milarvie-1864, hugh-morris-1865, david-robson-1865, alexander-rowan-1865, james-sharples-1865, charlie-williams-1873. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-60: Manchester City (staged club id ardwick) 1895-96 squad table with apps (Second Division, 2nd on 46 points, level with Liverpool; manager Sam Ormerod; lost the test matches to West Bromwich Albion and Small Heath). Reused ids: walter-bowman-1865, joe-davies-1870, frank-dyer-1865, pat-finnerhan-1872, tommy-little-1865, george-mann-1865-2, james-mcbride-1865-2, wally-mcreddie-1871, billy-meredith-1874, bob-milarvie-1864, hugh-morris-1865, david-robson-1865, alexander-rowan-1865, james-sharples-1865, charlie-williams-1873. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bob-hill-1865: text: transferred to Ardwick November 1895",
+    "moves": [
+      {
+        "person": "bob-hill-1865",
+        "from": "sheffield-united",
+        "to": "ardwick",
+        "date": "1895-11",
+        "source": "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+      }
+    ]
   },
   {
     "club": "liverpool",
@@ -445,7 +470,7 @@
       "john-whitehead-1865",
       "tom-wilkie-1865-2"
     ],
-    "notes": "R-60: 1895-96 squad table (Second Division champions, 106 goals, manager John McKenna; promoted through the test matches). Reused ids: george-allan-1865-3, bernard-battles-1865, frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, davy-hannah-1865, john-mccartney-1865, joe-mcque-1873, malcolm-mcvean-1871, jimmy-ross-1866, harry-storer-1865, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. archie-goldie-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1874 | frank-becton-1873: infobox boundary",
+    "notes": "R-60: 1895-96 squad table (Second Division champions, 106 goals, manager John McKenna; promoted through the test matches). Reused ids: george-allan-1865-3, bernard-battles-1865, frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, davy-hannah-1865, john-mccartney-1865, joe-mcque-1873, malcolm-mcvean-1871, jimmy-ross-1866, harry-storer-1865, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. archie-goldie-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1874 | frank-becton-1873: infobox boundary R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. george-allan-1865-3: text: signed September 1895",
     "moves": [
       {
         "person": "fred-geary-1868",
@@ -467,6 +492,13 @@
         "to": "liverpool",
         "date": "1895",
         "source": "https://en.wikipedia.org/wiki/Frank_Becton"
+      },
+      {
+        "person": "george-allan-1865-3",
+        "from": "leith-athletic",
+        "to": "liverpool",
+        "date": "1895-09",
+        "source": "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)"
       }
     ]
   },
@@ -1061,7 +1093,9 @@
       "william-egan-1872",
       "michael-whitham-1867"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-egan-1872: text: joined in November (1895); article names Thomas William Egan PM: Egan moves removed — article is Thomas William Egan, staged man is William Egan; club path alone does not decide identity.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "walsall",
