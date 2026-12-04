@@ -266,6 +266,8 @@ GBH-08 after W-11, GBH-09 and GBH-10 with the packs that need them. Research bat
 
 ## 7. Open questions for the producer (recommended answer first)
 
+**Answered (D64, producer 2026-12-04):** all as recommended; Q5 widened: splits, mergers and new higher leagues or bodies are all real-dated in Historical and rolled in Living History (GBH-10 covers all three).
+
 1. **Ids.** Keep the short body ids (`fa`, `sfa`...) forever and link to `authorities.json` with `authority`?
    *Recommended: yes* (they are in saved vote books). Alternative: rename to the long ids with aliases and a save step.
 2. **Files.** Keep `authorities.json` (runtime objects) and `bodies.json` (hierarchy, powers, meetings) apart, with a

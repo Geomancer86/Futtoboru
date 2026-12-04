@@ -1425,6 +1425,71 @@
     ]
   },
   {
+    "id": "league-1939-war-suspension",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-09-03",
+    "effective": "1939-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.suspended",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1939-war-suspension", "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
+    ],
+    "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "league-1946-resumption",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-08-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.suspended",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-resumption"
+    },
+    "requires": [
+      "league-1939-war-suspension"
+    ],
+    "confidence": "verified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
+    ],
+    "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
     "id": "ifab-1993-technical-area",
     "kind": "rule",
     "authority": "ifab",

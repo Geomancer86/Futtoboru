@@ -908,6 +908,9 @@ public class FuttoboruGameEngine {
         // W-13: the club's delegate: the letter before a meeting, the ceremonial minutes in Historical
         step("era.delegate", () -> com.rndmodgames.futtoboru.engine.era.Delegate.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // W-06: the minutes of a meeting held today (and a press editorial on a notable result)
+        step("era.minutes", () -> com.rndmodgames.futtoboru.engine.era.Minutes.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
                 newDate.toLocalDate()));

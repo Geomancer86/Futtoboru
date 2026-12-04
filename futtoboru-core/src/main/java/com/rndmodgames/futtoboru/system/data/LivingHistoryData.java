@@ -30,7 +30,13 @@ public final class LivingHistoryData {
      * every club); {@code seats}: equal anonymous votes when neither members nor clubs can be found.
      */
     public record Body(String id, String name, int month, int day, LocalDate from, List<Member> members,
-            String memberClubs, int seats, double majority) {
+            String memberClubs, int seats, double majority, String country) {
+
+        /** A body with no country scope (every club of the world for {@code *}). */
+        public Body(String id, String name, int month, int day, LocalDate from, List<Member> members,
+                String memberClubs, int seats, double majority) {
+            this(id, name, month, day, from, members, memberClubs, seats, majority, null);
+        }
 
         /** This body's meeting day in {@code year}. */
         public LocalDate meeting(int year) {
@@ -140,7 +146,7 @@ public final class LivingHistoryData {
         return new Body(b.getString("id"), b.getString("name"), Integer.parseInt(meets.substring(0, 2)),
                 Integer.parseInt(meets.substring(3, 5)), LocalDate.parse(b.getString("from")),
                 Collections.unmodifiableList(members), b.getString("memberClubs", null), b.getInt("seats", 1),
-                b.getDouble("majority"));
+                b.getDouble("majority"), b.getString("country", null));
     }
 
     private static Tuning tuning(JsonValue c) {

@@ -18,9 +18,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
-| GB-HIER: D63 design: governing-body hierarchy by country/continent (IFAB, FIFA 1904, confederations, national FAs, county/regional FAs, leagues), powers per body, dated membership, Historical vs Living founding, GB career ladder per country (docs/design/GOVERNING_BODIES.md) | WORKSTATION | `ws/GB-HIER` | 2026-12-04 |
-| W-06: D63 meeting minutes + press (inbox letters, editorials, why lines, Authorities page meeting card) | WORKSTATION | `ws/W-06` | 2026-12-04 |
-| W-08: D63 T floors (earliest enforced) + E wars on date | WORKSTATION | `ws/W-08` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
