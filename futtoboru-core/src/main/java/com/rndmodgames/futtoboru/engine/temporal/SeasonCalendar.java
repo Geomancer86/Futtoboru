@@ -48,16 +48,59 @@ public final class SeasonCalendar {
     private final int startYear;
     private final CalendarRules rules;
     private final CalendarRules.Cup cup;
+    private final String country;
 
-    private SeasonCalendar(int startYear, CalendarRules rules, CalendarRules.Cup cup) {
+    private SeasonCalendar(int startYear, CalendarRules rules, CalendarRules.Cup cup, String country) {
         this.startYear = startYear;
         this.rules = rules;
         this.cup = cup;
+        this.country = country;
     }
 
     public static SeasonCalendar forSeason(int startYear) {
-        CalendarRules rules = CalendarRules.forSeason(startYear);
-        return new SeasonCalendar(startYear, rules, rules.cup(null));
+        return forSeason(startYear, null);
+    }
+
+    /** MC-03: the calendar of a country's season (country data id; null or one without a calendar of its own = England's) */
+    public static SeasonCalendar forSeason(int startYear, String countryDataId) {
+        CalendarRules rules = CalendarRules.forSeason(startYear, countryDataId);
+        return new SeasonCalendar(startYear, rules, rules.cup(null), countryDataId);
+    }
+
+    /** MC-03: the calendar of the season a date belongs to in a country (an inverted season is the calendar year) */
+    public static SeasonCalendar forDate(LocalDate date, String countryDataId) {
+        return forSeason(startYearOf(date, countryDataId), countryDataId);
+    }
+
+    /** MC-03: the season a date belongs to in a country */
+    public static int startYearOf(LocalDate date, String countryDataId) {
+        if (!CalendarRules.hasOwn(countryDataId)) {
+            return startYearOf(date);
+        }
+        return CalendarRules.forSeason(date.getYear(), countryDataId).seasonOf(date);
+    }
+
+    public String getCountry() {
+        return country;
+    }
+
+    /** MC-03: the season's label under this calendar ("1888-89", or "1891" for a calendar-year season) */
+    public String label() {
+        return rules.label(startYear);
+    }
+
+    /** MC-03: the day the season rolls over (1 May 1889 for England's 1888-89) */
+    public LocalDate rolloverDay() {
+        return rules.rolloverDay(startYear);
+    }
+
+    /** MC-03: the day the country's league is founded in this season's year when no authority says (17 April) */
+    public LocalDate foundingDay() {
+        return rules.founding.atYear(startYear);
+    }
+
+    private LocalDate in(CalendarRules.DayRule rule) {
+        return rule.in(startYear, rules.inverted);
     }
 
     /** The calendar of the season a date belongs to (April 1888 to March 1889 = 1888-89) */
@@ -76,7 +119,7 @@ public final class SeasonCalendar {
 
     /** The same season with the cup methods on the calendar of one cup competition (data id; null = the first) */
     public SeasonCalendar withCup(String competitionDataId) {
-        return new SeasonCalendar(startYear, rules, rules.cup(competitionDataId));
+        return new SeasonCalendar(startYear, rules, rules.cup(competitionDataId), country);
     }
 
     public int getStartYear() {
@@ -85,24 +128,24 @@ public final class SeasonCalendar {
 
     /** First league Saturday: the first Saturday on or after 8 September (8 Sep 1888) */
     public LocalDate leagueOpening() {
-        return rules.leagueOpens.in(startYear);
+        return in(rules.leagueOpens);
     }
 
     /** Last league Saturday: the last Saturday on or before 20 April of the next year (20 Apr 1889) */
     public LocalDate leagueClosing() {
-        return rules.leagueCloses.in(startYear);
+        return in(rules.leagueCloses);
     }
 
     // ------------------------------------------------------------------------------------------------ cups
 
     /** The day the cup opens (its edition starts and its creation script runs): 6 Oct 1888 */
     public LocalDate cupOpens() {
-        return cup.opens.in(startYear);
+        return in(cup.opens);
     }
 
     /** The first day the cup's first round may be drawn: 7 Jan 1889 (placeholder) */
     public LocalDate cupFirstDraw() {
-        LocalDate draw = cup.firstDraw.in(startYear);
+        LocalDate draw = in(cup.firstDraw);
         return draw.isBefore(cupOpens()) ? cupOpens() : draw;
     }
 
@@ -118,14 +161,14 @@ public final class SeasonCalendar {
 
     /** The cup final: the last Saturday of March of the next year (30 Mar 1889) */
     public LocalDate cupFinal() {
-        return cup.finalDay.in(startYear);
+        return in(cup.finalDay);
     }
 
     /** The proper-round Saturdays, earliest first: two weeks apart, from the final back to the first one in February */
     public List<LocalDate> cupSaturdays() {
         List<LocalDate> dates = new ArrayList<>();
         MonthDay from = cup.properFrom;
-        LocalDate first = from.atYear(CalendarRules.yearOf(from.getMonth(), startYear));
+        LocalDate first = from.atYear(rules.yearIn(from.getMonth(), startYear));
         for (LocalDate d = cupFinal(); !d.isBefore(first); d = d.minusDays(cup.daysBetweenRounds)) {
             dates.add(d);
         }
@@ -219,7 +262,7 @@ public final class SeasonCalendar {
             }
         }
         for (MonthDay day : rules.noLeagueOn) {
-            blocked.add(day.atYear(CalendarRules.yearOf(day.getMonth(), startYear)));
+            blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
         }
         return blocked;
     }

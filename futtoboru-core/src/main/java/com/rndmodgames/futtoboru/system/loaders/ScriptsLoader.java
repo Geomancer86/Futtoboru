@@ -1,15 +1,18 @@
 package com.rndmodgames.futtoboru.system.loaders;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.Month;
 import java.util.ArrayList;
 import java.util.Map;
+import java.util.function.Function;
 
 import com.badlogic.gdx.utils.Array;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.scripts.BasicScript;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 
 /**
  * Scripts Loader v2
@@ -44,24 +47,39 @@ public class ScriptsLoader {
     /**
      * Load the Scripts bundled with a Season
      * 
-     * The league is founded on 17 April of the season's start year (the Football League, 1888); a cup opens on its
-     * season calendar's opening day (P2-14, season.json `calendar`).
+     * MC-03 (D58 rail 4): each edition takes the country of its own competition. A league is founded on its
+     * authority's founding day when that falls in the season's start year (the Football League, 17 April 1888), else
+     * on the country calendar's `founding` day (17 April by default); a cup opens on its season calendar's opening
+     * day (P2-14, season.json `calendar`, the country's own one when it has one).
      * 
      * @param editions the season's editions (in data order) with their competition
      */
     public static void load(Season season, Map<CompetitionEdition, Competition> editions) {
+        load(season, editions, null, null);
+    }
+
+    /**
+     * @param countryById a country by runtime id (null = the season's countries)
+     * @param authorityFounded the founding date of a competition's authority, or null (null function = none)
+     */
+    public static void load(Season season, Map<CompetitionEdition, Competition> editions,
+            Function<Long, Country> countryById, Function<Competition, LocalDateTime> authorityFounded) {
         
         // Season Scripts List
         season.setSeasonScripts(new ArrayList<>());
         
         int year = season.getStartDate() != null ? season.getStartDate().getYear() : 1888;
-        Long countryId = season.getCountries() != null && !season.getCountries().isEmpty()
-                ? season.getCountries().get(0).getId() : null;
+        Long seasonCountryId = season.getCountries() != null && !season.getCountries().isEmpty()
+                ? season.getCountries().get(0).getId() : null; // a competition with no country of its own
         
         for (Map.Entry<CompetitionEdition, Competition> entry : editions.entrySet()) {
             
             CompetitionEdition edition = entry.getKey();
             Competition competition = entry.getValue();
+            Long countryId = competition.getCountryId() != null ? competition.getCountryId() : seasonCountryId;
+            Country country = countryId == null ? null
+                    : countryById != null ? countryById.apply(countryId) : seasonCountry(season, countryId);
+            String countryDataId = country != null ? country.getDataId() : null;
             
             Array<Long> clubIds = new Array<>();
             for (Long clubId : edition.getParticipantClubsIds()) {
@@ -86,7 +104,10 @@ public class ScriptsLoader {
                 /**
                  * Script execution date
                  */
-                LocalDateTime creation = LocalDateTime.of(year, Month.APRIL, 17, 19, 30, 00); // 17 April 1888
+                LocalDateTime founded = authorityFounded != null ? authorityFounded.apply(competition) : null;
+                LocalDate day = founded != null && founded.getYear() == year ? founded.toLocalDate()
+                        : SeasonCalendar.forSeason(year, countryDataId).foundingDay(); // 17 April 1888 in England
+                LocalDateTime creation = day.atTime(19, 30);
                 theLeagueCreationScript.setExecutionTime(creation);
                 
                 /**
@@ -113,8 +134,8 @@ public class ScriptsLoader {
                 theCupCreationScript.setName("The " + edition.getName() + " Creation");
                 theCupCreationScript.setDescription("This will create the " + edition.getName() + " edition and add all participants");
                 theCupCreationScript.setScriptType(BasicScript.CUP_CREATION_SCRIPT);
-                theCupCreationScript.setExecutionTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
-                        .forSeason(year).withCup(competition.getDataId()).cupOpens().atStartOfDay());
+                theCupCreationScript.setExecutionTime(SeasonCalendar
+                        .forSeason(year, countryDataId).withCup(competition.getDataId()).cupOpens().atStartOfDay());
                 
                 theCupCreationScript.getScriptValues().put(CUP_NAME, competition.getName());
                 theCupCreationScript.getScriptValues().put(CUP_COUNTRY, countryId);
@@ -125,5 +146,16 @@ public class ScriptsLoader {
                 season.getSeasonScripts().add(theCupCreationScript);
             }
         }
+    }
+
+    private static Country seasonCountry(Season season, Long countryId) {
+        if (season.getCountries() != null) {
+            for (Country c : season.getCountries()) {
+                if (c != null && countryId.equals(c.getId())) {
+                    return c;
+                }
+            }
+        }
+        return null;
     }
 }
