@@ -264,7 +264,7 @@ public class AuthorityScreenTable extends VisTable {
         if (card.next() == null) {
             t.add(CompetitionUi.dim(text("authority_meeting_none_next"))).row();
         } else {
-            t.add(new VisLabel(LanguageModLoader.format("authority_meeting_next", card.bodyName(),
+            t.add(new WrapLabel(LanguageModLoader.format("authority_meeting_next", card.bodyName(),
                     GameFormat.mediumDate(card.next())))).row();
             t.add(sub(text("authority_meeting_motions"))).padTop(UiTheme.space("xs")).row();
             if (card.motions().isEmpty()) {
@@ -272,7 +272,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             for (com.rndmodgames.futtoboru.engine.era.Delegate.Item it : card.motions()) {
                 VisTable row = new VisTable();
-                VisLabel title = wrapped(new VisLabel(it.title()));
+                VisLabel title = wrapped(new WrapLabel(it.title()));
                 row.add(title).width(UiTheme.size("col.wide")).left().padRight(pad());
                 row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                         text(it.reading().levelKey()), it.reading().rating(), null, it.urgent())).left();
@@ -286,7 +286,7 @@ public class AuthorityScreenTable extends VisTable {
                 : LanguageModLoader.format("authority_meeting_last", bodyName(card.lastBody()),
                         GameFormat.mediumDate(card.lastDate())))).padTop(UiTheme.space("xs")).row();
         for (com.rndmodgames.futtoboru.engine.era.Minutes.Entry e : card.lastResult()) {
-            VisLabel line = wrapped(new VisLabel(LanguageModLoader.format("authority_meeting_last_line",
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("authority_meeting_last_line",
                     com.rndmodgames.futtoboru.engine.era.Delegate.titleOf(e.eventId()),
                     com.rndmodgames.futtoboru.engine.era.Minutes.outcomeText(e))));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().row();
