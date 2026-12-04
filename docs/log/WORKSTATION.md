@@ -1164,3 +1164,14 @@
 - 2026-12-04 · CLAIM · ERA-25 · D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS
 - 2026-12-04 · MERGE · SCO-1890 @ 4ff74d982 · Scottish League founded 30 Apr 1890 (11 founders, staged clubs + filler men), plays 1890-91 AI-only on Scotland's calendar, own rollover 1 Jun; England identical to founding day; GameInvariants knows travel/famous-friendly payments Branch deleted (D49).
 - 2026-12-04 · CLAIM · DISMISS-CHECK · secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression
+- 2026-12-04 · NOTE · **Develop red again** after the afternoon merge batch (DEV #404: ContractsTests wages 3x, InjuryGameTests, EcsSideFactorsTest golden; Windows Soak #109: 22-25/35 clubs in debt after 1888-89). Owners: FIX-RED2 (fast tier), DISMISS-CHECK (debt + secretary dismissals 7-12/season). No feature merges (CHARITY-01, ERA-25 waiting) until green; from now the PM runs the full fast tier after each merge batch.
+- 2026-12-04 · CLAIM · FIX-RED2 · develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved
+
+- 2026-12-04 · BOARD · pruned 32 claims already MERGEd per the logs (PERF-2, ENG-NVN, ENG-LINESMEN, TAC-00, TAC-CORE, TAC-07, TAC-04, TAC-06, TAC-10, TAC-11, TAC-13, FIX-SWEEP, TAC-05, TAC-08, TAC-12, TAC-CAL, ENG-SIDE, TAC-14, FIX-RED, ERA-94, MC-01, UX-02, RIV-01, UX-D9a, MC-03, TRAVEL-01, UX-01, SCO-1890, MC-05, UX-03, PRESS-01, WEATHER-01)
+- 2026-12-04 · CLAIM · FIX-RED2 · develop red since DEV #402: ContractsTests / EcsSideFactorsTest / InjuryGameTests (range d9636cf08..3e735b400)
+- 2026-12-04 · CLAIM · ECON-01 · D61 F5 money by season (research)
+- 2026-12-04 · CLAIM · CAL-R1 · D61 F8 realism suite (advisory)
+- 2026-12-04 · CLAIM · PACKS-CI · Jenkins job Futtoboru Packs (nightly pack gate + promotion dry run)
+- 2026-12-04 · READY · D61 cards for BOOK3PRO: RULE-WAGE, RULE-FEE, RULE-DIV, GRD-01, PLACE-01, RAT-E1 (BOARD section)
+- 2026-12-04 · DROP · FIX-RED2 (D61 PM session) · duplicate of the D60 PM session's FIX-RED2 claim (e1d93873a); my lane stopped before pushing, theirs owns the 3 reds- 2026-12-04 · MERGE · FIX-RED2 @ 0215861fb · 3 reds from TRAVEL-01 interplay (tests only): ContractsTests ignores one-off fare records, InjuryGameTests restores fatigue between runs, EcsSideFactorsTest marks journey made; settled 1888 golden unchanged Branch deleted (D49).
+- 2026-12-04 · MERGE · DISMISS-CHECK @ a4deb2eb6 · cause TRAVEL-01: AI friendlies booked away fares (~£300-700/club/season); friendlies exempt (guarantee covers fare): soak debt 11-15/35, dismissals 4/season (was 7-14); DismissalRateBotTest (slow, <=5) Branch deleted (D49).

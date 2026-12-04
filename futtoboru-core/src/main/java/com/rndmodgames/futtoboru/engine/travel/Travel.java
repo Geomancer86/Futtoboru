@@ -203,7 +203,11 @@ public final class Travel {
                 Fatigue.add(p, add);
             }
         }
-        book(away, o.costPence(), now);
+        // DISMISS-CHECK: a friendly's visitors are paid a guarantee that covers the fares (the cost is shown, not booked):
+        // booking it for every AI friendly drove 25 of 35 clubs into debt and a dozen secretaries out in a season
+        if (match.getMatchType() == null || match.getMatchType() != Match.FRIENDLY_MATCH) {
+            book(away, o.costPence(), now);
+        }
         match.setAwayTravel(o.plan().encode());
         match.setAwayTravelPence(o.costPence());
         match.setAwayLateMinutes(late);

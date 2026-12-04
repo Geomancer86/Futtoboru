@@ -20,19 +20,19 @@ the **tier ladder and the draw** and replaces "a human reads the bio" with "a sc
 
 ## 2. The evidence shape
 
-Research (row R-602, branch `research`, file `proposed/evidence_R-602.json`) writes, per man per season:
+Research (row R-702, branch `research`, file `proposed/evidence_R-702.json`) writes, per man per season:
 `{person, season, club, leagueApps, leagueGoals, cupApps, caps, honours, notes, source}`; rule "never estimate a count".
-Positions come from R-601 (`proposed/positions_R-601.json`, with `confidence`). Both are folded into the season's
+Positions come from R-701 (`proposed/positions_R-701.json`, with `confidence`). Both are folded into the season's
 `squads.json` by the promotion pipeline (F1). Context the script also needs, all already in the data:
 
 | Input | Source | Use |
 |---|---|---|
-| leagueApps, cupApps | R-602 | availability: share of the club's matches (clubGames from `results.json`, never typed) |
-| leagueGoals | R-602 | output (forwards, wing halves) |
-| caps (to date, per country) | R-602 | quality signal; **count to the end of that season**, as RAT-02 did |
-| honours (list, dated) | R-602 | Cup winner/finalist, championship, international trial |
-| captaincy | R-602 notes (needs a boolean `captain` column: see questions) | leadership role and small lift |
-| position | R-601 | which pool he is ranked in, which attributes are key |
+| leagueApps, cupApps | R-702 | availability: share of the club's matches (clubGames from `results.json`, never typed) |
+| leagueGoals | R-702 | output (forwards, wing halves) |
+| caps (to date, per country) | R-702 | quality signal; **count to the end of that season**, as RAT-02 did |
+| honours (list, dated) | R-702 | Cup winner/finalist, championship, international trial |
+| captaincy | R-702 notes (needs a boolean `captain` column: see questions) | leadership role and small lift |
+| position | R-701 | which pool he is ranked in, which attributes are key |
 | club level | squad-wide, computed (section 3.4) | prior for thin evidence |
 | club finish | `results.json` (reference only, D17) | **only** as a tie-break flag for review, never an input to the number |
 | birth date | `people` | age curve |
@@ -98,15 +98,15 @@ after the key centre is set, using the existing step ladder as the base:
 | 35 and over | -3.0 | +1.0 |
 
 Technical attributes take no age step. The shift is on top of the centre, so a 34-year-old with R = 0.8 is still a
-strong man, just slower. Birth year placeholders (1865) get no age step (age flag `unknown`) until R-605 gives births.
+strong man, just slower. Birth year placeholders (1865) get no age step (age flag `unknown`) until R-705 gives births.
 Potential is not used in 1888-1899 (no training record; TrainingDrift runs from the start of a career).
 
 ## 4. Where the generator fills gaps (D61 G2 levels)
 
 | Level | What a man gets | Rule |
 |---|---|---|
-| L1 follow-on (a career can enter) | position from R-601 or the line of the club's printed XI; **club-level generated** attributes: the RAT-02 placeholder, tier 2 or 3, key 10-16, no roles | evidence not needed; every man has a source-listed position or is marked unplaced |
-| L2 start (New Game) | every man **with an R-602 row** gets section 3; men without a row get the section 3.2 prior (club-and-position reserve level, c = 0) | no man is a 3d6; coverage >= 80% of the club's first eleven with c >= 0.5 (G2 gate number, to review after the pilot) |
+| L1 follow-on (a career can enter) | position from R-701 or the line of the club's printed XI; **club-level generated** attributes: the RAT-02 placeholder, tier 2 or 3, key 10-16, no roles | evidence not needed; every man has a source-listed position or is marked unplaced |
+| L2 start (New Game) | every man **with an R-702 row** gets section 3; men without a row get the section 3.2 prior (club-and-position reserve level, c = 0) | no man is a 3d6; coverage >= 80% of the club's first eleven with c >= 0.5 (G2 gate number, to review after the pilot) |
 | L3 deep | the top 30 men of the season (section 5) are hand-reviewed and may carry a hand tier and roles with a cited source, which win over the script | hand entry keeps the RAT-01 form (`tier`, `roles`, `source`) |
 
 Generated men still use their own fork, so a second game with another seed gives another man inside the same
@@ -158,20 +158,20 @@ data and Python, 4-5 touch core loading.
 
 | Card | Work | Size | Needs |
 |---|---|---|---|
-| RAT-E1 | `tools/data/ratings_from_evidence.py`: reads squads + R-602 rows + results, writes proposed `ratings` (R, c, tier, roles) per man with the numbers in `evidence` for audit; `--check` against the 1888-89 hand tiers prints the diff | L | R-601, R-602 file shape fixed |
+| RAT-E1 | `tools/data/ratings_from_evidence.py`: reads squads + R-702 rows + results, writes proposed `ratings` (R, c, tier, roles) per man with the numbers in `evidence` for audit; `--check` against the 1888-89 hand tiers prints the diff | L | R-701, R-702 file shape fixed |
 | RAT-E2 | pytest for the script (percentiles, shrinkage, thin man, missing field), plus validator rules in `validate_staging.py`: `leagueApps` <= club games, caps monotonic by season, never null replaced by 0 | M | RAT-E1 |
 | RAT-E3 | Run on the 1888-89 core squads (evidence extracted from the existing `source` strings once, by hand-assisted parse); produce the diff table of section 6 for every rated man and the review list; tune weights with the producer | M | RAT-E1 |
 | RAT-E4 | `RatingProfile`: accept a continuous `R` (and `confidence`) in place of `tier` (back-compatible, tier kept for hand entries), centre 9 + 10R, physical/mental age step; unit tests with fixed seeds | M | RAT-E1, producer choice Q1 |
 | RAT-E5 | Gap filler for L2: men without a row get the c = 0 prior (club-and-position reserve) in `DatabaseLoader`; replaces RAT-02 coin for packs with evidence, flag `-Dfuttoboru.ratings=off` kept | S | RAT-E4 |
 | RAT-E6 | `tools/data/rating_review.py`: top-30 list and five flags per season, one md per season | S | RAT-E1 |
-| RAT-E7 | Pilot: 1892-93 and 1893-94 end to end (evidence rows from R-602, script, review list, hand pass of 30 men each) | L | R-602 delivered, RAT-E1..E6 |
+| RAT-E7 | Pilot: 1892-93 and 1893-94 end to end (evidence rows from R-702, script, review list, hand pass of 30 men each) | L | R-702 delivered, RAT-E1..E6 |
 | RAT-E8 | Screen: man's detail page shows "rated from: 14 League apps, 2 goals, 1 cap" and the confidence stars (the "why" line, D46) | S | RAT-E4 |
 
 Total: about 14 lane-units; critical path RAT-E1 then E3 then E4.
 
 ## 8. Questions for the producer (answered 2026-12-04, ROADMAP D62: all as recommended)
 
-Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after the 1892-93 pilot · 4 `captain` column added to R-602 · 5 amateur and professional priors by sourced club status · 6 hand review 30 per start season, 15 per follow-on · 7 club finish never an input.
+Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after the 1892-93 pilot · 4 `captain` column added to R-702 · 5 amateur and professional priors by sourced club status · 6 hand review 30 per start season, 15 per follow-on · 7 club finish never an input.
 
 
 1. **Continuous or tiered?** Is the player-visible rating still five tiers (a number 1-5), with R only underneath
@@ -180,7 +180,7 @@ Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after th
    weights (O .35, C .30) or give caps more (as D39 did)?
 3. **Weights and thresholds** (the sub-score table, the 10-apps full-confidence mark, the -0.15 reserve step) are my
    starting numbers (D61 Q-7: review after the pilot). Agree to review after 1892-93, not before?
-4. **Captaincy needs a boolean `captain` column** in R-602; it is currently only in `notes`. Add it now (cheap) or parse the notes?
+4. **Captaincy needs a boolean `captain` column** in R-702; it is currently only in `notes`. Add it now (cheap) or parse the notes?
 5. **Cup-only clubs and the regional pool** (no season page gives apps): they get c = 0 and the reserve prior of the club's
    level, which needs a club level without evidence. Acceptable to give every cup-only club a flat prior of 0.35, or do we
    want an amateur and a professional prior (Old Etonians against Gainsborough)?

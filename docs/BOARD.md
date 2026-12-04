@@ -10,39 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
-| ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
-| ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| TAC-00: Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision | WORKSTATION | `ws/TAC-00` | 2026-12-03 |
-| TAC-CORE: Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save | WORKSTATION | `ws/TAC-CORE` | 2026-12-03 |
-| TAC-07: Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty | WORKSTATION | `ws/TAC-07` | 2026-12-03 || TAC-03: Tactics Core TAC-03 (pulled forward past D57): ECS mapping: consume TacticEffect knobs/plans/place notes, one-back shape, toss | WORKSTATION | `ws/TAC-03` | 2026-12-03 |
-| TAC-04: Tactics Core TAC-04 (pulled forward past D57): Tactic sheet UI + TAC-09 library/save-load/.tactic.json/presets | WORKSTATION | `ws/TAC-04` | 2026-12-03 |
-| TAC-06: Tactics Core TAC-06 (pulled forward past D57): Familiarity per club (shape/passing/defence/detail), growth/decay, practice session | WORKSTATION | `ws/TAC-06` | 2026-12-03 |
-| TAC-10: Tactics Core TAC-10 (pulled forward past D57): Tactics ledger: per-club per-tactic aggregates + screen + papers column | WORKSTATION | `ws/TAC-10` | 2026-12-03 |
-| TAC-11: Tactics Core TAC-11 (pulled forward past D57): AI club tactical identity (sourced), slow adaptation, counters | WORKSTATION | `ws/TAC-11` | 2026-12-04 |
-| TAC-13: Tactics Core TAC-13 (pulled forward past D57): era gates for tactic options + anachronism setting for modern roles | WORKSTATION | `ws/TAC-13` | 2026-12-04 |
-| FIX-SWEEP: ScreenSweepTest red: team sheet tactics column overflow (Understanding/Familiarity/Tactic cards) + COUNTRY screen shows PERSON_DETAILS | WORKSTATION | `ws/FIX-SWEEP` | 2026-12-04 |
-| TAC-05: Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines | WORKSTATION | `ws/TAC-05` | 2026-12-04 |
-| TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
-| TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
-| TAC-CAL: Tactics Core calibration pass after TAC-08/11 (ECS grown readings 4.06 g/g, H/D/A 56.3/17.2/26.5) | WORKSTATION | `ws/TAC-CAL` | 2026-12-04 |
-| ENG-SIDE: ECS side factors: fatigue/rust (TR-3a) and drink/illness form dips (VH-4b) reach the ECS engine, not only instant; CAL check | WORKSTATION | `ws/ENG-SIDE` | 2026-12-04 |
-| TAC-14: Tactics leftovers: danger-man-unmarked book trigger; captain's-book switches counted in ledger + familiarity | WORKSTATION | `ws/TAC-14` | 2026-12-04 |
-| FIX-RED: develop red on Jenkins: 4 fast-tier fails (EngineContextGuard TrainingTuning, WeeklyPaper tactic key, PenaltyKicks seed 3, HalfTimeOrdersLayout) + soak (reload != game, 131/132 league matches) | WORKSTATION | `ws/FIX-RED` | 2026-12-04 |
-| ERA-94: D60 P1: Pack A laws epoch 1891-1902 (referee control 1894, nets, 1902 area, keeper handling) in both engines + CAL | WORKSTATION | `ws/ERA-94` | 2026-12-04 |
-| MC-01: D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB | WORKSTATION | `ws/MC-01` | 2026-12-04 |
-| UX-02: D60 P4: sortable/filterable table helper, wired to the main list screens | WORKSTATION | `ws/UX-02` | 2026-12-04 |
-| RIV-01: D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same | WORKSTATION | `ws/RIV-01` | 2026-12-04 |
 | STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
-| UX-D9a: D54 UX-D9 (D60): match-UI polish on the ECS watch screen | WORKSTATION | `ws/UX-D9a` | 2026-12-04 |
-| MC-03: D58 rails 3+4 (D60): per-country/league SeasonCalendar incl. southern-hemisphere seasons; ScriptsLoader uses each edition's country + data founding date | WORKSTATION | `ws/MC-03` | 2026-12-04 |
-| TRAVEL-01: D60 P5: travel plans for away matches (train/brake, same day/overnight; cost vs freshness; AI policy) | WORKSTATION | `ws/TRAVEL-01` | 2026-12-04 |
-| UX-01: D60 P4: forward navigation + breadcrumb over NavigationHistory | WORKSTATION | `ws/UX-01` | 2026-12-04 |
-| SCO-1890: D60 P2: Scotland 1890 - second league live: per-country rollover, callers wired by competition country, Scottish League 1890-91 + SFA, Scottish clubs | WORKSTATION | `ws/SCO-1890` | 2026-12-04 |
-| MC-05: D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league | WORKSTATION | `ws/MC-05` | 2026-12-04 |
-| UX-03: D60 P4: tooltip pass over screens lacking tips | WORKSTATION | `ws/UX-03` | 2026-12-04 |
-| PRESS-01: D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds | WORKSTATION | `ws/PRESS-01` | 2026-12-04 |
-| WEATHER-01: D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work | WORKSTATION | `ws/WEATHER-01` | 2026-12-04 |
 | CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
 | ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
@@ -51,6 +19,20 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | RULE-FEE (D61): retain-and-transfer (1893) and the 1908 fee cap read by recruitment/transfers (queued, next free lane) | BOOK3PRO | `b3/RULE-FEE` | 2026-12-04 |
 | PLACE-01 (D61 F7): places (town, area, population by year) as a core kind; club -> town link (queued) | BOOK3PRO | `b3/PLACE-01` | 2026-12-04 |
 | FIX-SCO (D31): develop red since SCO-1890 — GameDataTests (46 v 35 clubs, no positions) + 5 pytest tools/data reds (positions, Spanish history, staging duplicates, tactic identities) | BOOK3PRO | `b3/FIX-SCO` | 2026-12-04 |
+| FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
+| ECON-01: D61 F5 money by season: tools/data economy builder (proposed era_money/gates/R-704 -> staged seasons/<s>/economy.json + contracts.json, £sd as printed), validator rules, pack_gate economy = sourced; data-side, on `research` | WORKSTATION | `ws/ECON-01` | 2026-12-04 |
+| CAL-R1: D61 F8 realism suite: CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
+| PACKS-CI: D61 F10: Jenkins job "Futtoboru Packs" (nightly pack_gate --all --json + chained promotion dry run on `research`, archived) | WORKSTATION | (Jenkins) | 2026-12-04 |
+## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
+BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
+| Card | What | Model | Needs |
+|---|---|---|---|
+| RULE-WAGE | `league.maxWagePerWeek` is dated (1901 £4, steps 1910/1920/1922) but nothing reads it: contracts, offers and AI wages respect the era cap; letter + why line; AI same | Opus | none |
+| RULE-FEE | `league.transferFeeCap` (1908, withdrawn 1909) and `league.retainAndTransfer` (1893) read by recruitment/transfers: fee bargaining only after 1893, cap enforced in its window | Opus | none |
+| RULE-DIV | `league.divisions` / `league.promotion` read where SecondDivision/TestMatches use other params today (one source of truth, 1892 two divisions, 1898 automatic promotion) | Opus | none |
+| GRD-01 | D61 F4: grounds through time: schema (capacity by season, works, record gate, moved/closed) in DATA_MODEL + loader + validate.py; core reads capacity for the save's season | Sonnet | none |
+| PLACE-01 | D61 F7: places (city/town, area, population by year) as a core kind: spec, loader, validate.py, club -> town link | Sonnet | none |
+| RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

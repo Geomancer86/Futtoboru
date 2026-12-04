@@ -144,6 +144,9 @@ class EcsSideFactorsTest extends BaseTest {
         MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(11), new EcsMatchEngineAdapter());
         MatchResultRecorder recorder = new MatchResultRecorder(application, world.engine.getMessageManager());
         Match match = world.leagueMatch(world.club(0), world.club(1));
+        // TRAVEL-01 tires an away side by its journey at kick-off (which moved this snapshot's knocks): the journey is
+        // taken as already made, so only the home men's own state differs between the settled and the tired match
+        match.setAwayTravelPence(0);
         assertTrue(recorder.play(match, sim));
         return match.getHomeGoals() + "-" + match.getAwayGoals() + "|" + match.getEngineSnapshot().hashCode() + "|"
                 + String.valueOf(match.getStats()).hashCode();
