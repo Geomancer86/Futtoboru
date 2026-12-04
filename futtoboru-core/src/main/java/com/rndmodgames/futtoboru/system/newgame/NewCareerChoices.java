@@ -89,6 +89,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** W-01: the world setting (Historical by default; a preset sets it, a hand pick turns the dial to Custom) */
+    private WorldMode worldMode = WorldMode.DEFAULT;
+
+    public WorldMode worldMode() {
+        return worldMode;
+    }
+
+    public NewCareerChoices worldMode(WorldMode mode) {
+        this.worldMode = mode != null ? mode : WorldMode.DEFAULT;
+        return this;
+    }
+
     public RealismPreset preset() {
         return preset;
     }

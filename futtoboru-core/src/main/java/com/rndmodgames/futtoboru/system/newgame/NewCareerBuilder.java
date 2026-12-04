@@ -514,6 +514,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordSeed(currentGame, choices.seedTyped());
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
+        WorldOptions.recordWorldMode(currentGame, choices.worldMode());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());

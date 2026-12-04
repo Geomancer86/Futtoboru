@@ -600,6 +600,10 @@ public class SettingsScreen implements Screen {
         String inflation = world.get(WorldOptions.INFLATION);
         worldRow(pane, text("inflation"), inflation == null ? text("settings_world_unknown")
                 : text(Inflation.labelKey(inflation)), help);
+        // W-01: the world setting, shown only when it is not Historical
+        if (WorldOptions.worldMode(current).nonDefault()) {
+            worldRow(pane, text("world_mode"), text(WorldOptions.worldMode(current).labelKey()), help);
+        }
         // TAC-13: the anachronism option (tactic steps outside their era), shown only when the career has it on
         if (WorldOptions.anachronism(current)) {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
