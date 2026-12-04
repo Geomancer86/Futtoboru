@@ -13,3 +13,7 @@ The site covers the Football League, FA Cup, other cups and the Scottish League 
 
 ## Next
 Dates for the 186 rows need another free source (club histories, local-paper transcriptions); not stevesfootballstats.uk.
+
+## Fold (R-498, 2026-12-04)
+- `incoming/R-498/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

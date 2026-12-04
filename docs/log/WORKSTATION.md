@@ -1105,3 +1105,4 @@
 - 2026-12-04 · MERGE (research) · R-493 @ bfb771a0 · 6 crowds fixed, 17 conflicts settled (validate.py 0 errors); branch deleted (D49). New free 1888-93 source (stevesfootballstats crowds). CLAIM R-496 blank crowds 1888-93.
 - 2026-12-04 · MERGE (research) · R-494 @ e5541bde · 33 Irish/Welsh cup clubs 1893-98; branch deleted (D49). CLAIM R-497 Pack A crowds from stevesfootballstats.
 - 2026-12-04 · MERGE (research) · R-496 @ 71f39a66 · 104 blank 1888-93 crowds (validate.py 0 errors); branch deleted (D49). CLAIM R-498 stevesfootballstats Alliance/minor leagues.
+- 2026-12-04 · MERGE (research) · R-495 (976 Scottish League scorers 1893-98), R-498 (no Alliance pages on stevesfootballstats); branches deleted (D49). 1888-93 facts slot held (ceiling again). CLAIM R-499 Scottish squads 1893-98.
