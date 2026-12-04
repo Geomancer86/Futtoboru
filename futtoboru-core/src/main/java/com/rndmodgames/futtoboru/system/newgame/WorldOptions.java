@@ -38,6 +38,13 @@ public final class WorldOptions {
     /** the money and inflation mode ({@link Inflation}: off, reduced or historical) */
     public static final String INFLATION = "inflation";
 
+    /**
+     * TAC-13: "true" when the career was made with the anachronism option: tactic steps outside their era (the era gates
+     * of {@code tactics/options.json}) may be played, labelled as an anachronism (VISION: modern ideas only as a
+     * labelled setting). Absent = off, so older saves load without it and {@code saveVersion} stays 3.
+     */
+    public static final String ANACHRONISM = "anachronism";
+
     /** NG-WORLD (DIV-02): "true" when the world seed was typed by hand (the seed itself is {@link SaveGame#getSeed()}) */
     public static final String SEED_TYPED = "seedTyped";
 
@@ -93,6 +100,23 @@ public final class WorldOptions {
     /** E06-FLIP: true when the player picked the game's engine at New Career (not the old default switched on load). */
     public static boolean enginePicked(SaveGame game) {
         return game != null && ENGINE_PICKED.equals(game.getWorld().get(MATCH_ENGINE_CHOICE));
+    }
+
+    /** TAC-13: writes the anachronism option of a new career (off leaves no mark). */
+    public static void recordAnachronism(SaveGame game, boolean on) {
+        if (game == null) {
+            return;
+        }
+        if (on) {
+            game.getWorld().put(ANACHRONISM, "true");
+        } else {
+            game.getWorld().remove(ANACHRONISM);
+        }
+    }
+
+    /** TAC-13: true when the game's tactic era gates are lifted (the anachronism option; a null game: no). */
+    public static boolean anachronism(SaveGame game) {
+        return game != null && game.getWorld() != null && "true".equals(game.getWorld().get(ANACHRONISM));
     }
 
     /** NG-WORLD: marks a hand-typed world seed (a drawn or rolled seed is the default and leaves no mark). */
@@ -162,6 +186,9 @@ public final class WorldOptions {
         RealismPreset preset = preset(game);
         if (preset != null && preset.nonDefault()) {
             out.put(PRESET, preset.id());
+        }
+        if (anachronism(game)) {
+            out.put(ANACHRONISM, "true");
         }
         if (seedTyped(game) && game.getSeed() != null) {
             out.put(SEED, Long.toString(game.getSeed()));

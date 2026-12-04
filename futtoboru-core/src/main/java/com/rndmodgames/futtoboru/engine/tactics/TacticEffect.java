@@ -26,12 +26,19 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Factors;
 public final class TacticEffect {
 
     /** A step the tactic chose that could not play: the setting, the step chosen, the step played, why. */
-    public record Fallback(String setting, String chosen, String playedAs, String reasonKey, int season) {
+    public record Fallback(String setting, String chosen, String playedAs, String reasonKey, int season,
+            Integer gateSeason, String whyKey) {
+
+        /** A fallback without a gate (an unknown step or note). */
+        public Fallback(String setting, String chosen, String playedAs, String reasonKey, int season) {
+            this(setting, chosen, playedAs, reasonKey, season, null, null);
+        }
     }
 
     private final String tacticId;
     private final Map<String, String> steps;
     private final List<Fallback> fallbacks;
+    private final List<String> anachronisms;
     private final double attack;
     private final double defence;
     private final double variance;
@@ -45,10 +52,12 @@ public final class TacticEffect {
 
     TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
             double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
-            List<Counter> counters, double familiarity, double cohesion, double adherence) {
+            List<Counter> counters, double familiarity, double cohesion, double adherence,
+            List<String> anachronisms) {
         this.tacticId = tacticId;
         this.steps = Collections.unmodifiableMap(new TreeMap<>(steps));
         this.fallbacks = List.copyOf(fallbacks);
+        this.anachronisms = List.copyOf(anachronisms);
         this.attack = attack;
         this.defence = defence;
         this.variance = variance;
@@ -83,6 +92,11 @@ public final class TacticEffect {
 
     public List<Fallback> fallbacks() {
         return fallbacks;
+    }
+
+    /** TAC-13: the steps ("setting:step") that play outside their era because the anachronism option is on. */
+    public List<String> anachronisms() {
+        return anachronisms;
     }
 
     /** The instant attack multiplier over the whole match (conditions and counters not included). */

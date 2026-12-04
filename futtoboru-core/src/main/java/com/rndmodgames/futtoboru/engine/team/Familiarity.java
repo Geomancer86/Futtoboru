@@ -370,7 +370,8 @@ public final class Familiarity {
 
     /** The compile context of {@code club}'s match kicking off at {@code kickOff}, the familiarity slot filled. */
     public static TacticContext context(SaveGame game, Club club, LocalDateTime kickOff) {
-        return TacticContext.of(kickOff).withFamiliarity(hook(game, club));
+        return TacticContext.of(kickOff).withFamiliarity(hook(game, club))
+                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game));
     }
 
     /** @return the word for a familiarity 0..100 */
