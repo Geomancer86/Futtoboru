@@ -1065,3 +1065,4 @@
 - 2026-12-03 · MERGE (research) · R-472 @ f7d897f2 · 2,885 Pack A goalscorer rows; 68 undated 1893-98 League results dated from the pages (validate.py 0 errors, pytest 28 passed); branch deleted (D49). CLAIM R-480 Pack A scorers check + extend.
 - 2026-12-03 · MERGE (research) · R-479 @ 00e21c91 · Irish/Welsh Cup 1888-93 CSVs; Welsh 1893 final dated 3 Apr (RSSSF); branch deleted (D49). CLAIM R-481 cup clubs' records.
 - 2026-12-03 · MERGE (research) · R-480 @ 955f6ae3 · Pack A scorers 20/20 ok, +250 rows; branch deleted (D49). CLAIM R-482 Southern League results.
+- 2026-12-03 · DECISION · D57 amended by the producer (option A): 1 lane on 1888-93 facts + 2 on Pack A until a new free 1888-93 source; 1895-96 score keeps the printed 6-0 (no call yet). CLAIM R-483 date Pack A results.
