@@ -129,7 +129,10 @@ public final class Training {
         t.setDays(days);
         t.setIntensity(intensity);
         t.setChosen(true);
+        t.setSettled(true);
         t.setTemplate(null);
+        t.setGrid(null); // TR-2: a plan of single sessions; the grid adds its afternoons after (TrainingGrids.setGrid)
+        t.setWeekGrid(null, null);
         if (t.getCurrent() != null) {
             t.getCurrent().setTemplate(null);
         }
@@ -188,8 +191,11 @@ public final class Training {
     public static void useEraPlan(Club club) {
         ClubTraining t = of(club);
         t.setChosen(false);
+        t.setSettled(true); // handing the week to the trainer settles it too (playtest 4 Dec, bug 5)
         t.setDays(null);
         t.setIntensity(null);
+        t.setGrid(null);
+        t.setWeekGrid(null, null);
     }
 
     /** @return the special week away covering that day, or null */
@@ -231,7 +237,7 @@ public final class Training {
         if (day.getDayOfWeek() == DayOfWeek.SUNDAY) {
             return TrainingRules.REST_DAY;
         }
-        return planDays(club, day.getYear(), rules).get(day.getDayOfWeek().getValue() - 1);
+        return TrainingGrids.gridOn(club, day, rules).am(day.getDayOfWeek().getValue() - 1); // TR-2: the morning
     }
 
     // --------------------------------------------------------------------------------------- condition, trainer
@@ -352,8 +358,18 @@ public final class Training {
             return null;
         }
         SpecialTrainingWeek away = weekOn(club, day);
+        // TR-IND: his own work (none for nearly every man: the team's drift exactly as before)
+        IndividualTraining.Kind ind = away == null ? IndividualTraining.kindOn(club, p, day, ground, rules) : null;
+        TrainingDrift team = teamDrift(game, club, day, rules, ground, away, ind);
+        return ind == null ? team : IndividualTraining.drift(game, club, day, rules, ground, ind, team);
+    }
+
+    /** The team's drift that day, without the sessions the man skips for his own work ({@code ind}, or null). */
+    private static TrainingDrift teamDrift(SaveGame game, Club club, LocalDate day, TrainingRules rules,
+            Fatigue.Ground ground, SpecialTrainingWeek away, IndividualTraining.Kind ind) {
         List<TrainingRules.Activity> sessions = new ArrayList<>();
         TrainingRules.Intensity intensity;
+        boolean twoADay = false;
         if (away != null && AwayVenues.week(rules, away.getWeek()) != null) {
             TrainingRules.Week w = AwayVenues.week(rules, away.getWeek());
             for (String a : w.activities()) {
@@ -365,8 +381,18 @@ public final class Training {
             if (s == null) {
                 return null;
             }
-            sessions.add(rules.activity(s));
-            intensity = rules.intensity(intensityOf(club, day.getYear(), rules));
+            boolean amKept = ind == null || !ind.skips(rules.activity(s));
+            if (amKept) {
+                sessions.add(rules.activity(s));
+            }
+            com.rndmodgames.futtoboru.data.TrainingGrid grid = TrainingGrids.gridOn(club, day, rules);
+            intensity = rules.intensity(TrainingGrids.amPace(grid, day.getDayOfWeek().getValue() - 1, club,
+                    day.getYear(), rules));
+            String pm = TrainingGrids.afternoonOn(club, day, rules); // TR-2: a second session trains more
+            if (pm != null && (ind == null || (!ind.extra() && !ind.skips(rules.activity(pm))))) {
+                sessions.add(rules.activity(pm));
+                twoADay = amKept;
+            }
         }
         Set<String> physical = new LinkedHashSet<>();
         Set<String> technical = new LinkedHashSet<>();
@@ -390,7 +416,7 @@ public final class Training {
         SessionLead.Day lead = SessionLead.on(game, club, day, rules); // TR-5a: the captain's session, a visitor's effort
         double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, group, rules);
         double share = Math.min(1, intensity.trainedShare() * scale * lead.effort() * methods
-                * (frost ? Fatigue.frostRunGain() : 1.0));
+                * (frost ? Fatigue.frostRunGain() : 1.0) * (twoADay ? 1 + TrainingGrids.pmGain() : 1.0));
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
     }
@@ -426,7 +452,9 @@ public final class Training {
             if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
-                applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
+                String tpl = aiTemplate(club, today.toLocalDate(), rules);
+                applyTemplate(club, tpl, rules);
+                TrainingGrids.aiGrid(club, tpl, today.toLocalDate(), rules); // TR-2: the profile's afternoons
             }
             // TRAIN-AUTO: the player's club, when he has handed training to the trainer, follows the same weekly rule,
             // so a deep squad is not manual weekly clicking. No draw; nothing changes for AI clubs (handled above).
@@ -438,6 +466,10 @@ public final class Training {
             if (club != game.getCurrentClub()
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
+            }
+            IndividualTraining.tidy(club, today.toLocalDate()); // TR-IND: ended work and men gone drop off
+            if (club != game.getCurrentClub() && today.getDayOfWeek() == DayOfWeek.MONDAY) {
+                IndividualTraining.aiPick(game, club, today.toLocalDate(), rules); // TR-IND (D31): by the profile
             }
             rollWeek(game, club, t, today, rules, messages);
             if (club == game.getCurrentClub()) {
@@ -507,6 +539,9 @@ public final class Training {
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
         double flat = 0;
         double chance = 0;
+        // TR-2: the week's grid (the plan's single-session week unless the player or a profile set more)
+        com.rndmodgames.futtoboru.data.TrainingGrid grid = week == null ? TrainingGrids.gridOn(club, day, rules) : null;
+        int weekday = day.getDayOfWeek().getValue() - 1;
         if (week != null) {
             long span = Math.max(1, ChronoUnit.DAYS.between(away.getStart().toLocalDate(), away.getEnd().toLocalDate())
                     + 1);
@@ -520,7 +555,7 @@ public final class Training {
             report.addRest();
             report.addFrostDay();
         } else if (activity != null) {
-            TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
+            TrainingRules.Intensity in = rules.intensity(TrainingGrids.amPace(grid, weekday, club, day.getYear(), rules));
             boolean rest = TrainingRules.REST.equals(activity.group());
             boolean technical = TrainingRules.TECHNICAL.equals(activity.group());
             double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, activity.group(), rules);
@@ -553,6 +588,40 @@ public final class Training {
             }
         }
 
+        // TR-2: a second session in the afternoon: more gain, more drain, more strain, its own knock chance
+        String pmId = week == null && activity != null ? TrainingGrids.afternoonOn(club, day, rules) : null;
+        TrainingRules.Activity pmAct = pmId != null ? rules.activity(pmId) : null;
+        if (pmAct != null && ground == Fatigue.Ground.FROST && TrainingRules.TECHNICAL.equals(pmAct.group())) {
+            pmAct = null; // none, or no ball work on a frozen ground
+        }
+        double pmGain = 0;
+        double pmDrain = 0;
+        double pmStrain = 0;
+        double pmChance = 0;
+        if (pmAct != null) {
+            TrainingRules.Intensity pin = rules.intensity(TrainingGrids.pmPace(grid, weekday, club, day.getYear(), rules));
+            boolean tech = TrainingRules.TECHNICAL.equals(pmAct.group());
+            pmGain = pmAct.condition() / 100.0 * pin.condition() * trainerScale(game, club, pmAct.group(), rules)
+                    * (tech ? fx.technicalGain() : fx.physicalGain()) * TrainingGrids.pmGain();
+            pmDrain = rules.value("condition-session-drain") * pin.drain() * TrainingGrids.pmDrain();
+            pmStrain = pin.injury() * ("sprints".equals(pmAct.id()) ? Fatigue.sprintLoad() : 1.0)
+                    * TrainingGrids.pmStrain();
+            pmChance = pmAct.injury() * pin.injury() * (tech ? fx.technicalInjury() : fx.physicalInjury())
+                    * TrainingGrids.pmKnock();
+            if (!tech && ground == Fatigue.Ground.FROST) {
+                pmGain *= Fatigue.frostRunGain();
+                pmDrain *= Fatigue.frostRunStrain();
+                pmStrain *= Fatigue.frostRunStrain();
+            } else if (!tech && ground == Fatigue.Ground.HEAVY) {
+                pmStrain *= 1 + Fatigue.heavyExtra();
+            }
+            report.addSession();
+            if (com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_ACTIVITY.equals(pmAct.id())) {
+                com.rndmodgames.futtoboru.engine.team.Familiarity.practise(game, club,
+                        com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_SHARE);
+            }
+        }
+        RandomSource pmRng = pmChance > 0 ? root.fork("training-pm:" + club.getId() + ":" + day) : null;
         if (lead.captainLed()) {
             report.addCaptainSession(nameOf(lead.captain()), lead.respected());
         }
@@ -568,11 +637,25 @@ public final class Training {
             }
             double c = conditionOf(p, rules) - decay;
             boolean fit = Availability.isAvailable(p);
-            if (fit && drain > 0) {
+            // TR-IND: his own work instead of (part of) the team's; null for a man without any (as before)
+            IndividualTraining.Plan ip = fit && week == null
+                    ? IndividualTraining.plan(game, club, p, day, activity, pmAct, ground, rules)
+                    : null;
+            boolean amOn = ip == null || !ip.skipAm();
+            boolean pmOn = ip == null || !ip.skipPm();
+            if (fit && drain > 0 && amOn) {
                 c -= drain; // a session tires him; the day's gain below wins some back
             }
             if (fit && !matchDay) {
-                c += flat + gain * Math.max(0, 100 - c);
+                c += flat + (amOn ? gain : ip.restGain()) * Math.max(0, 100 - c);
+            }
+            if (fit && pmAct != null && pmOn) { // TR-2: the afternoon's work on top
+                c -= pmDrain;
+                c += pmGain * Math.max(0, 100 - c);
+            }
+            if (ip != null && ip.kind().extra()) { // TR-IND: his own session in the afternoon
+                c -= ip.drain();
+                c += ip.gain() * Math.max(0, 100 - c);
             }
             if (fit) {
                 c += fx.condition(); // TRN-03a: baths, the table and the drink rule work every day
@@ -589,15 +672,23 @@ public final class Training {
                 TrainingMethods.applyAway(game, club, p, day, rules, AwayVenues.spiritsMul(away.getWeek())); // sharpness and spirits of the change of air
             }
             setCondition(p, c);
-            if (fit && strain < 0) {
+            double own = ip != null ? (amOn ? strain : 0) + (pmOn ? pmStrain : 0) + ip.strain() : 0;
+            if (ip != null && own > 0) { // TR-IND: the legs carry what he did, not what the team did
+                Fatigue.trainingDay(p, day, own);
+            } else if (ip != null) {
+                Fatigue.restDay(p, day);
+            } else if (fit && strain < 0) {
                 Fatigue.awayDay(p, day, -strain);
             } else if (fit && strain > 0) {
-                Fatigue.trainingDay(p, day, strain);
+                Fatigue.trainingDay(p, day, strain + pmStrain);
+            } else if (fit && pmStrain > 0) {
+                Fatigue.trainingDay(p, day, pmStrain);
             } else {
                 Fatigue.restDay(p, day);
             }
             TrainingMethods.applyDay(fx, p, day);
-            if (fit && rng != null && rng.nextDouble() < chance) {
+            // the draw is made for every fit man as before (TR-IND: a man off the session is spared its knock)
+            if (fit && rng != null && rng.nextDouble() < chance && amOn) {
                 int lo = (int) rules.value("injury-min-days");
                 int hi = Math.max(lo, (int) rules.value("injury-max-days"));
                 int days = recoveryDays(game, club, lo + rng.nextInt(hi - lo + 1), rules);
@@ -605,6 +696,27 @@ public final class Training {
                 report.addInjury();
                 hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
                         GameFormat.mediumDate(day.plusDays(days))));
+            }
+            if (fit && pmRng != null && Availability.isAvailable(p) && pmRng.nextDouble() < pmChance && pmOn) {
+                int lo = (int) rules.value("injury-min-days");
+                int hi = Math.max(lo, (int) rules.value("injury-max-days"));
+                int days = recoveryDays(game, club, lo + pmRng.nextInt(hi - lo + 1), rules);
+                p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
+                report.addInjury();
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                        GameFormat.mediumDate(day.plusDays(days))));
+            }
+            if (ip != null && ip.chance() > 0 && Availability.isAvailable(p)) { // TR-IND: his own session's knock
+                RandomSource indRng = root.fork("training-ind:" + club.getId() + ":" + p.getId() + ":" + day);
+                if (indRng.nextDouble() < ip.chance()) {
+                    int lo = (int) rules.value("injury-min-days");
+                    int hi = Math.max(lo, (int) rules.value("injury-max-days"));
+                    int days = recoveryDays(game, club, lo + indRng.nextInt(hi - lo + 1), rules);
+                    p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
+                    report.addInjury();
+                    hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                            GameFormat.mediumDate(day.plusDays(days))));
+                }
             }
         }
         if (week != null) {

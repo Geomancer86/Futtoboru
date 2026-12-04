@@ -94,7 +94,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # G-09 training (DATA_MODEL.md "Training")
          "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template",
          # DATA-INST founding institutions and patrons of clubs (DATA_MODEL.md "Institutions and club links")
-         "institution", "club-link"]
+         "institution", "club-link",
+         # PLACE-01 (D61 F7): towns and cities with a population by year (DATA_MODEL.md "Places")
+         "place"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -127,6 +129,9 @@ READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
 ERA_KINDS = {"rule", "equipment", "ball", "authority"}
 ERA_AUTHORITIES = {"ifab", "fa", "football-league", "press"}
+ERA_ACTIVATIONS = {"Q", "V", "T", "E", "S"}  # W-02, WORLD_SETTINGS section 2
+ERA_PRESSURES = {"injuries", "scoring", "crowd-safety", "solvency", "wages", "league-size", "discipline",
+                 "officiating-disputes", "time-wasting", "fixture-congestion", "competitiveness"}
 ERA_CONFIDENCE = {"verified", "unverified", "disputed", "placeholder"}  # placeholder: a gameplay step (D30)
 ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
@@ -147,6 +152,7 @@ INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery",
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
+PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -163,7 +169,7 @@ BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBund
 # name>, map:<record spec name> (an object: id -> record), obj:<record spec name> (one nested object),
 # shares:<kind> (an object: id of that kind -> a share 0..1)
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
-         "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE,
+         "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
          "position": POSITIONS, "position_source": POSITION_SOURCES, "data_confidence": DATA_CONFIDENCE,
@@ -174,7 +180,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
-         "link_end_reason": LINK_END_REASONS,
+         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
 SPECS = {
@@ -192,7 +198,9 @@ SPECS = {
                   "dateCertainty": ("enum:era_certainty", False), "scope": ("obj:era_scope", False),
                   "effects": ("list:era_effect", True), "message": ("obj:era_message", True),
                   "requires": ("strs", False), "confidence": ("enum:era_confidence", True),
-                  "sources": ("strs", True), "notes": ("str", False)},
+                  "sources": ("strs", True), "notes": ("str", False),
+                  "activation": ("enum:era_activation", False), "earliest": ("any", False),
+                  "pressure": ("any", False), "coded": ("bool", False), "affordability": ("str", False)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
@@ -247,7 +255,16 @@ SPECS = {
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
              "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False),
              # amateur touring / old-boys / university side whose men also hold a League or Alliance place (squad rule 9)
-             "amateurDual": ("bool", False)},
+             "amateurDual": ("bool", False),
+             # PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
+             "place": ("ref:place", False)},
+    # PLACE-01 (D61 F7): a town or city; the population is a list by year (DATA_MODEL.md "Places")
+    "place": {"id": ("str", True), "name": ("str", True), "kind": ("enum:place_kind", True), "area": ("ref:area", False),
+              "country": ("ref:country", True), "aliases": ("strs", False), "population": ("list:place_population", False),
+              "lat": ("num", False), "lon": ("num", False), "confidence": ("enum:data_confidence", True),
+              "sources": ("strs", False), "notes": ("str", False)},
+    "place_population": {"year": ("int", True), "population": ("int", True), "confidence": ("enum:data_confidence", True),
+                         "sources": ("strs", False), "notes": ("str", False)},
     # period: true = sourced as used at the time (the game shows only these in-season), false = a later name
     "nickname": {"name": ("str", True), "from": ("int", False), "to": ("int", False), "period": ("bool", False),
                  "sources": ("strs", True)},
@@ -259,7 +276,19 @@ SPECS = {
     "ground": {"id": ("str", True), "name": ("str", True), "opened": ("int", False),
                "capacity": ("int", False), "value": ("num", False), "description": ("str", False),
                "landValue": ("num", False), "ownedByClub": ("bool", False), "annualRent": ("num", False),
-               "sources": ("strs", True), "notes": ("str", False)},
+               "sources": ("strs", True), "notes": ("str", False),
+               # GRD-01 (D61 F4): a ground through time (DATA_MODEL.md "Grounds through time"); all optional
+               "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
+               "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False)},
+    "ground_capacity": {"from": ("int", True), "capacity": ("int", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", False), "notes": ("str", False)},
+    "ground_work": {"date": ("date", True), "kind": ("str", False), "name": ("str", False), "places": ("int", False),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", False), "notes": ("str", False)},
+    "ground_record": {"date": ("date", True), "attendance": ("int", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", False), "notes": ("str", False)},
+    "ground_closed": {"date": ("date", True), "successor": ("ref:ground", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", False),
+                      "notes": ("str", False)},
     "person": {"id": ("str", True), "firstName": ("str", True), "lastName": ("str", True), "born": ("date", True),
                "country": ("ref:country", True), "confidence": ("enum:confidence", True), "sources": ("strs", True),
                "notes": ("str", False),
@@ -505,6 +534,14 @@ SPECS = {
     "stature_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                        "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
+    # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
+    "charity_cup": {"id": ("str", True), "name": ("str", True), "region": ("str", True), "charity": ("str", True),
+                    "founded": ("int", False), "clubs": ("refs:club", True), "startMonth": ("int", True),
+                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "charity_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                       "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     # TR-1 (D30): one training tuning number for an era; `text` carries a name (a district) where the value is not a number
     "training_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "text": ("str", False), "from": ("int", True), "to": ("int", False),
@@ -551,6 +588,8 @@ PACK_FILES = {
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
     "club/stature.json": ("stature_tuning", None),
+    "cups/charity_cups.json": ("charity_cup", None),
+    "cups/charity_tuning.json": ("charity_tuning", None),
     "training/tuning.json": ("training_tuning", None),
     "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
@@ -564,6 +603,7 @@ PACK_FILES = {
     "training/rules.json": ("training_rule", "training-rule"),
     "training/templates.json": ("training_template", "training-template"),
     "institutions.json": ("institution", "institution"), "club_links.json": ("club_link", "club-link"),
+    "places.json": ("place", "place"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -662,12 +702,108 @@ def check_link_sources(rec: dict, where: str, rep: Report):
         rep.error(f"{where}.sources", "empty (every institution and link needs a source)")
 
 
+GROUND_FACTS = {"ground_capacity": "capacity", "ground_work": "places", "ground_record": "attendance",
+                "ground_closed": None}
+
+
+def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):
+    """GRD-01: a ground history fact has a source, or the `placeholder` confidence (D30); its figure is above 0."""
+    src = rec.get("sources")
+    if not (isinstance(src, list) and any(isinstance(x, str) and x.strip() for x in src)) \
+            and rec.get("confidence") != "placeholder":
+        rep.error(where, "needs a source, or confidence `placeholder` (D30)")
+    key = GROUND_FACTS[spec_name]
+    if key and is_int(rec.get(key)) and rec[key] <= 0:
+        rep.error(f"{where}.{key}", "must be more than 0")
+
+
+def has_source_or_placeholder(rec: dict) -> bool:
+    src = rec.get("sources")
+    return (isinstance(src, list) and any(isinstance(x, str) and x.strip() for x in src)) \
+        or rec.get("confidence") == "placeholder"
+
+
+def check_place(rec: dict, where: str, rep: Report):
+    """PLACE-01: a place has a source or the `placeholder` confidence (D30), so has each population figure; the years
+    run strictly forwards; a population is more than 0; lat/lon are inside the globe."""
+    if not has_source_or_placeholder(rec):
+        rep.error(where, "needs a source, or confidence `placeholder` (D30)")
+    prev = None
+    for i, e in enumerate(rec.get("population") or []):
+        if not isinstance(e, dict):
+            continue
+        w = f"{where}.population[{i}]"
+        if not has_source_or_placeholder(e):
+            rep.error(w, "needs a source, or confidence `placeholder` (D30)")
+        if is_int(e.get("population")) and e["population"] <= 0:
+            rep.error(f"{w}.population", "must be more than 0")
+        y = e.get("year")
+        if is_int(y):
+            if not 1000 <= y <= 2100:
+                rep.error(f"{w}.year", f"{y} is outside 1000-2100")
+            if prev is not None and y <= prev:
+                rep.error(f"{w}.year", f"{y} is not after the entry before (years must be strictly rising)")
+            prev = y
+    for k, lim in (("lat", 90), ("lon", 180)):
+        v = rec.get(k)
+        if isinstance(v, (int, float)) and not isinstance(v, bool) and not -lim <= v <= lim:
+            rep.error(f"{where}.{k}", f"{v} is outside -{lim}..{lim}")
+
+
+def check_ground_history(rec: dict, where: str, rep: Report):
+    """GRD-01: seasons and dates of one ground run forwards (works in order, nothing before it opened, closure after
+    the works and the record gate); a successor is another ground (that it exists is the reference check)."""
+    prev = None
+    for i, c in enumerate(rec.get("capacityHistory") or []):
+        f = c.get("from") if isinstance(c, dict) else None
+        if is_int(f):
+            if prev is not None and f <= prev:
+                rep.error(f"{where}.capacityHistory[{i}].from", f"{f} is not after the entry before (seasons must be in order)")
+            prev = f
+    opened = rec.get("opened") if is_int(rec.get("opened")) else None
+
+    def ok(d):
+        return isinstance(d, str) and DATE_RE.match(d)
+
+    last = None
+    for i, w in enumerate(rec.get("works") or []):
+        d = w.get("date") if isinstance(w, dict) else None
+        if not ok(d):
+            continue
+        if last is not None and d < last:
+            rep.error(f"{where}.works[{i}].date", f"`{d}` is before the work before it (`{last}`)")
+        last = max(last, d) if last else d
+        if opened is not None and int(d[:4]) < opened:
+            rep.error(f"{where}.works[{i}].date", f"`{d}` is before the ground opened ({opened})")
+    gate = rec.get("recordGate")
+    gd = gate.get("date") if isinstance(gate, dict) else None
+    if ok(gd):
+        last = gd if last is None or gd > last else last
+        if opened is not None and int(gd[:4]) < opened:
+            rep.error(f"{where}.recordGate.date", f"`{gd}` is before the ground opened ({opened})")
+    closed = rec.get("closed")
+    cd = closed.get("date") if isinstance(closed, dict) else None
+    if ok(cd):
+        if last is not None and cd[:4] < last[:4]:
+            rep.error(f"{where}.closed.date", f"`{cd}` is before the works or record gate (`{last}`)")
+        if opened is not None and int(cd[:4]) < opened:
+            rep.error(f"{where}.closed.date", f"`{cd}` is before the ground opened ({opened})")
+        if isinstance(rec.get("id"), str) and rec["id"].lower() == str(closed.get("successor", "")).lower():
+            rep.error(f"{where}.closed.successor", "a ground can't succeed itself")
+
+
 def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
     """P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in GameData)."""
-    if spec_name == "day_rule":
+    if spec_name in GROUND_FACTS:
+        check_ground_fact(rec, spec_name, where, rep)
+    elif spec_name == "ground":
+        check_ground_history(rec, where, rep)
+    elif spec_name == "day_rule":
         anchors = [k for k in ("onOrAfter", "onOrBefore") if rec.get(k) is not None]
         if len(anchors) != 1:
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
+    elif spec_name == "place":
+        check_place(rec, where, rep)
     elif spec_name == "institution":
         check_link_sources(rec, where, rep)
     elif spec_name == "club_link":
@@ -1084,8 +1220,8 @@ TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "
 TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
 
 
-TRAVEL_TUNING_GROUPS = ("travel",)
-TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
+TRAVEL_TUNING_GROUPS = ("travel", "reserve-friendly")
+TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles", "grid", "individual")
 
 
 STATURE_TUNING_GROUPS = ("ceiling", "mover")
@@ -1094,6 +1230,34 @@ STATURE_TUNING_GROUPS = ("ceiling", "mover")
 def check_stature_tuning(data, where: str, rep: Report):
     """D60 P6: as check_vice_tuning, for the club-stature groups."""
     check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
+
+
+CHARITY_TUNING_GROUPS = ("dates", "entry", "effects", "tickets")
+
+
+def check_charity_tuning(data, where: str, rep: Report):
+    """CHARITY-01: as check_vice_tuning, for the charity cup and season-ticket groups."""
+    check_vice_tuning(data, where, rep, CHARITY_TUNING_GROUPS)
+
+
+def check_charity_cups(data, where: str, rep: Report):
+    """CHARITY-01: ids once; at least two clubs, each once; a month from March to June; a source or `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"cup `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        clubs = r.get("clubs")
+        if isinstance(clubs, list):
+            if len(clubs) < 2:
+                rep.error(f"{w}.clubs", "a cup needs at least two clubs")
+            if len(set(clubs)) != len(clubs):
+                rep.error(f"{w}.clubs", "a club is listed twice")
+        if isinstance(r.get("startMonth"), int) and not 3 <= r["startMonth"] <= 6:
+            rep.error(f"{w}.startMonth", "late in the season: a month from 3 to 6")
+        if isinstance(r.get("from"), int) and isinstance(r.get("to"), int) and r["to"] < r["from"]:
+            rep.error(w, f"`to` {r['to']} is before `from` {r['from']}")
 
 
 def check_training_tuning(data, where: str, rep: Report):
@@ -1398,6 +1562,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
+               "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
@@ -1561,6 +1726,95 @@ def atmo_bound(v, last: bool):
     if len(p) == 2:
         return datetime.date(p[0], p[1], calendar.monthrange(p[0], p[1])[1] if last else 1)
     return datetime.date(*p)
+
+
+def check_bodies(data, where: str, rep: Report):
+    """W-05: era/bodies.json: unique body ids that are era authorities, a meeting day MM-DD, a `from` date, a majority
+    in (0.5, 1], members (id + weight above 0) or memberClubs, seats at least 1, a confidence and a source."""
+    if not isinstance(data, dict) or not isinstance(data.get("bodies"), list):
+        rep.error(where, "expected an object with a `bodies` list")
+        return
+    seen: set = set()
+    for i, b in enumerate(data["bodies"]):
+        w = f"{where}.bodies[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        bid = b.get("id")
+        if bid not in ERA_AUTHORITIES:
+            rep.error(f"{w}.id", f"`{bid}` is not an era authority ({sorted(ERA_AUTHORITIES)})")
+        if bid in seen:
+            rep.error(f"{w}.id", f"duplicate body `{bid}`")
+        seen.add(bid)
+        if not isinstance(b.get("name"), str) or not b["name"].strip():
+            rep.error(f"{w}.name", "required")
+        meets = b.get("meets")
+        try:
+            date(2001, int(str(meets)[0:2]), int(str(meets)[3:5]))
+            ok = isinstance(meets, str) and re.fullmatch(r"\d\d-\d\d", meets) is not None
+        except (ValueError, TypeError):
+            ok = False
+        if not ok:
+            rep.error(f"{w}.meets", "expected a month-day MM-DD")
+        try:
+            date.fromisoformat(str(b.get("from")))
+        except ValueError:
+            rep.error(f"{w}.from", "expected a date yyyy-mm-dd")
+        if not is_num(b.get("majority")) or not 0.5 < b["majority"] <= 1:
+            rep.error(f"{w}.majority", "expected a share above 0.5 and at most 1")
+        members = b.get("members")
+        if members is None and not isinstance(b.get("memberClubs"), str):
+            rep.error(w, "needs `members` or `memberClubs`")
+        if members is not None:
+            if not isinstance(members, list) or not members:
+                rep.error(f"{w}.members", "expected a non-empty list")
+            else:
+                for j, m in enumerate(members):
+                    if not isinstance(m, dict) or not isinstance(m.get("id"), str) or not is_num(m.get("weight")) \
+                            or m["weight"] <= 0:
+                        rep.error(f"{w}.members[{j}]", "expected {id, weight above 0}")
+        if "seats" in b and (not is_int(b["seats"]) or b["seats"] < 1):
+            rep.error(f"{w}.seats", "expected an integer of at least 1")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or not b["sources"]:
+            rep.error(f"{w}.sources", "at least one source")
+
+
+LIVING_HISTORY_SHARES = ("formation", "urgent", "returnBonus", "voteBand", "ownState", "conservatism", "narrowly")
+LIVING_HISTORY_INTS = ("streakMonths", "streakWindow", "streakWindowMonths", "boundSeasons", "lawsPerBodyYear")
+
+
+def check_livinghistory(data, where: str, rep: Report):
+    """W-05: era/livinghistory.json: the meeting constants (shares 0..1, positive integers, formation below urgent)."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in LIVING_HISTORY_SHARES:
+        if not is_num(data.get(k)) or not 0 <= data[k] <= 1:
+            rep.error(f"{where}.{k}", "expected a number 0..1")
+    for k in LIVING_HISTORY_INTS:
+        if not is_int(data.get(k)) or data[k] < 1:
+            rep.error(f"{where}.{k}", "expected an integer of at least 1")
+    if is_num(data.get("formation")) and is_num(data.get("urgent")) and data["formation"] > data["urgent"]:
+        rep.error(where, "formation is above urgent")
+    if is_int(data.get("streakWindowMonths")) and is_int(data.get("streakWindow")) \
+            and data["streakWindowMonths"] > data["streakWindow"]:
+        rep.error(f"{where}.streakWindowMonths", "more months than the window")
+    # W-07: optional stance and adaptation numbers
+    if "purchaseLagMonths" in data and (not is_int(data["purchaseLagMonths"]) or data["purchaseLagMonths"] < 0):
+        rep.error(f"{where}.purchaseLagMonths", "expected an integer of at least 0")
+    if "roughPlayEase" in data and (not is_num(data["roughPlayEase"]) or not 0 <= data["roughPlayEase"] <= 1):
+        rep.error(f"{where}.roughPlayEase", "expected a number 0..1")
+    outlook = data.get("outlook", {})
+    if not isinstance(outlook, dict):
+        rep.error(f"{where}.outlook", "expected an object of association -> word -> lean")
+    else:
+        for assoc, words in outlook.items():
+            if not isinstance(words, dict) or any(not is_num(v) or not -0.5 <= v <= 0.5 for v in words.values()):
+                rep.error(f"{where}.outlook.{assoc}", "expected word -> number in -0.5..0.5")
+    if data.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 
 
 def check_exhibitions(files: list, rep: Report, refs: list):
@@ -1758,6 +2012,16 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                     rep.error(f"{ew}.sources[{j}]", "expected an http(s) link")
             if isinstance(ev.get("sources"), list) and not ev["sources"]:
                 rep.error(ew, "needs at least one source")
+            # W-02 activation fields
+            act = ev.get("activation", "E")
+            if "earliest" in ev and ev["earliest"] is not None and parse_date(ev["earliest"]) is None:
+                rep.error(f"{ew}.earliest", "must be null or a calendar date yyyy-mm-dd")
+            if "pressure" in ev and ev["pressure"] is not None and ev["pressure"] not in ERA_PRESSURES:
+                rep.error(f"{ew}.pressure", f"unknown pressure word `{ev['pressure']}` (allowed: {', '.join(sorted(ERA_PRESSURES))})")
+            if act == "T" and ev.get("earliest") is None:
+                rep.error(ew, "a technology (T) event needs `earliest`")
+            if act == "V" and ev.get("coded") is True and not ev.get("pressure"):
+                rep.error(ew, "a coded votable (V) event needs a `pressure`")
             for r in ev.get("requires") or []:
                 pending_requires.append((ew, eid, r))
             # effects
@@ -1914,7 +2178,7 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING")
-TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX")
+TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M")
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -2404,30 +2668,32 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "confidence", "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
-    marking = data.get("marking")
-    if marking is not None:
-        w = f"{where} marking"
-        if not isinstance(marking, dict):
-            rep.error(w, "expected an object")
-        else:
-            for k in marking:
-                if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
-                    rep.error(w, f"unknown field `{k}`")
-            if "lateralShare" in marking:
-                num(marking["lateralShare"], 0.01, 2, w, "lateralShare")
-            duties = marking.get("duties", {})
-            if not isinstance(duties, dict):
-                rep.error(w, "`duties` must map positions to lists of opposing positions")
+    # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
+    for block in ("marking", "markingThirdBack"):
+        marking = data.get(block)
+        if marking is not None:
+            w = f"{where} {block}"
+            if not isinstance(marking, dict):
+                rep.error(w, "expected an object")
             else:
-                for pos, takes in duties.items():
-                    if pos not in BRAIN_POSITIONS:
-                        rep.error(w, f"unknown position `{pos}` (one of {BRAIN_POSITIONS})")
-                    if not isinstance(takes, list) or not all(t in BRAIN_POSITIONS for t in takes):
-                        rep.error(w, f"duties.{pos} must be a list of {BRAIN_POSITIONS}")
-            if "confidence" in marking and marking["confidence"] not in DATA_CONFIDENCE:
-                rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+                for k in marking:
+                    if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
+                        rep.error(w, f"unknown field `{k}`")
+                if "lateralShare" in marking:
+                    num(marking["lateralShare"], 0.01, 2, w, "lateralShare")
+                duties = marking.get("duties", {})
+                if not isinstance(duties, dict):
+                    rep.error(w, "`duties` must map positions to lists of opposing positions")
+                else:
+                    for pos, takes in duties.items():
+                        if pos not in BRAIN_POSITIONS:
+                            rep.error(w, f"unknown position `{pos}` (one of {BRAIN_POSITIONS})")
+                        if not isinstance(takes, list) or not all(t in BRAIN_POSITIONS for t in takes):
+                            rep.error(w, f"duties.{pos} must be a list of {BRAIN_POSITIONS}")
+                if "confidence" in marking and marking["confidence"] not in DATA_CONFIDENCE:
+                    rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
     phases = data.get("phases", {})
     if not isinstance(phases, dict):
         rep.error(where, "`phases` must map team phases to knob sets")
@@ -2790,8 +3056,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_atmo.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
+                elif f == "era/bodies.json":
+                    check_bodies(data, where, rep)
+                elif f == "era/livinghistory.json":
+                    check_livinghistory(data, where, rep)
                 else:
-                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json)")
+                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
+                                     "bodies.json, livinghistory.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)

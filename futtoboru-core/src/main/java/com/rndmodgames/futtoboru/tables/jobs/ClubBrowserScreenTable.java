@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.LanguageModLoader;
@@ -139,7 +140,7 @@ public class ClubBrowserScreenTable extends VisTable {
         clubsListTable.add(sorter.heading("country", this::render)).width(UiTheme.size("col.label"));
         clubsListTable.add(sorter.heading("standing", this::render)).width(UiTheme.size("col.wide"));
         clubsListTable.add(sorter.heading("open", this::render)).width(UiTheme.size("col.label"));
-        clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.wide"));
+        clubsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.wide"));
         clubsListTable.row();
         clubsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
 
@@ -158,7 +159,7 @@ public class ClubBrowserScreenTable extends VisTable {
             
             // Club name with right-click support
             final Club currentClub = club; // Make final for inner class
-            VisLabel clubNameLabel = new VisLabel(club.getName());
+            VisLabel clubNameLabel = new WrapLabel(club.getName());
             clubNameLabel.setName("club-row");
             clubNameLabel.addCaptureListener(new InputListener() {
                 @Override
@@ -185,7 +186,7 @@ public class ClubBrowserScreenTable extends VisTable {
                 }
             });
             clubsListTable.add(clubNameLabel).width(UiTheme.size("col.club"));
-            clubsListTable.add(new VisLabel(countryName)).width(UiTheme.size("col.label"));
+            clubsListTable.add(new WrapLabel(countryName)).width(UiTheme.size("col.label"));
             // STARS-03 (D46): the club's standing as he hears it, in words and stars
             clubsListTable.add(JobBoardScreenTable.standing(currentGame, observer, club)).left()
                     .width(UiTheme.size("col.wide"));

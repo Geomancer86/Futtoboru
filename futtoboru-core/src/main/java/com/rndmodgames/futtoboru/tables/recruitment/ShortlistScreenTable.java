@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -89,21 +90,21 @@ public class ShortlistScreenTable extends VisTable {
         this.clear();
         SaveGame save = game.getSession().getGame();
         if (currentClub == null || save == null) {
-            this.add(new VisLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
         List<ShortlistEntry> list = Shortlists.listed(save, currentClub);
 
-        VisLabel title = new VisLabel(LanguageModLoader.format("shortlist_title", currentClub.getName()));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("shortlist_title", currentClub.getName()));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
-        VisLabel hint = new VisLabel(text("shortlist_hint"));
+        VisLabel hint = new WrapLabel(text("shortlist_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
         // REC-READ: the order of the steps, once, above the list
-        VisLabel steps = new VisLabel(text("rec_read_steps_order"));
+        VisLabel steps = new WrapLabel(text("rec_read_steps_order"));
         steps.setWrap(true);
         steps.setName("rec-read-steps");
         steps.setColor(UiTheme.color("text.secondary"));
@@ -121,7 +122,7 @@ public class ShortlistScreenTable extends VisTable {
             }
         });
         top.add(back).left();
-        VisLabel count = new VisLabel(LanguageModLoader.format("shortlist_count", list.size()));
+        VisLabel count = new WrapLabel(LanguageModLoader.format("shortlist_count", list.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
@@ -168,7 +169,7 @@ public class ShortlistScreenTable extends VisTable {
                 }, this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
             }
         } else if (result != null) {
-            VisLabel done = new VisLabel(text(Signings.resultKey(result)));
+            VisLabel done = new WrapLabel(text(Signings.resultKey(result)));
             done.setColor(UiTheme.color("text.secondary"));
             content.add(done).left().row();
         }
@@ -197,12 +198,12 @@ public class ShortlistScreenTable extends VisTable {
         }
         rows.row();
         if (list.isEmpty()) {
-            rows.add(new VisLabel(text("shortlist_empty"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("shortlist_empty"))).colspan(headers.length).left();
             return rows;
         }
         List<ShortlistEntry> shown = sorted(save, list, today);
         if (shown.isEmpty()) {
-            rows.add(new VisLabel(text("candidates_filter_none"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("candidates_filter_none"))).colspan(headers.length).left();
             return rows;
         }
         for (ShortlistEntry e : shown) {
@@ -233,30 +234,30 @@ public class ShortlistScreenTable extends VisTable {
             VisTable nameCell = new VisTable();
             nameCell.add(nameLine).left().row();
             RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, true, today));
-            VisLabel step = new VisLabel(RecruitmentSteps.line(RecruitmentSteps.whyListedKey(e.getSource()), next));
+            VisLabel step = new WrapLabel(RecruitmentSteps.line(RecruitmentSteps.whyListedKey(e.getSource()), next));
             step.setWrap(true);
             step.setName("rec-read-step");
             step.setColor(UiTheme.color("text.secondary"));
             nameCell.add(step).left().width(UiTheme.size("col.label"));
             rows.add(nameCell).left().top().minWidth(UiTheme.size("col.label"));
-            rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
+            rows.add(new WrapLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
                     : "-")).left();
-            rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
+            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                     .left();
             String playsFor = c != null && c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
-            rows.add(new VisLabel(playsFor)).left();
-            rows.add(new VisLabel(CandidateSourcesText.source(e))).left();
-            VisLabel by = new VisLabel(CandidateSourcesText.suggestedBy(e));
+            rows.add(new WrapLabel(playsFor)).left();
+            rows.add(new WrapLabel(CandidateSourcesText.source(e))).left();
+            VisLabel by = new WrapLabel(CandidateSourcesText.suggestedBy(e));
             by.setColor(UiTheme.color("text.secondary"));
             rows.add(by).left();
-            rows.add(new VisLabel(e.getSince() != null ? GameFormat.mediumDate(e.getSince().toLocalDate()) : "-"))
+            rows.add(new WrapLabel(e.getSince() != null ? GameFormat.mediumDate(e.getSince().toLocalDate()) : "-"))
                     .left();
             // STARS-02 (D46): the club view per area in words and stars (as sure as the club is), the figures behind
             // the numbers toggle
             java.util.Map<Perception.Attr, Perception.Range> consensus = Perception.report(save, p, game.random())
                     .consensus();
             if (game.getSession().isPerceptionNumbers()) {
-                VisLabel view = new VisLabel(PerceptionCard.summary(consensus, p, true));
+                VisLabel view = new WrapLabel(PerceptionCard.summary(consensus, p, true));
                 view.setColor(UiTheme.color("text.secondary"));
                 view.setWrap(true); // U-20: wrapped, so the offer and the buttons stay on screen
                 rows.add(view).left().width(UiTheme.size("col.wide"));
@@ -268,7 +269,7 @@ public class ShortlistScreenTable extends VisTable {
             Offer last = Signings.lastOffer(save, currentClub.getId(), e.getPlayer());
             VisTable offerCell = new VisTable(true);
             if (last != null) {
-                VisLabel st = new VisLabel(Signings.status(last));
+                VisLabel st = new WrapLabel(Signings.status(last));
                 st.setColor(UiTheme.color("text.secondary"));
                 // HL-B3a: the status sat in one line beside Withdraw and ran the row 150 px past a 1280x720 window:
                 // it wraps in a narrow column and the buttons go under it
@@ -294,7 +295,7 @@ public class ShortlistScreenTable extends VisTable {
                 offerCell.add(offer).left();
                 if (whyOffer != null) {
                     offerCell.row();
-                    VisLabel whyLabel = new VisLabel(text(whyOffer));
+                    VisLabel whyLabel = new WrapLabel(text(whyOffer));
                     whyLabel.setWrap(true);
                     whyLabel.setName("whynot-offer");
                     whyLabel.setColor(UiTheme.color("state.negative"));
@@ -346,7 +347,7 @@ public class ShortlistScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.recruitment.WatchTrip trip = WatchTrips.pending(game.getSession().getGame(),
                 currentClub.getId(), p.getId());
         if (trip != null) {
-            VisLabel on = new VisLabel(LanguageModLoader.format("watch_trip_on_way",
+            VisLabel on = new WrapLabel(LanguageModLoader.format("watch_trip_on_way",
                     text(PerceptionCard.roleKey(trip.getRole())), trip.getName(),
                     GameFormat.mediumDate(trip.getDue().toLocalDate())));
             on.setColor(UiTheme.color("text.secondary"));
@@ -397,7 +398,7 @@ public class ShortlistScreenTable extends VisTable {
         });
         cell.add(send).left();
         if (why != null) {
-            VisLabel whyLabel = new VisLabel(why);
+            VisLabel whyLabel = new WrapLabel(why);
             whyLabel.setColor(UiTheme.color("state.negative"));
             cell.add(whyLabel).left();
         }
@@ -448,12 +449,12 @@ public class ShortlistScreenTable extends VisTable {
     /** the advert form and the club's adverts */
     private VisTable adverts(SaveGame save, LocalDateTime today) {
         VisTable t = new VisTable(true);
-        VisLabel heading = new VisLabel(text("shortlist_advert_heading"));
+        VisLabel heading = new WrapLabel(text("shortlist_advert_heading"));
         heading.setColor(UiTheme.color("text.heading"));
         t.add(heading).left().colspan(2).row();
         List<Newspaper> papers = CandidateSources.newspapers(today);
         if (papers.isEmpty()) {
-            t.add(new VisLabel(text("shortlist_advert_none"))).left().colspan(2).row();
+            t.add(new WrapLabel(text("shortlist_advert_none"))).left().colspan(2).row();
             return t;
         }
         Newspaper paper = papers.get(0);
@@ -464,7 +465,7 @@ public class ShortlistScreenTable extends VisTable {
         }
         paperId = paper.dataId();
 
-        t.add(new VisLabel(text("shortlist_advert_paper"))).left();
+        t.add(new WrapLabel(text("shortlist_advert_paper"))).left();
         VisSelectBox<String> paperBox = new VisSelectBox<>();
         Array<String> names = new Array<>();
         for (Newspaper n : papers) {
@@ -485,7 +486,7 @@ public class ShortlistScreenTable extends VisTable {
         t.add(paperBox).left().row();
 
         List<String> lines = CandidateSources.wantedLines();
-        t.add(new VisLabel(text("shortlist_advert_wanted"))).left();
+        t.add(new WrapLabel(text("shortlist_advert_wanted"))).left();
         VisSelectBox<String> lineBox = new VisSelectBox<>();
         Array<String> lineNames = new Array<>();
         for (String l : lines) {
@@ -505,14 +506,14 @@ public class ShortlistScreenTable extends VisTable {
         });
         t.add(lineBox).left().row();
 
-        VisLabel wording = new VisLabel(CandidateSources.advertWording(currentClub, wanted));
+        VisLabel wording = new WrapLabel(CandidateSources.advertWording(currentClub, wanted));
         wording.setWrap(true);
         wording.setColor(UiTheme.color("text.secondary"));
         t.add(wording).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
 
         Advert running = CandidateSources.running(save, currentClub, paper.dataId(), today);
         if (running != null) {
-            t.add(new VisLabel(text("shortlist_advert_running"))).left().colspan(2).row();
+            t.add(new WrapLabel(text("shortlist_advert_running"))).left().colspan(2).row();
         } else {
             VisTextButton place = new VisTextButton(LanguageModLoader.format("shortlist_advert_place",
                     Money.format(Shortlists.pounds(paper.costPence()))));
@@ -535,7 +536,7 @@ public class ShortlistScreenTable extends VisTable {
             });
             t.add(place).left().colspan(2).row();
             if (why != null) {
-                VisLabel whyLabel = new VisLabel(why);
+                VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setWrap(true);
                 whyLabel.setColor(UiTheme.color("state.negative"));
                 t.add(whyLabel).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
@@ -545,7 +546,7 @@ public class ShortlistScreenTable extends VisTable {
         for (Advert a : CandidateSources.advertsOf(save, currentClub)) {
             Newspaper n = CandidateSources.newspapers(today).stream().filter(x -> x.dataId().equals(a.getNewspaper()))
                     .findFirst().orElse(null);
-            VisLabel l = new VisLabel(LanguageModLoader.format("shortlist_advert_placed",
+            VisLabel l = new WrapLabel(LanguageModLoader.format("shortlist_advert_placed",
                     n != null ? n.name() : a.getNewspaper(), GameFormat.mediumDate(a.getPlaced().toLocalDate()),
                     text(CandidateSources.wantedKey(a.getWanted())), CandidateSources.repliesIn(save, a)));
             l.setColor(UiTheme.color("text.secondary"));

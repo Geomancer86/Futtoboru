@@ -115,6 +115,42 @@ public final class TacticEra {
         return out;
     }
 
+    /**
+     * ERA-25: the shapes a sheet may pick in {@code season} (in enum order): those whose shape step the era allows (or
+     * the anachronism option lifts), plus {@code current} so a sheet never loses the shape it has. A shape the catalogue
+     * does not list is offered (the 1888 shapes predate the gates).
+     */
+    public static com.rndmodgames.futtoboru.data.TeamShape[] shapesOffered(int season, boolean anachronism,
+            com.rndmodgames.futtoboru.data.TeamShape current) {
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        Setting setting = catalogue.setting(TacticCatalogue.SHAPE);
+        List<com.rndmodgames.futtoboru.data.TeamShape> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.TeamShape shape : com.rndmodgames.futtoboru.data.TeamShape.values()) {
+            Step step = catalogue.shapeStep(shape);
+            if (shape == current || step == null || setting == null
+                    || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
+                out.add(shape);
+            }
+        }
+        return out.toArray(new com.rndmodgames.futtoboru.data.TeamShape[0]);
+    }
+
+    /**
+     * ERA-25: the shape a sheet's {@code shape} plays in {@code season}: itself when its step is allowed, else the shape
+     * of the setting's default step (the 2-3-5), as {@link TacticCompiler} plays its knobs.
+     */
+    public static com.rndmodgames.futtoboru.data.TeamShape shapePlayed(com.rndmodgames.futtoboru.data.TeamShape shape,
+            int season, boolean anachronism) {
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        Setting setting = catalogue.setting(TacticCatalogue.SHAPE);
+        Step step = shape == null ? null : catalogue.shapeStep(shape);
+        if (step == null || setting == null || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
+            return shape;
+        }
+        Step def = setting.defaultStep();
+        return def != null && def.shape() != null ? def.shape() : com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE;
+    }
+
     /** One step of the catalogue against a season (an unknown step: {@link Verdict#UNKNOWN}). */
     public static Check checkStep(Setting setting, String stepId, Step step, int season, boolean anachronism) {
         String def = setting.defaultId();

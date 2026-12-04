@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.utils.Align;
@@ -49,7 +50,7 @@ public final class ReserveTableCard {
         VisTable card = new VisTable();
         card.setName("reserveTable_" + edition.id());
         card.top().left();
-        VisLabel name = new VisLabel(edition.name());
+        VisLabel name = new WrapLabel(edition.name());
         name.setColor(UiTheme.color("text.heading"));
         card.add(name).left().row();
         VisTable header = new VisTable();
@@ -76,16 +77,16 @@ public final class ReserveTableCard {
             if (own != null && r.side().club() == own) {
                 line.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("table.row.own")));
             }
-            line.add(new VisLabel(String.valueOf(place), Align.right)).width(UiTheme.size("table.league.pos")).right()
+            line.add(new WrapLabel(String.valueOf(place), Align.right)).width(UiTheme.size("table.league.pos")).right()
                     .padRight(UiTheme.space("xs"));
-            VisLabel side = new VisLabel(r.side().name());
+            VisLabel side = new WrapLabel(r.side().name());
             side.setEllipsis(true);
             line.add(side).width(UiTheme.size("table.league.club")).left();
             int[] stats = { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst() };
             for (int s : stats) {
-                line.add(new VisLabel(String.valueOf(s), Align.right)).width(UiTheme.size("table.league.stat")).right();
+                line.add(new WrapLabel(String.valueOf(s), Align.right)).width(UiTheme.size("table.league.stat")).right();
             }
-            line.add(new VisLabel(String.valueOf(r.points()), Align.right)).width(UiTheme.size("table.league.pts"))
+            line.add(new WrapLabel(String.valueOf(r.points()), Align.right)).width(UiTheme.size("table.league.pts"))
                     .right();
             card.add(line).left().row();
         }

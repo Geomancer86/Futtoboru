@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -40,7 +41,7 @@ public class ArrangeFriendlyTable extends VisTable {
     /** The clubs behind the opponent select box (index 0 is "Choose a club") */
     private final List<Club> opponents = new ArrayList<>();
 
-    private final VisLabel selectedDateLabel = new VisLabel();
+    private final VisLabel selectedDateLabel = new WrapLabel();
     private final VisSelectBox<String> groundSelectBox = new VisSelectBox<>();
     private final VisSelectBox<String> opponentSelectBox = new VisSelectBox<>();
     /** FC-01d: the club's open Saturdays and the filter of the opponent list */
@@ -51,15 +52,15 @@ public class ArrangeFriendlyTable extends VisTable {
     private boolean refreshing;
     /** FRIENDLY-MOTIVE: the aim the committee arranges friendlies for (No preference / Earn money / Match fitness). */
     private final VisSelectBox<String> motiveSelectBox = new VisSelectBox<>();
-    private final VisLabel motiveNote = new VisLabel("", UiTheme.style("label.small"));
-    private final VisLabel statusLabel = new VisLabel();
+    private final VisLabel motiveNote = new WrapLabel("", UiTheme.style("label.small"));
+    private final VisLabel statusLabel = new WrapLabel();
     /** FC-01c: what the fixture should bring at the gate, once the day and the ground are known */
-    private final VisLabel expectedLabel = new VisLabel("", UiTheme.style("label.small"));
+    private final VisLabel expectedLabel = new WrapLabel("", UiTheme.style("label.small"));
     /** E-05 S11: "Under lamps": shown only when every gate of {@link ExhibitionArranger#check} passes for the day */
     private final VisTable lampsTable = new VisTable();
     private final VisCheckBox lampsBox = new VisCheckBox(text("friendly_lamps_label"));
     private final VisSelectBox<String> lampsKindBox = new VisSelectBox<>();
-    private final VisLabel lampsLabel = new VisLabel("", UiTheme.style("label.small"));
+    private final VisLabel lampsLabel = new WrapLabel("", UiTheme.style("label.small"));
     private final List<ExhibitionKinds.Kind> lampKinds = new ArrayList<>();
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> lampsCell;
     private final VisTextButton sendButton = new VisTextButton(text("friendly_send"),
@@ -72,7 +73,7 @@ public class ArrangeFriendlyTable extends VisTable {
 
         // U-21: a card: the title, then label | field rows with one label column, the hint, the buttons
         this.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(text("arrange_friendly"));
+        VisLabel title = new WrapLabel(text("arrange_friendly"));
         title.setFontScale(UiTheme.fontScale("subheading"));
         this.add(title).colspan(2).left().padBottom(UiTheme.space("xs"));
 
@@ -167,7 +168,7 @@ public class ArrangeFriendlyTable extends VisTable {
         this.row();
         this.add(expectedLabel).colspan(2).left().growX();
 
-        VisLabel hint = new VisLabel(text("friendly_hint"), UiTheme.style("label.small"));
+        VisLabel hint = new WrapLabel(text("friendly_hint"), UiTheme.style("label.small"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.row();
@@ -207,7 +208,7 @@ public class ArrangeFriendlyTable extends VisTable {
     }
 
     private static VisLabel fieldLabel(String key) {
-        VisLabel label = new VisLabel(text(key));
+        VisLabel label = new WrapLabel(text(key));
         label.setColor(UiTheme.color("text.secondary"));
         return label;
     }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.kotcrab.vis.ui.VisUI;
@@ -46,7 +47,7 @@ public final class Cards {
 
     /** a heading in the role's font ({@code title}, {@code heading}, {@code subheading}) and the heading colour */
     public static VisLabel heading(String text, String role) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale(role));
         label.setColor(UiTheme.color("text.heading"));
         return label;
@@ -54,21 +55,21 @@ public final class Cards {
 
     /** a label in a colour token */
     public static VisLabel tinted(String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color(colorToken));
         return label;
     }
 
     /** a column header: the small font, dim */
     public static VisLabel header(String text) {
-        VisLabel label = new VisLabel(text, UiTheme.style("label.small"));
+        VisLabel label = new WrapLabel(text, UiTheme.style("label.small"));
         label.setColor(UiTheme.color("text.secondary"));
         return label;
     }
 
     /** prose wrapped at {@code text.wrap} (about 70 characters a line), left-aligned */
     public static VisLabel prose(String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setWrap(true);
         label.setColor(UiTheme.color(colorToken));
         return label;
@@ -81,10 +82,10 @@ public final class Cards {
 
     /** a fact row whose value is in {@code valueToken} (null: the plain text colour) */
     public static VisLabel fact(Table table, String label, String value, String valueToken) {
-        VisLabel k = new VisLabel(label);
+        VisLabel k = new WrapLabel(label);
         k.setColor(UiTheme.color("text.secondary"));
         table.add(k).left().top().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
-        VisLabel v = new VisLabel(value == null ? "" : value);
+        VisLabel v = new WrapLabel(value == null ? "" : value);
         if (valueToken != null) {
             v.setColor(UiTheme.color(valueToken));
         }
@@ -95,7 +96,7 @@ public final class Cards {
 
     /** a fact row whose value is an actor (a link) */
     public static void fact(Table table, String label, Actor value) {
-        VisLabel k = new VisLabel(label);
+        VisLabel k = new WrapLabel(label);
         k.setColor(UiTheme.color("text.secondary"));
         table.add(k).left().top().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         table.add(value).left().expandX();

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -94,7 +95,7 @@ final class CandidateHelp {
     }
 
     private static VisLabel wrapped(String text, String colour) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setWrap(true);
         l.setColor(UiTheme.color(colour));
         return l;

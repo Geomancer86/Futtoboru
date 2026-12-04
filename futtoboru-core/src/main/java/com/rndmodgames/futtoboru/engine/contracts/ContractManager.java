@@ -244,6 +244,20 @@ public class ContractManager {
             c.setOfferedWage(c.getWeeklyWage());
             c.setOfferedSummerWage(c.getSummerWage());
         }
+        SaveGame g = game(); // the retained list is the manager's club's
+        capOffer(c, g != null ? WageCap.forClub(g, g.getCurrentClub(), runningSeason(g) + 1) : null);
+    }
+
+    /**
+     * RULE-WAGE: the terms drafted for a League man cut to the maximum wage of the season they are for (a man paid
+     * above it keeps his wage to the end of his engagement; his renewal cannot pass it). Null cap: unchanged.
+     */
+    static void capOffer(PlayerContract c, BigDecimal cap) {
+        if (c == null || cap == null) {
+            return;
+        }
+        c.setOfferedWage(WageCap.clamp(c.getOfferedWage(), cap));
+        c.setOfferedSummerWage(WageCap.clamp(c.getOfferedSummerWage(), cap));
     }
 
     /** Marks him not retained (he leaves at the rollover). */
@@ -263,6 +277,8 @@ public class ContractManager {
             return;
         }
         int s = Math.max(0, ContractBand.shillings(c.getOfferedWage()) + shillings);
+        // RULE-WAGE: never past the League's maximum wage for next season (the screen says why)
+        s = WageCap.clampShillings(s, WageCap.forClub(game(), club, runningSeason(game()) + 1));
         c.setOfferedWage(ContractBand.ofShillings(s));
         if (c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0) {
             c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game()) + 1)));
@@ -306,6 +322,7 @@ public class ContractManager {
                     ? ContractTerms.askingWage(p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
             c.setOfferedWage(asking);
             c.setOfferedSummerWage(c.getSummerWage());
+            capOffer(c, WageCap.forClub(g, club, runningSeason(g) + 1));
         }
         c.setAnswer(null);
         c.setOfferSentDate(null);
@@ -353,7 +370,13 @@ public class ContractManager {
         if (more <= 0) {
             return 0;
         }
-        c.setOfferedWage(ContractBand.ofShillings(ContractBand.shillings(c.getOfferedWage()) + more));
+        BigDecimal cap = WageCap.forClub(g, club, runningSeason(g) + 1);
+        int before = ContractBand.shillings(c.getOfferedWage());
+        more = WageCap.clampShillings(before + more, cap) - before; // RULE-WAGE: no more than the maximum wage
+        if (more <= 0) {
+            return 0;
+        }
+        c.setOfferedWage(ContractBand.ofShillings(before + more));
         c.setAnswer(null);
         c.setOfferSentDate(null);
         c.setRefusalReason(null);
@@ -574,12 +597,15 @@ public class ContractManager {
                     }
                     answer(club, p, c, season, day);
                 }
-                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
+                boolean held = heldByRetain(g, club, c, season);
+                if (c.getRetain() == PlayerContract.Retain.RETAINED
+                        && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start);
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
-                        summary.stayed.add(settledLine(name(p), c, byCommittee.contains(c)));
+                        summary.stayed.add(held ? LanguageModLoader.format("fee_held_line", name(p))
+                                : settledLine(name(p), c, byCommittee.contains(c)));
                     }
                 } else {
                     leave(g, club, p, c);
@@ -610,7 +636,8 @@ public class ContractManager {
         }
         g.setContractsSeason(next);
         // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
-        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bookAll(g, season, now != null ? now : start);
+        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bookAll(g, season, now != null ? now : start,
+                DatabaseLoader.getInstance().getGameData(), messages);
         Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover to " + ContractCalendar.seasonName(next) + ": " + stayed
                 + " re-engaged, " + left + " left their clubs, " + signed + " signed, " + g.getFreeAgents().size()
                 + " free agents");
@@ -707,7 +734,7 @@ public class ContractManager {
     }
 
     /** The accepted terms as a new one-season engagement (same man, club and type). */
-    private PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
+    PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
         PlayerContract c = new PlayerContract();
         c.setId(game().getIdAllocator().nextId());
         c.setPlayerId(old.getPlayerId());
@@ -722,11 +749,31 @@ public class ContractManager {
             c.setSummerWage(BigDecimal.ZERO);
             c.setWeeklyExpenses(band.getAmateurExpenses());
         } else {
-            c.setWeeklyWage(old.getOfferedWage() != null ? old.getOfferedWage() : old.getWeeklyWage());
-            c.setSummerWage(old.getOfferedSummerWage() != null ? old.getOfferedSummerWage() : BigDecimal.ZERO);
+            // RULE-WAGE: a League club's renewal is cut to the maximum wage of the new season (every club, D31)
+            BigDecimal cap = WageCap.forStanding(band != null ? band.getStanding() : null, season);
+            c.setWeeklyWage(WageCap.clamp(old.getOfferedWage() != null ? old.getOfferedWage() : old.getWeeklyWage(), cap));
+            c.setSummerWage(WageCap.clamp(old.getOfferedSummerWage() != null ? old.getOfferedSummerWage() : BigDecimal.ZERO,
+                    cap));
         }
         c.setIsActive(true);
         return c;
+    }
+
+    /**
+     * RULE-FEE (retain and transfer, from the rollover of May 1894): a League club's professional it retained who
+     * refused its terms is held, not freed: he cannot join another League club without its consent to a fee, so he
+     * signs the terms offered (placeholder, D30: ACT-01 sources no detail; leaving League football is not modelled).
+     * Every club alike (D31). Never before 1893-94.
+     */
+    public static boolean heldByRetain(SaveGame g, Club club, PlayerContract c, int season) {
+        return c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == PlayerContract.Answer.DECLINED
+                && !c.isAmateur() && retainsAtRollover(g, club, season);
+    }
+
+    /** RULE-FEE: true when {@code club} holds the men it retains at the rollover closing {@code season} (a League club, from 1893-94) */
+    public static boolean retainsAtRollover(SaveGame g, Club club, int season) {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season) && g != null
+                && club != null && ContractBand.LEAGUE.equals(leagueStanding(g, club, season + 1, true));
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
@@ -1144,8 +1191,12 @@ public class ContractManager {
     }
 
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
-        return ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
-                club != null ? club.getDataId() : null, leagueStanding(g, club, season, false));
+        String standing = leagueStanding(g, club, season, false);
+        ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
+                club != null ? club.getDataId() : null, standing);
+        // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
+        return ContractBand.LEAGUE.equals(band.getStanding()) ? WageCap.capped(band, WageCap.forStanding(standing, season))
+                : band;
     }
 
     /**

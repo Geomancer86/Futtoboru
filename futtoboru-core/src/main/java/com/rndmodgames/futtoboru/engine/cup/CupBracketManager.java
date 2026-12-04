@@ -414,6 +414,7 @@ public class CupBracketManager {
         replayMatch.setAwayClubId(originalMatch.getHomeClubId());
         // P2-14: a tie at a neutral ground is replayed there (the 1889 semi-final replay was at Crewe again)
         replayMatch.setVenue(originalMatch.getVenue());
+        replayMatch.setCharity(originalMatch.getCharity()); // CHARITY-01: a charity tie's replay is for the charity too
         
         // Set competition info
         replayMatch.setCompetitionId(originalMatch.getCompetitionId());
@@ -440,8 +441,20 @@ public class CupBracketManager {
                 ? originalMatch.getMatchDateTime() : currentDate;
         java.time.LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(tieDate)
                 .nextCupDateAfter(tieDate.toLocalDate());
+        java.time.LocalDate before = nextRound != null ? nextRound.toLocalDate() : null;
+        // the edition's own next round, when its dates are not the era calendar's (a replay on that day left the next
+        // round's tie unplayed on its day, waiting for the replay's winner)
+        if (originalMatch.getRound() != null && originalMatch.getCompetitionEditionId() != null) {
+            for (Match later : getAllMatchesForEdition(originalMatch.getCompetitionEditionId())) {
+                if (later.getRound() != null && later.getRound() > originalMatch.getRound()
+                        && later.getMatchDateTime() != null
+                        && (before == null || later.getMatchDateTime().toLocalDate().isBefore(before))) {
+                    before = later.getMatchDateTime().toLocalDate();
+                }
+            }
+        }
         java.time.LocalDateTime replayDate = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.replayDate(
-                currentGame, originalMatch, currentDate.toLocalDate(), nextRound != null ? nextRound.toLocalDate() : null);
+                currentGame, originalMatch, currentDate.toLocalDate(), before);
         
         replayMatch.setMatchDateTime(replayDate);
         replayMatch.setIsProposed(false);

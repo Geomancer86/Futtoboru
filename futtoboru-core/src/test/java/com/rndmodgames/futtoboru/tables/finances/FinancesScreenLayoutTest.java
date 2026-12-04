@@ -139,6 +139,71 @@ class FinancesScreenLayoutTest extends BaseTest {
         return screen;
     }
 
+    private static com.rndmodgames.futtoboru.data.MatchIncome income(long id, int type, LocalDateTime at, String pounds) {
+        com.rndmodgames.futtoboru.data.MatchIncome i = new com.rndmodgames.futtoboru.data.MatchIncome();
+        i.setMatchId(id);
+        i.setMatchType(type);
+        i.setMatchDate(at);
+        i.setTicketRevenue(new BigDecimal(pounds));
+        i.setAttendance(1000);
+        return i;
+    }
+
+    /** FIX-INCOME (playtest 4 Dec, bug 6): tickets sold ahead for the next home match get their own row; rows add up. */
+    @Test
+    void theMatchDayRowsAddUpToTheTotal() {
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "125.32"));
+        club.getMatchIncomes().add(income(2L, com.rndmodgames.futtoboru.data.Match.FRIENDLY_MATCH,
+                LocalDateTime.of(1888, 9, 22, 15, 0), "10.13"));
+        club.getMatchIncomes().add(income(3L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 10, 13, 15, 0), "15.73")); // after the game date (6 Oct): sold ahead
+        Stage stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            BigDecimal[] rest = screen.aheadAndOther(club);
+            assertEquals(0, new BigDecimal("15.73").compareTo(rest[0]), "sold ahead");
+            assertEquals(0, BigDecimal.ZERO.compareTo(rest[1]), "nothing of another kind");
+            assertTrue(text(screen).contains(LanguageModLoader.getValue("finances_tickets_ahead")), "the row shows");
+            assertFalse(text(screen).contains(LanguageModLoader.getValue("finances_other_matches")),
+                    "no empty other row");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /**
+     * FIX-INCOME (playtest 4 Dec, bug 8): an away cup tie counts in Matches ("0 + 1 away") with the note that the home
+     * club keeps the gate; whatever the club booked and no line names shows as its own line, so each table adds up.
+     */
+    @Test
+    void awayTiesCountAndEveryTableAddsUpToTheBookedSeason() {
+        Club club = world.club(0);
+        com.rndmodgames.futtoboru.data.Match tie = new com.rndmodgames.futtoboru.data.Match();
+        tie.setMatchType(com.rndmodgames.futtoboru.data.Match.CUP_MATCH);
+        tie.setHomeClubId(world.club(1).getId());
+        tie.setAwayClubId(club.getId());
+        tie.setMatchDateTime(LocalDateTime.of(1888, 10, 2, 15, 0));
+        tie.setIsPlayed(true);
+        club.getPlayedMatches().add(tie);
+        Stage stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            assertEquals(1, screen.awayPlayed(club, com.rndmodgames.futtoboru.data.Match.CUP_MATCH));
+            String all = text(screen);
+            assertTrue(all.contains(LanguageModLoader.format("finances_matches_away", "0", "1")), "0 + 1 away");
+            assertNotNull(screen.findActor("finance-away-note"), "why an away tie brings no gate");
+            // the world books 300 income and 200 expenditure with no records behind most of it: both show as lines
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_unitemised_receipts")), all);
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_unitemised_payments")), all);
+            assertTrue(all.contains(LanguageModLoader.getValue("finances_expense_travel")));
+            assertFalse(all.contains("Season Total"), "no side line: the table's own total is the season's");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void theHeadLineReadsSoundWithStarsAndWhyAtTwoSizes() {
         for (float[] size : SIZES) {
@@ -255,6 +320,33 @@ class FinancesScreenLayoutTest extends BaseTest {
                 assertTrue(t.contains(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("1.25")))
                         && t.contains(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("0.5"))), where + ": " + t);
                 assertFalse(t.contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** FIN-CHART (playtest 4 Dec, bug 10): the weekly engraving sits under the head cards and fits at two sizes */
+    @Test
+    void theWeeklyChartCardFitsAtTwoSizes() {
+        world.game.setGameStartDate(LocalDateTime.of(1888, 9, 3, 0, 0));
+        world.game.setGameDate(LocalDateTime.of(1888, 10, 20, 12, 0)); // seven weeks in
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "125.32"));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Group card = screen.findActor(WeeklyChart.NAME);
+                assertNotNull(card, where + ": the chart card");
+                Actor image = card.findActor(WeeklyChart.IMAGE);
+                assertNotNull(image, where + ": the engraving: " + text(card));
+                assertTrue(image.getWidth() > 0 && image.getHeight() > 0, where);
+                assertTrue(text(card).contains(LanguageModLoader.getValue("fin_chart_income")), where + ": legend");
+                assertFalse(text(card).contains("{"), where);
                 assertFitsSideways(stage, screen, where);
             } finally {
                 stage.dispose();

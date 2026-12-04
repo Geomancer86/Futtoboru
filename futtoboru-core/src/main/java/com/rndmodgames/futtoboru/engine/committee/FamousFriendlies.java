@@ -108,6 +108,7 @@ public final class FamousFriendlies {
         match.setHomeClubId(club.getId());
         match.setAwayClubId(plan.opponent().getId());
         match.setProposeDateTime(now);
+        match.setGuaranteePence(guaranteePence);
         match.setMatchDateTime(plan.date().atTime(15, 0));
         match.setIsProposed(false);
         match.setIsAccepted(true);
@@ -122,5 +123,31 @@ public final class FamousFriendlies {
         club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
         club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
         return match;
+    }
+
+    /**
+     * A famous friendly called off (a competition match took its day): the guarantee is handed back, its record
+     * struck from the books so the balance, the season's and the month's expenditure are as before it was paid.
+     */
+    public static void refundGuarantee(Match match, Club host) {
+        if (match == null || host == null || match.getGuaranteePence() == null || match.getGuaranteePence() <= 0
+                || !host.getId().equals(match.getHomeClubId())) {
+            return;
+        }
+        BigDecimal cost = Shortlists.pounds(match.getGuaranteePence());
+        match.setGuaranteePence(null);
+        boolean struck = host.getExpensesHistory() != null && host.getExpensesHistory().removeIf(e ->
+                Shortlists.ONE_OFF.equals(e.getPeriodType()) && match.getProposeDateTime() != null
+                        && match.getProposeDateTime().equals(e.getPeriodStart()) && e.getOtherExpenses() != null
+                        && e.getOtherExpenses().compareTo(cost) == 0 && e.getTag() == null);
+        if (struck) {
+            BigDecimal balance = host.getClubBalance() != null ? host.getClubBalance() : BigDecimal.ZERO;
+            host.setClubBalance(balance.add(cost));
+            host.setSeasonExpenditure(host.getSeasonExpenditure().subtract(cost));
+            host.setMonthExpenditure(host.getMonthExpenditure().subtract(cost));
+        } else {
+            // already rolled into a month by a save: handed back as income
+            Shortlists.receive(host, cost, match.getMatchDateTime() != null ? match.getMatchDateTime() : LocalDateTime.now());
+        }
     }
 }

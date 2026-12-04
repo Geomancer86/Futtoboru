@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -193,7 +194,7 @@ public class LeagueDrawScreenTable extends VisTable {
         float pad = UiTheme.space("sm");
 
         if (selectedLeague == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_no_league_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("draw_no_league_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
 
@@ -278,7 +279,7 @@ public class LeagueDrawScreenTable extends VisTable {
                 dateFormatter.format(match.getMatchDateTime()) : LanguageModLoader.getValue("draw_tba");
             if (!dateStr.equals(lastDate)) {
                 lastDate = dateStr;
-                VisLabel date = new VisLabel(dateStr);
+                VisLabel date = new WrapLabel(dateStr);
                 date.setColor(UiTheme.color("text.heading"));
                 fixturesTable.add(date).colspan(3).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xxs")).row();
             }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.badlogic.gdx.graphics.Color;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
@@ -15,7 +16,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * so the chip reads on the light theme too. It stays a Label, so the in-game walker still sees the row it sits in as
  * a row of text (bands, header) and gives it the theme's small font.
  */
-public class StatusChip extends VisLabel {
+public class StatusChip extends WrapLabel {
 
     private static final float PAD_X = 7f;
     private static final float PAD_Y = 2f;

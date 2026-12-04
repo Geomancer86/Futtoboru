@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -37,7 +38,7 @@ public final class GroundCallActions {
         }
         VisTable t = new VisTable(true);
         if (!c.isOpen()) {
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(switch (c.getResult() != null ? c.getResult() : "") {
+            VisLabel done = new WrapLabel(LanguageModLoader.getValue(switch (c.getResult() != null ? c.getResult() : "") {
                 case "referee_fit" -> "ground_call_done_referee_fit";
                 case "referee_off" -> "ground_call_done_referee_off";
                 case "club_off" -> "ground_call_done_club_off";
@@ -64,7 +65,7 @@ public final class GroundCallActions {
                 }
             });
             t.add(b).left().fillX();
-            VisLabel why = new VisLabel(LanguageModLoader.getValue(switch (a) {
+            VisLabel why = new WrapLabel(LanguageModLoader.getValue(switch (a) {
                 case PLAY -> "ground_call_why_play";
                 case INSPECT -> "ground_call_why_inspect";
                 default -> "ground_call_why_off";

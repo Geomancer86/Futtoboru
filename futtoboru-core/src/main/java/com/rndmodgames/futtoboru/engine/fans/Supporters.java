@@ -50,6 +50,16 @@ public final class Supporters {
         return club.getSupporters();
     }
 
+    /** CHARITY-01: moves the mood at once by {@code delta} (0..100) and keeps the cause (its bundle key is {@link #causeKey}). */
+    public static void shift(Club club, LocalDateTime week, int delta, String cause) {
+        if (club == null || delta == 0) {
+            return;
+        }
+        SupportersMood s = of(club);
+        s.setMood(Math.max(0, Math.min(100, s.getMood() + delta)));
+        s.addCauses(List.of(new CommitteeMover(week, cause, delta > 0, Math.abs(delta), null)));
+    }
+
     /** FAN-02: the most the mood moves a crowd, either way (placeholder, D30): devoted +10%, angry -10% */
     public static final double CROWD_BAND = 0.10;
     /** FAN-02: the committee hears a warm crowd from this mood and a cross one below {@link #CROSS_BELOW} */

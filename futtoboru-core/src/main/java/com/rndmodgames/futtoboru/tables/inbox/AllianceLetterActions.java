@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -39,7 +40,7 @@ public final class AllianceLetterActions {
             String a = f != null ? f.getPlayerAnswer() : null;
             String key = LeagueFounding.JOIN.equals(a) ? (invited ? "alliance_answer_join" : "alliance_answer_stand")
                     : LeagueFounding.DECLINE.equals(a) ? "alliance_answer_decline" : "alliance_answer_closed";
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(key));
+            VisLabel done = new WrapLabel(LanguageModLoader.getValue(key));
             done.setName(DONE_NAME);
             done.setColor(UiTheme.color("text.secondary"));
             t.add(done).left();

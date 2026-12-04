@@ -21,7 +21,7 @@ futtoboru-core/src/main/resources/gamedata/
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
     clubs.json               identity only: name, fullName, founded, country, sources
-    grounds.json             stadiums: capacity, value, rent, description, sources
+    grounds.json             stadiums: capacity, value, rent, description, sources; optional history (GRD-01)
     people.json              every real person once: firstName, lastName, born, country, confidence, sources
     aliases.json             old id -> new id, per kind, kept forever
     ids.json                 data id -> runtime number, per kind, append-only (P2-5)
@@ -285,6 +285,53 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
 - Java: `GameData` checks the same rules; `RecruitmentData` and `LanguageData` (from `DatabaseLoader`) are the
   read-only lookups.
 
+## Grounds through time (GRD-01, D61 F4)
+
+A `grounds.json` record may carry its history; every field below is optional and a record without them loads and plays
+exactly as before. D42: no historical values go into `gamedata/core` before 16 Dec (research goes to staging first).
+
+    "capacityHistory": [ { "from": 1890, "capacity": 15000, "confidence": "estimate", "sources": [...] }, ... ],
+    "works":           [ { "date": "1892-05", "kind": "stand", "name": "Town End", "places": 4000,
+                           "confidence": "...", "sources": [...] }, ... ],
+    "recordGate":      { "date": "1888-10-06", "attendance": 14000, "confidence": "...", "sources": [...] },
+    "closed":          { "date": "1920-05-01", "successor": "<ground id>", "confidence": "...", "sources": [...] }
+
+- `capacityHistory`: from the season starting in `from` (a start year) the ground holds `capacity`. The game reads the
+  latest entry on or before the save's start season; with no entry that early, or no history, the record's single
+  `capacity` (`GroundHistory.capacityFor`, called by `DatabaseLoader` where it builds a ground, so gates, attendance,
+  GatePrice and the pitch size all see that season's figure). Entries in strictly rising `from` order, `capacity` > 0.
+- `works`: a stand built or enlarged (`date` is `yyyy`, `yyyy-mm` or `yyyy-mm-dd`; `kind`, `name`, `places` are
+  free reference facts). Dates in order and not before `opened`.
+- `recordGate`: the largest crowd (a crowd, not a capacity), `attendance` > 0, not before `opened`.
+- `closed`: the ground closed or the club moved out on `date`; `successor` is the id of the ground that took over
+  (must exist, not itself; omit when the club folded or none is known). Not before the works and the record gate.
+- Every entry needs `sources` (links) or `"confidence": "placeholder"` (D30); `confidence` is required and uses the
+  data confidence scale (`high`, `medium`, `low`, `estimate`, `placeholder`).
+- Checked by `tools/data/validate.py` and `GameData` alike (specs `ground_capacity`, `ground_work`, `ground_record`,
+  `ground_closed`; rules `check_ground_fact`, `check_ground_history`).
+
+## Places (PLACE-01, D61 F7)
+
+A pack may ship `places.json`: towns, cities, villages and districts with their population by year. Kind `place`, runtime
+numbers in `ids.json` as for any kind. No core pack has the file before the promotion of 16 Dec (D42: staging holds the
+researched figures, `docs/data/staging/places.json`; its single `population` object becomes one entry of the list
+below when it is promoted). Nothing in gameplay reads the data yet beyond the club link.
+
+    { "id": "preston", "name": "Preston", "kind": "town", "area": "lancashire", "country": "england",
+      "aliases": ["Preston, Lancashire"], "lat": 53.759, "lon": -2.699,
+      "population": [ { "year": 1881, "population": 96500, "confidence": "high", "sources": [...] }, ... ],
+      "confidence": "high", "sources": [...], "notes": "..." }
+
+- `kind`: `city`, `town`, `village` or `district` (a part of a larger town, e.g. Bootle in Liverpool's area).
+  `country` is a country id (required); `area` an `areas.json` id (the county or rate area, optional); `aliases` other
+  spellings; `lat` / `lon` optional (within +-90 / +-180).
+- `population`: optional list, `year` strictly rising, `population` > 0, `confidence` (data scale) and `sources`.
+  `Place.populationFor(year)` gives the latest figure on or before that year, and nothing for an earlier year or a
+  place with no list (callers cope; no figure is interpolated).
+- Every place and every population entry needs `sources` or `"confidence": "placeholder"` (D30). Unknown fields are
+  errors. Checked by `tools/data/validate.py` and `GameData` alike (specs `place`, `place_population`; rules
+  `check_place`).
+- A club may carry `"place": "<place id>"` (optional, must resolve): `Club.getPlace()`; `DatabaseLoader.getPlaceByDataId`.
 ## Season calendar and neutral grounds (P2-14, D30 A9)
 Two optional blocks in `seasons/<id>/season.json`; the rules the generated schedule follows (D17: never the real
 fixture list). A season without them keeps the latest earlier season's, one year on; no data at all = the code

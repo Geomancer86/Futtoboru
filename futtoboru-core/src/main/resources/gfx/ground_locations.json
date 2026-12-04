@@ -44,6 +44,17 @@
         "chuckery-ground": { "town": "Walsall", "lat": 52.575, "lon": -1.975 },
         "heeley-ground": { "town": "Sheffield", "lat": 53.34, "lon": -1.47 },
         "kennington-oval": { "town": "London", "lat": 51.484, "lon": -0.115 },
-        "bramall-lane": { "town": "Sheffield", "lat": 53.371, "lon": -1.469 }
+        "bramall-lane": { "town": "Sheffield", "lat": 53.371, "lon": -1.469 },
+        "underwood-park": { "town": "Paisley", "lat": 55.85, "lon": -4.43 },
+        "whitefield-park": { "town": "Cambuslang", "lat": 55.81, "lon": -4.16 },
+        "celtic-park-1888": { "town": "Glasgow", "lat": 55.85, "lon": -4.21 },
+        "gourlay-park": { "town": "Glasgow", "lat": 55.88, "lon": -4.23 },
+        "boghead-park": { "town": "Dumbarton", "lat": 55.95, "lon": -4.57 },
+        "tynecastle-park": { "town": "Edinburgh", "lat": 55.94, "lon": -3.23 },
+        "ibrox-park-1887": { "town": "Glasgow", "lat": 55.85, "lon": -4.3 },
+        "tontine-park": { "town": "Renton", "lat": 55.97, "lon": -4.59 },
+        "west-march": { "town": "Paisley", "lat": 55.85, "lon": -4.43 },
+        "cathkin-park-old": { "town": "Glasgow", "lat": 55.83, "lon": -4.25 },
+        "millburn-park": { "town": "Alexandria", "lat": 55.98, "lon": -4.58 }
     }
 }

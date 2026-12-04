@@ -45,6 +45,17 @@ public class TestMatchSeries implements Serializable {
         this.applied = applied;
     }
 
+    /** RULE-DIV: true for automatic promotion and relegation (decided ties, no matches); null in older saves. */
+    private Boolean automatic;
+
+    public boolean isAutomatic() {
+        return Boolean.TRUE.equals(automatic);
+    }
+
+    public void setAutomatic(boolean automatic) {
+        this.automatic = automatic ? Boolean.TRUE : null;
+    }
+
     /** @return true when every tie has a winner */
     public boolean allDecided() {
         for (TestMatchTie t : getTies()) {

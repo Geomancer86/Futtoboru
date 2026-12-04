@@ -85,9 +85,11 @@ public final class ResearchDepth {
             }
         }
         Map<String, DataRecord> squads = new HashMap<>();
+        // SCO-1890: a club that enters later (a league founded after the start) is not part of this season's world
+        Set<String> later = data.laterClubs(seasonId);
         for (DataRecord squad : data.records("squad", seasonId)) {
             String club = squad.ref("club");
-            if (club != null) {
+            if (club != null && !later.contains(club)) {
                 squads.put(club, squad);
                 clubs.add(club);
             }

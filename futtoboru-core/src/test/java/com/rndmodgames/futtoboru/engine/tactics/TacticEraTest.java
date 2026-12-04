@@ -111,7 +111,10 @@ class TacticEraTest {
         assertEquals(1907, CAT.step("backs", "offsideTrap").fromSeason());
         assertEquals(1903, CAT.step("setPieces", "freeKickSpecialist").fromSeason());
         assertEquals(1926, CAT.step("shape", "wm").fromSeason());
-        assertTrue(CAT.step("centreHalf", "thirdBack").needsEngine());
+        // ERA-25: the third back, the W-M and the free-kick specialist are played by the engine now
+        assertFalse(CAT.step("centreHalf", "thirdBack").needsEngine());
+        assertFalse(CAT.step("shape", "wm").needsEngine());
+        assertFalse(CAT.step("setPieces", "freeKickSpecialist").needsEngine());
         assertFalse(CAT.step("backs", "offsideTrap").needsEngine(), "it moves knobs that exist");
 
         Tactic t = plain();
@@ -120,12 +123,12 @@ class TacticEraTest {
         assertEquals("feeder", early.step("centreHalf"));
         assertEquals(TacticCompiler.REASON_FROM, early.fallbacks().get(0).reasonKey());
         TacticEffect late = TacticCompiler.compile(t, TacticContext.neutral(1925));
-        assertEquals("feeder", late.step("centreHalf"), "in its era but no engine can play it yet");
-        assertEquals(TacticCompiler.REASON_ENGINE, late.fallbacks().get(0).reasonKey());
+        assertEquals("thirdBack", late.step("centreHalf"), "ERA-25: in its era the engine plays it");
+        assertTrue(late.fallbacks().isEmpty());
     }
 
     @Test
-    void anachronismLiftsTheEraGateButNotTheEngineGate() {
+    void anachronismLiftsTheEraGate() {
         Tactic t = plain();
         t.setStep("backs", "offsideTrap");
         TacticEffect law = TacticCompiler.compile(t, TacticContext.neutral(1888));
@@ -137,10 +140,9 @@ class TacticEraTest {
 
         Tactic third = plain();
         third.setStep("centreHalf", "thirdBack");
-        TacticEffect still = TacticCompiler.compile(third, TacticContext.neutral(1888).withAnachronism(true));
-        assertEquals("feeder", still.step("centreHalf"));
-        assertEquals(TacticCompiler.REASON_ENGINE, still.fallbacks().get(0).reasonKey());
-        assertTrue(still.anachronisms().isEmpty());
+        TacticEffect lifted3 = TacticCompiler.compile(third, TacticContext.neutral(1888).withAnachronism(true));
+        assertEquals("thirdBack", lifted3.step("centreHalf"), "ERA-25: playable, so the option lifts its gate too");
+        assertEquals(1, lifted3.anachronisms().size());
     }
 
     @Test

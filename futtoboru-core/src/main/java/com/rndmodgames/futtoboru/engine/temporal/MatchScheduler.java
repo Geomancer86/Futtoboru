@@ -355,6 +355,10 @@ public class MatchScheduler {
                 BigDecimal currentRevenue = scheduled.getMatchRevenue();
                 scheduled.setMatchRevenue(currentRevenue.add(dayCash));
                 
+                // CHARITY-01: the takings of a charity cup tie go to its charity: no club books them
+                if (com.rndmodgames.futtoboru.engine.cup.CharityCups.takeGate(game.getCurrentGame(), scheduled, dayCash)) {
+                    Log.info(Log.ENGINE_SCHEDULING, "GATE TO THE CHARITY: " + Money.format(dayCash));
+                } else
                 // P2-14: who books the day's gate (home ground: the home club; neutral ground: the season's rule)
                 switch (gateRule) {
                 case ASSOCIATION:

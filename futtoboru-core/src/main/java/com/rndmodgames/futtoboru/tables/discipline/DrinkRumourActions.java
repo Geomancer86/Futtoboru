@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.discipline;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -38,7 +39,7 @@ public final class DrinkRumourActions {
         VisTable t = new VisTable(true);
         if (!d.isOpen()) {
             String pre = d.isHealth() ? "health_rumour_done_" : "rumour_done_"; // VH-6b
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(pre + switch (d.getAnswer()) {
+            VisLabel done = new WrapLabel(LanguageModLoader.getValue(pre + switch (d.getAnswer()) {
                 case "WORD" -> "word";
                 case "WATCH" -> "watch";
                 default -> "ignore";
@@ -47,8 +48,8 @@ public final class DrinkRumourActions {
             t.add(done).left();
             return t;
         }
-        t.add(new VisLabel(LanguageModLoader.getValue("rumour_trust_label"))).left();
-        t.add(new VisLabel(LanguageModLoader.getValue(DrinkRumours.trustKey(d.getTrust())))).left();
+        t.add(new WrapLabel(LanguageModLoader.getValue("rumour_trust_label"))).left();
+        t.add(new WrapLabel(LanguageModLoader.getValue(DrinkRumours.trustKey(d.getTrust())))).left();
         t.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(DrinkRumours.trustRating(d.getTrust()))).left().row();
         for (DrinkRumours.Answer a : DrinkRumours.Answer.values()) {
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(switch (a) {
@@ -67,7 +68,7 @@ public final class DrinkRumourActions {
             });
             t.add(b).left().fillX();
             String whyPre = d.isHealth() ? "health_rumour_why_" : "rumour_why_";
-            VisLabel why = new VisLabel(LanguageModLoader.getValue(whyPre + switch (a) {
+            VisLabel why = new WrapLabel(LanguageModLoader.getValue(whyPre + switch (a) {
                 case WORD -> "word";
                 case WATCH -> "watch";
                 default -> "ignore";

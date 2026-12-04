@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.tactics;
 
 import java.io.File;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.io.IOException;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -87,10 +88,10 @@ public class TacticSheetScreenTable extends VisTable {
     /** one line under the sheet: what the last action did */
     private String status = "";
 
-    private final VisLabel detailTitle = new VisLabel("");
-    private final VisLabel detailDoes = new VisLabel("");
-    private final VisLabel detailCounter = new VisLabel("");
-    private final VisLabel detailSource = new VisLabel("");
+    private final VisLabel detailTitle = new WrapLabel("");
+    private final VisLabel detailDoes = new WrapLabel("");
+    private final VisLabel detailCounter = new WrapLabel("");
+    private final VisLabel detailSource = new WrapLabel("");
 
     public TacticSheetScreenTable(Futtoboru game) {
         super(true);
@@ -199,7 +200,7 @@ public class TacticSheetScreenTable extends VisTable {
             return;
         }
         Tactic t = editing();
-        VisLabel title = new VisLabel(LanguageModLoader.format("tac_sheet_title", nameOf(t))
+        VisLabel title = new WrapLabel(LanguageModLoader.format("tac_sheet_title", nameOf(t))
                 + (dirty ? " " + LanguageModLoader.getValue("tac_sheet_unsaved") : ""));
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
@@ -212,7 +213,7 @@ public class TacticSheetScreenTable extends VisTable {
         book.setBackground(CompetitionUi.card());
         book.pad(UiTheme.space("xs"));
         add(book).left().colspan(2).padTop(UiTheme.space("xs")).row();
-        VisLabel line = new VisLabel(status);
+        VisLabel line = new WrapLabel(status);
         line.setName(STATUS);
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
@@ -370,14 +371,14 @@ public class TacticSheetScreenTable extends VisTable {
         int season = season();
         float maxRow = UiTheme.size("tactics.notches.w");
         for (TacticCatalogue.Group g : catalogue.groups()) {
-            VisLabel head = new VisLabel(LanguageModLoader.getValue(g.labelKey()));
+            VisLabel head = new WrapLabel(LanguageModLoader.getValue(g.labelKey()));
             head.setColor(UiTheme.color("text.heading"));
             col.add(head).left().colspan(2).padTop(UiTheme.space("xs")).row();
             for (Setting s : catalogue.settings()) {
                 if (!s.group().equals(g.id())) {
                     continue;
                 }
-                VisLabel label = new VisLabel(LanguageModLoader.getValue(s.labelKey()));
+                VisLabel label = new WrapLabel(LanguageModLoader.getValue(s.labelKey()));
                 label.setWrap(true);
                 col.add(label).left().top().width(UiTheme.size("tactics.label.w"));
                 col.add(notches(t, s, season, maxRow)).left().row();
@@ -496,7 +497,7 @@ public class TacticSheetScreenTable extends VisTable {
         }
         VisLabel captainHead = CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_captain_says"));
         col.add(captainHead).left().padTop(UiTheme.space("xs")).row();
-        VisLabel captain = new VisLabel(says.toString());
+        VisLabel captain = new WrapLabel(says.toString());
         captain.setName(CAPTAIN);
         captain.setWrap(true);
         col.add(captain).left().width(w).row();
@@ -523,7 +524,7 @@ public class TacticSheetScreenTable extends VisTable {
             if (note == null) {
                 continue;
             }
-            VisLabel l = new VisLabel(LanguageModLoader.format("tac_sheet_note_line",
+            VisLabel l = new WrapLabel(LanguageModLoader.format("tac_sheet_note_line",
                     LanguageModLoader.getValue(p.labelKey()), LanguageModLoader.getValue(note.labelKey())));
             l.setName(NOTE_LINE + i++);
             l.setWrap(true);
@@ -541,7 +542,7 @@ public class TacticSheetScreenTable extends VisTable {
         VisTable row = new VisTable(true);
         row.add(UiTooltips.tip(CompetitionUi.dim(LanguageModLoader.getValue(labelKey)), tipKey)).left()
                 .width(UiTheme.size("col.number"));
-        VisLabel value = new VisLabel(word);
+        VisLabel value = new WrapLabel(word);
         value.setName(name);
         row.add(value).left();
         if (rated != null && rated.stars().seen()) {

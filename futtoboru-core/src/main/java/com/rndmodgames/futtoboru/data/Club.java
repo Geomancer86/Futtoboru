@@ -48,6 +48,7 @@ public class Club implements Serializable {
     private Country country;
     private State state;
     private City city;
+    private Place place;
     
     /**
      * Club Ground
@@ -341,6 +342,15 @@ public class Club implements Serializable {
         this.city = city;
     }
 
+    /** PLACE-01: the town the club belongs to (places.json), or null when the data names none */
+    public Place getPlace() {
+        return place;
+    }
+
+    public void setPlace(Place place) {
+        this.place = place;
+    }
+
     public Stadium getStadium() {
         return stadium;
     }
@@ -466,6 +476,17 @@ public class Club implements Serializable {
 
     public void setSecondSheet(TeamSheet secondSheet) {
         this.secondSheet = secondSheet;
+    }
+
+    /** XI2-FR: second-eleven friendlies arranged (and the last few called off or played); optional in saves */
+    private List<ReserveFriendly> reserveFriendlies = new ArrayList<>();
+
+    /** XI2-FR: the club's arranged second-eleven friendlies (never null; old saves have none). */
+    public List<ReserveFriendly> getReserveFriendlies() {
+        if (reserveFriendlies == null) {
+            reserveFriendlies = new ArrayList<>();
+        }
+        return reserveFriendlies;
     }
 
     /** RES-01: the second eleven's last matches (never null). */

@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.Locale;
 
@@ -86,7 +88,7 @@ public class MenuScreen implements Screen {
     public MenuScreen(com.badlogic.gdx.Game parent) {
 
         this.game = (Futtoboru) parent;
-        this.stage = new Stage(UiScale.newViewport());
+        this.stage = new UiStage(UiScale.newViewport());
         this.latest = SaveSlots.latest();
         this.archive = archiveLine();
         this.skin = ShellSkin.acquire();
@@ -187,7 +189,7 @@ public class MenuScreen implements Screen {
         column.add(skin.spaced(text("menu_wordmark"), skin.displayStyle, UiTheme.size("menu.wordmark.gap"))).row();
         column.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
-        column.add(new Label(text("menu_subtitle"), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
+        column.add(new WrapLabel(text("menu_subtitle"), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
                 .padBottom(UiTheme.space("xl")).row();
 
         float width = UiTheme.size("menu.column.w");
@@ -233,12 +235,12 @@ public class MenuScreen implements Screen {
     private Button continueButton() {
 
         Button button = new Button(skin.primaryStyle);
-        Label title = new Label(text("menu_continue"), skin.onAccentStyle);
+        Label title = new WrapLabel(text("menu_continue"), skin.onAccentStyle);
         StringBuilder detail = new StringBuilder(latest.getName());
         if (latest.getGameDate() != null) {
             detail.append(" · ").append(GameFormat.mediumDate(latest.getGameDate()));
         }
-        Label sub = new Label(detail.toString(), skin.onAccentSmallStyle);
+        Label sub = new WrapLabel(detail.toString(), skin.onAccentSmallStyle);
         sub.setEllipsis(true);
 
         button.add(title).left().growX().row();
@@ -291,19 +293,19 @@ public class MenuScreen implements Screen {
 
             VisTable who = new VisTable();
             who.defaults().left();
-            Label clubLabel = new Label(club != null && !club.isEmpty() ? club : text("menu_no_club"), skin.headingTextStyle);
+            Label clubLabel = new WrapLabel(club != null && !club.isEmpty() ? club : text("menu_no_club"), skin.headingTextStyle);
             clubLabel.setWrap(true);
             who.add(clubLabel).growX().row();
             if (latest.getManager() != null) {
-                who.add(new Label(latest.getManager(), skin.dimStyle)).row();
+                who.add(new WrapLabel(latest.getManager(), skin.dimStyle)).row();
             }
             card.add(who).growX().row();
 
             if (latest.getGameDate() != null) {
-                card.add(new Label(GameFormat.longDate(latest.getGameDate()), skin.textStyle)).colspan(2)
+                card.add(new WrapLabel(GameFormat.longDate(latest.getGameDate()), skin.textStyle)).colspan(2)
                         .padTop(UiTheme.space("md")).row();
             }
-            Label slot = new Label(LanguageModLoader.format("menu_saved_slot", latest.getName()), skin.smallDimStyle);
+            Label slot = new WrapLabel(LanguageModLoader.format("menu_saved_slot", latest.getName()), skin.smallDimStyle);
             slot.setEllipsis(true);
             card.add(slot).colspan(2).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs")).row();
 
@@ -314,9 +316,9 @@ public class MenuScreen implements Screen {
             VisTable from = new VisTable();
             from.defaults().left().growX();
             from.add(skin.heading(text("menu_archive"))).padBottom(UiTheme.space("sm")).row();
-            from.add(new Label(archive.club + " · " + archive.year, skin.accentStyle)).padBottom(UiTheme.space("xxs"))
+            from.add(new WrapLabel(archive.club + " · " + archive.year, skin.accentStyle)).padBottom(UiTheme.space("xxs"))
                     .row();
-            Label line = new Label(archive.text, skin.dimStyle);
+            Label line = new WrapLabel(archive.text, skin.dimStyle);
             line.setWrap(true);
             from.add(line).width(UiTheme.size("menu.card.w")).row();
             column.add(from).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs")).row();
@@ -330,8 +332,8 @@ public class MenuScreen implements Screen {
         VisTable footer = new VisTable();
         footer.pad(UiTheme.space("md"), UiTheme.size("menu.margin.x"), UiTheme.space("md"), UiTheme.size("menu.margin.x"));
 
-        footer.add(new Label(versionLine(), skin.smallDimStyle)).left();
-        footer.add(new Label(text("menu_keys"), skin.smallDimStyle)).expandX().center();
+        footer.add(new WrapLabel(versionLine(), skin.smallDimStyle)).left();
+        footer.add(new WrapLabel(text("menu_keys"), skin.smallDimStyle)).expandX().center();
 
         VisTable links = new VisTable();
         for (LinkLabel link : SocialNetworkLinksComponent.quietLinks()) {

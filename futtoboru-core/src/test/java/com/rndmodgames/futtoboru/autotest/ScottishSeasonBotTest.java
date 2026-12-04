@@ -30,20 +30,21 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * checked daily. The Scottish League is founded on 30 April 1890, plays its whole 1890-91 season AI only on
  * Scotland's calendar (110 matches, a final table, a champion), rolls over on Scotland's 1 June with its 1891-92
  * season, and England is the game it was: every English match up to the founding and England's 1890-91 League fixture
- * list are bit-identical to the run before the Scottish League existed (pinned from develop at f3058baf3 with
- * {@link EnglandDigest}). England's results after the founding do move (shared match ids, AI friendlies and other
- * streams that walk every club): reported in the log, not asserted. A change elsewhere that moves England's own run
- * before May 1890 re-pins these from develop.
+ * list are bit-identical to the run without the Scottish League (pinned with {@link EnglandDigest} from develop
+ * 2129157c9 (DISMISS-CHECK in) with the `scottish-league` competition and its founders' squads taken out of the data).
+ * England's results after the founding do move (shared match ids, AI friendlies and other streams that walk every
+ * club): reported in the log, not asserted. A change elsewhere that moves England's own run before May 1890 re-pins
+ * these the same way.
  */
 @Tag("slow")
 class ScottishSeasonBotTest extends BaseTest {
 
-    /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest: develop f3058baf3 (no Scottish League). */
-    static final String ENGLAND_TO_FOUNDING = "423b8a0e0200d1ca/1064";
+    /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest, without the Scottish League. */
+    static final String ENGLAND_TO_FOUNDING = "a3cd8030640a70d8/1057";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "2f6bda90ecf9af22/242";
+    static final String ENGLAND_FIXTURES_1890 = "721bbd567f1895e2/264";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "5e6bdcd2eabaa6a9/1592";
+    static final String ENGLAND_TO_1891 = "fe57b5540eabacc2/1590";
 
     @AfterAll
     static void finish() {
@@ -54,7 +55,6 @@ class ScottishSeasonBotTest extends BaseTest {
     void theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged() {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
-        p.dismissalsPerSeason = 20; // develop itself dismisses 7 (1889-90) and 12 (1890-91) on this seed, Scotland or not
         p.until = LocalDate.of(1891, 6, 5);
         LocalDate[] founded = new LocalDate[1];
         LocalDate[] nextSeason = new LocalDate[1];

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 
 import com.badlogic.gdx.Game;
@@ -49,7 +50,7 @@ public class ClubInfoScreenTable extends VisTable {
 
         Club club = currentGame.getCurrentClub();
         if (club == null) {
-            this.add(new VisLabel(LanguageModLoader.getValue("club_none_selected"))).left().pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(LanguageModLoader.getValue("club_none_selected"))).left().pad(UiTheme.space("lg"));
             return;
         }
 

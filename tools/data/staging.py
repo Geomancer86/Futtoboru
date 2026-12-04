@@ -717,8 +717,26 @@ def rec_key(rec):
     return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
-def merge_list(core: list, staged: list, where: str, errors: list, plan: dict):
-    """Staged records into core's list by id (squads: by club); returns the merged list."""
+def founding_clubs(core: Path, season: str) -> set:
+    """SCO-1890: the clubs whose core squad in this season's squads.json is their founding squad: founders of a
+    competition `founded` after the season's start and in none of its editions (they enter the world later)."""
+    sj = core / "seasons" / season / "season.json"
+    cj = core / "competitions.json"
+    if not sj.exists() or not cj.exists():
+        return set()
+    s = read(sj)
+    start = s.get("start", "") if isinstance(s, dict) else ""
+    inside = {c for e in (s.get("editions", []) if isinstance(s, dict) else []) for c in e.get("participants", [])}
+    out = set()
+    for comp in read(cj):
+        if isinstance(comp, dict) and comp.get("founded", "") > start:
+            out.update(c for c in comp.get("founders", []) if c not in inside)
+    return out
+
+
+def merge_list(core: list, staged: list, where: str, errors: list, plan: dict, founding: set = frozenset()):
+    """Staged records into core's list by id (squads: by club); returns the merged list. A staged squad of a club in
+    `founding` (its core squad is the one it enters with, SCO-1890) is reference only: kept out, listed as `reference`."""
     out = list(core)
     index = {rec_key(r): i for i, r in enumerate(out) if isinstance(r, dict)}
     entry = plan.setdefault(where, {"add": [], "replace": []})
@@ -729,6 +747,9 @@ def merge_list(core: list, staged: list, where: str, errors: list, plan: dict):
         key = rec_key(rec)
         replaces = rec.get("replaces") is True
         rec = {k: v for k, v in rec.items() if k != "replaces"}
+        if key in index and key in founding and not replaces:
+            entry.setdefault("reference", []).append(key)
+            continue
         if key in index:
             if not replaces:
                 errors.append(f"{where}: `{key}` already exists in core (mark it \"replaces\": true to replace it)")
@@ -741,7 +762,7 @@ def merge_list(core: list, staged: list, where: str, errors: list, plan: dict):
             index[key] = len(out)
             out.append(rec)
             entry["add"].append(key)
-    if not entry["add"] and not entry["replace"]:
+    if not entry["add"] and not entry["replace"] and not entry.get("reference"):
         del plan[where]
     return out
 
@@ -860,7 +881,8 @@ def build(staging: Path, core_root: Path, tmp: Path):
             else:
                 if not staged and not target.exists():
                     continue  # an empty staging file adds nothing
-                write(target, merge_list(read(target) if target.exists() else [], staged, rel, errors, plan))
+                write(target, merge_list(read(target) if target.exists() else [], staged, rel, errors, plan,
+                                         founding_clubs(core, season.name) if sf.name == "squads.json" else set()))
             if rel not in files:
                 files.append(rel)
         if (core / "seasons" / season.name / "season.json").exists() and season.name not in manifest["seasons"]:

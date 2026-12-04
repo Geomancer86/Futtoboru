@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -77,7 +78,7 @@ public final class RivalDeskCard {
         VisTable t = new VisTable(true);
         t.setName(ROW_NAME + row.ruleId());
         t.left();
-        VisLabel kind = new VisLabel(LanguageModLoader.getValue(row.categoryKey()));
+        VisLabel kind = new WrapLabel(LanguageModLoader.getValue(row.categoryKey()));
         kind.setColor(UiTheme.color("text.secondary"));
         t.add(kind).left().top().minWidth(UiTheme.size("col.label"));
         VisTable who = new VisTable(true);
@@ -85,9 +86,9 @@ public final class RivalDeskCard {
         String name = row.man() != null
                 ? LanguageModLoader.format("club_desk_man", row.man().name(), roleWord(row.role()))
                 : LanguageModLoader.getValue("club_desk_nobody");
-        who.add(new VisLabel(name)).left();
+        who.add(new WrapLabel(name)).left();
         if (row.eye() != null && row.eye().seen()) {
-            VisLabel word = new VisLabel(LanguageModLoader.format("club_desk_eye",
+            VisLabel word = new WrapLabel(LanguageModLoader.format("club_desk_eye",
                     LanguageModLoader.getValue(row.wordKey())));
             word.setColor(UiTheme.color("text.secondary"));
             who.add(word).left().padLeft(UiTheme.space("xs"));

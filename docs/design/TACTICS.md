@@ -176,6 +176,12 @@ Catalogue -> compiler (tactic x familiarity x cohesion x captain adherence x era
   leader protects), combined-marking duties and the offside line by the backs' cohesion (`AiParams`/`ActionParams`
   `understanding*`, ticks.json tuning). Report: `MatchWhy` lost_places / want_understanding / new_backs / settled.
   Tests: `TacticUnderstandingTest`, `TacticUnderstandingEffectTest` (slow); calibration advisory in the contract test.
+- **Later-era steps (ERA-25, `ecs-0.46`)**: knob `thirdBack` (centre-half in the back line on the full backs' depth,
+  takes the centre forward first, full backs 1.8x wider onto the wingers: `brains.json` `markingThirdBack`); shape
+  `W_M` (the 2-3-5's men, insides and wing halves dropped, plus `thirdBack`; not an in-match order, and a sheet offers
+  it only from 1926-27 via `TacticEra.shapesOffered`; an era-denied shape plays the 2-3-5 on ECS too); knob
+  `freeKickSpecialist` (best free kicker takes every free kick, direct shot from 32 m, not 25). Effects:
+  `Era25TacticEffectTest`. No step is `needsEngine` any more.
 - **Instant (Classic mode and fallback)**: attack/defence multipliers per setting, conditional factors (wind, mud), a
   variance term, half-specific factors, counters against the opponent's settings.
 - **Other legacy modes**: the same multipliers through `TeamStrength`.
@@ -204,7 +210,7 @@ Saved orders keep working through an ordinal map; the save version bumps in TAC-
 | 1903 | direct free kicks | free-kick routines |
 | 1907 | no offside in own half | "Play up" stronger |
 | 1912 | keeper handles only in the area | keeper settings change |
-| 1925 | offside needs two men | third back or stopper; WM from about 1926 |
+| 1925 | offside needs two men | third back or stopper; WM from about 1926 (ERA-25: both playable, `ecs-0.46`) |
 | 1934 / 1965 | touchline voice / substitutes | `benchOrders` 2; substitution plans |
 
 Modern roles and duties remain only as a labelled anachronism setting, off at New Game (VISION, Never list).

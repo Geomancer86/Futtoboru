@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
+import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
@@ -91,8 +92,11 @@ public final class CommitteeManager {
     static final int MONEY_IN_HAND_WEIGHT = 1;
     /** FAN-02: what a warm or a cross crowd adds or takes from a week's confidence (placeholder, D30) */
     static final int SUPPORTERS_WEIGHT = 1;
-    /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
-    static final int NEW_MAN_DAYS = 56;
+    /**
+     * FIX-AGM, DISMISS-1891: a secretary this many days in post or fewer (a little under half a season) is not judged
+     * on the season's review nor turned away at the annual meeting: his own weeks already moved the confidence.
+     */
+    public static final int NEW_MAN_DAYS = 150;
     static final int PRAISE_AT = 80;
     static final int PRAISE_EVERY_DAYS = 56;
     static final int LEAGUE_GAMES_BEFORE_PLACE_COUNTS = 4;
@@ -729,6 +733,7 @@ public final class CommitteeManager {
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());
         }
+        SecretaryFame.move(secretary, -SecretaryFame.DISMISSED_DROP); // CAREER-01
         if (ours) {
             com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
         }
@@ -805,6 +810,23 @@ public final class CommitteeManager {
         if (newMan(c, today)) {
             delta = 0; // FIX-AGM: a man engaged in the season's last weeks is not judged on a season he did not run
         }
+        // CAREER-01: the football world's view of the secretary moves with the season (player and AI alike)
+        Person judged = person(game, c.getSecretaryId());
+        if (judged != null && !newMan(c, today)) {
+            Integer fplace = c.getTargetPosition() != null ? lastPosition(leagueOf(game, club), club, year) : null;
+            int cup = 0;
+            if (c.getCupTiesExpected() > 0) {
+                int[] tally = cupTally(club, from, today);
+                cup = tally[0] > 0 ? (tally[1] >= c.getCupTiesExpected() ? 1 : -1) : 0;
+            }
+            int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
+            int fame = SecretaryFame.move(judged, SecretaryFame.seasonDelta(fplace, c.getTargetPosition(), cup,
+                    balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
+            if (ours && fame != 0) {
+                lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
+                        .append('\n');
+            }
+        }
         c.setConfidence(clamp(c.getConfidence() + delta));
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
@@ -820,7 +842,7 @@ public final class CommitteeManager {
      * fall on him: before this, an AI club that dismissed its secretary in March judged the new man on the old man's
      * season at the review and again at the annual meeting, three weeks after engaging him.
      */
-    static boolean newMan(ClubCommittee c, LocalDateTime today) {
+    public static boolean newMan(ClubCommittee c, LocalDateTime today) {
         return c.getSecretarySince() != null && today != null
                 && ChronoUnit.DAYS.between(c.getSecretarySince(), today) <= NEW_MAN_DAYS;
     }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.player;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -52,7 +53,7 @@ public final class Cards {
 
     /** a section title label (no hairline): for a title row inside a table of several columns */
     public static VisLabel titleLabel(String text) {
-        VisLabel title = new VisLabel(text);
+        VisLabel title = new WrapLabel(text);
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setColor(UiTheme.color("text.heading"));
         return title;
@@ -60,7 +61,7 @@ public final class Cards {
 
     /** a dim label: the "label" of a label: value row */
     public static VisLabel dim(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color("text.secondary"));
         return label;
     }
@@ -116,7 +117,7 @@ public final class Cards {
     /** a change of an attribute: small, green when up, red when down, empty when it did not move */
     public static VisLabel changeLabel(String display) {
         String text = change(display);
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("small"));
         // U-12: the font has no arrows; the sign and the colour say it
         if (text.startsWith("+")) {

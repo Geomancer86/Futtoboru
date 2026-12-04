@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -56,14 +57,14 @@ public final class DeskOverview extends VisTable {
     public void rebuild() {
         clear();
         defaults().left();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("desk_overview_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("desk_overview_title"));
         title.setFontScale(UiTheme.fontScale("heading"));
         add(title).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xs")).row();
-        VisLabel rest = new VisLabel(LanguageModLoader.getValue("desk_overview_you_rest"));
+        VisLabel rest = new WrapLabel(LanguageModLoader.getValue("desk_overview_you_rest"));
         rest.setColor(UiTheme.color("text.secondary"));
         rest.setWrap(true);
         add(rest).growX().minWidth(none()).prefWidth(none()).row();
-        VisLabel ai = new VisLabel(LanguageModLoader.getValue("desk_overview_ai_note"));
+        VisLabel ai = new WrapLabel(LanguageModLoader.getValue("desk_overview_ai_note"));
         ai.setColor(UiTheme.color("text.muted"));
         ai.setWrap(true);
         add(ai).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("sm")).row();
@@ -84,7 +85,7 @@ public final class DeskOverview extends VisTable {
         VisTable head = new VisTable(true);
         head.add(Cards.titleLabel(LanguageModLoader.getValue(row.categoryKey()))).left().growX()
                 .minWidth(none());
-        VisLabel counts = new VisLabel(LanguageModLoader.format("desk_overview_counts", row.byHim(), row.byYou()));
+        VisLabel counts = new WrapLabel(LanguageModLoader.format("desk_overview_counts", row.byHim(), row.byYou()));
         counts.setColor(UiTheme.color("text.secondary"));
         head.add(counts).right();
         card.add(head).growX().minWidth(none()).row();
@@ -95,14 +96,14 @@ public final class DeskOverview extends VisTable {
         String name = row.delegate() != null ? row.delegate().name() + ", "
                 + InboxDelegationActions.roleWord(InboxDelegate.roleOf(row.delegate()))
                 : LanguageModLoader.getValue("desk_overview_you");
-        who.add(new VisLabel(LanguageModLoader.getValue("desk_overview_handled_by"))).left();
-        who.add(new VisLabel(name)).left();
+        who.add(new WrapLabel(LanguageModLoader.getValue("desk_overview_handled_by"))).left();
+        who.add(new WrapLabel(name)).left();
         if (row.judging() != null && row.judging().seen()) {
             who.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(row.judging())).left().padLeft(UiTheme.space("xs"));
         }
         card.add(who).left().row();
         if (row.trustWhy() != null) {
-            VisLabel why = new VisLabel(WhyLine.text(row.trustWhy()));
+            VisLabel why = new WrapLabel(WhyLine.text(row.trustWhy()));
             why.setName(TRUST_NAME + row.ruleId());
             why.setColor(UiTheme.color("text.secondary"));
             why.setWrap(true);
@@ -110,7 +111,7 @@ public final class DeskOverview extends VisTable {
         }
         String policyKey = row.lapsed() ? "desk_overview_policy_lapsed"
                 : row.policy() != null ? "desk_overview_policy_all" : "desk_overview_policy_none";
-        VisLabel policy = new VisLabel(LanguageModLoader.getValue(policyKey));
+        VisLabel policy = new WrapLabel(LanguageModLoader.getValue(policyKey));
         policy.setColor(UiTheme.color(row.lapsed() ? "text.muted" : "text.secondary"));
         policy.setWrap(true);
         card.add(policy).growX().minWidth(none()).row();
@@ -118,7 +119,7 @@ public final class DeskOverview extends VisTable {
         // the same actions as elsewhere: hand it to a man (with his stars for it), or answer them yourself
         VisTable actions = new VisTable(true);
         actions.left();
-        actions.add(new VisLabel(LanguageModLoader.getValue("desk_overview_change"))).left().top();
+        actions.add(new WrapLabel(LanguageModLoader.getValue("desk_overview_change"))).left().top();
         VisTable men = new VisTable(true);
         men.left();
         int n = 0;

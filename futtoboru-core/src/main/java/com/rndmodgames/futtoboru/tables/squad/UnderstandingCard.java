@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.util.Map;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -29,7 +30,7 @@ public class UnderstandingCard extends VisTable {
         super(true);
         setName("understanding");
         top().left();
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue("cohesion_heading"));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("cohesion_heading"));
         heading.setColor(UiTheme.color("text.heading"));
         add(UiTooltips.tip(heading, "tip_cohesion_heading")).left().colspan(2);
         row();
@@ -43,7 +44,7 @@ public class UnderstandingCard extends VisTable {
         }
         if (!reading.newPairs().isEmpty()) {
             Map<Long, Player> squad = TeamSheets.squadById(club);
-            VisLabel title = new VisLabel(LanguageModLoader.getValue("cohesion_new_pairs"));
+            VisLabel title = new WrapLabel(LanguageModLoader.getValue("cohesion_new_pairs"));
             title.setColor(UiTheme.color("state.warning"));
             add(title).left().colspan(2).padTop(UiTheme.space("xxs"));
             row();
@@ -52,7 +53,7 @@ public class UnderstandingCard extends VisTable {
                 if (shown == NAMED_PAIRS) {
                     break;
                 }
-                VisLabel pair = new VisLabel(LanguageModLoader.format("cohesion_pair", name(squad, p.a()),
+                VisLabel pair = new WrapLabel(LanguageModLoader.format("cohesion_pair", name(squad, p.a()),
                         name(squad, p.b())));
                 pair.setName("cohesionPair" + shown);
                 pair.setColor(UiTheme.color("text.muted"));
@@ -62,7 +63,7 @@ public class UnderstandingCard extends VisTable {
             }
             int more = reading.newPairs().size() - shown;
             if (more > 0) {
-                VisLabel rest = new VisLabel(LanguageModLoader.format("cohesion_more_pairs", more));
+                VisLabel rest = new WrapLabel(LanguageModLoader.format("cohesion_more_pairs", more));
                 rest.setColor(UiTheme.color("text.muted"));
                 add(rest).left().colspan(2);
                 row();
@@ -71,8 +72,8 @@ public class UnderstandingCard extends VisTable {
     }
 
     private void line(String label, double value, String name) {
-        add(new VisLabel(label)).left().width(UiTheme.size("col.long"));
-        VisLabel word = new VisLabel(LanguageModLoader.getValue(Cohesion.word(value).key()));
+        add(new WrapLabel(label)).left().width(UiTheme.size("col.long"));
+        VisLabel word = new WrapLabel(LanguageModLoader.getValue(Cohesion.word(value).key()));
         word.setName(name);
         VisTable cell = new VisTable();
         cell.add(UiTooltips.tip(word, "tip_cohesion_word")).left().row();

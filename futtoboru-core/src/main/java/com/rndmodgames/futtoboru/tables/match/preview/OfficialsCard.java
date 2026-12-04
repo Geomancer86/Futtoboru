@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.util.Map;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -40,7 +41,7 @@ public final class OfficialsCard {
         card.setName(NAME);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue("official_heading"));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("official_heading"));
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).colspan(2).left().row();
         Club home = save.getClubById(match.getHomeClubId());
@@ -76,11 +77,11 @@ public final class OfficialsCard {
     public static VisTable entry(Official o, Perception.Range eye) {
         VisTable t = new VisTable();
         t.setName(LINE_NAME);
-        t.add(new VisLabel(OfficialsText.name(o, LanguageModLoader::getValue))).left().padRight(UiTheme.space("sm"));
-        t.add(new VisLabel(LanguageModLoader.getValue(MatchOfficials.mannerKey(o)))).left()
+        t.add(new WrapLabel(OfficialsText.name(o, LanguageModLoader::getValue))).left().padRight(UiTheme.space("sm"));
+        t.add(new WrapLabel(LanguageModLoader.getValue(MatchOfficials.mannerKey(o)))).left()
                 .padRight(UiTheme.space("xs"));
         t.add(PerceptionCard.stars(MatchOfficials.stars(eye))).left();
-        t.add(new VisLabel(LanguageModLoader.format("official_eye_tail",
+        t.add(new WrapLabel(LanguageModLoader.format("official_eye_tail",
                 LanguageModLoader.getValue(MatchOfficials.eyeKey(eye))))).left();
         if (o.fromClub()) {
             t.add(CompetitionUi.dim(LanguageModLoader.getValue("official_umpire_own"))).left()

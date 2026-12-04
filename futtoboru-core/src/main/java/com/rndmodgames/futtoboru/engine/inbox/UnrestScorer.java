@@ -184,7 +184,7 @@ final class UnrestScorer implements InboxDelegate.OptionScorer {
                 if (mendsByPromise(r)) {
                     return Words.whyNotPromise(game, club, p, now) == null;
                 }
-                return BetterTerms.whyNot(club, p, day) == null && BetterTerms.forecast(game, club, p).approved();
+                return BetterTerms.whyNot(game, club, p, day) == null && BetterTerms.forecast(game, club, p).approved();
             }
             case InboxDelegate.OPT_LIST -> {
                 return OpenToOffers.whyNot(club, p) == null && !OpenToOffers.isOpen(club, p);

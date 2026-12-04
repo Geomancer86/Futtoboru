@@ -237,6 +237,20 @@ final class AiContext {
     }
 
     /**
+     * ERA-25: the line slot {@code slot} of side {@code team} plays in: its position's line, but the centre-half of a
+     * side with the third back ({@link TacticKnobs#thirdBack()}) plays as a back. Exact for every other tactic.
+     */
+    com.rndmodgames.futtoboru.data.Position.Line lineOf(int team, int slot) {
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Slot sl = tactics[team].slot(slot);
+        com.rndmodgames.futtoboru.data.Position.Line line = sl.position().getLine();
+        if (line == com.rndmodgames.futtoboru.data.Position.Line.HALF
+                && Math.abs(sl.lateral()) < OffBallRole.CENTRE_LATERAL && tactics[team].knobs().thirdBack()) {
+            return com.rndmodgames.futtoboru.data.Position.Line.BACK;
+        }
+        return line;
+    }
+
+    /**
      * TAC-03: rebuilds a side's phase knobs when its tactic in force changed (an order at a dead ball): the
      * {@code brains.json} knobs plus the tactic's phase deltas. A neutral tactic uses the shared arrays themselves.
      * No allocation (the side's own arrays are made once).

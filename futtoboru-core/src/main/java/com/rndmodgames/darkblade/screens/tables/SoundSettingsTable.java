@@ -1,6 +1,7 @@
 package com.rndmodgames.darkblade.screens.tables;
 
 import com.badlogic.gdx.Game;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
@@ -21,14 +22,14 @@ public class SoundSettingsTable extends VisTable {
 		
 	public SoundSettingsTable(Game game) {
 
-		VisLabel soundSettingsLabel = new VisLabel(LanguageModLoader.getValue("sound_settings"));
-		VisLabel masterSoundLabel = new VisLabel(LanguageModLoader.getValue("master_sound"));
-		VisLabel masterSoundValueLabel = new VisLabel(DEFAULT_MASTER_SOUND + "%");
+		VisLabel soundSettingsLabel = new WrapLabel(LanguageModLoader.getValue("sound_settings"));
+		VisLabel masterSoundLabel = new WrapLabel(LanguageModLoader.getValue("master_sound"));
+		VisLabel masterSoundValueLabel = new WrapLabel(DEFAULT_MASTER_SOUND + "%");
 		masterSoundValueLabel.setAlignment(Align.right);
 		
-		VisLabel musicSoundLabel = new VisLabel(LanguageModLoader.getValue("music_sound"));
-		VisLabel effectsSoundLabel = new VisLabel(LanguageModLoader.getValue("effects_sound"));
-		VisLabel uiSoundLabel = new VisLabel(LanguageModLoader.getValue("ui_sound"));
+		VisLabel musicSoundLabel = new WrapLabel(LanguageModLoader.getValue("music_sound"));
+		VisLabel effectsSoundLabel = new WrapLabel(LanguageModLoader.getValue("effects_sound"));
+		VisLabel uiSoundLabel = new WrapLabel(LanguageModLoader.getValue("ui_sound"));
 
 		/**
 		 * Master Sound Slider

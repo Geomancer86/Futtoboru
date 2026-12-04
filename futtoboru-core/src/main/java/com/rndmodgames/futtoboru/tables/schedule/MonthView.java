@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.YearMonth;
 import java.util.List;
 import java.util.function.Consumer;
@@ -54,7 +55,7 @@ final class MonthView {
     static VisTable navigation(YearMonth month, YearMonth thisMonth, Consumer<YearMonth> go) {
         VisTable bar = new VisTable(true);
         bar.add(button("calendar_previous", () -> go.accept(month.minusMonths(1)))).left();
-        VisLabel title = new VisLabel(GameFormat.date(month, GameFormat.MONTH));
+        VisLabel title = new WrapLabel(GameFormat.date(month, GameFormat.MONTH));
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setAlignment(Align.center);
         bar.add(title).width(UiTheme.size("col.wide"));
@@ -88,7 +89,7 @@ final class MonthView {
         left.add(navigation(month, thisMonth, onMonth)).growX().padBottom(UiTheme.space("sm")).row();
         left.add(grid(cells, selected, skin, onDay, onMatch)).growX().row();
         left.add(legend()).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
-        VisLabel hint = new VisLabel(text(hintKey), UiTheme.style("label.small"));
+        VisLabel hint = new WrapLabel(text(hintKey), UiTheme.style("label.small"));
         hint.setColor(UiTheme.color("text.muted"));
         left.add(hint).left().padTop(UiTheme.space("xs")).row();
 
@@ -111,7 +112,7 @@ final class MonthView {
         VisTable grid = new VisTable();
         grid.defaults().uniformX().expandX().fill().minWidth(UiTheme.space("none")).pad(UiTheme.space("xxs"));
         for (String key : DAY_KEYS) {
-            VisLabel name = new VisLabel(text(key), UiTheme.style("label.small"));
+            VisLabel name = new WrapLabel(text(key), UiTheme.style("label.small"));
             name.setColor(UiTheme.color("text.secondary"));
             grid.add(name).left();
         }
@@ -137,13 +138,13 @@ final class MonthView {
             table.setBackground(skin.box);
         }
         boolean picked = selected != null && selected.equals(cell.date());
-        VisLabel number = new VisLabel(String.valueOf(cell.date().getDayOfMonth()), UiTheme.style("label.small"));
+        VisLabel number = new WrapLabel(String.valueOf(cell.date().getDayOfMonth()), UiTheme.style("label.small"));
         number.setColor(UiTheme.color(picked ? "selection" : cell.today() ? "accent"
                 : cell.inMonth() ? "text.secondary" : "text.muted"));
         table.add(number).left();
         String mark = picked ? text("schedule_selected") : cell.today() ? text("schedule_today") : null;
         if (mark != null) {
-            VisLabel markLabel = new VisLabel(mark, UiTheme.style("label.small"));
+            VisLabel markLabel = new WrapLabel(mark, UiTheme.style("label.small"));
             markLabel.setColor(UiTheme.color(picked ? "selection" : "accent"));
             markLabel.setEllipsis(true);
             table.add(markLabel).left().padLeft(UiTheme.space("xs")).expandX().fillX()
@@ -183,7 +184,7 @@ final class MonthView {
         VisTable top = new VisTable();
         top.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
-        VisLabel label = new VisLabel(shortText(entry), UiTheme.style("label.small"));
+        VisLabel label = new WrapLabel(shortText(entry), UiTheme.style("label.small"));
         label.setWrap(true);
         label.setAlignment(Align.left);
         label.setColor(lineColor(entry));
@@ -336,7 +337,7 @@ final class MonthView {
             }
             legend.add(new Image(fill(items[i][0]))).size(UiTheme.size("preview.swatch"))
                     .padRight(UiTheme.space("xs")).padTop(UiTheme.space("xxs"));
-            VisLabel word = new VisLabel(text(items[i][1]), UiTheme.style("label.small"));
+            VisLabel word = new WrapLabel(text(items[i][1]), UiTheme.style("label.small"));
             word.setColor(UiTheme.color("text.secondary"));
             legend.add(word).left().padRight(UiTheme.space("md")).padTop(UiTheme.space("xxs"));
         }
@@ -352,7 +353,7 @@ final class MonthView {
             card.setBackground(skin.box);
         }
         card.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(text(titleKey));
+        VisLabel title = new WrapLabel(text(titleKey));
         title.setFontScale(UiTheme.fontScale("subheading"));
         card.add(title).left().padBottom(UiTheme.space("xs")).row();
         return card;
@@ -367,7 +368,7 @@ final class MonthView {
         VisTable card = card("calendar_upcoming", skin);
         List<CalendarData.Dated> next = CalendarData.upcomingForGame(save, UPCOMING);
         if (next.isEmpty()) {
-            VisLabel none = new VisLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
+            VisLabel none = new WrapLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
             none.setColor(UiTheme.color("text.muted"));
             card.add(none).left().row();
             return card;
@@ -382,10 +383,10 @@ final class MonthView {
             String day = LanguageModLoader.format("calendar_upcoming_date",
                     text(DAY_KEYS[dated.date().getDayOfWeek().getValue() - 1]),
                     GameFormat.formatter("schedule_day_pattern", "d MMM").format(dated.date()));
-            VisLabel when = new VisLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
+            VisLabel when = new WrapLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
             when.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
             lines.add(when).left().row();
-            VisLabel who = new VisLabel(shortText(entry));
+            VisLabel who = new WrapLabel(shortText(entry));
             who.setEllipsis(true);
             who.setColor(lineColor(entry));
             lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
@@ -395,7 +396,7 @@ final class MonthView {
                 lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
             }
             String where = neutralGround(entry.match(), save);
-            VisLabel state = new VisLabel(where != null ? where : stateText(entry.match()),
+            VisLabel state = new WrapLabel(where != null ? where : stateText(entry.match()),
                     UiTheme.style("label.small"));
             state.setColor(UiTheme.color("text.secondary"));
             state.setEllipsis(true);

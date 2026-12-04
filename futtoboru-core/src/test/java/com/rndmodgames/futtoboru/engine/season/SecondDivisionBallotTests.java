@@ -394,11 +394,13 @@ class SecondDivisionBallotTests extends BaseTest {
 
     @Test
     void withoutTheEraParamsTheMeetingIsUnchanged() {
-        // the shipped era has no Second Division chairs yet (LG-1892a adds them in core): one ballot, nothing new saved
-        assertFalse(EraRules.at(LocalDateTime.of(1892, 9, 3, 0, 0).toLocalDate(), Leagues.FOOTBALL_LEAGUE)
-                .has(ReElectionManager.SECOND_DIVISION_CLUBS) && EraRules.at(LocalDateTime.of(1892, 9, 3, 0, 0)
-                        .toLocalDate(), Leagues.FOOTBALL_LEAGUE).getInt(ReElectionManager.SECOND_DIVISION_CLUBS) > 0);
-        build(5, 8, null, null);
+        // RULE-DIV: the shipped era gives 1892-93 two divisions (league-1892-second-division), so the 1892 meeting fills
+        // twelve Second Division chairs; one division before it. Without that word: one ballot, nothing new saved.
+        assertEquals(new Divisions(ReElectionManager.DEFAULT_SECOND_DIVISION_CLUBS, false), ReElectionManager
+                .divisionsOf(EraRules.at(LocalDateTime.of(1892, 9, 3, 0, 0).toLocalDate(), Leagues.FOOTBALL_LEAGUE)));
+        assertEquals(Divisions.NONE, ReElectionManager
+                .divisionsOf(EraRules.at(LocalDateTime.of(1891, 9, 5, 0, 0).toLocalDate(), Leagues.FOOTBALL_LEAGUE)));
+        build(5, 8, Divisions.NONE, null);
         rm().setSizes((l, d) -> 16);
         ReElection vote = open();
         meet(vote);
@@ -412,7 +414,7 @@ class SecondDivisionBallotTests extends BaseTest {
             assertFalse(text.contains(field), "nothing new in the save: " + field);
         }
 
-        // the same seed with the era stubbed to say nothing gives the same vote
+        // the same seed gives the same vote
         List<Long> elected = new ArrayList<>(vote.getElectedIds());
         List<Integer> votes = new ArrayList<>(vote.getVotes());
         build(5, 8, Divisions.NONE, null);

@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import com.badlogic.gdx.Game;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
@@ -40,7 +42,7 @@ public class SplashScreen implements Screen {
 
     public SplashScreen(Game game) {
         this.game = game;
-        this.stage = new Stage(UiScale.newViewport());
+        this.stage = new UiStage(UiScale.newViewport());
         this.skin = ShellSkin.acquire();
 
         skin.backdrop(stage);
@@ -54,7 +56,7 @@ public class SplashScreen implements Screen {
                 UiTheme.size("menu.wordmark.gap"))).row();
         mark.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
-        mark.add(new Label(LanguageModLoader.getValue("menu_subtitle"), skin.headingDimStyle))
+        mark.add(new WrapLabel(LanguageModLoader.getValue("menu_subtitle"), skin.headingDimStyle))
                 .padTop(UiTheme.space("sm"));
         stage.addActor(mark);
         mark.getColor().a = alpha(0f);

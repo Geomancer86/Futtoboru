@@ -115,6 +115,14 @@ public final class BrainProfiles {
         return profiles;
     }
 
+    /** ERA-25: the marking duties of a side with a third back ({@code markingThirdBack} block), NONE without one. */
+    private MarkingDuties markingThirdBack = MarkingDuties.NONE;
+
+    /** ERA-25: the marking duties of a side playing a third back ({@link MarkingDuties#NONE} when the file has none). */
+    public MarkingDuties markingThirdBack() {
+        return markingThirdBack;
+    }
+
     /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
     public MarkingDuties marking() {
         return marking;
@@ -185,6 +193,7 @@ public final class BrainProfiles {
             list.add(profile(v));
         }
         BrainProfiles b = new BrainProfiles(phases, list, MarkingDuties.parse(root.get("marking")));
+        b.markingThirdBack = MarkingDuties.parse(root.get("markingThirdBack")); // ERA-25
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < BASE_STYLES.size(); s++) {

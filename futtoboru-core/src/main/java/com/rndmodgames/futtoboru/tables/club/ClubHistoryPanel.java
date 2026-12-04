@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.util.List;
 
@@ -93,14 +94,14 @@ public final class ClubHistoryPanel {
     }
 
     private static VisLabel heading(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         return label;
     }
 
     private static VisLabel wrapped(String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setWrap(true);
         label.setColor(UiTheme.color(colorToken));
         return label;
@@ -112,7 +113,7 @@ public final class ClubHistoryPanel {
         final Club target = findClub(game, rivalId);
         String name = target != null ? target.getName() : facts.clubName(rivalId);
         if (target == null || menu == null) {
-            return new VisLabel(name);
+            return new WrapLabel(name);
         }
         LinkLabel link = new LinkLabel(name);
         link.setListener(new LinkLabel.LinkLabelListener() {

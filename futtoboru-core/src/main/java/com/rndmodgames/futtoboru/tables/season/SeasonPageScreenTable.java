@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.season;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.utils.Align;
@@ -56,10 +57,10 @@ public class SeasonPageScreenTable extends VisTable {
         SaveGame save = game.getSession().getGame();
         SeasonPage page = pageOf(save);
         if (page == null) {
-            this.add(new VisLabel(text("season_page_none"))).pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(text("season_page_none"))).pad(UiTheme.space("lg"));
             return;
         }
-        VisLabel title = new VisLabel(LanguageModLoader.format("season_page_heading", Season.label(page.seasonYear)));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("season_page_heading", Season.label(page.seasonYear)));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("text.heading"));
         this.add(title).left().pad(UiTheme.space("sm")).row();
@@ -90,7 +91,7 @@ public class SeasonPageScreenTable extends VisTable {
     }
 
     private void heading(VisTable into, String key) {
-        VisLabel h = new VisLabel(text(key));
+        VisLabel h = new WrapLabel(text(key));
         h.setFontScale(UiTheme.fontScale("subheading"));
         h.setColor(UiTheme.color("text.heading"));
         into.add(h).left().padTop(UiTheme.space("md")).row();
@@ -99,27 +100,27 @@ public class SeasonPageScreenTable extends VisTable {
     private void addYours(VisTable body, SeasonPage page) {
         heading(body, "season_page_yours");
         if (page.place != null) {
-            body.add(new VisLabel(LanguageModLoader.format("season_page_place", page.clubName, page.place,
+            body.add(new WrapLabel(LanguageModLoader.format("season_page_place", page.clubName, page.place,
                     page.leagueSize != null ? page.leagueSize : page.table.size()))).left().row();
         }
-        body.add(new VisLabel(page.bestGate == null ? text("season_page_no_gate")
+        body.add(new WrapLabel(page.bestGate == null ? text("season_page_no_gate")
                 : LanguageModLoader.format(page.bestGateAgainst != null ? "season_page_gate_against" : "season_page_gate",
                         GameFormat.integer(page.bestGate), page.bestGateDate != null
                                 ? GameFormat.mediumDate(page.bestGateDate.toLocalDate()) : "",
                         page.bestGateAgainst != null ? page.bestGateAgainst : ""))).left().row();
-        body.add(new VisLabel(page.topScorer == null ? text("season_page_no_scorer")
+        body.add(new WrapLabel(page.topScorer == null ? text("season_page_no_scorer")
                 : LanguageModLoader.format("season_page_scorer", page.topScorer, page.topScorerGoals))).left().row();
     }
 
     private void addTable(VisTable body, SeasonPage page) {
         heading(body, "season_page_table");
         VisTable tbl = new VisTable(true);
-        tbl.add(new VisLabel(text("history_pos"))).width(UiTheme.size("table.league.pos"));
-        tbl.add(new VisLabel(text("history_club"))).width(UiTheme.size("table.league.club")).left();
+        tbl.add(new WrapLabel(text("history_pos"))).width(UiTheme.size("table.league.pos"));
+        tbl.add(new WrapLabel(text("history_club"))).width(UiTheme.size("table.league.club")).left();
         for (String k : new String[] { "history_p", "history_w", "history_d", "history_l", "history_f", "history_a" }) {
-            tbl.add(new VisLabel(text(k))).width(UiTheme.size("table.league.stat"));
+            tbl.add(new WrapLabel(text(k))).width(UiTheme.size("table.league.stat"));
         }
-        tbl.add(new VisLabel(text("history_pts"))).width(UiTheme.size("table.league.pts"));
+        tbl.add(new WrapLabel(text("history_pts"))).width(UiTheme.size("table.league.pts"));
         tbl.row();
         for (TableRow r : page.table) {
             boolean ours = page.place != null && r.getPosition() == page.place;
@@ -138,20 +139,20 @@ public class SeasonPageScreenTable extends VisTable {
     private void addEleven(VisTable body, SeasonPage page) {
         heading(body, "season_page_eleven");
         if (page.eleven.isEmpty()) {
-            body.add(new VisLabel(text("season_page_no_eleven"))).left().row();
+            body.add(new WrapLabel(text("season_page_no_eleven"))).left().row();
             return;
         }
         VisTable t = new VisTable(true);
         for (Pick p : page.eleven) {
-            t.add(new VisLabel(p.getName())).left().width(UiTheme.size("col.club"));
-            t.add(new VisLabel(LanguageModLoader.format("season_page_games", p.getGames()))).left().row();
+            t.add(new WrapLabel(p.getName())).left().width(UiTheme.size("col.club"));
+            t.add(new WrapLabel(LanguageModLoader.format("season_page_games", p.getGames()))).left().row();
         }
         body.add(t).left().row();
     }
 
     /** One cell's label, in the winner colour for the player's club. */
     private static VisLabel cell(String text, boolean ours) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         if (ours) {
             l.setColor(UiTheme.color("state.winner"));
         }

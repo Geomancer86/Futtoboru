@@ -26,6 +26,8 @@ public class ClubTraining implements Serializable {
     private String intensity;
     /** True once the player set this club's plan (AI clubs never do). */
     private Boolean chosen;
+    /** True once the secretary settled the week in any way ({@link #isSettled()}). */
+    private Boolean settled;
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
@@ -43,6 +45,14 @@ public class ClubTraining implements Serializable {
     private Long profileTrainer;
     /** TR-6a: pence the club has spent on training (regimes and weeks away) since the game began (optional). */
     private Long spentPence;
+    /**
+     * TR-2: the standing week grid when it holds more than {@link #days} (afternoons, paces of a cell's own); null =
+     * the single-session week of {@link #days} (optional: an older save trains to its template's grid).
+     */
+    private TrainingGrid grid;
+    /** TR-2: a grid for one week only (the Monday it is for); afterwards the standing week again (optional). */
+    private TrainingGrid weekGrid;
+    private LocalDateTime weekGridStart;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -76,6 +86,19 @@ public class ClubTraining implements Serializable {
 
     public void setChosen(boolean chosen) {
         this.chosen = chosen;
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 5): true once the secretary settled the week in any way: his own plan, a template,
+     * the week handed back to the trainer, the grid edited. The pre-season letter "The training of the men" is answered
+     * by any of these, not only by a hand-made plan (optional: an older save reads null).
+     */
+    public boolean isSettled() {
+        return Boolean.TRUE.equals(settled);
+    }
+
+    public void setSettled(boolean settled) {
+        this.settled = settled;
     }
 
     public String getTemplate() {
@@ -198,6 +221,77 @@ public class ClubTraining implements Serializable {
             rivalNewsSeen = new java.util.HashMap<>();
         }
         rivalNewsSeen.put(String.valueOf(clubId), day.toString());
+    }
+
+    /** @return TR-2: the standing grid with afternoons or paces of its own, or null (the single-session week) */
+    public TrainingGrid getGrid() {
+        return grid;
+    }
+
+    public void setGrid(TrainingGrid grid) {
+        this.grid = grid;
+    }
+
+    /** @return TR-2: the one-week grid, or null */
+    public TrainingGrid getWeekGrid() {
+        return weekGrid;
+    }
+
+    /** @return the Monday the one-week grid is for, or null */
+    public LocalDateTime getWeekGridStart() {
+        return weekGridStart;
+    }
+
+    /** TR-2: a grid for the week starting {@code weekStart} only (null grid: none). */
+    public void setWeekGrid(TrainingGrid grid, LocalDateTime weekStart) {
+        this.weekGrid = grid;
+        this.weekGridStart = grid != null ? weekStart : null;
+    }
+
+    /** TR-IND: the men on individual work (optional: null when none, an older save reads none). */
+    private List<IndividualWork> individual;
+
+    /** @return TR-IND: the men on individual work (a live list; never null) */
+    public List<IndividualWork> getIndividual() {
+        return individual != null ? individual : java.util.Collections.emptyList();
+    }
+
+    /** @return TR-IND: the man's individual work, or null */
+    public IndividualWork workOf(Long playerId) {
+        if (individual != null && playerId != null) {
+            for (IndividualWork w : individual) {
+                if (playerId.equals(w.getPlayer())) {
+                    return w;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** TR-IND: sets (replaces) a man's individual work; null work stops his. */
+    public void putWork(Long playerId, IndividualWork work) {
+        if (individual != null) {
+            individual.removeIf(w -> playerId != null && playerId.equals(w.getPlayer()));
+        }
+        if (work != null) {
+            if (individual == null) {
+                individual = new ArrayList<>();
+            }
+            individual.add(work);
+        }
+        if (individual != null && individual.isEmpty()) {
+            individual = null;
+        }
+    }
+
+    /** TR-IND: drops every work the test rejects. */
+    public void dropWork(java.util.function.Predicate<IndividualWork> drop) {
+        if (individual != null) {
+            individual.removeIf(drop);
+            if (individual.isEmpty()) {
+                individual = null;
+            }
+        }
     }
 
     /** @return pence spent on training since the game began */

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.morale;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -32,10 +33,10 @@ public final class UnrestLetterActions {
         }
         VisTable t = new VisTable(true);
         if (!r.isOpen()) {
-            t.add(new VisLabel(LanguageModLoader.getValue(done(r.getAnswer())))).left();
+            t.add(new WrapLabel(LanguageModLoader.getValue(done(r.getAnswer())))).left();
             return t;
         }
-        VisLabel note = new VisLabel();
+        VisLabel note = new WrapLabel();
         t.add(button("unrest_btn_release", UnrestRequests.Answer.RELEASE, game, r, letter, messages, refresh, note));
         t.add(button("unrest_btn_terms", UnrestRequests.Answer.TERMS, game, r, letter, messages, refresh, note));
         t.add(button("unrest_btn_promise", UnrestRequests.Answer.PROMISE, game, r, letter, messages, refresh, note));

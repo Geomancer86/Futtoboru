@@ -1,0 +1,29 @@
+{
+  "description": "W-05 (WORLD_SETTINGS 4.4): the constants of Living History meetings. Levels are 0..1 with 0.5 = the era baseline (PressureLedger). All placeholder (D30): no tuning until playtesters complain.",
+  "formation": 0.60,
+  "urgent": 0.80,
+  "streakMonths": 3,
+  "streakWindow": 12,
+  "streakWindowMonths": 10,
+  "boundSeasons": 8,
+  "lawsPerBodyYear": 3,
+  "returnBonus": 0.05,
+  "voteBand": 0.25,
+  "ownState": 0.10,
+  "conservatism": 0.05,
+  "narrowly": 0.05,
+  "purchaseLagMonths": 24,
+  "roughPlayEase": 0.5,
+  "outlook": {
+    "fa": {"injuries": 0.05, "crowd-safety": 0.05, "scoring": 0.0, "competitiveness": -0.05},
+    "sfa": {"injuries": 0.0, "crowd-safety": 0.05, "scoring": 0.05, "competitiveness": 0.05},
+    "faw": {"injuries": 0.05, "crowd-safety": 0.0, "scoring": 0.0, "competitiveness": 0.0},
+    "ifa": {"injuries": 0.0, "crowd-safety": 0.0, "scoring": -0.05, "competitiveness": 0.0}
+  },
+  "outlookNote": "W-07 placeholders (D30): each association's era lean per pressure word, added to the support; + favours a law on that word, - resists it.",
+  "confidence": "placeholder",
+  "sources": [
+    "docs/design/WORLD_SETTINGS.md section 4.4",
+    "docs/ROADMAP.md D63 Q3 (8 seasons, 3 laws per body per year)"
+  ]
+}

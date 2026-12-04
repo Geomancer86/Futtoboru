@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -79,7 +80,7 @@ public class CandidatesScreenTable extends VisTable {
         SaveGame save = game.getSession().getGame();
         RecruitmentData data = game.getSession().database().getRecruitmentData();
         if (currentClub == null || save == null || data == null || data.getPools().isEmpty()) {
-            this.add(new VisLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
@@ -90,15 +91,15 @@ public class CandidatesScreenTable extends VisTable {
         }
         PoolRegion region = data.getPools().get(regionId);
 
-        VisLabel title = new VisLabel(LanguageModLoader.format("candidates_title", region.name()));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("candidates_title", region.name()));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
 
-        VisLabel hint = new VisLabel(text("candidates_hint"));
+        VisLabel hint = new WrapLabel(text("candidates_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
-        VisLabel pickHint = new VisLabel(text("candidates_pick_hint"));
+        VisLabel pickHint = new WrapLabel(text("candidates_pick_hint"));
         pickHint.setWrap(true);
         pickHint.setColor(UiTheme.color("text.muted"));
         this.add(pickHint).left().width(UiTheme.size("text.wrap")).row();
@@ -107,7 +108,7 @@ public class CandidatesScreenTable extends VisTable {
         this.add(help).left().padBottom(UiTheme.space("sm")).row();
 
         VisTable top = new VisTable(true);
-        top.add(new VisLabel(text("candidates_region"))).left();
+        top.add(new WrapLabel(text("candidates_region"))).left();
         VisSelectBox<String> box = new VisSelectBox<>();
         Array<String> names = new Array<>();
         for (PoolRegion r : regions) {
@@ -127,7 +128,7 @@ public class CandidatesScreenTable extends VisTable {
         });
         top.add(box).left();
         List<Candidate> men = CandidatePools.inRegion(save, regionId);
-        VisLabel count = new VisLabel(LanguageModLoader.format("candidates_count", men.size()));
+        VisLabel count = new WrapLabel(LanguageModLoader.format("candidates_count", men.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
@@ -217,7 +218,7 @@ public class CandidatesScreenTable extends VisTable {
         }
         rows.row();
         if (men.isEmpty()) {
-            rows.add(new VisLabel(text("candidates_empty"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("candidates_empty"))).colspan(headers.length).left();
             return;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
@@ -237,7 +238,7 @@ public class CandidatesScreenTable extends VisTable {
             list.add(i.ref());
         }
         if (list.isEmpty() && controls.filtering()) {
-            rows.add(new VisLabel(text("candidates_filter_none"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("candidates_filter_none"))).colspan(headers.length).left();
             return;
         }
         for (Row r : list) {
@@ -247,12 +248,12 @@ public class CandidatesScreenTable extends VisTable {
             CandidateOpinions.Verdict v = r.v();
             VisTable rec = new VisTable();
             if (v.recommended()) {
-                VisLabel mark = new VisLabel(text("candidates_recommended"));
+                VisLabel mark = new WrapLabel(text("candidates_recommended"));
                 mark.setColor(UiTheme.color("state.positive"));
                 rec.add(mark).left().row();
             }
             if (r == pick) {
-                VisLabel best = new VisLabel(text("candidates_best"));
+                VisLabel best = new WrapLabel(text("candidates_best"));
                 best.setColor(UiTheme.color("accent"));
                 rec.add(best).left();
             }
@@ -279,23 +280,23 @@ public class CandidatesScreenTable extends VisTable {
             nameLine.add(report).left();
             who.add(nameLine).left().row();
             String plays = c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
-            VisLabel where = new VisLabel(origin(c, person) + " - " + plays);
+            VisLabel where = new WrapLabel(origin(c, person) + " - " + plays);
             where.setWrap(true);
             where.setColor(UiTheme.color("text.secondary"));
             who.add(where).left().width(UiTheme.size("col.wide")).row();
             // REC-READ: why he is in the list and the next step (Add, then watch, try, offer from the Shortlist)
             boolean onList = r.entry() != null && r.entry().isListed();
             RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, onList, today));
-            VisLabel step = new VisLabel(RecruitmentSteps.line(
+            VisLabel step = new WrapLabel(RecruitmentSteps.line(
                     RecruitmentSteps.whyCandidateKey(v.recommended(), r.favoured(), v.tipped()), next));
             step.setWrap(true);
             step.setName("rec-read-step");
             step.setColor(UiTheme.color("text.secondary"));
             who.add(step).left().width(UiTheme.size("col.wide")).row();
             rows.add(who).left().top().minWidth(UiTheme.size("col.wide"));
-            rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-"))
+            rows.add(new WrapLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-"))
                     .left().top();
-            rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
+            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                     .left().top();
             // PT-C04: what the trainer thinks (level, how sure, period words)
             // PT1-04: his level in strong type, then how sure and his words, then the word and stars per area (as
@@ -317,26 +318,26 @@ public class CandidatesScreenTable extends VisTable {
                 trainer.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
                         .padTop(UiTheme.space("xxs")).row();
             } else {
-                VisLabel unseen = new VisLabel(CandidateSourcesText.trainerLevel(v.trainer()));
+                VisLabel unseen = new WrapLabel(CandidateSourcesText.trainerLevel(v.trainer()));
                 unseen.setColor(UiTheme.color("text.muted"));
                 trainer.add(unseen).left().row();
             }
             // D46: each judge's words, his stars under them (as sure as his own view)
             for (CandidateOpinions.Judge j : r.judges()) {
-                VisLabel said = new VisLabel(CandidateSourcesText.judgeLine(j));
+                VisLabel said = new WrapLabel(CandidateSourcesText.judgeLine(j));
                 said.setWrap(true);
                 trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).padTop(UiTheme.space("xxs")).row();
                 trainer.add(PerceptionCard.stars(CandidateSourcesText.judgeStars(j))).left().row();
             }
             String doubt = CandidateSourcesText.disagreeLine(r.judges());
             if (!doubt.isEmpty()) {
-                VisLabel said = new VisLabel(doubt);
+                VisLabel said = new WrapLabel(doubt);
                 said.setWrap(true);
                 trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).row();
             }
             rows.add(trainer).left().top().width(UiTheme.size("col.candidate.trainer"));
             // what the committee favours
-            VisLabel committee = new VisLabel(CandidateSourcesText.committeeLine(v.committee())
+            VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
                     + (r.favoured() ? "\n" + text("opinion_favours") : ""));
             committee.setWrap(true);
             if (v.committee().wage() == CandidateOpinions.Wage.OVER) {
@@ -346,14 +347,14 @@ public class CandidatesScreenTable extends VisTable {
             rows.add(committee).left().top().width(UiTheme.size("col.label"));
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
-            VisLabel tip = new VisLabel(v.tipped() ? CandidateSourcesText.suggestedBy(entry)
+            VisLabel tip = new WrapLabel(v.tipped() ? CandidateSourcesText.suggestedBy(entry)
                     : text("candidates_no_tip"));
             tip.setWrap(true);
             rows.add(tip).left().top().width(UiTheme.size("col.long"));
             // R-05: on the shortlist, or Add; PT-C04b: Compare
             VisTable actions = new VisTable(true);
             if (entry != null && entry.isListed()) {
-                VisLabel listed = new VisLabel(text("candidates_listed"));
+                VisLabel listed = new WrapLabel(text("candidates_listed"));
                 listed.setColor(UiTheme.color("text.secondary"));
                 actions.add(listed).left();
             } else {

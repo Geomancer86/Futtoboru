@@ -57,6 +57,9 @@ public final class ReplyMarks {
         if (FriendlyArranger.MESSAGE_INVITATION.equals(type)) {
             return !stillProposed(game, m.getActionData()) || counterPending(game, m.getActionData()); // FC-01b: a counter is a reply for now
         }
+        if (com.rndmodgames.futtoboru.engine.cup.CharityCups.MSG_INVITATION.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.cup.CharityCups.answered(game, m); // CHARITY-01: accept / decline
+        }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
                 if (m.getId() != null && m.getId().equals(a.getLetter())) {
@@ -101,6 +104,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.answered(game, m); // DEL-01a
         }
+        if (com.rndmodgames.futtoboru.engine.era.Delegate.MSG_BRIEF.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.era.Delegate.answered(game, m); // W-13: every motion answered
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }
@@ -116,8 +122,10 @@ public final class ReplyMarks {
             return com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.answered(game, m); // TRN-01: a trainer is engaged
         }
         if (type.startsWith(Preseason.MSG_PREFIX)) {
+            // playtest 4 Dec, bug 5: answered the moment the action is done, not only at the next day's clearing
+            // (Continue stops on an unanswered letter, so the day never came)
             return game.getPreseason().getCleared().contains(type.substring(Preseason.MSG_PREFIX.length())
-                    .toLowerCase(java.util.Locale.ROOT));
+                    .toLowerCase(java.util.Locale.ROOT)) || Preseason.doneNow(game, type);
         }
         return Boolean.TRUE.equals(m.getIsRead());
     }

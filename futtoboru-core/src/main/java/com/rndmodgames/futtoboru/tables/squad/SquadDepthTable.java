@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Comparator;
 import java.util.EnumMap;
 import java.util.List;
@@ -75,12 +76,12 @@ public class SquadDepthTable extends VisTable {
         clearChildren();
         top().left();
         if (club == null || club.getPlayers() == null || club.getPlayers().isEmpty()) {
-            add(new VisLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).left();
+            add(new WrapLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).left();
             return;
         }
 
         add(Cards.titleLabel(LanguageModLoader.getValue("squad_depth_title"))).left().row();
-        VisLabel intro = new VisLabel(LanguageModLoader.getValue("squad_depth_intro"));
+        VisLabel intro = new WrapLabel(LanguageModLoader.getValue("squad_depth_intro"));
         intro.setColor(UiTheme.color("text.secondary"));
         intro.setWrap(true);
         add(intro).left().width(UiTheme.size("text.wrap")).padBottom(UiTheme.space("sm")).row();
@@ -121,7 +122,7 @@ public class SquadDepthTable extends VisTable {
         card.addSeparator().padBottom(UiTheme.space("xxs")).row();
 
         int need = placesInShape(line);
-        VisLabel count = new VisLabel(LanguageModLoader.format("squad_depth_count", men.size(), need));
+        VisLabel count = new WrapLabel(LanguageModLoader.format("squad_depth_count", men.size(), need));
         count.setColor(UiTheme.color("text.secondary"));
         card.add(count).left().row();
 
@@ -138,7 +139,7 @@ public class SquadDepthTable extends VisTable {
             colour = "state.warning";
         }
         if (cueKey != null) {
-            VisLabel cue = new VisLabel(LanguageModLoader.format(cueKey, need));
+            VisLabel cue = new WrapLabel(LanguageModLoader.format(cueKey, need));
             cue.setColor(UiTheme.color(colour));
             cue.setWrap(true);
             cue.setName(DEPTH_LINE_CUE);
@@ -165,7 +166,7 @@ public class SquadDepthTable extends VisTable {
         VisTable card = Cards.card();
         card.add(Cards.titleLabel(LanguageModLoader.getValue("squad_depth_unplaced_title"))).left().row();
         card.addSeparator().padBottom(UiTheme.space("xxs")).row();
-        VisLabel note = new VisLabel(LanguageModLoader.getValue("squad_depth_unplaced_note"));
+        VisLabel note = new WrapLabel(LanguageModLoader.getValue("squad_depth_unplaced_note"));
         note.setColor(UiTheme.color("text.secondary"));
         note.setWrap(true);
         card.add(note).left().width(UiTheme.size("panel.list")).row();

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.ui.shell;
 
 import java.util.IdentityHashMap;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Map;
 import java.util.function.IntConsumer;
 
@@ -788,7 +789,7 @@ public final class ShellSkin implements Disposable {
 
     /** a heading: the text in the heading font and the accent, a thin rule fading to the right */
     public Table heading(String title) {
-        Label label = new Label(title, headingStyle);
+        Label label = new WrapLabel(title, headingStyle);
         Image line = new Image(rule, Scaling.stretch);
         Table heading = new Table();
         heading.add(label).left().padRight(12);
@@ -800,7 +801,7 @@ public final class ShellSkin implements Disposable {
     public Table spaced(String word, LabelStyle style, float gap) {
         Table table = new Table();
         for (int i = 0; i < word.length(); i++) {
-            table.add(new Label(String.valueOf(word.charAt(i)), style)).padRight(i < word.length() - 1 ? gap : 0);
+            table.add(new WrapLabel(String.valueOf(word.charAt(i)), style)).padRight(i < word.length() - 1 ? gap : 0);
         }
         return table;
     }
@@ -875,7 +876,7 @@ public final class ShellSkin implements Disposable {
         if (frame != null) {
             tag.setBackground(frame);
         }
-        tag.add(new Label(word, danger ? smallDangerStyle : smallAccentStyle));
+        tag.add(new WrapLabel(word, danger ? smallDangerStyle : smallAccentStyle));
         return tag;
     }
 
@@ -886,7 +887,7 @@ public final class ShellSkin implements Disposable {
     public Table badge(String initials, LabelStyle style, float size) {
         Table badge = new Table();
         badge.setBackground(this.badge);
-        Label label = new Label(initials == null ? "" : initials, style);
+        Label label = new WrapLabel(initials == null ? "" : initials, style);
         float scale = badgeFontScale(label.getPrefWidth(), size);
         if (scale < 1f) {
             // relative to the font's own scale (1/UI scale for a FreeType font): an absolute 0.8 would draw it 2x at 200%

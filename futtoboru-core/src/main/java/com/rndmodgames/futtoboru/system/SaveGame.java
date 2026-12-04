@@ -75,6 +75,9 @@ public class SaveGame implements Serializable {
      */
     private List<Competition> allCups = new ArrayList<>();
     private List<Competition> allLeagues = new ArrayList<>();
+
+    /** CHARITY-01: the charity cups of the seasons played (their Competitions are in {@link #allCups}); null in an older save. */
+    private List<com.rndmodgames.futtoboru.data.CharityRecord> charityRecords;
     
     private Boolean isSaved = false; // default to unsaved game
     
@@ -277,6 +280,28 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
     private java.util.Map<String, String> world = new java.util.TreeMap<>();
+    /**
+     * W-03: the game's era schedule, event id to its date in force ({@code yyyy-mm-dd}) or {@code pending} (held out);
+     * empty in Historical and older saves (optional, no version step). Read through {@code engine.era.EraSchedule}.
+     */
+    private java.util.Map<String, String> eraSchedule = new java.util.TreeMap<>();
+    /** W-03: how each scheduled event came into force, id to "{@code yyyy-mm-dd how}" (historical, vote, sandbox). */
+    private java.util.Map<String, String> eraLedger = new java.util.TreeMap<>();
+    /** W-04: the pressure ledger, word to its last monthly levels (0-100, comma separated, oldest first); empty = not written. */
+    private java.util.Map<String, String> pressureLedger = new java.util.TreeMap<>();
+    /**
+     * W-05: the meeting log, "{@code yyyy-mm-dd body}" to that meeting's motions ("{@code id=passed 3/4;id=failed
+     * 1/4}"); empty in Historical and older saves (optional). Read through {@code engine.era.Meetings}.
+     */
+    private java.util.Map<String, String> meetingLog = new java.util.TreeMap<>();
+    /**
+     * W-13: the club delegate's book (engine/era/Delegate): the player's votes ("vote yyyy body event" to FOR, AGAINST
+     * or ABSTAIN), the motion tabled each year ("table yyyy"), letters sent and the ceremonial minutes. Empty when
+     * no meeting has come; optional in saves.
+     */
+    private java.util.Map<String, String> delegateBook = new java.util.TreeMap<>();
+    /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
+    private Integer delegateStanding;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -443,6 +468,75 @@ public class SaveGame implements Serializable {
 
     public void setWorld(java.util.Map<String, String> world) {
         this.world = world;
+    }
+
+    /** W-03: the era schedule (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getEraSchedule() {
+        if (eraSchedule == null) {
+            eraSchedule = new java.util.TreeMap<>();
+        }
+        return eraSchedule;
+    }
+
+    public void setEraSchedule(java.util.Map<String, String> eraSchedule) {
+        this.eraSchedule = eraSchedule;
+    }
+
+    /** W-05: the meeting log (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getMeetingLog() {
+        if (meetingLog == null) {
+            meetingLog = new java.util.TreeMap<>();
+        }
+        return meetingLog;
+    }
+
+    public void setMeetingLog(java.util.Map<String, String> meetingLog) {
+        this.meetingLog = meetingLog;
+    }
+
+    /** W-13: the delegate's book (never null; empty before the first meeting letter) */
+    public java.util.Map<String, String> getDelegateBook() {
+        if (delegateBook == null) {
+            delegateBook = new java.util.TreeMap<>();
+        }
+        return delegateBook;
+    }
+
+    public void setDelegateBook(java.util.Map<String, String> delegateBook) {
+        this.delegateBook = delegateBook;
+    }
+
+    /** W-13: the delegate's Standing points, or null when never moved (read through {@code engine.era.Delegate}) */
+    public Integer getDelegateStanding() {
+        return delegateStanding;
+    }
+
+    public void setDelegateStanding(Integer delegateStanding) {
+        this.delegateStanding = delegateStanding;
+    }
+
+    /** W-03: the era ledger (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getEraLedger() {
+        if (eraLedger == null) {
+            eraLedger = new java.util.TreeMap<>();
+        }
+        return eraLedger;
+    }
+
+    /** W-04: the pressure ledger (never null; empty in Historical and older saves). Read through engine.era.PressureLedger. */
+    public java.util.Map<String, String> getPressureLedger() {
+        if (pressureLedger == null) {
+            pressureLedger = new java.util.TreeMap<>();
+        }
+        return pressureLedger;
+    }
+
+    public void setPressureLedger(java.util.Map<String, String> pressureLedger) {
+        this.pressureLedger = pressureLedger;
+    }
+
+    public void setEraLedger(java.util.Map<String, String> eraLedger) {
+        this.eraLedger = eraLedger;
     }
 
     /** DELEG-01: the standing delegation policies of every club (never null; empty in older saves) */
@@ -926,6 +1020,14 @@ public class SaveGame implements Serializable {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /** CHARITY-01: the charity cup records, made on first use (an older save has none). */
+    public List<com.rndmodgames.futtoboru.data.CharityRecord> getCharityRecords() {
+        if (charityRecords == null) {
+            charityRecords = new ArrayList<>();
+        }
+        return charityRecords;
     }
 
     public List<Competition> getAllCups() {

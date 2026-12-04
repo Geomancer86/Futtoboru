@@ -88,6 +88,8 @@ public class Match implements Serializable {
     private String awayTravel;
     /** TRAVEL-01: what the away side's journey cost, pence; null until it was made (kick-off) */
     private Integer awayTravelPence;
+    /** PRESS-01: the guarantee, pence, the host paid a famous side to come; null for any other match */
+    private Integer guaranteePence;
     /** TRAVEL-01: minutes the away side came in late (0: on time); null until the journey was made */
     private Integer awayLateMinutes;
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
@@ -235,6 +237,9 @@ public class Match implements Serializable {
 
     /** POST-01: why it was last called off ("frost" or "flood"); null: never postponed. */
     private String postponedWhy;
+
+    /** CHARITY-01: the charity a charity cup match's gate goes to (its name); null: an ordinary match. */
+    private String charity;
 
     /** WEATHER-01: played on a frozen or waterlogged ground the secretary chose to play on: more knocks, a smaller gate. */
     private Boolean groundRisk;
@@ -404,6 +409,14 @@ public class Match implements Serializable {
 
     public void setAwayTravelPence(Integer awayTravelPence) {
         this.awayTravelPence = awayTravelPence;
+    }
+
+    public Integer getGuaranteePence() {
+        return guaranteePence;
+    }
+
+    public void setGuaranteePence(Integer guaranteePence) {
+        this.guaranteePence = guaranteePence;
     }
 
     public Integer getAwayLateMinutes() {
@@ -848,6 +861,14 @@ public class Match implements Serializable {
 
     public void setPostponements(Integer postponements) {
         this.postponements = postponements;
+    }
+
+    public String getCharity() {
+        return charity;
+    }
+
+    public void setCharity(String charity) {
+        this.charity = charity;
     }
 
     public String getPostponedWhy() {

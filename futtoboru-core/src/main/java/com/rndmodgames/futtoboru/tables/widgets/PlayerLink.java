@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.widgets;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -26,7 +27,7 @@ public class PlayerLink extends EntityLink {
     /** a link that opens {@code player}'s detail page through {@code menu}; a null player or menu makes plain text */
     public static VisLabel to(MainMenuManager menu, Player player, String text) {
         if (menu == null || player == null) {
-            return new VisLabel(text == null ? "" : text);
+            return new WrapLabel(text == null ? "" : text);
         }
         return EntityLink.mention(menu, menu.futtoboru(), player, text);
     }

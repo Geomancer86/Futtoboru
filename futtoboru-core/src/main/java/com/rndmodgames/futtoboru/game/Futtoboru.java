@@ -355,6 +355,7 @@ public class Futtoboru extends Game {
         Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
         awaitAutosave();
         session.setGame(null);
+        com.rndmodgames.futtoboru.engine.era.EraRules.useGame(null);
         if (worldSeed != null) {
             setSeed(worldSeed);
             Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
@@ -653,6 +654,8 @@ public class Futtoboru extends Game {
 
     public void setCurrentGame(SaveGame currentGame) {
         session.setGame(currentGame);
+        // W-03: the era rules follow this game's own schedule (none in Historical)
+        com.rndmodgames.futtoboru.engine.era.EraRules.useGame(currentGame);
         // the game keeps the seed its database and play are drawn from, so a save can restore it (P2-5)
         if (currentGame != null && currentGame.getSeed() == null) {
             currentGame.setSeed(getSeed());

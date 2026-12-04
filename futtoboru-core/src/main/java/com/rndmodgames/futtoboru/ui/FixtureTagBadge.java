@@ -39,7 +39,7 @@ public final class FixtureTagBadge {
         VisTable pill = new VisTable();
         pill.add(new Image(fill(tag.colorToken()))).size(UiTheme.size("preview.swatch"))
                 .padRight(UiTheme.space("xxs"));
-        VisLabel word = new VisLabel(LanguageModLoader.getValue(tag.wordKey()), UiTheme.style("label.small"));
+        VisLabel word = new WrapLabel(LanguageModLoader.getValue(tag.wordKey()), UiTheme.style("label.small"));
         word.setColor(UiTheme.color(tag.colorToken()));
         word.setEllipsis(true);
         word.setAlignment(Align.left);

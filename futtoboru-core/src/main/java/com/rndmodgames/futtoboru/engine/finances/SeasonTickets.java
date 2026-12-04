@@ -9,11 +9,16 @@ import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubEconomy;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.club.ClubStature;
+import com.rndmodgames.futtoboru.engine.cup.CharityCupData;
+import com.rndmodgames.futtoboru.engine.fans.Supporters;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.season.AnnualMeeting;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -48,6 +53,10 @@ public final class SeasonTickets {
     public static final String WHY_GOOD = "ticket_why_good_season";
     public static final String WHY_POOR = "ticket_why_poor_season";
     public static final String WHY_CHOSEN = "ticket_why_chosen";
+    /** CHARITY-01: supporters' mood causes of the price against the club's stature. */
+    public static final String CAUSE_DEAR = "tickets_dear";
+    public static final String CAUSE_CHEAP = "tickets_cheap";
+    public static final String MSG_REFUND = "SEASON_TICKET_REFUND";
 
     /** A proposed price and why (a {@code ticket_why_*} key). */
     public record Proposal(int pence, String why) {
@@ -151,10 +160,21 @@ public final class SeasonTickets {
      * @return the clubs that sold tickets
      */
     public static int bookAll(SaveGame game, int season, LocalDateTime now) {
+        return bookAll(game, season, now, null, null);
+    }
+
+    /**
+     * {@link #bookAll(SaveGame, int, LocalDateTime)} with the era's data (CHARITY-01): the matches besides the League's
+     * the tickets admit their holders to, the refund owed to the holders of the season just ended for home League
+     * matches postponed ({@link #refund}), and the supporters' view of the price against the club's stature
+     * ({@link #moodDelta}). Without data the defaults of {@link CharityCupData#DEFAULTS} apply.
+     */
+    public static int bookAll(SaveGame game, int season, LocalDateTime now, GameData data, MessageManager messages) {
         int sold = 0;
         if (game == null || now == null) {
             return sold;
         }
+        CharityCupData.Rules rules = CharityCupData.rules(data, season + 1);
         for (Club club : game.getAllClubs()) {
             AnnualMeetingRecord r = club != null ? AnnualMeeting.find(game, club.getId(), season) : null;
             if (r == null || r.getSeasonTicketPence() == null) {
@@ -165,13 +185,20 @@ public final class SeasonTickets {
                 continue; // booked once
             }
             int pence = r.getSeasonTicketPence();
-            int holders = holders(club, ClubEconomies.of(game, club, now.toLocalDate()), pence);
+            ClubEconomy economy = ClubEconomies.of(game, club, now.toLocalDate());
+            int holders = holders(club, economy, pence);
             if (choice == null) {
                 choice = new AdmissionChoice();
                 club.setAdmissionChoice(choice);
             }
+            refund(game, club, choice, season, rules, now, messages); // the season just ended, before its tickets go
             choice.setTickets(season + 1, holders, pence);
+            choice.setTicketAdmits(rules.ticketsCup(), rules.ticketsFriendly());
             Shortlists.receive(club, money(holders, pence), now);
+            int delta = moodDelta(rules, pence, usualPence(economy), ClubStature.points(club));
+            if (holders > 0 && delta != 0) {
+                Supporters.shift(club, now, delta, delta < 0 ? CAUSE_DEAR : CAUSE_CHEAP);
+            }
             sold++;
         }
         Log.info(Log.ENGINE_GAME, "SeasonTickets", sold + " clubs sold season tickets for " + (season + 1));
@@ -188,14 +215,95 @@ public final class SeasonTickets {
         return choice.getTicketHolders();
     }
 
-    /** The holders who pass the gate of {@code match} free: a League match at the club's own ground; else 0. */
+    /**
+     * The holders who pass the gate of {@code match} free: a League match at the club's own ground; since CHARITY-01
+     * also a home cup match, or a home friendly, when the era's flags at the sale said the tickets admit to them
+     * ({@link AdmissionChoice#isTicketsCup}). The gate of a charity cup match is the charity's, so its holders pay.
+     */
     public static int holdersAt(Club club, Match match) {
         if (club == null || club.getId() == null || match == null || match.getMatchType() == null
-                || match.getMatchType() != Match.LEAGUE_MATCH || !club.getId().equals(match.getHomeClubId())
-                || match.getVenue() != null || match.getMatchDateTime() == null) {
+                || !club.getId().equals(match.getHomeClubId()) || match.getVenue() != null
+                || match.getMatchDateTime() == null) {
             return 0;
         }
-        return holdersFor(club, match.getMatchDateTime().toLocalDate());
+        int type = match.getMatchType();
+        AdmissionChoice choice = club.getAdmissionChoice();
+        boolean admits = type == Match.LEAGUE_MATCH
+                || (type == Match.CUP_MATCH && match.getCharity() == null && choice != null && choice.isTicketsCup())
+                || (type == Match.FRIENDLY_MATCH && choice != null && choice.isTicketsFriendly());
+        return admits ? holdersFor(club, match.getMatchDateTime().toLocalDate()) : 0;
+    }
+
+    /**
+     * CHARITY-01: how the supporters take the price against what the club's stature would bear: the fair price is the
+     * usual one scaled from 0.75 (a small club) to 1.25 (the greatest). Over {@code dearPct} of it they are sourer
+     * ({@code -moodDear}), under {@code cheapPct} of it they are pleased ({@code +moodCheap}), else no change.
+     */
+    public static int moodDelta(CharityCupData.Rules rules, int pence, int usualPence, double statureBand) {
+        double fair = usualPence * (0.75 + 0.5 * Math.max(0, Math.min(100, statureBand)) / 100.0);
+        if (fair <= 0) {
+            return 0;
+        }
+        double pct = 100.0 * pence / fair;
+        return pct > rules.dearPct() ? -rules.moodDear() : pct < rules.cheapPct() ? rules.moodCheap() : 0;
+    }
+
+    /**
+     * CHARITY-01: the holders of the season just ended are owed part of their price back when many home League matches
+     * were postponed (frost, flood): {@code refundSharePct} per cent for each postponed match from the
+     * {@code refundAfter}-th, to {@code refundCapPct}. The club pays it (an expense), the manager's club is told.
+     *
+     * @return the pounds refunded (zero when none)
+     */
+    public static BigDecimal refund(SaveGame game, Club club, AdmissionChoice choice, int season,
+            CharityCupData.Rules rules, LocalDateTime now, MessageManager messages) {
+        if (choice == null || choice.getTicketSeason() == null || choice.getTicketSeason() != season
+                || choice.getTicketHolders() <= 0 || choice.getTicketPence() == null) {
+            return BigDecimal.ZERO;
+        }
+        int postponed = postponedHome(club, season);
+        if (postponed < rules.refundAfter()) {
+            return BigDecimal.ZERO;
+        }
+        double pct = Math.min(rules.refundCapPct(), rules.refundSharePct() * (postponed - rules.refundAfter() + 1));
+        BigDecimal paid = money(choice.getTicketHolders(), choice.getTicketPence())
+                .multiply(BigDecimal.valueOf(pct / 100.0)).setScale(2, java.math.RoundingMode.HALF_UP);
+        if (paid.signum() <= 0) {
+            return BigDecimal.ZERO;
+        }
+        club.setClubBalance(club.getClubBalance().subtract(paid));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(paid));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(paid));
+        if (messages != null && game != null && club == game.getCurrentClub()) {
+            com.rndmodgames.futtoboru.data.Message m = new com.rndmodgames.futtoboru.data.Message();
+            m.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.SYSTEM);
+            m.setMessageType(MSG_REFUND);
+            m.setPriority(com.rndmodgames.futtoboru.data.MessagePriority.NORMAL);
+            m.setTitle(LanguageModLoader.getValue("tickets_refund_title"));
+            m.setPlainTextMessage(LanguageModLoader.format("tickets_refund_body", postponed, choice.getTicketHolders(),
+                    Money.format(paid)));
+            m.setIsRead(false);
+            m.setIsDeleted(false);
+            messages.deliverMessage(m);
+        }
+        return paid;
+    }
+
+    /** Home League matches of {@code club} in the engagement season {@code season} that were postponed at least once. */
+    static int postponedHome(Club club, int season) {
+        int n = 0;
+        for (java.util.List<Match> list : java.util.Arrays.asList(club.getPlayedMatches(), club.getScheduledMatches())) {
+            for (Match m : list == null ? java.util.List.<Match>of() : list) {
+                if (m != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
+                        && club.getId() != null && club.getId().equals(m.getHomeClubId())
+                        && m.getPostponements() != null && m.getPostponements() > 0 && m.getMatchDateTime() != null
+                        && com.rndmodgames.futtoboru.engine.contracts.ContractCalendar
+                                .seasonOf(m.getMatchDateTime().toLocalDate()) == season) {
+                    n++;
+                }
+            }
+        }
+        return n;
     }
 
     /** The holders who would have bought a ticket on a selling day: an even share a day, the rest on the day itself. */

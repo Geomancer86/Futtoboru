@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
@@ -146,7 +147,7 @@ public class TeamSheetEditor extends VisTable {
         clearChildren();
         top().left();
         if (club == null || sheet == null) {
-            add(new VisLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).left();
+            add(new WrapLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).left();
             return;
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
@@ -155,33 +156,33 @@ public class TeamSheetEditor extends VisTable {
         // shape, style and captain with the warnings on the right
         VisTable tactics = card("team_sheet_tactics_heading");
         VisTable head = new VisTable(true);
-        head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_shape")),
+        head.add(UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_shape")),
                 sheet.getShape().tipKey())).left().width(UiTheme.size("col.number"));
-        head.add(editable ? shapeBox() : UiTooltips.tip(new VisLabel(sheet.getShape().label()),
+        head.add(editable ? shapeBox() : UiTooltips.tip(new WrapLabel(sheet.getShape().label()),
                 sheet.getShape().tipKey())).left().width(UiTheme.size("col.wide"));
         head.row();
-        head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_style")),
+        head.add(UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_style")),
                 sheet.getStyle().tipKey())).left().width(UiTheme.size("col.number"));
-        head.add(editable ? styleBox() : UiTooltips.tip(new VisLabel(LanguageModLoader.getValue(
+        head.add(editable ? styleBox() : UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue(
                 sheet.getStyle().labelKey())), sheet.getStyle().tipKey())).left().width(UiTheme.size("col.wide"));
         head.row();
-        head.add(new VisLabel(LanguageModLoader.getValue("team_sheet_captain"))).left().width(UiTheme.size("col.number"));
+        head.add(new WrapLabel(LanguageModLoader.getValue("team_sheet_captain"))).left().width(UiTheme.size("col.number"));
         Player captain = sheet.getCaptainId() != null ? squad.get(sheet.getCaptainId()) : null;
-        head.add(editable ? captainBox(squad) : new VisLabel(captain != null ? name(captain) : "-")).left()
+        head.add(editable ? captainBox(squad) : new WrapLabel(captain != null ? name(captain) : "-")).left()
                 .width(UiTheme.size("col.wide"));
         head.row();
         // MATCH-05: the penalty man, only under laws that have the kick
         if (showsPenaltyTaker()) {
-            head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_penalty_taker")),
+            head.add(UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_penalty_taker")),
                     "tip_team_sheet_penalty_taker")).left().width(UiTheme.size("col.number"));
             Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(sheet, squad);
-            head.add(editable ? penaltyBox(squad) : new VisLabel(taker != null ? name(taker) : "-")).left()
+            head.add(editable ? penaltyBox(squad) : new WrapLabel(taker != null ? name(taker) : "-")).left()
                     .width(UiTheme.size("col.wide"));
             head.row();
         }
         // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
         if (editable) {
-            head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_fill_by")),
+            head.add(UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_fill_by")),
                     "tip_team_sheet_fill_by")).left().width(UiTheme.size("col.number"));
             head.add(modeBox()).left().width(UiTheme.size("col.wide"));
             head.row();
@@ -278,8 +279,8 @@ public class TeamSheetEditor extends VisTable {
         // the places
         VisTable eleven = card("team_sheet_selected_heading");
         VisTable places = new VisTable(true);
-        places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_place"))).left().width(UiTheme.size("col.long"));
-        places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_man"))).left().width(UiTheme.size("col.wide"));
+        places.add(new WrapLabel(LanguageModLoader.getValue("team_sheet_place"))).left().width(UiTheme.size("col.long"));
+        places.add(new WrapLabel(LanguageModLoader.getValue("team_sheet_man"))).left().width(UiTheme.size("col.wide"));
         places.add(UiTooltips.header("team_sheet_pos", "tip_team_sheet_pos")).left().width(UiTheme.size("col.short"));
         places.add(UiTooltips.header("team_sheet_condition", "tip_team_sheet_condition")).left()
                 .width(UiTheme.size("col.number"));
@@ -291,12 +292,12 @@ public class TeamSheetEditor extends VisTable {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Position slot = sheet.position(s);
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
-            places.add(new VisLabel(LanguageModLoader.getValue(slot.labelKey()))).left();
+            places.add(new WrapLabel(LanguageModLoader.getValue(slot.labelKey()))).left();
             if (editable) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
                 VisLabel man = p != null ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))
-                        : new VisLabel("-");
+                        : new WrapLabel("-");
                 if (p == null) {
                     man.setColor(UiTheme.color("text.muted"));
                 }
@@ -306,8 +307,8 @@ public class TeamSheetEditor extends VisTable {
             places.add(condition(p)).left();
             places.add(spirits(p)).left();
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
-            places.add(isCaptain ? UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
-                    "tip_team_sheet_captain_mark") : new VisLabel("")).left();
+            places.add(isCaptain ? UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
+                    "tip_team_sheet_captain_mark") : new WrapLabel("")).left();
             places.add(unavailableMark(p)).left();
             if (p != null && com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData, p.getPerson())) { // FILLER-MARK
                 places.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).left();
@@ -343,7 +344,7 @@ public class TeamSheetEditor extends VisTable {
             restRows.row();
         }
         if (rest.isEmpty()) {
-            VisLabel none = new VisLabel("-");
+            VisLabel none = new WrapLabel("-");
             none.setColor(UiTheme.color("text.muted"));
             restRows.add(none).left();
         }
@@ -368,6 +369,11 @@ public class TeamSheetEditor extends VisTable {
                     onChange.run();
                 }
             }).withGame(game)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+            // XI2-FR: friendlies for the second eleven (arrange, cancel, how the reserves looked)
+            if (game != null && game.getGameDate() != null) {
+                row();
+                add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+            }
         }
     }
 
@@ -486,7 +492,7 @@ public class TeamSheetEditor extends VisTable {
         card.setBackground("button");
         card.pad(UiTheme.space("sm"));
         card.top().left();
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue(headingKey));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue(headingKey));
         heading.setFontScale(UiTheme.fontScale("subheading"));
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).left().growX();
@@ -496,7 +502,7 @@ public class TeamSheetEditor extends VisTable {
     }
 
     private static void warning(VisTable table, String text, String colour) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color(colour));
         label.setWrap(true);
         table.add(label).left().width(UiTheme.size("col.xwide"));
@@ -512,9 +518,9 @@ public class TeamSheetEditor extends VisTable {
     /** BUG-02: a red "Out" (with why in the tooltip) for a man on the sheet who cannot play, else nothing. */
     private static Actor unavailableMark(Player p) {
         if (p == null || TeamSheets.isAvailable(p)) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
-        VisLabel mark = new VisLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
+        VisLabel mark = new WrapLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
         mark.setColor(UiTheme.color("state.critical"));
         UiTooltips.tipText(mark, unavailableLine(p, TeamSheets.reasonOut(p)));
         return mark;
@@ -523,9 +529,9 @@ public class TeamSheetEditor extends VisTable {
     /** His own position, abbreviated with a tooltip; orange (and saying so) when it is not the place's. */
     private static Actor ownPosition(Player p, Position slot) {
         if (p == null || p.getPosition() == null) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(abbreviationKey(p.getPosition())));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(abbreviationKey(p.getPosition())));
         String own = LanguageModLoader.getValue(p.getPosition().labelKey());
         if (slot != null && TeamRatings.outOfPosition(p, slot)) {
             label.setColor(UiTheme.color("state.warning"));
@@ -542,9 +548,9 @@ public class TeamSheetEditor extends VisTable {
      */
     static Actor condition(Player p) {
         if (p == null) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
-        VisLabel label = new VisLabel(conditionText(p, GameOptions.showFigures()));
+        VisLabel label = new WrapLabel(conditionText(p, GameOptions.showFigures()));
         ConditionWords.Word word = ConditionWords.of(p);
         if (word == ConditionWords.Word.TIRED) {
             label.setColor(UiTheme.color("state.warning"));
@@ -566,12 +572,12 @@ public class TeamSheetEditor extends VisTable {
      */
     static Actor spirits(Player p) {
         if (p == null) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
         double s = com.rndmodgames.futtoboru.engine.morale.Spirits.of(p);
         String key = SpiritsWords.key(s);
         String word = LanguageModLoader.getValue(key);
-        VisLabel label = new VisLabel(GameOptions.showFigures() ? word + " " + Math.round(s) : word);
+        VisLabel label = new WrapLabel(GameOptions.showFigures() ? word + " " + Math.round(s) : word);
         if (key.equals("spirits_out_of_sorts")) {
             label.setColor(UiTheme.color("state.warning"));
         } else if (key.equals("spirits_sulking")) {
@@ -653,7 +659,7 @@ public class TeamSheetEditor extends VisTable {
         com.rndmodgames.futtoboru.data.Tactic active = com.rndmodgames.futtoboru.engine.tactics.TacticLibrary
                 .reconcile(club, sheet, game != null ? game.getGameDate() : null);
         String name = active.getName() != null ? active.getName() : LanguageModLoader.getValue("tac_default_name");
-        line.add(new VisLabel(LanguageModLoader.getValue("team_sheet_tactic"))).left()
+        line.add(new WrapLabel(LanguageModLoader.getValue("team_sheet_tactic"))).left()
                 .width(UiTheme.size("col.number"));
         VisTextButton open = new VisTextButton(name);
         open.setName(TACTIC_SHEET_BUTTON);
@@ -677,7 +683,13 @@ public class TeamSheetEditor extends VisTable {
                 return shape.label();
             }
         };
-        box.setItems(TeamShape.values());
+        // ERA-25: only the shapes the laws of the day allow (the W-M from 1926-27), and the sheet's own
+        java.time.LocalDate shapeDay = lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
+                ? game.getGameDate().toLocalDate() : null;
+        box.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
+                shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay.atStartOfDay())
+                        : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game), sheet.getShape()));
         box.setSelected(sheet.getShape());
         UiTooltips.tip(box, sheet.getShape().tipKey());
         box.addListener(new ChangeListener() {
@@ -768,7 +780,29 @@ public class TeamSheetEditor extends VisTable {
         return box;
     }
 
-    /** Every squad man, by line and position, then name; "-" for an empty place. */
+    /** the attribute scale's four cuts between the five words ({@code perceive_band_1..5}) */
+    private static final double[] FIT_CUTS = { 7, 11, 15, 19 };
+    private static final String[] FIT_WORDS = { "perceive_band_1", "perceive_band_2", "perceive_band_3",
+            "perceive_band_4", "perceive_band_5" };
+
+    /** Playtest bug 7: how well a man suits a place, as a rating (exact stars: the club's own man) */
+    static PerceptionStars.Rating slotStars(Player p, Position place) {
+        return PerceptionStars.exact((float) TeamRatings.inSlot(p, place));
+    }
+
+    /** Playtest bug 7: "Tom Smith (CF) - good (4 stars)" for the place; "- Injured" last for a man who cannot play */
+    static String slotChoiceLabel(Player p, Position place) {
+        String pos = p.getPosition() != null
+                ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
+        if (!TeamSheets.isAvailable(p)) {
+            return name(p) + pos + " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
+        }
+        String word = LanguageModLoader.getValue(
+                FIT_WORDS[PerceptionStars.band(TeamRatings.inSlot(p, place), FIT_CUTS) - 1]);
+        return name(p) + pos + " - " + PerceptionStars.withText(word, slotStars(p, place));
+    }
+
+    /** Every squad man, best for the place first, then by name; "-" for an empty place. */
     private VisSelectBox<Choice> manBox(int slot, Map<Long, Player> squad) {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
         // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
@@ -776,18 +810,17 @@ public class TeamSheetEditor extends VisTable {
         if (current != null && !men.contains(current)) {
             men.add(current);
         }
-        men.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+        // playtest bug 7: best for THIS place first (men who cannot play last), each with his word and stars here
+        Position place = sheet.position(slot);
+        men.sort(Comparator.comparing((Player p) -> !TeamSheets.isAvailable(p))
+                .thenComparing(Comparator.comparingDouble((Player p) -> -TeamRatings.inSlot(p, place)))
+                .thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         Array<Choice> items = new Array<>();
         Choice none = new Choice(null, "-");
         items.add(none);
         Choice selected = none;
         for (Player p : men) {
-            String pos = p.getPosition() != null
-                    ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
-            String out = TeamSheets.isAvailable(p) ? ""
-                    : " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
-            Choice c = new Choice(p.getId(), name(p) + pos + out);
+            Choice c = new Choice(p.getId(), slotChoiceLabel(p, place));
             items.add(c);
             if (p.getId().equals(sheet.getPlayerId(slot))) {
                 selected = c;

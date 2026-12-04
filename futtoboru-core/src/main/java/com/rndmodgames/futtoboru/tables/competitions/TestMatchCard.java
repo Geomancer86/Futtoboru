@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -47,7 +48,7 @@ public final class TestMatchCard {
     }
 
     private static VisLabel wrapped(String text, String colour) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setWrap(true);
         label.setColor(UiTheme.color(colour));
         return label;

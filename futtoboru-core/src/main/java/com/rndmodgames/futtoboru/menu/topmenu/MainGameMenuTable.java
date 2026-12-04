@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.menu.topmenu;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
@@ -372,11 +373,11 @@ public class MainGameMenuTable extends VisTable {
         VisTable names = new VisTable();
         names.defaults().left();
         // PT1-03: a long club name ends in "..." before the top bar runs past the window at 1280x720
-        Label titleLabel = new Label(title, skin.headingTextStyle);
+        Label titleLabel = new WrapLabel(title, skin.headingTextStyle);
         titleLabel.setEllipsis(true);
         names.add(titleLabel).minWidth(UiTheme.size("col.long")).row();
         if (club != null && owner != null) {
-            Label ownerLabel = new Label(owner, skin.smallDimStyle);
+            Label ownerLabel = new WrapLabel(owner, skin.smallDimStyle);
             ownerLabel.setEllipsis(true);
             names.add(ownerLabel).minWidth(UiTheme.size("col.short")).row();
         }
@@ -777,6 +778,9 @@ public class MainGameMenuTable extends VisTable {
         //
         Log.info(Log.UI_MENU, "LOADING MATCH RESULT SCREEN!");
 
+        if (groundCallFirst()) {
+            return;
+        }
         // MD-01e: the remembered way to follow the match; Watch opens the match screen (recorded when it ends)
         if (watchInstead()) {
             return;
@@ -804,6 +808,21 @@ public class MainGameMenuTable extends VisTable {
     private GameOptions.FollowMode followMode() {
         return GameOptions.followModeFor(GameOptions.followMode(),
                 mainMenuManager != null && mainMenuManager.canWatchMatch());
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 11): a frozen or flooded morning's ground call still unanswered comes before the
+     * match: the letter opens in the inbox with a toast and the match is not played (it used to be played as "play" and
+     * the letter read afterwards). @return true when the letter was shown instead
+     */
+    private boolean groundCallFirst() {
+        com.rndmodgames.futtoboru.data.Message call = ((Futtoboru) game).getGameEngine().openGroundCall();
+        if (call == null) {
+            return false;
+        }
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Match held: the ground call waits on an answer");
+        showStop(new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call));
+        return true;
     }
 
     /** MD-01e: Watch remembered and possible: the match screen opens; @return true when it did */
@@ -907,6 +926,9 @@ public class MainGameMenuTable extends VisTable {
      */
     public void playMatchAndContinue() {
         if (busy.busy() || autoAdvancing || playAndContinueButton.isDisabled()) {
+            return;
+        }
+        if (groundCallFirst()) {
             return;
         }
         if (watchInstead()) { // MD-01e: watched, the day goes on with Continue after the result

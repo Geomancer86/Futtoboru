@@ -33,6 +33,10 @@ public class Approach implements Serializable {
     private LocalDateTime due;
     private String status = OPEN;
     private Long letter;
+    /** RULE-FEE: from retain and transfer (1893) the fee the rival offers his club (pence), else null */
+    private Integer feePence;
+    /** RULE-FEE: the fee the secretary asks instead (pence), or null */
+    private Integer askedFeePence;
 
     public Approach() {
     }
@@ -112,6 +116,22 @@ public class Approach implements Serializable {
 
     public void setLetter(Long letter) {
         this.letter = letter;
+    }
+
+    public Integer getFeePence() {
+        return feePence;
+    }
+
+    public void setFeePence(Integer feePence) {
+        this.feePence = feePence;
+    }
+
+    public Integer getAskedFeePence() {
+        return askedFeePence;
+    }
+
+    public void setAskedFeePence(Integer askedFeePence) {
+        this.askedFeePence = askedFeePence;
     }
 
     @Override

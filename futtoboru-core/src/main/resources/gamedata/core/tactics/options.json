@@ -7,7 +7,7 @@
     "Alcock (1890), A.M. and P.M. Walters on defence",
     "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
   ],
-  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by the ECS engine (TAC-03, match.ecs.ai.TacticKnobs). One back (1-3-6) is a shape step since TAC-03. TAC-13: era gates follow era/events.json (eraFrom/eraUntil name the event; validate.py checks the seasons); later-era steps (third back, offside trap, free-kick specialist, W-M) are data only, needsEngine steps play the default on every engine until the engine can run them. The anachronism world option lifts the era gates, never needsEngine.",
+  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by the ECS engine (TAC-03, match.ecs.ai.TacticKnobs). One back (1-3-6) is a shape step since TAC-03. TAC-13: era gates follow era/events.json (eraFrom/eraUntil name the event; validate.py checks the seasons); a needsEngine step plays the default on every engine until the engine can run it (none since ERA-25); ERA-25 made the third back, the W-M and the free-kick specialist playable (ECS knobs thirdBack / freeKickSpecialist and the W_M shape; instant multipliers). The anachronism world option lifts the era gates, never needsEngine.",
   "instantCap": 0.08,
   "understanding": {
     "note": "TAC-08 (producer C5/C6/C8): familiarity and cohesion move the instant result. Neutral points are the start of a new game (the identity tactic seeded at 60 'knows it well', the first eleven's pairs at 60: the 1888 clubs had played together before the League), where everything is exactly neutral. Below: attack and defence fall (at most cap) and the form range widens; above: a small lift (at most liftCap) and a narrower range. Combined marking hangs on the backs' and half-backs' cohesion, combination passing on the forwards'. The ECS engine's numbers are AiParams/ActionParams understanding* (ticks.json tuning). Placeholders (D30).",
@@ -37,6 +37,7 @@
     "dribbleFactor",
     "extraChasers",
     "fatigueRate",
+    "freeKickSpecialist",
     "keeperThrowWeight",
     "lateralPull",
     "lineBiasM",
@@ -50,6 +51,7 @@
     "shadowWeight",
     "shortPassBiasM",
     "spreadAttack",
+    "thirdBack",
     "tossKickOff",
     "tossWindFirst",
     "wingHalfWidth"
@@ -150,19 +152,21 @@
           "counterKey": "tac_counter_shape_wm",
           "source": {
             "tag": "M",
-            "ref": "The W-M (3-2-2-3) after the 1925 offside change, about 1926 (era/events.json ifab-1925-offside-two)"
+            "ref": "The W-M (3-2-2-3), created in the mid-1920s by Herbert Chapman of Arsenal to counter the 1925 offside change (https://en.wikipedia.org/wiki/Formation_(association_football); https://en.wikipedia.org/wiki/Herbert_Chapman); most English clubs had it by the late 1930s"
           },
+          "shape": "W_M",
           "fromSeason": 1926,
           "gateKey": "tac_why_wm",
-          "needsEngine": true,
-          "note": "later-era placeholder: no TeamShape for it yet, so a tactic cannot choose it (needs the engine's body shape)",
+          "note": "ERA-25: the 2-3-5's eleven places with the centre-half as a third back (knob thirdBack: back line, takes the centre forward, full backs on the wingers) and the inside forwards and wing halves making the square behind three forwards (ECS shape W_M). Gate 1926-27: the third back came in October 1925, the full W at Arsenal grew over the following seasons (M). Effect: ERA25TacticEffectTest.",
           "instant": {
-            "attack": 0.98,
-            "defence": 1.02,
+            "attack": 0.99,
+            "defence": 1.03,
             "variance": 0.0
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "thirdBack": 1
+            }
           }
         },
         {
@@ -242,19 +246,21 @@
           "counterKey": "tac_counter_centrehalf_thirdback",
           "source": {
             "tag": "M",
-            "ref": "Offside law of 1925 (two opponents, not three) and the centre-half falling back as a third back, the stopper; era/events.json ifab-1925-offside-two"
+            "ref": "Offside law of June 1925 (two opponents, not three); Buchan's idea, implemented by Chapman at Arsenal in 1925-26, to move the centre half to a stopper position in defence, the full-backs pushed wider (https://en.wikipedia.org/wiki/Herbert_Chapman); era/events.json ifab-1925-offside-two"
           },
           "eraFrom": "ifab-1925-offside-two",
           "fromSeason": 1925,
           "gateKey": "tac_why_thirdback",
-          "needsEngine": true,
+          "note": "ERA-25: ECS knob thirdBack: the centre-half plays in the back line level with the full backs and takes their centre forward; the full backs go wider onto the wingers; he no longer joins the attack. Effect: ERA25TacticEffectTest.",
           "instant": {
             "attack": 0.97,
             "defence": 1.03,
             "variance": 0.0
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "thirdBack": 1
+            }
           }
         }
       ]
@@ -1004,14 +1010,16 @@
           "eraFrom": "ifab-1903-direct-free-kicks",
           "fromSeason": 1903,
           "gateKey": "tac_why_freekickspecialist",
-          "needsEngine": true,
+          "note": "ERA-25: ECS knob freeKickSpecialist: the side's best free kicker takes every free kick wherever it is (not only the best within 25 m) and shoots direct from up to 32 m instead of 25 m. Effect: ERA25TacticEffectTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.02
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "freeKickSpecialist": 1
+            }
           }
         }
       ]
@@ -1388,6 +1396,39 @@
       "source": {
         "tag": "H",
         "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      }
+    },
+    {
+      "id": "wingsBeatTheStopper",
+      "side": "wings:toWings",
+      "opponent": "centreHalf:thirdBack",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "With a third back the full-backs were pushed wider onto the wingers (https://en.wikipedia.org/wiki/Herbert_Chapman); a side that plays to its wings meets the backs one against one (inferred, D30)"
+      }
+    },
+    {
+      "id": "stopperOnTheCentre",
+      "side": "centreHalf:thirdBack",
+      "opponent": "wings:centre",
+      "attack": 1.0,
+      "defence": 1.03,
+      "source": {
+        "tag": "M",
+        "ref": "The stopper centre-half marks the centre forward (https://en.wikipedia.org/wiki/Formation_(association_football)); play through the centre runs into him"
+      }
+    },
+    {
+      "id": "switchBeatsTheW",
+      "side": "wings:switchPlay",
+      "opponent": "shape:wm",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "The W-M's full backs each take a winger; the cross-field ball finds the far winger before his back can get across (inferred, D30)"
       }
     },
     {

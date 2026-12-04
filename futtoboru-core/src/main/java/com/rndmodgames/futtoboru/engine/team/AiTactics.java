@@ -119,8 +119,11 @@ public final class AiTactics {
         }
         club.getTactics().removeIf(t -> t.getId() != null && t.getId().startsWith(IDENTITY_ID));
         club.getTactics().add(identity);
+        int season = today != null ? TacticContext.seasonOf(today) : 1888;
         for (TeamShape shape : TeamShape.values()) {
-            if (shape != identity.getShape()) {
+            // ERA-25: no variant in a shape the laws of the day do not allow yet (the W-M before 1926-27)
+            if (shape != identity.getShape()
+                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) == shape) {
                 club.getTactics().add(variant(identity, shape));
             }
         }
@@ -185,6 +188,10 @@ public final class AiTactics {
         TeamShape bestShape = base.getShape();
         double bestOverall = -1;
         for (TeamShape shape : TeamShape.values()) {
+            if (shape != base.getShape()
+                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) != shape) {
+                continue; // ERA-25: not a shape of the day (the W-M before 1926-27)
+            }
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
             if (shape == base.getShape()) {

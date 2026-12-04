@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -254,7 +255,7 @@ public class CompetitionsScreenTable extends VisTable {
         for (CompetitionListing.Row row : list) {
             String key = CompetitionListing.key(row.country());
             if (grouping && !key.equals(lastKey)) {
-                VisLabel heading = new VisLabel(row.country() == null ? LanguageModLoader.getValue("unknown")
+                VisLabel heading = new WrapLabel(row.country() == null ? LanguageModLoader.getValue("unknown")
                     : AuthorityDirectory.countryName(row.country()));
                 heading.setName(GROUP_PREFIX + key);
                 heading.setColor(UiTheme.color("text.heading"));
@@ -303,10 +304,10 @@ public class CompetitionsScreenTable extends VisTable {
         link.setListener(url -> row.open().run());
         float gap = UiTheme.space("xs");
         rows.add(link).left().padTop(gap);
-        rows.add(new VisLabel(String.valueOf(row.count()), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
-        rows.add(new VisLabel(row.country() != null ? AuthorityDirectory.countryName(row.country())
+        rows.add(new WrapLabel(String.valueOf(row.count()), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
+        rows.add(new WrapLabel(row.country() != null ? AuthorityDirectory.countryName(row.country())
             : LanguageModLoader.getValue("unknown"))).left().padLeft(UiTheme.space("lg")).padTop(gap);
-        rows.add(new VisLabel(row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
+        rows.add(new WrapLabel(row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
     }
 }

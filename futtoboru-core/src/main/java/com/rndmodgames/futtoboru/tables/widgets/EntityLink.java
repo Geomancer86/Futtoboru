@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.widgets;
 
 import java.util.function.Consumer;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input;
@@ -28,7 +29,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * {@link MainMenuManager} and shows its screen; Back returns through the navigation history. Drawn in the body font;
  * the colour change on hover or focus is instant (no animation, so reduced motion needs nothing).
  */
-public class EntityLink extends VisLabel {
+public class EntityLink extends WrapLabel {
 
     private final Runnable open;
     private boolean hover;
@@ -138,7 +139,7 @@ public class EntityLink extends VisLabel {
 
     /** a plain label (no link): a null menu or target falls back to this */
     static VisLabel plain(String text) {
-        return new VisLabel(text == null ? "" : text);
+        return new WrapLabel(text == null ? "" : text);
     }
 
     // ------------------------------------------------------------------------------------------- the factories

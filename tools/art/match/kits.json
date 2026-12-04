@@ -71,7 +71,29 @@
       "walsall": {"pattern": "halves", "colours": ["#a82c28", "#e8e4d6"], "knickers": "#e8e4d6", "socks": "#a82c28",
         "uncertain": true, "guessed": ["pattern", "knickers", "socks"], "notes": "Red and white (search summary only); layout not found."},
       "heeley": {"pattern": "halves", "colours": ["#6a3c86", "#1c1a1c"], "knickers": "#e8e4d6", "socks": "#1c1a1c",
-        "uncertain": false, "guessed": ["knickers", "socks"], "notes": "Violet and black halves (hoops until c.1888)."}
+        "uncertain": false, "guessed": ["knickers", "socks"], "notes": "Violet and black halves (hoops until c.1888)."},
+      "abercorn": {"pattern": "plain", "colours": ["#e8e4d6"], "knickers": "#2c3456", "socks": "#2c3456",
+        "uncertain": false, "guessed": ["socks"], "notes": "SCO-1890: white shirts, navy blue shorts 1882-1908 (staging R-456); socks not found."},
+      "cambuslang": {"pattern": "plain", "colours": ["#24305c"], "knickers": "#24305c", "socks": "#24305c",
+        "uncertain": false, "guessed": ["socks"], "notes": "SCO-1890: dark blue; no white listed for 1888-92 (staging R-456)."},
+      "celtic": {"pattern": "stripes", "colours": ["#2e7a3c", "#e8e4d6"], "knickers": "#e8e4d6", "socks": "#2e7a3c",
+        "uncertain": false, "guessed": ["socks"], "notes": "SCO-1890: green and white vertical stripes from 1889, shorts alternated white and black (staging R-456)."},
+      "cowlairs": {"pattern": "plain", "colours": ["#e8e4d6"], "knickers": "#24305c", "socks": "#24305c",
+        "uncertain": false, "guessed": [], "notes": "SCO-1890: 1888-92 white shirts, dark blue shorts and socks (staging R-456)."},
+      "dumbarton": {"pattern": "plain", "colours": ["#1c1a1c"], "knickers": "#e8e4d6", "socks": "#1c1a1c",
+        "uncertain": true, "guessed": ["pattern", "colours", "knickers", "socks"], "notes": "SCO-1890: placeholder (D30), no dated colours for 1888-93 found (R-456)."},
+      "heart-of-midlothian": {"pattern": "plain", "colours": ["#6a1c2c"], "knickers": "#e8e4d6", "socks": "#6a1c2c",
+        "uncertain": true, "guessed": ["colours", "knickers", "socks"], "notes": "SCO-1890: maroon drawn; R-456 found only undated white with maroon trimmings."},
+      "rangers": {"pattern": "plain", "colours": ["#2c4aa0"], "knickers": "#e8e4d6", "socks": "#1c1a1c",
+        "uncertain": true, "guessed": ["colours", "knickers"], "notes": "SCO-1890: blue drawn; home shirt for 1888-93 undated (R-456: lighter blue and white hoops 1879-83)."},
+      "renton": {"pattern": "plain", "colours": ["#24305c"], "knickers": "#24305c", "socks": "#24305c",
+        "uncertain": true, "guessed": ["colours", "socks"], "notes": "SCO-1890: 1886 dark blue jerseys and knickers (R-456); 1888-93 not stated."},
+      "st-mirren": {"pattern": "stripes", "colours": ["#1c1a1c", "#e8e4d6"], "knickers": "#e8e4d6", "socks": "#1c1a1c",
+        "uncertain": false, "guessed": ["knickers", "socks"], "notes": "SCO-1890: black and white vertical stripes since 1884 (staging R-456)."},
+      "third-lanark": {"pattern": "plain", "colours": ["#a82c28"], "knickers": "#e8e4d6", "socks": "#a82c28",
+        "uncertain": true, "guessed": ["colours", "knickers", "socks"], "notes": "SCO-1890: scarlet drawn; R-456 has the scarlet guernsey only for 1872-73."},
+      "vale-of-leven": {"pattern": "plain", "colours": ["#24305c"], "knickers": "#e8e4d6", "socks": "#a82c28",
+        "uncertain": true, "guessed": ["colours", "knickers"], "notes": "SCO-1890: 1875-76 dark blue, red stockings (R-456); 1888-93 not stated."}
     }
   }
 }

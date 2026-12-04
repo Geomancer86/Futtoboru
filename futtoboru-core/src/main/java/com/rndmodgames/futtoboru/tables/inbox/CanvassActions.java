@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -41,7 +42,7 @@ public final class CanvassActions {
         VisTable t = new VisTable(true);
         String chosen = vote.canvassOf(club.getId());
         if (chosen != null) {
-            VisLabel done = new VisLabel(LanguageModLoader.format("canvass_chosen",
+            VisLabel done = new WrapLabel(LanguageModLoader.format("canvass_chosen",
                     doneText(chosen)));
             done.setColor(UiTheme.color("text.secondary"));
             t.add(done).left();
@@ -81,7 +82,7 @@ public final class CanvassActions {
             int pence = ReElectionCanvass.costPence(choice);
             String why = pence > 0 ? SpendConfirm.whyNot(club, pence) : null;
             if (why != null) {
-                VisLabel whyLabel = new VisLabel(why);
+                VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setColor(UiTheme.color("state.negative"));
                 t.add(whyLabel).left().colspan(ReElectionCanvass.choices().size()).row();
                 break;

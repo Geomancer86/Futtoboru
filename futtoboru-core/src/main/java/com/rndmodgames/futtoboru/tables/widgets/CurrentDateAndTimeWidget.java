@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.widgets;
 
 import java.time.format.DateTimeFormatter;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Game;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -25,8 +26,8 @@ public class CurrentDateAndTimeWidget extends VisTable {
     SaveGame saveGame;
     
     // Dynamic Components
-    VisLabel dateValueLabel = new VisLabel();
-    VisLabel timeValueLabel = new VisLabel();
+    VisLabel dateValueLabel = new WrapLabel();
+    VisLabel timeValueLabel = new WrapLabel();
     
     /**
      * TODO: date formats should be set on user settings and persisted

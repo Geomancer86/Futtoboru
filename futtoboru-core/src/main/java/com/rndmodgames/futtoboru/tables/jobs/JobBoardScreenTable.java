@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
@@ -155,12 +156,12 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable.row();
         jobsListTable.add(controls.heading("table_club", Column.CLUB, refresh)).width(UiTheme.size("col.wide"));
         jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.number"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.label"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.value"));
+        jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.label"));
+        jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.value"));
         jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.value"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.number"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
+        jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.value"));
+        jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.number"));
+        jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
         jobsListTable.row();
         jobsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
 
@@ -179,10 +180,10 @@ public class JobBoardScreenTable extends VisTable {
             Profession profession = ((Futtoboru) game).getSession().database().getProfessionById(job.getProfessionId());
 
             jobsListTable.row();
-            VisLabel clubName = new VisLabel(club.getName());
+            VisLabel clubName = new WrapLabel(club.getName());
             clubName.setName("job-row");
             jobsListTable.add(clubName).width(UiTheme.size("col.wide"));
-            VisLabel divisionName = new VisLabel(r.division());
+            VisLabel divisionName = new WrapLabel(r.division());
             divisionName.setEllipsis(true);
             jobsListTable.add(divisionName).width(UiTheme.size("col.number"));
             // STARS-03 (D46): the club's standing as he hears it, in words and stars
@@ -228,7 +229,7 @@ public class JobBoardScreenTable extends VisTable {
 
     /** FIX-RED: a cell's text, cut with an ellipsis past its column (the eight columns fit 1280x720 at 1.0x) */
     private static VisLabel cut(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setEllipsis(true);
         return label;
     }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -25,9 +26,9 @@ public final class MatchStatsTable extends VisTable {
     /** @param ink colour token of the numbers and names, {@code soft} that of the labels */
     public MatchStatsTable(MatchStats stats, String homeName, String awayName, int year, String ink, String soft) {
         super(true);
-        VisLabel home = new VisLabel(homeName);
+        VisLabel home = new WrapLabel(homeName);
         home.setColor(UiTheme.color(ink));
-        VisLabel away = new VisLabel(awayName);
+        VisLabel away = new WrapLabel(awayName);
         away.setColor(UiTheme.color(ink));
         List<MatchStats.Row> unknown = stats.unknownRows(year);
         // the centre column fits its widest stat name (capped at the club column; a longer name is cut with an ellipsis),
@@ -35,7 +36,7 @@ public final class MatchStatsTable extends VisTable {
         float centre = UiTheme.size("col.value");
         for (MatchStats.Row row : MatchStats.rows(year)) {
             if (!unknown.contains(row)) {
-                centre = Math.max(centre, new VisLabel(LanguageModLoader.getValue(row.labelKey())).getPrefWidth()
+                centre = Math.max(centre, new WrapLabel(LanguageModLoader.getValue(row.labelKey())).getPrefWidth()
                         + 2 * UiTheme.space("md"));
             }
         }
@@ -53,7 +54,7 @@ public final class MatchStatsTable extends VisTable {
             int a = stats.value(row, false);
             boolean percent = row.percent();
             add(value(h, percent, h > a, ink, soft)).right().padRight(UiTheme.space("xs"));
-            VisLabel label = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
+            VisLabel label = new WrapLabel(LanguageModLoader.getValue(row.labelKey()));
             label.setColor(UiTheme.color(soft));
             label.setEllipsis(true);
             label.setAlignment(com.badlogic.gdx.utils.Align.center);
@@ -62,7 +63,7 @@ public final class MatchStatsTable extends VisTable {
         }
         String note = noCountLine(unknown);
         if (note != null) {
-            VisLabel l = new VisLabel(note);
+            VisLabel l = new WrapLabel(note);
             l.setName(NO_COUNT);
             l.setWrap(true);
             l.setColor(UiTheme.color(soft));
@@ -85,7 +86,7 @@ public final class MatchStatsTable extends VisTable {
 
     private static VisLabel value(int v, boolean percent, boolean leads, String ink, String soft) {
         String text = percent ? v + "%" : String.valueOf(v);
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setColor(UiTheme.color(leads ? ink : soft));
         if (leads) {
             l.setFontScale(UiTheme.fontScale("subheading.minor"));

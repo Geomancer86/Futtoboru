@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -60,7 +61,7 @@ public class CommitteeScreenTable extends VisTable {
         SaveGame currentGame = game.getSession().getGame();
         Club club = currentGame != null ? currentGame.getCurrentClub() : null;
         if (club == null) {
-            add(new VisLabel(LanguageModLoader.getValue("club_none_selected"))).left().pad(UiTheme.space("lg"));
+            add(new WrapLabel(LanguageModLoader.getValue("club_none_selected"))).left().pad(UiTheme.space("lg"));
             return;
         }
         ClubCommittee c = club.getCommittee();
@@ -90,7 +91,7 @@ public class CommitteeScreenTable extends VisTable {
                     LanguageModLoader.getValue("committee_secretary_none"));
         }
         // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)
-        VisLabel confidenceLabel = new VisLabel(LanguageModLoader.getValue("committee_confidence"));
+        VisLabel confidenceLabel = new WrapLabel(LanguageModLoader.getValue("committee_confidence"));
         confidenceLabel.setColor(UiTheme.color("text.secondary"));
         standing.add(confidenceLabel).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         VisTable confidence = new VisTable();
@@ -168,10 +169,10 @@ public class CommitteeScreenTable extends VisTable {
         }
         members.row();
         for (CommitteeMember m : c.getMembers()) {
-            members.add(new VisLabel(m.getFullName())).left();
-            members.add(new VisLabel(LanguageModLoader.getValue(Committee.roleKey(m.getRole())))).left();
-            members.add(new VisLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
-            members.add(new VisLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
+            members.add(new WrapLabel(m.getFullName())).left();
+            members.add(new WrapLabel(LanguageModLoader.getValue(Committee.roleKey(m.getRole())))).left();
+            members.add(new WrapLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
+            members.add(new WrapLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
             members.row();
         }
         add(members).colspan(2).top().left().growX().pad(gap);
@@ -248,7 +249,7 @@ public class CommitteeScreenTable extends VisTable {
                 }
             });
             VisTable pick = new VisTable();
-            pick.add(new VisLabel(LanguageModLoader.getValue("press_paper_label"))).left().padRight(UiTheme.space("xs"));
+            pick.add(new WrapLabel(LanguageModLoader.getValue("press_paper_label"))).left().padRight(UiTheme.space("xs"));
             pick.add(box).left();
             card.add(pick).colspan(2).left().row();
         }
@@ -415,7 +416,7 @@ public class CommitteeScreenTable extends VisTable {
                     GameFormat.mediumDate(lease.getAnswerBy().toLocalDate())), "text.primary")).colspan(2).left().width(wide).row();
             double lean = GroundLeases.leaning(club, lease);
             VisTable leanRow = new VisTable();
-            leanRow.add(new VisLabel(LanguageModLoader.getValue("ground_rent_lean_label"))).left().padRight(UiTheme.space("xs"));
+            leanRow.add(new WrapLabel(LanguageModLoader.getValue("ground_rent_lean_label"))).left().padRight(UiTheme.space("xs"));
             leanRow.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                     LanguageModLoader.getValue(GroundLeases.leaningKey(lean)), GroundLeases.leaningStars(lean), null, false)).left();
             card.add(leanRow).colspan(2).left().padLeft(indent).row();
@@ -489,7 +490,7 @@ public class CommitteeScreenTable extends VisTable {
         card.add(Cards.prose(LanguageModLoader.getValue("company_members_club"), "text.primary")).colspan(2).left().width(wide).row();
         double support = LimitedCompanies.support(club, now);
         VisTable row = new VisTable();
-        row.add(new VisLabel(LanguageModLoader.getValue("company_support_label"))).left().padRight(UiTheme.space("xs"));
+        row.add(new WrapLabel(LanguageModLoader.getValue("company_support_label"))).left().padRight(UiTheme.space("xs"));
         row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                 LanguageModLoader.getValue(LimitedCompanies.supportKey(support)), LimitedCompanies.supportStars(support), null, false)).left();
         card.add(row).colspan(2).left().padLeft(indent).row();
@@ -666,7 +667,7 @@ public class CommitteeScreenTable extends VisTable {
 
     /** a fact row whose value is a chip in a state colour */
     private static void chipRow(VisTable table, String label, String value, String colourToken) {
-        VisLabel k = new VisLabel(label);
+        VisLabel k = new WrapLabel(label);
         k.setColor(UiTheme.color("text.secondary"));
         table.add(k).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         table.add(new StatusChip(value, colourToken)).left().expandX();

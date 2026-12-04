@@ -15,20 +15,26 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
-| TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
-| ECON-01: D61 F5 money by season: tools/data economy builder (proposed era_money/gates/R-704 -> staged seasons/<s>/economy.json + contracts.json, £sd as printed), validator rules, pack_gate economy = sourced; data-side, on `research` | WORKSTATION | `ws/ECON-01` | 2026-12-04 |
-| CAL-R1: D61 F8 realism suite: CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
-| PACKS-CI: D61 F10: Jenkins job "Futtoboru Packs" (nightly pack_gate --all --json + chained promotion dry run on `research`, archived) | WORKSTATION | (Jenkins) | 2026-12-04 |
+| W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
+| W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
+| RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
+| GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
+| CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
+| CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
+| CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
+| Card | Goal | Model | Needs |
+|---|---|---|---|
+| W-01 (claimed WS) | World mode key and presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | Sonnet | none |
+| W-02 (claimed WS) | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
+| W-07 (merged) | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
+| W-13 (merged) | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
+
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
 |---|---|---|---|
-| RULE-WAGE | `league.maxWagePerWeek` is dated (1901 £4, steps 1910/1920/1922) but nothing reads it: contracts, offers and AI wages respect the era cap; letter + why line; AI same | Opus | none |
-| RULE-FEE | `league.transferFeeCap` (1908, withdrawn 1909) and `league.retainAndTransfer` (1893) read by recruitment/transfers: fee bargaining only after 1893, cap enforced in its window | Opus | none |
-| RULE-DIV | `league.divisions` / `league.promotion` read where SecondDivision/TestMatches use other params today (one source of truth, 1892 two divisions, 1898 automatic promotion) | Opus | none |
-| GRD-01 | D61 F4: grounds through time: schema (capacity by season, works, record gate, moved/closed) in DATA_MODEL + loader + validate.py; core reads capacity for the save's season | Sonnet | none |
-| PLACE-01 | D61 F7: places (city/town, area, population by year) as a core kind: spec, loader, validate.py, club -> town link | Sonnet | none |
-| RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
+| RAT-E1 (claimed WS) | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

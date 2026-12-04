@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import java.time.format.DateTimeFormatter;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -66,17 +67,17 @@ final class BackNumbersView extends VisTable {
     private void rebuild() {
         clear();
         defaults().left();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("paper_back_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("paper_back_title"));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setName("back-title");
         add(title).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xs")).row();
-        VisLabel intro = new VisLabel(LanguageModLoader.getValue("paper_back_intro"));
+        VisLabel intro = new WrapLabel(LanguageModLoader.getValue("paper_back_intro"));
         intro.setColor(UiTheme.color("text.secondary"));
         intro.setWrap(true);
         add(intro).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("sm")).row();
 
         // the papers: his own place's first, then the others
-        VisLabel papersHead = new VisLabel(LanguageModLoader.getValue("paper_back_papers"), UiTheme.style("label.small"));
+        VisLabel papersHead = new WrapLabel(LanguageModLoader.getValue("paper_back_papers"), UiTheme.style("label.small"));
         papersHead.setColor(UiTheme.color("text.secondary"));
         add(papersHead).left().padBottom(UiTheme.space("xxs")).row();
         List<Press.Paper> papers = BackNumbers.papers(game, press);
@@ -90,7 +91,7 @@ final class BackNumbersView extends VisTable {
         if (chosen == null) {
             chosen = papers.get(0);
         }
-        VisLabel head = new VisLabel(LanguageModLoader.format("paper_back_numbers", chosen.name()));
+        VisLabel head = new WrapLabel(LanguageModLoader.format("paper_back_numbers", chosen.name()));
         head.setName("back-numbers-head");
         head.setFontScale(UiTheme.fontScale("subheading"));
         head.setWrap(true);
@@ -101,7 +102,7 @@ final class BackNumbersView extends VisTable {
                 .padBottom(UiTheme.space("xs")).row();
         List<BackNumbers.Issue> issues = BackNumbers.issues(game, press, chosen.id());
         if (issues.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("paper_back_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("paper_back_none"));
             none.setName("back-none");
             none.setColor(UiTheme.color("text.muted"));
             none.setWrap(true);

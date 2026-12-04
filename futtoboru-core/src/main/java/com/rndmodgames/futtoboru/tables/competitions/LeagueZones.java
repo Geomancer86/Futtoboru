@@ -10,12 +10,12 @@ import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.engine.AuthorityManager;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.season.ReElectionManager;
 import com.rndmodgames.futtoboru.engine.season.ReElectionRule;
 import com.rndmodgames.futtoboru.engine.season.SecondDivision;
 import com.rndmodgames.futtoboru.engine.season.TestMatches;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.EraProfile;
 
 /**
  * LG-1892g: the zone marks of a league table, headless. The First Division's bottom places are the test-match zone when
@@ -102,9 +102,9 @@ public final class LeagueZones {
         return n != null ? n : 0;
     }
 
+    /** RULE-DIV: the same word as the test matches themselves ({@code league.promotion} TEST_MATCHES). */
     private static Integer pairsFromEra(League league, LocalDate day) {
-        EraProfile.Resolved era = EraRules.at(day, Leagues.FOOTBALL_LEAGUE);
-        return era.has(TestMatches.PAIRS) ? era.getInt(TestMatches.PAIRS) : 0;
+        return TestMatches.pairsFromEra(league, day);
     }
 
     private static Integer reElectionFromData(SaveGame game, League league, LocalDate day) {
@@ -114,11 +114,8 @@ public final class LeagueZones {
         if (rule == null) {
             return 0;
         }
-        if (SecondDivision.DATA_ID.equals(dataId)) {
-            Integer era = SecondDivision.reElectionPlaces(day);
-            if (era != null) {
-                rule = rule.withPlaces(era);
-            }
+        if (day != null) {
+            rule = ReElectionManager.withEraPlaces(rule, dataId, EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
         }
         return rule.appliesTo(startYear(game, league)) ? rule.getPlaces() : 0;
     }

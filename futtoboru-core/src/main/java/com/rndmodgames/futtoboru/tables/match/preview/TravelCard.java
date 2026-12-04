@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.function.Consumer;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -58,7 +59,7 @@ final class TravelCard {
         strip.add(open).left().padRight(UiTheme.space("sm"));
         String name = LanguageModLoader.getValue(o.plan().nameKey())
                 + (standing ? " " + LanguageModLoader.getValue("hub_travel_standing") : "");
-        VisLabel line = new VisLabel(LanguageModLoader.format("hub_travel_line", name, hours(o),
+        VisLabel line = new WrapLabel(LanguageModLoader.format("hub_travel_line", name, hours(o),
                 Money.format(Shortlists.pounds(o.costPence())), arriveWord(base, o.fatigueAdd())));
         line.setName(LINE_NAME);
         line.setWrap(true);
@@ -78,10 +79,10 @@ final class TravelCard {
         card.setName(CARD_NAME);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(LanguageModLoader.format("travel_card_title", town));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("travel_card_title", town));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).colspan(3).left().row();
-        VisLabel honest = new VisLabel(LanguageModLoader.getValue("travel_card_honest"));
+        VisLabel honest = new WrapLabel(LanguageModLoader.getValue("travel_card_honest"));
         honest.setWrap(true);
         honest.setColor(UiTheme.color("text.secondary"));
         card.add(honest).colspan(3).left().growX().padBottom(UiTheme.space("xs")).row();
@@ -108,7 +109,7 @@ final class TravelCard {
             if (o.lateChance() > 0) {
                 text += " " + LanguageModLoader.getValue("travel_option_late");
             }
-            VisLabel line = new VisLabel(text);
+            VisLabel line = new WrapLabel(text);
             line.setWrap(true);
             card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padRight(UiTheme.space("sm"))
                     .padTop(UiTheme.space("xs"));

@@ -179,6 +179,30 @@ class PreseasonTests extends BaseTest {
                 "training was done before its day, the friendlies were fixed on day one");
     }
 
+    /** Playtest 4 Dec (sitting 3, bug 5): handing the week to the trainer answers the training letter, at once. */
+    @Test
+    void handingTrainingToTheTrainerAnswersTheLetterAtOnce() {
+        passUntil(start.toLocalDate().plusDays(5));
+        Message letter = letters("PRESEASON_TRAINING").get(0);
+        assertFalse(com.rndmodgames.futtoboru.engine.messages.ReplyMarks.answered(game, letter), "asks first");
+        com.rndmodgames.futtoboru.engine.training.Training.useEraPlan(club);
+        assertTrue(com.rndmodgames.futtoboru.engine.messages.ReplyMarks.answered(game, letter),
+                "the week handed to the trainer answers it, the same day (Continue stops on an unanswered letter)");
+        passDay();
+        assertTrue(letter.getIsRead());
+        assertTrue(game.getPreseason().getCleared().contains("training"));
+    }
+
+    @Test
+    void lettingTheTrainerRunTrainingAnswersTheLetter() {
+        passUntil(start.toLocalDate().plusDays(5));
+        Message letter = letters("PRESEASON_TRAINING").get(0);
+        assertFalse(com.rndmodgames.futtoboru.engine.messages.ReplyMarks.answered(game, letter));
+        com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.delegate(game, club, game.getGameDate());
+        assertTrue(com.rndmodgames.futtoboru.engine.messages.ReplyMarks.answered(game, letter),
+                "the trainer runs training from now on: answered");
+    }
+
     @Test
     void theProgressIsSavedWithTheGame() {
         passUntil(start.toLocalDate().plusDays(7));

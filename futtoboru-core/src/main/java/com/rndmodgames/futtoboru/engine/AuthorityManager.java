@@ -168,6 +168,9 @@ public class AuthorityManager {
         
         // Check cups and generate draws if needed
         checkAndScheduleCupDraws();
+
+        // CHARITY-01: the local charity cups (invitations in the spring, the draw, then the ties as any cup's)
+        checkCharityCups();
         
         // Check cup round progression
         checkCupRoundProgression();
@@ -843,6 +846,25 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 : com.rndmodgames.futtoboru.data.Season.label(startYear);
     }
     
+    /** CHARITY-01: the game data of the session, or null (a test without one). */
+    private com.rndmodgames.futtoboru.system.data.GameData charityData() {
+        return game != null && game.getSession() != null ? game.getSession().database().getGameData() : null;
+    }
+
+    /** CHARITY-01: invites and draws the charity cups of the year (data from the game's database). */
+    private void checkCharityCups() {
+        try {
+            com.rndmodgames.futtoboru.system.data.GameData data = charityData();
+            if (data == null || currentGame == null || game.getGameEngine() == null) {
+                return;
+            }
+            com.rndmodgames.futtoboru.engine.cup.CharityCups.daily(currentGame, data,
+                    game.getGameEngine().getMessageManager(), Futtoboru.randomOf(game));
+        } catch (Exception e) {
+            Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Error in checkCharityCups()", e);
+        }
+    }
+
     /**
      * Check all cups and generate draws if needed (v1.0 - Cup Draw Integration)
      */
@@ -870,8 +892,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     continue;
                 }
                 
-                // Only process CUP type competitions
-                if (!Competition.COMPETITION_CUP.equals(cup.getCompetitionType())) {
+                // Only process CUP type competitions (a charity cup is drawn and played by CharityCups)
+                if (!Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                        || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
                 
@@ -1110,7 +1133,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
             LocalDateTime currentDate = currentGame.getGameDate();
             for (Competition cup : currentGame.getAllCups()) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())) {
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                        || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
                 CompetitionEdition edition = getCurrentCupEdition(cup, currentDate);
@@ -1531,7 +1555,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             LocalDateTime currentDate = currentGame.getGameDate();
             
             for (Competition cup : cups) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())) {
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                        || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
                 
@@ -1867,6 +1892,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cup completion saved - Champion ID: " + edition.getChampionsId() + 
             ", Runner-up ID: " + edition.getRunnersUpId());
         
+        // CHARITY-01: a charity cup has its own ending (stature, supporters' mood, one letter to the clubs in it)
+        if (com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
+            com.rndmodgames.futtoboru.engine.cup.CharityCups.onComplete(gameToUse,
+                    charityData(), game.getGameEngine().getMessageManager(), cup, edition, winner);
+            return;
+        }
+
         // Create cup completion message
         MessageManager messageManager = game.getGameEngine().getMessageManager();
         Message completionMessage = createCupCompletionMessage(cup, edition, winner);
@@ -1966,7 +1998,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             LocalDateTime currentDate = currentGame.getGameDate();
             
             for (Competition cup : cups) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())) {
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                        || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
                 
@@ -2157,7 +2190,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // Check cups
         if (currentGame.getAllCups() != null) {
             for (Competition cup : currentGame.getAllCups()) {
-                if (needsNextCupStaging(cup, currentDate)) {
+                if (!com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)
+                        && needsNextCupStaging(cup, currentDate)) {
                     generateNextCupStaging(cup, currentDate);
                 }
             }

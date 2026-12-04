@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.LanguageModLoader;
@@ -109,8 +110,8 @@ public class MyApplicationsScreenTable extends VisTable {
             }
             
             applicationsListTable.row();
-            applicationsListTable.add(new VisLabel(club.getName())).width(UiTheme.size("col.wide"));
-            applicationsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.label"));
+            applicationsListTable.add(new WrapLabel(club.getName())).width(UiTheme.size("col.wide"));
+            applicationsListTable.add(new WrapLabel(profession.getName())).width(UiTheme.size("col.label"));
             
             // Status with color
             // U-20 lane D: the state as a chip (offer green, refused red, waiting amber)
@@ -124,7 +125,7 @@ public class MyApplicationsScreenTable extends VisTable {
                         LanguageModLoader.format("jobs_fit_figure", fit), false)).left()
                         .minWidth(UiTheme.size("col.number"));
             } else {
-                applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("not_available")))
+                applicationsListTable.add(new WrapLabel(LanguageModLoader.getValue("not_available")))
                         .minWidth(UiTheme.size("col.number"));
             }
             

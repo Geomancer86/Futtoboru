@@ -28,6 +28,9 @@ public final class OrderMenu {
     public static List<Choice> all() {
         List<Choice> out = new ArrayList<>();
         for (Shape s : Shape.values()) {
+            if (!s.inMatchOrder()) {
+                continue; // ERA-25: the W-M comes from the tactic, not a dead-ball reshuffle
+            }
             out.add(new Choice(MatchCommand.Kind.SHAPE, s.ordinal()));
         }
         for (TeamStyle s : TeamStyle.values()) {

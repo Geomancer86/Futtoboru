@@ -23,6 +23,9 @@ matches.compute?
 # finishDay: today's outcomes, then date + 1 and every daily system on the new date
 matches.apply
 reserves.play
+era.meetings
+era.delegate
+era.minutes
 era.announce
 injuries.recover
 injuries.influenza
@@ -69,6 +72,7 @@ attributes.daily
 attributes.snapshots
 expenses.weekly
 friendlies.ai
+reserves.friendlies.ai
 gate.ai
 gate.committee
 clubs.matches

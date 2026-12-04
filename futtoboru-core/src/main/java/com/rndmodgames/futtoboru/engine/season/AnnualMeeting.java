@@ -247,7 +247,9 @@ public final class AnnualMeeting {
             }
         }
         r.setSecretaryId(committee.getSecretaryId());
-        r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), lostPlace(vote, club.getId())));
+        r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), lostPlace(vote, club.getId()))
+                || committee.getSecretaryId() != null
+                        && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.newMan(committee, now));
         return r;
     }
 

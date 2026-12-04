@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.country;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -110,6 +111,6 @@ public class CountryScreenTable extends VisTable {
 
     /** a dim label (bundle key) and its value text */
     private static void pair(VisTable card, String labelKey, String value) {
-        Cards.pair(card, LanguageModLoader.getValue(labelKey), new VisLabel(value));
+        Cards.pair(card, LanguageModLoader.getValue(labelKey), new WrapLabel(value));
     }
 }

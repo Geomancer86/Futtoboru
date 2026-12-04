@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -135,7 +136,7 @@ public class CupPlayoffsTable extends VisTable {
             roundColumn.top();
 
             // Round Title
-            VisLabel roundTitle = new VisLabel(LanguageModLoader.format("cup_round_n", r));
+            VisLabel roundTitle = new WrapLabel(LanguageModLoader.format("cup_round_n", r));
             roundTitle.setColor(UiTheme.color("text.heading"));
             roundColumn.add(roundTitle).left().padBottom(UiTheme.space("xs")).row();
 
@@ -192,9 +193,9 @@ public class CupPlayoffsTable extends VisTable {
 
     /** one club line of a bracket card: the name (muted while unknown), the score at the right */
     private void addSide(VisTable box, String name, Club club, String score, Long winner) {
-        VisLabel nameLabel = new VisLabel(name);
+        VisLabel nameLabel = new WrapLabel(name);
         nameLabel.setEllipsis(true);
-        VisLabel scoreLabel = new VisLabel(score, com.badlogic.gdx.utils.Align.right);
+        VisLabel scoreLabel = new WrapLabel(score, com.badlogic.gdx.utils.Align.right);
         Club own = currentGame.getCurrentClub();
         if (club == null) {
             nameLabel.setColor(UiTheme.color("text.muted"));

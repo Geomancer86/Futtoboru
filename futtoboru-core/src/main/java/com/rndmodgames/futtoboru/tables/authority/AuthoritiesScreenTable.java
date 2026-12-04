@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.authority;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.function.BiFunction;
 
 import com.badlogic.gdx.Game;
@@ -84,7 +85,7 @@ public class AuthoritiesScreenTable extends VisTable {
                 }
             }
         }
-        return new VisLabel(text); // not in this game: named, not a link
+        return new WrapLabel(text); // not in this game: named, not a link
     }
 
     /** the page for the given data: the tree, or the body {@code selected}; no game, no screen state */
@@ -152,8 +153,8 @@ public class AuthoritiesScreenTable extends VisTable {
         });
         t.add(back).left().padBottom(UiTheme.space("sm")).row();
         t.add(CompetitionUi.heading(a.getName() == null ? "" : a.getName())).growX().row();
-        fact(t, "authorities_short", new VisLabel(a.getShortName() == null ? "-" : a.getShortName()), gap);
-        fact(t, "authorities_founded", new VisLabel(founded(a)), gap);
+        fact(t, "authorities_short", new WrapLabel(a.getShortName() == null ? "-" : a.getShortName()), gap);
+        fact(t, "authorities_founded", new WrapLabel(founded(a)), gap);
         fact(t, "authorities_country",
             EntityLink.toCountry(menu, a.getCountry(), AuthorityDirectory.countryName(a.getCountry())), gap);
         fact(t, "authorities_parent", a.getParent() == null ? CompetitionUi.dim(LanguageModLoader.getValue("authorities_no_parent"))

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Gdx;
@@ -57,9 +58,9 @@ public final class SoundTestPanel extends Table {
     private final Label status;
 
     public SoundTestPanel(ShellSkin skin) {
-        Label title = new Label(text("settings_sound_test"), skin.textStyle);
+        Label title = new WrapLabel(text("settings_sound_test"), skin.textStyle);
         add(title).left().colspan(COLUMNS).row();
-        Label help = new Label(text("settings_sound_test_help"), skin.smallDimStyle);
+        Label help = new WrapLabel(text("settings_sound_test_help"), skin.smallDimStyle);
         help.setWrap(true);
         add(help).width(UiTheme.size("settings.help.w")).left().colspan(COLUMNS)
                 .padBottom(UiTheme.space("sm")).row();
@@ -84,7 +85,7 @@ public final class SoundTestPanel extends Table {
                 row();
             }
         }
-        status = new Label("", skin.smallDimStyle);
+        status = new WrapLabel("", skin.smallDimStyle);
         add(status).left().colspan(COLUMNS).padTop(UiTheme.space("sm"));
     }
 

@@ -110,12 +110,14 @@ public class GameData {
     // DATA-INST founding institutions and patrons of clubs (loading is a no-op until a pack ships the files)
     public static final String INSTITUTION = "institution";
     public static final String CLUB_LINK = "club-link";
+    // PLACE-01 (D61 F7) towns and cities with a population by year (loading is a no-op until a pack ships places.json)
+    public static final String PLACE = "place";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -183,6 +185,7 @@ public class GameData {
         ENUMS.put("link_relation", new TreeSet<>(Arrays.asList("founded-by", "landlord", "patron", "absorbed",
                 "meeting-place", "section-of", "works-team-of")));
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
+        ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // NP-04: the voice and look of a regional paper (same lists as tools/data/validate.py)
         ENUMS.put("paper_tone", new TreeSet<>(Arrays.asList("sober", "partisan", "sensational")));
@@ -282,14 +285,33 @@ public class GameData {
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
-                "rivals", "refs:club", "nameHistory", "list:club_name");
+                "rivals", "refs:club", "nameHistory", "list:club_name",
+                // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
+                "place", "ref:place");
+        // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
+        spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",
+                "ref:country!", "aliases", "strs", "population", "list:place_population", "lat", "num", "lon", "num",
+                "confidence", "enum:data_confidence!", "sources", "strs", "notes", "str");
+        spec("place_population", "year", "int!", "population", "int!", "confidence", "enum:data_confidence!",
+                "sources", "strs", "notes", "str");
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
         spec("club_name", "name", "str!", "from", "int!", "to", "int", "sources", "strs!");
         spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
-                "sources", "strs!", "notes", "str");
+                "sources", "strs!", "notes", "str",
+                // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
+                "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
+                "closed", "obj:ground_closed");
+        spec("ground_capacity", "from", "int!", "capacity", "int!", "confidence", "enum:data_confidence!", "sources",
+                "strs", "notes", "str");
+        spec("ground_work", "date", "date!", "kind", "str", "name", "str", "places", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs", "notes", "str");
+        spec("ground_record", "date", "date!", "attendance", "int!", "confidence", "enum:data_confidence!", "sources",
+                "strs", "notes", "str");
+        spec("ground_closed", "date", "date!", "successor", "ref:ground", "confidence", "enum:data_confidence!",
+                "sources", "strs", "notes", "str");
         spec("person", "id", "str!", "firstName", "str!", "lastName", "str!", "born", "date!", "country",
                 "ref:country!", "confidence", "enum:confidence!", "sources", "strs!", "notes", "str",
                 "birthArea", "ref:area", "nicknames", "list:nickname", "knownAs", "str",
@@ -458,6 +480,12 @@ public class GameData {
         // D60 P6: one club-stature number for an era (the ceiling a club cannot rise past, the yearly step cap)
         spec("stature_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
+        spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
+                "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("charity_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to",
+                "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TR-1 (D30): one training tuning number for an era (season start years from..to); `text` for a name (a district)
         spec("training_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "text", "str", "from",
                 "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -534,11 +562,14 @@ public class GameData {
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
+        PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
+        PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
         PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
         PACK_FILES.put("travel/tuning.json", new String[] { "travel_tuning", null });
         PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
+        PACK_FILES.put("places.json", new String[] { "place", PLACE });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
@@ -596,6 +627,12 @@ public class GameData {
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
     private ExhibitionKinds exhibitions = ExhibitionKinds.EMPTY;
+    /** W-05: era/bodies.json of every pack and the last era/livinghistory.json, parsed after them. */
+    private final List<String> bodyFiles = new ArrayList<>();
+    private final List<String> bodyWhere = new ArrayList<>();
+    private String livingHistoryFile;
+    private String livingHistoryWhere;
+    private LivingHistoryData livingHistory;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -686,6 +723,34 @@ public class GameData {
         for (DataRecord r : bySpec.getOrDefault(spec, Collections.emptyList())) {
             if (r.live && (season == null || season.equals(r.season))) {
                 out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * SCO-1890: the clubs whose squads ship in a season's squads.json but that enter the world later, on the founding
+     * day of a league founded after the season's start (competitions.json {@code founded} + {@code founders}) and in
+     * none of the season's editions. The season's own world (and its research depth) is the rest.
+     */
+    public java.util.Set<String> laterClubs(String seasonId) {
+        java.util.Set<String> out = new java.util.LinkedHashSet<>();
+        DataRecord season = seasonId == null ? null : get(SEASON, seasonId);
+        if (season == null || !season.has("start")) {
+            return out;
+        }
+        java.time.LocalDateTime start = java.time.LocalDateTime.parse(season.str("start"));
+        java.util.Set<String> participants = new java.util.HashSet<>();
+        for (DataRecord e : season.children()) {
+            participants.addAll(e.refs("participants"));
+        }
+        for (DataRecord c : all(COMPETITION)) {
+            if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)) {
+                for (String club : c.refs("founders")) {
+                    if (!participants.contains(club)) {
+                        out.add(club);
+                    }
+                }
             }
         }
         return out;
@@ -1269,13 +1334,26 @@ public class GameData {
         } else if (f.equals("era/exhibitions.json")) {
             exhibitionFiles.add(text);
             exhibitionWhere.add(where);
+        } else if (f.equals("era/bodies.json")) {
+            bodyFiles.add(text);
+            bodyWhere.add(where);
+        } else if (f.equals("era/livinghistory.json")) {
+            livingHistoryFile = text;
+            livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json)");
+                    + "era/exhibitions.json, era/bodies.json, era/livinghistory.json)");
         }
     }
 
     private void buildEra() {
+        if (!bodyFiles.isEmpty() || livingHistoryFile != null) {
+            try {
+                livingHistory = LivingHistoryData.parse(bodyFiles, livingHistoryFile);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", bodyWhere) + " " + livingHistoryWhere, "living history: " + e.getMessage());
+            }
+        }
         if (!exhibitionFiles.isEmpty()) {
             try {
                 exhibitions = ExhibitionKinds.parse(exhibitionFiles);
@@ -1335,6 +1413,11 @@ public class GameData {
      */
     public EraProfile era() {
         return era;
+    }
+
+    /** W-05: the Living History bodies and meeting constants of the loaded packs, or null when none loaded. */
+    public LivingHistoryData livingHistory() {
+        return livingHistory;
     }
 
     /** E-05: the exhibition lamp kinds and rules; empty (no exhibition is ever offered) when absent or failed to load. */
@@ -1813,6 +1896,19 @@ public class GameData {
             }
             break;
         }
+        case "ground_capacity":
+        case "ground_work":
+        case "ground_record":
+        case "ground_closed":
+            checkGroundFact(v, specName, where);
+            break;
+        case "ground":
+            checkGroundHistory(v, where);
+            break;
+        case "place":
+        case "place_population":
+            checkPlace(specName, v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -1827,6 +1923,125 @@ public class GameData {
         }
         default:
             break;
+        }
+    }
+
+    /** GRD-01: a history fact needs a source or the `placeholder` confidence; numbers are above zero. */
+    private void checkGroundFact(JsonValue v, String specName, String where) {
+        JsonValue src = v.get("sources");
+        boolean sourced = src != null && src.isArray() && src.size > 0;
+        if (!sourced && !"placeholder".equals(v.getString("confidence", null))) {
+            report.error(where, "needs a source, or confidence `placeholder` (D30)");
+        }
+        String[] keys = "ground_capacity".equals(specName) ? new String[] { "capacity" }
+                : "ground_record".equals(specName) ? new String[] { "attendance" }
+                : "ground_work".equals(specName) ? new String[] { "places" } : new String[0];
+        for (String k : keys) {
+            JsonValue n = v.get(k);
+            if (n != null && n.isLong() && n.asLong() <= 0) {
+                report.error(where + "." + k, "must be more than 0");
+            }
+        }
+    }
+
+    /**
+     * PLACE-01: a place, and each of its population figures, has a source or the {@code placeholder} confidence (D30);
+     * the years run strictly forwards; a population is more than 0; lat/lon inside the globe (same as validate.py).
+     */
+    private void checkPlace(String specName, JsonValue v, String where) {
+        if (!hasSourceOrPlaceholder(v)) {
+            report.error(where, "needs a source, or confidence `placeholder` (D30)");
+        }
+        if ("place_population".equals(specName)) {
+            JsonValue p = v.get("population");
+            if (p != null && p.isLong() && p.asLong() <= 0) {
+                report.error(where + ".population", "must be more than 0");
+            }
+            JsonValue y = v.get("year");
+            if (y != null && y.isLong() && (y.asLong() < 1000 || y.asLong() > 2100)) {
+                report.error(where + ".year", y.asLong() + " is outside 1000-2100");
+            }
+            return;
+        }
+        long prev = Long.MIN_VALUE;
+        JsonValue pop = v.get("population");
+        int i = 0;
+        for (JsonValue e = pop != null && pop.isArray() ? pop.child : null; e != null; e = e.next, i++) {
+            JsonValue y = e.isObject() ? e.get("year") : null;
+            if (y != null && y.isLong()) {
+                if (y.asLong() <= prev) {
+                    report.error(where + ".population[" + i + "].year", y.asLong()
+                            + " is not after the entry before (years must be strictly rising)");
+                }
+                prev = y.asLong();
+            }
+        }
+        for (String k : new String[] { "lat", "lon" }) {
+            JsonValue x = v.get(k);
+            double lim = "lat".equals(k) ? 90 : 180;
+            if (x != null && x.isNumber() && Math.abs(x.asDouble()) > lim) {
+                report.error(where + "." + k, x.asDouble() + " is outside -" + (int) lim + ".." + (int) lim);
+            }
+        }
+    }
+
+    private boolean hasSourceOrPlaceholder(JsonValue v) {
+        return countSources(v) > 0 || "placeholder".equals(v.getString("confidence", null));
+    }
+
+    /** GRD-01: the dates and seasons of one ground's history run forwards; a successor is another ground. */
+    private void checkGroundHistory(JsonValue v, String where) {
+        JsonValue caps = v.get("capacityHistory");
+        long prev = Long.MIN_VALUE;
+        int i = 0;
+        for (JsonValue c = caps != null && caps.isArray() ? caps.child : null; c != null; c = c.next, i++) {
+            JsonValue from = c.isObject() ? c.get("from") : null;
+            if (from != null && from.isLong()) {
+                if (from.asLong() <= prev) {
+                    report.error(where + ".capacityHistory[" + i + "].from",
+                            from.asLong() + " is not after the entry before (seasons must be in order)");
+                }
+                prev = from.asLong();
+            }
+        }
+        long opened = v.has("opened") && v.get("opened").isLong() ? v.get("opened").asLong() : Long.MIN_VALUE;
+        String last = null;
+        JsonValue works = v.get("works");
+        i = 0;
+        for (JsonValue w = works != null && works.isArray() ? works.child : null; w != null; w = w.next, i++) {
+            String d = w.isObject() ? w.getString("date", null) : null;
+            if (d == null || !DATE_RE.matcher(d).matches()) {
+                continue;
+            }
+            if (last != null && d.compareTo(last) < 0) {
+                report.error(where + ".works[" + i + "].date", "`" + d + "` is before the work before it (`" + last + "`)");
+            }
+            last = last == null || d.compareTo(last) > 0 ? d : last;
+            if (opened != Long.MIN_VALUE && Long.parseLong(d.substring(0, 4)) < opened) {
+                report.error(where + ".works[" + i + "].date", "`" + d + "` is before the ground opened (" + opened + ")");
+            }
+        }
+        JsonValue gate = v.get("recordGate");
+        String gateDate = gate != null && gate.isObject() ? gate.getString("date", null) : null;
+        if (gateDate != null && DATE_RE.matcher(gateDate).matches()) {
+            last = last == null || gateDate.compareTo(last) > 0 ? gateDate : last;
+            if (opened != Long.MIN_VALUE && Long.parseLong(gateDate.substring(0, 4)) < opened) {
+                report.error(where + ".recordGate.date", "`" + gateDate + "` is before the ground opened (" + opened + ")");
+            }
+        }
+        JsonValue closed = v.get("closed");
+        String closedDate = closed != null && closed.isObject() ? closed.getString("date", null) : null;
+        if (closedDate != null && DATE_RE.matcher(closedDate).matches()) {
+            if (last != null && closedDate.substring(0, 4).compareTo(last.substring(0, 4)) < 0) {
+                report.error(where + ".closed.date", "`" + closedDate + "` is before the works or record gate (`" + last + "`)");
+            }
+            if (opened != Long.MIN_VALUE && Long.parseLong(closedDate.substring(0, 4)) < opened) {
+                report.error(where + ".closed.date", "`" + closedDate + "` is before the ground opened (" + opened + ")");
+            }
+            String id = v.getString("id", null);
+            if (id != null && id.equalsIgnoreCase(closed.getString("successor", ""))) {
+                report.error(where + ".closed.successor", "a ground can't succeed itself");
+            }
         }
     }
 
@@ -2019,10 +2234,17 @@ public class GameData {
         case "vice_tuning":
         case "training_tuning":
         case "stature_tuning":
+        case "charity_tuning":
         case "travel_tuning":
             checkSourced(v, where);
             if (v.has("to") && v.getInt("to", 0) < v.getInt("from", 0)) {
                 report.error(where, "`to` is before `from`");
+            }
+            return;
+        case "charity_cup":
+            checkSourced(v, where);
+            if (v.has("startMonth") && (v.getInt("startMonth", 0) < 3 || v.getInt("startMonth", 0) > 6)) {
+                report.error(where, "a charity cup starts late in the season: month 3 to 6");
             }
             return;
         case "international_match":

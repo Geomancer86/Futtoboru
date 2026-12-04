@@ -1,0 +1,53 @@
+{
+  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar.",
+  "bodies": [
+    {
+      "id": "ifab",
+      "name": "International Football Association Board",
+      "meets": "06-02",
+      "from": "1886-06-02",
+      "members": [
+        {"id": "fa", "weight": 1},
+        {"id": "sfa", "weight": 1},
+        {"id": "faw", "weight": 1},
+        {"id": "ifa", "weight": 1}
+      ],
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Football_Association_Board",
+        "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+      ],
+      "notes": "First meeting 2 June 1886; the annual meeting that adopted the penalty kick sat on 2 June 1891 (both sourced). One seat per founding association (sourced); the two-thirds majority is the design's placeholder, to be verified."
+    },
+    {
+      "id": "fa",
+      "name": "The Football Association",
+      "meets": "06-01",
+      "from": "1863-10-26",
+      "memberClubs": "*",
+      "country": "england",
+      "seats": 40,
+      "majority": 0.667,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Football_Association"
+      ],
+      "notes": "Founded 26 October 1863 (sourced). The AGM date, the roster (clubs and county associations) and the two-thirds majority for a law change are placeholders (D30)."
+    },
+    {
+      "id": "football-league",
+      "name": "Football League annual general meeting",
+      "meets": "05-25",
+      "from": "1888-04-17",
+      "memberClubs": "football-league",
+      "seats": 12,
+      "majority": 0.75,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/English_Football_League"
+      ],
+      "notes": "Founded 17 April 1888 (sourced); the 1892 and 1898 changes were agreed at spring meetings (April-May, see events.json). The 25 May date and the three-quarters majority are placeholders (D30). One vote per member club."
+    }
+  ]
+}

@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.RegionModifier;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.Place;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.data.BirthDates;
@@ -101,6 +102,8 @@ public class DatabaseLoader {
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
     /** P2-14: every ground by data id (a club's season ground object, else one built from grounds.json) */
     private HashMap<String, Stadium> groundsByDataId = new HashMap<>();
+    /** PLACE-01: every place by data id (empty until a pack ships places.json) */
+    private HashMap<String, Place> placesByDataId = new HashMap<>();
 
     //
     private List<Profession> professions = new ArrayList<>();
@@ -388,6 +391,9 @@ public class DatabaseLoader {
         IdAllocator dataIds = new IdAllocator(data.getDataIdAllocator().peek());
 
         loadContinents(data);
+        for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
+            placesByDataId.put(p.id(), Place.of(p));
+        }
         loadCountries(data);
         loadNames(data);
         loadAuthorities(data, dataIds);
@@ -441,6 +447,7 @@ public class DatabaseLoader {
         continentsByDataId = new HashMap<>();
         playerProfessionsByDataId = new HashMap<>();
         groundsByDataId = new HashMap<>();
+        placesByDataId = new HashMap<>();
         professions = new ArrayList<>();
         selectableProfessions = new ArrayList<>();
         playerProfessions = new LinkedHashMap<>();
@@ -733,6 +740,7 @@ public class DatabaseLoader {
      * no club plays at (the neutral cup grounds) gets one built from grounds.json with its data number.
      */
     private void loadGrounds(GameData data) {
+        int startYear = startSeasonYear(data); // GRD-01: a ground's capacity is that of the save's start season
         for (Club club : clubs) {
             if (club.getStadium() != null && club.getStadium().getDataId() != null) {
                 groundsByDataId.putIfAbsent(club.getStadium().getDataId(), club.getStadium());
@@ -747,7 +755,7 @@ public class DatabaseLoader {
             stadium.setDataId(g.id());
             stadium.setName(g.str("name"));
             stadium.setBuiltYear(g.integer("opened"));
-            stadium.setCapacity(g.integer("capacity"));
+            stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
             stadium.setValue(g.decimal("value"));
             stadium.setDescription(g.str("description"));
             stadium.setUrlSource(g.first("sources"));
@@ -756,6 +764,18 @@ public class DatabaseLoader {
             stadium.setAnnualRent(g.decimal("annualRent"));
             groundsByDataId.put(g.id(), stadium);
         }
+    }
+
+    /** GRD-01: the start year of the start season (the year of its start date); 1888 when the pack names none */
+    private static int startSeasonYear(GameData data) {
+        DataRecord season = data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
+        return season == null ? 1888 : com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(
+                LocalDateTime.parse(season.str("start")).toLocalDate());
+    }
+
+    /** @return a place by data id (aliases followed), or null (PLACE-01) */
+    public Place getPlaceByDataId(String dataId) {
+        return dataId == null ? null : placesByDataId.get(canonical(GameData.PLACE, dataId));
     }
 
     /** @return a ground by data id (aliases followed), or null (P2-14: a match's neutral venue) */
@@ -1010,6 +1030,7 @@ public class DatabaseLoader {
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
             club.setCountry(countriesByDataId.get(clubRecord.ref("country")));
+            club.setPlace(placesByDataId.get(clubRecord.ref("place")));
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
@@ -1023,7 +1044,7 @@ public class DatabaseLoader {
                 stadium.setDataId(g.id());
                 stadium.setName(g.str("name"));
                 stadium.setBuiltYear(g.integer("opened"));
-                stadium.setCapacity(g.integer("capacity"));
+                stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
                 stadium.setValue(g.decimal("value"));
                 stadium.setDescription(g.str("description"));
                 stadium.setUrlSource(g.first("sources"));
@@ -1044,6 +1065,9 @@ public class DatabaseLoader {
                     ? java.util.Collections.emptyMap() : data.squadRatings(sq);
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
+            band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
+                    com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
             Map<Player, String> placeholders = new LinkedHashMap<>();
             for (String personId : sq.refs("players")) {
                 // GD-PACK2: a man with a sourced move is registered for the `from` club until its date, then `to`:

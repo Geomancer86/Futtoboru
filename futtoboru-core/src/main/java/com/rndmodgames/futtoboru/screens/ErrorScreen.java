@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import java.io.File;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Gdx;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -26,7 +28,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class ErrorScreen extends ScreenAdapter {
 
-    private final Stage stage = new Stage(UiScale.newViewport());
+    private final Stage stage = new UiStage(UiScale.newViewport());
     private final String path;
 
     /** @param crash the crash file, or null when it could not be written (then the logs folder is shown) */
@@ -36,13 +38,13 @@ public class ErrorScreen extends ScreenAdapter {
 
         VisTable table = new VisTable(true);
         table.setFillParent(true);
-        VisLabel message = new VisLabel(text("error_message"));
-        VisLabel file = new VisLabel(path);
+        VisLabel message = new WrapLabel(text("error_message"));
+        VisLabel file = new WrapLabel(path);
         message.setWrap(true);
         message.setAlignment(Align.center);
         file.setWrap(true);
         file.setAlignment(Align.center);
-        table.add(new VisLabel(text("error_title"))).padBottom(UiTheme.space("sm")).row();
+        table.add(new WrapLabel(text("error_title"))).padBottom(UiTheme.space("sm")).row();
         table.add(message).width(UiTheme.size("error.text.w")).row();
         table.add(file).width(UiTheme.size("error.text.w")).padBottom(UiTheme.space("sm")).row();
 

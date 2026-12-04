@@ -38,11 +38,15 @@ class GameDataTests {
 
         assertEquals("", data.getReport().errorsText());
         assertEquals(List.of("core"), data.getPacks());
-        assertEquals(35, data.all(GameData.CLUB).size());
-        // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad
-        assertEquals(545, data.all(GameData.PERSON).size());
+        // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
+        assertEquals(46, data.all(GameData.CLUB).size());
+        assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",
+                "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven"), data.laterClubs("1888-89"));
+        // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
+        // + SCO-1890's staged Scots and generated fillers (206)
+        assertEquals(751, data.all(GameData.PERSON).size());
         assertEquals(13, data.all(GameData.POOL_REGION).size());
-        assertEquals(35, data.records("squad", "1888-89").size());
+        assertEquals(46, data.records("squad", "1888-89").size());
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
         // the same warnings validate.py gives (copied rosters, short squad, placeholders...)
         assertFalse(data.getReport().getWarnings().isEmpty());

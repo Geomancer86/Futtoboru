@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.EnumMap;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.Map;
 import java.util.function.IntFunction;
@@ -99,7 +100,7 @@ public final class StatPanels {
         box.setBackground(paper());
         box.pad(UiTheme.space("xs"));
         VisTable header = new VisTable();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue(p.titleKey()));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue(p.titleKey()));
         title.setColor(UiTheme.color("ticker.ink"));
         title.setFontScale(UiTheme.fontScale("subheading.minor"));
         title.setEllipsis(true);
@@ -146,7 +147,7 @@ public final class StatPanels {
         menu.setName(MENU);
         menu.setBackground(paper());
         menu.pad(UiTheme.space("xs"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_panels"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_panels"));
         title.setColor(UiTheme.color("ticker.ink"));
         menu.add(title).left().row();
         for (Panel p : Panel.values()) {
@@ -254,10 +255,10 @@ public final class StatPanels {
     }
 
     private void fillStats(VisTable body, Panel p, MatchStats stats, int year) {
-        VisLabel home = new VisLabel(homeName);
+        VisLabel home = new WrapLabel(homeName);
         home.setEllipsis(true);
         home.setColor(UiTheme.color("ticker.ink.soft"));
-        VisLabel away = new VisLabel(awayName);
+        VisLabel away = new WrapLabel(awayName);
         away.setEllipsis(true);
         away.setColor(UiTheme.color("ticker.ink.soft"));
         float side = UiTheme.size("col.mid");
@@ -274,7 +275,7 @@ public final class StatPanels {
             int h = stats.value(row, true);
             int a = stats.value(row, false);
             body.add(value(h, row.percent(), h > a)).right().padRight(UiTheme.space("xs"));
-            VisLabel label = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
+            VisLabel label = new WrapLabel(LanguageModLoader.getValue(row.labelKey()));
             label.setColor(UiTheme.color("ticker.ink.soft"));
             label.setEllipsis(true);
             label.setAlignment(Align.center);
@@ -282,7 +283,7 @@ public final class StatPanels {
             body.add(value(a, row.percent(), a > h)).left().padLeft(UiTheme.space("xs")).row();
         }
         if (!any) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("watch_panel_no_count"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("watch_panel_no_count"));
             none.setWrap(true);
             none.setColor(UiTheme.color("ticker.ink.soft"));
             body.add(none).colspan(3).growX().width(side * 2 + UiTheme.size("col.label") * 0.6f).row();
@@ -290,20 +291,20 @@ public final class StatPanels {
     }
 
     private static VisLabel value(int v, boolean percent, boolean leads) {
-        VisLabel l = new VisLabel(percent ? v + "%" : String.valueOf(v));
+        VisLabel l = new WrapLabel(percent ? v + "%" : String.valueOf(v));
         l.setColor(UiTheme.color(leads ? "ticker.ink" : "ticker.ink.soft"));
         return l;
     }
 
     private void fillMen(VisTable body, List<MatchMarks.Mark> men) {
         if (men.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("watch_panel_men_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("watch_panel_men_none"));
             none.setColor(UiTheme.color("ticker.ink.soft"));
             body.add(none).left().row();
             return;
         }
         for (MatchMarks.Mark m : men) {
-            VisLabel name = new VisLabel(surnameOf.apply(m.ref()));
+            VisLabel name = new WrapLabel(surnameOf.apply(m.ref()));
             name.setColor(UiTheme.color("ticker.ink"));
             name.setEllipsis(true);
             body.add(name).width(UiTheme.size("col.mid")).left().padRight(UiTheme.space("xs"));

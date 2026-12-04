@@ -67,6 +67,18 @@ public final class GroundPlaces {
         put("muntz-street", "Birmingham", 52.474, -1.870);
         put("recreation-ground", "Long Eaton", 52.898, -1.270);
         put("chuckery-ground", "Walsall", 52.575, -1.975);
+        // SCO-1890: the Scottish League founders' grounds (town level, D30)
+        put("underwood-park", "Paisley", 55.845, -4.435);
+        put("whitefield-park", "Cambuslang", 55.810, -4.160);
+        put("celtic-park-1888", "Glasgow", 55.850, -4.208);
+        put("gourlay-park", "Glasgow", 55.880, -4.228);
+        put("boghead-park", "Dumbarton", 55.948, -4.567);
+        put("tynecastle-park", "Edinburgh", 55.939, -3.232);
+        put("ibrox-park-1887", "Glasgow", 55.852, -4.305);
+        put("tontine-park", "Renton", 55.970, -4.588);
+        put("west-march", "Paisley", 55.852, -4.428);
+        put("cathkin-park-old", "Glasgow", 55.830, -4.252);
+        put("millburn-park", "Alexandria", 55.985, -4.578);
     }
 
     private GroundPlaces() {

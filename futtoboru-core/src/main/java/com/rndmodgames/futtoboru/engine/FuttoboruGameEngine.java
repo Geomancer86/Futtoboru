@@ -128,22 +128,25 @@ public class FuttoboruGameEngine {
         return resultRecorder;
     }
     
-    private com.rndmodgames.futtoboru.system.data.EraProfile eraProfile;
     private com.rndmodgames.futtoboru.engine.era.EraEventScheduler eraScheduler;
+    /** the profile {@link #eraScheduler} announces from (W-03: rebuilt when the game's schedule changes it) */
+    private com.rndmodgames.futtoboru.system.data.EraProfile eraSchedulerProfile;
 
     private com.rndmodgames.futtoboru.engine.era.EraEventScheduler eraScheduler() {
-        if (eraScheduler == null) {
-            eraScheduler = new com.rndmodgames.futtoboru.engine.era.EraEventScheduler(era(), messageManager);
+        com.rndmodgames.futtoboru.system.data.EraProfile era = era();
+        if (eraScheduler == null || eraSchedulerProfile != era) {
+            eraScheduler = new com.rndmodgames.futtoboru.engine.era.EraEventScheduler(era, messageManager);
+            eraSchedulerProfile = era;
         }
         return eraScheduler;
     }
 
-    /** The era events and baseline (H-06) of the loaded game data, core + mods ({@code EraRules}, G-11). */
+    /**
+     * The era events and baseline (H-06) of the loaded game data, core + mods, as the game being played has them
+     * ({@code EraRules.profile()}, G-11; W-03: its own schedule, if any).
+     */
     public com.rndmodgames.futtoboru.system.data.EraProfile era() {
-        if (eraProfile == null) {
-            eraProfile = com.rndmodgames.futtoboru.engine.era.EraRules.profile();
-        }
-        return eraProfile;
+        return com.rndmodgames.futtoboru.engine.era.EraRules.profile();
     }
 
     /** The rules, ball, kit and league parameters in force on {@code date} (G-11). */
@@ -219,8 +222,12 @@ public class FuttoboruGameEngine {
         if (action == DRAW_ACTION) {
             return AutoAdvanceStop.of(AutoAdvanceStop.Kind.DRAW);
         }
+        // playtest 4 Dec (sitting 3, bug 11): on match day a letter that needs an answer today (the ground call of a
+        // frozen or flooded morning) comes before the match: the run stops on the letter, not on "match day"
         if (action != CONTINUE_GAME_ACTION) {
-            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
+            com.rndmodgames.futtoboru.data.Message call = openGroundCall();
+            return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
+                    : AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
         }
         com.rndmodgames.futtoboru.data.Message reply = null;
         AutoAdvanceStop important = null;
@@ -242,6 +249,15 @@ public class FuttoboruGameEngine {
             }
         }
         return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
+    }
+
+    /**
+     * Playtest 4 Dec (sitting 3, bug 11): the ground call still waiting on the secretary's answer today (WEATHER-01:
+     * play, ask the referee, call it off), or null. The player's match must not be played past it: unanswered, the
+     * match used to be played as "play" and the letter read afterwards.
+     */
+    public com.rndmodgames.futtoboru.data.Message openGroundCall() {
+        return com.rndmodgames.futtoboru.engine.temporal.GroundCalls.openLetterToday(gameInstance.getCurrentGame());
     }
 
     /** BUG-01: letters by reply-by day (none last), then by id. */
@@ -871,6 +887,11 @@ public class FuttoboruGameEngine {
                             current.toLocalDate(), Futtoboru.randomOf(gameInstance),
                             com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
                                     gameInstance.getSession().database()));
+            // XI2-FR: then the second-eleven friendlies arranged for today (the secretary's and the AI clubs')
+            played = new java.util.ArrayList<>(played);
+            played.addAll(com.rndmodgames.futtoboru.engine.team.ReserveFriendlies.playDay(
+                    gameInstance.getCurrentGame(), current.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                    com.rndmodgames.futtoboru.engine.training.TrainingRules.of(gameInstance.getSession().database())));
             Club mine = gameInstance.getCurrentGame().getCurrentClub();
             for (com.rndmodgames.futtoboru.engine.team.SecondEleven.Played p : played) {
                 if (mine != null && (p.home() == mine || p.away() == mine)) {
@@ -888,6 +909,21 @@ public class FuttoboruGameEngine {
         LocalDateTime newDate = current.plusDays(1);
         gameInstance.getCurrentGame().setGameDate(newDate);
 
+        // W-05: Living History bodies meet on their day; a law they carry is announced now (the past year's window:
+        // its announcement moved with its date; ids already sent are skipped). Historical and Sandbox return at once.
+        step("era.meetings", () -> {
+            SaveGame g = gameInstance.getCurrentGame();
+            if (!com.rndmodgames.futtoboru.engine.era.Meetings.daily(g, newDate.toLocalDate(),
+                    Futtoboru.randomOf(gameInstance)).isEmpty()) {
+                eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
+            }
+        });
+        // W-13: the club's delegate: the letter before a meeting, the ceremonial minutes in Historical
+        step("era.delegate", () -> com.rndmodgames.futtoboru.engine.era.Delegate.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // W-06: the minutes of a meeting held today (and a press editorial on a notable result)
+        step("era.minutes", () -> com.rndmodgames.futtoboru.engine.era.Minutes.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
                 newDate.toLocalDate()));
@@ -941,6 +977,9 @@ public class FuttoboruGameEngine {
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
             step("money.monthReset", this::resetMonthTotals);
+            // W-04: Living History measures the world's pressures once a month (Historical returns at once)
+            step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
+                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
         }
 
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
@@ -1085,6 +1124,9 @@ public class FuttoboruGameEngine {
         // D31 / G-12a: the AI clubs fix their friendlies (Mondays of the playing season), before the clashes check
         step("friendlies.ai", () -> new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance)
                 .arrangeAiFriendlies());
+        // XI2-FR (D31): the AI clubs arrange second-eleven friendlies (Mondays), by the rules of the player's screen
+        step("reserves.friendlies.ai", () -> com.rndmodgames.futtoboru.engine.team.ReserveFriendlies.arrangeAi(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
         // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
         step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
         // PRICE-AI: when the player hands the gate to his committee, it prices his coming home matches for his chosen

@@ -1058,13 +1058,27 @@ public class ReElectionManager {
     private ReElectionRule ruleFromData(League league) {
         String dataId = dataIdOf(league);
         ReElectionRule rule = ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataId);
-        if (rule != null && SecondDivision.DATA_ID.equals(dataId) && save() != null && save().getGameDate() != null) {
-            Integer places = SecondDivision.reElectionPlaces(save().getGameDate().toLocalDate());
-            if (places != null) {
-                rule = rule.withPlaces(places); // LG-1892d: league.secondDivisionReElection, when the era says it
-            }
+        LocalDate day = save() != null && save().getGameDate() != null ? save().getGameDate().toLocalDate() : null;
+        return withEraPlaces(rule, dataId, day == null ? null : EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+    }
+
+    /**
+     * RULE-DIV: the League's re-election places come from the era: the Second Division's
+     * {@code league.secondDivisionReElection} when set (LG-1892d), else {@code league.reElectionBottom} for both
+     * divisions; any other league (the Alliance, the Scottish League) keeps its own rule. The rule's season window
+     * stays the data's.
+     */
+    public static ReElectionRule withEraPlaces(ReElectionRule rule, String dataId, EraProfile.Resolved era) {
+        if (rule == null || era == null) {
+            return rule;
         }
-        return rule;
+        boolean second = SecondDivision.DATA_ID.equals(dataId);
+        if (!second && !Leagues.FOOTBALL_LEAGUE.equals(dataId)) {
+            return rule;
+        }
+        Integer places = second && era.has(SecondDivision.REELECTION)
+                ? Integer.valueOf(Math.max(0, era.getInt(SecondDivision.REELECTION))) : EraRules.reElectionBottom(era);
+        return places != null ? rule.withPlaces(places) : rule;
     }
 
     /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */
@@ -1079,7 +1093,7 @@ public class ReElectionManager {
 
     /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */
     public static final String TOP_DIVISION_CLUBS = "league.topDivisionClubs";
-    /** LG-1892b: the Second Division's chairs (0 until LG-1892a ships the 1892 event). */
+    /** LG-1892b: the Second Division's chairs once {@code league.divisions} is 2 (RULE-DIV; absent: 12). */
     public static final String SECOND_DIVISION_CLUBS = "league.secondDivisionClubs";
     /** LG-1892b: the Cup holder is excused re-election (false until LG-1892a). */
     public static final String CUP_HOLDER_EXEMPT = "league.cupHolderExempt";
@@ -1090,8 +1104,23 @@ public class ReElectionManager {
         if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
             return Divisions.NONE;
         }
-        EraProfile.Resolved era = EraRules.at(day, dataId);
-        int second = era.has(SECOND_DIVISION_CLUBS) ? Math.max(0, era.getInt(SECOND_DIVISION_CLUBS)) : 0;
+        return divisionsOf(EraRules.at(day, dataId));
+    }
+
+    /** RULE-DIV: the Second Division's chairs when the era gives no {@code league.secondDivisionClubs} (1892: 12). */
+    public static final int DEFAULT_SECOND_DIVISION_CLUBS = 12;
+
+    /**
+     * RULE-DIV: the era's word on the next season (resolved on its opening day). A Second Division is filled only once
+     * {@code league.divisions} is 2 or more; its chairs are {@code league.secondDivisionClubs}, else
+     * {@link #DEFAULT_SECOND_DIVISION_CLUBS}.
+     */
+    public static Divisions divisionsOf(EraProfile.Resolved era) {
+        int second = 0;
+        if (EraRules.divisions(era) >= 2) {
+            second = era.has(SECOND_DIVISION_CLUBS) ? Math.max(0, era.getInt(SECOND_DIVISION_CLUBS))
+                    : DEFAULT_SECOND_DIVISION_CLUBS;
+        }
         boolean exempt = era.has(CUP_HOLDER_EXEMPT) && era.getBoolean(CUP_HOLDER_EXEMPT);
         return second == 0 && !exempt ? Divisions.NONE : new Divisions(second, exempt);
     }

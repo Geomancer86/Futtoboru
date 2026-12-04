@@ -427,6 +427,20 @@ public final class GameplayRun {
     }
 
     /** At each 1 May rollover: who stayed, moved, left, joined; the season's dismissals; re-election places. */
+    /**
+     * DISMISS-1891: rate-based, a fifth of the clubs with a committee (the plan's number stays the floor). The world
+     * grew after the bound of 5 was set for 35 clubs: the Alliance 1889, Scotland and the non-league clubs 1890.
+     */
+    int dismissalBound(SaveGame g) {
+        int clubs = 0;
+        for (Club c : g.getAllClubs()) {
+            if (c.getCommittee() != null) {
+                clubs++;
+            }
+        }
+        return Math.max(plan.dismissalsPerSeason, (clubs + 4) / 5);
+    }
+
     private void rolloverBookkeeping() {
         SaveGame g = bot.game();
         Integer cs = g.getContractsSeason();
@@ -450,8 +464,8 @@ public final class GameplayRun {
             int d = GameInvariants.dismissals(g) - dismissalsAtSeasonStart;
             dismissalsBySeason.add(d);
             dismissalsAtSeasonStart = GameInvariants.dismissals(g);
-            check(d <= plan.dismissalsPerSeason, d + " secretaries dismissed in the season (bound "
-                    + plan.dismissalsPerSeason + ")");
+            int bound = dismissalBound(g);
+            check(d <= bound, d + " secretaries dismissed in the season (bound " + bound + ")");
             seasonLines.add(seasonLine(g, cs - 1));
             checkSaveRoundTrip();
         }

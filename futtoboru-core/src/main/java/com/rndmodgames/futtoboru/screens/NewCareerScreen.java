@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Gdx;
@@ -46,6 +48,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -121,6 +124,9 @@ public class NewCareerScreen implements Screen {
     // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
     private ShellChoice presetChoice;
     private Label presetWhy;
+    // W-01: the world setting dial and its why line
+    private ShellChoice worldModeChoice;
+    private Label worldModeWhy;
     // DESK-PRESET: the desk preset dial of the Your start step and its why line
     private Label deskWhy;
     /** START-AUG: the start choice's why line */
@@ -138,7 +144,7 @@ public class NewCareerScreen implements Screen {
     private final List<Object> cardItems = new ArrayList<>();
 
     public NewCareerScreen(com.badlogic.gdx.Game parent) {
-        this(parent, new Stage(UiScale.newViewport()));
+        this(parent, new UiStage(UiScale.newViewport()));
     }
 
     /** the screen on this stage (the headless layout test gives one with a batch that needs no GL) */
@@ -253,9 +259,9 @@ public class NewCareerScreen implements Screen {
         VisTable header = new VisTable();
         VisTable titles = new VisTable();
         titles.defaults().left();
-        titles.add(new Label(text("newcareer_kicker"), skin.smallAccentStyle)).row();
+        titles.add(new WrapLabel(text("newcareer_kicker"), skin.smallAccentStyle)).row();
         String titleKey = "newcareer_title_" + STEP_KEYS[step]; // newcareer_title_season ... newcareer_title_start
-        titles.add(new Label(LanguageModLoader.getValue(titleKey), skin.titleStyle)).padTop(UiTheme.space("xxs"));
+        titles.add(new WrapLabel(LanguageModLoader.getValue(titleKey), skin.titleStyle)).padTop(UiTheme.space("xxs"));
         header.add(titles).left().bottom().expandX();
         String[] labels = new String[STEPS];
         for (int i = 0; i < STEPS; i++) {
@@ -310,7 +316,7 @@ public class NewCareerScreen implements Screen {
         VisTable footer = new VisTable();
         TextButton menu = skin.quiet(new VisTextButton(text("newcareer_main_menu")));
         menu.addListener(changed(() -> leave(Futtoboru.MENU_SCREEN)));
-        footerError = new Label("", skin.smallDangerStyle);
+        footerError = new WrapLabel("", skin.smallDangerStyle);
         footerError.setEllipsis(true);
         TextButton backButton = new VisTextButton(text("back"));
         backButton.addListener(changed(this::back));
@@ -321,7 +327,7 @@ public class NewCareerScreen implements Screen {
         footer.add(menu).left();
         footer.add(footerError).expandX().fillX().minWidth(UiTheme.space("none")).padLeft(UiTheme.space("md"))
                 .padRight(UiTheme.space("md"));
-        footer.add(new Label(text("newcareer_keys"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
+        footer.add(new WrapLabel(text("newcareer_keys"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
         footer.add(backButton).padRight(UiTheme.space("sm"));
         footer.add(nextButton);
         return footer;
@@ -345,13 +351,13 @@ public class NewCareerScreen implements Screen {
     }
 
     private void intro(Table content, String key) {
-        Label intro = new Label(text(key), skin.dimStyle);
+        Label intro = new WrapLabel(text(key), skin.dimStyle);
         intro.setWrap(true);
         shareWidth(content.add(intro), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
     }
 
     private Label caption(String key) {
-        return new Label(text(key), skin.smallAccentStyle);
+        return new WrapLabel(text(key), skin.smallAccentStyle);
     }
 
     // step 1: a card per season
@@ -370,13 +376,13 @@ public class NewCareerScreen implements Screen {
             });
             card.top().left();
             VisTable head = new VisTable();
-            head.add(new Label(option.name(), skin.headingTextStyle)).left().expandX();
-            Label selected = new Label(text("newcareer_selected"), skin.smallAccentStyle);
+            head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
+            Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
             selected.setName("selected-mark");
             head.add(selected).right();
             card.add(head).growX().row();
             if (option.description() != null) {
-                Label description = new Label(option.description(), skin.dimStyle);
+                Label description = new WrapLabel(option.description(), skin.dimStyle);
                 description.setWrap(true);
                 card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
             }
@@ -385,7 +391,7 @@ public class NewCareerScreen implements Screen {
                 ResearchDepth.Counts research = option.research();
                 VisTable depth = new VisTable();
                 depth.setName("research-depth");
-                Label word = new Label(text(research.wordKey()), skin.smallTextStyle);
+                Label word = new WrapLabel(text(research.wordKey()), skin.smallTextStyle);
                 word.setName("research-word");
                 depth.add(word).left().padRight(UiTheme.space("sm"));
                 if (research.stars() > 0) {
@@ -393,7 +399,7 @@ public class NewCareerScreen implements Screen {
                 }
                 card.add(depth).left().padTop(UiTheme.space("sm")).row();
                 if (research.clubs() > 0) {
-                    Label why = new Label(LanguageModLoader.format("research_depth_why",
+                    Label why = new WrapLabel(LanguageModLoader.format("research_depth_why",
                             Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
                             Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
                             skin.smallDimStyle);
@@ -411,7 +417,7 @@ public class NewCareerScreen implements Screen {
                         .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
             }
             card.add().expandY().row();
-            card.add(new Label(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
+            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
             grid.addActor(card);
         }
         content.add(grid).growX().left();
@@ -428,7 +434,7 @@ public class NewCareerScreen implements Screen {
         list.defaults().left().growX().padBottom(UiTheme.space("xs"));
         list.add(caption("newcareer_saved_managers")).row();
         if (managers.isEmpty()) {
-            list.add(new Label(text("newcareer_no_saved_managers"), skin.smallDimStyle)).row();
+            list.add(new WrapLabel(text("newcareer_no_saved_managers"), skin.smallDimStyle)).row();
         }
         for (SavedManager saved : managers) {
             Button card = card(saved, () -> {
@@ -438,10 +444,10 @@ public class NewCareerScreen implements Screen {
                 rebuildLater();
             });
             Person person = saved.person();
-            Label name = new Label(fullName(person), skin.textStyle);
+            Label name = new WrapLabel(fullName(person), skin.textStyle);
             name.setEllipsis(true);
             card.add(name).left().growX().minWidth(UiTheme.space("none")).row();
-            Label sub = new Label(managerLine(person), skin.smallDimStyle);
+            Label sub = new WrapLabel(managerLine(person), skin.smallDimStyle);
             sub.setEllipsis(true);
             card.add(sub).left().growX().minWidth(UiTheme.space("none"));
             list.add(card).row();
@@ -451,7 +457,7 @@ public class NewCareerScreen implements Screen {
             rebuildLater();
         });
         create.setName("new-manager");
-        create.add(new Label(text("newcareer_new_manager"), skin.accentStyle)).left().growX();
+        create.add(new WrapLabel(text("newcareer_new_manager"), skin.accentStyle)).left().growX();
         list.add(create).row();
         float listWidth = UiTheme.size("newcareer.list.w");
         shareWidth(row.add(list), listWidth).minWidth(listWidth / 2).top().padRight(UiTheme.space("lg"));
@@ -468,12 +474,12 @@ public class NewCareerScreen implements Screen {
         form.defaults().left().padBottom(UiTheme.space("xs"));
         float fieldWidth = UiTheme.size("newcareer.field.w");
 
-        form.add(new Label(text("newcareer_first_name"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
-        form.add(new Label(text("last_name"), skin.smallDimStyle)).row();
+        form.add(new WrapLabel(text("newcareer_first_name"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
+        form.add(new WrapLabel(text("last_name"), skin.smallDimStyle)).row();
         // PT1-02: the two columns share the room: at most fieldWidth each, narrower when the window is
         shareWidth(form.add(firstNameField), fieldWidth).padRight(UiTheme.space("md")).padBottom(UiTheme.space("md"));
         shareWidth(form.add(lastNameField), fieldWidth).padBottom(UiTheme.space("md")).row();
-        form.add(new Label(text("newcareer_birth_date"), skin.smallDimStyle)).colspan(2).row();
+        form.add(new WrapLabel(text("newcareer_birth_date"), skin.smallDimStyle)).colspan(2).row();
         birthDate.setCareerStartYear(careerStartYear());
         form.add(birthDate).colspan(2).padBottom(UiTheme.space("md")).row();
         Country home = NewCareerBuilder.birthCountry(choices.countries(), choices.season(),
@@ -483,7 +489,7 @@ public class NewCareerScreen implements Screen {
             placeOfBirth.selectCountry(home);
             birthDefault = home;
         }
-        form.add(new Label(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
+        form.add(new WrapLabel(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
         placeOfBirth.setBoxWidth(fieldWidth);
         form.add(placeOfBirth).colspan(2).minWidth(UiTheme.space("none")).padBottom(UiTheme.space("md")).row();
 
@@ -491,12 +497,12 @@ public class NewCareerScreen implements Screen {
         create.addListener(changed(this::createManager));
         VisTable actions = new VisTable();
         actions.add(create).left().padRight(UiTheme.space("md"));
-        Label note = new Label(text("newcareer_manager_saved_note"), skin.smallDimStyle);
+        Label note = new WrapLabel(text("newcareer_manager_saved_note"), skin.smallDimStyle);
         note.setEllipsis(true);
         actions.add(note).left().growX().minWidth(UiTheme.space("none"));
         form.add(actions).colspan(2).growX().minWidth(UiTheme.space("none")).row();
 
-        formErrors = new Label("", skin.dangerTextStyle);
+        formErrors = new WrapLabel("", skin.dangerTextStyle);
         formErrors.setWrap(true);
         form.add(formErrors).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
                 .padTop(UiTheme.space("sm")).row();
@@ -533,8 +539,8 @@ public class NewCareerScreen implements Screen {
             card.add(tick).padRight(UiTheme.space("md"));
             VisTable words = new VisTable();
             words.defaults().left();
-            words.add(new Label(option.country().getCommonName(), skin.textStyle)).row();
-            Label adds = new Label(countryLine(option), skin.smallDimStyle);
+            words.add(new WrapLabel(option.country().getCommonName(), skin.textStyle)).row();
+            Label adds = new WrapLabel(countryLine(option), skin.smallDimStyle);
             adds.setWrap(true);
             words.add(adds).growX();
             card.add(words).growX().left();
@@ -551,10 +557,24 @@ public class NewCareerScreen implements Screen {
         presetChoice = skin.segmented(presetLabels, choices.preset().ordinal(), this::pickPreset);
         presetChoice.setName("preset-dial");
         content.add(presetChoice).left().row();
-        presetWhy = new Label(text(choices.preset().whyKey()), skin.smallDimStyle);
+        presetWhy = new WrapLabel(text(choices.preset().whyKey()), skin.smallDimStyle);
         presetWhy.setName("preset-why");
         presetWhy.setWrap(true);
         shareWidth(content.add(presetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // W-01 (D63): the world setting, fixed for the career; a preset sets it, a hand pick turns the dial to Custom
+        content.add(caption("world_mode")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        WorldMode[] modes3 = WorldMode.values();
+        String[] modeLabels = new String[modes3.length];
+        for (int i = 0; i < modes3.length; i++) {
+            modeLabels[i] = text(modes3[i].labelKey());
+        }
+        worldModeChoice = skin.segmented(modeLabels, choices.worldMode().ordinal(), this::pickWorldMode);
+        worldModeChoice.setName("world-mode-dial");
+        content.add(worldModeChoice).left().row();
+        worldModeWhy = new WrapLabel(worldModeWhyText(), skin.smallDimStyle);
+        worldModeWhy.setName("world-mode-why");
+        worldModeWhy.setWrap(true);
+        shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // CRAM-INFLATION: money and inflation, a world option fixed at New Game
         content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         String[] modes = new String[Inflation.MODES.length];
@@ -565,7 +585,7 @@ public class NewCareerScreen implements Screen {
                 this::pickInflation);
         inflationChoice.setName("inflation-choice");
         content.add(inflationChoice).left().row();
-        Label inflationHint = new Label(text("inflation_hint"), skin.smallDimStyle);
+        Label inflationHint = new WrapLabel(text("inflation_hint"), skin.smallDimStyle);
         inflationHint.setWrap(true);
         shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // E06-PLUMB: the match engine of the world, fixed for the save (the instant result is the fallback)
@@ -575,11 +595,11 @@ public class NewCareerScreen implements Screen {
                 choices.ecsEngine() ? 1 : 0, this::pickEngine);
         engineChoice.setName("engine-choice");
         content.add(engineChoice).left().row();
-        engineWhy = new Label(text(engineWhyKey(choices.ecsEngine())), skin.smallDimStyle);
+        engineWhy = new WrapLabel(text(engineWhyKey(choices.ecsEngine())), skin.smallDimStyle);
         engineWhy.setName("engine-why");
         engineWhy.setWrap(true);
         shareWidth(content.add(engineWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
-        Label engineHint = new Label(text("newcareer_engine_hint"), skin.smallDimStyle);
+        Label engineHint = new WrapLabel(text("newcareer_engine_hint"), skin.smallDimStyle);
         engineHint.setName("engine-hint");
         engineHint.setWrap(true);
         shareWidth(content.add(engineHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
@@ -592,7 +612,7 @@ public class NewCareerScreen implements Screen {
         anachronism.setChecked(choices.anachronism());
         anachronism.addListener(changed(() -> pickAnachronism(anachronism.isChecked())));
         content.add(anachronism).left().row();
-        Label anachronismHint = new Label(text("newcareer_anachronism_hint"), skin.smallDimStyle);
+        Label anachronismHint = new WrapLabel(text("newcareer_anachronism_hint"), skin.smallDimStyle);
         anachronismHint.setName("anachronism-hint");
         anachronismHint.setWrap(true);
         shareWidth(content.add(anachronismHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
@@ -606,7 +626,7 @@ public class NewCareerScreen implements Screen {
         roll.addListener(changed(this::rollSeed));
         seedRow.add(roll);
         content.add(seedRow).left().row();
-        Label seedHint = new Label(text("newcareer_seed_hint"), skin.smallDimStyle);
+        Label seedHint = new WrapLabel(text("newcareer_seed_hint"), skin.smallDimStyle);
         seedHint.setWrap(true);
         shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
     }
@@ -616,10 +636,46 @@ public class NewCareerScreen implements Screen {
         RealismPreset preset = RealismPreset.values()[index];
         choices.preset(preset);
         preset.apply();
+        if (preset.worldMode() != null) {
+            choices.worldMode(preset.worldMode());
+            showWorldMode();
+        }
         if (inflationChoice != null) {
             inflationChoice.select(java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()));
         }
         showPreset();
+    }
+
+    /** W-01: the world setting picked by hand: kept for the career; the preset dial turns to Custom unless a preset sets it */
+    void pickWorldMode(int index) {
+        WorldMode mode = WorldMode.values()[index];
+        choices.worldMode(mode);
+        if (choices.preset().worldMode() != mode) {
+            choices.preset(RealismPreset.afterHandChange());
+        }
+        showWorldMode();
+        showPreset();
+    }
+
+    /** W-01: the why line of the world setting; Living History and Sandbox say their rules arrive as today */
+    private String worldModeWhyText() {
+        String why = text(choices.worldMode().whyKey());
+        String sub = choices.worldMode().subtitleKey();
+        return sub == null ? why : text(sub) + ". " + why;
+    }
+
+    /** W-01 (D63 Q2): true when WORLD_DIVERGENCE option B may be picked with the chosen world setting (else greyed) */
+    boolean divergenceGuidedAllowed() {
+        return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
+    }
+
+    private void showWorldMode() {
+        if (worldModeChoice != null) {
+            worldModeChoice.select(choices.worldMode().ordinal());
+        }
+        if (worldModeWhy != null) {
+            worldModeWhy.setText(worldModeWhyText());
+        }
     }
 
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
@@ -740,9 +796,9 @@ public class NewCareerScreen implements Screen {
         List<Profession> professions = builder.professions();
         if (professions.size() == 1) {
             // D36-9a: one role, no choice to make: the player is the club secretary
-            Label role = new Label(backgroundName(professions.get(0)), skin.smallDimStyle);
+            Label role = new WrapLabel(backgroundName(professions.get(0)), skin.smallDimStyle);
             content.add(role).left().padBottom(UiTheme.space("xs")).row();
-            Label only = new Label(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            Label only = new WrapLabel(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
             only.setWrap(true);
             shareWidth(content.add(only), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
             professions = java.util.Collections.emptyList();
@@ -772,7 +828,7 @@ public class NewCareerScreen implements Screen {
         content.add(chips).left().row();
         if (choices.profession() != null) {
             String hintKey = NewCareerBuilder.backgroundKey(choices.profession()) + "_hint";
-            Label hint = new Label(LanguageModLoader.getValue(hintKey), skin.smallDimStyle);
+            Label hint = new WrapLabel(LanguageModLoader.getValue(hintKey), skin.smallDimStyle);
             hint.setWrap(true);
             shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
         }
@@ -787,7 +843,7 @@ public class NewCareerScreen implements Screen {
         ShellChoice deskChoice = skin.segmented(deskLabels, choices.deskPreset().ordinal(), this::pickDesk);
         deskChoice.setName("desk-dial");
         content.add(deskChoice).left().row();
-        deskWhy = new Label(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
+        deskWhy = new WrapLabel(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
         deskWhy.setName("desk-why");
         deskWhy.setWrap(true);
         shareWidth(content.add(deskWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
@@ -803,7 +859,7 @@ public class NewCareerScreen implements Screen {
         ShellChoice startChoice = skin.segmented(startLabels, choices.startDate().ordinal(), this::pickStart);
         startChoice.setName("start-dial");
         content.add(startChoice).left().row();
-        startWhy = new Label(text(choices.startDate().whyKey()), skin.smallDimStyle);
+        startWhy = new WrapLabel(text(choices.startDate().whyKey()), skin.smallDimStyle);
         startWhy.setName("start-why");
         startWhy.setWrap(true);
         shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
@@ -826,7 +882,7 @@ public class NewCareerScreen implements Screen {
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
         List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
         if (clubs.isEmpty()) {
-            Label none = new Label(text("newcareer_no_club_background"), skin.dimStyle);
+            Label none = new WrapLabel(text("newcareer_no_club_background"), skin.dimStyle);
             none.setWrap(true);
             shareWidth(content.add(none), UiTheme.size("newcareer.content.w")).row();
             return;
@@ -868,7 +924,7 @@ public class NewCareerScreen implements Screen {
             card.setName("club:" + club.getDataId());
             Table badge = skin.badge(MenuScreen.initials(club.getName()), skin.smallAccentStyle, badgeSize);
             card.add(badge).size(badgeSize).padRight(UiTheme.space("sm"));
-            Label name = new Label(club.getName(), skin.smallTextStyle);
+            Label name = new WrapLabel(club.getName(), skin.smallTextStyle);
             name.setWrap(true);
             card.add(name).growX().left().minWidth(UiTheme.space("none"));
             if (CombinationClubs.isCombinationClub(club.getDataId(), startDay,
@@ -876,10 +932,10 @@ public class NewCareerScreen implements Screen {
                 // ALL-01f2: a club the Alliance will ask in 1889: tag and why line
                 card.row();
                 Table why = new Table();
-                Label tag = new Label(text(CombinationClubs.TAG_KEY), skin.smallAccentStyle);
+                Label tag = new WrapLabel(text(CombinationClubs.TAG_KEY), skin.smallAccentStyle);
                 tag.setName("combination-tag");
                 why.add(tag).left().row();
-                Label whyLine = new Label(text(CombinationClubs.WHY_KEY), skin.smallDimStyle);
+                Label whyLine = new WrapLabel(text(CombinationClubs.WHY_KEY), skin.smallDimStyle);
                 whyLine.setName("combination-why");
                 whyLine.setWrap(true);
                 why.add(whyLine).growX().left().minWidth(UiTheme.space("none"));
@@ -956,7 +1012,7 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_season", season != null ? season.getName() : null);
         // CRAM-WORLD: a non-default world choice is badged, and is written to the save (WorldOptions)
         if (WorldOptions.nonDefaultSeason(season)) {
-            summary.add(new Label(text("newcareer_sum_badge_season"), skin.smallAccentStyle)).colspan(2).left().row();
+            summary.add(new WrapLabel(text("newcareer_sum_badge_season"), skin.smallAccentStyle)).colspan(2).left().row();
         }
         summaryRow("newcareer_sum_start", season != null && season.getStartDate() != null
                 ? GameFormat.longDate(season.getStartDate()) : null);
@@ -977,13 +1033,20 @@ public class NewCareerScreen implements Screen {
         // SET-PRESET: a preset other than Historical is badged
         if (choices.preset().nonDefault()) {
             summaryRow("newgame_preset", text(choices.preset().labelKey()));
-            Label badge = new Label(text("newcareer_sum_badge_preset"), skin.smallAccentStyle);
+            Label badge = new WrapLabel(text("newcareer_sum_badge_preset"), skin.smallAccentStyle);
             badge.setName("preset-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
+        // W-01: a world setting other than Historical is badged
+        if (choices.worldMode().nonDefault()) {
+            summaryRow("newcareer_sum_worldmode", text(choices.worldMode().labelKey()));
+            Label badge = new WrapLabel(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
+            badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();
         }
         if (Inflation.nonDefault(Inflation.selectedId())) {
             summaryRow("inflation", text(Inflation.labelKey(Inflation.selectedId())));
-            summary.add(new Label(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
+            summary.add(new WrapLabel(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
         }
         // TODO(post-1.0): badge divergence and institution backing here (WorldOptions)
         // E06-PLUMB: the world's engine, badged when it is not the default one (like the Realism preset)
@@ -991,21 +1054,21 @@ public class NewCareerScreen implements Screen {
         if (WorldOptions.nonDefaultEngine(engineId)) {
             summaryRow("newcareer_sum_engine",
                     text(MatchEngine.ECS.equals(engineId) ? "match_engine_new" : "match_engine_classic"));
-            Label badge = new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle);
+            Label badge = new WrapLabel(text("newcareer_sum_badge_engine"), skin.smallAccentStyle);
             badge.setName("engine-badge");
             summary.add(badge).colspan(2).left().row();
         }
         // TAC-13: the anachronism option, badged when on
         if (choices.anachronism()) {
             summaryRow("newcareer_sum_anachronism", text("newcareer_anachronism_on"));
-            Label badge = new Label(text("newcareer_sum_badge_anachronism"), skin.smallAccentStyle);
+            Label badge = new WrapLabel(text("newcareer_sum_badge_anachronism"), skin.smallAccentStyle);
             badge.setName("anachronism-badge");
             summary.add(badge).colspan(2).left().row();
         }
         // NG-WORLD (DIV-02): the world seed; a typed one is a non-default choice
         summaryRow("newcareer_sum_seed", choices.seed() != null ? Long.toString(choices.seed()) : null);
         if (choices.seedTyped()) {
-            Label badge = new Label(text("newcareer_sum_badge_seed"), skin.smallAccentStyle);
+            Label badge = new WrapLabel(text("newcareer_sum_badge_seed"), skin.smallAccentStyle);
             badge.setName("seed-badge");
             summary.add(badge).colspan(2).left().row();
         }
@@ -1020,8 +1083,8 @@ public class NewCareerScreen implements Screen {
     }
 
     private void summaryRow(String key, String value) {
-        summary.add(new Label(text(key), skin.smallDimStyle)).width(UiTheme.size("newcareer.summary.label.w")).top();
-        Label v = new Label(value != null ? value : "-", skin.smallTextStyle);
+        summary.add(new WrapLabel(text(key), skin.smallDimStyle)).width(UiTheme.size("newcareer.summary.label.w")).top();
+        Label v = new WrapLabel(value != null ? value : "-", skin.smallTextStyle);
         v.setWrap(true);
         v.setAlignment(Align.right);
         summary.add(v).growX().minWidth(UiTheme.space("none")).row();

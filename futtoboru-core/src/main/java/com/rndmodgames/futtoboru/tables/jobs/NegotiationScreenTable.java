@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -76,14 +77,14 @@ public class NegotiationScreenTable extends VisTable {
 
         if (currentOffer == null) {
             this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("jobs_no_offer_selected")));
+            this.add(new WrapLabel(LanguageModLoader.getValue("jobs_no_offer_selected")));
             return;
         }
         LocalDateTime gameDate = currentGame != null ? currentGame.getGameDate() : null;
         if (currentOffer.getStatus() != OfferStatus.PENDING || currentOffer.isExpired(gameDate)) {
             // answered or lapsed since the screen was opened (a day passed)
             this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("jobs_offer_closed")));
+            this.add(new WrapLabel(LanguageModLoader.getValue("jobs_offer_closed")));
             this.row();
             this.add(button("back", null, this::backToOffers));
             return;
@@ -128,7 +129,7 @@ public class NegotiationScreenTable extends VisTable {
             contractLengthField = new VisTextField(String.valueOf(currentOffer.getContractLengthMonths()));
             card.add(contractLengthField).left().width(UiTheme.size("col.wide"));
             card.row();
-            problemLabel = new VisLabel("", UiTheme.color("state.negative"));
+            problemLabel = new WrapLabel("", UiTheme.color("state.negative"));
             problemLabel.setWrap(true);
             card.add(problemLabel).colspan(2).left().growX();
             card.row();

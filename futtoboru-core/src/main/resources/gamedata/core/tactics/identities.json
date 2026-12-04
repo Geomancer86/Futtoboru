@@ -107,6 +107,17 @@
     { "club": "long-eaton-rangers", "basis": "derived" },
     { "club": "small-heath", "basis": "derived" },
     { "club": "walsall", "basis": "derived" },
-    { "club": "heeley", "basis": "derived", "note": "the 'Sheffield passing on' preset name has no source text yet" }
+    { "club": "heeley", "basis": "derived", "note": "the 'Sheffield passing on' preset name has no source text yet" },
+    { "club": "abercorn", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "cambuslang", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "celtic", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "cowlairs", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "dumbarton", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "heart-of-midlothian", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "rangers", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "renton", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "st-mirren", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "third-lanark", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "vale-of-leven", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" }
   ]
 }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Map;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -98,7 +99,7 @@ public final class PerceptionCard {
         card.addSeparator().colspan(2);
         card.row();
 
-        VisLabel club = new VisLabel(LanguageModLoader.format("perceive_club_view", summary(report.consensus(), p,
+        VisLabel club = new WrapLabel(LanguageModLoader.format("perceive_club_view", summary(report.consensus(), p,
                 numbers)));
         club.setWrap(true);
         card.add(club).left().width(UiTheme.size("text.wrap")).colspan(2).row();
@@ -117,17 +118,17 @@ public final class PerceptionCard {
         card.add(who).left().colspan(2).padTop(UiTheme.space("xs")).row();
         List<Perception.ObserverView> views = report.observers();
         if (views.isEmpty()) {
-            card.add(new VisLabel(text("perceive_no_observers"))).left().colspan(2).row();
+            card.add(new WrapLabel(text("perceive_no_observers"))).left().colspan(2).row();
         }
         for (Perception.ObserverView v : views) {
-            VisLabel name = new VisLabel(LanguageModLoader.format("perceive_observer_name",
+            VisLabel name = new WrapLabel(LanguageModLoader.format("perceive_observer_name",
                     text(roleKey(v.observer().role())), v.observer().name()));
             name.setColor(UiTheme.color("text.secondary"));
             card.add(name).left().top().width(UiTheme.size("col.xwide"));
             String seen = v.minutes() <= 0 ? text("perceive_not_seen")
                     : LanguageModLoader.format("perceive_observer_line", Math.round(v.minutes()),
                             summary(v.ranges(), p, numbers));
-            VisLabel line = new VisLabel(seen);
+            VisLabel line = new WrapLabel(seen);
             line.setWrap(true);
             if (v.minutes() <= 0) {
                 line.setColor(UiTheme.color("text.muted"));
@@ -170,7 +171,7 @@ public final class PerceptionCard {
     /** PT1-04: an area's quality word ("good") in strong type, or "no opinion" muted */
     static VisLabel areaWord(Range r) {
         if (r == null || !r.seen()) {
-            VisLabel none = new VisLabel(text("perceive_no_opinion"));
+            VisLabel none = new WrapLabel(text("perceive_no_opinion"));
             none.setColor(UiTheme.color("text.muted"));
             return none;
         }
@@ -218,14 +219,14 @@ public final class PerceptionCard {
         VisTable t = new VisTable();
         String shown = figure != null && com.rndmodgames.futtoboru.system.GameOptions.showFigures()
                 ? LanguageModLoader.format("stars_word_figure", word, figure) : word;
-        t.add(strong ? strong(shown) : new VisLabel(shown)).left().padRight(UiTheme.space("xs"));
+        t.add(strong ? strong(shown) : new WrapLabel(shown)).left().padRight(UiTheme.space("xs"));
         t.add(stars(rating)).left();
         return t;
     }
 
     /** PT1-04: a key word in strong type: the primary text colour, a size up (there is no bold face) */
     public static VisLabel strong(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color("text.primary"));
         label.setFontScale(UiTheme.fontScale("subheading"));
         return label;
@@ -233,7 +234,7 @@ public final class PerceptionCard {
 
     private static VisTable group(Map<Attr, Range> ranges, Group g, String headingKey, boolean numbers) {
         VisTable t = new VisTable(true);
-        VisLabel h = new VisLabel(text(headingKey));
+        VisLabel h = new WrapLabel(text(headingKey));
         h.setColor(UiTheme.color("text.heading"));
         t.add(h).left().colspan(2).row();
         // PT1-04: the area's word in strong type and its stars, as precise as the club's view
@@ -248,7 +249,7 @@ public final class PerceptionCard {
             }
             t.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(attributeLabel(e.getKey()))).left()
                     .width(UiTheme.size("col.label"));
-            VisLabel v = new VisLabel(attributeText(e.getValue(), numbers));
+            VisLabel v = new WrapLabel(attributeText(e.getValue(), numbers));
             if (!e.getValue().seen()) {
                 v.setColor(UiTheme.color("text.muted"));
             }

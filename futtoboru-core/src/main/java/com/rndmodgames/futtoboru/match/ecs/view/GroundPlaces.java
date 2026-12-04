@@ -46,7 +46,19 @@ public final class GroundPlaces {
             Map.entry("long-eaton-rangers", new double[] { 52.90, -1.27 }),
             Map.entry("small-heath", new double[] { 52.48, -1.87 }),
             Map.entry("walsall", new double[] { 52.59, -1.98 }),
-            Map.entry("heeley", new double[] { 53.36, -1.47 }));
+            Map.entry("heeley", new double[] { 53.36, -1.47 }),
+            // SCO-1890: the Scottish League founders
+            Map.entry("abercorn", new double[] { 55.85, -4.43 }),
+            Map.entry("cambuslang", new double[] { 55.81, -4.16 }),
+            Map.entry("celtic", new double[] { 55.85, -4.21 }),
+            Map.entry("cowlairs", new double[] { 55.88, -4.23 }),
+            Map.entry("dumbarton", new double[] { 55.95, -4.57 }),
+            Map.entry("heart-of-midlothian", new double[] { 55.94, -3.23 }),
+            Map.entry("rangers", new double[] { 55.85, -4.30 }),
+            Map.entry("renton", new double[] { 55.97, -4.59 }),
+            Map.entry("st-mirren", new double[] { 55.85, -4.43 }),
+            Map.entry("third-lanark", new double[] { 55.83, -4.25 }),
+            Map.entry("vale-of-leven", new double[] { 55.98, -4.58 }));
 
     private GroundPlaces() {
     }

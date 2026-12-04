@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 
@@ -51,9 +52,9 @@ public class SquadScreenTable extends VisTable{
     private Club displayedClub = null;
     
     // Dynamic Components
-    VisLabel clubNameValueLabel = new VisLabel("");
-    VisLabel playersCountValueLabel = new VisLabel("");
-    VisLabel averagePlayerAgeValueLabel = new VisLabel("");
+    VisLabel clubNameValueLabel = new WrapLabel("");
+    VisLabel playersCountValueLabel = new WrapLabel("");
+    VisLabel averagePlayerAgeValueLabel = new WrapLabel("");
     
     //
     PlayersListTable playersList;
@@ -123,9 +124,9 @@ public class SquadScreenTable extends VisTable{
          * Screen Content:
          * 
          */
-        VisLabel nameLabel = new VisLabel(LanguageModLoader.getValue("main_squad"));
-        VisLabel playersAtClubLabel = new VisLabel(LanguageModLoader.getValue("players_at_club"));
-        VisLabel averageAgeLabel = new VisLabel(LanguageModLoader.getValue("average_player_age"));
+        VisLabel nameLabel = new WrapLabel(LanguageModLoader.getValue("main_squad"));
+        VisLabel playersAtClubLabel = new WrapLabel(LanguageModLoader.getValue("players_at_club"));
+        VisLabel averageAgeLabel = new WrapLabel(LanguageModLoader.getValue("average_player_age"));
         
         // U-20: the summary as one compact row of label: value pairs on the left (it was a two-column grid
         // whose value column the wide players list pushed out of sight)

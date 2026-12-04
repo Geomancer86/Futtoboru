@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.contracts;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -46,9 +47,9 @@ public class BandBar extends VisTable {
         add(tickRow).width(w).left();
         add();
         row();
-        add(new VisLabel(Money.format(ContractBand.ofShillings(marks.floor())))).right().padRight(gap);
+        add(new WrapLabel(Money.format(ContractBand.ofShillings(marks.floor())))).right().padRight(gap);
         add(bar).width(w).left();
-        add(new VisLabel(Money.format(ContractBand.ofShillings(marks.ceiling())))).left().padLeft(gap);
+        add(new WrapLabel(Money.format(ContractBand.ofShillings(marks.ceiling())))).left().padLeft(gap);
     }
 
     /** @return the marks drawn (for tests) */

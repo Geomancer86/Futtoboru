@@ -139,7 +139,7 @@ def test_removed_record_keeps_its_number_reserved(pack):
     edit(pack / "core" / "people.json", drop)
     edit(pack / "core" / "seasons" / "1888-89" / "squads.json",
          lambda d: [sq.update(players=[p for p in sq["players"] if p != "fred-dewhurst-1863"],
-                              positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
+                              positions={k: v for k, v in sq.get("positions", {}).items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"},
                               ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"},
                               footballIq={k: v for k, v in sq.get("footballIq", {}).items()
@@ -1302,3 +1302,123 @@ def test_training_tuning_must_cover_the_first_and_last_seasons(pack):
         d[0]["to"] = 1889
     edit(_training_tuning(pack), early_end)
     assert "no value after season 1889" in errors(pack)
+
+
+# GRD-01 (D61 F4): a ground through time
+def _ground(pack, fn):
+    edit(pack / "core" / "grounds.json", lambda d: fn(d[0]))
+    return errors(pack)
+
+
+def test_ground_history_valid_and_optional(pack):
+    assert errors(pack) == ""  # no history anywhere in the shipped grounds loads unchanged
+    ok = _ground(pack, lambda g: g.update({
+        "capacityHistory": [{"from": 1890, "capacity": 15000, "confidence": "placeholder"},
+                            {"from": 1895, "capacity": 20000, "confidence": "high", "sources": ["https://example.org/x"]}],
+        "works": [{"date": "1892-05", "kind": "stand", "places": 4000, "confidence": "placeholder"}],
+        "recordGate": {"date": "1893-03-04", "attendance": 18000, "confidence": "placeholder"},
+        "closed": {"date": "1920", "successor": "kennington-oval", "confidence": "placeholder"}}))
+    assert ok == ""
+
+
+def test_ground_history_capacity_rules(pack):
+    out = _ground(pack, lambda g: g.update({"capacityHistory": [
+        {"from": 1895, "capacity": 20000, "confidence": "placeholder"},
+        {"from": 1890, "capacity": 0, "confidence": "high"}]}))
+    assert "is not after the entry before" in out
+    assert "must be more than 0" in out
+    assert "needs a source, or confidence `placeholder`" in out
+
+
+def test_ground_history_dates_and_successor(pack):
+    out = _ground(pack, lambda g: g.update({
+        "works": [{"date": "1899", "confidence": "placeholder"}, {"date": "1892-05", "confidence": "placeholder"},
+                  {"date": "1870", "confidence": "placeholder"}],
+        "closed": {"date": "1890", "successor": "wembley", "confidence": "placeholder"}}))
+    assert "is before the work before it" in out
+    assert "is before the ground opened (1875)" in out
+    assert "is before the works or record gate" in out
+    assert "unknown ground `wembley`" in out
+    out = _ground(pack, lambda g: g.update({"closed": {"date": "1920", "successor": g["id"],
+                                                        "confidence": "placeholder"}}))
+    assert "can't succeed itself" in out
+
+
+def test_ground_history_unknown_field_and_missing_confidence(pack):
+    out = _ground(pack, lambda g: g.update({"recordGate": {"date": "1888", "attendance": 5, "attendence": 5}}))
+    assert "unknown field `attendence`" in out
+    assert "missing field `confidence`" in out
+
+# PLACE-01 (D61 F7): places (a town with a population by year) and the club -> place link
+def _with_places(pack, places):
+    """Ship `places.json` in the temp core pack (the shipped pack has none: D42)."""
+    core = pack / "core"
+    (core / "places.json").write_text(json.dumps(places), encoding="utf-8")
+    edit(core / "pack.json", lambda m: m["files"].append("places.json"))
+    assign_ids.assign(pack, write=True, strict=False)  # the new records get their runtime numbers
+    return errors(pack)
+
+
+def _place(**kw):
+    p = {"id": "preston", "name": "Preston", "kind": "town", "area": "lancashire", "country": "england",
+         "aliases": ["Preston, Lancashire"], "confidence": "high", "sources": ["https://example.org/preston"],
+         "population": [{"year": 1881, "population": 96500, "confidence": "high", "sources": ["https://example.org/c"]},
+                        {"year": 1891, "population": 107000, "confidence": "placeholder"}]}
+    p.update(kw)
+    return p
+
+
+def test_places_are_optional_and_valid_ones_load(pack):
+    assert not (pack / "core" / "places.json").exists()  # D42: none in core before 16 Dec
+    assert _with_places(pack, [_place(), _place(id="bootle", name="Bootle", kind="district", population=[])]) == ""
+
+
+def test_club_place_link_must_resolve(pack):
+    assert _with_places(pack, [_place()]) == ""
+    edit(pack / "core" / "clubs.json", lambda d: d[0].update({"place": "preston"}))
+    assert errors(pack) == ""
+    edit(pack / "core" / "clubs.json", lambda d: d[0].update({"place": "atlantis"}))
+    assert "unknown place `atlantis`" in errors(pack)
+
+
+def test_place_population_rules(pack):
+    out = _with_places(pack, [_place(population=[
+        {"year": 1891, "population": 107000, "confidence": "placeholder"},
+        {"year": 1881, "population": 0, "confidence": "placeholder"},
+        {"year": 1901, "population": 5, "confidence": "high"}])])
+    assert "is not after the entry before (years must be strictly rising)" in out
+    assert "must be more than 0" in out
+    assert "needs a source, or confidence `placeholder`" in out
+
+
+def test_place_needs_source_or_placeholder_and_rejects_unknown_fields(pack):
+    out = _with_places(pack, [_place(sources=[], confidence="high", towm="x")])
+    assert "needs a source, or confidence `placeholder`" in out
+    assert "unknown field `towm`" in out
+    assert "unknown field `popluation`" in _with_places(pack, [_place(popluation=[])])
+
+
+def test_place_kind_country_area_and_coordinates(pack):
+    out = _with_places(pack, [_place(kind="metropolis", country="atlantis", area="nowhere", lat=95, lon=-2.7)])
+    assert "metropolis" in out
+    assert "unknown country `atlantis`" in out
+    assert "unknown area `nowhere`" in out
+    assert "95 is outside -90..90" in out
+
+
+def test_era_activation_fields_valid_and_bad(pack):
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(
+        activation="V", pressure="scoring", coded=True, earliest="1890-01-01"))
+    assert errors(pack) == ""
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(activation="X"))
+    assert "activation" in errors(pack)
+
+
+def test_era_activation_t_needs_earliest_and_v_coded_needs_pressure(pack):
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(activation="T"))
+    assert "needs `earliest`" in errors(pack)
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(
+        activation="V", coded=True, earliest="not-a-date", pressure="weather"))
+    e = errors(pack)
+    assert "needs a `pressure`" in e or "unknown pressure word" in e
+    assert "earliest" in e

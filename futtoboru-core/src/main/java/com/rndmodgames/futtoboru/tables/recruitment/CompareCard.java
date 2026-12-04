@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -69,19 +70,19 @@ final class CompareCard {
         card.addSeparator().colspan(3);
         card.row();
         if (ours == null || ours.getPerson() == null) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("compare_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("compare_none"));
             none.setWrap(true);
             card.add(none).left().width(UiTheme.size("text.wrap")).colspan(3).row();
             return card;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
-        card.add(new VisLabel("")).left();
+        card.add(new WrapLabel("")).left();
         card.add(head("compare_ours")).left().width(UiTheme.size("col.wide"));
         card.add(head("compare_his")).left().width(UiTheme.size("col.wide")).row();
         row(card, "candidates_col_name", CandidateSourcesText.name(ours.getPerson()), CandidateSourcesText.name(his));
         row(card, "candidates_col_age", age(ours, today), age(man, today));
         row(card, "candidates_col_position", position(ours), position(man));
-        VisLabel label = new VisLabel(LanguageModLoader.getValue("candidates_col_trainer"));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue("candidates_col_trainer"));
         label.setColor(UiTheme.color("text.secondary"));
         card.add(label).left().top();
         card.add(view(game, save, ours)).left().top().width(UiTheme.size("col.wide"));
@@ -104,7 +105,7 @@ final class CompareCard {
     private static VisTable view(Futtoboru game, SaveGame save, Player p) {
         Perception.Report report = Perception.report(save, p, game.random());
         boolean keeper = p.getPosition() == Position.GOALKEEPER;
-        VisLabel words = new VisLabel(CandidateSourcesText.trainerLine(CandidateOpinions.trainer(report, keeper),
+        VisLabel words = new WrapLabel(CandidateSourcesText.trainerLine(CandidateOpinions.trainer(report, keeper),
                 report.consensus(), p));
         words.setWrap(true);
         VisTable cell = new VisTable();
@@ -116,17 +117,17 @@ final class CompareCard {
     }
 
     private static VisLabel head(String key) {
-        VisLabel l = new VisLabel(LanguageModLoader.getValue(key));
+        VisLabel l = new WrapLabel(LanguageModLoader.getValue(key));
         l.setColor(UiTheme.color("text.heading"));
         return l;
     }
 
     private static void row(VisTable card, String labelKey, String ours, String his) {
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(labelKey));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(labelKey));
         label.setColor(UiTheme.color("text.secondary"));
         card.add(label).left().top();
         for (String s : new String[] { ours, his }) {
-            VisLabel v = new VisLabel(s);
+            VisLabel v = new WrapLabel(s);
             v.setWrap(true);
             card.add(v).left().top().width(UiTheme.size("col.wide"));
         }

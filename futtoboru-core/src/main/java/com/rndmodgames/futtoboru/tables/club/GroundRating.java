@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Stadium;
@@ -63,7 +64,7 @@ public final class GroundRating {
     /** "not known" in the muted colour, no stars */
     static VisTable unknown() {
         VisTable t = new VisTable();
-        VisLabel label = new VisLabel(LanguageModLoader.getValue("ground_not_known"));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue("ground_not_known"));
         label.setColor(UiTheme.color("text.muted"));
         t.add(label).left();
         return t;

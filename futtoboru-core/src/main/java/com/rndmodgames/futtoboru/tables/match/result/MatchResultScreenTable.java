@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.result;
 
 import java.time.format.DateTimeFormatter;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -198,10 +199,10 @@ public class MatchResultScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.simulation.IntervalWords.playerOf(mine, hurtMan.getPersonId());
         String name = man != null && MatchVoices.surname(man) != null ? MatchVoices.surname(man) : "?";
         hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId());
-        VisLabel line = new VisLabel(LanguageModLoader.format("interval_hurt_line", name, hurtMan.getMinute()));
+        VisLabel line = new WrapLabel(LanguageModLoader.format("interval_hurt_line", name, hurtMan.getMinute()));
         line.setWrap(true);
         intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
-        VisLabel advice = new VisLabel(LanguageModLoader.format("interval_voice",
+        VisLabel advice = new WrapLabel(LanguageModLoader.format("interval_voice",
                 LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey),
                 LanguageModLoader.format(adviceKey(hurtCall), name)));
         advice.setWrap(true);
@@ -256,18 +257,18 @@ public class MatchResultScreenTable extends VisTable {
         intervalPanel.clear();
         intervalPanel.setBackground(CompetitionUi.card());
         intervalPanel.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("interval_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("interval_title"));
         title.setColor(UiTheme.color("text.heading"));
         intervalPanel.add(title).left().row();
         Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
         Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
-        intervalPanel.add(new VisLabel(LanguageModLoader.format("interval_score", homeClub.getName(),
+        intervalPanel.add(new WrapLabel(LanguageModLoader.format("interval_score", homeClub.getName(),
                 ticker.homeScore(), ticker.awayScore(), awayClub.getName()))).left().row();
         float wrap = cardInner() - 2 * UiTheme.space("sm");
         for (MatchVoices.Line line : tickerVoices) {
             if (line.minute() == MinuteTicker.HALF && (line.voice() == MatchVoices.Voice.CAPTAIN
                     || line.voice() == MatchVoices.Voice.TRAINER)) {
-                VisLabel l = new VisLabel(LanguageModLoader.format("interval_voice",
+                VisLabel l = new WrapLabel(LanguageModLoader.format("interval_voice",
                         LanguageModLoader.getValue(line.voice().labelKey), line.text()));
                 l.setWrap(true);
                 intervalPanel.add(l).width(wrap).left().padTop(UiTheme.space("xxs")).row();
@@ -506,7 +507,7 @@ public class MatchResultScreenTable extends VisTable {
             VisLabel voice = CompetitionUi.dim(LanguageModLoader.getValue(line.voice().labelKey));
             voice.setEllipsis(true);
             row.add(voice).width(voiceW).padLeft(gap).left().top();
-            VisLabel text = new VisLabel(line.text());
+            VisLabel text = new WrapLabel(line.text());
             text.setWrap(true);
             if ((line.voice() == MatchVoices.Voice.REPORTER && line.side() != MatchVoices.Side.NONE)
                     || line.voice() == MatchVoices.Voice.INTERVAL) {
@@ -647,7 +648,7 @@ public class MatchResultScreenTable extends VisTable {
         } else {
             result = LanguageModLoader.getValue("match_no_result");
         }
-        VisLabel resultLabel = new VisLabel(result);
+        VisLabel resultLabel = new WrapLabel(result);
         resultLabel.setColor(UiTheme.color("text.heading"));
         card.add(resultLabel).center().padTop(UiTheme.space("xs")).row();
         card.add(CompetitionUi.dim(LanguageModLoader.format("match_date_time", matchDate, matchTime))).center()
@@ -772,26 +773,26 @@ public class MatchResultScreenTable extends VisTable {
         if (olderEngineNote) {
             reportTable.add(CompetitionUi.dim(LanguageModLoader.getValue("match_older_engine"))).left().padTop(UiTheme.space("xs")).row();
         }
-        VisLabel headline = new VisLabel(report.getHeadline());
+        VisLabel headline = new WrapLabel(report.getHeadline());
         headline.setFontScale(UiTheme.fontScale("subheading"));
         headline.setWrap(true);
         headline.setAlignment(Align.left);
         reportTable.add(headline).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
-        VisLabel paragraph = new VisLabel(report.getParagraph());
+        VisLabel paragraph = new WrapLabel(report.getParagraph());
         paragraph.setWrap(true);
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         // STAT-01: the reporter's count of the men (most shots, the busiest keeper, balls won, passes found)
         String count = men == null ? null : MenCountTable.reportLine(game.getSession().getGame(), match, men);
         if (count != null) {
-            VisLabel countLine = new VisLabel(count);
+            VisLabel countLine = new WrapLabel(count);
             countLine.setName(MenCountTable.REPORT_NAME);
             countLine.setWrap(true);
             countLine.setAlignment(Align.left);
             reportTable.add(countLine).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         }
         // REF-01: who refereed and stood as umpires, and how the referee ruled on the disputed goal the report tells
-        VisLabel officials = new VisLabel(OfficialsText.reportSentence(
+        VisLabel officials = new WrapLabel(OfficialsText.reportSentence(
                 MatchOfficials.of(game.getSession().getGame(), match), homeClub.getName(), awayClub.getName(),
                 OfficialsText.ruling(MatchFacts.of(game.getSession().getGame(), match), report.hasDisputedGoal()),
                 LanguageModLoader::getValue));
@@ -853,7 +854,7 @@ public class MatchResultScreenTable extends VisTable {
             VisLabel voice = CompetitionUi.dim(LanguageModLoader.getValue(l.voice().labelKey));
             voice.setEllipsis(true);
             row.add(voice).width(voiceW).left().top();
-            VisLabel text = new VisLabel(l.text());
+            VisLabel text = new WrapLabel(l.text());
             text.setWrap(true);
             row.add(text).width(Math.max(voiceW, CompetitionUi.PARAGRAPH_WIDTH - voiceW - gap)).padLeft(gap).left().top();
             table.add(row).left().padTop(UiTheme.space("xxs")).row();
@@ -879,7 +880,7 @@ public class MatchResultScreenTable extends VisTable {
         if (line == null) {
             return false;
         }
-        VisLabel label = new VisLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
+        VisLabel label = new WrapLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
         label.setWrap(true);
         table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
         return true;
@@ -895,7 +896,7 @@ public class MatchResultScreenTable extends VisTable {
             int days = injury.getDaysOut() != null ? injury.getDaysOut() : 0;
             String out = days > 0 ? LanguageModLoader.format("match_hurt_days", GameFormat.integer(days))
                     : LanguageModLoader.getValue("match_hurt_fit");
-            VisLabel label = new VisLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
+            VisLabel label = new WrapLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
                     name != null ? name : "?", kind, out));
             label.setColor(UiTheme.color("state.warning"));
             label.setWrap(true);
@@ -972,7 +973,7 @@ public class MatchResultScreenTable extends VisTable {
     /** UX-D9b: one side's goal text; the whole entry opens the scorer's page when he is known on the books */
     private VisLabel goalCell(String text, Club club, MatchReport.GoalLine goal) {
         if (club == null || text.isEmpty()) {
-            return new VisLabel(text);
+            return new WrapLabel(text);
         }
         MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
         VisLabel cell = EntityLink.toPlayer(menu, scorerOf(club, goal.scorer()), text);
@@ -996,7 +997,7 @@ public class MatchResultScreenTable extends VisTable {
     /** a label/value line of the match facts */
     private static void addFact(VisTable facts, String label, String value) {
         facts.add(CompetitionUi.dim(label)).left().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
-        facts.add(new VisLabel(value)).left().padTop(UiTheme.space("xxs")).row();
+        facts.add(new WrapLabel(value)).left().padTop(UiTheme.space("xxs")).row();
     }
 
     private static com.badlogic.gdx.scenes.scene2d.ui.Image swatch(com.badlogic.gdx.graphics.Color colour) {
@@ -1008,7 +1009,7 @@ public class MatchResultScreenTable extends VisTable {
         VisTable table = new VisTable(true);
 
         if (report.getGoals().isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("match_no_goals"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("match_no_goals"));
             none.setColor(UiTheme.color("text.muted"));
             table.add(none).colspan(3).row();
             return table;
@@ -1026,14 +1027,14 @@ public class MatchResultScreenTable extends VisTable {
             String awayText = goal.home() ? "" : (minute.isEmpty() ? scorer : minute + "  " + scorer);
             String running = report.isMinutesKnown() ? goal.homeScore() + " - " + goal.awayScore() : "";
             table.add(goalCell(homeText, goal.home() ? homeClub : null, goal)).width(UiTheme.size("col.club")).right();
-            table.add(new VisLabel(running)).width(UiTheme.size("col.value")).center();
+            table.add(new WrapLabel(running)).width(UiTheme.size("col.value")).center();
             table.add(goalCell(awayText, goal.home() ? null : awayClub, goal)).width(UiTheme.size("col.club")).left().row();
         }
         if (report.isMinutesKnown() && !halfTimeShown) {
             addHalfTime(table, report);
         }
         if (!report.isMinutesKnown()) {
-            VisLabel note = new VisLabel(LanguageModLoader.getValue("match_no_minutes"));
+            VisLabel note = new WrapLabel(LanguageModLoader.getValue("match_no_minutes"));
             note.setColor(UiTheme.color("text.muted"));
             table.add(note).colspan(3).padTop(UiTheme.space("xs")).row();
         }
@@ -1045,7 +1046,7 @@ public class MatchResultScreenTable extends VisTable {
         VisTable table = new VisTable(true);
         MatchRatings ratings = MatchRatings.of(match);
         if (ratings == null) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("match_ratings_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("match_ratings_none"));
             none.setColor(UiTheme.color("text.muted"));
             table.add(none).colspan(2).row();
             return table;
@@ -1054,7 +1055,7 @@ public class MatchResultScreenTable extends VisTable {
             table.add(ratingLabel(match, ratings, true, slot)).width(UiTheme.size("col.club")).left();
             table.add(ratingLabel(match, ratings, false, slot)).width(UiTheme.size("col.club")).left().row();
         }
-        VisLabel legend = new VisLabel(LanguageModLoader.getValue("match_ratings_motm"));
+        VisLabel legend = new WrapLabel(LanguageModLoader.getValue("match_ratings_motm"));
         legend.setColor(UiTheme.color("state.winner"));
         table.add(legend).colspan(2).padTop(UiTheme.space("xs")).row();
         return table;
@@ -1067,7 +1068,7 @@ public class MatchResultScreenTable extends VisTable {
     private com.badlogic.gdx.scenes.scene2d.Actor ratingLabel(Match match, MatchRatings ratings, boolean home,
             int slot) {
         if (ratings.tenths((home ? 0 : TeamShape.SLOTS) + slot) == 0) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
         String name = MatchEvents.surname(game.getSession().getGame(), match,
                 MatchEvent.ref(home ? 0 : 1, slot));
@@ -1087,7 +1088,7 @@ public class MatchResultScreenTable extends VisTable {
     }
 
     private static void addHalfTime(VisTable table, MatchReport report) {
-        VisLabel halfTime = new VisLabel(LanguageModLoader.format("match_half_time", report.getHalfTimeHome(),
+        VisLabel halfTime = new WrapLabel(LanguageModLoader.format("match_half_time", report.getHalfTimeHome(),
             report.getHalfTimeAway()));
         halfTime.setColor(UiTheme.color("text.muted"));
         table.add(halfTime).colspan(3).padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("xxs")).row();
