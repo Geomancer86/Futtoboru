@@ -19,3 +19,8 @@ Branch `ws/R-R-739`, 2026-12-04. Output: `proposed/positions_R-739.json` (R-735 
 - Defender/midfielder only or none: Harry Stafford, John McLellan, James Tattersall, S. Mack, Archie Bastock (none), William Chalmers (article is a different club career).
 - Name shared by two staged men: John Sutcliffe / John Willie Sutcliffe at Bolton 1893-94 (article ties only to the long form; skipped for both seasons).
 - No article found by search: Thomas Chambers, Neil McCallum (search returned unrelated pages); not searched further: the rest of the 1865-placeholder names.
+
+## Fold (R-739, 2026-12-04)
+- `incoming/R-739/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-739.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

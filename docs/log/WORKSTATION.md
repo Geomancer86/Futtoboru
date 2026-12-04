@@ -1309,3 +1309,4 @@
 - 2026-12-04 · MERGE (research) · R-733 @ 55eb3a81 · 1 birth decided by two sources (Maxwell), 10 conflicts stay listed (validate 0 errors, age check 0); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-734 @ d983529e + R-735 @ 9edd9939 + R-736 · IFAB/FA fields from 1892/1906 books; pilot positions 66.8% / 65.4% (L1 passed); R-728 rows checked (120 ok, 8 dropped); TOOL key_of keys {id, field} rows (+test) (validate 0 errors); R-737 stopped on a Wikidata 429; branches deleted (D49). CLAIM R-739, R-740.
 - 2026-12-04 · MERGE (research) · R-738 @ b3886221 · 33 positions for 1905-06 (19 Wikidata rows marked for a check, 1 name mismatch dropped) (validate 0 errors); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-731 + R-739 · pilot short squads: 1893-94 men11 100%, 1892-93 only Crewe 6 + Walsall 10 short; 14 positions (65.7% / 66.9%) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-741.

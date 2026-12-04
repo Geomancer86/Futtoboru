@@ -20,3 +20,14 @@ Possible later merges (not merged): charlie-ditchfield-1865-2 / john-charles-dit
 Checked, not added: Billy Dunn (row `1893` Walsall, table says 1893-94), Robert Smillie, Jimmy Warner, Charlie Leatherbarrow, Joe Lofthouse, David Copeland, Tom Bayley (Walsall 1893-); Arthur Griffin, Arthur Stokes, George Burton, Harry Wood, Jem Bayliss (Walsall to 1892 only); Alf Edge, Willie Almond at Northwich 1893-94; Joseph Sandham, George Clawley, Fred Latham, Harry Simpson, Duncan McDonald (Crewe from 1893); Matthew Gillespie (Accrington 1893-94); James Matthew (Accrington `1892`, staged placeholder at Burnley 1891-92, birth not printed: left).
 
 Sites live: en.wikipedia.org API (search, section 0), footballfacts.co.uk (Walsall, Bootle, Crewe pages: no 1892-93 names for Walsall and Crewe), national-football-teams.com Northwich 1892-93 (Harry Bradshaw only), statscrew.com Walsall roster and statistics 1892 (empty). Not fetched: national-football-teams.com Accrington and Crewe pages (the fetch tool refused the call). Dead list not used.
+
+## Fold (R-731, 2026-12-04)
+- `incoming/R-731/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1892-93/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
