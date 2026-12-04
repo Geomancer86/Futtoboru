@@ -31,14 +31,14 @@ R1,1935-11-30,dulwich-hamlet,torquay-united,2,3,,,SRC:https://en.wikipedia.org/w
 R1,1935-11-30,new-brighton,workington,1,3,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1,1935-11-30,walthamstow-avenue,afc-bournemouth,1,1,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1,1935-11-30,york-city,burton-town,1,5,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
-R1,1935-11-30,romford,folkestone,3,3,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
+R1,1935-11-30,romford-1932,folkestone,3,3,,,"SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup repoint:https://en.wikipedia.org/wiki/Romford_F.C. (R-591: printed Romford, linked to Romford F.C.; article says the 1876 club folded 1910-11 and Romford was re-established 1929, the id of R-587)"
 R1,1935-11-30,wigan-athletic,rotherham-united,1,2,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1R,1935-12-04,bristol-rovers,northampton-town,3,1,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1R,1935-12-09,scunthorpe-united,coventry-city,4,2,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1R,1935-12-04,cheltenham-town,brighton-and-hove-albion,0,6,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1R,1935-12-04,aldershot,clapton-orient,0,1,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R1R,1935-12-04,afc-bournemouth,walthamstow-avenue,8,1,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
-R1R,1935-12-04,folkestone,romford,2,1,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
+R1R,1935-12-04,folkestone,romford-1932,2,1,,,"SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup repoint:https://en.wikipedia.org/wiki/Romford_F.C. (R-591: printed Romford, linked to Romford F.C.; article says the 1876 club folded 1910-11 and Romford was re-established 1929, the id of R-587)"
 R2,1935-12-14,chester,reading,3,3,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R2,1935-12-14,chesterfield-fc,walsall,0,0,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
 R2,1935-12-14,dartford,gainsborough-trinity,4,0,,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup
