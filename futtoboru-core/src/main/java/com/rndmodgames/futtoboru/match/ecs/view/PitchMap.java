@@ -3,8 +3,8 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 
 /**
- * PITCH-01a: where the simulated pitch's men stand on the drawn pitch. The engine plays on one pitch (PITCH-01b will
- * let it follow the ground); the viewer draws the ground's own. The map scales a simulated {@code x} and {@code y} by
+ * PITCH-01a: where the simulated pitch's men stand on the drawn pitch. Since PITCH-01b the engine plays on the
+ * ground's own pitch, so in a match the map is the identity; it stays for a sim pitch that differs from the drawn one. The map scales a simulated {@code x} and {@code y} by
  * the ratio of the drawn to the simulated half-length and half-width, so the sim's corners land on the drawn corners
  * and nobody stands off the turf. One place ({@link InterpolationPass#capture}); allocation-free, pure arithmetic.
  */

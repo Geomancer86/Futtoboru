@@ -99,6 +99,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private long handballs;
     private MatchEnds ends = new MatchEnds(Team.HOME);
     private boolean homeGround;
+    /** PITCH-01b: shot speed gained per unit of downhill aim along x (gain x grade; 0: a level ground). */
+    private double slopeShot;
     private CrowdSystem crowd;
     /** TAC-08: each side's understanding (by {@link Team} ordinal) and whether it plays combination at kick-off. */
     private final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding[] understanding = {
@@ -176,6 +178,18 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     /** A-10 wind: the day's wind the kickers allow for (the launch solver flies it), m/s; not the gust. */
     public void setWind(double airVx, double airVy) {
         solver.setWind(airVx, airVy);
+    }
+
+    /**
+     * PITCH-01b: the ground falls {@code grade} m per m toward the EAST goal (negative: WEST): a shot struck downhill
+     * leaves the foot a shade harder, uphill a shade softer ({@link com.rndmodgames.futtoboru.match.ecs.PhysicsParams#slopeShotGain}).
+     */
+    public void setSlope(double grade) {
+        this.slopeShot = world.params().slopeShotGain * grade;
+    }
+
+    public double slopeShot() {
+        return slopeShot;
     }
 
     /**
@@ -751,6 +765,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             double kRef = pp.footEffectiveMassKg * (1 + pp.footKickRestitution) / (pp.footEffectiveMassKg + planMass);
             double footMax = lerp(a.footSpeedMin, a.footSpeedMax, s.kicking);
+            if (intent == ActionIntent.SHOT && slopeShot != 0 && d > 1e-9) {
+                footMax *= 1 + slopeShot * (cmd.targetX - ball.x) / d; // PITCH-01b: downhill shots carry more
+            }
             if (intent == ActionIntent.PASS && cmd.targetZ <= 0 && ball.z <= 0) {
                 double plannedRoll = pp.dry.rollDrag + a.groundReading * (surface.rollDrag - pp.dry.rollDrag);
                 solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.groundArrival(cmd.power), plannedRoll); // B-03: the weight

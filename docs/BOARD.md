@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| PITCH-01b (RUNNING, CAL-E on develop) feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 | TAC-00: Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision | WORKSTATION | `ws/TAC-00` | 2026-12-03 |
 | TAC-CORE: Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save | WORKSTATION | `ws/TAC-CORE` | 2026-12-03 |
 | TAC-07: Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty | WORKSTATION | `ws/TAC-07` | 2026-12-03 || TAC-03: Tactics Core TAC-03 (pulled forward past D57): ECS mapping: consume TacticEffect knobs/plans/place notes, one-back shape, toss | WORKSTATION | `ws/TAC-03` | 2026-12-03 |
@@ -26,6 +25,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-05: Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines | WORKSTATION | `ws/TAC-05` | 2026-12-04 |
 | TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
 | TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
+| SAVE-FIX-ECS (GAP-1.0d, fixture half): a fixture save from a world on ECS from the start (seeded bot career to mid-1889) in SaveFixturesLoadAllTests: loads, plays on, round-trips, its last snapshot replays; fix anything that fails | BOOK3PRO | `b3/SAVE-FIX-ECS` | 2026-12-04 |
+| VH-4b (vices audit, VH-4 rest): vices/health into form (drinker's wobble, return-from-illness dip) and the accounts (medical line, wages abed, fines as income), the 1889-90 influenza wave as an era epidemic; AI the same; no new lever (D57) | BOOK3PRO | `b3/VH-4b` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

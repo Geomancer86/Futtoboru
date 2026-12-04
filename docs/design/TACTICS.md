@@ -167,7 +167,7 @@ Catalogue -> compiler (tactic x familiarity x cohesion x captain adherence x era
   passing step (`longShort`, `longRushes`); the one-back 1-3-6 is a shape step (never an AI committee's pick); the toss
   setting decides the captain's call on both engines. The default tactic stays bit for bit (no engine version bump).
   Effects per step: `TacticEcsEffectTest`. Not yet: allowed planned moves (no step names any).
-- **Familiarity and cohesion (TAC-08, `ecs-0.41`)**: `engine.team.Understanding` reads both at kick-off for every club
+- **Familiarity and cohesion (TAC-08, `ecs-0.42`)**: `engine.team.Understanding` reads both at kick-off for every club
   (a club's first match seeds its identity tactic and first eleven at the neutral point 60/60, so a new game plays as
   before) into a `SideUnderstanding` frozen on the match (`Match.understanding`, replay-safe). Instant: attack/defence
   at most -6% / +2% and a wider or narrower form range (`options.json` `understanding`); combined marking hangs on the

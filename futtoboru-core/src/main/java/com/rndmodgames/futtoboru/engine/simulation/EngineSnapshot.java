@@ -20,7 +20,9 @@ import com.rndmodgames.futtoboru.match.ecs.body.Traits;
  * IQ-06 Football sense, the twentieth trait (S4). An S1 or S2 snapshot is still read, the missing ratings average;
  * an S3 snapshot derives Football sense from its perception, positioning, teamwork and concentration (no dice, as the
  * game does for a player without a sourced value). The ratings are quantised BEFORE the match is played, so
- * the played match and its replay read the same numbers.
+ * the played match and its replay read the same numbers. PITCH-01b: an S4 snapshot may end with the ground's bare
+ * cells at kick-off ({@code PatchPitch} grid, one bit a cell, {@link #BARE_BYTES} bytes); one without them (older)
+ * decodes with {@code bare} null.
  */
 final class EngineSnapshot {
 
@@ -39,18 +41,42 @@ final class EngineSnapshot {
     private static final int RATINGS_V1 = 11;
 
     /** The decoded snapshot. */
-    record Decoded(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet, TeamStyle awayStyle) {
+    record Decoded(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet, TeamStyle awayStyle,
+            boolean[] bare) {
     }
+
+    /** PITCH-01b: cells of the ground's wear grid, and the bytes their bits take. */
+    static final int CELLS = com.rndmodgames.futtoboru.match.ecs.PatchPitch.COLS
+            * com.rndmodgames.futtoboru.match.ecs.PatchPitch.ROWS;
+    static final int BARE_BYTES = (CELLS + 7) / 8;
 
     private EngineSnapshot() {
     }
 
     static String encode(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet,
             TeamStyle awayStyle) {
-        ByteBuffer b = ByteBuffer.allocate(4 + 2 * sideBytes(RATINGS));
+        return encode(attendance, homeSheet, homeStyle, awaySheet, awayStyle, null);
+    }
+
+    /** PITCH-01b: with the ground's bare cells at kick-off (null: none recorded). */
+    static String encode(int attendance, TeamSheet homeSheet, TeamStyle homeStyle, TeamSheet awaySheet,
+            TeamStyle awayStyle, boolean[] bare) {
+        if (bare != null && bare.length != CELLS) {
+            throw new IllegalArgumentException("bare cells " + bare.length);
+        }
+        ByteBuffer b = ByteBuffer.allocate(4 + 2 * sideBytes(RATINGS) + (bare == null ? 0 : BARE_BYTES));
         b.putInt(attendance);
         side(b, homeSheet, homeStyle);
         side(b, awaySheet, awayStyle);
+        if (bare != null) {
+            byte[] bits = new byte[BARE_BYTES];
+            for (int k = 0; k < CELLS; k++) {
+                if (bare[k]) {
+                    bits[k >> 3] |= (byte) (1 << (k & 7));
+                }
+            }
+            b.put(bits);
+        }
         return PREFIX + Base64.getEncoder().withoutPadding().encodeToString(b.array());
     }
 
@@ -64,7 +90,9 @@ final class EngineSnapshot {
                 : text.startsWith(PREFIX_V2) ? RATINGS_V2 : RATINGS_V1;
         try {
             ByteBuffer b = ByteBuffer.wrap(Base64.getDecoder().decode(text.substring(PREFIX.length())));
-            if (b.remaining() != 4 + 2 * sideBytes(ratings)) {
+            int base = 4 + 2 * sideBytes(ratings);
+            boolean withBare = ratings == RATINGS && b.remaining() == base + BARE_BYTES;
+            if (b.remaining() != base && !withBare) {
                 return null;
             }
             int attendance = b.getInt();
@@ -93,7 +121,14 @@ final class EngineSnapshot {
                 }
                 sheets[i] = new TeamSheet(shape, players);
             }
-            return new Decoded(attendance, sheets[0], styles[0], sheets[1], styles[1]);
+            boolean[] bare = null;
+            if (withBare) {
+                bare = new boolean[CELLS];
+                for (int k = 0; k < CELLS; k++) {
+                    bare[k] = (b.get(base + (k >> 3)) & (1 << (k & 7))) != 0;
+                }
+            }
+            return new Decoded(attendance, sheets[0], styles[0], sheets[1], styles[1], bare);
         } catch (RuntimeException e) {
             return null;
         }

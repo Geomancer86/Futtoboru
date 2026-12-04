@@ -147,7 +147,8 @@ public class MatchSimulator {
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
-                abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame));
+                abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
+                .withVenue(neutral ? match.getVenue() : null);
         // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
         com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
                 com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
@@ -304,7 +305,7 @@ public class MatchSimulator {
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
                 null, competitionDataId(currentGame, match), abandonMinuteOf(match))
-                .withAnachronism(WorldOptions.anachronism(currentGame))
+                .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
                 .withUnderstanding(homeUnderstanding, awayUnderstanding);
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
