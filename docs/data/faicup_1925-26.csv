@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1926-01-09,athlone-town,brideville,4,0,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1,1926-01-09,bohemians,shamrock-rovers,0,0,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1r,1926-01-16,shamrock-rovers,bohemians,2,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1r2,1926-01-20,shamrock-rovers,bohemians,2,0,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1,1926-01-09,bray-unknowns,st-jamess-gate,5,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1,1926-01-09,fordsons,shelbourne,2,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1r,1926-01-16,shelbourne,fordsons,1,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1,1926-01-09,lindon,pioneers,4,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R1,1926-01-10,jacobs,barrackton-united,5,1,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R2,1926-01-23,lindon,jacobs,1,1,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup; Bray Unknowns and Shamrock Rovers drew byes
+R2r,1926-01-31,jacobs,lindon,4,2,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+R2,1926-01-24,athlone-town,fordsons,2,3,,,https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+SF,1926-02-06,shamrock-rovers,jacobs,0,0,,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+SF,1926-02-21,fordsons,bray-unknowns,4,1,,"Victoria Cross, Cork",https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup
+SFr,1926-02-20,shamrock-rovers,jacobs,3,0,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup; date printed 20 Feb, a day before the other semi-final of 21 Feb"
+F,1926-03-17,fordsons,shamrock-rovers,3,2,25000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1925%E2%80%9326_FAI_Cup; page: Barry (2), Roberts for Fordsons; Farrell, Fagan for Shamrock Rovers; referee not listed"
