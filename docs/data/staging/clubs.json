@@ -74454,5 +74454,396 @@
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_Cup"
     ],
     "notes": "R-494: Yorkshire Regiment, as printed on the Irish Cup pages (rows in the CSV: up_1897-98 (5)). Placeholder: no club page found or read for this club; record is the name as printed. confidence placeholder. Regiment side (name as printed)."
+  },
+  {
+    "id": "8th-hussars",
+    "name": "8th Hussars",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: 8th Hussars, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "royal-fusiliers",
+    "name": "Royal Fusiliers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Royal Fusiliers, as printed in the CSV sources (rows: irishcup 1898-99 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "south-staffordshire-regiment",
+    "name": "South Staffordshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: South Staffordshire Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "hampshire-regiment",
+    "name": "Hampshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Hampshire Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (3)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "cheshire-regiment",
+    "name": "Cheshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Cheshire Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "connaught-rangers",
+    "name": "Connaught Rangers",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Connaught Rangers, as printed in the CSV sources (rows: irishcup 1898-99 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "oxfordshire-regiment",
+    "name": "Oxfordshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Oxfordshire Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "inniskilling-dragoons",
+    "name": "Inniskilling Dragoons",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Inniskilling Dragoons, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "royal-irish-rifles",
+    "name": "Royal Irish Rifles",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Royal Irish Rifles, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "bedford-regiment",
+    "name": "Bedford Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Bedford Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "rifle-brigade",
+    "name": "Rifle Brigade",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Rifle Brigade, as printed in the CSV sources (rows: irishcup 1898-99 (3)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "east-yorkshire-regiment",
+    "name": "East Yorkshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: East Yorkshire Regiment, as printed in the CSV sources (rows: irishcup 1898-99 (4)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "trinity",
+    "name": "Trinity",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: Trinity, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Possible Trinity College Dublin side, not linked to `dublin-university`: no source states it."
+  },
+  {
+    "id": "14th-hussars",
+    "name": "14th Hussars",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup"
+    ],
+    "notes": "R-519: 14th Hussars, as printed in the CSV sources (rows: irishcup 1898-99 (1); irishcup 1899-1900 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "1st-inniskilling-fusiliers",
+    "name": "1st Inniskilling Fusiliers",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup"
+    ],
+    "notes": "R-519: 1st Inniskilling Fusiliers, as printed in the CSV sources (rows: irishcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "richmond-rovers",
+    "name": "Richmond Rovers",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup"
+    ],
+    "notes": "R-519: Richmond Rovers, as printed in the CSV sources (rows: irishcup 1899-1900 (3); irishcup 1900-01 (2); irishcup 1901-02 (3); irishcup 1904-05 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Town not stated by the source."
+  },
+  {
+    "id": "liverpool-regiment",
+    "name": "Liverpool Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup"
+    ],
+    "notes": "R-519: Liverpool Regiment, as printed in the CSV sources (rows: irishcup 1901-02 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source). Possible same side as `kings-liverpool-regiment` (Irish Cup 1897-98); not stated by the sources, so kept apart: unsure."
+  },
+  {
+    "id": "dublin-celtic",
+    "name": "Dublin Celtic",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup"
+    ],
+    "notes": "R-519: Dublin Celtic, as printed in the CSV sources (rows: irishcup 1902-03 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Dublin (town from the name)."
+  },
+  {
+    "id": "warwickshire-regiment",
+    "name": "Warwickshire Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_Cup"
+    ],
+    "notes": "R-519: Warwickshire Regiment, as printed in the CSV sources (rows: irishcup 1903-04 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "bellevue",
+    "name": "Bellevue",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup"
+    ],
+    "notes": "R-519: Bellevue, as printed in the CSV sources (rows: irishcup 1904-05 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Belfast side assumed from the Irish Cup only: town not stated."
+  },
+  {
+    "id": "cameron-highlanders",
+    "name": "Cameron Highlanders",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup"
+    ],
+    "notes": "R-519: Cameron Highlanders, as printed in the CSV sources (rows: irishcup 1904-05 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Regiment side (name as printed; country as the R-431 precedent for regiment sides, not stated by the source)."
+  },
+  {
+    "id": "rhyl-united",
+    "name": "Rhyl United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html",
+      "https://www.rsssf.org/tablesw/wal1900.html",
+      "https://www.rsssf.org/tablesw/wal1903.html",
+      "https://en.wikipedia.org/wiki/Rhyl_F.C."
+    ],
+    "notes": "R-519: Rhyl United, as printed in the CSV sources (rows: welshcup 1898-99 (3); welshcup 1899-1900 (2); welshcup 1902-03 (3)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Printed 'Rhyl United' on the RSSSF pages (1898-99 to 1902-03). The Rhyl F.C. article names Rhyl United only for the return to the North Wales Coast League after 1910-11, and prints Rhyl Amateur joining Rhyl Town in May 1898; no printed link, so kept apart from `rhyl-1900`, `rhyl-town`, `rhyl-amateurs`, `rhyl-athletic`: unsure."
+  },
+  {
+    "id": "rhos-eagle-wanderers",
+    "name": "Rhos Eagle Wanderers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html"
+    ],
+    "notes": "R-519: Rhos Eagle Wanderers, as printed in the CSV sources (rows: welshcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder."
+  },
+  {
+    "id": "welshpool",
+    "name": "Welshpool",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html",
+      "https://www.rsssf.org/tablesw/wal1900.html",
+      "https://www.rsssf.org/tablesw/wal1901.html",
+      "https://www.rsssf.org/tablesw/wal1902.html",
+      "https://www.rsssf.org/tablesw/wal1903.html",
+      "https://www.rsssf.org/tablesw/wal1904.html",
+      "https://www.rsssf.org/tablesw/wal1905.html",
+      "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+    ],
+    "notes": "R-519: Welshpool, as printed in the CSV sources (rows: welshcup 1898-99 (1); welshcup 1899-1900 (2); welshcup 1900-01 (1); welshcup 1901-02 (3); welshcup 1902-03 (1); welshcup 1903-04 (1); welshcup 1904-05 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Printed 'Welshpool'. Possible same club as `welshpool-town` (founded 1877, whose record lists Welshpool Powysland from 1889, Wanderers, Warriors, United without years) or `welshpool-united`; no source states the 1898-1905 side's identity, so kept apart: unsure."
+  },
+  {
+    "id": "barry-dock",
+    "name": "Barry Dock",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html",
+      "https://www.rsssf.org/tablesw/wal1900.html"
+    ],
+    "notes": "R-519: Barry Dock, as printed in the CSV sources (rows: welshcup 1898-99 (4); welshcup 1899-1900 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Barry Dock (town from the name). Possible link with the Barry clubs `barry-district`, `barry-unionists`; no source states it."
+  },
+  {
+    "id": "blaina-town",
+    "name": "Blaina Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html"
+    ],
+    "notes": "R-519: Blaina Town, as printed in the CSV sources (rows: welshcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder."
+  },
+  {
+    "id": "mold-town",
+    "name": "Mold Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html"
+    ],
+    "notes": "R-519: Mold Town, as printed in the CSV sources (rows: welshcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Mold (town from the name). Possible same club as `mold` (Welsh Cup 1888-91 table-only record); no source states it."
+  },
+  {
+    "id": "buckley-victoria",
+    "name": "Buckley Victoria",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html",
+      "https://www.rsssf.org/tablesw/wal1900.html",
+      "https://www.rsssf.org/tablesw/wal1901.html"
+    ],
+    "notes": "R-519: Buckley Victoria, as printed in the CSV sources (rows: welshcup 1898-99 (2); welshcup 1899-1900 (3); welshcup 1900-01 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Buckley (town from the name). Possible link to `buckley` / `buckley-town` (formed 1887, ceased 1898-99); no source states it."
+  },
+  {
+    "id": "brecon",
+    "name": "Brecon",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1899.html",
+      "https://en.wikipedia.org/wiki/Brecon_Corinthians_F.C."
+    ],
+    "notes": "R-519: Brecon, as printed in the CSV sources (rows: welshcup 1898-99 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Brecon (town from the name). The Brecon Corinthians page prints only a club formed 1946: no link."
+  },
+  {
+    "id": "towyn",
+    "name": "Towyn",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1900.html",
+      "https://www.rsssf.org/tablesw/wal1903.html"
+    ],
+    "notes": "R-519: Towyn, as printed in the CSV sources (rows: welshcup 1899-1900 (1); welshcup 1902-03 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Towyn (town from the name). Possible same club as `towyn-rovers`; no source states it."
+  },
+  {
+    "id": "barry-unionists",
+    "name": "Barry Unionists",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1901.html"
+    ],
+    "notes": "R-519: Barry Unionists, as printed in the CSV sources (rows: welshcup 1900-01 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Barry (town from the name). Possible same club as `barry-unionists-athletic`, `barry-dock`, `barry-united-athletic`; no source states it."
+  },
+  {
+    "id": "rhyl-1900",
+    "name": "Rhyl",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1901.html",
+      "https://www.rsssf.org/tablesw/wal1902.html",
+      "https://www.rsssf.org/tablesw/wal1904.html",
+      "https://www.rsssf.org/tablesw/wal1905.html",
+      "https://en.wikipedia.org/wiki/Rhyl_F.C."
+    ],
+    "notes": "R-519: Rhyl, as printed in the CSV sources (rows: welshcup 1900-01 (4); welshcup 1901-02 (2); welshcup 1903-04 (1); welshcup 1904-05 (3)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Plain 'Rhyl' in 1900-01 to 1904-05. The Rhyl F.C. article prints Rhyl Athletic reformed November 1892 and 'Rhyl or Rhyl Town' by the 1894-95 title, and Rhyl Amateur joining Rhyl Town in May 1898, but does not state which side the 1900s cup entries are or that Rhyl United was a name; not linked to `rhyl` (1878-91), `rhyl-town`, `rhyl-amateurs`, `rhyl-athletic`, `rhyl-united`: unsure."
+  },
+  {
+    "id": "broughton-united",
+    "name": "Broughton United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1901.html",
+      "https://www.rsssf.org/tablesw/wal1902.html",
+      "https://www.rsssf.org/tablesw/wal1904.html",
+      "https://www.rsssf.org/tablesw/wal1905.html"
+    ],
+    "notes": "R-519: Broughton United, as printed in the CSV sources (rows: welshcup 1900-01 (2); welshcup 1901-02 (2); welshcup 1903-04 (2); welshcup 1904-05 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Broughton (town not stated by the source; Welsh Cup side, country from the competition)."
+  },
+  {
+    "id": "porth",
+    "name": "Porth",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1902.html",
+      "https://www.rsssf.org/tablesw/wal1903.html",
+      "https://www.rsssf.org/tablesw/wal1904.html"
+    ],
+    "notes": "R-519: Porth, as printed in the CSV sources (rows: welshcup 1901-02 (3); welshcup 1902-03 (4); welshcup 1903-04 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Porth (town from the name). Not linked to `porth-athletic` (a 1920-21 Southern League table-only record)."
+  },
+  {
+    "id": "barry-unionists-athletic",
+    "name": "Barry Unionists Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1902.html"
+    ],
+    "notes": "R-519: Barry Unionists Athletic, as printed in the CSV sources (rows: welshcup 1901-02 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Printed 'Athl.' read as Athletic by R-516. Barry (town from the name). Possible same club as `barry-unionists`; no source states it."
+  },
+  {
+    "id": "barry-united-athletic",
+    "name": "Barry United Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1903.html"
+    ],
+    "notes": "R-519: Barry United Athletic, as printed in the CSV sources (rows: welshcup 1902-03 (2)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Barry (town from the name). 1902-03 R2 disqualified for an ineligible player (R-516). Possible same club as `barry-unionists-athletic`; no source states it."
+  },
+  {
+    "id": "rhyl-athletic",
+    "name": "Rhyl Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1903.html",
+      "https://en.wikipedia.org/wiki/Rhyl_F.C."
+    ],
+    "notes": "R-519: Rhyl Athletic, as printed in the CSV sources (rows: welshcup 1902-03 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. The Rhyl F.C. article prints 'reformed as Rhyl Athletic in November 1892' for the club founded 1878 (`rhyl`); it does not say the 1902-03 Welsh Cup side is that club, so kept apart: unsure."
+  },
+  {
+    "id": "aberystwyth-united",
+    "name": "Aberystwyth United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1903.html",
+      "https://en.wikipedia.org/wiki/Aberystwyth_Town_F.C."
+    ],
+    "notes": "R-519: Aberystwyth United, as printed in the CSV sources (rows: welshcup 1902-03 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Printed 'Aberystwyth United' in 1902-03 R2 (R-516: same club as `aberystwyth-town` by progression, ids kept as printed). The Aberystwyth Town F.C. article names no Aberystwyth United and no 1903 Welsh Cup tie, so no link from a source."
+  },
+  {
+    "id": "machynlleth",
+    "name": "Machynlleth",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1904.html",
+      "https://en.wikipedia.org/wiki/Machynlleth_F.C."
+    ],
+    "notes": "R-519: Machynlleth, as printed in the CSV sources (rows: welshcup 1903-04 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Machynlleth, Powys (town from the name). The Machynlleth F.C. article prints founded 1885 and reformed 1896, and a 1901-02 Welsh Junior Cup final; it does not mention this Welsh Cup tie, so not linked and founded not set. confidence low (page summary, unverified)."
+  },
+  {
+    "id": "hafod",
+    "name": "Hafod",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1905.html"
+    ],
+    "notes": "R-519: Hafod, as printed in the CSV sources (rows: welshcup 1904-05 (1)). Placeholder: no club article found or read that states this side; record is the name as printed. confidence placeholder. Hafod (place not stated by the source)."
   }
 ]

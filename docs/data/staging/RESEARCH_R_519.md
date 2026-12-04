@@ -14,3 +14,8 @@ Sources: Wikipedia articles read through the fetch tool (page summaries by a sma
 
 ## Gaps / next
 - No club articles for the regiment sides, `richmond-rovers`, `bellevue`, `hafod`, `broughton-united`, `blaina-town`, `rhos-eagle-wanderers`; Welsh/Irish newspaper sources dead.
+
+## Fold (R-519, 2026-12-04)
+- `incoming/R-519/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
