@@ -1127,3 +1127,4 @@
 - 2026-12-04 · CLAIM · UX-02 · D60 P4: sortable/filterable table helper, wired to the main list screens
 - 2026-12-04 · CLAIM · RIV-01 · D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same
 - 2026-12-04 · CLAIM · STATURE · D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same
+- 2026-12-04 · CLAIM · UX-D9a · D54 UX-D9 (D60): match-UI polish on the ECS watch screen
