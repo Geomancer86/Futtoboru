@@ -1,0 +1,41 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,kilrea,coleraine-ymca,0,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,limavady-reserves,moyola-park,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Limavady Reserves (bold in source)
+R1,,omagh-wanderers,newtownstewart,14,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,sion-mills,strabane,3,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,ivy,st-columbs-court-wanderers,7,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,st-columbs-hall-celtic,clooney-park,4,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,rosemount,young-ireland,11,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,st-columbs-swifts,clooney-park-rovers,0,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,city-factory,bright-stars,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Bright Stars (bold in source)
+R1,,glendermott,londonderry-sentinel,1,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1,,linfield-rangers,distillery-rovers,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Linfield Rangers (bold in source)
+R1,,donacloney,clarence,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1r,,strabane,sion-mills,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R1r,,coleraine-ymca,kilrea,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R2,,coleraine-ymca,limavady-reserves,6,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R2,,rosemount,st-columbs-hall-celtic,5,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R2,,ivy,clooney-park-rovers,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Ivy (bold in source)
+R2,,bright-stars,londonderry-sentinel,2,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R2,,omagh-wanderers,strabane,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Omagh Wanderers (bold in source)
+R2,,black-watch-belfast,donacloney,,,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;walkover advanced: Black Watch (bold in source)
+R2,,linfield-rangers,milford,5,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,ligoniel,glentoran,3,5,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,oldpark,lancashire-fusiliers,1,7,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,cliftonville,belfast-ymca,1,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,ulster,milltown,16,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,distillery,linfield,3,6,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,black-watch-belfast,linfield-rangers,5,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,st-columbs-court,limavady,5,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,omagh-wanderers,bright-stars,3,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3,,coleraine-ymca,ivy,1,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R3r,,cliftonville,belfast-ymca,6,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R4,,black-watch-belfast,lancashire-fusiliers,8,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R4,,linfield,glentoran,6,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R4,,ulster,cliftonville,4,2,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R4,,omagh-wanderers,rosemount,2,4,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R4,,st-columbs-court,ivy,9,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+R5,,st-columbs-court,rosemount,9,3,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+SF,,black-watch-belfast,st-columbs-court,4,1,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+SF,,linfield,ulster,3,0,,,https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup
+F,1892-03-12,linfield,black-watch-belfast,7,0,,"Solitude, Belfast","https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup;scorers per staged event: Hill 4, S. Torrans, R. Torrans, Dalton; attendance not printed on the season page (the staged event says 5,500)"
