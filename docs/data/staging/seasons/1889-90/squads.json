@@ -14,9 +14,26 @@
       "jimmy-ross-1866",
       "nick-ross-1863",
       "sam-thomson-1862",
-      "jock-inglis-1859"
+      "jock-inglis-1859",
+      "billy-hendry-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md). R-437: Kelso (May 1889) and Hendry (January 1890) added to the squad: their Wikipedia pages place them at Preston from those dates.",
+    "moves": [
+      {
+        "person": "bob-kelso-1863",
+        "from": "everton",
+        "to": "preston-north-end",
+        "date": "1889-05",
+        "source": "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+      },
+      {
+        "person": "billy-hendry-1865",
+        "from": "stoke",
+        "to": "preston-north-end",
+        "date": "1890-01",
+        "source": "https://en.wikipedia.org/wiki/Billy_Hendry"
+      }
+    ]
   },
   {
     "club": "everton",
@@ -41,9 +58,53 @@
       "jimmy-jamieson-1865",
       "daniel-kirkwood-1865",
       "willie-orr-1865",
-      "james-weir-1865"
+      "john-weir-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "alex-latta-1867",
+        "from": "dumbarton-athletic",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Alex_Latta"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "dan-doyle-1864",
+        "from": "bolton-wanderers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "alec-brady-1865",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "fred-geary-1868",
+        "from": "notts-rangers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      }
+    ]
   },
   {
     "club": "west-bromwich-albion",
@@ -122,7 +183,16 @@
       "arthur-locker-1865",
       "james-logan-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "david-calderhead-1864",
+        "from": "queen-of-the-south-wanderers",
+        "to": "notts-county",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/David_Calderhead"
+      }
+    ]
   },
   {
     "club": "stoke",
@@ -212,7 +282,7 @@
   },
   {
     "club": "wolverhampton-wanderers",
-    "ground": "dudley-road",
+    "ground": "molineux",
     "players": [
       "william-rose-1861",
       "dickie-baugh-1864",
@@ -228,7 +298,7 @@
       "joe-cooper-1865",
       "walter-perry-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): david-wykes-1867; charles-booth-1865; arthur-worrall-1865-2; joe-cooper-1865; walter-perry-1865. Sources: https://en.wikipedia.org/wiki/David_Wykes ; https://www.wikidata.org/wiki/Q5241326 ; https://en.wikipedia.org/wiki/Charles_Booth_(footballer) ; https://www.wikidata.org/wiki/Q5075679 ; https://en.wikipedia.org/wiki/Arthur_Worrall ; https://www.wikidata.org/wiki/Q4800751 ; https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865) ; https://www.wikidata.org/wiki/Q6209233 ; https://en.wikipedia.org/wiki/Walter_Perry_(footballer) ; https://www.wikidata.org/wiki/Q7965824"
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): david-wykes-1867; charles-booth-1865; arthur-worrall-1865-2; joe-cooper-1865; walter-perry-1865. Sources: https://en.wikipedia.org/wiki/David_Wykes ; https://www.wikidata.org/wiki/Q5241326 ; https://en.wikipedia.org/wiki/Charles_Booth_(footballer) ; https://www.wikidata.org/wiki/Q5075679 ; https://en.wikipedia.org/wiki/Arthur_Worrall ; https://www.wikidata.org/wiki/Q4800751 ; https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865) ; https://www.wikidata.org/wiki/Q6209233 ; https://en.wikipedia.org/wiki/Walter_Perry_(footballer) ; https://www.wikidata.org/wiki/Q7965824 PM (R-451): ground dudley-road → molineux: Wikipedia (Dudley Road): last match there 2 March 1889, 'Wolves moved to Molineux Stadium for the start of the 1889-90 season'; the staged molineux note has the first League match there 7 September 1889. Sources: https://en.wikipedia.org/wiki/Dudley_Road https://en.wikipedia.org/wiki/Molineux_Stadium"
   },
   {
     "club": "blackburn-rovers",
@@ -250,7 +320,16 @@
       "tom-brandon-1867",
       "jimmy-douglas-1859"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only.",
+    "moves": [
+      {
+        "person": "ned-doig-1866",
+        "from": "arbroath",
+        "to": "blackburn-rovers",
+        "date": "1889-11",
+        "source": "https://en.wikipedia.org/wiki/Ned_Doig"
+      }
+    ]
   },
   {
     "club": "bolton-wanderers",
@@ -315,7 +394,23 @@
       "ernest-hickinbottom-1864",
       "reuben-pitman-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified (club-career years on the men's Wikipedia pages; the season is inferred from the span): Bakewell (Derby 1884-91), Williamson (Derby c.1884-91), Ferguson (Derby 1888-91), Morley (4 Derby league games in 1889, The Wednesday 1890). Sources: https://en.wikipedia.org/wiki/Bakewell,_George , /Albert_Williamson , /Archibald_Ferguson , /Haydn_Morley . RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Milarvie (1889-1890); Charles Bunyan (1889-1892); Arthur Latham (1888-1892); Enos Bromage (1888-1890); Ernest Hickinbottom (1888-1893); Reuben Pitman (1888-1890). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Milarvie https://en.wikipedia.org/wiki/Charles_Bunyan_Sr. https://en.wikipedia.org/wiki/Arthur_Latham_(footballer) https://en.wikipedia.org/wiki/Enos_Bromage_(footballer,_born_1864) https://en.wikipedia.org/wiki/Ernest_Hickinbottom https://en.wikipedia.org/wiki/Reuben_Pitman. | PREP-DEDUPE3: removed haydn-morley-1864 (wrong listing for 1889-90: his 4 Derby League games were in Jan-Mar 1889 (1888-89); infobox: The Wednesday from 1889). Source: https://en.wikipedia.org/wiki/Haydn_Morley"
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified (club-career years on the men's Wikipedia pages; the season is inferred from the span): Bakewell (Derby 1884-91), Williamson (Derby c.1884-91), Ferguson (Derby 1888-91), Morley (4 Derby league games in 1889, The Wednesday 1890). Sources: https://en.wikipedia.org/wiki/Bakewell,_George , /Albert_Williamson , /Archibald_Ferguson , /Haydn_Morley . RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Milarvie (1889-1890); Charles Bunyan (1889-1892); Arthur Latham (1888-1892); Enos Bromage (1888-1890); Ernest Hickinbottom (1888-1893); Reuben Pitman (1888-1890). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Milarvie https://en.wikipedia.org/wiki/Charles_Bunyan_Sr. https://en.wikipedia.org/wiki/Arthur_Latham_(footballer) https://en.wikipedia.org/wiki/Enos_Bromage_(footballer,_born_1864) https://en.wikipedia.org/wiki/Ernest_Hickinbottom https://en.wikipedia.org/wiki/Reuben_Pitman. | PREP-DEDUPE3: removed haydn-morley-1864 (wrong listing for 1889-90: his 4 Derby League games were in Jan-Mar 1889 (1888-89); infobox: The Wednesday from 1889). Source: https://en.wikipedia.org/wiki/Haydn_Morley R-462: moves only (no squad list).",
+    "moves": [
+      {
+        "person": "archie-goodall-1865",
+        "from": "aston-villa",
+        "to": "derby-county",
+        "date": "1889-05",
+        "source": "https://en.wikipedia.org/wiki/Archie_Goodall"
+      },
+      {
+        "person": "john-goodall-1863",
+        "from": "preston-north-end",
+        "to": "derby-county",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/John_Goodall"
+      }
+    ]
   },
   {
     "club": "sheffield-wednesday",
@@ -377,7 +472,7 @@
     "ground": "abbey-park",
     "players": [
       "jimmy-lundie-1861",
-      "david-black-1870",
+      "david-black-1865-2",
       "william-hopewell-1864"
     ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. William Turtle Hopewell, half back, Grimsby 1889-90 (Wikipedia). Core id william-hopewell-1864 (Derby 1888-89) is the same man. Sources: https://en.wikipedia.org/wiki/William_Hopewell"
@@ -413,9 +508,27 @@
     "players": [
       "albert-smith-1869",
       "tinsley-lindley-1865",
-      "frank-burton-1865"
+      "frank-burton-1865",
+      "harry-plackett-1866",
+      "bill-hodder-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-462: only the two men Wikipedia places at Forest after a printed move (Plackett 'moved to Nottingham Forest' in April 1889 after Derby did not retain him; Hodder 'in September 1889 he went across town to join Nottingham Forest', article unclear whether he played). Not a squad list.",
+    "moves": [
+      {
+        "person": "harry-plackett-1866",
+        "from": "derby-county",
+        "to": "nottingham-forest",
+        "date": "1889-04",
+        "source": "https://en.wikipedia.org/wiki/Harry_Plackett"
+      },
+      {
+        "person": "bill-hodder-1864",
+        "from": "notts-county",
+        "to": "nottingham-forest",
+        "date": "1889-09",
+        "source": "https://en.wikipedia.org/wiki/Bill_Hodder"
+      }
+    ]
   },
   {
     "club": "sunderland-albion",
@@ -779,7 +892,16 @@
       "arthur-wharton-1865",
       "billy-bridgewater-1865"
     ],
-    "notes": "Only the men a source places there. Wharton: Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Bridgewater: professional from 1889, to Sheffield United Sept 1890 (https://en.wikipedia.org/wiki/Billy_Bridgewater). Midland League 3rd."
+    "notes": "Only the men a source places there. Wharton: Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Bridgewater: professional from 1889, to Sheffield United Sept 1890 (https://en.wikipedia.org/wiki/Billy_Bridgewater). Midland League 3rd.",
+    "moves": [
+      {
+        "person": "billy-bridgewater-1865",
+        "from": "doncaster-rovers",
+        "to": "rotherham-town",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bridgewater"
+      }
+    ]
   },
   {
     "club": "leicester-fosse",

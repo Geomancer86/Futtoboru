@@ -1,0 +1,541 @@
+{
+  "status": "R-418 (D57): 1888-93 game-economy facts. proposedEvents are era-parameter rows (economy.* not in core yet; R-405/R-411 style, money in pence, GBP 1 = 240d). proposedFacts are evidence rows (wages, club accounts, match gate receipts) with printed text; amountPence is derived from the printed sum, never a guess. Free pages and archive.org full-text snippets only; borrow-only books were never opened.",
+  "proposedEvents": [
+    {
+      "id": "league-1891-signing-on-cap-ten-pounds",
+      "param": "economy.signingOnCapPence",
+      "op": "set",
+      "value": 2400,
+      "announced": "1891-12-01",
+      "effective": "1892-01-01",
+      "dateCertainty": "month",
+      "confidence": "unverified",
+      "sources": [
+        "https://archive.org/details/leaguefootballme0000ingl",
+        "https://archive.org/details/isbn_0855277971",
+        "https://archive.org/details/payupplaygamepro0000vamp_x9s4"
+      ],
+      "notes": "The League's GBP 10 limit on a player's bonus or signing-on fee. Wording printed in archive.org full-text snippets (borrow-only books; only the search hit's few lines were read, never the page). Inglis, League Football and the Men Who Made It (1988): 'player should be paid more than £10 as a bonus or signing-on fee. In 1891 that represented about a month's wages for the average player' and (timeline heading) '£10 signing on limit'; 'signing-on fees were still pegged to the £10 limit set in December 1891!'; 'that most controversial £10 limit on signing-on fees. As Newton Heath's Mr Albut pointed out, the rule was barely a year' [old]; the League tried to 'persuade the Scottish League to adopt the maximum signing-on bonus of £10, but the Scots were having none'. Mason, Association Football and English Society (1980): 'bonuses for signing on, limited to £10 by the Football League from 1892' and 'The £10 signing on fee could only be paid when a player joined a new club', footnoted 'Football League Management Committee Minutes 11 December 1891, 21 January 1892' (the footnote's note is not shown to be this rule). Vamplew, Pay Up and Play the Game (1988): 'In 1891 signing-on fees were limited to £10, but determined clubs got round' it. Birley, Land of Sport and Glory: 'the official limit was £10 but soon £50 to £75 was the going' rate. Russell, Football and the English: '£10 was the supposed maximum from 1891'. DATE: Inglis says December 1891; Mason says from 1892; Vamplew and Russell say 1891. The day is NOT sourced: announced uses 1 Dec 1891 (dateCertainty month); the 11 Dec 1891 Management Committee minute is a lead only. Wording of the rule itself (whether 'bonus or signing-on fee', one payment per move) is Inglis/Mason paraphrase, not the minute text."
+    }
+  ],
+  "proposedFacts": [
+    {
+      "id": "pay-everton-ross-1888-ten-pounds-a-month",
+      "kind": "wage",
+      "club": "everton",
+      "season": "1888-89",
+      "subject": "Nick Ross",
+      "amountPence": 2400,
+      "per": "month",
+      "confidence": "unverified",
+      "sources": [
+        "https://markmetcalfwfb.blogspot.com/2023/11/everton-highest-payers-when-league.html",
+        "https://archive.org/details/originsoffootbal0000metc"
+      ],
+      "quote": "\"It is believed that he was being paid £10 a month\" (Metcalf blog, 3 Nov 2023); Metcalf, Origins of the Football League (archive.org snippet): \"paid £10 a month, twice what other top players were receiving at £1.25 a week\"",
+      "notes": "CONFLICT: the1888letter.com (https://the1888letter.com/?p=137) prints 'highest-paid players at £10 per week' for Ross, a weekly figure; Wikipedia, Spartacus and Metcalf all say a month, and the weekly sum would be about four times the next-best pay: month kept. Same page: Everton at Anfield 'boost capacity to 12,000' with a new stand (core anfield has 20,000; Wikipedia Anfield says 'capable of holding around 20,000'). Nick Ross left Preston for Everton in summer 1888. Both texts hedge ('believed'); no contract or wage book is printed. The blog gives the top players' pay of 1888 as GBP 1.25 a week (25s), about 25 per cent above the average working wage (blog; no source named)."
+    },
+    {
+      "id": "pay-league-1888-top-players-30s-to-40s",
+      "kind": "wage",
+      "club": null,
+      "season": "1888-89",
+      "subject": "top players, League clubs",
+      "amountPence": null,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://archive.org/details/victorianssport0000hugg_n0v7"
+      ],
+      "quote": "\"the Football League in 1888/9 raised wages, but only to about £1 10s. to £2 a week for the top players plus\" (Huggins, The Victorians and Sport; archive.org snippet, sentence cut off)",
+      "notes": "Range 30s to 40s a week (360d to 480d) for the top players; no club named; the snippet ends 'plus' (the rest not read). Conflicts in tone with Metcalf's 25s (above): a 'top player' and an 'average star' differ."
+    },
+    {
+      "id": "pay-mason-wilkes-close-season",
+      "kind": "wage",
+      "club": null,
+      "season": null,
+      "subject": "Wilkes",
+      "amountPence": null,
+      "per": "week",
+      "confidence": "placeholder",
+      "sources": [
+        "https://archive.org/details/isbn_0855277971"
+      ],
+      "quote": "\"Wilkes, for example, was to receive £2 a week in the close season and £3 during\" (Mason, Association Football and English Society; archive.org snippet, sentence cut off)",
+      "notes": "NOT staged as a data point: the snippet gives no club, no year and no first name (context 'wages with individual players'). Recorded as the form of a 1890s contract (a lower close-season wage). Other Mason snippet: 'rise of 10/- per week after two years' service and a further 10/- per week after four years' (club and year not shown)."
+    },
+    {
+      "id": "pay-league-1893-max-wage-claim",
+      "kind": "wage",
+      "club": null,
+      "season": "1893-94",
+      "subject": "League maximum wage claim",
+      "amountPence": 33600,
+      "per": "year",
+      "confidence": "placeholder",
+      "sources": [
+        "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+      ],
+      "quote": "\"the maximum wage payable to any player was restricted by the League to £140 per year, with 'optional' payments during the close season not to exceed £1 per week\"",
+      "notes": "AFTER the window (1893) and NOT backed: the page cites no source and nothing else read (Inglis/Mason snippets) says the League fixed a wage cap in 1893; the same page's only dated hint is Derby County proposing a GBP 4 a week cap in September 1893 (a proposal, not a rule). Do not use as a rule; evidence that the idea was in the air. Same page quotes J. J. Bentley 1894: 'over 70 per cent of the gross receipts actually go to the players for wages, outfit and travelling expenses' (already in ERA_ECONOMY_MONEY)."
+    },
+    {
+      "id": "pay-blackburn-1885-86-forrest-lofthouse-pound-a-week",
+      "kind": "wage",
+      "club": "blackburn-rovers",
+      "season": "1885-86",
+      "subject": "James Forrest, Joseph Lofthouse",
+      "amountPence": 240,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://spartacus-educational.com/Fwages.htm"
+      ],
+      "quote": "\"It was revealed that top players such as James Forrest and Joseph Lofthouse were being paid £1 a week.\" and \"Their accounts show that they spent a total of £615 on the payment of wages during the 1885-86 season.\"",
+      "notes": "BEFORE the window (1885-86); the page names no source, the GBP 615 bill is already in R-12 / ERA_ECONOMY_MONEY. Context for the wage drift."
+    },
+    {
+      "id": "pay-wba-ten-shillings-a-week",
+      "kind": "wage",
+      "club": "west-bromwich-albion",
+      "season": null,
+      "subject": "professionals",
+      "amountPence": 120,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://spartacus-educational.com/Fwages.htm"
+      ],
+      "quote": "\"Records show that West Bromwich Albion paid its professional players 10 shillings a week, with no bonuses or expenses.\"",
+      "notes": "Undated on the page (c. 1885-86 by its position); 10s = 120d. No source named; treat as placeholder context."
+    },
+    {
+      "id": "pay-early-1890s-five-pounds-a-week",
+      "kind": "wage",
+      "club": null,
+      "season": "1890-91",
+      "subject": "best players of Aston Villa, Newcastle United and Sunderland",
+      "amountPence": 1200,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://spartacus-educational.com/Fwages.htm"
+      ],
+      "quote": "\"By the early 1890s leading clubs such as Aston Villa, Newcastle United and Sunderland were paying their best players £5 a week.\"",
+      "notes": "Spartacus names no source; the claim fits 'GBP 5 a week claimed at the top by the early 1890s' already in ERA_ECONOMY_MONEY (low). Newcastle United did not exist until 1892 (it was Newcastle East End/West End in the early 1890s): the sentence is loose."
+    },
+    {
+      "id": "pay-derby-1893-four-pound-proposal",
+      "kind": "wage",
+      "club": "derby-county",
+      "season": "1893-94",
+      "subject": "Derby County proposal to the League",
+      "amountPence": 960,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://spartacus-educational.com/Fwages.htm"
+      ],
+      "quote": "\"In September, 1893, Derby County proposed that the Football League should impose a maximum wage of £4 a week.\"",
+      "notes": "After the window (Sep 1893), a proposal, not a rule; no source named. Shows what clubs then thought a ceiling (GBP 4 a week = 960d) for the best men."
+    },
+    {
+      "id": "pay-leicester-fosse-webb-2s6d",
+      "kind": "wage",
+      "club": "leicester-fosse",
+      "season": "1888-89",
+      "subject": "Harry Webb",
+      "amountPence": 30,
+      "per": "week",
+      "confidence": "unverified",
+      "sources": [
+        "https://leicestershirefootballarchive.com/?p=9220"
+      ],
+      "quote": "\"Signed from Stafford Rangers in 1888 for just 2s 6d a week\" (Nigel Freestone, Leicestershire Football Archive)",
+      "notes": "A non-League club (Leicester Fosse joined the League in 1894); a small-club wage. Already known from R-12 (Webb, 2s 6d)."
+    },
+    {
+      "id": "accounts-everton-1888-89",
+      "kind": "club-accounts",
+      "club": "everton",
+      "season": "1888-89",
+      "period": "1888-89 to 31 May 1889",
+      "items": {
+        "gateReceipts": {
+          "pence": 1038877,
+          "printed": "£4328 13s 1d (to 31 May 1889)"
+        },
+        "membersSubscriptions": {
+          "pence": 35568,
+          "printed": "£148 4s"
+        },
+        "playersWages": {
+          "pence": 274734,
+          "printed": "£1,144 14s 6d"
+        },
+        "travelling": {
+          "pence": 98126,
+          "printed": "£408 17s 2d"
+        },
+        "visitingClubsPaid": {
+          "pence": 232062,
+          "printed": "£966 18s 6d"
+        },
+        "groundMaintenance": {
+          "pence": 232930,
+          "printed": "£970 10s 10d"
+        },
+        "rent": {
+          "pence": 36000,
+          "printed": "£150"
+        },
+        "police": {
+          "pence": 17929,
+          "printed": "£74 14s 1d"
+        },
+        "commission": {
+          "pence": 40870,
+          "printed": "£170 5s 10d"
+        },
+        "referee": {
+          "pence": 11689,
+          "printed": "£48 14s 1d"
+        },
+        "trainerWages": {
+          "pence": 13380,
+          "printed": "£55 15s"
+        },
+        "groundmenWages": {
+          "pence": 8892,
+          "printed": "£37 1s"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1888-89/june1889.html"
+      ],
+      "quote": "Liverpool Daily Post 7 June 1889: \"gate receipts upto may 31, 1889. £4328 13s 1d\"; \"players wages; £1,144 14s 6d\"; \"visiting clubs £966 18s; 6d\"; \"rent £150\"; club \"in debt to the amount of £23 18s 7d\"",
+      "notes": "Everton annual meeting (the club's last season at Anfield under the rent dispute year before). The printed payments total (GBP 618 1s) is an obvious misprint/OCR fault (items add to about GBP 4,500, receipts total printed GBP 4,511 1s). Athletic News 10 June 1889 balance sheet is an image on the page (not read). No 'matches away' line: the visitors' payment is the visiting-clubs line. Wages are 25% of receipts; visiting clubs 21%."
+    },
+    {
+      "id": "accounts-everton-1889-90",
+      "kind": "club-accounts",
+      "club": "everton",
+      "season": "1889-90",
+      "period": "1889-90 to May 1890",
+      "items": {
+        "gateReceipts": {
+          "pence": 1245190,
+          "printed": "£5,188 5s 10d"
+        },
+        "receivedForMatchesAway": {
+          "pence": 105679,
+          "printed": "£440 6s 7d"
+        },
+        "membersSubscriptions": {
+          "pence": 65298,
+          "printed": "£272 1s 6d (Daily Post; Athletic News prints £772 1s 6d)"
+        },
+        "totalReceipts": {
+          "pence": 1429786,
+          "printed": "£5,957 8s 10d (Daily Post 6 Jun; the 10 Jun report prints 5s 10d; Athletic News garbled)"
+        },
+        "playersWages": {
+          "pence": 494183,
+          "printed": "£2,059 1s 11d"
+        },
+        "gratuitiesToPlayers": {
+          "pence": 10674,
+          "printed": "£44 9s 6d (Athletic News)"
+        },
+        "visitingClubsPaid": {
+          "pence": 216054,
+          "printed": "£900 4s 6d"
+        },
+        "travelling": {
+          "pence": 168586,
+          "printed": "£702 8s 10d"
+        },
+        "rent": {
+          "pence": 60000,
+          "printed": "£250"
+        },
+        "totalExpenditure": {
+          "pence": 1314922,
+          "printed": "£5,478 16s 10d"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1889-90/june1890.html"
+      ],
+      "quote": "Athletic News 9 June 1890 \"THE EVERTON BALANCE SHEET\": \"Gate receipts £5,188 5s 10d\"; \"players' wages, £2.059 1s. 11d\"; \"Amounts paid to visiting clubs, £900 4s.6d.\"; \"rent, £250\"; \"total expenditure £5,478 16s. 10d\"; Daily Post 6 June 1890 gives the same headline sums",
+      "notes": "Fullest account of a League club's money in the window. Everton averaged 10,110 at home that season (League season page). Conflicts printed by the page: members' subscriptions GBP 272 1s 6d (Daily Post) v 772 (Athletic News, likely a typo); total receipts 5s 10d v 8s 10d; Birmingham Daily Post prints away receipts as '4,40 6s 7d'. Rent of GBP 250 here against core anfield annualRent 100 (see core_corrections)."
+    },
+    {
+      "id": "accounts-everton-1890-91",
+      "kind": "club-accounts",
+      "club": "everton",
+      "season": "1890-91",
+      "period": "1890-91 to May 1891",
+      "items": {
+        "gateReceipts": {
+          "pence": 1503203,
+          "printed": "£6263 6s 11d"
+        },
+        "membersSubscriptions": {
+          "pence": 58014,
+          "printed": "£241 14s 6d"
+        },
+        "seasonTickets": {
+          "pence": 19950,
+          "printed": "£83 2s 6d"
+        },
+        "receivedForMatchesAway": {
+          "pence": 203075,
+          "printed": "£846 2s 11d"
+        },
+        "programmes": {
+          "pence": 21962,
+          "printed": "£91 10s 2d"
+        },
+        "totalReceipts": {
+          "pence": 2015696,
+          "printed": "£8,398 14s 8d (includes balance brought in £478 7s)"
+        },
+        "playersWages": {
+          "pence": 611656,
+          "printed": "£2,548 11s 4d"
+        },
+        "advancedToPlayers": {
+          "pence": 76320,
+          "printed": "£318"
+        },
+        "secretarySalary": {
+          "pence": 34560,
+          "printed": "£144"
+        },
+        "trainer": {
+          "pence": 17820,
+          "printed": "£74 5s"
+        },
+        "groundsmen": {
+          "pence": 11376,
+          "printed": "£47 8s"
+        },
+        "visitingClubsPaid": {
+          "pence": 190506,
+          "printed": "£793 15s 6d"
+        },
+        "travelling": {
+          "pence": 178943,
+          "printed": "£745 11s 11d"
+        },
+        "gateExpenses": {
+          "pence": 62835,
+          "printed": "£261 16s 3d"
+        },
+        "rent": {
+          "pence": 60000,
+          "printed": "£250"
+        },
+        "referee": {
+          "pence": 12042,
+          "printed": "£50 3s 6d"
+        },
+        "clothingMaterials": {
+          "pence": 33120,
+          "printed": "£138"
+        },
+        "balanceCarriedForward": {
+          "pence": 430177,
+          "printed": "£1792 8s 1d"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1890-91/may1891.html"
+      ],
+      "quote": "Liverpool Mercury 9 May 1891: \"Gate receipts £6263 6s 11d\"; \"Away matches, £846 2s 11d\"; \"Players wages £2,548 11s 4d\"; \"Visiting clubs £793 15s, 6d\"; \"rent £250, 0s 0d\"; \"Balance £1792, 8s, 1d\"",
+      "notes": "Two printings (Liverpool Mercury 9 May 1891 from the Football Echo; Athletic News 11 May 1891) with small differences (ground account 314 6s 5d v 344 6s 5d; insurance 39 15s 6d v 38 16s 6d). The Mercury's printed expenditure total (GBP 8,393 14s 5d) differs from its receipts total (8,398 14s 8d) by GBP 5 0s 3d. Everton averaged 11,375 at home (League season page). The first season of the gate-sharing visitors' sum shows GBP 793 paid out v 846 taken from away matches."
+    },
+    {
+      "id": "accounts-everton-1891-92",
+      "kind": "club-accounts",
+      "club": "everton",
+      "season": "1891-92",
+      "period": "1891-92 to May 1892",
+      "items": {
+        "gateReceipts": {
+          "pence": 1379280,
+          "printed": "£5747"
+        },
+        "receivedForMatchesAway": {
+          "pence": 120480,
+          "printed": "£502"
+        },
+        "totalExpenditure": {
+          "pence": 1859760,
+          "printed": "£7749"
+        },
+        "playersWages": {
+          "pence": 969120,
+          "printed": "£4038"
+        },
+        "advertising": {
+          "pence": 19920,
+          "printed": "£83"
+        },
+        "travelling": {
+          "pence": 202320,
+          "printed": "£843"
+        },
+        "clothingMaterials": {
+          "pence": 30480,
+          "printed": "£127"
+        },
+        "insuranceOfPlayers": {
+          "pence": 16080,
+          "printed": "£67"
+        },
+        "rentOwedToHouldingAtYearEnd": {
+          "pence": 30000,
+          "printed": "£125"
+        },
+        "balanceInHand": {
+          "pence": 210025,
+          "printed": "£875 2s 1d (14 May); the 18 May meeting report: credit balance £877 2s"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+      ],
+      "quote": "Liverpool Mercury 14 May 1892 \"EVERTON FOOTBALL CLUB FINANCES\": \"gate receipts amounted to £5747\"; \"receipts from matches played away £502\"; \"£4038 went in payment of players' wages\"; \"The expenditure amounted to £7749\"; \"Due to Mr. John Houlding for rent, £125\"",
+      "notes": "Article text only (the table image is not on the page); Everton's last Anfield season, the rent dispute year. Wages 52% of expenditure. A web-search summary gave expenditure as 7740; the page text prints 7749. Visiting-club payments not stated."
+    },
+    {
+      "id": "accounts-everton-1892-93",
+      "kind": "club-accounts",
+      "club": "everton",
+      "season": "1892-93",
+      "period": "ten months to 29 Apr 1893",
+      "items": {
+        "gateReceipts": {
+          "pence": 2115829,
+          "printed": "£8815 19s 1d"
+        },
+        "receivedForMatchesAway": {
+          "pence": 263883,
+          "printed": "£1099 10s 3d"
+        },
+        "profitAthleticSports": {
+          "pence": 77489,
+          "printed": "£322 17s 5d"
+        },
+        "seasonTickets": {
+          "pence": 93762,
+          "printed": "£390 13s 6d"
+        },
+        "totalReceipts": {
+          "pence": 2614246,
+          "printed": "£10,892 13s 10d"
+        },
+        "playersWagesAndBonuses": {
+          "pence": 849378,
+          "printed": "£3539 1s 6d"
+        },
+        "visitingClubsPaid": {
+          "pence": 382818,
+          "printed": "£1595 1s 6d (printed twice, one with 1s 2d)"
+        },
+        "gateExpensesAndWages": {
+          "pence": 111009,
+          "printed": "£462 10s 9d"
+        },
+        "standsHoardingErectionsGoodison": {
+          "pence": 916998,
+          "printed": "£3820 16s 6d"
+        },
+        "balanceInHand": {
+          "pence": 435449,
+          "printed": "£1814 7s 5d"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1892-93/june1893.html"
+      ],
+      "quote": "Liverpool Mercury 17 June 1893 \"Years Finances of the Everton Football Club\": \"Gate receipts, £8815 19s, 1d\"; \"Players' wages and bonuses have amounted to £3539 1s, 6d\"; \"amount paid to visiting clubs £1595 1s 6d\"; \"the stands, hoarding, and erections at Goodison park cost the company £3820 16s 6d\"",
+      "notes": "The Everton Football Club Company, Limited, for the ten months to 29 April 1893 (first year at Goodison Park). Everton averaged 13,230 at home, the League's highest. 'travelling expenses, 11s, 9d' in the transcription is a fault (omitted). The Cricket and Football Field balance sheets of 17 June 1893 are images (not read)."
+    },
+    {
+      "id": "accounts-bootle-1891-92",
+      "kind": "club-accounts",
+      "club": "bootle",
+      "season": "1891-92",
+      "period": "1891-92",
+      "items": {
+        "receiptsInclLoans": {
+          "pence": 485700,
+          "printed": "£2023 15s., including loans"
+        },
+        "balanceInHand": {
+          "pence": 2634,
+          "printed": "£10 19s 6d"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1891-92/june1892.html"
+      ],
+      "quote": "Liverpool Mercury 16 June 1892: \"the receipts for the season 1891-92 amounted to £2023 15s., including loans. The balance in hand is £10 19s 6d.\"",
+      "notes": "Bootle (Football Alliance 1889-92, then Second Division 1892-93). Only receipts and balance printed; no breakdown. Everton's company registered capital GBP 2,500 (Liverpool Daily Post 21 June 1892, same page)."
+    },
+    {
+      "id": "gate-everton-1888-09-opening-gates",
+      "kind": "match-gate-receipts",
+      "club": "everton",
+      "season": "1888-89",
+      "items": {
+        "everton-v-padiham-1888-09": {
+          "pence": 23760,
+          "printed": "99 pounds"
+        },
+        "everton-v-accrington-1888-09-08": {
+          "pence": null,
+          "printed": "considerably over £100 (8-12,000 present)"
+        },
+        "bootle-res-v-everton-res-1888": {
+          "pence": 6480,
+          "printed": "27 pounds"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+      ],
+      "quote": "Cricket and Football Field 8 Sep 1888: \"99 pounds was the gate at Everton, with a club like Padiham.\"; Lancashire Evening Post 10 Sep 1888: \"the receipts must have amounted to considerably over $100\" ($ read as pounds; page prints the symbol '$')",
+      "notes": "First League gate at Anfield (v Accrington, 8 Sep 1888) 'considerably over GBP 100' [the page prints $; an OCR fault for the pound sign is likely but not confirmed]. Friendly v Padiham (1 Sep) GBP 99; the LEP says 'took well on for $100' and about half that on the Monday (Blackburn Olympic). Bootle Reserves v Everton Reserves GBP 27. Page read to character 100,000 only."
+    },
+    {
+      "id": "gate-everton-bootle-benefit-1890-09",
+      "kind": "match-gate-receipts",
+      "club": "everton",
+      "season": "1890-91",
+      "items": {
+        "everton-v-bootle-benefit-1890-09": {
+          "pence": null,
+          "printed": "net GBP 135 (Liverpool Mercury 9 Sep); little short of GBP 130 (Athletic News 15 Sep); upwards of GBP 100 (Daily Post 13 Sep)"
+        }
+      },
+      "confidence": "unverified",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1890-91/september1890.html"
+      ],
+      "quote": "Liverpool Mercury 9 Sep 1890: \"The net proceeds we are informed amount to £135.\"; Athletic News 15 Sep 1890: \"the total amount handed over being little short of £130\"",
+      "notes": "Benefit match at Anfield, Everton 3 Bootle 2; three papers print three sums. Page read to character 100,000 only."
+    }
+  ]
+}

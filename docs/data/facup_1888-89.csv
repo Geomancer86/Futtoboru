@@ -1,4 +1,134 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Q1,1888-10-06,ashington,elswick-rangers,0,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,chester,macclesfield-town,2,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;Macclesfield Town disqualified
+Q1,1888-10-06,dulwich,london-caledonians,0,13,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,kettering,newark-fc,3,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,stoke,warwick-county,1,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,maidenhead,old-etonians,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,rochester,old-harrovians,2,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,old-wykehamists,chatham-town,1,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,notts-county,eckington-works,4,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,old-foresters,schorne-college-fc,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,blackburn-olympic,fleetwood-rangers,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1888-10-06,heeley,redcar,6,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,sheffield-fc,south-bank,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;match declared void
+Q1,1888-10-06,grimsby-town,lincoln-city,1,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,clitheroe,blackburn-park-road,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,bacup-borough,southport-central,4,5,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,hurst,bolton-wanderers,0,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,middlesbrough,ecclesfield,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,hartford-st-johns,nantwich-town,1,7,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,old-brightonians,hendon,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1888-10-06,rawtenstall,rossendale,3,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,casuals,hitchin,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1888-10-06,burton-swifts,leek,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,burton-wanderers,wednesbury-old-athletic,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,lancing-old-boys,millwall-athletic,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,horncastle,grantham-town,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,chesham-town,lyndhurst,4,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,luton-town,reading,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,basford-rovers,belper-town,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,crusaders,royal-engineers,5,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,wellington-st-georges,shrewsbury-town,1,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,newcastle-west-end,bishop-auckland-church-institute,7,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,morpeth-harriers,whitburn-fc-england,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,winsford-united,chester-st-oswalds,1,5,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;home team disqualified
+Q1,1888-10-06,great-bridge-unity,aston-shakespeare,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,scarborough,whitby-town,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,newcastle-east-end,port-clarence,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,park-grange,rotherham-swifts,1,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,liverpool-stanley,workington,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,heywood-central,astley-bridge,2,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,birtley,darlington,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,sunderland-albion,shankhouse,8,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,ulster,everton,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover to home side
+Q1,1888-10-06,gorton-villa,west-manchester,2,6,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,beeston-st-johns,notts-olympic,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,doncaster-rovers,rotherham-town,1,9,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1,1888-10-06,wrexham,davenham,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q1r,1888-10-12,bolton-wanderers,hurst,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover to home side;page prints 1889 (read as 1888)
+Q1r,1888-10-12,lincoln-city,grimsby-town,1,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;page prints 1889 (read as 1888)
+Q1r,1888-10-12,shrewsbury-town,wellington-st-georges,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;page prints 1889 (read as 1888)
+Q1r,1888-10-20,south-bank,sheffield-fc,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;page prints 1889 (read as 1888)
+Q1r2,1888-10-24,grimsby-town,lincoln-city,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;page prints 1889 (read as 1888)
+Q2,1888-10-27,chester,winsford-united,5,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,maidenhead,old-brightonians,1,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,old-harrovians,crusaders,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,notts-county,beeston-st-johns,4,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,blackburn-olympic,oswaldtwistle-rovers,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,staveley,matlock-town,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,heeley,south-bank,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,chatham-town,london-caledonians,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,clitheroe,higher-walton,0,7,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,south-shore,southport-central,7,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,rossendale,darwen,4,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,derby-midland,derby-st-lukes,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,leek,oldbury-town,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,newark-fc,grimsby-town,4,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,sunderland,elswick-rangers,5,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,casuals,clapton,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,chirk,nantwich-town,12,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,burton-wanderers,shrewsbury-town,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,horncastle,boston,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,chesham-town,luton-town,3,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,basford-rovers,mellors,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,watford-rovers,old-foresters,6,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,,cleethorpes-town,netherfield,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover;date not printed
+Q2,1888-10-27,newcastle-west-end,sunderland-albion,1,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,swindon-town,marlow,2,5,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,old-st-marks,lancing-old-boys,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,morpeth-harriers,birtley,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;match void
+Q2,1888-10-27,owlerton,rotherham-town,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,scarborough,ecclesfield,2,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,newcastle-east-end,stockton,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,warwick-county,aston-shakespeare,4,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,west-manchester,bolton-wanderers,1,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;match void
+Q2,1888-10-27,jardines,gainsborough-trinity,0,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,park-grange,attercliffe-fc,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;match void
+Q2,1888-10-27,vale-of-llangollen,oswestry,6,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,liverpool-stanley,astley-bridge,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,ymca-dublin,cliftonville,0,5,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,ulster,linfield,1,7,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,small-heath,burslem-port-vale,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2,1888-10-27,wrexham,northwich-victoria,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2r,1888-11-03,grimsby-town,newark-fc,9,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2r,1888-11-03,luton-town,chesham-town,10,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2r,1888-11-03,birtley,morpeth-harriers,1,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2r,1888-11-03,bolton-wanderers,west-manchester,9,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q2r,1888-11-03,park-grange,attercliffe-fc,4,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,chester,vale-of-llangollen,5,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,clapton,chatham-town,0,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,notts-county,derby-midland,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,staveley,mellors,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,heeley,park-grange,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,grimsby-town,cleethorpes-town,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,south-shore,oswaldtwistle-rovers,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,rossendale,higher-walton,2,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-10,sunderland,newcastle-east-end,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;date printed as 10 Nov 1888
+Q3,1888-11-17,old-brightonians,luton-town,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,burton-wanderers,warwick-county,5,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,gainsborough-trinity,boston,5,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,crusaders,old-st-marks,1,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,watford-rovers,marlow,0,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,,cliftonville,liverpool-stanley,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover;date not printed
+Q3,1888-11-17,owlerton,ecclesfield,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,birtley,sunderland-albion,2,5,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,small-heath,leek,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,linfield,bolton-wanderers,4,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q3,1888-11-17,wrexham,chirk,2,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,chester,wrexham,2,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,staveley,notts-county,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,heeley,owlerton,5,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,chatham-town,crusaders,0,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,,grimsby-town,gainsborough-trinity,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover;date not printed
+Q4,1888-12-08,south-shore,higher-walton,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,old-brightonians,marlow,5,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,1888-12-08,cliftonville,linfield,3,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4,,sunderland-albion,sunderland,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;walkover;date not printed
+Q4,1888-12-08,small-heath,burton-wanderers,9,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4r,1888-12-15,crusaders,chatham-town,2,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4r,1888-12-15,linfield,cliftonville,3,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds
+Q4r2,1888-12-25,linfield,cliftonville,7,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds;page cites Collett (2003) for this result
 R1,1889-02-02,accrington,blackburn-rovers,1,1,3000,,FAC;RSC;E11C att:WH;WA
 R1,1889-02-02,aston-villa,witton-albion,3,2,1500,,FAC;RSC;E11C att:WH
 R1,1889-02-02,birmingham-st-georges,long-eaton-rangers,3,2,,,FAC;RSC;E11C

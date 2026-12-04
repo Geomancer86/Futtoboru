@@ -152,60 +152,60 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-04-14,liverpool,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
 1894-04-14,royal-arsenal,burton-swifts,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
 1894-04-14,walsall,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
-,ardwick,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-10-23,ardwick,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-03-31,burton-swifts,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html
+1894-04-07,burton-swifts,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1894-02-10,burton-swifts,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
 ,burton-swifts,middlesbrough-ironopolis,7,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,northwich-victoria,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,rotherham-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,walsall,8,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,grimsby-town,3,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,middlesbrough-ironopolis,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,crewe-alexandra,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,lincoln-city,2,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,northwich-victoria,7,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,rotherham-town,7,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,walsall,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,middlesbrough-ironopolis,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,northwich-victoria,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,grimsby-town,2,6,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,northwich-victoria,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,crewe-alexandra,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,lincoln-city,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,burton-swifts,2,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,crewe-alexandra,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,lincoln-city,2,8,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,middlesbrough-ironopolis,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,northwich-victoria,5,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,burton-swifts,3,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,crewe-alexandra,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,middlesbrough-ironopolis,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-10-02,burton-swifts,northwich-victoria,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-09-30,burton-swifts,rotherham-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-02-24,burton-swifts,walsall,8,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html
+1893-10-07,crewe-alexandra,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html
+1894-01-20,crewe-alexandra,grimsby-town,3,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1893-10-21,crewe-alexandra,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-09-30,crewe-alexandra,middlesbrough-ironopolis,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1893-10-28,crewe-alexandra,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-01-27,crewe-alexandra,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-12-02,crewe-alexandra,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html
+1893-09-16,grimsby-town,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1894-03-10,grimsby-town,crewe-alexandra,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1893-10-28,grimsby-town,lincoln-city,2,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1894-02-03,grimsby-town,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1893-09-02,grimsby-town,northwich-victoria,7,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-02-10,grimsby-town,rotherham-town,7,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-09-30,grimsby-town,walsall,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1893-12-23,lincoln-city,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-12-25,lincoln-city,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-09-23,lincoln-city,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-12-26,lincoln-city,middlesbrough-ironopolis,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1893-09-16,lincoln-city,northwich-victoria,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-09-02,lincoln-city,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-04-07,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-10-28,middlesbrough-ironopolis,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1894-01-06,middlesbrough-ironopolis,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1893-11-11,middlesbrough-ironopolis,grimsby-town,2,6,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1894-01-13,middlesbrough-ironopolis,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1894-03-03,middlesbrough-ironopolis,northwich-victoria,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-12-09,middlesbrough-ironopolis,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-12-30,middlesbrough-ironopolis,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1894-03-10,northwich-victoria,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-09-09,northwich-victoria,crewe-alexandra,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-02-17,northwich-victoria,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-01-20,northwich-victoria,lincoln-city,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-04-07,northwich-victoria,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1894-03-31,northwich-victoria,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-10-07,northwich-victoria,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-11-11,rotherham-town,burton-swifts,2,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-04-09,rotherham-town,crewe-alexandra,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-09-09,rotherham-town,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-12-02,rotherham-town,lincoln-city,2,8,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-04-14,rotherham-town,middlesbrough-ironopolis,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1893-12-30,rotherham-town,northwich-victoria,5,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-02-03,rotherham-town,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html
+1894-01-06,walsall,burton-swifts,3,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html
+1893-09-23,walsall,crewe-alexandra,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html
+1894-03-24,walsall,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html
+1894-03-26,walsall,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html
+1893-10-21,walsall,middlesbrough-ironopolis,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html
+1893-12-23,walsall,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html
+1893-09-26,walsall,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html

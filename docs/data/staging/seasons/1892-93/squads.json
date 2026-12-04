@@ -6,7 +6,6 @@
       "ned-doig-1866",
       "john-gillespie-1865",
       "tom-porteous-1865",
-      "robert-smellie-1867",
       "john-auld-1862",
       "will-gibson-1865",
       "jimmy-hannah-1868",
@@ -16,9 +15,11 @@
       "john-campbell-1869",
       "john-scott-1865",
       "james-gillespie-1865",
-      "david-hannah-1867"
+      "david-hannah-1867",
+      "robert-smillie-1866"
     ],
-    "notes": "League champions 1892-93: 48 points, 100 goals (John Campbell 32, the League record to that date); FA Cup third round. 15 men of the Wikipedia squad table. John Harvey taken to be staged john-harvey-1865 (name match only); Robert Smellie to be staged robert-smellie-1867. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189304221.html"
+    "notes": "League champions 1892-93: 48 points, 100 goals (John Campbell 32, the League record to that date); FA Cup third round. 15 men of the Wikipedia squad table. John Harvey taken to be staged john-harvey-1865 (name match only); Robert Smellie to be staged robert-smellie-1867. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189304221.html R-437: Robert Smillie (Annbank; Sunderland 1892-93, 22 apps) added; the staged robert-smellie-1867 entry of this squad is removed by proposed/dedupe.json (Wikipedia Bob Smellie: Queen's Park 1885-95, no Sunderland spell).",
+    "moves": []
   },
   {
     "club": "everton",
@@ -57,7 +58,37 @@
       "arthur-chadwick-1865",
       "robert-samuel-jones-1865"
     ],
-    "notes": "Everton's first season at Goodison Park (left Anfield 1892); third in the First Division (36 pts), FA Cup finalists (lost 0-1 to Wolves at Fallowfield). The 29 men of the Wikipedia squad page; Alec Stewart is taken to be staged alec-stewart-1865 (born 1868, Burnley 1891-92) = the Alec Stewart of the final. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209191.html, https://londonhearts.com/scores/games/189211191.html"
+    "notes": "Everton's first season at Goodison Park (left Anfield 1892); third in the First Division (36 pts), FA Cup finalists (lost 0-1 to Wolves at Fallowfield). The 29 men of the Wikipedia squad page; Alec Stewart is taken to be staged alec-stewart-1865 (born 1868, Burnley 1891-92) = the Alec Stewart of the final. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209191.html, https://londonhearts.com/scores/games/189211191.html",
+    "moves": [
+      {
+        "person": "jimmy-jamieson-1865",
+        "from": "cambuslang",
+        "to": "everton",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jamieson"
+      },
+      {
+        "person": "dickie-boyle-1869",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      },
+      {
+        "person": "jack-bell-1868",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "dickie-boyle-1869",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892-08",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/august1892.html"
+      }
+    ]
   },
   {
     "club": "stoke",
@@ -82,7 +113,16 @@
       "wilmot-turner-1865",
       "leon-boullemier-1865"
     ],
-    "notes": "7th in the First Division, 29 points; FA Cup out in round 1 at Accrington. Wikipedia squad table (Boullemier: no appearances). Ted Evans first Stoke League player sent off (12 Nov 1892, at Everton)."
+    "notes": "7th in the First Division, 29 points; FA Cup out in round 1 at Accrington. Wikipedia squad table (Boullemier: no appearances). Ted Evans first Stoke League player sent off (12 Nov 1892, at Everton).",
+    "moves": [
+      {
+        "person": "alf-edge-1865",
+        "from": "newton-heath",
+        "to": "stoke",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Alf_Edge"
+      }
+    ]
   },
   {
     "club": "wolverhampton-wanderers",
@@ -111,7 +151,7 @@
       "george-hollis-1869",
       "tom-bayley-1868",
       "fred-jones-1865",
-      "bernard-pumfrey-1865",
+      "bernard-pumfrey-1873",
       "josiah-roberts-1865",
       "george-short-1866",
       "fred-speller-1863",
@@ -156,7 +196,23 @@
       "michael-whitham-1867",
       "walter-wigmore-1865-2"
     ],
-    "notes": "Second Division runners-up (35 pts) and promoted by the test match (1-0 v Accrington, 22 Apr 1893); FA Cup second round (1-3 v Sunderland). Wikipedia squad table minus guests and men with no appearance (Benson, Brookes, Duncan, Gamble, Gregory, Groves, Hassall, Sylvester, Wood, Bunyan) and the leavers Patterson and Scott. Harry Lilley is taken to be E. Henry Lilley, e-lilley-1868 (England cap 1892, Sheffield United). George Waller taken to be core george-waller-1864 (name match only). Harry Hammond top scorer, 22 goals."
+    "notes": "Second Division runners-up (35 pts) and promoted by the test match (1-0 v Accrington, 22 Apr 1893); FA Cup second round (1-3 v Sunderland). Wikipedia squad table minus guests and men with no appearance (Benson, Brookes, Duncan, Gamble, Gregory, Groves, Hassall, Sylvester, Wood, Bunyan) and the leavers Patterson and Scott. Harry Lilley is taken to be E. Henry Lilley, e-lilley-1868 (England cap 1892, Sheffield United). George Waller taken to be core george-waller-1864 (name match only). Harry Hammond top scorer, 22 goals.",
+    "moves": [
+      {
+        "person": "hugh-gallacher-1865",
+        "from": "preston-north-end",
+        "to": "sheffield-united",
+        "date": "1893-01",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+      },
+      {
+        "person": "arthur-mccabe-1865",
+        "from": "rotherham-town",
+        "to": "sheffield-united",
+        "date": "1892-07",
+        "source": "https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)"
+      }
+    ]
   },
   {
     "club": "ardwick",
@@ -179,7 +235,7 @@
       "felix-mooney-1865",
       "hugh-morris-1865",
       "david-robson-1865",
-      "davie-russell-1865",
+      "david-russell-1862",
       "fred-steele-1865",
       "harry-stones-1865",
       "wilmot-turner-1865",
@@ -229,7 +285,7 @@
       "robert-cameron-1865",
       "isaac-moore-1865",
       "james-gresham-1865",
-      "robert-roberts-1865-2",
+      "bob-roberts-1864",
       "james-fleming-1865-2",
       "george-brammer-1865",
       "robert-mcdermid-1865",
@@ -300,7 +356,72 @@
       "jonathan-cameron-1865",
       "arthur-worgan-1871"
     ],
-    "notes": "Liverpool's first season (the 'team of Macs', managed by John McKenna with William Barclay): Lancashire League champions (36 pts, level with Blackpool, better goal average); first friendly 1 Sep 1892 (7-1 v Rotherham Town), first league match 3 Sep 1892 (8-0 v Higher Walton); FA Cup out in the third qualifying round. Wikipedia first-team table (20 men)."
+    "notes": "Liverpool's first season (the 'team of Macs', managed by John McKenna with William Barclay): Lancashire League champions (36 pts, level with Blackpool, better goal average); first friendly 1 Sep 1892 (7-1 v Rotherham Town), first league match 3 Sep 1892 (8-0 v Higher Walton); FA Cup out in the third qualifying round. Wikipedia first-team table (20 men).",
+    "moves": [
+      {
+        "person": "sydney-ross-1865",
+        "from": "cambuslang",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
+      },
+      {
+        "person": "duncan-mclean-1868",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+      },
+      {
+        "person": "james-mcbride-1865",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "tom-wylie-1865",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "sydney-ross-1865",
+        "from": "cambuslang",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "duncan-mclean-1868",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892-07",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/july1892.html"
+      },
+      {
+        "person": "malcolm-mcvean-1871",
+        "from": "third-lanark",
+        "to": "liverpool",
+        "date": "1892-07",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/july1892.html"
+      }
+    ]
   },
   {
     "club": "heart-of-midlothian",
@@ -337,7 +458,16 @@
       "robert-gordon-1865",
       "william-nicoll-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208201.html, https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189209031.html, https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189209171.html, https://londonhearts.com/scores/games/189209191.html, https://londonhearts.com/scores/games/189209241.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189210081.html, https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189210221.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189211191.html, https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html, https://londonhearts.com/scores/games/189302181.html, https://londonhearts.com/scores/games/189303041.html, https://londonhearts.com/scores/games/189303111.html, https://londonhearts.com/scores/games/189303181.html, https://londonhearts.com/scores/games/189303251.html, https://londonhearts.com/scores/games/189304011.html, https://londonhearts.com/scores/games/189304151.html, https://londonhearts.com/scores/games/189304221.html, https://londonhearts.com/scores/games/189304291.html, https://londonhearts.com/scores/games/189305061.html, https://londonhearts.com/scores/games/189305271.html, https://londonhearts.com/scores/games/189211121.html, https://londonhearts.com/scores/games/189212311.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189301031.html, https://londonhearts.com/scores/games/189304171.html, https://londonhearts.com/scores/games/189305181.html, https://londonhearts.com/scores/games/189305201.html, https://londonhearts.com/scores/games/189302251.html, https://londonhearts.com/scores/games/189305081.html, https://londonhearts.com/scores/games/189212241.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208031.html, https://londonhearts.com/scores/games/189208061.html, https://londonhearts.com/scores/games/189208131.html, https://londonhearts.com/scores/games/189211261.html, https://londonhearts.com/scores/games/189212171.html, https://londonhearts.com/scores/games/189301211.html, https://londonhearts.com/scores/games/189301281.html, https://londonhearts.com/scores/games/189305131.html, https://londonhearts.com/scores/games/189305291.html, https://londonhearts.com/scores/games/189305301.html | PREP-DEDUPE2: removed john-mcpherson-1863 (wrong listing for 1892-93: Hearts loan was May-August 1892, before the season; at Forest). Source: https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208201.html, https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189209031.html, https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189209171.html, https://londonhearts.com/scores/games/189209191.html, https://londonhearts.com/scores/games/189209241.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189210081.html, https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189210221.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189211191.html, https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html, https://londonhearts.com/scores/games/189302181.html, https://londonhearts.com/scores/games/189303041.html, https://londonhearts.com/scores/games/189303111.html, https://londonhearts.com/scores/games/189303181.html, https://londonhearts.com/scores/games/189303251.html, https://londonhearts.com/scores/games/189304011.html, https://londonhearts.com/scores/games/189304151.html, https://londonhearts.com/scores/games/189304221.html, https://londonhearts.com/scores/games/189304291.html, https://londonhearts.com/scores/games/189305061.html, https://londonhearts.com/scores/games/189305271.html, https://londonhearts.com/scores/games/189211121.html, https://londonhearts.com/scores/games/189212311.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189301031.html, https://londonhearts.com/scores/games/189304171.html, https://londonhearts.com/scores/games/189305181.html, https://londonhearts.com/scores/games/189305201.html, https://londonhearts.com/scores/games/189302251.html, https://londonhearts.com/scores/games/189305081.html, https://londonhearts.com/scores/games/189212241.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208031.html, https://londonhearts.com/scores/games/189208061.html, https://londonhearts.com/scores/games/189208131.html, https://londonhearts.com/scores/games/189211261.html, https://londonhearts.com/scores/games/189212171.html, https://londonhearts.com/scores/games/189301211.html, https://londonhearts.com/scores/games/189301281.html, https://londonhearts.com/scores/games/189305131.html, https://londonhearts.com/scores/games/189305291.html, https://londonhearts.com/scores/games/189305301.html | PREP-DEDUPE2: removed john-mcpherson-1863 (wrong listing for 1892-93: Hearts loan was May-August 1892, before the season; at Forest). Source: https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)",
+    "moves": [
+      {
+        "person": "harry-marshall-1865",
+        "from": "st-bernards",
+        "to": "heart-of-midlothian",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+      }
+    ]
   },
   {
     "club": "third-lanark",
@@ -383,9 +513,19 @@
       "michael-mulvey-1865",
       "thomas-towie-1865",
       "john-curran-1865",
-      "joseph-cullen-1865"
+      "joseph-cullen-1865",
+      "michael-dunbar-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189304171.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189304171.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-443: Michael Dunbar: Celtic 1888-1893 (Wikipedia infobox; year span) - https://en.wikipedia.org/wiki/Michael_Dunbar. Year-level club span on the man's own article, not an appearance record.",
+    "moves": [
+      {
+        "person": "tom-dunbar-1865",
+        "from": "rangers",
+        "to": "celtic",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+      }
+    ]
   },
   {
     "club": "abercorn",
@@ -403,9 +543,10 @@
       "alex-mclardie-1865",
       "harry-miller-1865",
       "charles-smith-1865-2",
-      "michael-murray-1865"
+      "michael-murray-1865",
+      "bob-barr-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209031.html, https://londonhearts.com/scores/games/189303111.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209031.html, https://londonhearts.com/scores/games/189303111.html R-443: Bob Barr: Abercorn 1889-1894 (Wikipedia) - https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865). Year-level club span on the man's own article, not an appearance record."
   },
   {
     "club": "renton",
@@ -421,9 +562,10 @@
       "thomas-towie-1865",
       "daniel-gerard-devine-1865",
       "robert-glen-1865-3",
-      "jack-bell-1868"
+      "jack-bell-1868",
+      "joseph-lindsay-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189212311.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209101.html, https://londonhearts.com/scores/games/189210011.html, https://londonhearts.com/scores/games/189212311.html R-453: Wikipedia Joseph Lindsay: Renton 1891-1893, 11 league apps (infobox), born Dumbarton 13 Nov 1858. Source: https://en.wikipedia.org/wiki/Joseph_Lindsay"
   },
   {
     "club": "leith-athletic",
@@ -464,9 +606,18 @@
       "alex-wylie-1865",
       "matthew-mullen-1865",
       "walter-shaw-1865",
-      "james-mclean-1865"
+      "james-mclean-1865",
+      "bertrand-fyfe-st-mirren-1865",
+      "john-white-st-mirren-1865",
+      "alex-smith-st-mirren-1865",
+      "dan-mcphee-1865",
+      "john-fleming-1865",
+      "harry-hamilton-1865",
+      "william-paul-st-mirren-1865",
+      "robert-mcfarlane-1865-2"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209241.html, https://londonhearts.com/scores/games/189302181.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189209241.html, https://londonhearts.com/scores/games/189302181.html R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1892-92/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "moves": []
   },
   {
     "club": "dumbarton",
@@ -508,9 +659,11 @@
       "robert-crawford-1865",
       "alexander-d-mckenzie-1865",
       "archibald-mcdonald-1865",
-      "robert-templeton-1865-2"
+      "robert-templeton-1865-2",
+      "archie-goldie-1865",
+      "harry-johnston-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189304291.html R-257: Robert Templeton printed in the Clyde line-up of https://londonhearts.com/scores/games/189210151.html."
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210151.html, https://londonhearts.com/scores/games/189304291.html R-257: Robert Templeton printed in the Clyde line-up of https://londonhearts.com/scores/games/189210151.html. R-453: Wikipedia Archie Goldie (Archibald Goldie): Clyde 1892-1895; Harry Johnston (Henry Wallace Johnston, born 1871): Clyde 1892-1894 (infoboxes). Sources: https://en.wikipedia.org/wiki/Archie_Goldie, https://en.wikipedia.org/wiki/Harry_Johnston_(footballer,_born_1871)"
   },
   {
     "club": "newcastle-east-end",
@@ -573,7 +726,16 @@
       "andrew-mccreadie-1863",
       "john-barker-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189303181.html, https://londonhearts.com/scores/games/189305061.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189303181.html, https://londonhearts.com/scores/games/189305061.html",
+    "moves": [
+      {
+        "person": "donald-gow-1868",
+        "from": "sunderland",
+        "to": "rangers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Donald_Gow"
+      }
+    ]
   },
   {
     "club": "st-bernards",
@@ -708,7 +870,16 @@
       "joseph-kinloch-1865",
       "william-brady-1865"
     ],
-    "notes": "1892-93 (16th, 18 pts; stayed up by winning the test match 5-2 v Small Heath on 27 Apr 1893): the 21 men of the mufcinfo season table https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Mitchell 32, Farman 31 apps 14 goals, Perrins 31, Stewart 30, Donaldson 28 apps 16 goals, Clements 27, Coupar 23, Warner 23, Hood 22, Fitzsimmons 21, Carson 13, Colville 10, Davies 9, Mathieson 8, Brown 7, Cassidy 6, Henrys 5, Hendry 2, Kinloch 1, Brady 1). Joins/leaves from the player pages. Jack Owen (national-football-teams.com: 3 apps) is not on the mufcinfo table: left out. Staged `willie-stewart-1870` taken to be William Stewart (born 11 Feb 1872 on mufcinfo): birth year proposed."
+    "notes": "1892-93 (16th, 18 pts; stayed up by winning the test match 5-2 v Small Heath on 27 Apr 1893): the 21 men of the mufcinfo season table https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Mitchell 32, Farman 31 apps 14 goals, Perrins 31, Stewart 30, Donaldson 28 apps 16 goals, Clements 27, Coupar 23, Warner 23, Hood 22, Fitzsimmons 21, Carson 13, Colville 10, Davies 9, Mathieson 8, Brown 7, Cassidy 6, Henrys 5, Hendry 2, Kinloch 1, Brady 1). Joins/leaves from the player pages. Jack Owen (national-football-teams.com: 3 apps) is not on the mufcinfo table: left out. Staged `willie-stewart-1870` taken to be William Stewart (born 11 Feb 1872 on mufcinfo): birth year proposed.",
+    "moves": [
+      {
+        "person": "george-perrins-1873",
+        "from": "birmingham-st-georges",
+        "to": "newton-heath",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/George_Perrins"
+      }
+    ]
   },
   {
     "club": "aston-villa",
@@ -735,7 +906,16 @@
       "albert-woolley-1865",
       "arthur-stokes-1865"
     ],
-    "notes": "1892-93 (4th, 35 pts; FA Cup first round). The 20 men named in the text of the Wikipedia season page https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season (no squad table or line-ups there) plus Walter Evans (16 apps), Daniel Paton (1) and the apps of Roberts, Cowan, Dowds, Devey, Hodgetts, Athersmith, Logan on the national-football-teams.com table https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html. avfchistory.co.uk (now avdb.co.uk) player pages confirm Roberts (4 apps), Stokes (13), Fleming (4), Logan (15, 7 goals), Dowds (20, 2 goals) and Burton (joined from Walsall Town 1892); its match pages show no line-ups. Fleming and Ramsay played their last game in the 0-5 defeat at Bolton (avdb.co.uk/game/150). Bob Roberts is taken to be core `bob-roberts-1859` (NFT: 25 Apr 1859; core: 9 Apr 1859), unsure. Howard Spencer is not here (joined 1894, despite the Wikipedia list span). PM: Evans and Paton (sourced only from national-football-teams.com, reached around its bot check) removed."
+    "notes": "1892-93 (4th, 35 pts; FA Cup first round). The 20 men named in the text of the Wikipedia season page https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season (no squad table or line-ups there) plus Walter Evans (16 apps), Daniel Paton (1) and the apps of Roberts, Cowan, Dowds, Devey, Hodgetts, Athersmith, Logan on the national-football-teams.com table https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html. avfchistory.co.uk (now avdb.co.uk) player pages confirm Roberts (4 apps), Stokes (13), Fleming (4), Logan (15, 7 goals), Dowds (20, 2 goals) and Burton (joined from Walsall Town 1892); its match pages show no line-ups. Fleming and Ramsay played their last game in the 0-5 defeat at Bolton (avdb.co.uk/game/150). Bob Roberts is taken to be core `bob-roberts-1859` (NFT: 25 Apr 1859; core: 9 Apr 1859), unsure. Howard Spencer is not here (joined 1894, despite the Wikipedia list span). PM: Evans and Paton (sourced only from national-football-teams.com, reached around its bot check) removed.",
+    "moves": [
+      {
+        "person": "will-devey-1866",
+        "from": "wolverhampton-wanderers",
+        "to": "aston-villa",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Will_Devey"
+      }
+    ]
   },
   {
     "club": "stenhousemuir",
@@ -764,7 +944,24 @@
       "richard-thornber-1867",
       "william-stewart-1865-3"
     ],
-    "notes": "R-37. Placed by the Everton match reports on the Blue Correspondent site (surnames in Preston XIs of 3 Dec 1892, 11 Feb 1893, the three FA Cup semi-final games v Everton 4, 16 and 20 Mar 1893 and the Lancashire Cup tie 11 Mar 1893) AND a full name with a career span covering 1892-93 on the Wikipedia Preston players list: Trainer 1887-99, Holmes 1888-1902, N. J. Ross 1889-93, Sanders 1891-99, Drummond 1883-99, J. Ross 1883-94, Becton 1891-95, Gordon 1888-94. David Russell: name in the XIs; id from core (no list page read), unverified. Left out: Grier, Cowan, Stewart, Thornber, Gallacher (surname only, no full name found). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://bluecorrespondent.co.uk/1892-93/march1893.html https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/695/1892_1/Preston_North_End.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked)."
+    "notes": "R-37. Placed by the Everton match reports on the Blue Correspondent site (surnames in Preston XIs of 3 Dec 1892, 11 Feb 1893, the three FA Cup semi-final games v Everton 4, 16 and 20 Mar 1893 and the Lancashire Cup tie 11 Mar 1893) AND a full name with a career span covering 1892-93 on the Wikipedia Preston players list: Trainer 1887-99, Holmes 1888-1902, N. J. Ross 1889-93, Sanders 1891-99, Drummond 1883-99, J. Ross 1883-94, Becton 1891-95, Gordon 1888-94. David Russell: name in the XIs; id from core (no list page read), unverified. Left out: Grier, Cowan, Stewart, Thornber, Gallacher (surname only, no full name found). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://bluecorrespondent.co.uk/1892-93/march1893.html https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/695/1892_1/Preston_North_End.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). PM (R-451): ground None → deepdale: No ground set for 1892-93; Deepdale was Preston's home throughout (leased 21 January 1875, first association match 5 October 1878; Wikipedia Deepdale). Sources: https://en.wikipedia.org/wiki/Deepdale",
+    "moves": [
+      {
+        "person": "john-cowan-1865",
+        "from": "vale-of-leven",
+        "to": "preston-north-end",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+      },
+      {
+        "person": "richard-thornber-1867",
+        "from": "darwen",
+        "to": "preston-north-end",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Richard_Thornber"
+      }
+    ],
+    "ground": "deepdale"
   },
   {
     "club": "bolton-wanderers",
@@ -782,7 +979,7 @@
       "david-mcfetteridge-1865",
       "james-dickenson-1865",
       "robert-tannahill-1865",
-      "davie-willocks-1865",
+      "david-willocks-1865",
       "jim-wilson-1865",
       "david-weir-1865",
       "henry-matthew-1865"
@@ -814,16 +1011,24 @@
       "archie-ritchie-1872",
       "thomas-hamilton-1872",
       "neil-mccallum-1868",
-      "alexander-barbour-1862"
+      "alexander-barbour-1862",
+      "peter-mccracken-1865"
     ],
-    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Smith (1892-1893); Arthur Shaw (1892-1897); Alex Higgins (1890-1894). Items: https://www.wikidata.org/wiki/Q4717180 https://www.wikidata.org/wiki/Q4800269 https://www.wikidata.org/wiki/Q8018553 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/694/1892_1/Nottingham_Forest.html | PREP-DEDUPE2: Harry Daft left Notts County in January 1893 (refused to travel to Scotland) and played four games for Forest, then returned to Notts County in the close season. | PREP-DEDUPE3: namesake split: tom-mcinnes-1869 (Notts County, b. 1869 Glasgow) is not the Forest man; tom-mcinnes-1873 (b. 8 Jul 1873 Bowling, Forest 1892-99) replaces him here. Source: https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)",
-    "ground": "gregory-ground",
+    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Smith (1892-1893); Arthur Shaw (1892-1897); Alex Higgins (1890-1894). Items: https://www.wikidata.org/wiki/Q4717180 https://www.wikidata.org/wiki/Q4800269 https://www.wikidata.org/wiki/Q8018553 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/694/1892_1/Nottingham_Forest.html | PREP-DEDUPE2: Harry Daft left Notts County in January 1893 (refused to travel to Scotland) and played four games for Forest, then returned to Notts County in the close season. | PREP-DEDUPE3: namesake split: tom-mcinnes-1869 (Notts County, b. 1869 Glasgow) is not the Forest man; tom-mcinnes-1873 (b. 8 Jul 1873 Bowling, Forest 1892-99) replaces him here. Source: https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873) PM (R-451): ground gregory-ground → town-ground-nottingham: Wikipedia (Gregory Ground): Forest there 1885-1890; the staged Town Ground opened 2 October 1890 (Forest left it for the City Ground in September 1898). Sources: https://en.wikipedia.org/wiki/Gregory_Ground https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)",
+    "ground": "town-ground-nottingham",
     "moves": [
       {
         "person": "harry-daft-1866",
         "from": "notts-county",
         "to": "nottingham-forest",
         "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+      },
+      {
+        "person": "peter-mccracken-1865",
+        "from": "sunderland-albion",
+        "to": "nottingham-forest",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
       }
     ]
   },
@@ -887,7 +1092,16 @@
       "thomas-chambers-1872"
     ],
     "notes": "R-37. Burnley XI v Everton 24 Dec 1892 (Hillman, Nicol, Lang, Bowes, Hill) on the Blue Correspondent site with the Wikipedia Burnley list spans (Hillman 1890-95, Nicol 1891-96, Lang 1885-95, Bowes 1891-1901, J. Hill 1889-97). Left out: King, Espie, Mullineux, Crabtree, Buchanan, McNab (no full name or page found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Claude Lambie (1892-1893); Robert Buchanan (1892-1894); George King (1892-1894); Jock Espie (1891-1896); James Mullineux (1892-1895). Items: https://www.wikidata.org/wiki/Q5128921 https://www.wikidata.org/wiki/Q5541342 https://www.wikidata.org/wiki/Q6140138 https://www.wikidata.org/wiki/Q6207329 https://www.wikidata.org/wiki/Q7342486 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html",
-    "ground": "turf-moor"
+    "ground": "turf-moor",
+    "moves": [
+      {
+        "person": "claude-lambie-1868",
+        "from": "clyde",
+        "to": "burnley",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Claude_Lambie"
+      }
+    ]
   },
   {
     "club": "blackburn-rovers",
@@ -900,20 +1114,34 @@
       "henry-chippendale-1870",
       "jack-southworth-1866",
       "harry-campbell-1867",
-      "harry-chippendale-1865",
       "bill-sawers-1871",
       "coombe-hall-1871",
       "william-townley-1866",
-      "jimmy-whitehead-1870"
+      "jimmy-whitehead-1870",
+      "john-winning-murray-1865"
     ],
-    "notes": "R-37. Blackburn XIs v Everton (17 Sep 1892, 1 and 3 Apr 1893) on the Blue Correspondent site, with the Wikipedia Blackburn list spans (Walton 1884-93, Forrest 1883-95, Forbes 1888-94, Dewar 1889-97, Anderson 1892-97, Chippendale 1891-97, Southworth 1887-93, H. Campbell 1889-94). Forrest's page: Anderson replaced Barton in 1892-93 and the half-line stayed together. John Murray (list 1892-96) not added: two staged John Murrays, none matched. Left out: Arthur, Almond, Sawers, Hall, Bowdler, Taylor. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer) https://en.wikipedia.org/wiki/Geordie_Anderson R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Chippendale. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-sawers-1871; coombe-hall-1871; william-townley-1866; jimmy-whitehead-1870. Sources: https://en.wikipedia.org/wiki/Bill_Sawers ; https://www.wikidata.org/wiki/Q4910764 ; https://en.wikipedia.org/wiki/Coombe_Hall ; https://www.wikidata.org/wiki/Q16029325 ; https://en.wikipedia.org/wiki/William_Townley ; https://www.wikidata.org/wiki/Q1364003 ; https://en.wikipedia.org/wiki/Jimmy_Whitehead ; https://www.wikidata.org/wiki/Q6201564",
-    "ground": "leamington-road",
+    "notes": "R-37. Blackburn XIs v Everton (17 Sep 1892, 1 and 3 Apr 1893) on the Blue Correspondent site, with the Wikipedia Blackburn list spans (Walton 1884-93, Forrest 1883-95, Forbes 1888-94, Dewar 1889-97, Anderson 1892-97, Chippendale 1891-97, Southworth 1887-93, H. Campbell 1889-94). Forrest's page: Anderson replaced Barton in 1892-93 and the half-line stayed together. John Murray (list 1892-96) not added: two staged John Murrays, none matched. Left out: Arthur, Almond, Sawers, Hall, Bowdler, Taylor. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer) https://en.wikipedia.org/wiki/Geordie_Anderson R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Chippendale. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-sawers-1871; coombe-hall-1871; william-townley-1866; jimmy-whitehead-1870. Sources: https://en.wikipedia.org/wiki/Bill_Sawers ; https://www.wikidata.org/wiki/Q4910764 ; https://en.wikipedia.org/wiki/Coombe_Hall ; https://www.wikidata.org/wiki/Q16029325 ; https://en.wikipedia.org/wiki/William_Townley ; https://www.wikidata.org/wiki/Q1364003 ; https://en.wikipedia.org/wiki/Jimmy_Whitehead ; https://www.wikidata.org/wiki/Q6201564 PM (R-451): ground leamington-road → ewood-park: Wikipedia (Leamington Road): club left after 1889-90 and 'moved to Ewood Park in 1890'; (Ewood Park) ten-year lease from 1890, freehold bought 1893. Leamington Road is not a 1892-93 ground. Sources: https://en.wikipedia.org/wiki/Leamington_Road https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park",
     "moves": [
       {
         "person": "jimmy-whitehead-1870",
         "from": "accrington",
         "to": "blackburn-rovers",
         "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehead"
+      },
+      {
+        "person": "john-winning-murray-1865",
+        "from": "sunderland",
+        "to": "blackburn-rovers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      },
+      {
+        "person": "harry-marshall-1865",
+        "from": "heart-of-midlothian",
+        "to": "blackburn-rovers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
       }
     ]
   },
@@ -949,11 +1177,21 @@
       "tom-pearson-1866",
       "roddy-mcleod-1865",
       "alfred-geddes-1865",
-      "bob-crone-1870",
-      "henry-boyd-1868"
+      "robert-crone-1870",
+      "henry-boyd-1868",
+      "archie-bastock-1869"
     ],
     "notes": "R-37. Albion XIs v Everton (15 Oct 1892, 21 Nov friendly, 14 and 21 Jan 1893) on the Blue Correspondent site. Pages: Groves WBA 1890-93 (to Villa 1893), Reynolds back at WBA 1892-93 (20 games), McLeod 1891-97 (every league game 1892-93), Bassett 1886-99, Pearson list 1886-94, C. Perry 1885-96. Joe Reader (goal) and Tom Perry: staged ids matched by surname/initial to the XIs, no page read, unverified. Left out: Horton, McCulloch, Nicholson, Boyd, Geddes, Bostock, Wood. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://bluecorrespondent.co.uk/1892-93/november1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players https://en.wikipedia.org/wiki/Willie_Groves https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869) https://en.wikipedia.org/wiki/Roddy_McLeod R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Alfred Geddes (1891-1894); Bob Crone (1891-1894); Henry Boyd (1892-1894). Items: https://www.wikidata.org/wiki/Q19560554 https://www.wikidata.org/wiki/Q4932171 https://www.wikidata.org/wiki/Q5718474",
-    "ground": "stoney-lane"
+    "ground": "stoney-lane",
+    "moves": [
+      {
+        "person": "archie-bastock-1869",
+        "from": "shrewsbury-town",
+        "to": "west-bromwich-albion",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Archie_Bastock"
+      }
+    ]
   },
   {
     "club": "accrington",
@@ -965,10 +1203,20 @@
       "john-b-kirkham-1869",
       "john-lindsay-1862",
       "john-mclellan-1863",
-      "james-tattersall-1864"
+      "james-tattersall-1864",
+      "sam-thomson-1862"
     ],
-    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Walter Bowman (1892-1893); David Alexander (1892-1893); John B. Kirkham (1888-1893); John Lindsay (1889-1893); John McLellan (1888-1893); James Tattersall (1888-1893). Items: https://www.wikidata.org/wiki/Q2543724 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6244882 https://www.wikidata.org/wiki/Q6248086",
-    "ground": "thorneyholme-road"
+    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Walter Bowman (1892-1893); David Alexander (1892-1893); John B. Kirkham (1888-1893); John Lindsay (1889-1893); John McLellan (1888-1893); James Tattersall (1888-1893). Items: https://www.wikidata.org/wiki/Q2543724 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6244882 https://www.wikidata.org/wiki/Q6248086 R-437: Sam Thomson added: Wikipedia infobox Accrington 1892.",
+    "ground": "thorneyholme-road",
+    "moves": [
+      {
+        "person": "sam-thomson-1862",
+        "from": "everton",
+        "to": "accrington",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Sammy_Thomson"
+      }
+    ]
   },
   {
     "club": "darwen",
@@ -992,7 +1240,7 @@
       "arthur-worrall-1865-2",
       "archie-bastock-1869",
       "ted-hadley-1865",
-      "seth-powell-1861",
+      "seth-powell-1862",
       "edward-may-1865",
       "teddy-may-1865",
       "walter-perry-1865",
@@ -1018,7 +1266,7 @@
       "john-ackroyd-1868",
       "sandy-higgins-1865",
       "jimmy-lundie-1861",
-      "teddy-brayshaw-1863",
+      "teddy-brayshaw-1864",
       "charlie-henderson-1865",
       "james-whitehouse-1865",
       "harry-rose-1870",
@@ -1027,7 +1275,16 @@
       "jimmy-whitehouse-1865-2"
     ],
     "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Jimmy Whitehouse (1892-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873).",
-    "ground": "abbey-park"
+    "ground": "abbey-park",
+    "moves": [
+      {
+        "person": "jimmy-whitehouse-1865-2",
+        "from": "birmingham-st-georges",
+        "to": "grimsby-town",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+      }
+    ]
   },
   {
     "club": "bootle",
@@ -1068,7 +1325,16 @@
       "tom-pangborn-1865"
     ],
     "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Siddons (1892-1893). Items: https://www.wikidata.org/wiki/Q16062243 RS-92, unverified: Wikipedia Harry Withington (full back, b. Q2 1868 Cannock), Walsall Town Swifts 1890-93. RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked).",
-    "ground": "chuckery-ground"
+    "ground": "chuckery-ground",
+    "moves": [
+      {
+        "person": "billy-siddons-1864",
+        "from": "darwen",
+        "to": "walsall",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/William_Siddons"
+      }
+    ]
   },
   {
     "club": "northwich-victoria",
@@ -1093,7 +1359,97 @@
         "to": "northwich-victoria",
         "date": "1892",
         "source": "https://en.wikipedia.org/wiki/Robert_Macbeth"
+      },
+      {
+        "person": "ike-brookes-1865",
+        "from": "stoke",
+        "to": "northwich-victoria",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Ike_Brookes"
+      },
+      {
+        "person": "jesse-stanley-1865",
+        "from": "stoke",
+        "to": "northwich-victoria",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jesse_Stanley"
       }
     ]
+  },
+  {
+    "club": "clarence",
+    "players": [
+      "jimmy-small-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "cliftonville",
+    "players": [
+      "john-clugston-1865",
+      "james-williamson-1869",
+      "robert-stewart-1868",
+      "alexander-crawford-1869",
+      "jimmy-small-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": [
+      {
+        "person": "jimmy-small-1865",
+        "from": "clarence",
+        "to": "cliftonville",
+        "date": "1893-04",
+        "source": "https://www.englandfootballonline.com/"
+      }
+    ]
+  },
+  {
+    "club": "distillery",
+    "ground": "grosvenor-park",
+    "players": [
+      "olphie-stanfield-1869"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "glentoran",
+    "players": [
+      "george-forbes-1868"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "linfield",
+    "ground": "ulsterville-avenue",
+    "players": [
+      "william-gordon-1871",
+      "robert-torrans-1865",
+      "nathaniel-mckeown-1868",
+      "sam-johnston-1866",
+      "samuel-torrans-1869",
+      "george-gaffikin-1868",
+      "jack-peden-1863",
+      "robert-milne-1870"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "cambuslang",
+    "players": [
+      "robert-n-brown-1865",
+      "james-russell-grimsby-town-1865"
+    ],
+    "notes": "R-453: Wikipedia Bob Brown (footballer, born 1870): Cambuslang 1891-1894; James Russell (Scottish footballer): Cambuslang 1892-1893, then Grimsby Town 1893-94 (same man as the staged Grimsby line-up entry). Not a full squad. Sources: https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1870), https://en.wikipedia.org/wiki/James_Russell_(Scottish_footballer) PM: ground `whitefield-park` removed — copied from other seasons, not printed for this season."
+  },
+  {
+    "club": "vale-of-leven",
+    "players": [
+      "jimmy-mclachlan-1865-2"
+    ],
+    "notes": "R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Not a full squad; ground as staged for the club in other seasons. Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan PM: ground `millburn-park` removed — copied from other seasons, not printed for this season."
   }
 ]

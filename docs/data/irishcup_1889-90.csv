@@ -1,0 +1,37 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-athletics,black-watch-belfast,0,5,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,glentoran,gordon-highlanders-belfast,2,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,linfield,north-end-athletic,10,0,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,cliftonville,milford,8,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,distillery,belfast-caledonians,10,0,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,oldpark,distillery-rovers,0,3,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,ulster,belfast-ymca,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Ulster (bold in source)
+R1,,whiteabbey,clarence,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Clarence (bold in source)
+R1,,kilrea,magherafelt,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Magherafelt (bold in source)
+R1,,victoria-ric,limavady,0,13,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,st-columbs-court,rock,4,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,strabane,rosemount,1,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,east-lancashire-regiment,seapatrick,11,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1,,dublin-university,dublin-association,1,3,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1r,,gordon-highlanders-belfast,glentoran,4,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R1r,,rosemount,strabane,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Rosemount (bold in source)
+R2,,distillery,linfield,3,3,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2,,cliftonville,black-watch-belfast,6,4,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2,,distillery-rovers,magherafelt,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Distillery Rovers (bold in source)
+R2,,gordon-highlanders-belfast,ulster,3,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2,,queens-college,east-lancashire-regiment,0,4,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2,,clarence,hilden,1,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2,,rosemount,st-columbs-court-reserves,,,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;walkover advanced: Rosemount (bold in source)
+R2,,limavady,st-columbs-court,1,0,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;protest by St Columb's Court; replay ordered
+R2r,,linfield,distillery,4,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R2r,,st-columbs-court,limavady,2,5,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R3,,limavady,rosemount,12,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R3,,hilden,linfield,1,6,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R3,,gordon-highlanders-belfast,distillery-rovers,7,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R3,,cliftonville,east-lancashire-regiment,5,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+R4,,dublin-association,limavady,6,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+SF,,cliftonville,dublin-association,3,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;protest; replay ordered
+SF,,gordon-highlanders-belfast,linfield,2,1,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+SFr,,cliftonville,dublin-association,4,2,,,https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+F,1890-03-08,gordon-highlanders-belfast,cliftonville,2,2,4500,"Ulster Cricket Ground, Belfast",https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup
+Fr,1890-04-12,gordon-highlanders-belfast,cliftonville,3,0,3500,"Ulsterville, Belfast","https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup;season page 3-0 (scorers Swan 2, Beveridge); the staged event notes the Irish Cup list says 3-1"

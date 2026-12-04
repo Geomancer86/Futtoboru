@@ -57,5 +57,19 @@
       "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
     ],
     "notes": "Reference only. Deduction date and the player's name were not captured in any source reached (docs/data/history/SEASONS_1889-91.md). The 132 results give 25 points; this record reproduces the published 23 (`validate_staging.py --pack-ready`)."
+  },
+  {
+    "id": "history-notts-county-limited-company-1890",
+    "kind": "other",
+    "date": "1890",
+    "clubs": [
+      "notts-county"
+    ],
+    "summary": "Notts County became a limited company in 1890, legal name 'the Notts. Incorporated Football Club'.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
   }
 ]

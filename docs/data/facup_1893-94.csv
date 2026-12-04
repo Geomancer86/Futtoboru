@@ -1,4 +1,133 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Q1,,ardsley,wath-upon-dearne,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,barnsley,gainsborough-trinity,4,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,barnton-rovers,wrexham,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,bedminster,uxbridge,2,6,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,belper-town,ilkeston-town-1882,2,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,blyth,hebburn-argyle,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,bristol-st-george,marlow,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,burslem-port-vale,burton-swifts,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,burton-wanderers,leek,9,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,buxton,langley-mill-rangers,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,coalville-town,stourbridge,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,cowes,weymouth,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,fleetwood-rangers,fairfield-droylsden,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,gateshead-ner,bishop-auckland,5,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,gedling-grove,notts-olympic,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,grantham-rovers,attercliffe-fc,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,grimsby-town,kilnhurst-fc,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,heywood-central,hurst-nook-rovers,9,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,howden-rangers,tow-law,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,hucknall-st-johns,greenhalghs,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,hurworth,leadgate-park,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,ilford,new-brompton,6,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,ironbridge,hednesford-town,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,leadgate-exiles,middlesbrough,2,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,long-eaton-rangers,eckington-works,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,loughborough,kettering,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,maidstone,2nd-scots-guards,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,matlock-town,chesterfield-town,0,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,nantwich-town,flint,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,nelson,bury,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,newbury,clifton-association,2,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,newtown,macclesfield-town,4,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;page prints Walkover after this tie
+Q1,,old-hill-wanderers,hereford,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Hereford scratched; walkover
+Q1,,redditch-town,coventry-city,4,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,rendel,shankhouse,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,riddings,derby-junction,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,rushden,bulwell-united,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q1,,sheffield-fc,lincoln-city,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,sheppey-united,chatham-town,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,sittingbourne,1st-highland-light-infantry,0,6,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,south-shore,blackpool,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,southport-central,oswaldtwistle-rovers,9,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,stockport-county,bootle,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Bootle scratched; walkover
+Q1,,sutton-town-afc,kimberley,5,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,wellington-st-georges,walsall,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,west-manchester,ardwick,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,willington-athletic,darlington,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,royal-arsenal,ashford-united,12,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1,,workington,higher-walton,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Higher Walton scratched; walkover
+Q1,,worksop-town,rotherham-town,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1r,,clifton-association,newbury,1,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q1r,,derby-junction,riddings,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;page prints Walkover after this tie
+Q1r,,hednesford-town,ironbridge,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Ironbridge scratched; walkover
+Q1r,,macclesfield-town,newtown,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,blyth,willington-athletic,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,brierley-hill-alliance-fc,burton-swifts,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,burton-wanderers,old-hill-wanderers,5,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,chesham-town,weymouth,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,chesterfield-town,derby-junction,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,croydon-park,2nd-scots-guards,0,10,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,doncaster-rovers,grantham-rovers,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,gedling-grove,greenhalghs,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,hednesford-town,redditch-town,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Redditch Town scratched; walkover
+Q2,,ilford,millwall-athletic,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,ilkeston-town-1882,buxton,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,leadgate-park,rendel,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,leicester-fosse,mansfield-town,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,lincoln-city,grimsby-town,2,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,long-eaton-rangers,heanor-town,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,loughborough,newark-fc,4,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,macclesfield-town,chester,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,mexborough,gainsborough-trinity,0,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,middlesbrough,gateshead-ner,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,nantwich-town,wrexham,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,newbury,reading,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,northwich-victoria,crewe-alexandra,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,norwich-ceyms,swifts,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Swifts scratched; walkover
+Q2,,old-westminsters,luton-town,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,polytechnic,1st-sherwood-foresters,0,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,rossendale,bury,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,rushden,sutton-town-afc,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,sheepbridge-works,clay-cross-town,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,sheppey-united,1st-highland-light-infantry,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,south-shore,heywood-central,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,southampton,uxbridge,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,southport-central,workington,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,stockport-county,tranmere-rovers,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,stourbridge,walsall,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,swindon-town,marlow,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,wath-upon-dearne,worksop-town,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,west-hartlepool-rovers,tow-law,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,west-manchester,fleetwood-rangers,2,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,wolverton-lnwr,casuals,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2,,royal-arsenal,clapton,6,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2r,,blyth,willington-athletic,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q2r,,weymouth,chesham-town,4,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,2nd-scots-guards,1st-highland-light-infantry,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,burton-wanderers,hednesford-town,7,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,bury,fleetwood-rangers,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,crewe-alexandra,macclesfield-town,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,gainsborough-trinity,worksop-town,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,grantham-rovers,grimsby-town,2,6,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,greenhalghs,leicester-fosse,0,5,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,heanor-town,chesterfield-town,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;page prints Walkover after this tie
+Q3,,ilkeston-town-1882,sheepbridge-works,,,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;Sheepbridge Works scratched; walkover
+Q3,,loughborough,rushden,1,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,luton-town,norwich-ceyms,5,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,middlesbrough,tow-law,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,reading,southampton,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,rendel,willington-athletic,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,southport-central,south-shore,3,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,stockport-county,wrexham,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;match declared void
+Q3,,walsall,brierley-hill-alliance-fc,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,weymouth,swindon-town,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,wolverton-lnwr,1st-sherwood-foresters,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3,,royal-arsenal,millwall-athletic,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q3r,,stockport-county,wrexham,7,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,1st-sherwood-foresters,luton-town,2,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;abandoned in extra time
+Q4,,2nd-scots-guards,royal-arsenal,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q4,,burton-wanderers,brierley-hill-alliance-fc,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,grimsby-town,gainsborough-trinity,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,heanor-town,ilkeston-town-1882,5,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,loughborough,leicester-fosse,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,south-shore,bury,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q4,,stockport-county,crewe-alexandra,0,0,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html;aet
+Q4,,swindon-town,reading,0,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4,,willington-athletic,middlesbrough,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4r,,crewe-alexandra,stockport-county,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
+Q4r,,luton-town,1st-sherwood-foresters,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1893-94.html
 R1,1894-01-27,liverpool,grimsby-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup
 R1,1894-01-27,preston-north-end,reading,18,0,,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup
 R1,1894-01-27,stoke,everton,1,0,,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup

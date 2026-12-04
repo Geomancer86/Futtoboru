@@ -41,7 +41,8 @@ class TacticCoreTest {
     void everyStepHasAnEffectACounterAndASource() {
         assertTrue(CAT.settings().size() >= 12, "about 15 settings");
         for (Setting s : CAT.settings()) {
-            assertTrue(s.steps().size() >= 2 && s.steps().size() <= 4, s.id());
+            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 6 : 4; // TAC-03: shapes are formations, not notches
+            assertTrue(s.steps().size() >= 2 && s.steps().size() <= most, s.id());
             for (Step p : s.steps()) {
                 assertNotNull(p.instant(), p.ref());
                 assertNotNull(p.ecs(), p.ref());

@@ -117,8 +117,10 @@ public final class InstantMatchEngine implements MatchEngine {
      * {@link IntervalHook} is called once in between with the {@link HalfTime} state.
      */
     public Halves playHalves(MatchFixture fixture, RandomSource random) {
-        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries(), fixture.kickOff());
-        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff());
+        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries(), fixture.kickOff(),
+                fixture.anachronism());
+        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff(),
+                fixture.anachronism());
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
@@ -239,7 +241,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final TacticEffect tactic;
         double form = 1.0;
 
-        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff) {
+        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff,
+                boolean anachronism) {
             this.sheet = sheet;
             this.club = club;
             this.injuries = injuries;
@@ -253,7 +256,7 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
-            this.tactic = TacticCompiler.compile(sheet.getTactic(), TacticContext.of(kickOff));
+            this.tactic = TacticCompiler.compile(sheet.getTactic(), TacticContext.of(kickOff).withAnachronism(anachronism));
         }
 
         private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {

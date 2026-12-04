@@ -95,14 +95,14 @@ def key_of(rec):
 
 
 def merge_record(top: dict, inc: dict, squad: bool = False) -> tuple[dict, bool]:
-    """(merged record, differs). The top-level record wins; sources (and squad players) are unioned."""
+    """(merged record, differs). The top-level record wins; sources (and squad players and moves) are unioned."""
     out = copy.deepcopy(top)
     differs = False
     for k, v in inc.items():
         if k == "sources":
             out["sources"] = union(out.get("sources", []), v)
-        elif k == "players" and squad:
-            out["players"] = union(out.get("players", []), v)
+        elif k in ("players", "moves") and squad:
+            out[k] = union(out.get(k, []), v)
         elif k == "notes":
             old = out.get("notes")
             if not old:
@@ -386,6 +386,10 @@ def apply_dedupe(staging: Path, probable: bool = False, dry_run: bool = False) -
             if any(x in redirect for x in pl):
                 sq["players"] = list(dict.fromkeys(resolve(x) for x in pl))
                 repointed += 1
+            for mv in sq.get("moves", []):
+                if mv.get("person") in redirect:
+                    mv["person"] = resolve(mv["person"])
+                    repointed += 1
     if isinstance(officials, list):
         for row in officials:
             if row.get("person") in redirect:
@@ -428,6 +432,9 @@ def apply_dedupe(staging: Path, probable: bool = False, dry_run: bool = False) -
                 pl = sq.get("players", [])
                 if drop in pl:
                     sq["players"] = list(dict.fromkeys(keep if x == drop else x for x in pl))
+                for mv in sq.get("moves", []):
+                    if mv.get("person") == drop:
+                        mv["person"] = keep
         if isinstance(officials, list):
             for row in officials:
                 if row.get("person") == drop:

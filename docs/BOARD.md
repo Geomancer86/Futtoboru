@@ -16,19 +16,17 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PITCH-01b (RUNNING, CAL-E on develop) feed per-ground pitch (gfx/ground_pitches.json: length/width/slope/surface) + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — CAL check vs CAL-E per-season bands; ENGINE_VERSION bump; goldens re-pinned on purpose | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 | TAC-00: Tactics Core (producer 3 Dec, pulled forward past D57): design doc docs/design/TACTICS.md + VISION pillar 4 + ROADMAP decision | WORKSTATION | `ws/TAC-00` | 2026-12-03 |
 | TAC-CORE: Tactics Core TAC-01+02 (pulled forward past D57): Tactic model, option catalogue data, compiler to TacticEffect, instant-engine mapping, save | WORKSTATION | `ws/TAC-CORE` | 2026-12-03 |
-| TAC-07: Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty | WORKSTATION | `ws/TAC-07` | 2026-12-03 |
-| FIX-TRAINUI (playtest bug, producer live 3 Dec, D31): Training screen content overflows horizontally past the left edge (TrainingScreenTable; MainMenuManager.fitContent disables X-scroll) — headless bounds test at 1280x720/2560x1440 + layout fit | WORKSTATION | `ws/FIX-TRAINUI` | 2026-12-03 |
-| TAC-03: Tactics Core TAC-03 (pulled forward past D57): ECS mapping: consume TacticEffect knobs/plans/place notes, one-back shape, toss | WORKSTATION | `ws/TAC-03` | 2026-12-03 |
+| TAC-07: Tactics Core TAC-07 (pulled forward past D57): cohesion - shared-minutes pair matrix, line cohesion, out-of-position penalty | WORKSTATION | `ws/TAC-07` | 2026-12-03 || TAC-03: Tactics Core TAC-03 (pulled forward past D57): ECS mapping: consume TacticEffect knobs/plans/place notes, one-back shape, toss | WORKSTATION | `ws/TAC-03` | 2026-12-03 |
 | TAC-04: Tactics Core TAC-04 (pulled forward past D57): Tactic sheet UI + TAC-09 library/save-load/.tactic.json/presets | WORKSTATION | `ws/TAC-04` | 2026-12-03 |
 | TAC-06: Tactics Core TAC-06 (pulled forward past D57): Familiarity per club (shape/passing/defence/detail), growth/decay, practice session | WORKSTATION | `ws/TAC-06` | 2026-12-03 |
 | TAC-10: Tactics Core TAC-10 (pulled forward past D57): Tactics ledger: per-club per-tactic aggregates + screen + papers column | WORKSTATION | `ws/TAC-10` | 2026-12-03 |
+| TAC-11: Tactics Core TAC-11 (pulled forward past D57): AI club tactical identity (sourced), slow adaptation, counters | WORKSTATION | `ws/TAC-11` | 2026-12-04 |
+| TAC-13: Tactics Core TAC-13 (pulled forward past D57): era gates for tactic options + anachronism setting for modern roles | WORKSTATION | `ws/TAC-13` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-| WORKSTATION | FIX-TRAINUI | `tables/club/TrainingScreenTable` + `menu/MainMenuManager` fitContent — until FIX-TRAINUI merges |
-
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
 **Plan of record:** [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (56 lane cards, dated schedule, sittings, tags), from review FUT-02 ([`analysis/COUNCIL_FUT-02_2026-12-01.md`](analysis/COUNCIL_FUT-02_2026-12-01.md)). **Producer answered 2026-12-01: D41 = R-FUT-D10..D31 all A.** Lanes running. First lanes: WORKSTATION A LP-01b → BUG-01 → DESK-01b/c; WORKSTATION B SAVE-01 → BUG-02 → BUG-03 → BUG-04; BOOK3PRO PT-C02a → TR-2t → FS-01c → BUG-07a. Package ownership until 15 Dec: plan §5.3.
 

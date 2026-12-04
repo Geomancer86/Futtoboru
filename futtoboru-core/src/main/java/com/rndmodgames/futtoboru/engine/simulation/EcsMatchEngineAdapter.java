@@ -377,9 +377,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return sheet == null ? null : compiled(sheet, fixture).step("toss");
     }
 
-    /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (era gates). */
+    /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
     static TacticEffect compiled(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
-        return TacticCompiler.compile(sheet.getTactic(), TacticContext.of(fixture.kickOff()));
+        return TacticCompiler.compile(sheet.getTactic(),
+                TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism())); // TAC-13 gates via TacticEra
     }
 
     /** The passing games the club styles already are (no brain profile of their own needed). */
