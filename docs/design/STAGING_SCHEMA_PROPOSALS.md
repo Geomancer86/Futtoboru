@@ -136,3 +136,18 @@ safe default. **Decide:** keep two ids (default), or merge per case into the suc
 Squad rows need a club, so men who appear only in a national-team XI (AFCON, Arab Cup, Asian Cup, Nations League) get no squad row; R-376 had 419 such placeholder men and the PM did not fold them (orphans; ids listed in RESEARCH_R_376.md). The 2026 World Cup rows (R-330) placed each squad man under his club instead.
 Options: (A) keep club-only squads and stage national-team men only when a club row places them (current); (B) add a national-side squad file per tournament (`seasons/<s>/national_squads.json`: {country, competition, players}) so XI men have a home; (C) a `nationalCaps` list on the person. Recommendation: B, small and additive.
 
+
+## 11. Era-event activation fields (D61 Q-2, ACT-01 spec)
+
+Optional fields on every era event (`era/events.json`, core and staged), so the same event serves a dated season start and
+Living History (where the world, not the calendar, decides when a rule comes in). Absent fields mean `activation: "E"`,
+`earliest: null`, `coded: false` for validator purposes.
+
+| field | values | meaning |
+|---|---|---|
+| `activation` | `Q`, `V`, `T`, `E`, `S` | **Q** quality of life: on in all seasons, no vote. **V** votable: a meeting may bring it earlier or later in Living History, driven by `pressure`. **T** technology floor: cannot precede an invention date (`earliest`), then follows the event date or a vote. **E** event: wars and dated records fire on their date; disasters and scandals emerge from world state in Living History. **S** sandbox only. |
+| `earliest` | ISO date or `null` | For T: the invention or first-use date below which the event cannot fire. For V: an optional earliest date a meeting could pass it. |
+| `pressure` | string or `null` | For V: the world pressure that drives a vote. Vocabulary: `injuries`, `scoring`, `crowd-safety`, `solvency`, `wages`, `league-size`, `discipline`, `officiating-disputes`, `time-wasting`, `fixture-congestion`, `competitiveness`. Add words only with a reader. |
+| `coded` | boolean | True when every effect param has an EraRules/`EraProfile.Resolved` reader in code. False means news only or an unmapped param; give the reason in `reason`. |
+
+Validator (later, not in this lane): enum check on `activation`; `earliest` is a date; `pressure` required when `activation` is V and `coded` is true; a T event must have `earliest`. First triage of all core events and the staged `rule`/`equipment` events: `docs/data/staging/proposed/activation_ACT-01.json` and `docs/data/staging/ACT-01_REPORT.md`.
