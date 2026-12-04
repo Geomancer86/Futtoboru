@@ -21,3 +21,10 @@ Reused: all Division One clubs (`greenock-morton`, `clydebank` = the 1914 club, 
 1. Division Two 1921-22 results (no free grid found); Division One dates for clubs other than Celtic and Rangers (other season pages).
 2. Scottish Cup crowds and venues for rounds before the semi-finals.
 3. Scottish League 1922-23 onward (Division Three from 1923-24).
+
+## Fold (R-568, 2026-12-04)
+- `incoming/R-568/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `mid-annandale` differs from the top-level record (top-level kept, sources/notes merged)

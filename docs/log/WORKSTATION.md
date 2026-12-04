@@ -1170,3 +1170,4 @@
 - 2026-12-04 · HOLD (research) · R-564 @ cc766c4c pushed; fold waits for R-566 (1916-19) — a 1915-16 → 1919-20 gap fails seasons contiguity.
 - 2026-12-04 · CLAIM (research) · R-567 Pack D 1923-25.
 - 2026-12-04 · HOLD (research) · R-565 @ e35d52b7 pushed; fold after R-566 + R-564 (contiguity). CLAIM R-568 Scottish 1919-22.
+- 2026-12-04 · MERGE (research) · R-568 @ 66f13755 · Scottish 1919-22 (validate 0 errors, validate.py 0); branch deleted (D49). CLAIM R-569 Irish League + Free State 1919-25.

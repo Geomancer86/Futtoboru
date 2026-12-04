@@ -8110,9 +8110,10 @@
     "fullName": "Mid-Annandale Football Club",
     "country": "scotland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three"
+      "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three",
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
     ],
-    "notes": "R-105: table-only record. Division Three 1923-26 (8th in 1923-24, 15th in 1924-25). Founding year and ground not read."
+    "notes": "R-105: table-only record. Division Three 1923-26 (8th in 1923-24, 15th in 1924-25). Founding year and ground not read. R-568: printed name from the RSSSF Scottish Cup list, 1920-21 second round (Albion Rovers 3-1 Mid Annandale). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
   },
   {
     "id": "dumbarton-harp",
@@ -78055,5 +78056,85 @@
       "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League"
     ],
     "notes": "R-563: Belfast club founded 1915 (Wikipedia), a member of the six-club Belfast and District League of 1915-16 (4th of 6, 9 points); first match a 1-1 draw at Distillery on 18 September 1915; no ground of its own in 1915-16 (every match at the opponent's ground; the two games with Glenavon at The Oval and Grosvenor Park); rented the Ulster Cricket Ground at Ballynafeigh from August 1917; Intermediate League 1919-20 to 1926-27; its 1927 bid to join the Irish League was rejected and the club 'disappears from the record' (dissolved 1927). Not researched further."
+  },
+  {
+    "id": "blairgowrie-amateurs",
+    "name": "Blairgowrie Amateurs",
+    "fullName": "Blairgowrie Amateurs Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1920-21 first round (Queen of the South 6-0 Blairgowrie Amateurs). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "buckie-thistle",
+    "name": "Buckie Thistle",
+    "fullName": "Buckie Thistle Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1921-22 first round (Buckie Thistle 1-2 Royal Albert). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "fraserburgh",
+    "name": "Fraserburgh",
+    "fullName": "Fraserburgh Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1921-22 first round (Vale of Leven 1-0 Fraserburgh); not linked to the staged fraserburgh-wanderers (founded 1890, dissolved 1905). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "forres-mechanics",
+    "name": "Forres Mechanics",
+    "fullName": "Forres Mechanics Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1919-20 first round (Royal Albert 7-0 Forres Mechanics). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gala-fairydean",
+    "name": "Gala Fairydean",
+    "fullName": "Gala Fairydean Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1919-20 second round (Aberdeen 2-0 Gala Fairydean) and 1921-22 first round (Hamilton Academical 9-0 Gala Fairydean). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "huntingtower",
+    "name": "Huntingtower",
+    "fullName": "Huntingtower Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1919-20 second round (Albion Rovers v Huntingtower, walkover). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "inverness-citadel",
+    "name": "Inverness Citadel",
+    "fullName": "Inverness Citadel Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1921-22 first and second rounds (Clackmannan 3-5 Inverness Citadel; Inverness Citadel 2-2 and 1-2 Queen of the South). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "vale-of-leithen",
+    "name": "Vale of Leithen",
+    "fullName": "Vale of Leithen Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-568: printed name from the RSSSF Scottish Cup list, 1919-20 and 1921-22 (Queen's Park 3-0 Vale of Leithen; Morton 4-0 Vale of Leithen). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
   }
 ]
