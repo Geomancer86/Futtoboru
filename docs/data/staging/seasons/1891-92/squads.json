@@ -731,9 +731,22 @@
       "james-dunlop-1865",
       "john-douglas-1865",
       "robert-mcfarlane-1865-2",
-      "harry-hamilton-1865"
+      "harry-hamilton-1865",
+      "james-cameron-1865",
+      "richard-hunter-1865",
+      "joseph-kinloch-st-mirren-1865",
+      "james-mcaulay-1865",
+      "alexander-mcbain-1865",
+      "john-mcfarlane-st-mirren-1865",
+      "james-mclean-1865",
+      "dan-mcphee-1865",
+      "john-morrison-st-mirren-1865",
+      "james-morton-1865",
+      "william-paul-st-mirren-1865",
+      "alex-smith-st-mirren-1865"
     ],
-    "notes": "St Mirren line-ups on the London Hearts pages (22 Aug, 10 Oct 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189110101.html."
+    "notes": "St Mirren line-ups on the London Hearts pages (22 Aug, 10 Oct 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189110101.html. R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1891-92/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "moves": []
   },
   {
     "club": "abercorn",
@@ -889,9 +902,11 @@
       "jack-peden-1863",
       "nathaniel-mckeown-1868",
       "william-gordon-1871",
-      "bob-hill-1865"
+      "bob-hill-1865",
+      "robert-milne-1870"
     ],
-    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795"
+    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
   },
   {
     "club": "distillery",

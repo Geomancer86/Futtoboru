@@ -19,3 +19,18 @@ Wikipedia "Tom Dunbar (footballer)": Celtic 1888-90, 1890-91, 1892-98 and "part 
 1. Cowlairs 1890-91 (10), Vale of Leven 1891-92 (11), Renton, Clyde, Cambuslang, St Bernard's 1890-91: no free page with names found (Cairter's Corner has no pages for them).
 2. Irish clubs 1890-93 (Oldpark, Milford, Lancashire Fusiliers, Ulster 1891-93, Glentoran 1890-92, Distillery 1892-93 beyond Stanfield): no free squad source; the NI Statistics blog club-season posts not tried here.
 3. St Mirren: Cairter's Corner page also gives goals per man; "Pinkie Thomson" and the "?" surnames could be named from a St Mirren history.
+
+## Fold (R-446, 2026-12-03)
+- `incoming/R-446/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1892-93/squads.json`: 5 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `abercorn` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)

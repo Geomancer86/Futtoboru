@@ -685,9 +685,11 @@
       "bernard-crossan-1865",
       "patrick-gallacher-1865",
       "james-boyle-1865",
-      "john-campbell-1872"
+      "john-campbell-1872",
+      "tom-dunbar-1865"
     ],
-    "notes": "3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html. | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1890-91: at West Bromwich Albion 1890-93 (Celtic to 1890)). Source: https://en.wikipedia.org/wiki/Willie_Groves"
+    "notes": "3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html. | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1890-91: at West Bromwich Albion 1890-93 (Celtic to 1890)). Source: https://en.wikipedia.org/wiki/Willie_Groves R-446: only the men added by this lane (fold unions them into the staged squad). Tom Dunbar: https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer) (Celtic 1890-91, 4 apps; loan to St Mirren 1890).",
+    "moves": []
   },
   {
     "club": "third-lanark",
@@ -742,9 +744,29 @@
       "james-dunlop-1865",
       "john-douglas-1865",
       "dan-mcphee-1865",
-      "robert-mcfarlane-1865-2"
+      "robert-mcfarlane-1865-2",
+      "john-bowles-st-mirren-1865",
+      "harry-brandon-st-mirren-1865",
+      "james-brandon-1865",
+      "john-deans-st-mirren-1865",
+      "tom-dunbar-1865",
+      "joseph-foran-st-mirren-1865",
+      "richard-hunter-1865",
+      "thomas-johnstone-1865",
+      "william-mcbain-1865",
+      "john-paterson-1865",
+      "alex-smith-st-mirren-1865"
     ],
-    "notes": "St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html."
+    "notes": "St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html. R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "moves": [
+      {
+        "person": "tom-dunbar-1865",
+        "from": "celtic",
+        "to": "st-mirren",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+      }
+    ]
   },
   {
     "club": "abercorn",
@@ -761,9 +783,22 @@
       "peter-mclaren-1865",
       "robert-buchanan-1865",
       "john-bonnar-1865",
-      "bob-barr-1865"
+      "bob-barr-1865",
+      "john-mcintyre-abercorn-1865",
+      "william-clark-abercorn-1865",
+      "john-k-black-abercorn-1865",
+      "james-fulton-abercorn-1865",
+      "george-buchanan-abercorn-1865",
+      "john-goudie-abercorn-1865",
+      "john-paterson-abercorn-1865",
+      "alex-inglis-abercorn-1865",
+      "archie-mcauley-abercorn-1865",
+      "william-fulton-abercorn-1865",
+      "alex-martin-abercorn-1865",
+      "john-allander-abercorn-1865"
     ],
-    "notes": "Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865). Year-level club span on the man's own article, not an appearance record."
+    "notes": "Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865). Year-level club span on the man's own article, not an appearance record. R-446: only the men added by this lane (fold unions them into the staged squad). Source: https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/ (photo caption, first Scottish League side 1890).",
+    "moves": []
   },
   {
     "club": "vale-of-leven",
@@ -818,9 +853,11 @@
       "richard-moore-1867",
       "robert-morrison-1869",
       "william-gordon-1871",
-      "bob-hill-1865"
+      "bob-hill-1865",
+      "robert-milne-1870"
     ],
-    "notes": "Irish League and Irish Cup winners 1890-91 (Cup final 14 Mar 1891, 4-2 v Ulster; scorers Hill, Torrans, Gaffikin). Four men whose own Wikipedia pages put them at Linfield in the season (Torrans 1886-1902, Gaffikin 1886-98, Dalton 1890-94, Peden 1886-93). Cup-final line-ups not online (only surnames of scorers). Sources: https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795"
+    "notes": "Irish League and Irish Cup winners 1890-91 (Cup final 14 Mar 1891, 4-2 v Ulster; scorers Hill, Torrans, Gaffikin). Four men whose own Wikipedia pages put them at Linfield in the season (Torrans 1886-1902, Gaffikin 1886-98, Dalton 1890-94, Peden 1886-93). Cup-final line-ups not online (only surnames of scorers). Sources: https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
   },
   {
     "club": "distillery",
