@@ -1,0 +1,595 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1889-r442-liverpool-senior-cup-final",
+    "field": "announced",
+    "old": "1889-01-01",
+    "new": "1889-03-23",
+    "sources": [
+      "https://www.bootlefc.com/post/bootle-s-history-with-the-liverpool-senior-cup",
+      "https://bluecorrespondent.co.uk/1888-89/april1889.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-liverpool-senior-cup-final",
+    "field": "effective",
+    "old": "1889-01-01",
+    "new": "1889-03-23"
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-liverpool-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-liverpool-senior-cup-final",
+    "field": "notes",
+    "old": "Liverpool Senior Cup final 1888-89: Bootle (1879) beat Earlestown, 5-3 (Bootle). Venue as printed: Walton Stiles. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Bootle (1879) [bootle]; Earlestown [no staged club].",
+    "new": "Liverpool Senior Cup final 1888-89: Bootle (1879) beat Earlestown, 5-3 (Bootle). Venue as printed: Walton Stiles. Crowd not printed.  Clubs: Bootle (1879) [bootle]; Earlestown [no staged club]. Match date: 1889-03-23 (Date 23 March 1889 as printed by the Bootle FC club history (Walton Stiles, neutral ground, \"close to 6,000\" crowd); Everton Chronicles April 1889 (Cricket and Football Field, 6 April 1889) calls it \"the final tie\" without a day.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-04-25",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/april1891.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-04-25"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "notes",
+    "old": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen].",
+    "new": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000.  Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen]. Match date: 1891-04-25 (Day derived from Athletic News of Monday 20 April 1891 (\"Next Saturday we shall have the final for the Lancashire Cup played at Everton\") and its report of 27 April 1891 (Wanderers won 3-1, crowd about 6,000, played in Liverpool); no printed day. Venue: Liverpool Courier 18 April 1891 says Anfield, Athletic News \"Everton's ground\" (the same ground in 1891). Crowd 6,000 (Athletic News) against 7,000 (Wikipedia).)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-sheffield-challenge-cup-final",
+    "field": "announced",
+    "old": "1890-01-01",
+    "new": "1890-03-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Sheffield_United_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-sheffield-challenge-cup-final",
+    "field": "effective",
+    "old": "1890-01-01",
+    "new": "1890-03-22"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-sheffield-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-sheffield-challenge-cup-final",
+    "field": "notes",
+    "old": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1889-90: Rotherham Town beat Sheffield United, 1-0 (Rotherham Town). Venue as printed: Rotherham (as printed). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Rotherham Town [rotherham-town]; Sheffield United [sheffield-united].",
+    "new": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1889-90: Rotherham Town beat Sheffield United, 1-0 (Rotherham Town). Venue as printed: Rotherham (as printed). Crowd not printed.  Clubs: Rotherham Town [rotherham-town]; Sheffield United [sheffield-united]. Match date: 1890-03-22 (Final first played 15 March 1890 at Bramall Lane, 0-0, crowd 5,500; the staged result is the replay on 22 March 1890 at The Holmes, Rotherham, Rotherham Town 1-0 Sheffield United, crowd 5,000 (Sheffield United 1889-90 season page).)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-sheffield-challenge-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-03-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890–91_Sheffield_United_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-sheffield-challenge-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-03-21"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-sheffield-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-sheffield-challenge-cup-final",
+    "field": "notes",
+    "old": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1890-91: Doncaster Rovers beat Sheffield United, 2-1 (Doncaster Rovers). Venue as printed: Bramall Lane. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Doncaster Rovers [doncaster-rovers]; Sheffield United [sheffield-united].",
+    "new": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1890-91: Doncaster Rovers beat Sheffield United, 2-1 (Doncaster Rovers). Venue as printed: Bramall Lane. Crowd not printed.  Clubs: Doncaster Rovers [doncaster-rovers]; Sheffield United [sheffield-united]. Match date: 1891-03-21 (Final 21 March 1891 at Bramall Lane, Doncaster Rovers beat Sheffield United 2-1, crowd 3,500 (Sheffield United 1890-91 season page).)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-sheffield-challenge-cup-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1892-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891–92_Sheffield_United_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-sheffield-challenge-cup-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1892-03-12"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-sheffield-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-sheffield-challenge-cup-final",
+    "field": "notes",
+    "old": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1891-92: Sheffield United beat The Wednesday reserves (Wednesday Wanderers), 2-1 (Sheffield United). Venue as printed: Bramall Lane. Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Sheffield United [sheffield-united]; The Wednesday reserves (Wednesday Wanderers) [sheffield-wednesday]. Runner-up printed \"The Wednesday reserves\" on the cup page; the Wikipedia Sheffield United 1891-92 season page prints the opponent as Wednesday Wanderers (venue Bramall Lane, score 2-1; its date and crowd lie past the part read). Both are Sheffield Wednesday sides; staged club `sheffield-wednesday`.",
+    "new": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1891-92: Sheffield United beat The Wednesday reserves (Wednesday Wanderers), 2-1 (Sheffield United). Venue as printed: Bramall Lane. Crowd as printed: 5,000.  Clubs: Sheffield United [sheffield-united]; The Wednesday reserves (Wednesday Wanderers) [sheffield-wednesday]. Runner-up printed \"The Wednesday reserves\" on the cup page; the Wikipedia Sheffield United 1891-92 season page prints the opponent as Wednesday Wanderers (venue Bramall Lane, score 2-1; its date and crowd lie past the part read). Both are Sheffield Wednesday sides; staged club `sheffield-wednesday`. Match date: 1892-03-12 (Final 12 March 1892 at Bramall Lane, Sheffield United 2-1 Wednesday Wanderers, crowd 5,000 (Sheffield United 1891-92 season page).)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-wharncliffe-charity-cup-final-unwon",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892–93_Sheffield_United_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-wharncliffe-charity-cup-final-unwon",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-04-24"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-wharncliffe-charity-cup-final-unwon",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-wharncliffe-charity-cup-final-unwon",
+    "field": "notes",
+    "old": "Wharncliffe Charity Cup final 1892-93: no winner, 0-0 draw between The Wednesday and Sheffield United; the cup was declared \"unwon\" (printed \"Not won\"). Venue as printed: Olive Grove (Sheffield). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). No winner. Sides printed as The Wednesday and Sheffield United (staged `sheffield-wednesday`, `sheffield-united`).",
+    "new": "Wharncliffe Charity Cup final 1892-93: no winner, 0-0 draw between The Wednesday and Sheffield United; the cup was declared \"unwon\" (printed \"Not won\"). Venue as printed: Olive Grove (Sheffield). Crowd not printed.  No winner. Sides printed as The Wednesday and Sheffield United (staged `sheffield-wednesday`, `sheffield-united`). Match date: 1893-04-24 (Final 24 April 1893 at Olive Grove, The Wednesday 0-0 Sheffield United, crowd 4,000 (Sheffield United 1892-93 season page).)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-cup-final",
+    "field": "announced",
+    "old": "1890-01-01",
+    "new": "1889-12-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Celtic_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-cup-final",
+    "field": "effective",
+    "old": "1890-01-01",
+    "new": "1889-12-14"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-cup-final",
+    "field": "notes",
+    "old": "Glasgow Cup final 1889-90: Queen's Park beat Celtic, 3-2 (Queen's Park). Venue as printed: Cathkin Park. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Queen's Park [queens-park]; Celtic [celtic].",
+    "new": "Glasgow Cup final 1889-90: Queen's Park beat Celtic, 3-2 (Queen's Park). Venue as printed: Cathkin Park. Crowd as printed: 12,000.  Clubs: Queen's Park [queens-park]; Celtic [celtic]. Match date: 1889-12-14 (Celtic 1889-90 season page: last Glasgow Cup match 14 December 1889, Celtic 2-3 Queen's Park; the page does not label it the final (infobox: Celtic runners-up). Venue Cathkin Park as staged from the cup page; no venue or crowd on the season page.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-02-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890–91_Celtic_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-02-14"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-cup-final",
+    "field": "notes",
+    "old": "Glasgow Cup final 1890-91: Celtic beat Third Lanark, 4-0 (Celtic). Venue as printed: Hampden Park. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Celtic [celtic]; Third Lanark [third-lanark].",
+    "new": "Glasgow Cup final 1890-91: Celtic beat Third Lanark, 4-0 (Celtic). Venue as printed: Hampden Park. Crowd not printed.  Clubs: Celtic [celtic]; Third Lanark [third-lanark]. Match date: 1891-02-14 (Celtic 1890-91 season page: 14 February 1891, Celtic 4-0 Third Lanark, the last Glasgow Cup match; the page says Celtic won the cup with it but does not label it the final. No venue or crowd on the season page.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-cup-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1891-12-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891–92_Celtic_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-cup-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1891-12-12"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-cup-final",
+    "field": "notes",
+    "old": "Glasgow Cup final 1891-92: Celtic beat Clyde, 7-1 (Celtic). Venue as printed: Cathkin Park. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Celtic [celtic]; Clyde [clyde].",
+    "new": "Glasgow Cup final 1891-92: Celtic beat Clyde, 7-1 (Celtic). Venue as printed: Cathkin Park. Crowd not printed.  Clubs: Celtic [celtic]; Clyde [clyde]. Match date: 1891-12-12 (Celtic 1891-92 season page: 12 December 1891, Celtic 7-1 Clyde at Celtic Park, the last Glasgow Cup match (not labelled final). CONFLICT: the cup article prints the venue as Cathkin Park (staged); the season page prints Celtic Park. Crowd not listed.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-cup-final",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-02-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892–93_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1892–93_Rangers_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-cup-final",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-02-18"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-cup-final",
+    "field": "notes",
+    "old": "Glasgow Cup final 1892-93: Rangers beat Celtic, 3-1 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Rangers [rangers]; Celtic [celtic].",
+    "new": "Glasgow Cup final 1892-93: Rangers beat Celtic, 3-1 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 12,000.  Clubs: Rangers [rangers]; Celtic [celtic]. Match date: 1893-02-18 (Celtic 1892-93 season page: 18 February 1893, Celtic 1-3 Rangers at Cathkin Park, the last Glasgow Cup match (not labelled final); the Rangers 1892-93 page confirms Rangers won the cup 3-1 against Celtic.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-charity-cup-final",
+    "field": "announced",
+    "old": "1890-01-01",
+    "new": "1890-04-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-charity-cup-final",
+    "field": "effective",
+    "old": "1890-01-01",
+    "new": "1890-04-26"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-charity-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-glasgow-charity-cup-final",
+    "field": "notes",
+    "old": "Glasgow Charity Cup final 1889-90: Third Lanark beat Queen's Park, 2-1 (Third Lanark). Crowd as printed: 8,102. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Third Lanark [third-lanark]; Queen's Park [queens-park].",
+    "new": "Glasgow Charity Cup final 1889-90: Third Lanark beat Queen's Park, 2-1 (Third Lanark). Crowd as printed: 8,102.  Clubs: Third Lanark [third-lanark]; Queen's Park [queens-park]. Match date: 1890-04-26 (Date \"Saturday 26 April 1890\" is a citation title on the Glasgow Merchants Charity Cup article (Queen's Park v Third Lanark); the article table prints crowd 8,102 and no venue. Page text, not a match report.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-charity-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-charity-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-05-02"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-charity-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-glasgow-charity-cup-final",
+    "field": "notes",
+    "old": "Glasgow Charity Cup final 1890-91: Queen's Park beat Northern, 1-1, replay 9-1 (Queen's Park). Crowd as printed: 2,204 (first game); 1,562 (replay). Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Queen's Park [queens-park]; Northern [northern-glasgow].",
+    "new": "Glasgow Charity Cup final 1890-91: Queen's Park beat Northern, 1-1, replay 9-1 (Queen's Park). Crowd as printed: 2,204 (first game); 1,562 (replay).  Clubs: Queen's Park [queens-park]; Northern [northern-glasgow]. Match date: 1891-05-02 (Replay date \"Saturday 2 May 1891\" (Queen's Park 9-1 Northern) is a citation title on the Glasgow Merchants Charity Cup article; the first game (1-1, crowd 2,204) has no printed date. Event date is the replay.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-charity-cup-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1892-06-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891–92_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-charity-cup-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1892-06-01"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-charity-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-glasgow-charity-cup-final",
+    "field": "notes",
+    "old": "Glasgow Charity Cup final 1891-92: Celtic beat Rangers, 2-0 (Celtic). Venue as printed: 1st Celtic Park. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Celtic [celtic]; Rangers [rangers].",
+    "new": "Glasgow Charity Cup final 1891-92: Celtic beat Rangers, 2-0 (Celtic). Venue as printed: 1st Celtic Park. Crowd as printed: 7,000.  Clubs: Celtic [celtic]; Rangers [rangers]. Match date: 1892-06-01 (Celtic 1891-92 season page: 1 June 1892, Celtic 2-0 Rangers at Celtic Park (cup article: 1st Celtic Park, 7,000); the Celtic page prints no crowd.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-charity-cup-final",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-05-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892–93_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-charity-cup-final",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-05-27"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-charity-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-glasgow-charity-cup-final",
+    "field": "notes",
+    "old": "Glasgow Charity Cup final 1892-93: Celtic beat Rangers, 5-0 (Celtic). Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Celtic [celtic]; Rangers [rangers].",
+    "new": "Glasgow Charity Cup final 1892-93: Celtic beat Rangers, 5-0 (Celtic). Crowd as printed: 5,000.  Clubs: Celtic [celtic]; Rangers [rangers]. Match date: 1893-05-27 (Celtic 1892-93 season page: 27 May 1893, Celtic 5-0 Rangers at Celtic Park; the cup article prints crowd 5,000.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-east-of-scotland-shield-final",
+    "field": "announced",
+    "old": "1889-01-01",
+    "new": "1889-03-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888–89_Heart_of_Midlothian_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-east-of-scotland-shield-final",
+    "field": "effective",
+    "old": "1889-01-01",
+    "new": "1889-03-02"
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-east-of-scotland-shield-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-east-of-scotland-shield-final",
+    "field": "notes",
+    "old": "East of Scotland Shield final 1888-89: Heart of Midlothian beat Leith Athletic, 5-2 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue.",
+    "new": "East of Scotland Shield final 1888-89: Heart of Midlothian beat Leith Athletic, 5-2 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue. Match date: 1889-03-02 (Hearts 1888-89 season page: 2 March 1889, Hearts 5-2 Leith Athletic at Hibernian Park.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-east-of-scotland-shield-final",
+    "field": "announced",
+    "old": "1890-01-01",
+    "new": "1890-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Heart_of_Midlothian_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-east-of-scotland-shield-final",
+    "field": "effective",
+    "old": "1890-01-01",
+    "new": "1890-03-03"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-east-of-scotland-shield-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1890-r442-east-of-scotland-shield-final",
+    "field": "notes",
+    "old": "East of Scotland Shield final 1889-90: Heart of Midlothian beat Leith Athletic, 2-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue.",
+    "new": "East of Scotland Shield final 1889-90: Heart of Midlothian beat Leith Athletic, 2-0 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue. Match date: 1890-03-03 (Hearts 1889-90 season page: 3 March 1890, Hearts 2-0 Leith Athletic at Old Logie Green.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-east-of-scotland-shield-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890–91_Heart_of_Midlothian_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-east-of-scotland-shield-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-03-14"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-east-of-scotland-shield-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-east-of-scotland-shield-final",
+    "field": "notes",
+    "old": "East of Scotland Shield final 1890-91: Heart of Midlothian beat Armadale, 3-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Armadale [armadale]. The Wikipedia page prints no date or venue.",
+    "new": "East of Scotland Shield final 1890-91: Heart of Midlothian beat Armadale, 3-0 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; Armadale [armadale]. The Wikipedia page prints no date or venue. Match date: 1891-03-14 (Hearts 1890-91 season page: 14 March 1891, Hearts 3-0 Armadale at Tynecastle Park.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-east-of-scotland-shield-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1892-02-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891–92_Heart_of_Midlothian_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-east-of-scotland-shield-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1892-02-27"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-east-of-scotland-shield-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-east-of-scotland-shield-final",
+    "field": "notes",
+    "old": "East of Scotland Shield final 1891-92: Heart of Midlothian beat St Bernard's, 2-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue.",
+    "new": "East of Scotland Shield final 1891-92: Heart of Midlothian beat St Bernard's, 2-0 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue. Match date: 1892-02-27 (Hearts 1891-92 season page: 27 February 1892, Hearts 2-0 St Bernard's at Old Logie Green.)"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-east-of-scotland-shield-final",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-02-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892–93_Heart_of_Midlothian_F.C._season"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-east-of-scotland-shield-final",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-02-25"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-east-of-scotland-shield-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day"
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-east-of-scotland-shield-final",
+    "field": "notes",
+    "old": "East of Scotland Shield final 1892-93: Heart of Midlothian beat St Bernard's, 3-1 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue.",
+    "new": "East of Scotland Shield final 1892-93: Heart of Midlothian beat St Bernard's, 3-1 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue. Match date: 1893-02-25 (Hearts 1892-93 season page: 25 February 1893, Hearts 3-1 St Bernard's at Tynecastle Park.)"
+  }
+]
