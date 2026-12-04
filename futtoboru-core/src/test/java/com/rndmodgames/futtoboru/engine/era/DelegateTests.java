@@ -67,6 +67,9 @@ class DelegateTests {
         Club c = new Club();
         c.setId(id);
         c.setClubBalance(BigDecimal.valueOf(balance));
+        com.rndmodgames.futtoboru.data.Country england = new com.rndmodgames.futtoboru.data.Country();
+        england.setDataId("england"); // GBH-01: the FA seats English clubs
+        c.setCountry(england);
         return c;
     }
 
