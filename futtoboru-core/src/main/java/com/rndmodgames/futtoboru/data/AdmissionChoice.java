@@ -24,6 +24,8 @@ public class AdmissionChoice implements Serializable {
     private Integer ticketSeason;
     private Integer ticketHolders;
     private Integer ticketPence;
+    /** PRICE-AI: the goal the committee prices home gates for when it is handed the gate ({@code fill_ground}/{@code best_gate}); null = none chosen. */
+    private String pricingGoal;
 
     public AdmissionChoice() {
     }
@@ -96,5 +98,14 @@ public class AdmissionChoice implements Serializable {
         this.ticketSeason = season;
         this.ticketHolders = holders;
         this.ticketPence = pence;
+    }
+
+    /** PRICE-AI: the committee's pricing goal when the gate is handed to it, or null when none is chosen. */
+    public String getPricingGoal() {
+        return pricingGoal;
+    }
+
+    public void setPricingGoal(String pricingGoal) {
+        this.pricingGoal = pricingGoal;
     }
 }
