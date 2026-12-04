@@ -1,0 +1,73 @@
+[
+  {
+    "club": "fulham",
+    "players": [
+      "jack-fryer-1865",
+      "arthur-collins-1865",
+      "ted-charlton-1865",
+      "fred-mavin-1865",
+      "alf-marshall-1865",
+      "willie-walker-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "horace-bailey-1881",
+      "shirley-hubbard-1865",
+      "arthur-randle-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "william-blanchard-1865",
+      "jimmy-gordon-grimsby-town-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "jimmy-connor-1865",
+      "bob-crewdson-1865",
+      "edward-threlfall-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._players"
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "jimmy-fay-1865",
+      "james-hamilton-1865-5",
+      "jimmy-hodson-1865",
+      "billy-cook-1865",
+      "bill-montgomery-oldham-athletic-1865",
+      "stan-miller-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players_(25%E2%80%9399_appearances)"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "sammy-timmins-1865-2"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players"
+  },
+  {
+    "club": "leeds-city",
+    "players": [
+      "tom-morris-leeds-city-1865",
+      "stan-cubberley-1865",
+      "billy-mcleod-leeds-city-1865",
+      "george-ackerley-1865",
+      "fred-croot-leeds-city-1865",
+      "david-dougal-1865",
+      "jimmy-gemmell-1880",
+      "herbert-pickard-1865"
+    ],
+    "notes": "R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1909-10/1909-10%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1909-10/1909-10%20Blackpool%20(h).php"
+  }
+]
