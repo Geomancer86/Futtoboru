@@ -355,6 +355,8 @@ public class DatabaseLoader {
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
         press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
+        com.rndmodgames.futtoboru.engine.messages.PressRules.install(
+                com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
         DataReport report = data.getReport();
         for (String error : report.getErrors()) {

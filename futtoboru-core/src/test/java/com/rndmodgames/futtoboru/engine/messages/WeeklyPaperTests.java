@@ -477,6 +477,31 @@ class WeeklyPaperTests {
         }
     }
 
+    /** PRESS-01: the player's club (Burnley) lost 0-3 at Preston; the paper's relation with it is {@code relation}. */
+    private String houseAboutADefeat(int relation, int needled) {
+        Match m = play(LocalDate.of(1888, 10, 6), week());
+        m.setHomeGoals(3);
+        m.setAwayGoals(0);
+        ClubCommittee committee = new ClubCommittee();
+        committee.press().entry("sober-one").setRelation(relation);
+        committee.press().entry("sober-one").setNeedled(needled);
+        burnley.setCommittee(committee);
+        return section(issues(threePapers()).get(0).getPlainTextMessage(), "Of the Clubs We Follow");
+    }
+
+    @Test
+    void aPaperSouredAgainstTheClubNeedlesItsDefeatAndAWarmOneGoesEasy() {
+        // no standing: the sober paper favours and needles nobody, so it prints no house line
+        assertEquals("", houseAboutADefeat(0, 0));
+        assertTrue(houseAboutADefeat(-40, 0).contains("Burnley lost it 0-3 to Preston North End."),
+                "sour: the needle phrase after a defeat");
+        assertTrue(houseAboutADefeat(0, 4).contains("Burnley lost it 0-3 to Preston North End."),
+                "put out often and not won round: sharp too");
+        String warm = houseAboutADefeat(40, 0);
+        assertTrue(warm.contains("Burnley lost 0-3 to Preston North End."), warm);
+        assertFalse(warm.contains("lost it"), warm);
+    }
+
     @Test
     void theAppetiteForGossipPrintsMoreOfTheStoredLinesAndNeverAnInventedOne() {
         play(LocalDate.of(1888, 10, 6), week());
