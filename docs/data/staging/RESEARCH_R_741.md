@@ -18,3 +18,8 @@ StatsCrew labels look occasionally odd (Bury Harrison and Richardson as G, Burnl
 
 ## Result (scratch copy, pack_gate.measure)
 G2 positions: 1905-06 4.4% -> 4.4%; 1919-20 0.0% -> 2.9%; 1925-26 0.0% -> 6.7%.
+
+## Fold (R-741, 2026-12-04)
+- `incoming/R-741/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-741.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

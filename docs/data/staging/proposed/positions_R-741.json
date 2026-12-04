@@ -1,5 +1,5 @@
 {
-  "_comment": "R-741: position from StatsCrew world football roster pages (statscrew.com/worldfootball/roster/t-<code>/y-<start year>), exact season roster. Only G -> goalkeeper and F -> forward written; D, M and mixed labels (F, M / M, F / D, F) not written. Name printed equals the staged name at that club (one staged man), printed birth date agrees with staged where printed (placeholder 1865 births skipped; 3 rows have no birth printed). Page text read through the fetch tool: spot-check before promotion. All 1905-06 rosters are empty on the site.",
+  "_comment": "R-741: position from StatsCrew world football roster pages (statscrew.com/worldfootball/roster/t-<code>/y-<start year>), exact season roster. Only G -> goalkeeper and F -> forward written; D, M and mixed labels (F, M / M, F / D, F) not written. Name printed equals the staged name at that club (one staged man), printed birth date agrees with staged where printed (placeholder 1865 births skipped; 3 rows have no birth printed). Page text read through the fetch tool: spot-check before promotion. All 1905-06 rosters are empty on the site. PM 2026-12-04: dropped the goalkeeper labels the lane flagged as doubtful (Bury Harrison, Richardson; Burnley Hampson).",
   "rows": [
     {
       "person": "albert-iremonger-1865",
@@ -444,30 +444,6 @@
       "confidence": "medium",
       "idMatch": "exact",
       "note": "StatsCrew roster for exactly this season; printed birth 1902-03-30 agrees with staged"
-    },
-    {
-      "person": "billy-harrison-bury-1865",
-      "nameAsPrinted": "Billy Harrison",
-      "club": "bury",
-      "season": "1925-26",
-      "position": "goalkeeper",
-      "printedAs": "G",
-      "source": "https://www.statscrew.com/worldfootball/roster/t-BURFC527/y-1925",
-      "confidence": "medium",
-      "idMatch": "exact",
-      "note": "StatsCrew roster for exactly this season; printed birth 1901-09-26 agrees with staged"
-    },
-    {
-      "person": "billy-richardson-bury-1865",
-      "nameAsPrinted": "Billy Richardson",
-      "club": "bury",
-      "season": "1925-26",
-      "position": "goalkeeper",
-      "printedAs": "G",
-      "source": "https://www.statscrew.com/worldfootball/roster/t-BURFC527/y-1925",
-      "confidence": "medium",
-      "idMatch": "exact",
-      "note": "StatsCrew roster for exactly this season; printed birth 1896-06-03 agrees with staged"
     },
     {
       "person": "arthur-gale-bury-1865",
