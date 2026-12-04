@@ -309,6 +309,20 @@ public class Player implements Serializable {
      */
     private Double fatigue;
 
+    /**
+     * VH-4b: the day he was last up from an illness (influenza); he plays below himself for a week or two after.
+     * Optional in saves; null = never.
+     */
+    private java.time.LocalDateTime backFromIllnessOn;
+
+    public java.time.LocalDateTime getBackFromIllnessOn() {
+        return backFromIllnessOn;
+    }
+
+    public void setBackFromIllnessOn(java.time.LocalDateTime backFromIllnessOn) {
+        this.backFromIllnessOn = backFromIllnessOn;
+    }
+
     public Double getFatigue() {
         return fatigue;
     }

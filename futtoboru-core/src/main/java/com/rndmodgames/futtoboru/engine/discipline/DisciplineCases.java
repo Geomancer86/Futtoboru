@@ -404,7 +404,9 @@ public final class DisciplineCases {
                 BigDecimal fine = c.getFine() != null ? c.getFine() : BigDecimal.ZERO;
                 // FIX-RED5: booked once as a one-off income line (otherIncome), so the books explain the balance
                 com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club,
-                        fine.multiply(BigDecimal.valueOf(240)).setScale(0, RoundingMode.HALF_UP).intValueExact(), today);
+                        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(fine.multiply(BigDecimal.valueOf(240))
+                                .setScale(0, RoundingMode.HALF_UP).intValueExact()),
+                        today, com.rndmodgames.futtoboru.engine.vices.VicesForm.TAG_FINE); // VH-4b: named on the finance screen
             }
             case LEAVE_OUT -> {
                 p.setSuspendedUntil(nextMatchDay(club, today));

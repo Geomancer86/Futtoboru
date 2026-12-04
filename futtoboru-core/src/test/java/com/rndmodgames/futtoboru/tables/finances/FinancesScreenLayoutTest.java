@@ -232,6 +232,36 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** VH-4b: the doctor's bills, the fines collected and the wages still paid to men abed read in words, at two sizes */
+    @Test
+    void theDoctorsBillsAndFinesReadInWordsAtTwoSizes() {
+        Club club = world.club(0);
+        LocalDateTime at = LocalDateTime.of(1888, 10, 1, 12, 0);
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club, new BigDecimal("0.5"), at,
+                com.rndmodgames.futtoboru.engine.vices.VicesForm.TAG_FINE);
+        ClubExpenses bill = new ClubExpenses(club.getId(), at, at, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
+        bill.setAdministrativeExpenses(new BigDecimal("1.25"));
+        bill.setTag(com.rndmodgames.futtoboru.engine.vices.VicesForm.TAG_MEDICAL);
+        bill.calculateTotal();
+        club.getExpensesHistory().add(bill);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label l = screen.findActor("finance-vices");
+                assertNotNull(l, where + ": the line");
+                String t = l.getText().toString();
+                assertTrue(t.contains(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("1.25")))
+                        && t.contains(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("0.5"))), where + ": " + t);
+                assertFalse(t.contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     // --------------------------------------------------------------------------------------------- helpers
 
     private static Stage stage() {
