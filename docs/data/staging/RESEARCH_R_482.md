@@ -25,3 +25,7 @@ Division One matches: 72 (1894-95), 90 (1895-96), 110 (1896-97 incl. 12 clubs, p
 
 ## Next
 Full fixture lists need a source not reached (English Non League Archive, Michael Robinson's book, newspapers); Division Two has none free.
+
+## Fold (R-482, 2026-12-03)
+- `incoming/R-482/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
