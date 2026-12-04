@@ -1,0 +1,37 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,arbroath,kilwinning-eglinton,3,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arthurlie,port-glasgow-athletic,1,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1902-01-11,ayr,dundee,0,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Dundee_F.C._season
+R1,1902-01-11,celtic,thornliebank,3,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Celtic_F.C._season
+R1,,falkirk,lochgelly-united,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,forfar-athletic,abercorn,3,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1902-01-11,heart-of-midlothian,cowdenbeath,0,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Heart_of_Midlothian_F.C._season
+R1,1902-01-11,hibernian,clyde,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Hibernian_F.C._season
+R1,,inverness-caledonian,stranraer-fc,6,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,kilmarnock,partick-thistle,4,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,queens-park,maxwelltown-volunteers,7,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1902-01-11,rangers,johnstone,6,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Rangers_F.C._season
+R1,,st-bernards,motherwell,1,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-mirren,airdrieonians,1,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,stenhousemuir,stanley,6,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,greenock-morton,0,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,1902-01-18,cowdenbeath,heart-of-midlothian,0,3,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Heart_of_Midlothian_F.C._season
+R1r,1902-01-18,dundee,ayr,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Dundee_F.C._season
+R1r,,greenock-morton,third-lanark,2,3,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,port-glasgow-athletic,arthurlie,3,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1902-01-25,arbroath,celtic,2,3,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Celtic_F.C._season
+R2,,falkirk,st-bernards,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,forfar-athletic,queens-park,1,4,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1902-01-25,heart-of-midlothian,third-lanark,4,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Heart_of_Midlothian_F.C._season
+R2,1902-02-16,kilmarnock,dundee,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Dundee_F.C._season
+R2,1902-01-25,port-glasgow-athletic,hibernian,1,5,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Hibernian_F.C._season
+R2,1902-01-25,rangers,inverness-caledonian,5,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Rangers_F.C._season
+R2,,st-mirren,stenhousemuir,6,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,falkirk,st-mirren,0,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1902-02-15,heart-of-midlothian,celtic,1,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Celtic_F.C._season
+QF,1902-02-07,queens-park,hibernian,1,7,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Hibernian_F.C._season
+QF,1902-02-22,rangers,kilmarnock,2,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Rangers_F.C._season
+QFr,1902-02-22,celtic,heart-of-midlothian,2,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date:https://en.wikipedia.org/wiki/1901%E2%80%9302_Celtic_F.C._season
+SF,1902-03-22,rangers,hibernian,0,2,35000,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date printed on the page
+SF,1902-03-22,st-mirren,celtic,2,3,12000,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;date printed on the page
+F,1902-04-26,hibernian,celtic,1,0,16000,Celtic Park,"https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Cup;scorer McGeachan 75'; originally due at Ibrox on 12 April, moved after the first Ibrox disaster; date printed on the page"
