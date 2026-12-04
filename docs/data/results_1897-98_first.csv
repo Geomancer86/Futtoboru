@@ -19,7 +19,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1897-10-09,liverpool,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season
 1897-10-09,west-bromwich-albion,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season
 1897-10-16,aston-villa,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season
-1897-10-16,everton,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season
+1897-10-16,everton,liverpool,3,0,40000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html
 1897-10-16,stoke,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season
 1897-10-23,liverpool,derby-county,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season
 1897-10-23,notts-county,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season
@@ -30,7 +30,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1897-11-06,liverpool,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season
 1897-11-06,preston-north-end,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season
 1897-11-08,stoke,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season
-1897-11-13,aston-villa,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season
+1897-11-13,aston-villa,everton,3,0,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html
 1897-11-13,bolton-wanderers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season
 1897-11-13,west-bromwich-albion,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season
 1897-11-20,bolton-wanderers,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season
@@ -86,7 +86,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackburn-rovers,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackburn-rovers,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1898-01-01,blackburn-rovers,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1898-01-01,blackburn-rovers,everton,1,1,20000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/january1898.html
 1898-01-15,blackburn-rovers,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,blackburn-rovers,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackburn-rovers,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -98,7 +98,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bolton-wanderers,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bolton-wanderers,derby-county,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1898-03-26,bolton-wanderers,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1898-03-26,bolton-wanderers,everton,1,0,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html
 1897-10-23,bolton-wanderers,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,bolton-wanderers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bolton-wanderers,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -110,7 +110,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bury,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bury,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1897-10-23,bury,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-10-23,bury,everton,0,1,8000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html
 1898-04-04,bury,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,bury,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,bury,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -122,7 +122,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,derby-county,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,derby-county,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1897-09-11,derby-county,everton,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-09-11,derby-county,everton,5,1,12000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html
 1898-04-11,derby-county,nottingham-forest,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,derby-county,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,derby-county,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -131,23 +131,23 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,derby-county,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 1898-01-08,derby-county,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
-1897-10-02,everton,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
-1897-09-04,everton,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
-1898-03-05,everton,bury,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-10-02,everton,blackburn-rovers,1,1,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html
+1897-09-04,everton,bolton-wanderers,2,1,20000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html
+1898-03-05,everton,bury,4,2,12000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html
 1898-04-08,everton,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
 1898-04-02,everton,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
-1897-12-11,everton,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-12-11,everton,notts-county,1,0,5000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/december1897.html
 1898-03-21,everton,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
 1897-10-30,everton,sheffield-united,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
 1898-04-11,everton,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
 1898-01-08,everton,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
-1897-11-27,everton,west-bromwich-albion,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
-1897-09-18,everton,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-11-27,everton,west-bromwich-albion,6,1,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html
+1897-09-18,everton,wolverhampton-wanderers,3,0,20000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html
 1897-10-16,nottingham-forest,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1898-01-08,nottingham-forest,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1898-04-09,nottingham-forest,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1897-10-30,nottingham-forest,derby-county,3,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
-1898-03-12,nottingham-forest,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
+1898-03-12,nottingham-forest,everton,2,2,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html
 1897-09-04,nottingham-forest,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1897-11-13,nottingham-forest,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1897-09-18,nottingham-forest,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
@@ -171,7 +171,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,preston-north-end,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,preston-north-end,derby-county,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1897-11-20,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-11-20,preston-north-end,everton,1,1,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html
 1897-12-25,preston-north-end,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,preston-north-end,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 1897-09-04,preston-north-end,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
@@ -183,7 +183,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1898-02-07,sheffield-united,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
 1897-09-25,sheffield-united,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
 1897-09-01,sheffield-united,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
-1898-02-22,sheffield-united,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
+1898-02-22,sheffield-united,everton,0,0,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html att:https://www.bluecorrespondent.co.uk/1897-98/february1898.html
 1897-12-04,sheffield-united,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1898-02-19,sheffield-united,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
 1897-10-23,sheffield-united,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html
@@ -195,7 +195,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1898-02-22,sunderland,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html
 1898-01-15,sunderland,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html
 1897-10-09,sunderland,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html
-1897-12-18,sunderland,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-12-18,sunderland,everton,0,0,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/december1897.html
 1898-04-23,sunderland,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1898-01-03,sunderland,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html
 1898-01-01,sunderland,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html
@@ -207,7 +207,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-wednesday,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,sheffield-wednesday,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,sheffield-wednesday,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1898-02-05,sheffield-wednesday,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1898-02-05,sheffield-wednesday,everton,2,1,10000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/february1898.html
 1898-01-01,sheffield-wednesday,nottingham-forest,3,6,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,sheffield-wednesday,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,sheffield-wednesday,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -219,7 +219,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,west-bromwich-albion,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,west-bromwich-albion,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-1897-11-06,west-bromwich-albion,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-11-06,west-bromwich-albion,everton,2,2,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html
 1897-09-11,west-bromwich-albion,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 ,west-bromwich-albion,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,west-bromwich-albion,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -231,7 +231,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1898-04-09,wolverhampton-wanderers,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
 1897-09-04,wolverhampton-wanderers,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
 1897-12-04,wolverhampton-wanderers,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
-1897-10-09,wolverhampton-wanderers,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html
+1897-10-09,wolverhampton-wanderers,everton,2,3,8000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html
 1897-09-25,wolverhampton-wanderers,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html
 1897-10-30,wolverhampton-wanderers,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
 1897-09-01,wolverhampton-wanderers,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html
