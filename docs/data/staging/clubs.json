@@ -797,9 +797,10 @@
     ],
     "sources": [
       "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub",
-      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1905_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Club of the German community; constituted 1896, officially founded 23 May 1897 per the Spanish article (founded=1896 from the season page). Founder member of the league; last in 1900 (2 points, 3-31 on the English page). Played at the Parque Central beside today's Gran Parque Central. Best finish third (1902, 1903). Dissolved 1909. Origin 'other': none sourced."
+    "notes": "Club of the German community; constituted 1896, officially founded 23 May 1897 per the Spanish article (founded=1896 from the season page). Founder member of the league; last in 1900 (2 points, 3-31 on the English page). Played at the Parque Central beside today's Gran Parque Central. Best finish third (1902, 1903). Dissolved 1909. Origin 'other': none sourced. R-530: the 1905 table's 'Teutonia' (staged slug teutonia-montevideo) is this club (Sport Club Teutonia 1905-1906)."
   },
   {
     "id": "uruguay-athletic-club",
@@ -2281,9 +2282,20 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/FC_St._Gallen",
-      "https://en.wikipedia.org/wiki/Swiss_Football_Association"
+      "https://en.wikipedia.org/wiki/Swiss_Football_Association",
+      "https://de.wikipedia.org/wiki/FC_St._Gallen"
     ],
-    "notes": "Founded 19 April 1879 after an invitation in the St. Galler Tagblatt; first meeting at Restaurant Hornli, Neugasse; claims to be the oldest football club of Switzerland and continental Europe (en: single-source claim; KB Copenhagen dates its football from 1878 and its founding from 1876, so the continental claim is disputed). Founding member of the Swiss association 1895."
+    "notes": "Founded 19 April 1879 after an invitation in the St. Galler Tagblatt; first meeting at Restaurant Hornli, Neugasse; claims to be the oldest football club of Switzerland and continental Europe (en: single-source claim; KB Copenhagen dates its football from 1878 and its founding from 1876, so the continental claim is disputed). Founding member of the Swiss association 1895. R-530: the club played 1898 to 22 June 1903 as Vereinigte FC St. Gallen (merger with FC Phoenix St. Gallen, de Wikipedia FC St. Gallen); staged slug vereinigte-fc-st-gallen is this club.",
+    "nameHistory": [
+      {
+        "name": "Vereinigte FC St. Gallen",
+        "from": 1898,
+        "to": 1903,
+        "sources": [
+          "https://de.wikipedia.org/wiki/FC_St._Gallen"
+        ]
+      }
+    ]
   },
   {
     "id": "lausanne-fcc",
@@ -2599,9 +2611,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
-      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Magyar_%C3%9Asz%C3%B3_Egylet"
     ],
-    "notes": "Hungarian Swimming Club; runner-up of the first championship 1901 (5 wins, 3 defeats, 10 points, 17-20). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "Hungarian Swimming Club; runner-up of the first championship 1901 (5 wins, 3 defeats, 10 points, 17-20). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: en Wikipedia Magyar Úszó Egylet: infobox founded 1893, Budapest; opened its football section in 1898 (the club record is the swimming club, as the table prints it).",
+    "founded": 1893
   },
   {
     "id": "budapesti-sc",
@@ -2611,9 +2625,12 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
-      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/1901_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://hu.wikipedia.org/wiki/Budapesti_SC",
+      "https://www.rsssf.org/tablesh/honghist1900.html"
     ],
-    "notes": "Fifth of five in the first championship 1901 (1 win, 7 defeats, 2 points, 7-31). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "Fifth of five in the first championship 1901 (1 win, 7 defeats, 2 points, 7-31). Founding year not read. R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: hu Wikipedia Budapesti SC: football club in Budapest, infobox founded 1900 (year only), dissolved 1905; played the first match of Hungarian championship history on 17 Feb 1901 v BTC. The hu page says it placed fourth in 1901; the staged en table and RSSSF have it fifth of five (2 points): conflict left as staged.",
+    "founded": 1900
   },
   {
     "id": "valparaiso-fc",
@@ -6632,9 +6649,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/AFC_Ajax",
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/Ajax_Sportman_Combinatie"
     ],
-    "notes": "Founded 18 Mar 1900 in Amsterdam (the 1902-08 tables name Ajax Sportman Combinatie). Promoted to the Eerste Klasse in 1911 under manager Jack Kirwan, entered the West in 1911-12; first stadium Het Houten Stadion (1911); changed to white shirts with a red vertical stripe after promotion because Sparta wore the same outfit. Founders not named on the page read."
+    "notes": "Founded 18 Mar 1900 in Amsterdam (the 1902-08 tables name Ajax Sportman Combinatie). Promoted to the Eerste Klasse in 1911 under manager Jack Kirwan, entered the West in 1911-12; first stadium Het Houten Stadion (1911); changed to white shirts with a red vertical stripe after promotion because Sparta wore the same outfit. Founders not named on the page read. R-530: the 'Ajax Sportman Combinatie' of the 1899-1908 tables is the Leiden club (ajax-sportman-combinatie, founded 1892), not this one: the nl/en articles describe the Leiden club and never mention Amsterdam; the claim above that the 1902-08 tables name it is not supported."
   },
   {
     "id": "feyenoord",
@@ -7629,9 +7647,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I",
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://hu.wikipedia.org/wiki/Ter%C3%A9zv%C3%A1rosi_TC"
     ],
-    "notes": "Minimal record (Budapest): listed as Fővárosi TC in 1904-1907-08 and Terézvárosi TC from 1909-10 (the 1908-09 page has both); last in 1904 (4 points) and 1912-13 (4 points). Founding year not read."
+    "notes": "Minimal record (Budapest): listed as Fővárosi TC in 1904-1907-08 and Terézvárosi TC from 1909-10 (the 1908-09 page has both); last in 1904 (4 points) and 1912-13 (4 points). Founding year not read. R-530: hu Wikipedia Terézvárosi TC: founded 1902 in Budapest VI (as Fővárosi Torna Club, from Hunnia Ifjúsági FC); the staged slug fovarosi-tc is this club.",
+    "founded": 1902
   },
   {
     "id": "nemzeti-sc",
@@ -76017,36 +76037,43 @@
     "name": "Ajax Sportman Combinatie",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/Ajax_Sportman_Combinatie",
+      "https://en.wikipedia.org/wiki/Ajax_Sportman_Combinatie"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: DECIDED: not ajax-amsterdam. The en 1899-1900 page lists 'Ajax Leiden' among the new entrants and links Ajax Sportman Combinatie, whose nl/en article is the Leiden club: founded 1 June 1892 as Leidsche Cricket- en Football-Club Ajax, merged with LAV De Sportman in 1918, moved to Oegstgeest 1917; neither article mentions the Amsterdam club (founded 1900, staged), which could not play in 1899-1900.",
+    "founded": 1892
   },
   {
     "id": "american-wanderers-zuerich",
     "name": "American Wanderers Zürich",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A",
+      "https://en.wikipedia.org/wiki/Anglo-American_Club_Z%C3%BCrich"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: the 1903-04 Swiss page links this name to Anglo-American Club Zürich, but that article says the old club dissolved in 1900 and some former players 'eventually joined to form the Anglo-American Wanderers to compete in the 1903-04 season': a successor, not the same record (kept apart; no founding date printed)."
   },
   {
     "id": "anglo-american-club-zuerich",
     "name": "Anglo-American Club Zürich",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A",
+      "https://en.wikipedia.org/wiki/Anglo-American_Club_Z%C3%BCrich"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: en Wikipedia Anglo-American Club Zürich: Zürich; infobox c. 1884, text 'some estimates place their founding year in the 1880s', earliest attested game 1886; dissolved 1900; home ground the Allmend. Founding year not set (an estimate)."
   },
   {
     "id": "blue-stars-st-gallen",
     "name": "Blue Stars St. Gallen",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Blue_Stars_St._Gallen"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: de Wikipedia Blue Stars St. Gallen: founded 1901 (no exact day), seat St. Gallen; played the championship from 1901/02.",
+    "founded": 1901
   },
   {
     "id": "boldklubben-dana",
@@ -76055,204 +76082,242 @@
     "sources": [
       "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: da Wikipedia Fodboldturneringen 1898-99 prints Dana as a red link (no article) and does not say which Dana or where; no founding found."
   },
   {
     "id": "excelsior-basel",
     "name": "Excelsior Basel",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1900/01"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Excelsior Basel as a red link (no article) and the en/de club pages tried return 404. en/de pages 404; RSSSF 1901-02 file: disqualified after 4 rounds by decision of the ASF (2 Dec 1901), its results not counted afterwards."
   },
   {
     "id": "fc-genf",
     "name": "FC Genf",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1904/05"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print FC Genf as a red link (no article) and the en/de club pages tried return 404."
   },
   {
     "id": "fc-neuchatel-ch",
     "name": "FC Neuchâtel",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A",
+      "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: NOT linked to neuchatel-xamax although the en table pages do: that article dates FC Cantonal from 1906 ('In 1906 the club was founded as FC Cantonal'), after the 1899-1905 tables here. No page read gives this FC Neuchâtel's founding."
   },
   {
     "id": "fire-flies-zuerich",
     "name": "Fire Flies Zürich",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1900/01"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Fire Flies Zürich as a red link (no article) and the en/de club pages tried return 404."
   },
   {
     "id": "floria-biel",
     "name": "Floria Biel/Bienne",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/FC_Biel-Bienne"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: de Wikipedia FC Biel-Bienne: 'FC Floria Biel' was one of the clubs merged in 1907 into the 'Vereinigter Fussball-Klub Biel' (FC Biel-Bienne from 1911); that club itself was founded Fri 13 Nov 1896 (not this record). The en table page links the name to FC Biel-Bienne; no founding of Floria printed, so no link made."
   },
   {
     "id": "fortuna-basel",
     "name": "Fortuna Basel",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1900/01"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Fortuna Basel as a red link (no article) and the en/de club pages tried return 404. de Swiss season page 1900/01: won Serie B (East) and beat Young Boys Bern 3-2 on 14 Apr 1901 at Aarau."
   },
   {
     "id": "fovarosi-tc",
     "name": "Fővárosi TC",
     "country": "hungary",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I"
+      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://hu.wikipedia.org/wiki/Ter%C3%A9zv%C3%A1rosi_TC"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: DECIDED: the same club as terezvarosi-tc. hu Wikipedia Terézvárosi TC: '1902-ben alakult Budapest VI. kerületében', grew out of Hunnia Ifjúsági Football Club, originally Fővárosi Torna Club, current name from 1909; the en 1904 Hungarian page links 'Fővárosi TC' to Terézvárosi TC.",
+    "founded": 1902
   },
   {
     "id": "hercules-nl",
     "name": "Hercules",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/Hercules_(voetbalclub)"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: nl Wikipedia USV Hercules: 'Hercules werd op 22 april 1882 als cricketclub opgericht' in Utrecht (football section from 1889). The en 1899-1900 and 1902-03 Dutch pages link the name to USV Hercules; founded = the club's 1882 founding.",
+    "founded": 1882
   },
   {
     "id": "international-zuerich",
     "name": "International Zürich",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1900/01"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print International Zürich as a red link (no article) and the en/de club pages tried return 404."
   },
   {
     "id": "kickers-zuerich",
     "name": "Kickers Zürich",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1904/05"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Kickers Zürich as a red link (no article) and the en/de club pages tried return 404."
   },
   {
     "id": "old-boys-basel",
     "name": "BSC Old Boys Basel",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A",
+      "https://en.wikipedia.org/wiki/BSC_Old_Boys"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: en Wikipedia BSC Old Boys: members 'founded their own football club in 1894' in Basel, as FC Old Boys Basel; BSC Old Boys from the early 20th century (no exact day printed).",
+    "founded": 1894
   },
   {
     "id": "olympia-club-de-bruxelles",
     "name": "Olympia Bruxelles",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division",
+      "https://fr.wikipedia.org/wiki/Olympia_Club_de_Bruxelles",
+      "https://www.rsssf.org/tablesb/belgfound.html"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: fr Wikipedia 'Olympia Club de Bruxelles': created 1897, based in Forest (Brussels suburb), ceased 1909. RSSSF's foundation list: '1897 Olympia Club de Bruxelles [founded as Olympia FC]'.",
+    "founded": 1897
   },
   {
     "id": "osterbros-boldklub",
     "name": "Østerbros Boldklub",
     "country": "denmark",
     "sources": [
-      "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99"
+      "https://da.wikipedia.org/wiki/Fodboldturneringen_1898-99",
+      "https://da.wikipedia.org/wiki/%C3%98sterbros_Boldklub",
+      "https://en.wikipedia.org/wiki/%C3%98sterbros_Boldklub"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: da Wikipedia Østerbros Boldklub: 'stiftet den 1. september 1894', based in Østerbro, Copenhagen; en Wikipedia agrees on 1894 (cricket and association football), played mainly at Fælledparken;",
+    "founded": 1894
   },
   {
     "id": "quick-1890-nl",
     "name": "Quick 1890",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/AFC_Quick_1890"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: nl Wikipedia AFC Quick 1890: Amersfoort; 'opgericht op 1 oktober 1890' (lead) v 17 Oct 1890 (infobox), full name Amersfoortsche Football Club Quick 1890. The en 1902-03 Dutch page links 'Quick 1890' to AFC Quick 1890 (probable; the nl page does not mention the Eerste Klasse). DECIDED against merging with quick-den-haag (HV & CV Quick, The Hague, 1 Mar 1896): different town and year, no page ties them.",
+    "founded": 1890
   },
   {
     "id": "rkvv-wilhelmina",
     "name": "RKVV Wilhelmina",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/RKVV_Wilhelmina"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: nl Wikipedia RKVV Wilhelmina: 's-Hertogenbosch; infobox 1 October 1897, history text 'in 1897 opgericht'. The en 1904-05 page links the name to RKVV Wilhelmina.",
+    "founded": 1897
   },
   {
     "id": "skill-fc-de-bruxelles",
     "name": "Skill Bruxelles",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Belgian_First_Division",
+      "https://fr.wikipedia.org/wiki/Skill_Football_Club_de_Bruxelles",
+      "https://www.rsssf.org/tablesb/belgfound.html"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: fr Wikipedia 'Skill Football Club de Bruxelles': \"Le club est fondé en 1896\", first ground in Schaerbeek (Brussels). RSSSF's foundation-date list has only '1896 Skill FC Molenbeek [merged with Daring Club]': no page ties it to this record, left open.",
+    "founded": 1896
   },
   {
     "id": "teutonia-montevideo",
     "name": "Teutonia",
     "country": "uruguay",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905_Campeonato_Uruguayo_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1905_Campeonato_Uruguayo_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: DECIDED: the same club as deutscher-fussball-klub-montevideo (founded 1896). The en 1905 Uruguayan page links 'Teutonia' to [[Deutscher Fussball Klub]] and the staged es-based nameHistory has Sport Club Teutonia 1905-1906 for that club; id kept (events use it), relation stated here."
   },
   {
     "id": "ud-nl",
     "name": "U.D.",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/Koninklijke_UD",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: nl Wikipedia Koninklijke UD: Deventer; 'Koninklijke UD 1875 (voluit Koninklijke Deventer Cricket en Football Club Utile Dulci 1875)', founded 13 Oct 1875, the oldest surviving field-sports club in the Netherlands. The en 1900-01 Dutch page links 'U.D.' to Koninklijke UD (probable; the nl page names no divisions).",
+    "founded": 1875
   },
   {
     "id": "velocitas-nl",
     "name": "Velocitas",
     "country": "netherlands",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship",
+      "https://nl.wikipedia.org/wiki/CVV_Velocitas"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: nl Wikipedia CVV Velocitas: 'Velocitas werd op 21 oktober 1895 opgericht te Breda door cadetten van de KMA'; joined the NVB competitions in 1899. The en 1900-01 and 1902-03 Dutch pages link the name to CVV Velocitas (probable; the nl page does not name the divisions). Not the Groningen Velocitas (1 Apr 1897).",
+    "founded": 1895
   },
   {
     "id": "vereinigte-fc-st-gallen",
     "name": "Vereinigte FC St. Gallen",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/FC_St._Gallen"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: DECIDED: the same club as fc-st-gallen. de Wikipedia FC St. Gallen: 'entstand 1898 der Vereinigte FC St. Gallen mit 117 Mitgliedern' (merger of FC St. Gallen and FC Phoenix St. Gallen); 1899-1900 first Serie A season under that name; 'Am 22. Juni 1903 erfolgte die Namensänderung des Vereinigten FC St. Gallen in FC St. Gallen'. The en table pages link the name to FC St. Gallen. Event ids that use this slug should point to fc-st-gallen."
   },
   {
     "id": "verviers-fc",
     "name": "Verviers F.C.",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/R.C.S._Vervi%C3%A9tois",
+      "https://www.rsssf.org/tablesb/belgfound.html"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: en Wikipedia R.C.S. Verviétois: founded 1896 as Verviers F.C. in Verviers (Liège province); 1903 merged with Stade Wallon de Verviers into C.S. Verviétois. RSSSF's foundation list agrees (1896, 'founded as Verviers FC; 1903 merged with Stade Wallon').",
+    "founded": 1896
   },
   {
     "id": "weissenbuehl-bern",
     "name": "Weissenbühl Bern",
     "country": "switzerland",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Swiss_Serie_A",
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1904/05"
     ],
-    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link."
+    "notes": "R-526: name as printed in a final table on the page cited; nothing else read about the club (no founding date, place or ground printed there). Placeholder record so the table rows can link. R-530: no founding date found: de Wikipedia season pages print Weissenbühl Bern as a red link (no article) and the en/de club pages tried return 404."
   }
 ]

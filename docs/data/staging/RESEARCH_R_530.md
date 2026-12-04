@@ -28,3 +28,9 @@ Branch `ws/R-R-530`, 2026-12-04. Sources (fetch tool only): en/de/fr/nl/da/hu/es
 1. DFuCB Bundesmeisterschaft 1898/99-1901/02 and Maerkische 1901/02-1904/05 season pages (de Wikipedia titles 'Bundesmeisterschaft des DFuCB 1898/99', 'Maerkische Fussballmeisterschaft 1901/02').
 2. Hungarian and Bohemian Challenge Cup tournament finals as events; club records for CAFC Vinohrady, AFK Karlin, Wiener FC 1898, Graphia.
 3. Swiss club pages in fr (Fire Flies, Fortuna Basel, Excelsior, International) and the RSSSF Belgium names list for Skill Molenbeek.
+
+## Fold (R-530, 2026-12-04)
+- `incoming/R-530/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 33 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
