@@ -25,3 +25,8 @@ About 60 searches in the time box. Untried: the men without a full staged birth 
 
 ## Gate (pack_gate.measure on a scratch copy with both sidecars)
 - 1919-20 men with a position: 19.9% (origin/research) -> 26.4% with R-750 -> 32.0% with R-750 and R-753.
+
+## Fold (R-753, 2026-12-04)
+- `incoming/R-753/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-753.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

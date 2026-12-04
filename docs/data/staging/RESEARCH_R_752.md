@@ -13,3 +13,8 @@ Branch `ws/R-R-752`, 2026-12-04. Output: `proposed/positions_R-752.json` (R-735 
 - About 95 articles read: list order for the first 30 men, then picked by name from the 565 full-birth men (distinctive names first). The list is far from worked: about 470 full-birth men and the 422 without a full birth were not tried.
 - Read and not written: defender / centre-back only (McCloy, Milne, J. O'Donnell, Goodall, Spence); two groups (Roscamp, Storer, R. Marshall, Townsley, Baker); birth disagrees or inconsistent (H. Ferguson 1895 vs staged 1898, Farquharson 1900 vs 1899, Menzies 10 Jul vs 3 Sep 1901, Varco 1902/1904); years do not cover the season (McMullan, Man City 1926-33); name does not tie (redirects to Thomas Mort, Henry Healless, Tom Urwin); wrong person or no page (Crisp AFL, Baugh 1864, Brayshaw, Hagan guess, Thornborough, Fowler, D. Bain, A. Black, Leslie, Barrass: 404, redirect or disambiguation).
 - Gate (pack_gate.measure on a scratch copy, with the unmerged R-749 rows): 1925-26 men with a position 28.5% -> 31.2% (13.3% on origin/research without R-749).
+
+## Fold (R-752, 2026-12-04)
+- `incoming/R-752/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-752.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
