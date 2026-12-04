@@ -51,3 +51,36 @@ newport-county 5, southend-united 7, portsmouth 8, millwall-athletic 10, reading
 - clapton-orient: Robert Dalrymple ~ staged ['bob-dalrymple-1865'] at this club (short/long form or other first name): not added
 - coventry-city: Alec Mercer ~ staged ['alick-mercer-coventry-city-1865'] at this club (short/long form or other first name): not added
 - queens-park-rangers: Jack Gregory ~ staged ['john-gregory-1954'] at this club (short/long form or other first name): not added
+
+## Fold (R-707, 2026-12-04)
+- `incoming/R-707/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 146 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 0 new, 0 identical, 27 differing, 27 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1919-20/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `bradford-park-avenue` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `south-shields` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `clapton-orient` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `stockport-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `rotherham-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `coventry-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `queens-park-rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `new-brompton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `newport-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `portsmouth` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `reading` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `millwall-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `southend-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `swindon-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `bristol-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `crystal-palace` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `luton-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1919-20/squads.json: `darlington` differs from the top-level record (top-level kept, sources/notes merged)

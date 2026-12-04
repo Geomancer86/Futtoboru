@@ -18544,5 +18544,126 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1876-09-21 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "david-taylor-1889",
+    "drop": "david-taylor-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/sea/1911-12.html",
+      "https://www.londonhearts.com/scores/sea/1912-13.html"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-04-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-barber-1888",
+    "drop": "tommy-barber-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-02-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-summers-1889",
+    "drop": "percy-summers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q23618648"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-09-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sidney-crawford-1887",
+    "drop": "sidney-crawford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.lfchistory.net/games/3921"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-10-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-white-1882",
+    "drop": "wattie-white-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-05-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ernie-rhodes-1888",
+    "drop": "ernie-rhodes-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4199",
+      "https://en.wikipedia.org/wiki/Ernie_Rhodes"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-10-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "chris-duffy-1884",
+    "drop": "chris-duffy-bury-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-01-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-trotter-1899",
+    "drop": "jimmy-trotter-sheffield-wednesday-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q3179136"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-11-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tom-smith-1900",
+    "drop": "tom-smith-newton-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7817626"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-10-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-newton-1893",
+    "drop": "billy-newton-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q28835062"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-05-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "chris-swan-1900",
+    "drop": "chris-swan-hull-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q110633710"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-12-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

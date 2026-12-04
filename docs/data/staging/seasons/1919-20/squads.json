@@ -249,9 +249,16 @@
       "brough-fletcher-1893",
       "dickie-downs-1865",
       "harry-tufnell-1865",
-      "william-fryer-1895"
+      "william-fryer-1895",
+      "frank-smith-barnsley-1865",
+      "george-dobson-1897",
+      "vic-whitham-1894",
+      "arthur-cooper-1895",
+      "george-donkin-1865",
+      "jack-tindall-1865",
+      "gerry-fell-1898"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "blackburn-rovers",
@@ -352,9 +359,11 @@
       "tommy-loughran-1865",
       "jimmy-bauchop-bradford-park-avenue-1886",
       "bobby-turnbull-1865",
-      "ernald-scattergood-1887"
+      "ernald-scattergood-1887",
+      "jack-mccandless-bradford-park-avenue-1865",
+      "teddy-howling-bradford-park-avenue-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "burnley",
@@ -386,9 +395,18 @@
       "joe-kissock-1893",
       "bob-perry-1893",
       "tommy-greaves-1892",
-      "fergie-aitken-bury-1896"
+      "fergie-aitken-bury-1896",
+      "jimmy-trotter-1899",
+      "ted-rodgerson-1891",
+      "jack-goldie-1889",
+      "billy-peake-bury-1865",
+      "tommy-cornthwaite-1892",
+      "george-brooks-bury-1865",
+      "bob-heap-1865",
+      "harry-hird-1896",
+      "fred-heap-bury-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "chelsea",
@@ -466,9 +484,21 @@
       "harold-crockford-1893",
       "harry-bagge-1896",
       "jimmy-torrance-1889",
-      "johnny-mcintyre-1895"
+      "johnny-mcintyre-1895",
+      "teddy-roseboom-1896",
+      "walter-white-1882",
+      "billy-edwards-1895",
+      "jack-papworth-1894",
+      "ted-charlton-1865",
+      "arthur-reynolds-1865",
+      "harry-russell-fulham-1865",
+      "willie-walker-1865",
+      "alf-marshall-1865",
+      "billy-mcdonald-1892",
+      "ted-worrall-1891",
+      "walter-coates-1895"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "hull-city",
@@ -479,9 +509,15 @@
       "arthur-charlesworth-1898",
       "joe-edelston-1897",
       "billy-mercer-hull-city-1892",
-      "sammy-stevens-1890"
+      "sammy-stevens-1890",
+      "david-mercer-1865",
+      "william-stephenson-1888",
+      "charlie-deacey-hull-city-1865",
+      "george-morrall-1893",
+      "matt-bell-hull-city-1865",
+      "tommy-bleakley-hull-city-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "liverpool",
@@ -541,9 +577,22 @@
       "edward-cooper-newcastle-united-1865",
       "tom-curry-1865",
       "tommy-booth-newcastle-united-1865",
-      "george-pyke-1865"
+      "george-pyke-1865",
+      "tommy-ball-1900",
+      "jack-wilson-1897",
+      "curtis-booth-1891",
+      "bob-hutchinson-1894",
+      "alex-rainnie-1891",
+      "billy-kettle-1898",
+      "billy-newton-1893",
+      "alfie-hagan-newcastle-united-1865",
+      "tommy-henderson-1902",
+      "jimmy-mckechnie-newcastle-united-1865",
+      "alex-ramsay-1899",
+      "albert-spilsbury-1894",
+      "chris-swan-1900"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "newton-heath",
@@ -767,9 +816,16 @@
       "alfred-smith-west-bromwich-albion-1865",
       "alf-bentley-1865",
       "fred-morris-1893",
-      "howard-gregory-west-bromwich-albion-1865"
+      "howard-gregory-west-bromwich-albion-1865",
+      "andy-smith-1890",
+      "tommy-magee-1899",
+      "len-moorwood-1888",
+      "arthur-cook-1865",
+      "roland-james-1897",
+      "harry-arch-1894",
+      "arthur-swift-1865"
     ],
-    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm"
+    "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "burslem-port-vale",
@@ -840,9 +896,17 @@
       "walker-hampson-1889",
       "tommy-sampy-1899",
       "ted-richardson-south-shields-1902",
-      "harry-higginbotham-1894"
+      "harry-higginbotham-1894",
+      "harry-woods-1890",
+      "jack-smith-south-shields-1865",
+      "willis-walker-1892",
+      "ernie-young-1892",
+      "george-smith-south-shields-1865",
+      "bill-hopkins-1888",
+      "james-soulsby-1897",
+      "alf-maitland-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "clapton-orient",
@@ -854,9 +918,17 @@
       "fred-parker-1886",
       "jimmy-hugall-1865",
       "john-townrow-clapton-orient-1901",
-      "tommy-bowyer-1902"
+      "tommy-bowyer-1902",
+      "jack-chapman-1895",
+      "jack-forrest-clapton-orient-1865",
+      "joe-ing-1890",
+      "sidney-leggett-1897",
+      "joe-nicholls-clapton-orient-1865",
+      "sam-tonner-clapton-orient-1865",
+      "jack-tonner-clapton-orient-1865",
+      "harry-smith-clapton-orient-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "stockport-county",
@@ -865,9 +937,16 @@
       "harry-hardy-stockport-county-1895",
       "denis-bullough-1895",
       "jimmy-mitton-stockport-county-1890",
-      "joseph-birds-stockport-county-1887"
+      "joseph-birds-stockport-county-1887",
+      "tom-brennan-stockport-county-1865",
+      "thomas-catlow-1892",
+      "charlie-danskin-1893",
+      "westby-heath-1891",
+      "fred-garratt-stockport-county-1865",
+      "joseph-graham-stockport-county-1865",
+      "albert-waterall-stockport-county-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "tottenham-hotspur",
@@ -903,9 +982,17 @@
       "fred-howe-1895",
       "dick-parker-1894",
       "fred-hawley-1890",
-      "george-chaplin-coventry-city-1888"
+      "george-chaplin-coventry-city-1888",
+      "gilbert-kemp-1888",
+      "louis-binks-1898",
+      "fred-gibson-1888",
+      "alf-sheldon-coventry-city-1865",
+      "jimmy-dougall-coventry-city-1865",
+      "charlie-copeland-1892",
+      "benny-robinson-coventry-city-1865",
+      "reg-dalton-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "stoke",
@@ -947,9 +1034,22 @@
       "teddy-king-1865",
       "harry-king-leicester-fosse-1886",
       "george-douglas-leicester-fosse-1893",
-      "ernest-bacon-1896"
+      "ernest-bacon-1896",
+      "jim-macauley-1889",
+      "tom-smith-1900",
+      "chris-duffy-1884",
+      "shirley-hubbard-1865",
+      "jimmy-harrold-1865",
+      "norman-whitfield-1865",
+      "herbert-bown-1865",
+      "billy-barrett-leicester-fosse-1865",
+      "ernie-walker-1889",
+      "sid-harrold-1895",
+      "billy-thomson-leicester-fosse-1865",
+      "hugh-richmond-1895",
+      "walter-currie-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "nottingham-forest",
@@ -957,9 +1057,20 @@
       "ben-shearman-1884",
       "harry-bedford-blackpool-1899",
       "fred-parker-1893",
-      "joshua-johnson-1884"
+      "joshua-johnson-1884",
+      "jack-armstrong-1865",
+      "fred-banks-1865",
+      "joseph-orme-1884",
+      "john-derrick-1865",
+      "joe-mills-nottingham-forest-1865",
+      "horace-hart-1894",
+      "laurence-stapleton-1893",
+      "jack-lythgoe-1892",
+      "bertie-davis-1897",
+      "jack-spaven-nottingham-forest-1865",
+      "percy-barratt-nottingham-forest-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "lincoln-city",
@@ -1007,9 +1118,29 @@
       "pip-rippon-1888",
       "frank-martin-1865",
       "wally-battiste-1892",
-      "albert-smith-grimsby-town-1887"
+      "albert-smith-grimsby-town-1887",
+      "george-affleck-1888",
+      "martin-spendiff-1865",
+      "walter-bird-1891",
+      "ernie-brooks-1892",
+      "william-broom-1895",
+      "ridley-burton-1893",
+      "john-clarke-grimsby-town-1865",
+      "sidney-dawson-1893",
+      "james-duke-grimsby-town-1865",
+      "martin-golightly-1891",
+      "ernie-gray-1894",
+      "gus-huxford-1865",
+      "walter-jennings-1897",
+      "david-kenny-1865",
+      "grant-mceachran-1894",
+      "alfred-thompson-grimsby-town-1891",
+      "arthur-wainwright-1894",
+      "william-welsh-grimsby-town-1865",
+      "ernie-whitchurch-1865",
+      "george-gray-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "rotherham-county",
@@ -1019,9 +1150,16 @@
       "joe-lees-lincoln-city-1892",
       "philip-bratley-rotherham-county-1880",
       "albert-pape-1897",
-      "robert-frith-1892"
+      "robert-frith-1892",
+      "bill-stanton-1890",
+      "sammy-lamb-1885",
+      "jimmy-branston-1894",
+      "herbert-lounds-1889",
+      "hedley-bailey-rotherham-county-1865",
+      "william-chambers-1900",
+      "frank-mckenzie-1896"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "millwall-athletic",
@@ -1030,9 +1168,14 @@
       "james-hodge-1891",
       "richard-hill-millwall-athletic-1893",
       "walter-davis-1888",
-      "jim-mcalpine-1887"
+      "jim-mcalpine-1887",
+      "bert-hall-1882",
+      "william-voisey-1891",
+      "richard-hill-1893",
+      "douglas-thomson-1891",
+      "joe-wilson-1883"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "crystal-palace",
@@ -1044,16 +1187,57 @@
       "dusty-rhodes-1882",
       "billy-middleton-1893",
       "john-whibley-1892",
-      "ben-bateman-1892"
+      "ben-bateman-1892",
+      "jack-alderson-1891",
+      "tommy-barber-1888",
+      "cyril-smith-1893",
+      "phil-bates-1897",
+      "albert-feebery-1889",
+      "ernie-rhodes-1888",
+      "dick-cracknell-crystal-palace-1865",
+      "albert-green-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "queens-park-rangers",
     "players": [
-      "archie-mitchell-1885"
+      "archie-mitchell-1885",
+      "len-hill-1899",
+      "joe-merrick-queens-park-rangers-1865",
+      "harry-gould-queens-park-rangers-1865",
+      "ted-price-queens-park-rangers-1883",
+      "fred-berry-queens-park-rangers-1865",
+      "ben-marsden-queens-park-rangers-1865",
+      "joe-wingrove-1865",
+      "fred-blackman-queens-park-rangers-1865",
+      "harry-pullen-1865",
+      "joseph-wilde-1865",
+      "isaac-haggan-queens-park-rangers-1865",
+      "fred-watts-queens-park-rangers-1865",
+      "george-wodehouse-queens-park-rangers-1865",
+      "john-baldock-queens-park-rangers-1865",
+      "tom-mcgovern-1888",
+      "mick-obrien-1893",
+      "jack-broster-1865",
+      "chris-ramsay-queens-park-rangers-1865",
+      "bert-middlemiss-queens-park-rangers-1865",
+      "alf-whyman-1865",
+      "george-fox-queens-park-rangers-1865",
+      "albert-chester-queens-park-rangers-1865",
+      "david-donald-queens-park-rangers-1865",
+      "jimmy-birch-1865",
+      "jack-smith-queens-park-rangers-1865",
+      "roy-faulkner-1897",
+      "jack-manning-rotherham-county-1886",
+      "harry-pidgeon-queens-park-rangers-1865",
+      "tommy-cain-queens-park-rangers-1865",
+      "billy-thompson-1865",
+      "william-sutch-queens-park-rangers-1865",
+      "jimmy-miller-queens-park-rangers-1865",
+      "walter-lowe-queens-park-rangers-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (the Wikipedia 1919-20 season page with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "swindon-town",
@@ -1063,9 +1247,13 @@
       "bob-jefferson-swindon-town-1882",
       "billy-batty-1886",
       "tober-weston-1888",
-      "george-travers-1888"
+      "george-travers-1888",
+      "harold-fleming-1887",
+      "frank-alford-1901",
+      "matty-lochhead-1884",
+      "harry-kay-swindon-town-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "southampton",
@@ -1119,9 +1307,14 @@
     "players": [
       "arthur-knight-portsmouth-1887",
       "james-armstrong-1892",
-      "shirley-abbott-1889"
+      "shirley-abbott-1889",
+      "joseph-armstrong-1892",
+      "frank-stringfellow-1888",
+      "ernie-thompson-1892",
+      "ed-robson-1890",
+      "ted-watson-1895"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "bristol-rovers",
@@ -1133,9 +1326,13 @@
       "ellis-crompton-1886",
       "percival-whitton-1892",
       "stephen-sims-bristol-rovers-1895",
-      "billy-palmer-bristol-rovers-1888"
+      "billy-palmer-bristol-rovers-1888",
+      "david-harvie-bristol-rovers-1865",
+      "joe-griffiths-bristol-rovers-1865",
+      "george-davison-1890",
+      "tom-brandon-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "luton-town",
@@ -1147,17 +1344,22 @@
       "syd-hoar-luton-town-1895",
       "john-dunn-sheffield-wednesday-1888",
       "arthur-roe-1892",
-      "allan-mathieson-1897"
+      "allan-mathieson-1897",
+      "percy-summers-1889",
+      "tom-parker-1893"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "newport-county",
     "players": [
       "ernie-edwards-1892",
-      "jimmy-hindmarsh-1885"
+      "jimmy-hindmarsh-1885",
+      "ted-collins-1882",
+      "william-devlin-1891",
+      "billy-gaughan-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "southend-united",
@@ -1165,9 +1367,12 @@
       "bob-reid-1887",
       "heneage-wileman-1888",
       "dick-upex-1892",
-      "len-hill-1899"
+      "len-hill-1899",
+      "jimmy-evans-1894",
+      "john-bollington-1886",
+      "frank-burrill-1892"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "brentford",
@@ -1196,9 +1401,30 @@
       "abel-lee-new-brompton-1884",
       "jimmy-kennedy-new-brompton-1883",
       "john-joyce-new-brompton-1877",
-      "david-chalmers-new-brompton-1891"
+      "david-chalmers-new-brompton-1891",
+      "alf-bluer-new-brompton-1865",
+      "billy-bower-new-brompton-1865",
+      "jack-branfield-new-brompton-1865",
+      "robert-buchanan-new-brompton-1865",
+      "bill-cartwright-new-brompton-1865",
+      "harry-dawson-new-brompton-1865",
+      "syd-gore-new-brompton-1865",
+      "joseph-griffiths-new-brompton-1865",
+      "cornelius-john-new-brompton-1865",
+      "harry-lee-new-brompton-1865",
+      "tom-leslie-new-brompton-1865",
+      "jack-mahon-new-brompton-1865",
+      "donald-mccormick-new-brompton-1865",
+      "bert-nash-new-brompton-1865",
+      "john-neil-new-brompton-1865",
+      "len-ramsell-new-brompton-1865",
+      "trevett-read-new-brompton-1865",
+      "alex-redpath-new-brompton-1865",
+      "alex-steel-new-brompton-1865",
+      "bobby-steel-new-brompton-1865",
+      "arthur-wood-new-brompton-1865"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (the Wikipedia 1919-20 season page with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "reading",
@@ -1206,9 +1432,15 @@
       "alex-christie-1896",
       "jimmy-carr-1893",
       "len-andrews-reading-1888",
-      "george-getgood-reading-1892"
+      "george-getgood-reading-1892",
+      "hugh-lester-1891",
+      "fred-bartholomew-1885",
+      "joe-bailey-1890",
+      "sidney-crawford-1887",
+      "jack-smith-1885",
+      "archie-gomm-1897"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
   {
     "club": "darlington",
@@ -1220,8 +1452,11 @@
       "percy-sutcliffe-1889",
       "andy-greig-1893",
       "hughie-dickson-1895",
-      "dick-healey-darlington-1889"
+      "dick-healey-darlington-1889",
+      "george-malcolm-1889",
+      "david-taylor-1889",
+      "william-kirsop-1891"
     ],
-    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
+    "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   }
 ]
