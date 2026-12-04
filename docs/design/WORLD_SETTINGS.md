@@ -341,7 +341,10 @@ Order for the next lanes: W-01 and W-02 together, W-03, W-04, W-05, then W-06 an
 after W-03, W-11 after W-03, W-09 and W-10, W-12, then GB. Data lanes (the F6 track) keep coding ACT-01's 40 uncoded V
 events in parallel: each coded event widens what Living History can vote.
 
-## 11. Open questions for the producer (recommended answer first)
+## 11. Questions, answered (D63, producer 2026-12-04)
+
+**Answers:** 1-9 as recommended below; **10: GB-1 now**, built alongside W-01..W-07 without waiting for the pilot pack
+(the chain W-01, W-02, W-03, W-04, W-05, W-07, then W-13; GB-2..4 still one per pack).
 
 1. **Historical and the GB career.** In Historical, is the governing-body seat ceremonial (the vote is shown, the sourced date holds)?
    *Recommended: yes.* The alternative (the player really changes history) is Living History by another name.

@@ -16,6 +16,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
 | TR-IND (D60 P5): individual training on the TR-2 grid — a man's own work for N weeks (sprints, ball practice, rest a weak leg, walking cure), forecast in words + stars, limits; AI the same | BOOK3PRO | `b3/TR-IND` | 2026-12-04 |
+## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
+| Card | Goal | Model | Needs |
+|---|---|---|---|
+| W-01 | World mode key and presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | Sonnet | none |
+| W-02 | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
+| W-03..W-05, W-07 | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
+| W-13 | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
+
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
