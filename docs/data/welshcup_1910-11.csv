@@ -1,0 +1,50 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP0,,llanelly,merthyr-town,0,8,,,https://www.rsssf.org/tablesw/wal1911.html;Merthyr Town is not in the printed Preliminary Round (it next appears in Round 1): printed progression gap kept
+RP0,,aberdare-athletic,ton-pentre,0,3,,,https://www.rsssf.org/tablesw/wal1911.html
+RP0,,mardy,cardiff-city,0,1,,,https://www.rsssf.org/tablesw/wal1911.html
+RP0,,tredegar,cardiff-corinthians,3,1,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,bagillt,flint,0,1,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,denbigh,mold-town,1,11,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,summerhill-victoria,brymbo-victoria,1,3,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,johnstown,summerhill,2,1,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,cwm-parc,ton-pentre,2,9,,,https://www.rsssf.org/tablesw/wal1911.html
+RP1,,tredegar,cardiff-city,1,4,,,https://www.rsssf.org/tablesw/wal1911.html;Cardiff City is not in the printed Round 1 (it next appears in Round 2): printed progression gap kept
+R1,,rhyl-1900,llandudno-amateurs,0,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,mold-town,greenfield,8,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,flint,buckley-engineers,3,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,rhos-rangers,johnstown,3,2,,,https://www.rsssf.org/tablesw/wal1911.html;printed note: Rhos disqualified after protest
+R1,,brymbo-victoria,ruabon,1,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,ironbridge-united,wellington-st-georges,2,4,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,7th-royal-welsh-fusiliers-newtown,aberystwyth-town,2,2,,,"https://www.rsssf.org/tablesw/wal1911.html;away printed ""Aberysthwyth Town"", read as Aberystwyth Town"
+R1,,llanfyllin,royal-welsh-warehouse-newtown,8,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R1,,ton-pentre,merthyr-town,2,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R1r,,7th-royal-welsh-fusiliers-newtown,aberystwyth-town,4,2,,,"https://www.rsssf.org/tablesw/wal1911.html;away printed ""Aberysthwyth Town"", read as Aberystwyth Town"
+R2,,llandudno-amateurs,carnarvon-united,2,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,mold-town,flint,5,1,,,https://www.rsssf.org/tablesw/wal1911.html;printed note: also reported 2-1
+R2,,johnstown,brymbo-victoria,2,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,whitchurch,wellington-st-georges,8,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,northern-nomads,saltney,3,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,llanfyllin,7th-royal-welsh-fusiliers-newtown,1,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,llandrindod-wells-fc,llanidloes,1,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R2,,cardiff-city,ton-pentre,2,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R2r,,llandudno-amateurs,carnarvon-united,2,2,,,https://www.rsssf.org/tablesw/wal1911.html;printed note: also reported 1-1
+R2r,,llanfyllin,7th-royal-welsh-fusiliers-newtown,3,4,,,https://www.rsssf.org/tablesw/wal1911.html
+R2r,,cardiff-city,ton-pentre,0,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R2r2,,llandudno-amateurs,carnarvon-united,5,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,bangor,llandudno-amateurs,3,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,connahs-quay-and-shotton,northern-nomads,3,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,oswestry-united,druids,2,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,ton-pentre,treharris,5,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,chester,mold-town,1,1,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,whitchurch,johnstown,2,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,wrexham,chirk,9,0,,,https://www.rsssf.org/tablesw/wal1911.html
+R3,,llandrindod-wells-fc,7th-royal-welsh-fusiliers-newtown,1,3,,,https://www.rsssf.org/tablesw/wal1911.html
+R3r,,chester,mold-town,0,2,,,https://www.rsssf.org/tablesw/wal1911.html
+R3r,,whitchurch,johnstown,1,2,,,https://www.rsssf.org/tablesw/wal1911.html
+QF,,mold-town,wrexham,0,2,,,https://www.rsssf.org/tablesw/wal1911.html
+QF,,oswestry-united,ton-pentre,1,0,,,https://www.rsssf.org/tablesw/wal1911.html
+QF,,7th-royal-welsh-fusiliers-newtown,johnstown,2,4,,,https://www.rsssf.org/tablesw/wal1911.html
+QF,,connahs-quay-and-shotton,bangor,5,1,,,https://www.rsssf.org/tablesw/wal1911.html
+SF,,connahs-quay-and-shotton,johnstown,1,0,,Wrexham,https://www.rsssf.org/tablesw/wal1911.html
+SF,,wrexham,oswestry-united,4,0,,Wrexham,https://www.rsssf.org/tablesw/wal1911.html
+F,1911-04-17,wrexham,connahs-quay-and-shotton,6,0,3000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1911.html

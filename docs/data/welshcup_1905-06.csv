@@ -1,0 +1,25 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP1,,llanbradach,rogerstone,4,1,,,https://www.rsssf.org/tablesw/wal1906.html
+R1,,treharris,llanbradach,3,2,,,https://www.rsssf.org/tablesw/wal1906.html
+R1,,newport,hafod,0,2,,,https://www.rsssf.org/tablesw/wal1906.html
+R2,,aberystwyth-town,welshpool,,,,,https://www.rsssf.org/tablesw/wal1906.html;printed o/w (walkover); Welshpool advance
+R2,,hafod,treharris,0,5,,,https://www.rsssf.org/tablesw/wal1906.html
+R3,,wrexham,druids,3,0,,,https://www.rsssf.org/tablesw/wal1906.html
+R3,,oswestry-united,welshpool,6,0,,,https://www.rsssf.org/tablesw/wal1906.html
+R3,,whitchurch,shrewsbury-town,1,1,,,https://www.rsssf.org/tablesw/wal1906.html
+R3,,chirk,colwyn-bay-fc,,,,,https://www.rsssf.org/tablesw/wal1906.html;printed w/o (walkover); Chirk advance
+R3,,broughton-united,bangor,,,,,https://www.rsssf.org/tablesw/wal1906.html;printed w/o (walkover); Broughton United advance
+R3,,rhyl-1900,chester,,,,,https://www.rsssf.org/tablesw/wal1906.html;printed w/o (walkover); Rhyl advance
+R3,,wellington-town,llandrindod-wells-fc,,,,,https://www.rsssf.org/tablesw/wal1906.html;printed w/o (walkover); Wellington Town advance
+R3,,treharris,aberdare-athletic,6,4,,,https://www.rsssf.org/tablesw/wal1906.html
+R3r,,whitchurch,shrewsbury-town,0,0,,,https://www.rsssf.org/tablesw/wal1906.html
+R3r2,,whitchurch,shrewsbury-town,1,0,,,https://www.rsssf.org/tablesw/wal1906.html
+QF,,wrexham,broughton-united,3,1,,,https://www.rsssf.org/tablesw/wal1906.html
+QF,,wellington-town,rhyl-1900,3,2,,,https://www.rsssf.org/tablesw/wal1906.html
+QF,,chirk,oswestry-united,0,1,,,https://www.rsssf.org/tablesw/wal1906.html
+QF,,treharris,whitchurch,2,2,,,https://www.rsssf.org/tablesw/wal1906.html
+QFr,,treharris,whitchurch,0,1,,,https://www.rsssf.org/tablesw/wal1906.html
+SF,,wellington-town,oswestry-united,2,2,,Chirk,https://www.rsssf.org/tablesw/wal1906.html
+SF,,wrexham,whitchurch,1,2,,Oswestry,https://www.rsssf.org/tablesw/wal1906.html
+SFr,,wellington-town,oswestry-united,1,0,,Chirk,https://www.rsssf.org/tablesw/wal1906.html
+F,1906-04-16,wellington-town,whitchurch,3,2,4000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1906.html;attendance from the staged final event (List of Welsh Cup finals); RSSSF prints none
