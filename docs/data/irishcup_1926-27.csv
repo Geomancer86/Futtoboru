@@ -1,0 +1,14 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,queens-island,2,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,cliftonville,linfield,3,0,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,crusaders-fc,distillery,3,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,larne,glentoran,5,2,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,linfield-rangers,barn,4,0,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,newry-town,ards,1,2,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+R1,,portadown,glenavon,3,4,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+QF,,belfast-celtic,linfield-rangers,4,0,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+QF,,glenavon,ards,1,2,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+QF,,larne,crusaders-fc,1,2,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup; Cliftonville drew a bye (page lists Cliftonville with no opponent)
+SF,,ards,belfast-celtic,3,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+SF,,cliftonville,crusaders-fc,4,2,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup
+F,1927-03-26,ards,cliftonville,3,2,,"The Oval, Belfast","https://en.wikipedia.org/wiki/1926%E2%80%9327_Irish_Cup; page: McGee (2), McIlreavy for Ards; Mortishead, Hughes for Cliftonville; referee J.B. Stark; crowd not printed"

@@ -1,0 +1,24 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ards,glentoran-ii,2,3,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,belfast-celtic,larne,4,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,belfast-celtic-ii,derry-city,3,3,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,distillery,coleraine,5,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,glenavon,linfield,9,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,glentoran,cliftonville,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,newry-town,bangor-ni,3,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1,,portadown,ballymena-united-fc,3,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1r,,cliftonville,glentoran,1,2,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1r,,derry-city,belfast-celtic-ii,0,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+R1r2,,belfast-celtic-ii,derry-city,1,3,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QF,,belfast-celtic,newry-town,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QF,,glentoran,derry-city,0,4,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QF,,glentoran-ii,distillery,3,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QF,,linfield,portadown,0,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QFr,,newry-town,belfast-celtic,1,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QFr,,linfield,portadown,3,1,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QFr2,,belfast-celtic,newry-town,0,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+QFr3,,newry-town,belfast-celtic,1,5,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+SF,,derry-city,glentoran-ii,3,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+SF,,linfield,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup
+F,1936-04-04,linfield,derry-city,0,0,22000,"Celtic Park, Belfast",https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup; page: referee J. Thompson (Northumberland)
+Fr,1936-04-08,linfield,derry-city,2,1,14000,"Celtic Park, Belfast","https://en.wikipedia.org/wiki/1935%E2%80%9336_Irish_Cup; page: Baird 53, McCormick 93 for Linfield (after extra time); Kelly 10 for Derry City; referee J. Thompson (Northumberland)"

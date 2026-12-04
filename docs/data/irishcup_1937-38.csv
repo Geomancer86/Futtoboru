@@ -1,0 +1,24 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ballymena-united-fc,linfield,3,2,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,belfast-celtic,portadown,3,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,cliftonville,derry-city,2,7,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,crusaders-fc,glentoran,1,2,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,glenavon,distillery,1,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,larne,bangor-ni,0,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1,,linfield-swifts,coleraine,2,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup; printed 'Linfield Swifts' (its link goes to Linfield F.C.)
+R1,,newry-town,ards,3,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+R1r,,distillery,glenavon,1,6,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QF,,bangor-ni,linfield-swifts,2,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QF,,belfast-celtic,ballymena-united-fc,0,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QF,,derry-city,newry-town,2,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QF,,glentoran,glenavon,1,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QFr,,ballymena-united-fc,belfast-celtic,0,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QFr,,glenavon,glentoran,0,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QFr2,,belfast-celtic,ballymena-united-fc,1,0,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+QFr2,,glentoran,glenavon,2,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+SF,,bangor-ni,derry-city,2,2,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+SF,,belfast-celtic,glentoran,1,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+SFr,,bangor-ni,derry-city,3,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+SFr,,belfast-celtic,glentoran,3,1,,,https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup
+F,1938-04-09,belfast-celtic,bangor-ni,0,0,12000,"Solitude, Belfast",https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup; page: no scorers; referee T. Thompson (Northumberland)
+Fr,1938-05-07,belfast-celtic,bangor-ni,2,0,10000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1937%E2%80%9338_Irish_Cup; page: McAlinden 14, Bruce 25; referee R. A. Mortimer (Huddersfield)"
