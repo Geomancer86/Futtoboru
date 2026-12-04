@@ -8,7 +8,7 @@ R1,1911-01-14,stoke,ardwick,1,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9
 R1,1911-01-14,watford,barnsley,0,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R1,1911-01-14,blackburn-rovers,southend-united,5,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R1,1911-01-14,sheffield-wednesday,coventry-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
-R1,1911-01-14,bolton-wanderers,chesterfield-fc,0,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
+R1,1911-01-14,bolton-wanderers,chesterfield-town,0,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup NOTE PM: id chesterfield-town (the 1867 club; chesterfield-fc is the 1919 club, R-329)
 R1,1911-01-14,grimsby-town,croydon-common,3,0,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup;match void (printed)
 R1R,1911-01-18,grimsby-town,croydon-common,8,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R1,1911-01-14,wolverhampton-wanderers,accrington-stanley,2,0,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
@@ -54,7 +54,7 @@ R2R,1911-02-08,coventry-city,brighton-and-hove-albion,2,0,,,SRC:https://en.wikip
 R2,1911-02-04,newton-heath,aston-villa,2,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R2,1911-02-04,bradford-city,norwich-city,2,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R2,1911-02-04,hull-city,oldham-athletic,1,0,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
-R2,1911-02-04,chelsea,chesterfield-fc,4,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
+R2,1911-02-04,chelsea,chesterfield-town,4,1,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup NOTE PM: id chesterfield-town (the 1867 club; chesterfield-fc is the 1919 club, R-329)
 R3,1911-02-25,darlington,swindon-town,0,3,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R3,1911-02-25,burnley,coventry-city,5,0,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup
 R3,1911-02-25,wolverhampton-wanderers,chelsea,0,2,,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_FA_Cup

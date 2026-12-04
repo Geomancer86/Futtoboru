@@ -177,7 +177,7 @@
       "david-howie-1865",
       "john-allan-1865-4",
       "andy-cunningham-1865",
-      "bobby-templeton-1865-2"
+      "bobby-templeton-1880"
     ],
     "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/191009171.html (one sampled match; not a full-season squad)."
   },
@@ -186,7 +186,7 @@
     "ground": "ibrox-park-1887",
     "players": [
       "herbert-lock-1865",
-      "george-law-1865",
+      "george-law-1885",
       "andrew-richmond-1865-2",
       "james-galt-1865",
       "george-chapman-1865",
@@ -374,7 +374,7 @@
       "robert-kennedy-1865",
       "william-smith-1865-9",
       "alex-gibb-1865",
-      "james-morton-1865-2",
+      "james-morton-1885",
       "john-rodger-1865",
       "john-fleming-1865-2",
       "david-ferguson-1865",
@@ -486,7 +486,7 @@
       "george-hunter-1865-2",
       "bill-renneville-1865",
       "jimmy-jones-1865",
-      "horace-henshall-1865",
+      "horace-henshall-1889",
       "clem-stephenson-1865",
       "brendel-anstey-1865",
       "billy-gerrish-1865",
@@ -636,7 +636,7 @@
       "peter-logan-1865",
       "james-speirs-1886",
       "frank-orourke-1865",
-      "archie-devine-1865",
+      "archie-devine-1886",
       "frank-thompson-1885",
       "bob-torrance-1865",
       "harry-maskrey-1865",
@@ -828,8 +828,8 @@
   {
     "club": "sheffield-united",
     "players": [
-      "joe-lievesley-1865",
-      "bob-benson-1865",
+      "joe-lievesley-1883",
+      "bob-benson-1883",
       "joe-brooks-1865",
       "bill-brelsford-1865",
       "bernard-wilkinson-1878",
@@ -1031,9 +1031,15 @@
       "john-cowell-sunderland-1865",
       "george-holley-1885",
       "george-bridgett-sunderland-1865",
-      "albert-milton-1865"
+      "albert-milton-1865",
+      "arthur-bridgett-1865",
+      "francis-cuggy-1889",
+      "jimmy-gemmell-1880",
+      "gavin-jarvie-1865",
+      "ernest-hodkin-1890",
+      "dick-healey-1889"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3862, https://www.lfchistory.net/games/3865"
+    "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3862, https://www.lfchistory.net/games/3865 R-549: men a fetched page places at this club in 1910-11 (Wikidata P54 full statements with a span covering the season); not a full squad."
   },
   {
     "club": "royal-arsenal",
@@ -1313,7 +1319,7 @@
       "harry-swift-burnley-1865",
       "billy-watson-1865",
       "john-morley-1865",
-      "benny-green-1865",
+      "benny-green-1883",
       "billy-lomas-1865",
       "charlie-bates-1865",
       "jack-harris-1865",

@@ -203,3 +203,25 @@ See the "short:" lines above. Liverpool: own men not re-added (26 and 27 already
 - 1911-12 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
 - 1912-13 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
 - 1913-14 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+
+## Fold (R-549, 2026-12-04)
+- `incoming/R-549/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 312 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1911-12/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1912-13/squads.json`: 34 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1913-14/squads.json`: 32 new, 0 identical, 6 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1910-11/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `tottenham-hotspur` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)

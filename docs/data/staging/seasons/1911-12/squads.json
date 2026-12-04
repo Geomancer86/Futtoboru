@@ -36,7 +36,7 @@
       "david-ferguson-1865",
       "andrew-smith-1865",
       "william-lawson-1865-2",
-      "james-morton-1865-2",
+      "james-morton-1885",
       "patrick-dougan-1865"
     ],
     "notes": "R-83: men printed in the St Bernards line-up on https://www.londonhearts.com/scores/games/191108151.html (one sampled match; not a full-season squad)."
@@ -174,7 +174,7 @@
       "james-cunningham-1865-2",
       "andy-cunningham-1865",
       "matthew-shortt-1865",
-      "bobby-templeton-1865-2",
+      "bobby-templeton-1880",
       "william-johnston-1865-3",
       "alex-steel-1865",
       "robert-anderson-1865-3",
@@ -273,7 +273,7 @@
     "ground": "ibrox-park-1887",
     "players": [
       "herbert-lock-1865",
-      "george-law-1865",
+      "george-law-1885",
       "robert-campbell-1865-3",
       "jimmy-gordon-1865",
       "james-galt-1865",
@@ -484,7 +484,7 @@
       "harry-leese-1865",
       "john-lenaghan-1865",
       "bill-nixon-1865",
-      "jack-peart-1865",
+      "jack-peart-1888",
       "tom-revill-1865",
       "alf-smith-1865-2",
       "william-smith-1865-10"
@@ -568,7 +568,7 @@
       "joe-walters-1865",
       "charlie-wallace-1865",
       "joe-bache-1865",
-      "horace-henshall-1865",
+      "horace-henshall-1889",
       "clem-stephenson-1865",
       "albert-hall-1865",
       "brendel-anstey-1865",
@@ -1050,9 +1050,15 @@
       "ernie-newman-1865",
       "billy-minter-1865",
       "bert-middlemiss-1865",
-      "tom-mason-1865"
+      "tom-mason-1865",
+      "fred-webster-tottenham-hotspur-1887",
+      "fred-wilkes-1865",
+      "jack-curtis-1865",
+      "john-joyce-1865",
+      "charlie-brittain-tottenham-hotspur-1887",
+      "charlie-rance-1889"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3893, https://www.lfchistory.net/games/3911"
+    "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3893, https://www.lfchistory.net/games/3911 R-549: men a fetched page places at this club in 1911-12 (Wikidata P54 full statements with a span covering the season); not a full squad."
   },
   {
     "club": "preston-north-end",
@@ -1087,15 +1093,25 @@
       "john-scott-newcastle-united-1865",
       "frank-hudspeth-1890",
       "tommy-lowes-1865",
-      "andrew-anderson-1865"
+      "andrew-anderson-1865",
+      "colin-veitch-1865",
+      "tadger-stewart-1865",
+      "tony-whitson-1865",
+      "jack-carr-1865",
+      "scott-duncan-newcastle-united-1865",
+      "albert-shepherd-1885",
+      "john-mctavish-1885",
+      "george-jobey-1865",
+      "arthur-metcalf-1889",
+      "bob-hewison-1889"
     ],
-    "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3897, https://www.lfchistory.net/games/3917"
+    "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3897, https://www.lfchistory.net/games/3917 R-549: men a fetched page places at this club in 1911-12 (Wikidata P54 full statements with a span covering the season); not a full squad."
   },
   {
     "club": "sheffield-united",
     "players": [
-      "joe-lievesley-1865",
-      "bob-benson-1865",
+      "joe-lievesley-1883",
+      "bob-benson-1883",
       "joshua-smith-1865",
       "bill-brelsford-1865",
       "ted-wagstaffe-1865",
@@ -1143,7 +1159,7 @@
       "dickie-bond-1865",
       "peter-logan-1865",
       "frank-orourke-1865",
-      "archie-devine-1865",
+      "archie-devine-1886",
       "frank-thompson-1865",
       "martin-spendiff-1865",
       "bob-campbell-1865",

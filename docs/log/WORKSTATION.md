@@ -1153,3 +1153,4 @@
 - 2026-12-04 · MERGE (research) · R-547 @ 66fb2a64 · Southern League tables + Welsh Cup 1905-15, 40 final-date corrections (validate 0 errors, validate.py 0); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-548 @ b1d7424e · Irish 1910-15 + clubs (validate 0 errors, validate.py 0, pytest subset 103); branch deleted (D49). CLAIM R-550 Welsh clubs, R-551 open conflicts.
 - 2026-12-04 · MERGE (research) · R-550 @ 74288804 · 82 Welsh clubs + 3 links (validate 0 errors, validate.py 0, pytest subset 103); branch deleted (D49). CLAIM R-552 new countries 1905-15.
+- 2026-12-04 · MERGE (research) · R-549 @ 87947db2 · squads 1912-14 (312 men, 23 merges; 1910-11 Chesterfield id fixed to the 1867 club; validate 0 errors, validate.py 0, age check 0); branch deleted (D49). CLAIM R-553 births 1906-14.

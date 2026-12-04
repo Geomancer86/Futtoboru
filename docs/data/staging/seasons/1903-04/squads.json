@@ -174,7 +174,7 @@
       "archibald-crichton-1865",
       "lang-graham-1865",
       "james-mcleod-1865",
-      "james-blair-1865",
+      "james-blair-1883",
       "thomas-findlay-1865-2",
       "william-mcdonald-1865",
       "john-mcdonald-1865-2",
@@ -244,7 +244,7 @@
       "james-howie-1865",
       "bill-appleyard-1865",
       "ronald-orr-1865-2",
-      "bobby-templeton-1865-2",
+      "bobby-templeton-1880",
       "jock-rutherford-1884",
       "matt-kingsley-1865",
       "jim-tildesley-newcastle-united-1865",
@@ -561,7 +561,7 @@
       "walter-wigmore-1865-2",
       "charlie-athersmith-1865",
       "oakey-field-1865",
-      "benny-green-1865",
+      "benny-green-1883",
       "billy-jones-1865",
       "arthur-leonard-1865",
       "bob-mcroberts-1865",
@@ -800,7 +800,7 @@
       "billy-parker-sheffield-united-1865",
       "jimmy-donnelly-sheffield-united-1865",
       "frank-edgeley-sheffield-united-1865",
-      "alonzo-drake-1865"
+      "alonzo-drake-1884"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4189, https://www.lfchistory.net/games/4205). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "bramall-lane"

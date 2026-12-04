@@ -358,7 +358,7 @@
       "william-paterson-1865-4",
       "frank-heppinstall-1865",
       "james-dargue-1865-3",
-      "willis-rippon-1865",
+      "willis-rippon-1886",
       "alfred-smith-1865",
       "robert-mcneil-1865-2"
     ],
@@ -445,9 +445,12 @@
       "peter-mcguire-1865",
       "joe-spotiswood-1865",
       "len-wall-1865",
-      "william-wallace-1865-4"
+      "william-wallace-1865-4",
+      "teddy-hughes-ardwick-1865",
+      "james-cumming-1865",
+      "joe-spottiswood-1865"
     ],
-    "notes": "R-94: squad table of the Manchester City page (25 men; one more, 'Cumming', is printed with a surname only and left out); manager Ernest Mangnall; 13th in the First Division. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
+    "notes": "R-94: squad table of the Manchester City page (25 men; one more, 'Cumming', is printed with a surname only and left out); manager Ernest Mangnall; 13th in the First Division. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3975, https://www.lfchistory.net/games/3976",
     "ground": "hyde-road"
   },
   {
@@ -470,9 +473,14 @@
       "reg-boyne-1865",
       "archie-dyke-1865",
       "herby-smart-1865",
-      "charlie-slade-1865"
+      "charlie-slade-1865",
+      "sam-hardy-1865-2",
+      "bert-lyons-1865",
+      "tommy-weston-1865",
+      "samson-whittaker-1865",
+      "jimmy-leach-1865"
     ],
-    "notes": "R-94: partial text-named: the page has no squad table; scorers and the season's debutants as the page names them. Manager George Ramsay; 2nd in the First Division. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season",
+    "notes": "R-94: partial text-named: the page has no squad table; scorers and the season's debutants as the page names them. Manager George Ramsay; 2nd in the First Division. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3972, https://www.lfchistory.net/games/3991",
     "ground": "villa-park"
   },
   {
@@ -488,17 +496,53 @@
       "dick-lindley-1865",
       "bert-freeman-1885",
       "teddy-hodgson-1865",
-      "eddie-mosscrop-1892"
+      "eddie-mosscrop-1892",
+      "jerry-dawson-1888",
+      "levy-thorpe-burnley-1865",
+      "eddie-mosscrop-burnley-1892",
+      "bob-reid-burnley-1865",
+      "william-pickering-1894",
+      "willie-mclaren-burnley-1865",
+      "bert-freeman-1865",
+      "tommy-charlton-burnley-1865",
+      "bob-kelly-1893",
+      "jim-bellamy-burnley-1881",
+      "david-taylor-1884",
+      "ernest-bradshaw-1887",
+      "richard-tranter-1893",
+      "george-milligan-1891"
     ],
-    "notes": "R-94: partial: the Burnley XI that won the 1914 FA Cup final (25 April 1914, 1-0 v Liverpool, Freeman 58'); manager John Haworth, captain Tommy Boyle; assigned by the scorer. No Burnley season page fetched. Source: https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+    "notes": "R-94: partial: the Burnley XI that won the 1914 FA Cup final (25 April 1914, 1-0 v Liverpool, Freeman 58'); manager John Haworth, captain Tommy Boyle; assigned by the scorer. No Burnley season page fetched. Source: https://en.wikipedia.org/wiki/1914_FA_Cup_final R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3968, https://www.lfchistory.net/games/3985",
     "ground": "turf-moor"
   },
   {
     "club": "chelsea",
     "players": [
-      "harold-halse-1865"
+      "harold-halse-1865",
+      "walter-bettridge-1865",
+      "jimmy-sharp-1865",
+      "fred-taylor-1865",
+      "sam-downing-chelsea-1865",
+      "harry-ford-1865",
+      "bob-whittingham-1865",
+      "vivian-woodward-chelsea-1865",
+      "billy-bridgeman-1865",
+      "owen-marshall-1865",
+      "jack-harrow-1865",
+      "charlie-freeman-chelsea-1865",
+      "john-brown-chelsea-1865",
+      "george-hunter-chelsea-1865",
+      "alex-mcfarlane-1865",
+      "norman-fairgray-chelsea-1865",
+      "jimmy-turnbull-chelsea-1865",
+      "nils-middelboe-1865",
+      "max-woosnam-1865",
+      "jack-whitley-chelsea-1865",
+      "george-lake-1865",
+      "harold-brittan-1865",
+      "colin-hampton-1865"
     ],
-    "notes": "R-94: partial: the season page names only its top scorer Harold Halse (10 league goals); manager David Calderhead. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Chelsea_F.C._season",
+    "notes": "R-94: partial: the season page names only its top scorer Harold Halse (10 league goals); manager David Calderhead. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Chelsea_F.C._season R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3965, https://www.lfchistory.net/games/3986",
     "ground": "stamford-bridge"
   },
   {
@@ -524,9 +568,11 @@
       "thomas-elliott-1865",
       "ernie-islip-1865",
       "frank-mann-1865",
-      "bert-smith-1865"
+      "bert-smith-1865",
+      "sidney-james-1865",
+      "alonzo-drake-1884"
     ],
-    "notes": "R-94: squad at the start of the season as the page lists it (21 men; some printed with surname and initial only); manager Arthur Fairclough; 13th in the Second Division. Ted Davis, William McLaren and Billy Smith joined later and are not included. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
+    "notes": "R-94: squad at the start of the season as the page lists it (21 men; some printed with surname and initial only); manager Arthur Fairclough; 13th in the Second Division. Ted Davis, William McLaren and Billy Smith joined later and are not included. Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad.",
     "ground": "leeds-road"
   },
   {
@@ -548,7 +594,7 @@
       "harry-lowe-1865",
       "bob-mcdougall-1865",
       "donald-mckinlay-1865",
-      "arthur-metcalf-1865",
+      "arthur-metcalf-1889",
       "tom-miller-1865",
       "jimmy-nicholl-1865",
       "jack-parkinson-1865-2",
@@ -577,9 +623,17 @@
       "frank-knowles-1865",
       "george-travers-1865",
       "arthur-potts-1865",
-      "james-thomson-1865-6"
+      "james-thomson-1865-6",
+      "bobby-beale-1865",
+      "jimmy-hodge-1865",
+      "tommy-gipps-1865",
+      "mickey-hamill-1865",
+      "ezra-royals-1865",
+      "edward-hudson-1865",
+      "george-hunter-1865-2",
+      "dick-duckworth-1865"
     ],
-    "notes": "R-94: partial: the 1913-14 Manchester United page has no squad table; these twelve are the scorers in its match tables and the team-photo caption (Meredith). Manager John Bentley, chairman J. H. Davies; top scorer George Anderson (15). The page names no ground (Old Trafford since February 1910, staged ground). Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season",
+    "notes": "R-94: partial: the 1913-14 Manchester United page has no squad table; these twelve are the scorers in its match tables and the team-photo caption (Meredith). Manager John Bentley, chairman J. H. Davies; top scorer George Anderson (15). The page names no ground (Old Trafford since February 1910, staged ground). Source: https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3967, https://www.lfchistory.net/games/3993",
     "ground": "old-trafford"
   },
   {
@@ -919,5 +973,604 @@
       "weisz-ii-ferencvarosi-tc-1913-1865"
     ],
     "notes": "R-283: The runners-up of the 1913-14 Hungarian championship as the hu.wikipedia season page lists the players (squad paragraph plus the \"also played\" clause); Rumbold II, Schiller and Weisz II are printed without first names. Source: https://hu.wikipedia.org/wiki/1913%E2%80%931914-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "ernald-scattergood-1887",
+      "jack-atkin-1883",
+      "charlie-betts-derby-county-1865",
+      "tommy-barbour-1865",
+      "frank-buckley-derby-county-1865",
+      "billy-grimes-derby-county-1865",
+      "steve-bloomer-1874",
+      "harry-leonard-1865",
+      "horace-barnes-1865",
+      "ned-neve-derby-county-1865",
+      "robert-waugh-derby-county-1865",
+      "harry-walker-1865",
+      "dickie-reader-1865",
+      "jim-moore-derby-county-1865",
+      "reginald-callender-1865",
+      "ernie-scattergood-derby-county-1865",
+      "jack-hardman-1865",
+      "george-richards-1865-2",
+      "norman-fordham-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3958, https://www.lfchistory.net/games/3990"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "alfred-robinson-1865",
+      "bob-crompton-1865",
+      "arthur-cowell-1886",
+      "albert-walmsley-1865",
+      "percy-smith-blackburn-rovers-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
+      "danny-shea-1865",
+      "george-chapman-blackburn-rovers-1865",
+      "eddie-latheron-1887",
+      "joe-hodkinson-1865",
+      "walter-aitkenhead-1887",
+      "george-porteous-1865",
+      "johnny-orr-1865",
+      "jimmy-crabtree-1865",
+      "percy-dawson-blackburn-rovers-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3959, https://www.lfchistory.net/games/3977"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "joe-butler-1865",
+      "charlie-gladwin-1865",
+      "harry-ness-1865",
+      "willie-cringan-1865",
+      "bobby-best-1865",
+      "james-richardson-1865-2",
+      "george-holley-1885",
+      "bert-hobson-1865",
+      "harry-low-1865",
+      "jackie-mordue-sunderland-1865",
+      "leslie-scott-1865",
+      "albert-milton-1865",
+      "francis-cuggy-1889",
+      "billy-troughear-1865",
+      "dick-healey-1889"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3960, https://www.lfchistory.net/games/3979"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "frank-mitchell-everton-1865",
+      "william-stevenson-1865",
+      "val-harris-1865",
+      "billy-wareing-everton-1865",
+      "alan-grenyer-1865",
+      "george-beare-1865",
+      "frank-jefferies-1865",
+      "tommy-browell-everton-1865",
+      "frank-bradshaw-everton-1865",
+      "george-harrison-1865",
+      "tommy-fern-1865",
+      "tom-fleetwood-1865",
+      "harry-makepeace-everton-1865",
+      "bill-palmer-everton-1865",
+      "bobby-parker-1865",
+      "tommy-nuttall-1865",
+      "sam-chedgzoy-1865",
+      "joe-clennell-everton-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3961, https://www.lfchistory.net/games/3980"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "hubert-pearson-1865",
+      "joe-smith-west-bromwich-albion-1865",
+      "jesse-pennington-1883",
+      "frank-waterhouse-1865",
+      "fred-buck-1865-2",
+      "claude-jephcott-1865",
+      "fred-morris-1865",
+      "tommy-newall-1865",
+      "albert-lewis-west-bromwich-albion-1865",
+      "ben-shearman-1865",
+      "charlie-deacey-1865",
+      "alf-bentley-west-bromwich-albion-1865",
+      "sid-bowser-1865",
+      "arthur-swift-1865",
+      "amos-lloyd-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3962, https://www.lfchistory.net/games/3981"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "teddy-davison-1865",
+      "ted-worrall-1865",
+      "jimmy-spoors-1865",
+      "james-miller-sheffield-wednesday-1865",
+      "jimmy-campbell-sheffield-wednesday-1865",
+      "sam-kirkman-1865",
+      "ted-glennon-1865",
+      "jack-burkinshaw-1865",
+      "andrew-wilson-1879",
+      "george-robertson-sheffield-wednesday-1865",
+      "charles-brelsford-1865",
+      "tom-brittleton-1882",
+      "laurie-burkinshaw-1865",
+      "david-mclean-sheffield-wednesday-1865",
+      "jimmy-gill-1865",
+      "bob-mcskimming-1865",
+      "robert-mcgregor-1865",
+      "percy-wright-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3963, https://www.lfchistory.net/games/3982"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "john-edmondson-bolton-wanderers-1865",
+      "bert-baverstock-1865",
+      "jack-feebery-1865",
+      "bob-glendenning-bolton-wanderers-1865",
+      "jimmy-fay-bolton-wanderers-1865",
+      "joe-thomas-1865",
+      "alec-donaldson-1865",
+      "evan-jones-bolton-wanderers-1865",
+      "george-lillycrop-bolton-wanderers-1865",
+      "joe-smith-1889-2",
+      "ted-vizard-1865",
+      "walter-rowley-1865",
+      "ernie-whiteside-1865",
+      "tom-heslop-1865",
+      "edward-sidlow-1865",
+      "david-stokes-1865",
+      "harry-smith-bolton-wanderers-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3964, https://www.lfchistory.net/games/3983"
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "howard-matthews-1865",
+      "jimmy-hodson-1865",
+      "billy-cook-1865",
+      "hugh-moffat-oldham-athletic-1865",
+      "charlie-roberts-1865",
+      "david-wilson-1865-3",
+      "ollie-tummon-oldham-athletic-1865",
+      "joe-walters-oldham-athletic-1865",
+      "arthur-gee-1865",
+      "joe-donnachie-1885",
+      "arthur-dixon-oldham-athletic-1865",
+      "william-cope-1865-2",
+      "gilbert-kemp-1865",
+      "alf-toward-1865",
+      "george-woodger-1865",
+      "ted-taylor-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3966, https://www.lfchistory.net/games/3984"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "herbert-taylor-1865",
+      "fred-broadhurst-1888",
+      "tommy-rodway-preston-north-end-1865",
+      "edward-holdsworth-1865",
+      "william-henderson-preston-north-end-1865",
+      "jonathan-morley-preston-north-end-1865",
+      "freddie-osborn-preston-north-end-1865",
+      "alf-toward-preston-north-end-1865",
+      "james-macauley-preston-north-end-1865",
+      "william-swarbrick-1865",
+      "walter-holbem-preston-north-end-1865",
+      "george-dawson-1865",
+      "john-ford-1865",
+      "charlie-mcfadyen-1865",
+      "james-johnston-preston-north-end-1865",
+      "john-morley-preston-north-end-1865",
+      "alf-common-preston-north-end-1880",
+      "john-marshall-preston-north-end-1865",
+      "george-barlow-1865",
+      "eddie-holdsworth-1865",
+      "tommy-broome-1865",
+      "billy-hayes-1895"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3969, https://www.lfchistory.net/games/3987"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jimmy-lawrence-1865-2",
+      "frank-hudspeth-1890",
+      "bob-hewison-1889",
+      "jimmy-hay-1865",
+      "angus-douglas-newcastle-united-1865",
+      "john-king-newcastle-united-1865",
+      "tom-hall-newcastle-united-1865",
+      "billy-hibbert-1865",
+      "george-wilson-1865-2",
+      "william-mellor-newcastle-united-1865",
+      "billy-hampson-1865",
+      "james-spink-1865",
+      "edward-cooper-1865",
+      "stan-dixon-1865",
+      "albert-shepherd-1885",
+      "thomas-goodwill-1865",
+      "billy-mccracken-newcastle-united-1865",
+      "tommy-lowes-1865",
+      "john-mcdonald-1865",
+      "colin-veitch-1865",
+      "tony-whitson-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3970, https://www.lfchistory.net/games/3988"
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "arthur-king-tottenham-hotspur-1865",
+      "fred-webster-tottenham-hotspur-1887",
+      "bill-cartwright-tottenham-hotspur-1865",
+      "findlay-weir-tottenham-hotspur-1865",
+      "arthur-grimsdell-1894",
+      "jim-fleming-1865",
+      "jimmy-cantrell-1865",
+      "bert-bliss-1890",
+      "jimmy-bauchop-1865",
+      "george-bowler-1865",
+      "wally-tattersall-1865",
+      "jimmy-banks-1893",
+      "bert-middlemiss-1865",
+      "tom-collins-tottenham-hotspur-1865",
+      "billy-minter-1865",
+      "john-joyce-1865",
+      "john-fleming-tottenham-hotspur-1865",
+      "jabez-darnell-1865",
+      "teddy-lightfoot-1865",
+      "charlie-rance-1889"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3971, https://www.lfchistory.net/games/3989"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "tim-williamson-1884",
+      "john-walker-middlesbrough-1865",
+      "james-weir-1865",
+      "harry-cook-1865",
+      "andrew-jackson-middlesbrough-1865",
+      "george-malcolm-1865",
+      "jack-cook-1865",
+      "george-elliott-1865",
+      "walter-tinsley-middlesbrough-1865",
+      "edmund-eyre-middlesbrough-1865",
+      "jack-haworth-middlesbrough-1865",
+      "stewart-davidson-middlesbrough-1865",
+      "edward-verrill-1865",
+      "jackie-carr-1865",
+      "fred-kirby-1865",
+      "richard-wynn-1865",
+      "ben-davies-1865",
+      "jimmy-windridge-middlesbrough-1865",
+      "jimmy-nicholl-middlesbrough-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3973, https://www.lfchistory.net/games/3994"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "harold-gough-1865",
+      "jack-english-1865",
+      "bill-brelsford-1865",
+      "george-utley-1887",
+      "billy-gillespie-1891",
+      "joe-kitchen-1865",
+      "stan-fazackerley-1891",
+      "robert-evans-1865",
+      "albert-sturgess-1882",
+      "jimmy-revill-1865",
+      "walter-davies-1865",
+      "fred-hawley-1865",
+      "bob-barnshaw-1865",
+      "harry-hall-1865-2"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3974, https://www.lfchistory.net/games/3995"
+  },
+  {
+    "club": "bradford-city",
+    "players": [
+      "fred-potts-1865",
+      "irvine-boocock-1865",
+      "joe-hargreaves-1865",
+      "bob-torrance-1865",
+      "jack-brennan-bradford-city-1865",
+      "dickie-bond-1865",
+      "jimmy-mcilvenny-1865",
+      "charlie-storer-1865",
+      "oscar-fox-1865",
+      "peter-logan-1865",
+      "jimmy-mcdonald-1865",
+      "alexander-mcginn-1865",
+      "peter-currie-bradford-city-1865",
+      "bob-campbell-1865",
+      "harry-hampton-bradford-city-1865",
+      "george-gane-1865",
+      "louis-bookman-1865",
+      "sol-tremelling-1865",
+      "frank-orourke-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3978, https://www.lfchistory.net/games/3992"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "wilfred-bartrop-1865",
+      "frank-barson-1891",
+      "joe-lees-1892",
+      "brough-fletcher-1893",
+      "frank-cornan-1865",
+      "dickie-downs-1865",
+      "philip-bratley-1880",
+      "george-travers-1865-2",
+      "harry-tufnell-1865",
+      "jack-cooper-1865",
+      "john-bethune-1888",
+      "joe-halliwell-1892"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "leeds-city",
+    "players": [
+      "ivan-sharpe-leeds-city-1889",
+      "jimmy-speirs-1886",
+      "dick-roberts-1891",
+      "john-dunn-1888",
+      "george-affleck-1888",
+      "billy-scott-1882",
+      "george-law-1885",
+      "neil-turner-1892"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "willis-rippon-1886",
+      "frank-martin-grimsby-town-1865",
+      "sidney-wheelhouse-1888",
+      "ralph-thompson-1892",
+      "david-chalmers-1891",
+      "alf-gregson-1889",
+      "billy-andrews-grimsby-town-1886",
+      "pip-rippon-1888",
+      "tom-mckenna-1891",
+      "tommy-mayson-1865",
+      "tony-arrowsmith-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "arthur-atkin-1893",
+      "tosh-barrell-1888",
+      "walter-miller-lincoln-city-1885",
+      "wattie-wilson-1879",
+      "alf-ball-1890",
+      "jack-manning-1886",
+      "andy-gardner-1888",
+      "billy-egerton-1891",
+      "clem-jackson-1886",
+      "horace-brindley-lincoln-city-1885",
+      "matt-robson-1887",
+      "tommy-wield-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "tim-coleman-fulham-1865",
+      "archie-gray-1878",
+      "jimmy-torrance-1889",
+      "jack-butler-fulham-1894",
+      "bobby-templeton-1880",
+      "ernie-coquet-1883",
+      "hugh-mcdonald-1884",
+      "wilf-nixon-1882"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "kenneth-hunt-1884",
+      "dick-richards-wolverhampton-wanderers-1890",
+      "harry-howell-1890",
+      "albert-groves-1886",
+      "alf-bishop-1865",
+      "billy-harrison-1865",
+      "george-garratly-1888",
+      "jack-needham-wolverhampton-wanderers-1865",
+      "sammy-brooks-1890",
+      "teddy-peers-1886"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "bury",
+    "players": [
+      "wally-smith-bury-1865",
+      "bob-perry-1893",
+      "tommy-greaves-1865",
+      "teddy-bullen-1865",
+      "joe-smith-1886"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "nick-hendry-1887",
+      "sammy-stevens-1890",
+      "billy-halligan-hull-city-1886",
+      "joe-edelston-1897",
+      "doug-morgan-1890",
+      "alf-fenwick-1865",
+      "patrick-o-connell-1887"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "bradford-park-avenue",
+    "players": [
+      "percy-mackrill-1894",
+      "tommy-little-1893",
+      "david-howie-bradford-park-avenue-1865",
+      "frank-drabble-1888",
+      "herbert-leavey-1886",
+      "jimmy-bauchop-bradford-park-avenue-1886",
+      "jimmy-smith-1889"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "clapton-orient",
+    "players": [
+      "william-jonas-1890",
+      "nolan-evans-1885",
+      "jimmy-hugall-1865",
+      "billy-bower-1887",
+      "george-scott-1885",
+      "fred-parker-1886"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "douglas-mcwhirter-leicester-fosse-1886",
+      "ronald-brebner-leicester-fosse-1881",
+      "maurice-woodward-leicester-fosse-1891",
+      "george-douglas-leicester-fosse-1893",
+      "sam-currie-1889",
+      "teddy-king-1865",
+      "tommy-waterall-leicester-fosse-1884"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "billy-wedlock-1880-bristol-city",
+      "jack-harris-1891",
+      "jack-picken-bristol-city-1880",
+      "arthur-moss-1887",
+      "bert-neesam-1892",
+      "edwin-jones-1891",
+      "fred-harrison-bristol-city-1880",
+      "edmund-burton-1893",
+      "tommy-ware-1885",
+      "frederick-chapple-1880",
+      "john-kearns-1880",
+      "john-nicholson-1865",
+      "laurie-banfield-1889",
+      "reuben-marr-1865",
+      "tommy-broad-bristol-city-1887",
+      "tommy-howarth-1890",
+      "james-morton-1885"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "harry-iremonger-1894",
+      "joe-mercer-1865",
+      "joe-ford-nottingham-forest-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "harold-stapley-1883",
+      "alastair-campbell-1890",
+      "jimmy-carney-1865",
+      "alfred-thompson-1891",
+      "john-cuffe-1880"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "harry-crossthwaite-1890",
+      "jimmy-mitton-stockport-county-1890",
+      "norman-wood-1889"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "fred-pagnam-1891",
+      "bobby-booth-1890",
+      "arthur-andrews-1891",
+      "benny-green-1883",
+      "george-wilson-blackpool-1865",
+      "harold-keenan-1893",
+      "jimmy-jones-1889",
+      "joe-bainbridge-1888",
+      "joe-lane-1892",
+      "peter-quinn-1865",
+      "wilf-gillow-1892",
+      "william-fiske-1885"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "albert-iremonger-1865",
+      "alf-west-notts-county-1865",
+      "bill-taylor-1886",
+      "billy-flint-1865",
+      "horace-henshall-1889",
+      "jack-peart-1888",
+      "richard-allsebrook-1892",
+      "ted-bassett-1889"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "joe-shaw-royal-arsenal-1865",
+      "bob-benson-1883",
+      "charlie-bell-1894",
+      "angus-mckinnon-1865",
+      "percy-sands-1865",
+      "wally-hardinge-royal-arsenal-1886",
+      "george-jobey-1885",
+      "alex-graham-1890",
+      "joe-lievesley-1883",
+      "thomas-winship-1890",
+      "billy-spittle-1894",
+      "eddie-king-1890",
+      "charles-randall-royal-arsenal-1865",
+      "george-ford-1891",
+      "archie-devine-1886",
+      "david-greenaway-1865",
+      "donald-slade-royal-arsenal-1888",
+      "pat-flanagan-1865"
+    ],
+    "notes": "R-549: men a fetched page places at this club in 1913-14 (Wikidata P54 full statements with a span covering the season); not a full squad."
   }
 ]
