@@ -1535,7 +1535,22 @@ public class MainMenuManager {
     }
 
     public void setSelectedPlayer(com.rndmodgames.futtoboru.data.Player player) {
+        if (selectedPlayer != null && player != selectedPlayer) {
+            this.previousPlayer = selectedPlayer;
+        }
         this.selectedPlayer = player;
+    }
+
+    private com.rndmodgames.futtoboru.data.Player previousPlayer = null;
+
+    /** CMP-UI-01: the man the secretary looked at last besides {@code man} (offered first when comparing); may be null */
+    public com.rndmodgames.futtoboru.data.Player lastViewedBesides(com.rndmodgames.futtoboru.data.Player man) {
+        return selectedPlayer != null && selectedPlayer != man ? selectedPlayer : previousPlayer;
+    }
+
+    /** CMP-UI-01: the game this menu belongs to (null in a bare test); the compare dialog reads the club through it */
+    public com.rndmodgames.futtoboru.game.Futtoboru futtoboru() {
+        return gameRef instanceof com.rndmodgames.futtoboru.game.Futtoboru f ? f : null;
     }
 
     public com.rndmodgames.futtoboru.data.Player getSelectedPlayer() {
