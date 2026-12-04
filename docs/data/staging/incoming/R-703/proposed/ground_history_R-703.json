@@ -1,0 +1,1347 @@
+[
+  {
+    "id": "newcastle-road-1892-93",
+    "ground": "newcastle-road",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "undated: 'an estimated capacity of 15,000', no year printed",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 21000,
+        "date": "1891",
+        "opponent": "Everton",
+        "event": "FA Cup tie",
+        "scope": "record; day not printed"
+      }
+    ],
+    "opened": "1886-04-10 (first match, friendly v Birtley)",
+    "tenancy": "1886-1898",
+    "source": [
+      "https://en.wikipedia.org/wiki/Newcastle_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "Stands built by Thompson-yard labourers (no year, no cost printed)."
+  },
+  {
+    "id": "newcastle-road-1893-94",
+    "ground": "newcastle-road",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "undated: 'an estimated capacity of 15,000', no year printed",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 21000,
+        "date": "1891",
+        "opponent": "Everton",
+        "event": "FA Cup tie",
+        "scope": "record; day not printed"
+      }
+    ],
+    "opened": "1886-04-10 (first match, friendly v Birtley)",
+    "tenancy": "1886-1898",
+    "source": [
+      "https://en.wikipedia.org/wiki/Newcastle_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "Stands built by Thompson-yard labourers (no year, no cost printed)."
+  },
+  {
+    "id": "deepdale-1892-93",
+    "ground": "deepdale",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890s",
+        "what": "West Paddock built",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1878-10-05 (first association match; land leased 1875-01-21)",
+    "tenancy": "1875-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity or record gate before 1895 printed; the 23,404 total and the 1938 record are modern/later."
+  },
+  {
+    "id": "deepdale-1893-94",
+    "ground": "deepdale",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890s",
+        "what": "West Paddock built",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1878-10-05 (first association match; land leased 1875-01-21)",
+    "tenancy": "1875-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity or record gate before 1895 printed; the 23,404 total and the 1938 record are modern/later."
+  },
+  {
+    "id": "goodison-park-1892-93",
+    "ground": "goodison-park",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1892",
+        "what": "two uncovered stands of 4,000 each and one covered stand of 3,000",
+        "cost": "stands GBP 1,640 together (year not printed; the opening-period work)"
+      }
+    ],
+    "recordGate": [],
+    "opened": "1892-08-24 (officially opened by Lord Kinnaird and Frederick Wall)",
+    "tenancy": "1892-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Bullens Road stand and the Goodison Road roof came in summer 1895 (after both seasons)."
+  },
+  {
+    "id": "goodison-park-1893-94",
+    "ground": "goodison-park",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1892",
+        "what": "two uncovered stands of 4,000 each and one covered stand of 3,000",
+        "cost": "stands GBP 1,640 together (year not printed; the opening-period work)"
+      }
+    ],
+    "recordGate": [],
+    "opened": "1892-08-24 (officially opened by Lord Kinnaird and Frederick Wall)",
+    "tenancy": "1892-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "Bullens Road stand and the Goodison Road roof came in summer 1895 (after both seasons)."
+  },
+  {
+    "id": "wellington-road-1892-93",
+    "ground": "wellington-road",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "undated: no capacity printed; 26,849 is a crowd, not a capacity",
+    "works": [
+      {
+        "date": "1892-93",
+        "what": "clubhouse with billiards and non-alcoholic refreshments",
+        "cost": null
+      },
+      {
+        "date": "1892",
+        "what": "turnstiles installed after Frederick Rinder became financial secretary",
+        "cost": null
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 26849,
+        "date": "1888-01-07",
+        "opponent": "Preston North End",
+        "event": "FA Cup fifth round (Preston won 3-1)",
+        "scope": "record"
+      }
+    ],
+    "opened": "1876 (first match v Wednesbury Town 1876-09-30)",
+    "tenancy": "1876-1897",
+    "source": [
+      "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)"
+    ],
+    "confidence": "unverified",
+    "notes": "undated or approximate works: grandstand on the eastern touchline and two pavilions (west touchline, behind south goal); year not printed"
+  },
+  {
+    "id": "wellington-road-1893-94",
+    "ground": "wellington-road",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "undated: no capacity printed; 26,849 is a crowd, not a capacity",
+    "works": [
+      {
+        "date": "1892-93",
+        "what": "clubhouse with billiards and non-alcoholic refreshments",
+        "cost": null
+      },
+      {
+        "date": "1892",
+        "what": "turnstiles installed after Frederick Rinder became financial secretary",
+        "cost": null
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 26849,
+        "date": "1888-01-07",
+        "opponent": "Preston North End",
+        "event": "FA Cup fifth round (Preston won 3-1)",
+        "scope": "record"
+      }
+    ],
+    "opened": "1876 (first match v Wednesbury Town 1876-09-30)",
+    "tenancy": "1876-1897",
+    "source": [
+      "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)"
+    ],
+    "confidence": "unverified",
+    "notes": "undated or approximate works: grandstand on the eastern touchline and two pavilions (west touchline, behind south goal); year not printed"
+  },
+  {
+    "id": "pikes-lane-1892-93",
+    "ground": "pikes-lane",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 14000,
+        "date": "1891-03-28",
+        "opponent": "Blackburn Rovers",
+        "event": "highest League attendance",
+        "scope": "league high"
+      }
+    ],
+    "opened": "1880 (first match v Great Lever 1880-09-10)",
+    "tenancy": "1880-1895 (last match 1895-04-13)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Pike%27s_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "Embankments both sides, grandstand on the north touchline, wooden terracing behind the east goal: no years or costs printed."
+  },
+  {
+    "id": "pikes-lane-1893-94",
+    "ground": "pikes-lane",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 14000,
+        "date": "1891-03-28",
+        "opponent": "Blackburn Rovers",
+        "event": "highest League attendance",
+        "scope": "league high"
+      },
+      {
+        "crowd": 20000,
+        "date": "1894-02-24",
+        "opponent": "Liverpool",
+        "event": "FA Cup third round",
+        "scope": "record"
+      }
+    ],
+    "opened": "1880 (first match v Great Lever 1880-09-10)",
+    "tenancy": "1880-1895 (last match 1895-04-13)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Pike%27s_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "Embankments both sides, grandstand on the north touchline, wooden terracing behind the east goal: no years or costs printed."
+  },
+  {
+    "id": "turf-moor-1892-93",
+    "ground": "turf-moor",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "800-seat wooden grandstand on the south side (Brunshaw Road) and uncovered terraces for 5,000 at each end",
+        "cost": null
+      },
+      {
+        "date": "1891",
+        "what": "grandstand of the disbanded Burnley Union Star bought and moved to the north side (Star Stand)",
+        "cost": null
+      },
+      {
+        "date": "1891",
+        "what": "first floodlit match, 16 creosote-fuelled lamps",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1883-02-17 (cricket use there since 1843)",
+    "tenancy": "1883-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "1889: club separated from the cricket club and agreed to pay GBP 77 a year rent. No total capacity before 1895 printed (21,944 is modern). A 12,000 crowd v Padiham in March 1884 is printed but not called a record."
+  },
+  {
+    "id": "turf-moor-1893-94",
+    "ground": "turf-moor",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "800-seat wooden grandstand on the south side (Brunshaw Road) and uncovered terraces for 5,000 at each end",
+        "cost": null
+      },
+      {
+        "date": "1891",
+        "what": "grandstand of the disbanded Burnley Union Star bought and moved to the north side (Star Stand)",
+        "cost": null
+      },
+      {
+        "date": "1891",
+        "what": "first floodlit match, 16 creosote-fuelled lamps",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1883-02-17 (cricket use there since 1843)",
+    "tenancy": "1883-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "1889: club separated from the cricket club and agreed to pay GBP 77 a year rent. No total capacity before 1895 printed (21,944 is modern). A 12,000 crowd v Padiham in March 1884 is printed but not called a record."
+  },
+  {
+    "id": "victoria-ground-1892-93",
+    "ground": "victoria-ground",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1878-03 (first match 1878-03-28, Staffordshire Cup final v Talke Rangers, 2,500)",
+    "tenancy": "1878-1997",
+    "source": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground",
+      "https://oldvelodromes.co.uk/HTML%20tracks/804.html"
+    ],
+    "confidence": "unverified",
+    "notes": "Early east stand 1,000 and opposite bank 4,000 are printed with no year; no works or costs dated before 1896 printed."
+  },
+  {
+    "id": "victoria-ground-1893-94",
+    "ground": "victoria-ground",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1878-03 (first match 1878-03-28, Staffordshire Cup final v Talke Rangers, 2,500)",
+    "tenancy": "1878-1997",
+    "source": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground",
+      "https://oldvelodromes.co.uk/HTML%20tracks/804.html"
+    ],
+    "confidence": "unverified",
+    "notes": "Early east stand 1,000 and opposite bank 4,000 are printed with no year; no works or costs dated before 1896 printed."
+  },
+  {
+    "id": "stoney-lane-1892-93",
+    "ground": "stoney-lane",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "600-seat grandstand on the south touchline (year inferred from the paragraph on the 1885 move, not printed with the stand)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1885",
+    "tenancy": "1885-1900",
+    "source": [
+      "https://en.wikipedia.org/wiki/Stoney_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "Record rows dated after the season are listed for the later-years reader only (see recordGate filter: none apply to 1892-94). Lease GBP 28 a year from Mr H. Webb (core description). undated or approximate works: open wooden stands either side of the grandstand and raised banking on the north touchline; no years"
+  },
+  {
+    "id": "stoney-lane-1893-94",
+    "ground": "stoney-lane",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "600-seat grandstand on the south touchline (year inferred from the paragraph on the 1885 move, not printed with the stand)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1885",
+    "tenancy": "1885-1900",
+    "source": [
+      "https://en.wikipedia.org/wiki/Stoney_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "Record rows dated after the season are listed for the later-years reader only (see recordGate filter: none apply to 1892-94). Lease GBP 28 a year from Mr H. Webb (core description). undated or approximate works: open wooden stands either side of the grandstand and raised banking on the north touchline; no years"
+  },
+  {
+    "id": "ewood-park-1892-93",
+    "ground": "ewood-park",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1882-04 officially opened (Ewood Bridge football from 1881-04-09)",
+    "tenancy": "1890-present (back after a ten-year lease from 1890 at GBP 60 a year)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity before 1895 printed. also dated 1893 (month not printed): club bought the freehold for GBP 2,500 also dated 1893 (month not printed): a stand partly collapsed under a crowd of 20,000 for Everton (year given as 'soon after 1893', not exact)"
+  },
+  {
+    "id": "ewood-park-1893-94",
+    "ground": "ewood-park",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1893",
+        "what": "club bought the freehold for GBP 2,500",
+        "cost": "GBP 2,500 (freehold, not a stand)"
+      },
+      {
+        "date": "1893",
+        "what": "a stand partly collapsed under a crowd of 20,000 for Everton (year given as 'soon after 1893', not exact)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1882-04 officially opened (Ewood Bridge football from 1881-04-09)",
+    "tenancy": "1890-present (back after a ten-year lease from 1890 at GBP 60 a year)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity before 1895 printed."
+  },
+  {
+    "id": "town-ground-nottingham-1892-93",
+    "ground": "town-ground-nottingham",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890",
+        "what": "covered stand of 1,000 on the north touchline with standing in front, six-step embankment south, embankment with uncovered seating west",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1890-10-02 (4-2 v Queen's Park, 3,500)",
+    "tenancy": "1890-1898",
+    "source": [
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
+    ],
+    "confidence": "unverified",
+    "notes": ""
+  },
+  {
+    "id": "town-ground-nottingham-1893-94",
+    "ground": "town-ground-nottingham",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890",
+        "what": "covered stand of 1,000 on the north touchline with standing in front, six-step embankment south, embankment with uncovered seating west",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1890-10-02 (4-2 v Queen's Park, 3,500)",
+    "tenancy": "1890-1898",
+    "source": [
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
+    ],
+    "confidence": "unverified",
+    "notes": ""
+  },
+  {
+    "id": "molineux-1892-93",
+    "ground": "molineux",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1889",
+        "what": "grounds sold to the Northampton Brewery, which rented them to Wolves (freehold bought 1923)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1889 (first League match 1889-09-07, 2-0 v Notts County, 4,000)",
+    "tenancy": "1889-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, stands or record before 1895 printed."
+  },
+  {
+    "id": "molineux-1893-94",
+    "ground": "molineux",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1889",
+        "what": "grounds sold to the Northampton Brewery, which rented them to Wolves (freehold bought 1923)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1889 (first League match 1889-09-07, 2-0 v Notts County, 4,000)",
+    "tenancy": "1889-present",
+    "source": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, stands or record before 1895 printed."
+  },
+  {
+    "id": "olive-grove-1892-93",
+    "ground": "olive-grove",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 20000,
+        "date": "1891-02-14",
+        "opponent": "West Bromwich Albion",
+        "event": "FA Cup third round; 'probably a record', estimates poor",
+        "scope": "probable record"
+      }
+    ],
+    "opened": "1887-09-12 (first match v Blackburn Rovers 4-4)",
+    "tenancy": "1887-1899",
+    "source": [
+      "https://en.wikipedia.org/wiki/Olive_Grove"
+    ],
+    "confidence": "unverified",
+    "notes": "First League game there 1892 v Accrington (5-2, no date). Record receipts GBP 889 6s 9d are dated 29 Feb 1896 (later). undated or approximate works: over GBP 5,000 spent developing the site (year not printed)"
+  },
+  {
+    "id": "olive-grove-1893-94",
+    "ground": "olive-grove",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 20000,
+        "date": "1891-02-14",
+        "opponent": "West Bromwich Albion",
+        "event": "FA Cup third round; 'probably a record', estimates poor",
+        "scope": "probable record"
+      }
+    ],
+    "opened": "1887-09-12 (first match v Blackburn Rovers 4-4)",
+    "tenancy": "1887-1899",
+    "source": [
+      "https://en.wikipedia.org/wiki/Olive_Grove"
+    ],
+    "confidence": "unverified",
+    "notes": "First League game there 1892 v Accrington (5-2, no date). Record receipts GBP 889 6s 9d are dated 29 Feb 1896 (later). undated or approximate works: over GBP 5,000 spent developing the site (year not printed)"
+  },
+  {
+    "id": "racecourse-ground-1892-93",
+    "ground": "racecourse-ground",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "large racecourse grandstand and a cricket and football pavilion built (core description)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "Derby County across the west end from 1884-09-27",
+    "tenancy": "1884-1895",
+    "source": [
+      "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Derby",
+      "https://derbyshireccc.com/history-of-the-county-ground/"
+    ],
+    "confidence": "unverified",
+    "notes": "Capacity 9,500 printed with no year; no record football gate printed."
+  },
+  {
+    "id": "racecourse-ground-1893-94",
+    "ground": "racecourse-ground",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1885",
+        "what": "large racecourse grandstand and a cricket and football pavilion built (core description)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "Derby County across the west end from 1884-09-27",
+    "tenancy": "1884-1895",
+    "source": [
+      "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Derby",
+      "https://derbyshireccc.com/history-of-the-county-ground/"
+    ],
+    "confidence": "unverified",
+    "notes": "Capacity 9,500 printed with no year; no record football gate printed."
+  },
+  {
+    "id": "trent-bridge-1892-93",
+    "ground": "trent-bridge",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "Notts County at Trent Bridge from 1883 (page text; infobox says 1873-1877 and 1894-1910)",
+    "tenancy": "to 1910 (Meadow Lane)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "Infobox and text conflict on the tenancy years; no works, capacity or record gate printed for the football period before 1900."
+  },
+  {
+    "id": "trent-bridge-1893-94",
+    "ground": "trent-bridge",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "Notts County at Trent Bridge from 1883 (page text; infobox says 1873-1877 and 1894-1910)",
+    "tenancy": "to 1910 (Meadow Lane)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "Infobox and text conflict on the tenancy years; no works, capacity or record gate printed for the football period before 1900."
+  },
+  {
+    "id": "thorneyholme-road-1892-93",
+    "ground": "thorneyholme-road",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 10000,
+        "date": "1893-01-02",
+        "opponent": "Blackburn Rovers",
+        "event": "derby, printed as the record attendance",
+        "scope": "record"
+      }
+    ],
+    "opened": "1878 (cricket ground; first League match 1888-10-06, 4-4 v Wolves, 4,000)",
+    "tenancy": "1878-1896",
+    "source": [
+      "https://en.wikipedia.org/wiki/Thorneyholme_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "Accrington resigned from the League in 1893 (not in the 1893-94 table). Covered stand and uncovered seating on the west side: no year or cost printed."
+  },
+  {
+    "id": "north-road-1892-93",
+    "ground": "north-road",
+    "season": "1892-93",
+    "capacity": 15000,
+    "capacityNote": "about 15,000 after the stands of 1891; about 12,000 originally (year not printed)",
+    "works": [
+      {
+        "date": "1887",
+        "what": "some expansion (nothing else printed)",
+        "cost": null
+      },
+      {
+        "date": "1891",
+        "what": "two grandstands of 1,000 each bought; sold for GBP 100 after the 1893 move",
+        "cost": "sold for GBP 100"
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 15000,
+        "date": "1893-03-04",
+        "opponent": "Sunderland",
+        "event": "First Division (steves lists 13,000 for the same match)",
+        "scope": "record"
+      }
+    ],
+    "opened": "club used the field from 1878; first competitive match 1883-10-27",
+    "tenancy": "1878-1893 (evicted; moved to Bank Street, Clayton 1893)",
+    "source": [
+      "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+      "https://www.stevesfootballstats.uk/north_road_manchester.html"
+    ],
+    "confidence": "unverified",
+    "notes": "steves lists 1892-93 League gates 3,000 to 13,000. 1893-94 was played at Bank Street, which is not staged (gap)."
+  },
+  {
+    "id": "muntz-street-1892-93",
+    "ground": "muntz-street",
+    "season": "1892-93",
+    "capacity": 10000,
+    "capacityNote": "'about 10,000 standing capacity' given in the account of the 1877 move, no explicit year beside it",
+    "works": [],
+    "recordGate": [],
+    "opened": "1877-09-11 (first match v Saltley College)",
+    "tenancy": "1877-1906",
+    "source": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "Covered wooden stand on the Coventry Road side and terracing enlargement (to about 30,000): no years printed."
+  },
+  {
+    "id": "muntz-street-1893-94",
+    "ground": "muntz-street",
+    "season": "1893-94",
+    "capacity": 10000,
+    "capacityNote": "'about 10,000 standing capacity' given in the account of the 1877 move, no explicit year beside it",
+    "works": [],
+    "recordGate": [],
+    "opened": "1877-09-11 (first match v Saltley College)",
+    "tenancy": "1877-1906",
+    "source": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "Covered wooden stand on the Coventry Road side and terracing enlargement (to about 30,000): no years printed."
+  },
+  {
+    "id": "bramall-lane-1892-93",
+    "ground": "bramall-lane",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 22688,
+        "date": "1889-03-22",
+        "opponent": "Preston North End v West Bromwich Albion",
+        "event": "FA Cup semi-final (neutral)",
+        "scope": "notable crowd, not called a record"
+      }
+    ],
+    "opened": "first football match 1862-12-29 (cricket ground leased 1855)",
+    "tenancy": "Sheffield United from 1889",
+    "source": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "New John Street Stand (6,000 seated and standing) 1896 and Shoreham Street Stand 1897 are after both seasons."
+  },
+  {
+    "id": "bramall-lane-1893-94",
+    "ground": "bramall-lane",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 22688,
+        "date": "1889-03-22",
+        "opponent": "Preston North End v West Bromwich Albion",
+        "event": "FA Cup semi-final (neutral)",
+        "scope": "notable crowd, not called a record"
+      }
+    ],
+    "opened": "first football match 1862-12-29 (cricket ground leased 1855)",
+    "tenancy": "Sheffield United from 1889",
+    "source": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "New John Street Stand (6,000 seated and standing) 1896 and Shoreham Street Stand 1897 are after both seasons."
+  },
+  {
+    "id": "barley-bank-1892-93",
+    "ground": "barley-bank",
+    "season": "1892-93",
+    "capacity": 12500,
+    "capacityNote": "12,500 as given for 1889-90 on the Football Alliance page (staged capacity; not re-read here)",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 14000,
+        "date": "1882-03-18",
+        "opponent": "Blackburn Rovers",
+        "event": "friendly",
+        "scope": "record"
+      }
+    ],
+    "opened": "opening not printed (cricket ground; football 1877 FA Cup match listed 1877-11-07)",
+    "tenancy": "to 1899 (final match v Newton Heath)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Barley_Bank",
+      "https://www.stevesfootballstats.uk/barley_bank_darwen.html"
+    ],
+    "confidence": "unverified",
+    "notes": "1,200-seat covered stand on the west touchline, temporary east stand: no years or costs printed. steves lists 10,000 on 1891-10-17 v Blackburn and 1894-01-01 v Everton (not labelled records)."
+  },
+  {
+    "id": "barley-bank-1893-94",
+    "ground": "barley-bank",
+    "season": "1893-94",
+    "capacity": 12500,
+    "capacityNote": "12,500 as given for 1889-90 on the Football Alliance page (staged capacity; not re-read here)",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 14000,
+        "date": "1882-03-18",
+        "opponent": "Blackburn Rovers",
+        "event": "friendly",
+        "scope": "record"
+      }
+    ],
+    "opened": "opening not printed (cricket ground; football 1877 FA Cup match listed 1877-11-07)",
+    "tenancy": "to 1899 (final match v Newton Heath)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Barley_Bank",
+      "https://www.stevesfootballstats.uk/barley_bank_darwen.html"
+    ],
+    "confidence": "unverified",
+    "notes": "1,200-seat covered stand on the west touchline, temporary east stand: no years or costs printed. steves lists 10,000 on 1891-10-17 v Blackburn and 1894-01-01 v Everton (not labelled records)."
+  },
+  {
+    "id": "hyde-road-1892-93",
+    "ground": "hyde-road",
+    "season": "1892-93",
+    "capacity": 5000,
+    "capacityNote": "'less than 5,000' in 1887 (an upper bound, not a count); 40,000 is the 1904 figure",
+    "works": [
+      {
+        "date": "1888",
+        "what": "1,000-seat stand paid for by Chesters Brewery",
+        "cost": null
+      },
+      {
+        "date": "1889",
+        "what": "Main Stand replacing the 1888 stand (capacity listed as 4,000, seated or total unclear)",
+        "cost": "GBP 1,500"
+      },
+      {
+        "date": "1890",
+        "what": "improvements",
+        "cost": "GBP 600"
+      }
+    ],
+    "recordGate": [],
+    "opened": "1887-09-17",
+    "tenancy": "to 1923",
+    "source": [
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "Terracing unevenly shaped on a 1894 map. 1896 changing rooms and the GBP 1,500 stand of 1898 are later. Seven-month lease at GBP 10 in 1887."
+  },
+  {
+    "id": "hyde-road-1893-94",
+    "ground": "hyde-road",
+    "season": "1893-94",
+    "capacity": 5000,
+    "capacityNote": "'less than 5,000' in 1887 (an upper bound, not a count); 40,000 is the 1904 figure",
+    "works": [
+      {
+        "date": "1888",
+        "what": "1,000-seat stand paid for by Chesters Brewery",
+        "cost": null
+      },
+      {
+        "date": "1889",
+        "what": "Main Stand replacing the 1888 stand (capacity listed as 4,000, seated or total unclear)",
+        "cost": "GBP 1,500"
+      },
+      {
+        "date": "1890",
+        "what": "improvements",
+        "cost": "GBP 600"
+      }
+    ],
+    "recordGate": [],
+    "opened": "1887-09-17",
+    "tenancy": "to 1923",
+    "source": [
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "Terracing unevenly shaped on a 1894 map. 1896 changing rooms and the GBP 1,500 stand of 1898 are later. Seven-month lease at GBP 10 in 1887."
+  },
+  {
+    "id": "peel-croft-1892-93",
+    "ground": "peel-croft",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 5500,
+        "date": "1892-12-10",
+        "opponent": "Burton Wanderers",
+        "event": "FA Cup tie, 'probably the ground's record'",
+        "scope": "probable record"
+      }
+    ],
+    "opened": "bought 1890 (Burton RFC's earlier ground); officially opened as a football ground 1891-09-02 (friendly v Derby County)",
+    "tenancy": "1890-1901 Swifts",
+    "source": [
+      "https://en.wikipedia.org/wiki/Peel_Croft",
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Stand/terrace layout printed without years (staged R-07 note); 600-seat stand is 1907."
+  },
+  {
+    "id": "peel-croft-1893-94",
+    "ground": "peel-croft",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 5500,
+        "date": "1892-12-10",
+        "opponent": "Burton Wanderers",
+        "event": "FA Cup tie, 'probably the ground's record'",
+        "scope": "probable record"
+      }
+    ],
+    "opened": "bought 1890 (Burton RFC's earlier ground); officially opened as a football ground 1891-09-02 (friendly v Derby County)",
+    "tenancy": "1890-1901 Swifts",
+    "source": [
+      "https://en.wikipedia.org/wiki/Peel_Croft",
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Stand/terrace layout printed without years (staged R-07 note); 600-seat stand is 1907."
+  },
+  {
+    "id": "drill-field-northwich-1892-93",
+    "ground": "drill-field-northwich",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890s",
+        "what": "600-seat grandstand",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1875 (moved from Stumper's Field)",
+    "tenancy": "1875-2002",
+    "source": [
+      "https://en.wikipedia.org/wiki/The_Drill_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "6,000 capacity is modern; no record gate printed."
+  },
+  {
+    "id": "drill-field-northwich-1893-94",
+    "ground": "drill-field-northwich",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1890s",
+        "what": "600-seat grandstand",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1875 (moved from Stumper's Field)",
+    "tenancy": "1875-2002",
+    "source": [
+      "https://en.wikipedia.org/wiki/The_Drill_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "6,000 capacity is modern; no record gate printed."
+  },
+  {
+    "id": "hawthorne-road-1892-93",
+    "ground": "hawthorne-road",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1889",
+        "what": "seated stand behind the west goal and a covered stand flanked by two open terraces on the south touchline",
+        "cost": null
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 20000,
+        "date": "1889-12-26",
+        "opponent": "Everton",
+        "event": "friendly",
+        "scope": "record"
+      }
+    ],
+    "opened": "football from 1884 (cricket ground)",
+    "tenancy": "1884-1893 (last League match 1893-04-15)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Hawthorne_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "First League match there 1892-09-10, 4,000 v Sheffield United; crowds under 1,000 by December 1892. Bootle resigned in 1893."
+  },
+  {
+    "id": "john-o-gaunts-1892-93",
+    "ground": "john-o-gaunts",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1884 (club's first ground)",
+    "tenancy": "1884-1895",
+    "source": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, works or record printed. Staged 1893-94 squad names sincil-bank but both sources print the move to Sincil Bank as 1895: see RESEARCH.md."
+  },
+  {
+    "id": "john-o-gaunts-1893-94",
+    "ground": "john-o-gaunts",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1884 (club's first ground)",
+    "tenancy": "1884-1895",
+    "source": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, works or record printed. Staged 1893-94 squad names sincil-bank but both sources print the move to Sincil Bank as 1895: see RESEARCH.md."
+  },
+  {
+    "id": "alexandra-recreation-ground-1892-93",
+    "ground": "alexandra-recreation-ground",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "opening not printed",
+    "tenancy": "to shortly before the end of 1895-96",
+    "source": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, works or record printed. Club left in 1896 and moved to the first Gresty Road ground in 1897."
+  },
+  {
+    "id": "alexandra-recreation-ground-1893-94",
+    "ground": "alexandra-recreation-ground",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "opening not printed",
+    "tenancy": "to shortly before the end of 1895-96",
+    "source": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity, works or record printed. Club left in 1896 and moved to the first Gresty Road ground in 1897."
+  },
+  {
+    "id": "athletic-ground-cobridge-1892-93",
+    "ground": "athletic-ground-cobridge",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1886",
+        "what": "7-acre site on a 21-year Sandbach Charity lease, 430-yard cinder track; north-side 1,000-capacity grandstand (undated, 'pre-1913')",
+        "cost": "GBP 1,500 (infobox, 1886)"
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 3000,
+        "date": "1893-03-25",
+        "opponent": "Small Heath",
+        "event": "match log; the season summary instead names 2,000 v Darwen 1892-10-01 as the highest home gate",
+        "scope": "season high, sources conflict"
+      }
+    ],
+    "opened": "1886-09-04",
+    "tenancy": "1886-1913",
+    "source": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity printed."
+  },
+  {
+    "id": "athletic-ground-cobridge-1893-94",
+    "ground": "athletic-ground-cobridge",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1886",
+        "what": "7-acre site on a 21-year Sandbach Charity lease, 430-yard cinder track; north-side 1,000-capacity grandstand (undated, 'pre-1913')",
+        "cost": "GBP 1,500 (infobox, 1886)"
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 3000,
+        "date": "1893-03-25",
+        "opponent": "Small Heath",
+        "event": "match log; the season summary instead names 2,000 v Darwen 1892-10-01 as the highest home gate",
+        "scope": "season high, sources conflict"
+      }
+    ],
+    "opened": "1886-09-04",
+    "tenancy": "1886-1913",
+    "source": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+    ],
+    "confidence": "unverified",
+    "notes": "No capacity printed."
+  },
+  {
+    "id": "chuckery-ground-1892-93",
+    "ground": "chuckery-ground",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 7000,
+        "date": "1888",
+        "opponent": "West Bromwich Albion",
+        "event": "friendly",
+        "scope": "notable crowd, not called a record"
+      }
+    ],
+    "opened": "multi-purpose ground used by the predecessor clubs from April 1881 (Walsall's first ground, to 1893)",
+    "tenancy": "1875/1881-1893",
+    "source": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": ""
+  },
+  {
+    "id": "abbey-park-1892-93",
+    "ground": "abbey-park",
+    "season": "1892-93",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1889-08-30 (6-1 v West Brom, friendly)",
+    "tenancy": "1889-1899",
+    "source": [
+      "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)"
+    ],
+    "confidence": "unverified",
+    "notes": "undated or approximate works: main seated stand, raised southern bank, dressing rooms, a 300-seat stand moved from Clee Park, 800-capacity terrace: no years or costs"
+  },
+  {
+    "id": "abbey-park-1893-94",
+    "ground": "abbey-park",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "1889-08-30 (6-1 v West Brom, friendly)",
+    "tenancy": "1889-1899",
+    "source": [
+      "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)"
+    ],
+    "confidence": "unverified",
+    "notes": "undated or approximate works: main seated stand, raised southern bank, dressing rooms, a 300-seat stand moved from Clee Park, 800-capacity terrace: no years or costs"
+  },
+  {
+    "id": "anfield-1893-94",
+    "ground": "anfield",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "undated: 'capable of holding around 20,000' in Everton's time, no year",
+    "works": [],
+    "recordGate": [
+      {
+        "crowd": 5000,
+        "date": "1893-09-09",
+        "opponent": "Lincoln City",
+        "event": "Liverpool's first League home match (4-0); not a record",
+        "scope": "not a record"
+      }
+    ],
+    "opened": "1884-09-28 (first match Everton 5-0 Earlestown)",
+    "tenancy": "Everton 1884-1892; Liverpool from 1892",
+    "source": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "1895 stand for 3,000 is after both seasons."
+  },
+  {
+    "id": "st-james-park-newcastle-1893-94",
+    "ground": "st-james-park-newcastle",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [],
+    "recordGate": [],
+    "opened": "first football by Newcastle Rangers 1880; West End from 1886; East End first game 1892-09-03",
+    "tenancy": "East End 1892-",
+    "source": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "First official capacity 30,000 standing is the 1899 rebuild. No attendance or capacity before 1895 printed."
+  },
+  {
+    "id": "manor-ground-plumstead-1893-94",
+    "ground": "manor-ground-plumstead",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1893",
+        "what": "club bought the ground with a share issue and built a single main stand and banks of terracing (year approximate: before 1893-94)",
+        "cost": null
+      }
+    ],
+    "recordGate": [],
+    "opened": "1888 (first match 1888-03-30, 3-0 v Millwall Rovers)",
+    "tenancy": "1888-1890, then 1893-1913",
+    "source": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "Average gate about 6,000 in 1893-94. Left for the Invicta Ground in 1890 and back in 1893 (the Invicta is not staged). 33,000 capacity is undated and later."
+  },
+  {
+    "id": "paradise-ground-middlesbrough-1893-94",
+    "ground": "paradise-ground-middlesbrough",
+    "season": "1893-94",
+    "capacity": 14000,
+    "capacityNote": "14,000 shown in the club infobox beside 1893-94; the page gives no separate date",
+    "works": [],
+    "recordGate": [],
+    "opened": "opening not printed",
+    "tenancy": "to the end of 1893-94 (club dissolved 1894)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "No works or attendance printed."
+  },
+  {
+    "id": "clifton-grove-rotherham-1893-94",
+    "ground": "clifton-grove-rotherham",
+    "season": "1893-94",
+    "capacity": null,
+    "capacityNote": "no capacity printed for this season",
+    "works": [
+      {
+        "date": "1891",
+        "what": "covered seated stand moved from the old Clifton Lane ground",
+        "cost": null
+      }
+    ],
+    "recordGate": [
+      {
+        "crowd": 3000,
+        "date": "1893",
+        "opponent": "Grimsby Town",
+        "event": "highest League crowd (staged R-23 note, day not printed)",
+        "scope": "league high"
+      }
+    ],
+    "opened": "1891-09-26 (staged R-23; the page prints only the 1891 move from Clifton Lane)",
+    "tenancy": "1891-",
+    "source": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+    ],
+    "confidence": "unverified",
+    "notes": ""
+  },
+  {
+    "id": "west-bromwich-road-walsall-1893-94",
+    "ground": "west-bromwich-road-walsall",
+    "season": "1893-94",
+    "capacity": 4500,
+    "capacityNote": "'just over 4,500'",
+    "works": [],
+    "recordGate": [],
+    "opened": "1893 (opened after residents complained about the Chuckery; month not printed)",
+    "tenancy": "1893-1896 (two dates for the move to Fellows Park: 1895 and 1896)",
+    "source": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "",
+    "newGround": true
+  }
+]
