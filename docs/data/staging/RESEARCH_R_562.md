@@ -18,3 +18,9 @@ Name as printed, source = the cup page: willenhall-pickwick, south-kirkby-collie
 - Durham and Northumberland: no runner-up, score or date on the pages. Wikipedia lists carry no dates except the Manchester cup; dated finals need press or club season pages (Lancashire, Birmingham, Staffordshire, Sheffield, London).
 - Not staged (no page read): Essex, Kent, Surrey, Middlesex, Berks and Bucks, Southern and Midland county cups, Wharncliffe Charity Cup 1905-15, Scottish/Irish regional cups.
 - Qualifying 1903-15: only reachable if a free source prints per-tie rounds (not Wikipedia).
+
+## Fold (R-562, 2026-12-04)
+- `incoming/R-562/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 105 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
