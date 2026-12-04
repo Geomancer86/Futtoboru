@@ -46,6 +46,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -121,6 +122,9 @@ public class NewCareerScreen implements Screen {
     // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
     private ShellChoice presetChoice;
     private Label presetWhy;
+    // W-01: the world setting dial and its why line
+    private ShellChoice worldModeChoice;
+    private Label worldModeWhy;
     // DESK-PRESET: the desk preset dial of the Your start step and its why line
     private Label deskWhy;
     /** START-AUG: the start choice's why line */
@@ -555,6 +559,20 @@ public class NewCareerScreen implements Screen {
         presetWhy.setName("preset-why");
         presetWhy.setWrap(true);
         shareWidth(content.add(presetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // W-01 (D63): the world setting, fixed for the career; a preset sets it, a hand pick turns the dial to Custom
+        content.add(caption("world_mode")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        WorldMode[] modes3 = WorldMode.values();
+        String[] modeLabels = new String[modes3.length];
+        for (int i = 0; i < modes3.length; i++) {
+            modeLabels[i] = text(modes3[i].labelKey());
+        }
+        worldModeChoice = skin.segmented(modeLabels, choices.worldMode().ordinal(), this::pickWorldMode);
+        worldModeChoice.setName("world-mode-dial");
+        content.add(worldModeChoice).left().row();
+        worldModeWhy = new Label(worldModeWhyText(), skin.smallDimStyle);
+        worldModeWhy.setName("world-mode-why");
+        worldModeWhy.setWrap(true);
+        shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // CRAM-INFLATION: money and inflation, a world option fixed at New Game
         content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         String[] modes = new String[Inflation.MODES.length];
@@ -616,10 +634,46 @@ public class NewCareerScreen implements Screen {
         RealismPreset preset = RealismPreset.values()[index];
         choices.preset(preset);
         preset.apply();
+        if (preset.worldMode() != null) {
+            choices.worldMode(preset.worldMode());
+            showWorldMode();
+        }
         if (inflationChoice != null) {
             inflationChoice.select(java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()));
         }
         showPreset();
+    }
+
+    /** W-01: the world setting picked by hand: kept for the career; the preset dial turns to Custom unless a preset sets it */
+    void pickWorldMode(int index) {
+        WorldMode mode = WorldMode.values()[index];
+        choices.worldMode(mode);
+        if (choices.preset().worldMode() != mode) {
+            choices.preset(RealismPreset.afterHandChange());
+        }
+        showWorldMode();
+        showPreset();
+    }
+
+    /** W-01: the why line of the world setting; Living History and Sandbox say their rules arrive as today */
+    private String worldModeWhyText() {
+        String why = text(choices.worldMode().whyKey());
+        String sub = choices.worldMode().subtitleKey();
+        return sub == null ? why : text(sub) + ". " + why;
+    }
+
+    /** W-01 (D63 Q2): true when WORLD_DIVERGENCE option B may be picked with the chosen world setting (else greyed) */
+    boolean divergenceGuidedAllowed() {
+        return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
+    }
+
+    private void showWorldMode() {
+        if (worldModeChoice != null) {
+            worldModeChoice.select(choices.worldMode().ordinal());
+        }
+        if (worldModeWhy != null) {
+            worldModeWhy.setText(worldModeWhyText());
+        }
     }
 
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
@@ -979,6 +1033,13 @@ public class NewCareerScreen implements Screen {
             summaryRow("newgame_preset", text(choices.preset().labelKey()));
             Label badge = new Label(text("newcareer_sum_badge_preset"), skin.smallAccentStyle);
             badge.setName("preset-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
+        // W-01: a world setting other than Historical is badged
+        if (choices.worldMode().nonDefault()) {
+            summaryRow("newcareer_sum_worldmode", text(choices.worldMode().labelKey()));
+            Label badge = new Label(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
+            badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();
         }
         if (Inflation.nonDefault(Inflation.selectedId())) {

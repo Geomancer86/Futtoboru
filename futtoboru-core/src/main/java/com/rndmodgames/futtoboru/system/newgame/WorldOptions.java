@@ -54,6 +54,9 @@ public final class WorldOptions {
     /** SET-PRESET: the Realism preset id the world was made with ({@link RealismPreset}; absent in older saves) */
     public static final String PRESET = "preset";
 
+    /** W-01 (D63): the world setting ({@link WorldMode}); absent = historical, so older saves load unchanged */
+    public static final String WORLD_MODE = "worldMode";
+
     /**
      * E06-PLUMB: the producer's switch (E-06): whether a new career plays on the ECS engine unless the player says
      * otherwise. E06-FLIP (D53 C-4, 3 Dec 2026): on; the instant result stays a mode the player can pick at New
@@ -145,6 +148,31 @@ public final class WorldOptions {
         return id == null ? null : RealismPreset.parse(id);
     }
 
+    /** W-01: writes the world setting of a new career (Historical, the default, leaves no mark). */
+    public static void recordWorldMode(SaveGame game, WorldMode mode) {
+        if (game == null) {
+            return;
+        }
+        if (mode != null && mode.nonDefault()) {
+            game.getWorld().put(WORLD_MODE, mode.id());
+        } else {
+            game.getWorld().remove(WORLD_MODE);
+        }
+    }
+
+    /** W-01: the game's world setting (Historical for a null game or an older save). */
+    public static WorldMode worldMode(SaveGame game) {
+        return game == null ? WorldMode.DEFAULT : WorldMode.parse(game.getWorld().get(WORLD_MODE));
+    }
+
+    /**
+     * W-01 (D63 Q2): WORLD_DIVERGENCE option B ("guided by the record") contradicts Living History, so the New Career
+     * screen greys it there.
+     */
+    public static boolean divergenceGuidedAllowed(WorldMode mode) {
+        return mode != WorldMode.LIVING_HISTORY;
+    }
+
     /** True when the game's seed was typed by hand. */
     public static boolean seedTyped(SaveGame game) {
         return game != null && "true".equals(game.getWorld().get(SEED_TYPED));
@@ -186,6 +214,9 @@ public final class WorldOptions {
         RealismPreset preset = preset(game);
         if (preset != null && preset.nonDefault()) {
             out.put(PRESET, preset.id());
+        }
+        if (worldMode(game).nonDefault()) {
+            out.put(WORLD_MODE, worldMode(game).id());
         }
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");

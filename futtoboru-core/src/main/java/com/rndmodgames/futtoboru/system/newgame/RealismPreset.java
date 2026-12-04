@@ -14,21 +14,32 @@ import java.util.Locale;
 public enum RealismPreset {
 
     /** the intended game: period money with historical inflation */
-    HISTORICAL("historical", Inflation.HISTORICAL),
+    HISTORICAL("historical", Inflation.HISTORICAL, WorldMode.HISTORICAL),
     /** a smoother pace: reduced inflation */
-    BALANCED("balanced", Inflation.REDUCED),
+    BALANCED("balanced", Inflation.REDUCED, WorldMode.HISTORICAL),
+    /** W-01 (D63): Living History: the world votes its own rules in (rules arrive with W-03 and after) */
+    LIVING("living", Inflation.HISTORICAL, WorldMode.LIVING_HISTORY),
+    /** W-01 (D63): Sandbox: anachronism, you choose the rules (rule book arrives with W-11) */
+    SANDBOX("sandbox", Inflation.HISTORICAL, WorldMode.SANDBOX),
     /** any mix of the rows, set by hand */
-    CUSTOM("custom", null);
+    CUSTOM("custom", null, null);
 
     /** the preset of a new career (D48) */
     public static final RealismPreset DEFAULT = HISTORICAL;
 
     private final String id;
     private final String inflation;
+    private final WorldMode worldMode;
 
-    RealismPreset(String id, String inflation) {
+    RealismPreset(String id, String inflation, WorldMode worldMode) {
         this.id = id;
         this.inflation = inflation;
+        this.worldMode = worldMode;
+    }
+
+    /** W-01: the world setting this preset sets, or null (Custom keeps what is there) */
+    public WorldMode worldMode() {
+        return worldMode;
     }
 
     /** the stable id kept in the save */

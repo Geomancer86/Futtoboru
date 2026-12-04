@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -241,6 +242,48 @@ class NewCareerWorldStepTest extends BaseTest {
             assertNull(screen.stage().getRoot().findActor("engine-badge"));
         } finally {
             MatchEngines.reset();
+            screen.dispose();
+        }
+    }
+
+    /** W-01: the world setting row: Historical by default, a pick is badged and turns the dial to Custom, B is greyed */
+    @Test
+    void theWorldModeDialIsFixedPerCareerAndBadged() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                screen.buildStepNow(NewCareerScreen.WORLD, false);
+                layout(screen.stage(), size[0], size[1]);
+                ShellChoice mode = screen.stage().getRoot().findActor("world-mode-dial");
+                assertNotNull(mode, "the world setting dial");
+                float right = mode.localToStageCoordinates(new Vector2(mode.getWidth(), 0)).x;
+                assertTrue(right <= size[0] + EPS, size[0] + ": the dial ends at " + right);
+                ShellChoice preset = screen.stage().getRoot().findActor("preset-dial");
+                float pr = preset.localToStageCoordinates(new Vector2(preset.getWidth(), 0)).x;
+                assertTrue(pr <= size[0] + EPS, size[0] + ": the five-way preset dial ends at " + pr);
+            }
+            ShellChoice mode = screen.stage().getRoot().findActor("world-mode-dial");
+            assertEquals(WorldMode.HISTORICAL.ordinal(), mode.selected());
+            assertNull(screen.stage().getRoot().findActor("world-mode-badge"));
+            assertTrue(screen.divergenceGuidedAllowed());
+
+            screen.pickWorldMode(WorldMode.LIVING_HISTORY.ordinal());
+            assertEquals(WorldMode.LIVING_HISTORY, screen.choices().worldMode());
+            assertEquals(RealismPreset.CUSTOM, screen.choices().preset(), "a hand pick is Custom");
+            assertFalse(screen.divergenceGuidedAllowed(), "option B is greyed under Living History");
+            Label why = screen.stage().getRoot().findActor("world-mode-why");
+            assertTrue(why.getText().toString().contains(LanguageModLoader.getValue("world_mode_living_sub")));
+            assertNotNull(screen.stage().getRoot().findActor("world-mode-badge"), "badged in the summary");
+
+            // the preset sets the mode: Sandbox preset, then back to Historical
+            screen.pickPreset(RealismPreset.SANDBOX.ordinal());
+            assertEquals(WorldMode.SANDBOX, screen.choices().worldMode());
+            assertEquals(RealismPreset.SANDBOX, screen.choices().preset());
+            screen.pickPreset(RealismPreset.HISTORICAL.ordinal());
+            assertEquals(WorldMode.HISTORICAL, screen.choices().worldMode());
+            assertNull(screen.stage().getRoot().findActor("world-mode-badge"));
+        } finally {
+            Inflation.select(Inflation.DEFAULT);
             screen.dispose();
         }
     }
