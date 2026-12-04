@@ -1176,3 +1176,4 @@
 - 2026-12-04 · MERGE (research) · R-565 @ e35d52b7 · Pack D 1921-23 (validate 0 errors, validate.py 0, pytest subset 148); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-567 @ f0db8e21 · Pack D 1923-25 (validate 0 errors, validate.py 0, pytest subset 148); branch deleted (D49). Pack D seasons 1915-25 all staged. CLAIM R-570 Scottish 1922-25 + Welsh Cup 1919-25, R-571 pack_ready takeover/pins + squads 1919-21.
 - 2026-12-04 · MERGE (research) · R-569 @ 4c0eab0f · Irish + Free State 1919-25 (validate 0 errors, validate.py 0, pytest subset 171); branch deleted (D49). CLAIM R-572 new countries 1915-25.
+- 2026-12-04 · MERGE (research) · R-572 @ 60be05d5 · 165 new-country events 1915-25 (validate 0 errors); branch deleted (D49).

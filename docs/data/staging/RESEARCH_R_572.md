@@ -34,3 +34,8 @@ Branch `ws/R-R-572`, 2026-12-04. Fetch tool only; English and Spanish Wikipedia 
 1. Scorers and line-ups for the 1920/1924 Olympic matches from the official reports (not read), and club ids for the champions staged here (Chinezul Timisoara, SK Jugoslavija, Gradjanski, Pogon Lwow, Cracovia, Bethlehem Steel, Fall River Rovers, Magallanes...).
 2. Pages in the country's language (cs/pl/sr/ro/tr/ja Wikipedia, RSSSF) for dated finals and cups: Polish 1921-25 final dates, Romanian finals, Czech/Czechoslovak cups, Turkish and Egyptian national-team lists, the US national team 1916-25 results, Chile Copa Chile/Copa Republica.
 3. Mexico national team and Latin American sides' other friendlies 1915-25 (Chile, Peru, Bolivia, Colombia, Venezuela) once a results page title is found.
+
+## Fold (R-572, 2026-12-04)
+- `incoming/R-572/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 165 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
