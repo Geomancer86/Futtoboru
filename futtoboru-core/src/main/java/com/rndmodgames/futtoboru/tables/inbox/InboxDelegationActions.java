@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -83,7 +84,7 @@ public final class InboxDelegationActions {
             // DEL-01a: his one-line reason, in words + stars
             String why = WhyLine.text(letter.getHandledWhy());
             if (!why.isEmpty()) {
-                VisLabel whyLabel = new VisLabel(why);
+                VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setName(WHY_NAME);
                 whyLabel.setColor(UiTheme.color("text.secondary"));
                 whyLabel.setWrap(true);
@@ -98,7 +99,7 @@ public final class InboxDelegationActions {
             t.add(undoControl(game, letter, refresh)).left().growX().row();
             any = true;
         } else if (Boolean.TRUE.equals(letter.getDelegationTakenBack())) {
-            VisLabel back = new VisLabel(LanguageModLoader.getValue("inbox_deleg_taken_back"));
+            VisLabel back = new WrapLabel(LanguageModLoader.getValue("inbox_deleg_taken_back"));
             back.setName(TAKEN_BACK_NAME);
             back.setColor(UiTheme.color("text.secondary"));
             back.setWrap(true);
@@ -111,7 +112,7 @@ public final class InboxDelegationActions {
         if (today != null && ReplyMarks.awaiting(game, letter, today) && InboxDelegate.canDelegate(game, letter)) {
             List<Observer> eligible = InboxDelegate.eligibleDelegates(game, club, letter, root);
             if (!eligible.isEmpty()) {
-                VisLabel handTo = new VisLabel(LanguageModLoader.getValue("inbox_deleg_hand_to"));
+                VisLabel handTo = new WrapLabel(LanguageModLoader.getValue("inbox_deleg_hand_to"));
                 handTo.setName(HAND_TO_NAME);
                 t.add(handTo).left().padTop(UiTheme.space("xs")).row();
 
@@ -137,7 +138,7 @@ public final class InboxDelegationActions {
         button.setName(DELEGATE_NAME + o.key());
         row.add(button).left().padRight(UiTheme.space("xs"));
         if (!roleWord.isEmpty()) {
-            row.add(new VisLabel(roleWord)).left().padRight(UiTheme.space("xs"));
+            row.add(new WrapLabel(roleWord)).left().padRight(UiTheme.space("xs"));
         }
         InboxDelegate.Choice preview = InboxDelegate.choose(game, club, o, letter, root);
         if (preview != null && preview.score() != null && preview.score().seen()) {
@@ -149,7 +150,7 @@ public final class InboxDelegationActions {
                 ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.NONE
                 : DeskRows.judging(game, club != null ? club.getId() : null, o, DelegationCatalog.idOf(rule));
         if (eye.seen()) {
-            VisLabel eyeWord = new VisLabel(LanguageModLoader.getValue("desk_trust_eye"));
+            VisLabel eyeWord = new WrapLabel(LanguageModLoader.getValue("desk_trust_eye"));
             eyeWord.setColor(UiTheme.color("text.secondary"));
             row.add(eyeWord).left().padLeft(UiTheme.space("xs"));
             StarRating eyeStars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(eye);
@@ -216,7 +217,7 @@ public final class InboxDelegationActions {
             VisTable row = new VisTable(true);
             row.setName(WEIGHED_ROW_NAME + i++);
             row.left();
-            VisLabel words = new VisLabel(w.text());
+            VisLabel words = new WrapLabel(w.text());
             words.setWrap(true);
             words.setColor(UiTheme.color(w.chosen() ? "text.primary" : "text.secondary"));
             row.add(words).left().growX().minWidth(UiTheme.space("none"));
@@ -224,7 +225,7 @@ public final class InboxDelegationActions {
                 row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(w.rating())).left().padLeft(UiTheme.space("xs"));
             }
             if (w.chosen()) {
-                VisLabel pick = new VisLabel(LanguageModLoader.getValue("inbox_deleg_why_his_pick"));
+                VisLabel pick = new WrapLabel(LanguageModLoader.getValue("inbox_deleg_why_his_pick"));
                 pick.setColor(UiTheme.color("selection"));
                 row.add(pick).left().padLeft(UiTheme.space("xs"));
             }
@@ -253,7 +254,7 @@ public final class InboxDelegationActions {
             wrap.add(undo).left();
             return wrap;
         }
-        VisLabel label = new VisLabel(LanguageModLoader.format("inbox_deleg_cannot_undo",
+        VisLabel label = new WrapLabel(LanguageModLoader.format("inbox_deleg_cannot_undo",
                 LanguageModLoader.getValue(why)));
         label.setName(CANNOT_UNDO_NAME);
         label.setColor(UiTheme.color("text.muted"));
@@ -274,7 +275,7 @@ public final class InboxDelegationActions {
             text = LanguageModLoader.format("inbox_deleg_answered_by_role",
                     roleWord.isEmpty() ? LanguageModLoader.getValue("inbox_deleg_role_deputy") : roleWord, option);
         }
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setName(STAMP_NAME);
         label.setColor(UiTheme.color("text.secondary"));
         label.setWrap(true);

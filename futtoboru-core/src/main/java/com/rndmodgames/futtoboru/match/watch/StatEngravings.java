@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.utils.Align;
@@ -124,7 +125,7 @@ public final class StatEngravings extends VisTable {
     }
 
     private static VisLabel ink(String text, String token, boolean title) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setColor(UiTheme.color(token));
         if (title) {
             l.setFontScale(UiTheme.fontScale("subheading.minor"));

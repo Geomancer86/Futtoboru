@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.widgets;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
@@ -116,7 +117,7 @@ public final class SortableList<R> {
     public VisLabel heading(String id, Runnable refresh) {
         Column<R> c = columns.stream().filter(x -> x.id().equals(id)).findFirst().orElseThrow();
         String arrow = c == sorted ? (descending ? " v" : " ^") : "";
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(c.labelKey()) + arrow);
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(c.labelKey()) + arrow);
         label.setName("sort-" + id);
         label.addListener(new ClickListener() {
             @Override
@@ -131,7 +132,7 @@ public final class SortableList<R> {
     /** The small filter row: a label and a text field that calls {@code refresh} on every change. */
     public VisTable filterBar(Runnable refresh) {
         VisTable bar = new VisTable(true);
-        bar.add(new VisLabel(LanguageModLoader.getValue("list_filter_text"))).left();
+        bar.add(new WrapLabel(LanguageModLoader.getValue("list_filter_text"))).left();
         VisTextField field = new VisTextField(filter);
         field.setName("filter-text");
         field.addListener(new ChangeListener() {

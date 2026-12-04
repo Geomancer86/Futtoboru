@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input.Keys;
@@ -76,7 +77,7 @@ public class MainGameScreen implements Screen {
         }
         
         //
-        stage = new Stage(UiScale.newViewport());
+        stage = new UiStage(UiScale.newViewport());
 
         // U-20h: the theme of the front end on the game too (its colours are read by the screens built below)
         skin = ShellSkin.acquire();

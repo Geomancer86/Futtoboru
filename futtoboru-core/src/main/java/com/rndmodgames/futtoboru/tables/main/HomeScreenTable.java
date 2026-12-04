@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.main;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.math.BigDecimal;
 
@@ -63,7 +64,7 @@ public class HomeScreenTable extends VisTable {
         HomeDashboard dashboard = HomeDashboard.of(((Futtoboru) game).getSession().getGame());
 
         // header: manager, club, date
-        VisLabel title = new VisLabel(dashboard.hasClub() ? dashboard.getClubName() : LanguageModLoader.getValue("dashboard_unemployed"));
+        VisLabel title = new WrapLabel(dashboard.hasClub() ? dashboard.getClubName() : LanguageModLoader.getValue("dashboard_unemployed"));
         title.setFontScale(UiTheme.fontScale("title"));
         add(title).left().colspan(2).padBottom(UiTheme.space("xxs"));
         row();
@@ -74,7 +75,7 @@ public class HomeScreenTable extends VisTable {
         if (dashboard.getDate() != null) {
             subtitle.append(subtitle.length() > 0 ? "  -  " : "").append(GameFormat.longDate(dashboard.getDate()));
         }
-        VisLabel subtitleLabel = new VisLabel(subtitle.toString());
+        VisLabel subtitleLabel = new WrapLabel(subtitle.toString());
         subtitleLabel.setColor(UiTheme.color("text.secondary"));
         add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("md"));
         row();
@@ -120,12 +121,12 @@ public class HomeScreenTable extends VisTable {
         VisTable rows = new VisTable();
         rows.defaults().left().padBottom(UiTheme.space("xxs"));
         for (DeskData.Item item : items) {
-            VisLabel what = new VisLabel(deskLine(item));
+            VisLabel what = new WrapLabel(deskLine(item));
             what.setWrap(true);
             what.setColor(UiTheme.color(item.kind() == DeskData.Kind.SHEET_UNAVAILABLE
                     || item.kind() == DeskData.Kind.SHEET_EMPTY ? "state.warning" : "text.primary"));
             rows.add(what).growX().left();
-            VisLabel due = new VisLabel(dueText(item.due(), today));
+            VisLabel due = new WrapLabel(dueText(item.due(), today));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(due, "tip_ux_desk_due");
             boolean soon = item.due() != null && today != null && !item.due().isAfter(today.plusDays(1));
             due.setColor(UiTheme.color(soon ? "state.warning" : "text.secondary"));
@@ -239,7 +240,7 @@ public class HomeScreenTable extends VisTable {
             HomeDashboard.OpponentView view = HomeDashboard.opponentView(save, Futtoboru.randomOf(app),
                     save.getCurrentClub(), dashboard.getDate());
             if (view != null) {
-                VisLabel lead = new VisLabel(text("dashboard_opponent_label"));
+                VisLabel lead = new WrapLabel(text("dashboard_opponent_label"));
                 lead.setColor(UiTheme.color("text.secondary"));
                 card.add(lead).left().growX().padBottom(UiTheme.space("xxs"));
                 card.row();
@@ -266,11 +267,11 @@ public class HomeScreenTable extends VisTable {
             VisTable rows = new VisTable();
             rows.defaults().left().padBottom(UiTheme.space("xxs"));
             for (HomeDashboard.TableRow row : slice.rows()) {
-                VisLabel rank = new VisLabel(format("dashboard_table_rank", row.position(), row.club()));
+                VisLabel rank = new WrapLabel(format("dashboard_table_rank", row.position(), row.club()));
                 rank.setColor(UiTheme.color(row.mine() ? (row.position() == 1 ? "state.winner" : "text.primary")
                         : "text.secondary"));
                 rows.add(rank).growX().left();
-                VisLabel pts = new VisLabel(format("dashboard_table_pts", row.points()));
+                VisLabel pts = new WrapLabel(format("dashboard_table_pts", row.points()));
                 pts.setColor(UiTheme.color(row.mine() ? "text.primary" : "text.secondary"));
                 rows.add(pts).right().padLeft(UiTheme.space("md"));
                 rows.row();
@@ -367,7 +368,7 @@ public class HomeScreenTable extends VisTable {
         card.pad(UiTheme.space("md"));
         card.top().left();
         card.defaults().left();
-        VisLabel title = new VisLabel(text(titleKey));
+        VisLabel title = new WrapLabel(text(titleKey));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).left().growX();
@@ -383,7 +384,7 @@ public class HomeScreenTable extends VisTable {
     }
 
     private static void line(VisTable card, String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color(colorToken));
         label.setWrap(true);
         label.setAlignment(Align.left);

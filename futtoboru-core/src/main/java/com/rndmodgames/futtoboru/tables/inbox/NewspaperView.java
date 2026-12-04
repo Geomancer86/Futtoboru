@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.Locale;
 
@@ -85,7 +86,7 @@ final class NewspaperView {
                 current = new VisTable();
                 current.top().left();
                 String heading = line.substring(WeeklyPaper.HEADING.length());
-                VisLabel label = new VisLabel(paper.capitalHeadings() ? heading.toUpperCase(Locale.ROOT) : heading);
+                VisLabel label = new WrapLabel(paper.capitalHeadings() ? heading.toUpperCase(Locale.ROOT) : heading);
                 label.setFontScale(UiTheme.fontScale("subheading"));
                 label.setColor(UiTheme.color(palette + ".accent"));
                 label.setWrap(true);
@@ -99,7 +100,7 @@ final class NewspaperView {
                     current.top().left();
                     sections.add(current);
                 }
-                VisLabel text = new VisLabel(line);
+                VisLabel text = new WrapLabel(line);
                 text.setColor(UiTheme.color(palette + ".ink"));
                 text.setWrap(true);
                 current.add(text).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xxs")).row();
@@ -119,7 +120,7 @@ final class NewspaperView {
             date = title.substring(name.length()).replaceFirst("^[\\s—–-]+", "");
         }
         int align = "left".equals(paper.mastheadAlign()) ? Align.left : Align.center;
-        VisLabel masthead = new VisLabel(name);
+        VisLabel masthead = new WrapLabel(name);
         masthead.setName("paper-masthead");
         masthead.setFontScale(UiTheme.fontScale(paper.mastheadScale()));
         masthead.setColor(UiTheme.color(palette + ".ink"));
@@ -128,7 +129,7 @@ final class NewspaperView {
         page.add(masthead).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xxs")).row();
         String sub = paper.tagline().isEmpty() ? date : date.isEmpty() ? paper.tagline() : paper.tagline() + "  ·  " + date;
         if (!sub.isEmpty()) {
-            VisLabel line = new VisLabel(sub);
+            VisLabel line = new WrapLabel(sub);
             line.setFontScale(UiTheme.fontScale("small"));
             line.setColor(UiTheme.color(palette + ".soft"));
             line.setAlignment(align);
@@ -162,18 +163,18 @@ final class NewspaperView {
         VisTable row = new VisTable();
         row.setName("paper-reliability-" + paper.id());
         row.left();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("paper_reliability_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("paper_reliability_title"));
         title.setFontScale(UiTheme.fontScale("small"));
         title.setColor(UiTheme.color(palette == null ? "text.secondary" : palette + ".soft"));
         row.add(title).left().padRight(UiTheme.space("xs"));
-        VisLabel word = new VisLabel(LanguageModLoader.getValue(r.wordKey()));
+        VisLabel word = new WrapLabel(LanguageModLoader.getValue(r.wordKey()));
         word.setName("paper-reliability-word");
         word.setColor(UiTheme.color(palette == null ? "text.primary" : palette + ".ink"));
         row.add(word).left().padRight(UiTheme.space("xs"));
         StarRating stars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(judged);
         stars.setName("paper-reliability-stars");
         row.add(stars).left().padRight(UiTheme.space("xs"));
-        VisLabel why = new VisLabel(LanguageModLoader.format("paper_reliability_why",
+        VisLabel why = new WrapLabel(LanguageModLoader.format("paper_reliability_why",
                 PaperReliability.why(r, LanguageModLoader::getValue)));
         why.setName("paper-reliability-why");
         why.setFontScale(UiTheme.fontScale("small"));

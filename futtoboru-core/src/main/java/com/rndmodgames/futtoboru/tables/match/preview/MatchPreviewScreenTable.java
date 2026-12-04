@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -270,19 +271,19 @@ public class MatchPreviewScreenTable extends VisTable {
             if (round != null) {
                 line = line.isEmpty() ? round : line + ", " + round;
             }
-            VisLabel l = new VisLabel(line);
+            VisLabel l = new WrapLabel(line);
             l.setColor(UiTheme.color("text.heading"));
             info.add(l).left();
             info.row();
         }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
-            VisLabel derby = new VisLabel(LanguageModLoader.getValue("preview_derby"));
+            VisLabel derby = new WrapLabel(LanguageModLoader.getValue("preview_derby"));
             derby.setColor(UiTheme.color("state.warning"));
             info.add(derby).left();
             info.row();
         }
         if (match.getMatchDateTime() != null) {
-            info.add(new VisLabel(GameFormat.longDate(match.getMatchDateTime()) + "  "
+            info.add(new WrapLabel(GameFormat.longDate(match.getMatchDateTime()) + "  "
                     + LanguageModLoader.format("preview_kickoff", GameFormat.time(match.getMatchDateTime())))).left();
             info.row();
         }
@@ -291,19 +292,19 @@ public class MatchPreviewScreenTable extends VisTable {
             if (NeutralVenues.isNeutral(match)) {
                 line += " " + LanguageModLoader.getValue("ground_neutral_suffix");
             }
-            info.add(new VisLabel(line)).left();
+            info.add(new WrapLabel(line)).left();
             info.row();
         }
         if (venue != null) { // WEAR-01 (D46): the pitch as a word and stars, as worn by the season so far
             VisTable pitch = new VisTable();
             pitch.setName(PITCH_LINE_NAME);
-            pitch.add(new VisLabel(LanguageModLoader.getValue("ground_pitch") + ":")).left().padRight(UiTheme.space("xs"));
+            pitch.add(new WrapLabel(LanguageModLoader.getValue("ground_pitch") + ":")).left().padRight(UiTheme.space("xs"));
             pitch.add(com.rndmodgames.futtoboru.tables.club.GroundRating.pitch(venue, save.getCurrentClub())).left();
             info.add(pitch).left();
             info.row();
             String shape = com.rndmodgames.futtoboru.tables.club.PitchText.line(venue); // PITCH-01a
             if (shape != null) {
-                VisLabel size = new VisLabel(LanguageModLoader.getValue("ground_pitch_shape") + ": " + shape);
+                VisLabel size = new WrapLabel(LanguageModLoader.getValue("ground_pitch_shape") + ": " + shape);
                 size.setName(PITCH_SHAPE_NAME);
                 info.add(size).left();
                 info.row();
@@ -315,7 +316,7 @@ public class MatchPreviewScreenTable extends VisTable {
         MatchWeather weather = MatchWeather.of(game.random(),
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchPreviewData.Forecast forecast = MatchPreviewData.forecast(weather);
-        VisLabel forecastLabel = new VisLabel(LanguageModLoader.format("weather_forecast",
+        VisLabel forecastLabel = new WrapLabel(LanguageModLoader.format("weather_forecast",
                 LanguageModLoader.getValue(forecast.skyKey()), LanguageModLoader.getValue(forecast.groundKey())));
         forecastLabel.setColor(UiTheme.color("state.warning"));
         info.add(forecastLabel).left();
@@ -501,7 +502,7 @@ public class MatchPreviewScreenTable extends VisTable {
         card.setName(ORDERS_CARD_NAME);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("orders_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("orders_title"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).colspan(2).left().row();
 
@@ -586,7 +587,7 @@ public class MatchPreviewScreenTable extends VisTable {
             card.add(choice).left();
             // the captain's answer to this choice (with no captain, one line for all)
             CaptainOrders.Line line = answers.size() == boxes.length ? answers.get(i) : i == 0 ? answers.get(0) : null;
-            VisLabel answer = new VisLabel(line != null ? LanguageModLoader.format(line.key(), line.args().toArray())
+            VisLabel answer = new WrapLabel(line != null ? LanguageModLoader.format(line.key(), line.args().toArray())
                     : "");
             answer.setName(ORDERS_ANSWER_NAME + i);
             answer.setWrap(true);
@@ -620,7 +621,7 @@ public class MatchPreviewScreenTable extends VisTable {
                 .width(UiTheme.size("preview.col.pos"));
         standing.add(standingBox).left().width(UiTheme.size("preview.col.name"));
         card.add(standing).left();
-        VisLabel standingAnswer = new VisLabel(captain != null
+        VisLabel standingAnswer = new WrapLabel(captain != null
                 ? LanguageModLoader.getValue(CaptainOrders.standingAnswerKey(sheet.getStandingOrder())) : "");
         standingAnswer.setName(ORDERS_ANSWER_NAME + "standing");
         standingAnswer.setWrap(true);
@@ -631,7 +632,7 @@ public class MatchPreviewScreenTable extends VisTable {
                 game.getSession().getGame().getGameDate(), this::updateDynamicComponents)).colspan(2).left().row();
 
         for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
-            VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
+            VisLabel w = new WrapLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
             w.setColor(UiTheme.color("state.critical"));
             card.add(w).colspan(2).left().row();
         }
@@ -744,17 +745,17 @@ public class MatchPreviewScreenTable extends VisTable {
         card.setName(WORD_CARD_NAME);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("word_card_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("word_card_title"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).colspan(2).left().row();
-        VisLabel honest = new VisLabel(LanguageModLoader.getValue("word_card_honest"));
+        VisLabel honest = new WrapLabel(LanguageModLoader.getValue("word_card_honest"));
         honest.setColor(UiTheme.color("state.warning"));
         card.add(honest).colspan(2).left().row();
         card.add(CompetitionUi.dim(LanguageModLoader.getValue("word_card_monday"))).colspan(2).left()
                 .padBottom(UiTheme.space("xs")).row();
         DressingRoomWord.Taken last = DressingRoomWord.lastTaken(mine);
         if (last != null && last.kind() != null) {
-            card.add(new VisLabel(LanguageModLoader.format("word_last",
+            card.add(new WrapLabel(LanguageModLoader.format("word_last",
                     LanguageModLoader.getValue(DressingRoomWord.nameKey(last.kind())),
                     LanguageModLoader.getValue(last.tookKey())))).colspan(2).left().padBottom(UiTheme.space("xs"))
                     .row();
@@ -781,7 +782,7 @@ public class MatchPreviewScreenTable extends VisTable {
             if (DressingRoomWord.repeatsIfSaid(mine, kind) > 0) {
                 effect += " " + LanguageModLoader.getValue("word_effect_stale");
             }
-            VisLabel line = new VisLabel(effect);
+            VisLabel line = new WrapLabel(effect);
             line.setWrap(true);
             card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
         }
@@ -806,7 +807,7 @@ public class MatchPreviewScreenTable extends VisTable {
             UiTooltips.tip(open, MatchHub.COMING_TIP);
         }
         card.add(open).growX().row();
-        VisLabel state = new VisLabel(LanguageModLoader.getValue(view.state().labelKey()));
+        VisLabel state = new WrapLabel(LanguageModLoader.getValue(view.state().labelKey()));
         state.setColor(UiTheme.color(switch (view.state()) {
             case DONE -> "state.positive";
             case WARNING -> "state.critical";
@@ -815,7 +816,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }));
         state.setName(HUB_STATE_NAME + view.step().name());
         card.add(state).left().padTop(UiTheme.space("xs")).row();
-        VisLabel line = new VisLabel(OppositionData.render(new OppositionData.Text(view.lineKey(), view.args())));
+        VisLabel line = new WrapLabel(OppositionData.render(new OppositionData.Text(view.lineKey(), view.args())));
         line.setWrap(true);
         if (view.state() == MatchHub.State.COMING) {
             line.setColor(UiTheme.color("text.secondary"));
@@ -891,12 +892,12 @@ public class MatchPreviewScreenTable extends VisTable {
         body.setBackground(CompetitionUi.card());
         body.pad(UiTheme.space("sm"));
         body.top().left();
-        VisLabel title = new VisLabel(LanguageModLoader.format("opp_title", card.clubName()));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("opp_title", card.clubName()));
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setColor(UiTheme.color("text.heading"));
         body.add(title).left().colspan(2).row();
         if (card.shape() != null) {
-            VisLabel shape = new VisLabel(LanguageModLoader.format("opp_shape_style", card.shape().label(),
+            VisLabel shape = new WrapLabel(LanguageModLoader.format("opp_shape_style", card.shape().label(),
                     LanguageModLoader.getValue(card.style().labelKey())));
             UiTooltips.tip(shape, card.style().tipKey());
             body.add(shape).left().colspan(2).row();
@@ -909,18 +910,18 @@ public class MatchPreviewScreenTable extends VisTable {
             left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_none"))).left().colspan(4).row();
         }
         for (OppositionData.Man man : card.eleven()) {
-            VisLabel pos = new VisLabel(LanguageModLoader.getValue(man.slot().labelKey()));
+            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(man.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
             // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
             VisLabel oppMan = man.player() != null
                     ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), man.player(), name(man.player()))
-                    : new VisLabel(LanguageModLoader.getValue("preview_empty_place"));
+                    : new WrapLabel(LanguageModLoader.getValue("preview_empty_place"));
             left.add(oppMan).left().width(UiTheme.size("preview.col.name"));
             if (man.view().seen()) {
                 left.add(PerceptionCard.strong(LanguageModLoader.getValue(man.wordKey()))).left();
             } else {
-                VisLabel none = new VisLabel(LanguageModLoader.getValue(man.wordKey()));
+                VisLabel none = new WrapLabel(LanguageModLoader.getValue(man.wordKey()));
                 none.setColor(UiTheme.color("text.muted"));
                 left.add(none).left();
             }
@@ -1083,13 +1084,13 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     private static VisLabel section(String key) {
-        VisLabel l = new VisLabel(LanguageModLoader.getValue(key));
+        VisLabel l = new WrapLabel(LanguageModLoader.getValue(key));
         l.setColor(UiTheme.color("text.heading"));
         return l;
     }
 
     private static VisLabel wrapped(String text, String colour) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setWrap(true);
         l.setColor(UiTheme.color(colour));
         return l;
@@ -1110,7 +1111,7 @@ public class MatchPreviewScreenTable extends VisTable {
         // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine)
         boolean watchable = game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
         VisTable buttons = new VisTable(true);
-        buttons.add(new VisLabel(LanguageModLoader.getValue("follow_title"))).padRight(UiTheme.space("xs"));
+        buttons.add(new WrapLabel(LanguageModLoader.getValue("follow_title"))).padRight(UiTheme.space("xs"));
         boolean first = true;
         for (GameOptions.FollowMode mode : GameOptions.followChoices(GameOptions.followMode(), watchable)) {
             VisTextButton b = first ? new VisTextButton(LanguageModLoader.getValue(mode.labelKey()),
@@ -1176,7 +1177,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable card = new VisTable(true);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
-        VisLabel heading = new VisLabel(view);
+        VisLabel heading = new WrapLabel(view);
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).colspan(3).center().row();
         strengthRow(card, home, hv, home == mine ? TeamStrength.of(homeSheet, TeamSheets.squadById(home)) : null);
@@ -1197,7 +1198,7 @@ public class MatchPreviewScreenTable extends VisTable {
         String word = LanguageModLoader.getValue(MatchPreviewData.sideKey(view));
         String figure = own != null ? GameFormat.decimal(own.overall(), 1) : null;
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game.getSession().getGame(), club);
-        card.add(new VisLabel(club.getName())).left().padRight(UiTheme.space("md"));
+        card.add(new WrapLabel(club.getName())).left().padRight(UiTheme.space("md"));
         card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
                 .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
@@ -1218,7 +1219,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable column = new VisTable(true);
         column.top().left();
         Color shirt = kitColour(club, date);
-        VisLabel title = new VisLabel(club.getName() + (sheet != null ? "  " + sheet.getShape().label() : ""));
+        VisLabel title = new WrapLabel(club.getName() + (sheet != null ? "  " + sheet.getShape().label() : ""));
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setColor(UiTheme.color("text.heading"));
         column.add(title).left().colspan(4);
@@ -1227,7 +1228,7 @@ public class MatchPreviewScreenTable extends VisTable {
         List<MatchPreviewData.Line> eleven = MatchPreviewData.eleven(sheet, club);
         if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven,
                 com.rndmodgames.futtoboru.engine.training.TrainingRules.of(game.getSession().database()))) {
-            VisLabel jaded = new VisLabel(LanguageModLoader.getValue("preview_jaded"));
+            VisLabel jaded = new WrapLabel(LanguageModLoader.getValue("preview_jaded"));
             jaded.setColor(UiTheme.color("state.warning"));
             column.add(jaded).left().colspan(4);
             column.row();
@@ -1235,7 +1236,7 @@ public class MatchPreviewScreenTable extends VisTable {
         // BUG-02: a man in the eleven who cannot play is named, with why, before the match (never a silent swap)
         for (MatchPreviewData.Line line : eleven) {
             if (line.unavailable()) {
-                VisLabel warn = new VisLabel(LanguageModLoader.format("team_sheet_unavailable", name(line.player()),
+                VisLabel warn = new WrapLabel(LanguageModLoader.format("team_sheet_unavailable", name(line.player()),
                         LanguageModLoader.getValue(line.out().labelKey())));
                 warn.setColor(UiTheme.color("state.critical"));
                 warn.setWrap(true);
@@ -1249,7 +1250,7 @@ public class MatchPreviewScreenTable extends VisTable {
                         game.random())
                 : null;
         if (night != null) {
-            VisLabel note = new VisLabel(TeamSheets.committeeNightLine(night, club, sheet));
+            VisLabel note = new WrapLabel(TeamSheets.committeeNightLine(night, club, sheet));
             note.setColor(UiTheme.color("state.warning"));
             note.setWrap(true);
             column.add(note).left().colspan(4).width(UiTheme.size("col.xwide"));
@@ -1273,7 +1274,7 @@ public class MatchPreviewScreenTable extends VisTable {
             if (line.player() != null && !line.unavailable() && !marked) {
                 man = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), line.player(), shown);
             } else {
-                man = new VisLabel(shown);
+                man = new WrapLabel(shown);
                 if (line.unavailable()) {
                     man.setColor(UiTheme.color("state.critical"));
                 } else if (marked) {
@@ -1282,7 +1283,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
-            VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
+            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(line.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
@@ -1299,7 +1300,7 @@ public class MatchPreviewScreenTable extends VisTable {
      */
     private Actor manStars(SaveGame save, Club club, MatchPreviewData.Line line, ClubJudges judges) {
         if (line.player() == null) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
         VisTable cell = new VisTable();
         boolean own = club == save.getCurrentClub();
@@ -1309,7 +1310,7 @@ public class MatchPreviewScreenTable extends VisTable {
         String word = LanguageModLoader.getValue(view.seen() ? Perception.bandKey(view) : "perceive_no_opinion");
         cell.add(PerceptionCard.starsWithWord(word, stars)).left();
         if (own && GameOptions.showFigures()) {
-            cell.add(new VisLabel(GameFormat.decimal(line.rating(), 1))).left().padLeft(UiTheme.space("xxs"));
+            cell.add(new WrapLabel(GameFormat.decimal(line.rating(), 1))).left().padLeft(UiTheme.space("xxs"));
         }
         return cell;
     }
@@ -1317,7 +1318,7 @@ public class MatchPreviewScreenTable extends VisTable {
     /** The last results as W/D/L chips. */
     private void addForm(VisTable column, Club club) {
         VisTable chips = new VisTable(true);
-        VisLabel caption = new VisLabel(LanguageModLoader.getValue("preview_form"));
+        VisLabel caption = new WrapLabel(LanguageModLoader.getValue("preview_form"));
         caption.setColor(UiTheme.color("text.secondary"));
         chips.add(caption).left().padRight(UiTheme.space("sm"));
         chips.add(CompetitionUi.formChips(MatchPreviewData.recentForm(club))).left();

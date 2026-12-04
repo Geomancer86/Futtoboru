@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.rndmodgames.localization.LanguageModLoader;
 import java.util.ArrayList;
@@ -285,7 +286,7 @@ public class CupDrawScreenTable extends VisTable {
         float pad = UiTheme.space("sm");
 
         if (currentCup == null || currentEdition == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_no_cup_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("draw_no_cup_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
 

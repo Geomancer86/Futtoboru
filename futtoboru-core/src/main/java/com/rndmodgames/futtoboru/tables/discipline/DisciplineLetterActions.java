@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.discipline;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -40,7 +41,7 @@ public final class DisciplineLetterActions {
         }
         VisTable t = new VisTable(true);
         if (!c.isOpen()) {
-            t.add(new VisLabel(LanguageModLoader.getValue(switch (c.getAnswer()) {
+            t.add(new WrapLabel(LanguageModLoader.getValue(switch (c.getAnswer()) {
                 case "FINE" -> "discipline_done_fine";
                 case "LEAVE_OUT" -> "discipline_done_leave_out";
                 case "PLEDGE" -> "discipline_done_pledge";
@@ -92,25 +93,25 @@ public final class DisciplineLetterActions {
                 }
             });
             box.add(b).left().fillX();
-            box.add(new VisLabel(o.cost().signum() > 0 ? LanguageModLoader.format("drink_cost", Money.format(o.cost()))
+            box.add(new WrapLabel(o.cost().signum() > 0 ? LanguageModLoader.format("drink_cost", Money.format(o.cost()))
                     : LanguageModLoader.getValue("drink_cost_free"))).left();
-            box.add(new VisLabel(o.weeksOut() > 0 ? LanguageModLoader.format("drink_out_weeks", o.weeksOut())
+            box.add(new WrapLabel(o.weeksOut() > 0 ? LanguageModLoader.format("drink_out_weeks", o.weeksOut())
                     : LanguageModLoader.getValue("drink_out_none"))).left();
             if (choice == DrinkHabits.Choice.PLEDGE || choice == DrinkHabits.Choice.RETREAT) {
-                box.add(new VisLabel(LanguageModLoader.getValue(DrinkHabits.riskKey(o.relapseSeason())))).left();
+                box.add(new WrapLabel(LanguageModLoader.getValue(DrinkHabits.riskKey(o.relapseSeason())))).left();
                 box.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(DrinkHabits.riskStars(o.relapseSeason()))).left();
             } else {
-                box.add(new VisLabel("")).left();
-                box.add(new VisLabel("")).left();
+                box.add(new WrapLabel("")).left();
+                box.add(new WrapLabel("")).left();
             }
             box.row();
-            VisLabel why = new VisLabel(o.possible() ? LanguageModLoader.getValue(DrinkHabits.whyKey(choice))
+            VisLabel why = new WrapLabel(o.possible() ? LanguageModLoader.getValue(DrinkHabits.whyKey(choice))
                     : LanguageModLoader.getValue(o.whyNot()));
             why.setColor(UiTheme.color("text.secondary"));
             box.add(why).left().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         DisciplineCases.Answer advice = DrinkHabits.advise(club, p);
-        VisLabel committee = new VisLabel(LanguageModLoader.format("drink_committee_line",
+        VisLabel committee = new WrapLabel(LanguageModLoader.format("drink_committee_line",
                 LanguageModLoader.getValue(DrinkHabits.choiceKey(advice.name()))));
         committee.setColor(UiTheme.color("text.muted"));
         box.add(committee).left().colspan(5).row();

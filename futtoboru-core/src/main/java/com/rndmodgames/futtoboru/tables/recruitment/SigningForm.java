@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.function.Consumer;
 
@@ -57,11 +58,11 @@ public final class SigningForm {
     public static VisTable form(SaveGame save, Club club, Player man, Offer draft, String result, LocalDateTime today,
             RandomSource root, Consumer<String> sent, Runnable cancel, Runnable refresh) {
         VisTable t = new VisTable(true);
-        VisLabel heading = new VisLabel(LanguageModLoader.format("signing_form_title",
+        VisLabel heading = new WrapLabel(LanguageModLoader.format("signing_form_title",
                 CandidateSourcesText.name(man.getPerson())));
         heading.setColor(UiTheme.color("text.heading"));
         t.add(heading).left().colspan(4).row();
-        VisLabel band = new VisLabel(LanguageModLoader.format("signing_form_band",
+        VisLabel band = new WrapLabel(LanguageModLoader.format("signing_form_band",
                 Money.format(Committee.bandWeekly(club))));
         band.setColor(UiTheme.color("text.muted"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(band, "negotiation_help_band");
@@ -69,26 +70,26 @@ public final class SigningForm {
         // RULE-WAGE: the League's maximum wage, when one binds the club
         java.math.BigDecimal cap = Signings.wageCap(save, club, today.toLocalDate());
         if (cap != null) {
-            VisLabel capLine = new VisLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
+            VisLabel capLine = new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
             capLine.setName("wage-cap");
             capLine.setColor(UiTheme.color("text.secondary"));
             t.add(capLine).left().colspan(4).row();
         }
 
-        t.add(new VisLabel(text("signing_form_kind"))).left();
+        t.add(new WrapLabel(text("signing_form_kind"))).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh), "signing_kind_professional")).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_semi"), () -> Signings.setSemiProfessional(draft), refresh), "signing_kind_semi")).left();
         String kindKey = draft.isSemiProfessional() ? "signing_kind_semi"
                 : draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
-        VisLabel kind = new VisLabel(text(kindKey));
+        VisLabel kind = new WrapLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
         t.add(kind).left().row();
         help(t, "rec_read_help_kind");
 
 
         if (draft.isPaid()) {
-            VisLabel wageLabel = new VisLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())));
+            VisLabel wageLabel = new WrapLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(wageLabel, "negotiation_help_wage");
             t.add(wageLabel).left();
             t.add(button(LanguageModLoader.format("negotiation_step_less", money(STEP * 12)),
@@ -112,22 +113,22 @@ public final class SigningForm {
             t.add(his).left().colspan(4).row();
             t.add(askVersusOffer(save, club, draft, ask)).left().colspan(4).row();
             // R-07f: the vote risk and his likely answer before the terms go
-            VisLabel forecast = new VisLabel(forecastText(save, club, man, draft, today));
+            VisLabel forecast = new WrapLabel(forecastText(save, club, man, draft, today));
             forecast.setWrap(true);
             forecast.setColor(UiTheme.color("text.secondary"));
             t.add(forecast).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
-            t.add(new VisLabel(draft.getSummerPence() > 0
+            t.add(new WrapLabel(draft.getSummerPence() > 0
                     ? LanguageModLoader.format("signing_form_summer", money(draft.getSummerPence()))
                     : text("signing_form_no_summer"))).left();
             t.add(button(text("signing_toggle"), () -> Signings.toggleSummer(draft), refresh)).left().colspan(3).row();
             help(t, "rec_read_help_summer");
-            t.add(new VisLabel(draft.getJob() != null
+            t.add(new WrapLabel(draft.getJob() != null
                     ? LanguageModLoader.format("signing_form_job", text(Signings.jobKey(draft.getJob())),
                             money(draft.getJobPence()))
                     : text("signing_form_no_job"))).left();
             t.add(button(text("signing_change"), () -> Signings.nextJob(draft), refresh)).left().colspan(3).row();
             help(t, "rec_read_help_job");
-            VisLabel signingOn = new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence())));
+            VisLabel signingOn = new WrapLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence())));
             com.rndmodgames.futtoboru.ui.UiTooltips.term(signingOn, "signing_form_signing_on"); // QOL-06
             t.add(signingOn).left();
             t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP), refresh)).left();
@@ -135,24 +136,24 @@ public final class SigningForm {
                     .colspan(2).row();
             help(t, "rec_read_help_signing_on");
         } else {
-            t.add(new VisLabel(LanguageModLoader.format("signing_form_expenses", money(draft.getExpensesPence()))))
+            t.add(new WrapLabel(LanguageModLoader.format("signing_form_expenses", money(draft.getExpensesPence()))))
                     .left();
             t.add(button(text("signing_less"), () -> Signings.stepExpenses(draft, -EXPENSES_STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepExpenses(draft, EXPENSES_STEP), refresh)).left()
                     .colspan(2).row();
             help(t, "rec_read_help_expenses");
         }
-        VisLabel terms = new VisLabel(Signings.terms(draft));
+        VisLabel terms = new WrapLabel(Signings.terms(draft));
         terms.setWrap(true);
         terms.setColor(UiTheme.color("text.secondary"));
         t.add(terms).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
         if (result != null) {
-            VisLabel r = new VisLabel(text(Signings.resultKey(result)));
+            VisLabel r = new WrapLabel(text(Signings.resultKey(result)));
             r.setColor(UiTheme.color("state.injured"));
             t.add(r).left().colspan(4).row();
             String whyKey = NegotiationView.resultWhyKey(result, save, club, draft.getWeeklyPence());
             if (whyKey != null) {
-                VisLabel why = new VisLabel(LanguageModLoader.format(whyKey, Money.format(Committee.bandWeekly(club))));
+                VisLabel why = new WrapLabel(LanguageModLoader.format(whyKey, Money.format(Committee.bandWeekly(club))));
                 why.setWrap(true);
                 why.setName("negotiation-why");
                 why.setColor(UiTheme.color("text.secondary"));
@@ -179,7 +180,7 @@ public final class SigningForm {
         VisTable t = new VisTable(true);
         List<Approach> open = Poaching.open(save, club);
         if (!open.isEmpty()) {
-            VisLabel h = new VisLabel(text("poach_heading"));
+            VisLabel h = new WrapLabel(text("poach_heading"));
             h.setColor(UiTheme.color("text.heading"));
             t.add(h).left().row();
             for (Approach a : open) {
@@ -188,7 +189,7 @@ public final class SigningForm {
         }
         List<Registration> pending = Registrations.pending(save, club);
         if (!pending.isEmpty()) {
-            VisLabel h = new VisLabel(text("signing_pending_heading"));
+            VisLabel h = new WrapLabel(text("signing_pending_heading"));
             h.setColor(UiTheme.color("text.heading"));
             t.add(h).left().row();
             for (Registration r : pending) {
@@ -201,7 +202,7 @@ public final class SigningForm {
                 if (p == null || p.getPerson() == null) {
                     continue;
                 }
-                VisLabel l = new VisLabel(LanguageModLoader.format("signing_pending_line",
+                VisLabel l = new WrapLabel(LanguageModLoader.format("signing_pending_line",
                         CandidateSourcesText.name(p.getPerson()), GameFormat.mediumDate(r.getApproval().toLocalDate())));
                 l.setColor(UiTheme.color("text.secondary"));
                 t.add(l).left().row();
@@ -224,11 +225,11 @@ public final class SigningForm {
             }
         }
         String name = p != null && p.getPerson() != null ? CandidateSourcesText.name(p.getPerson()) : "?";
-        t.add(new VisLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
+        t.add(new WrapLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
                 money(a.getOfferedPence()), GameFormat.mediumDate(a.getDue().toLocalDate())))).left();
         if (!a.isOpen()) {
             String doneKey = Approach.STAYED.equals(a.getStatus()) ? "poach_done_stayed" : "poach_done_left";
-            VisLabel done = new VisLabel(text(doneKey));
+            VisLabel done = new WrapLabel(text(doneKey));
             done.setColor(UiTheme.color("text.secondary"));
             t.add(done).left();
             return t;
@@ -240,7 +241,7 @@ public final class SigningForm {
         }
         String note = counterNote(save, own, p, a);
         if (note != null) {
-            VisLabel n = new VisLabel(note);
+            VisLabel n = new WrapLabel(note);
             n.setWrap(true);
             n.setName("negotiation-counter-note");
             n.setColor(UiTheme.color("text.secondary"));
@@ -249,16 +250,16 @@ public final class SigningForm {
         }
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
-            VisLabel r = new VisLabel(answer);
+            VisLabel r = new WrapLabel(answer);
             r.setColor(UiTheme.color("accent"));
             t.add(r).left();
         }
         if (a.getCounterPence() != null) {
-            VisLabel c = new VisLabel(LanguageModLoader.format("poach_countered", money(a.getCounterPence())));
+            VisLabel c = new WrapLabel(LanguageModLoader.format("poach_countered", money(a.getCounterPence())));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left();
         } else if (a.isReleased()) {
-            VisLabel c = new VisLabel(text("poach_released"));
+            VisLabel c = new WrapLabel(text("poach_released"));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left();
         }
@@ -283,14 +284,14 @@ public final class SigningForm {
      * and the League's limit when one is in force; Accept the fee / Ask more / Refuse, and what was done.
      */
     static void feeActions(VisTable t, Approach a, LocalDateTime today, Runnable refresh) {
-        VisLabel offer = new VisLabel(LanguageModLoader.format("fee_line", money(a.getFeePence())));
+        VisLabel offer = new WrapLabel(LanguageModLoader.format("fee_line", money(a.getFeePence())));
         offer.setName("fee-line");
         offer.setWrap(true);
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(offer, "fee_line_tip");
         t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
         String cap = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.capLine(today.toLocalDate());
         if (cap != null) {
-            VisLabel c = new VisLabel(cap);
+            VisLabel c = new WrapLabel(cap);
             c.setName("fee-cap");
             c.setWrap(true);
             c.setColor(UiTheme.color("text.secondary"));
@@ -298,17 +299,17 @@ public final class SigningForm {
         }
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
-            VisLabel r = new VisLabel(answer);
+            VisLabel r = new WrapLabel(answer);
             r.setWrap(true);
             r.setColor(UiTheme.color("accent"));
             t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
         }
         if (a.getAskedFeePence() != null) {
-            VisLabel c = new VisLabel(LanguageModLoader.format("fee_asked", money(a.getAskedFeePence())));
+            VisLabel c = new WrapLabel(LanguageModLoader.format("fee_asked", money(a.getAskedFeePence())));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left().colspan(4).row();
         } else if (a.isReleased()) {
-            VisLabel c = new VisLabel(text("fee_accepted"));
+            VisLabel c = new WrapLabel(text("fee_accepted"));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left().colspan(4).row();
         }
@@ -354,7 +355,7 @@ public final class SigningForm {
         v.setName("negotiation-versus");
         NegotiationView.Standing st = NegotiationView.standing(draft.getWeeklyPence(), askShillings);
         if (st != null) {
-            VisLabel l = new VisLabel(LanguageModLoader.format("negotiation_versus", money(askShillings * 12),
+            VisLabel l = new WrapLabel(LanguageModLoader.format("negotiation_versus", money(askShillings * 12),
                     money(draft.getWeeklyPence()), text(st.wordKey())));
             l.setColor(UiTheme.color(st.halves() >= 6 ? "state.positive" : "state.warning"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_versus");
@@ -368,7 +369,7 @@ public final class SigningForm {
                 line = LanguageModLoader.format("negotiation_means_figures", line, Money.format(m.means()),
                         Money.format(m.room()));
             }
-            VisLabel l = new VisLabel(line);
+            VisLabel l = new WrapLabel(line);
             l.setWrap(true);
             l.setColor(UiTheme.color("negotiation_means_beyond".equals(m.key()) ? "state.warning" : "text.secondary"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_means");
@@ -394,7 +395,7 @@ public final class SigningForm {
 
     /** REC-READ: a short muted help line under a term's row, the width of the form */
     private static void help(VisTable t, String key) {
-        VisLabel l = new VisLabel(text(key));
+        VisLabel l = new WrapLabel(text(key));
         l.setWrap(true);
         l.setName("terms-help");
         l.setColor(UiTheme.color("text.muted"));
@@ -404,7 +405,7 @@ public final class SigningForm {
     /** REC-READ: "He expects 9s to 13s a week": his public ask with the spread of a man's hidden wants */
     static VisLabel expects(int typicalAsk) {
         TermsReadout.Band b = TermsReadout.band(typicalAsk);
-        VisLabel l = new VisLabel(LanguageModLoader.format("rec_read_expects", money(b.lo() * 12), money(b.hi() * 12)));
+        VisLabel l = new WrapLabel(LanguageModLoader.format("rec_read_expects", money(b.lo() * 12), money(b.hi() * 12)));
         l.setName("terms-expects");
         l.setWrap(true);
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "rec_read_expects_tip");
@@ -417,7 +418,7 @@ public final class SigningForm {
         v.setName("terms-vote-risk");
         TermsReadout.VoteRisk risk = TermsReadout.risk(
                 Committee.previewSigning(save, club, Shortlists.pounds(draft.getWeeklyPence())));
-        VisLabel l = new VisLabel(LanguageModLoader.format("rec_read_vote", text(risk.key())));
+        VisLabel l = new WrapLabel(LanguageModLoader.format("rec_read_vote", text(risk.key())));
         l.setColor(UiTheme.color(risk.halves() >= 6 ? "text.secondary" : "state.warning"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "rec_read_vote_tip");
         v.add(l).left();

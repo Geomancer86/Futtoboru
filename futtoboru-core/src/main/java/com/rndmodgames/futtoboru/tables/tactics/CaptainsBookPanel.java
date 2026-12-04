@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.tactics;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.function.Supplier;
 
@@ -88,12 +89,12 @@ public class CaptainsBookPanel extends VisTable {
         float wrap = UiTheme.size("text.wrap.narrow");
 
         VisTable head = new VisTable(true);
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("tac_book_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("tac_book_title"));
         title.setColor(UiTheme.color("text.heading"));
         head.add(title).left();
         Player captain = CaptainsBooks.captainOf(s, club, null);
         TacticSheetView.Rated rated = CaptainsBooks.rated(captain);
-        VisLabel adherence = new VisLabel(captain != null
+        VisLabel adherence = new WrapLabel(captain != null
                 ? LanguageModLoader.format("tac_book_captain", TeamSheets.nameOf(captain),
                         LanguageModLoader.getValue(rated.wordKey()))
                 : LanguageModLoader.getValue(rated.wordKey()));
@@ -114,7 +115,7 @@ public class CaptainsBookPanel extends VisTable {
         VisTable plans = new VisTable(true);
         plans.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_book_plan"))).left();
         Tactic active = TacticLibrary.active(club);
-        plans.add(new VisLabel(active != null ? nameOf(active) : "-")).left().padRight(UiTheme.space("sm"));
+        plans.add(new WrapLabel(active != null ? nameOf(active) : "-")).left().padRight(UiTheme.space("sm"));
         plans.add(UiTooltips.tip(CompetitionUi.dim(LanguageModLoader.getValue("tac_book_chasing")),
                 "tip_tac_book_chasing")).left();
         plans.add(planBox(CHASING, book.getChasingId(), true)).width(UiTheme.size("col.label"));
@@ -134,7 +135,7 @@ public class CaptainsBookPanel extends VisTable {
         for (int i = 0; i < triggers.size(); i++) {
             int index = i;
             VisTable row = new VisTable(true);
-            VisLabel line = new VisLabel(lineOf(triggers.get(i), book));
+            VisLabel line = new WrapLabel(lineOf(triggers.get(i), book));
             line.setName(LINE + i);
             line.setWrap(true);
             row.add(line).left().width(wrap - UiTheme.size("col.value"));

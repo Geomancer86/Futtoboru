@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -37,7 +38,7 @@ public final class CharityLetterActions {
             Boolean answer = CharityCups.answerOf(game, letter);
             String key = answer == null ? "charity_answer_closed"
                     : answer ? "charity_answer_accepted" : "charity_answer_declined";
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(key));
+            VisLabel done = new WrapLabel(LanguageModLoader.getValue(key));
             done.setName(DONE_NAME);
             done.setColor(UiTheme.color("text.secondary"));
             t.add(done).left();

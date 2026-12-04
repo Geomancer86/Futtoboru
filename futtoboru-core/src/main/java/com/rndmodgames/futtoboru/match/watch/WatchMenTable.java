@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.function.IntFunction;
 
@@ -55,13 +56,13 @@ public final class WatchMenTable extends VisTable {
                 continue;
             }
             any = true;
-            VisLabel club = new VisLabel(home ? homeName : awayName);
+            VisLabel club = new WrapLabel(home ? homeName : awayName);
             club.setColor(UiTheme.color(ink));
             club.setEllipsis(true);
             add(club).colspan(span).left().growX().padTop(home ? 0 : UiTheme.space("xs")).row();
             add().width(UiTheme.size("col.long"));
             for (Count c : columns) {
-                VisLabel head = new VisLabel(LanguageModLoader.getValue(columnKey(c)));
+                VisLabel head = new WrapLabel(LanguageModLoader.getValue(columnKey(c)));
                 head.setColor(UiTheme.color(soft));
                 head.setAlignment(Align.center);
                 add(head).width(width(c)).center();
@@ -72,14 +73,14 @@ public final class WatchMenTable extends VisTable {
                 String surname = surnameOf == null ? null : surnameOf.apply(ref);
                 VisLabel name = links == null || surname == null ? null : links.name(ref, surname);
                 if (name == null) {
-                    name = new VisLabel(surname != null ? surname : LanguageModLoader.getValue("uxd9a_unknown"));
+                    name = new WrapLabel(surname != null ? surname : LanguageModLoader.getValue("uxd9a_unknown"));
                     name.setColor(UiTheme.color(ink));
                 }
                 name.setName(ROW_NAME);
                 name.setEllipsis(true);
                 add(name).width(UiTheme.size("col.long")).left();
                 for (Count c : columns) {
-                    VisLabel v = new VisLabel(cell(men, home, slot, c));
+                    VisLabel v = new WrapLabel(cell(men, home, slot, c));
                     v.setAlignment(Align.center);
                     v.setColor(UiTheme.color(men.count(home, slot, c) > 0 ? ink : soft));
                     add(v).width(width(c)).center();
@@ -88,13 +89,13 @@ public final class WatchMenTable extends VisTable {
             }
         }
         if (!any) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("watch_men_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("watch_men_none"));
             none.setName(NONE_NAME);
             none.setColor(UiTheme.color(soft));
             add(none).colspan(span).left().row();
             return;
         }
-        VisLabel legend = new VisLabel(legend(columns));
+        VisLabel legend = new WrapLabel(legend(columns));
         legend.setWrap(true);
         legend.setColor(UiTheme.color(soft));
         add(legend).colspan(span).growX().left().padTop(UiTheme.space("xs")).row();

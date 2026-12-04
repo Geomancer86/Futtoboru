@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.menu.topmenu;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
@@ -372,11 +373,11 @@ public class MainGameMenuTable extends VisTable {
         VisTable names = new VisTable();
         names.defaults().left();
         // PT1-03: a long club name ends in "..." before the top bar runs past the window at 1280x720
-        Label titleLabel = new Label(title, skin.headingTextStyle);
+        Label titleLabel = new WrapLabel(title, skin.headingTextStyle);
         titleLabel.setEllipsis(true);
         names.add(titleLabel).minWidth(UiTheme.size("col.long")).row();
         if (club != null && owner != null) {
-            Label ownerLabel = new Label(owner, skin.smallDimStyle);
+            Label ownerLabel = new WrapLabel(owner, skin.smallDimStyle);
             ownerLabel.setEllipsis(true);
             names.add(ownerLabel).minWidth(UiTheme.size("col.short")).row();
         }

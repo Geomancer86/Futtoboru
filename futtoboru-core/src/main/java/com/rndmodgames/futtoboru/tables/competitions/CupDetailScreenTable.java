@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.time.format.DateTimeFormatter;
@@ -104,7 +105,7 @@ public class CupDetailScreenTable extends VisTable {
         contentTable.defaults().left().growX();
 
         if (selectedCup == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_none_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("cup_none_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
         float gap = UiTheme.space("md");
@@ -178,7 +179,7 @@ public class CupDetailScreenTable extends VisTable {
 
                 // Round header
                 String roundName = getRoundName(round, roundMatches.size() * 2);
-                VisLabel roundLabel = new VisLabel(LanguageModLoader.format("cup_round_heading", roundName, round));
+                VisLabel roundLabel = new WrapLabel(LanguageModLoader.format("cup_round_heading", roundName, round));
                 roundLabel.setColor(UiTheme.color("text.heading"));
                 contentTable.add(roundLabel).padLeft(pad).padTop(UiTheme.space("sm")).padBottom(tight).row();
 
@@ -234,11 +235,11 @@ public class CupDetailScreenTable extends VisTable {
                     String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
                     VisTable historyRow = new VisTable();
                     historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
-                    VisLabel champ = new VisLabel(LanguageModLoader.format("competitions_champion", championName));
+                    VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
                     champ.setColor(UiTheme.color("state.winner"));
                     historyRow.add(champ).width(UiTheme.size("col.club")).left();
                     if (runnerUp != null) {
-                        historyRow.add(new VisLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
+                        historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
                     }
                     contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
                 }
@@ -254,7 +255,7 @@ public class CupDetailScreenTable extends VisTable {
 
     /** a side of a tie: the winner of a played tie in the winner colour, the player's club in the accent */
     private VisLabel teamLabel(Match match, boolean home, boolean played, int align) {
-        VisLabel label = new VisLabel(getTeamNameOrWinner(match, home), align);
+        VisLabel label = new WrapLabel(getTeamNameOrWinner(match, home), align);
         label.setEllipsis(true);
         Long id = home ? match.getHomeClubId() : match.getAwayClubId();
         Club own = currentGame.getCurrentClub();

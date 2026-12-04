@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -102,7 +103,7 @@ public final class ClubFrontPage {
             }
             line(info, "club_stadium", ground);
         }
-        info.add(new VisLabel(LanguageModLoader.getValue("club_front_kit"))).left();
+        info.add(new WrapLabel(LanguageModLoader.getValue("club_front_kit"))).left();
         LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
         Color shirt = MatchPreviewScreenTable.kitColour(club, today);
         info.add(new Image(VisUI.getSkin().newDrawable("white", shirt))).size(UiTheme.size("preview.chip")).left().row();
@@ -114,7 +115,7 @@ public final class ClubFrontPage {
             // W-13: the club delegate's Standing in the room, in words and stars (D46)
             com.rndmodgames.futtoboru.engine.era.Delegate.Standing standing =
                     com.rndmodgames.futtoboru.engine.era.Delegate.standing(save);
-            VisLabel k = new VisLabel(LanguageModLoader.getValue("club_delegate_standing"));
+            VisLabel k = new WrapLabel(LanguageModLoader.getValue("club_delegate_standing"));
             k.setColor(UiTheme.color("text.secondary"));
             info.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
             VisTable verdict = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard
@@ -125,7 +126,7 @@ public final class ClubFrontPage {
         com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(save, club);
         if (inLeague != null && inLeague.getName() != null && com.rndmodgames.futtoboru.engine.season.Leagues.all(save).size() > 1) {
             // ALL-01f: only where the game has more than one league. LINK-04: the league name opens its page.
-            VisLabel k = new VisLabel(LanguageModLoader.getValue("club_league"));
+            VisLabel k = new WrapLabel(LanguageModLoader.getValue("club_league"));
             k.setColor(UiTheme.color("text.secondary"));
             info.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
             VisLabel leagueLink = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(menu, inLeague,
@@ -134,7 +135,7 @@ public final class ClubFrontPage {
             info.add(leagueLink).left().row();
         }
         if (data.position > 0) {
-            VisLabel pos = new VisLabel(LanguageModLoader.format("club_front_position", data.position, data.leagueSize));
+            VisLabel pos = new WrapLabel(LanguageModLoader.format("club_front_position", data.position, data.leagueSize));
             pos.setColor(UiTheme.color("text.secondary"));
             info.add(pos).left().colspan(2).row();
         }
@@ -143,10 +144,10 @@ public final class ClubFrontPage {
     }
 
     private static void line(VisTable t, String labelKey, String value) {
-        VisLabel k = new VisLabel(LanguageModLoader.getValue(labelKey));
+        VisLabel k = new WrapLabel(LanguageModLoader.getValue(labelKey));
         k.setColor(UiTheme.color("text.secondary"));
         t.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
-        t.add(new VisLabel(value)).left().row();
+        t.add(new WrapLabel(value)).left().row();
     }
 
     private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu, LocalDate today) {
@@ -155,7 +156,7 @@ public final class ClubFrontPage {
             Person person = p.getPerson();
             VisTable cell = new VisTable();
             cell.add(PortraitArt.image(p, club.getDataId(), today, 2)).row(); // DESK-ART: his pitch look
-            VisLabel last = new VisLabel(person.getLastname() == null ? "" : person.getLastname());
+            VisLabel last = new WrapLabel(person.getLastname() == null ? "" : person.getLastname());
             last.setFontScale(UiTheme.fontScale("small"));
             cell.add(last).row();
             cell.addListener(new ClickListener() {
@@ -175,7 +176,7 @@ public final class ClubFrontPage {
     private static VisTable results(ClubDetailData data, MainMenuManager menu) {
         VisTable t = new VisTable(true);
         if (data.results.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("club_front_no_results"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("club_front_no_results"));
             none.setColor(UiTheme.color("text.muted"));
             t.add(none).left();
             return t;
@@ -192,7 +193,7 @@ public final class ClubFrontPage {
                     r.opponent());
             opponent.setName(RESULT_OPPONENT_NAME);
             row.add(opponent).left().padRight(UiTheme.space("sm"));
-            row.add(new VisLabel(r.goalsFor() + "-" + r.goalsAgainst())).left();
+            row.add(new WrapLabel(r.goalsFor() + "-" + r.goalsAgainst())).left();
             t.add(row).left().row();
         }
         return t;
@@ -201,18 +202,18 @@ public final class ClubFrontPage {
     private static VisTable legends(ClubDetailData data) {
         VisTable t = new VisTable(true);
         for (ClubDetailData.Legend l : data.legends) {
-            VisLabel tier = new VisLabel(LanguageModLoader.getValue(HistoryFacts.tierKey(l.tier())));
+            VisLabel tier = new WrapLabel(LanguageModLoader.getValue(HistoryFacts.tierKey(l.tier())));
             tier.setColor(UiTheme.color(PlayerDetailScreenTable.fanTierColor(l.tier())));
             t.add(tier).left().width(UiTheme.size("col.long"));
             String text = l.nickname() == null ? l.name()
                     : LanguageModLoader.format("history_nickname_line", l.name(), l.nickname());
-            t.add(new VisLabel(text)).left().row();
+            t.add(new WrapLabel(text)).left().row();
         }
         return t;
     }
 
     private static VisLabel heading(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         return label;

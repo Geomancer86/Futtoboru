@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.dialogs;
 
 import java.io.IOException;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -117,7 +118,7 @@ public class SaveGameDialog extends VisDialog {
         savesTable.top();
         savesTable.defaults().growX().padBottom(UiTheme.space("xxs"));
         saveGameButton = skin.primary(new VisTextButton(t("save_game")));
-        problemLabel = new Label("", skin.smallDangerStyle);
+        problemLabel = new WrapLabel("", skin.smallDangerStyle);
         VisTextButton cancelButton = new VisTextButton(t("cancel"));
 
         saveGameButton.addListener(new ChangeListener() {
@@ -143,7 +144,7 @@ public class SaveGameDialog extends VisDialog {
 
         float width = UiTheme.size("save.w");
         VisTable nameRow = new VisTable();
-        nameRow.add(new Label(t("save_name"), skin.textStyle)).padRight(UiTheme.space("sm"));
+        nameRow.add(new WrapLabel(t("save_name"), skin.textStyle)).padRight(UiTheme.space("sm"));
         nameRow.add(nameField).growX();
 
         body.add(nameRow).width(width).row();
@@ -245,16 +246,16 @@ public class SaveGameDialog extends VisDialog {
         // F-22: only the loadable slots, never the autosave; club · date · position · saved time on each row
         List<SaveSlotsData.Slot> slots = SaveSlotsData.overwritable();
         if (slots.isEmpty()) {
-            savesTable.add(new Label(t("no_saves"), skin.dimStyle)).pad(UiTheme.space("md")).row();
+            savesTable.add(new WrapLabel(t("no_saves"), skin.dimStyle)).pad(UiTheme.space("md")).row();
         }
         for (SaveSlotsData.Slot slot : slots) {
             final String name = slot.summary().getName();
             Button pick = new Button(skin.rowStyle);
             pick.setProgrammaticChangeEvents(false);
-            Label title = new Label(name, skin.textStyle);
+            Label title = new WrapLabel(name, skin.textStyle);
             title.setEllipsis(true);
             pick.add(title).left().growX().minWidth(UiTheme.space("none")).row();
-            Label line = new Label(SaveSlotRow.join(SaveSlotRow.compact(slot), SaveSlotRow.savedLine(slot.summary())),
+            Label line = new WrapLabel(SaveSlotRow.join(SaveSlotRow.compact(slot), SaveSlotRow.savedLine(slot.summary())),
                     skin.smallDimStyle);
             line.setEllipsis(true);
             pick.add(line).left().growX().minWidth(UiTheme.space("none"));

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -40,7 +41,7 @@ final class PreMatchCard extends VisTable {
     }
 
     private static VisLabel label(String text, String font, String colour) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setFontScale(UiTheme.fontScale(font));
         l.setColor(UiTheme.color(colour));
         l.setAlignment(Align.center);

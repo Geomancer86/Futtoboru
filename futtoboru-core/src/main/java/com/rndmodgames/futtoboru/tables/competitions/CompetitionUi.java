@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.Batch;
@@ -46,7 +47,7 @@ public final class CompetitionUi {
     /** a section heading: the text left in the heading role and colour, a hairline under it across the width */
     public static Table heading(String text) {
         VisTable heading = new VisTable();
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         heading.add(label).left().row();
@@ -56,7 +57,7 @@ public final class CompetitionUi {
 
     /** a screen title, left aligned in the title role */
     public static VisLabel title(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("title"));
         return label;
     }
@@ -70,14 +71,14 @@ public final class CompetitionUi {
 
     /** a dim line of small text (an info line under a title) */
     public static VisLabel dim(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color("text.secondary"));
         return label;
     }
 
     /** a header cell of a data table: small, dim */
     public static VisLabel header(String text, int align) {
-        VisLabel label = new VisLabel(text, align);
+        VisLabel label = new WrapLabel(text, align);
         label.setFontScale(UiTheme.fontScale("small"));
         label.setColor(UiTheme.color("text.secondary"));
         return label;
@@ -87,7 +88,7 @@ public final class CompetitionUi {
     public static Table infoRow(String label, String value) {
         VisTable row = new VisTable();
         row.add(dim(label)).width(UiTheme.size("col.label")).left().top();
-        VisLabel v = new VisLabel(value == null ? "" : value);
+        VisLabel v = new WrapLabel(value == null ? "" : value);
         v.setWrap(true);
         row.add(v).growX().left();
         return row;
@@ -110,7 +111,7 @@ public final class CompetitionUi {
     /** a club name (ellipsised to its cell), in the accent when it is the player's club */
     public static VisLabel club(Club club, Club own, int align) {
         String name = club == null || club.getName() == null ? "" : club.getName();
-        VisLabel label = new VisLabel(name, align);
+        VisLabel label = new WrapLabel(name, align);
         label.setEllipsis(true);
         if (club != null && own != null && (club == own || club.getId() != null && club.getId().equals(own.getId()))) {
             label.setColor(UiTheme.color("accent"));
@@ -154,7 +155,7 @@ public final class CompetitionUi {
         for (Character r : form) {
             String token = r == 'W' ? "state.positive" : r == 'L' ? "state.negative" : "state.warning";
             Color[] colors = chipColors(UiTheme.color(token), panel);
-            VisLabel letter = new VisLabel(String.valueOf(r), Align.center);
+            VisLabel letter = new WrapLabel(String.valueOf(r), Align.center);
             letter.setFontScale(UiTheme.fontScale("small"));
             letter.setColor(colors[2]);
             VisTable chip = new VisTable();

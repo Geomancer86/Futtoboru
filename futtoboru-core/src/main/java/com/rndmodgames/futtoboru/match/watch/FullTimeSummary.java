@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.function.IntFunction;
 
@@ -46,7 +47,7 @@ public final class FullTimeSummary extends VisTable {
         VisTable score = new VisTable(true);
         score.setName(SCORE_NAME);
         score.add(clubLabel(true, homeName, links, ink)).right();
-        VisLabel goals = new VisLabel(homeGoals + " - " + awayGoals);
+        VisLabel goals = new WrapLabel(homeGoals + " - " + awayGoals);
         goals.setColor(UiTheme.color(ink));
         goals.setFontScale(UiTheme.fontScale("heading"));
         score.add(goals).center();
@@ -70,7 +71,7 @@ public final class FullTimeSummary extends VisTable {
     private static VisLabel clubLabel(boolean home, String name, Links links, String ink) {
         VisLabel l = links == null ? null : links.club(home, name);
         if (l == null) {
-            l = new VisLabel(name);
+            l = new WrapLabel(name);
             l.setColor(UiTheme.color(ink));
         }
         l.setFontScale(UiTheme.fontScale("subheading"));
@@ -78,7 +79,7 @@ public final class FullTimeSummary extends VisTable {
     }
 
     private static VisLabel note(String text, String colour, String name) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setName(name);
         l.setColor(UiTheme.color(colour));
         l.setWrap(false);
@@ -94,11 +95,11 @@ public final class FullTimeSummary extends VisTable {
             VisTable line = new VisTable(true);
             VisLabel who = links == null ? null : links.scorer(s, s.name());
             if (who == null) {
-                who = new VisLabel(s.name());
+                who = new WrapLabel(s.name());
                 who.setColor(UiTheme.color(ink));
             }
             who.setName(SCORER_NAME);
-            VisLabel minute = new VisLabel(s.minute() + "'" + (s.own() ? " " + LanguageModLoader.getValue("uxd9a_own") : ""));
+            VisLabel minute = new WrapLabel(s.minute() + "'" + (s.own() ? " " + LanguageModLoader.getValue("uxd9a_own") : ""));
             minute.setColor(UiTheme.color(ink));
             if (home) {
                 line.add(who);

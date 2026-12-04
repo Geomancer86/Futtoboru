@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -46,7 +47,7 @@ public final class ApplicationLetterActions {
                     ? (seek ? "reelection_answer_seek" : two ? "reelection_answer_first_else_second" : "reelection_answer_apply")
                     : ReElection.FIRST_ONLY.equals(a) ? "reelection_answer_first_only"
                     : ReElection.DECLINE.equals(a) ? "reelection_answer_decline" : "reelection_answer_closed";
-            VisLabel done = new VisLabel(LanguageModLoader.getValue(key));
+            VisLabel done = new WrapLabel(LanguageModLoader.getValue(key));
             done.setName(DONE_NAME);
             done.setColor(UiTheme.color("text.secondary"));
             t.add(done).left();

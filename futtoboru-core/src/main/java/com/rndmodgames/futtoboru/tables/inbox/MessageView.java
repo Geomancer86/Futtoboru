@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
@@ -54,7 +55,7 @@ final class MessageView {
             break;
         case CIRCULAR:
             head(paper, LanguageModLoader.getValue("inbox_circular_header"), "subheading");
-            VisLabel t = new VisLabel(title);
+            VisLabel t = new WrapLabel(title);
             t.setFontScale(UiTheme.fontScale("subheading"));
             t.setColor(UiTheme.color("ticker.ink"));
             t.setWrap(true);
@@ -66,13 +67,13 @@ final class MessageView {
             break;
         default:
             head(paper, sender, "heading");
-            VisLabel date = new VisLabel(dateText);
+            VisLabel date = new WrapLabel(dateText);
             date.setColor(UiTheme.color("ticker.ink.soft"));
             paper.add(date).right().padBottom(UiTheme.space("sm")).row();
             line(paper, LanguageModLoader.getValue("inbox_letter_salutation"), "ticker.ink", false);
             line(paper, body, "ticker.ink", true);
             line(paper, LanguageModLoader.getValue("inbox_letter_closing"), "ticker.ink", true);
-            VisLabel signature = new VisLabel(sender);
+            VisLabel signature = new WrapLabel(sender);
             signature.setFontScale(UiTheme.fontScale("subheading"));
             signature.setColor(UiTheme.color("ticker.ink"));
             paper.add(signature).right().padTop(UiTheme.space("sm")).row();
@@ -83,7 +84,7 @@ final class MessageView {
 
     /** A centred heading over a heavy and a thin rule. */
     private static void head(VisTable paper, String text, String fontRole) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale(fontRole));
         label.setColor(UiTheme.color("ticker.ink"));
         label.setAlignment(Align.center);
@@ -95,7 +96,7 @@ final class MessageView {
     }
 
     private static void line(VisTable paper, String text, String ink, boolean wrap) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color(ink));
         label.setWrap(wrap);
         paper.add(label).growX().left().padBottom(UiTheme.space("xxs")).row();

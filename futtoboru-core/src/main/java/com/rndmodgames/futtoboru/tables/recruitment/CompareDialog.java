@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.LinkedHashSet;
 import java.util.List;
@@ -112,12 +113,12 @@ public final class CompareDialog extends VisDialog {
     private void showPicker() {
         getContentTable().clearChildren();
         com.badlogic.gdx.scenes.scene2d.ui.Table body = getContentTable();
-        body.add(new VisLabel(LanguageModLoader.format("compare_pick_title",
+        body.add(new WrapLabel(LanguageModLoader.format("compare_pick_title",
                 CandidateSourcesText.name(first.getPerson())))).left().row();
         VisTable list = new VisTable(true);
         List<Player> men = candidates(save, first, lastViewed);
         if (men.isEmpty()) {
-            list.add(new VisLabel(LanguageModLoader.getValue("compare_pick_none"))).left().row();
+            list.add(new WrapLabel(LanguageModLoader.getValue("compare_pick_none"))).left().row();
         }
         for (Player p : men) {
             String label = CandidateSourcesText.name(p.getPerson());
@@ -151,10 +152,10 @@ public final class CompareDialog extends VisDialog {
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
         PlayerComparison.Side a = PlayerComparison.side(save, game.random(), first, today);
         PlayerComparison.Side b = PlayerComparison.side(save, game.random(), second, today);
-        VisLabel title = new VisLabel(LanguageModLoader.format("compare_general_heading", a.name(), b.name()));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("compare_general_heading", a.name(), b.name()));
         title.setColor(UiTheme.color("text.heading"));
         body.add(title).left().colspan(3).padBottom(UiTheme.space("sm")).row();
-        body.add(new VisLabel("")).left();
+        body.add(new WrapLabel("")).left();
         body.add(head(a)).left().width(UiTheme.size("col.wide"));
         body.add(head(b)).left().width(UiTheme.size("col.wide")).row();
         row(body, "candidates_col_age", a.age(), b.age());
@@ -164,7 +165,7 @@ public final class CompareDialog extends VisDialog {
         row(body, "squad_col_condition", a.condition(), b.condition());
         row(body, "squad_col_spirits", a.spirits(), b.spirits());
         // the judged row: the judges' words (the why) and their stars
-        VisLabel label = new VisLabel(LanguageModLoader.getValue("candidates_col_trainer"));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue("candidates_col_trainer"));
         label.setColor(UiTheme.color("text.secondary"));
         body.add(label).left().top();
         body.add(judged(a)).left().top().width(UiTheme.size("col.wide"));
@@ -185,14 +186,14 @@ public final class CompareDialog extends VisDialog {
     }
 
     private static VisLabel head(PlayerComparison.Side s) {
-        VisLabel l = new VisLabel(s.name());
+        VisLabel l = new WrapLabel(s.name());
         l.setColor(UiTheme.color("text.heading"));
         l.setWrap(true);
         return l;
     }
 
     private static VisTable judged(PlayerComparison.Side s) {
-        VisLabel words = new VisLabel(s.words());
+        VisLabel words = new WrapLabel(s.words());
         words.setWrap(true);
         VisTable cell = new VisTable();
         cell.add(words).left().width(UiTheme.size("col.wide")).row();
@@ -202,11 +203,11 @@ public final class CompareDialog extends VisDialog {
 
     /** a null value is a thing the club does not know (another club's wage): said so, never guessed */
     private static void row(com.badlogic.gdx.scenes.scene2d.ui.Table body, String labelKey, String left, String right) {
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(labelKey));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(labelKey));
         label.setColor(UiTheme.color("text.secondary"));
         body.add(label).left().top();
         for (String s : new String[] { left, right }) {
-            VisLabel v = new VisLabel(s != null ? s : LanguageModLoader.getValue("compare_unknown"));
+            VisLabel v = new WrapLabel(s != null ? s : LanguageModLoader.getValue("compare_unknown"));
             v.setWrap(true);
             if (s == null) {
                 v.setColor(UiTheme.color("text.muted"));

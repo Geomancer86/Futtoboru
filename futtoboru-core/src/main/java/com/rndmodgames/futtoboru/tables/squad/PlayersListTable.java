@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.math.BigDecimal;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -97,7 +98,7 @@ public class PlayersListTable extends VisTable {
         int columnCount = FIXED_COLUMNS + ATTRIBUTES.size() * 2;
         if (currentPlayers == null || currentPlayers.isEmpty()) {
             this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).colspan(columnCount);
+            this.add(new WrapLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).colspan(columnCount);
             return;
         }
         LocalDateTime today = game.getSession().getGame().getGameDate();
@@ -129,7 +130,7 @@ public class PlayersListTable extends VisTable {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
             this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
                     .left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-            this.add(new VisLabel(""));
+            this.add(new WrapLabel(""));
         }
         this.row();
         this.addSeparator().colspan(columnCount);
@@ -144,7 +145,7 @@ public class PlayersListTable extends VisTable {
                 controls.line());
         if (shown.isEmpty()) {
             this.row();
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("candidates_filter_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("candidates_filter_none"));
             none.setColor(UiTheme.color("text.muted"));
             this.add(none).left().colspan(columnCount);
             return;
@@ -178,12 +179,12 @@ public class PlayersListTable extends VisTable {
             nameCell.add(compareButton(player)).padLeft(UiTheme.space("xs")); // CMP-UI-01
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
-            this.add(new VisLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
-            this.add(new VisLabel(r.country() != null ? r.country() : LanguageModLoader.getValue("not_available")))
+            this.add(new WrapLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
+            this.add(new WrapLabel(r.country() != null ? r.country() : LanguageModLoader.getValue("not_available")))
                     .width(UiTheme.size("table.squad.country"));
             this.add(positionCell(player)).left();
-            this.add(new VisLabel(wageText(player))).left();
-            this.add(new VisLabel(contractText(player))).left();
+            this.add(new WrapLabel(wageText(player))).left();
+            this.add(new WrapLabel(contractText(player))).left();
             this.add(TeamSheetEditor.condition(player)).left();
             // G-02: injury mark + days out (empty when available)
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
@@ -222,9 +223,9 @@ public class PlayersListTable extends VisTable {
     private VisLabel noteMark(Player p) {
         String note = game.getSession().getGame().getPlayerNote(p.getId());
         if (note.isEmpty()) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
-        VisLabel mark = new VisLabel(LanguageModLoader.getValue("player_note_mark"));
+        VisLabel mark = new WrapLabel(LanguageModLoader.getValue("player_note_mark"));
         mark.setColor(UiTheme.color("text.muted"));
         UiTooltips.tipText(mark, note);
         return mark;
@@ -269,9 +270,9 @@ public class PlayersListTable extends VisTable {
     /** QOL-04: his position abbreviated, the full name in the tooltip. */
     private static VisLabel positionCell(Player p) {
         if (p.getPosition() == null) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())));
         UiTooltips.tipText(label, LanguageModLoader.getValue(p.getPosition().labelKey()));
         return label;
     }
@@ -303,10 +304,10 @@ public class PlayersListTable extends VisTable {
     private VisLabel injuryCell(Player player) {
         Availability.Status status = Availability.of(player, game.getSession().getGame().getGameDate());
         if (status.isAvailable()) {
-            return new VisLabel("");
+            return new WrapLabel("");
         }
         String markKey = status.getInjury() == null ? "squad_unregistered_mark" : "squad_injury_mark"; // R-07
-        VisLabel label = new VisLabel(LanguageModLoader.format(markKey, status.getDaysLeft()));
+        VisLabel label = new WrapLabel(LanguageModLoader.format(markKey, status.getDaysLeft()));
         label.setColor(UiTheme.color("state.injured"));
         return label;
     }
@@ -359,7 +360,7 @@ public class PlayersListTable extends VisTable {
         // them only with "Show figures" on
         com.badlogic.gdx.scenes.scene2d.Actor shown;
         if (value == null) {
-            shown = new VisLabel(LanguageModLoader.getValue("not_available"));
+            shown = new WrapLabel(LanguageModLoader.getValue("not_available"));
         } else {
             VisTable cell = new VisTable();
             cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
@@ -367,7 +368,7 @@ public class PlayersListTable extends VisTable {
                             com.rndmodgames.futtoboru.engine.recruitment.Perception.exact(value))),
                     com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.exact(value)));
             if (figures) {
-                cell.add(new VisLabel(GameFormat.decimal(value, 1))).padLeft(UiTheme.space("xxs"));
+                cell.add(new WrapLabel(GameFormat.decimal(value, 1))).padLeft(UiTheme.space("xxs"));
             }
             shown = cell;
         }

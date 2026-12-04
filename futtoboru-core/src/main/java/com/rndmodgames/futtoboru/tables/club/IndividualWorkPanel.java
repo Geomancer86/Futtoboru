@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -124,7 +125,7 @@ public final class IndividualWorkPanel {
         out.top().left();
         IndividualWork w = IndividualTraining.workOf(club, p);
         if (w != null) {
-            out.add(new VisLabel(standing(w))).left();
+            out.add(new WrapLabel(standing(w))).left();
             VisTextButton stop = new VisTextButton(text("training_ind_stop"));
             stop.setName("indStop");
             stop.addListener(new ChangeListener() {
@@ -173,7 +174,7 @@ public final class IndividualWorkPanel {
         out.add(set).left();
         out.row();
         if (refused[0] != null) {
-            VisLabel no = new VisLabel(refused[0]);
+            VisLabel no = new WrapLabel(refused[0]);
             no.setName("indRefused");
             no.setWrap(true);
             no.setColor(UiTheme.color("state.negative"));

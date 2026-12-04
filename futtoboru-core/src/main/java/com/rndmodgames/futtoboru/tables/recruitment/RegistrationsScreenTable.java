@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.Comparator;
 import java.util.List;
 
@@ -65,14 +66,14 @@ public class RegistrationsScreenTable extends VisTable {
         this.clear();
         SaveGame save = game.getSession().getGame();
         if (currentClub == null || save == null) {
-            this.add(new VisLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
-        VisLabel title = new VisLabel(LanguageModLoader.format("regs_title", currentClub.getName()));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("regs_title", currentClub.getName()));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
-        VisLabel hint = new VisLabel(text("regs_hint"));
+        VisLabel hint = new WrapLabel(text("regs_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
@@ -113,24 +114,24 @@ public class RegistrationsScreenTable extends VisTable {
 
     private void block(VisTable content, SaveGame save, LocalDateTime today, Section section, String headingKey,
             String noneKey) {
-        VisLabel h = new VisLabel(text(headingKey));
+        VisLabel h = new WrapLabel(text(headingKey));
         h.setColor(UiTheme.color("text.heading"));
         content.add(h).left().padTop(UiTheme.space("lg")).row();
         List<Row> all = RegistrationsData.rows(save, currentClub, section, today);
         List<Row> rows = sorter.view(all);
         if (rows.isEmpty()) {
-            VisLabel none = new VisLabel(all.isEmpty() ? text(noneKey) : text("list_filter_none"));
+            VisLabel none = new WrapLabel(all.isEmpty() ? text(noneKey) : text("list_filter_none"));
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().row();
             return;
         }
         VisTable t = new VisTable(true);
         for (Row r : rows) {
-            t.add(new VisLabel(r.man())).left().minWidth(UiTheme.size("col.label"));
-            VisLabel other = new VisLabel(r.other());
+            t.add(new WrapLabel(r.man())).left().minWidth(UiTheme.size("col.label"));
+            VisLabel other = new WrapLabel(r.other());
             other.setColor(UiTheme.color("text.secondary"));
             t.add(other).left().minWidth(UiTheme.size("col.label"));
-            VisLabel state = new VisLabel(LanguageModLoader.format(r.stateKey(),
+            VisLabel state = new WrapLabel(LanguageModLoader.format(r.stateKey(),
                     r.pence() > 0 ? Money.format(Shortlists.pounds(r.pence())) : "-",
                     r.date() != null ? GameFormat.mediumDate(r.date()) : "-",
                     r.whyKey() != null ? LanguageModLoader.getValue(r.whyKey()) : "-"));

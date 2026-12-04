@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.injuries;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -51,7 +52,7 @@ public final class TreatmentLetterActions {
         LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
         for (Treatment tr : treatments) {
             if (!tr.isOpen()) {
-                VisLabel done = new VisLabel(Treatments.doneText(game, tr));
+                VisLabel done = new WrapLabel(Treatments.doneText(game, tr));
                 done.setName(DONE_NAME + tr.getId());
                 t.add(done).left().padBottom(UiTheme.space("xs")).row();
                 continue;
@@ -67,7 +68,7 @@ public final class TreatmentLetterActions {
         Player p = Treatments.playerOf(game, tr);
         String name = p != null ? com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p) : "";
         String kind = tr.getKindEnum() != null ? LanguageModLoader.getValue(tr.getKindEnum().labelKey()) : "";
-        VisLabel head = new VisLabel(LanguageModLoader.format("treat_head", name, kind,
+        VisLabel head = new WrapLabel(LanguageModLoader.format("treat_head", name, kind,
                 Treatments.daysText(Treatments.daysLeft(tr, Treatments.Option.REST, today))));
         head.setFontScale(UiTheme.fontScale("heading"));
         box.add(head).left().colspan(5).row();
@@ -88,19 +89,19 @@ public final class TreatmentLetterActions {
                 }
             });
             box.add(b).left().fillX();
-            box.add(new VisLabel(e.cost().signum() > 0 ? LanguageModLoader.format("treat_cost", Money.format(e.cost()))
+            box.add(new WrapLabel(e.cost().signum() > 0 ? LanguageModLoader.format("treat_cost", Money.format(e.cost()))
                     : LanguageModLoader.getValue("treat_cost_free"))).left();
-            box.add(new VisLabel(LanguageModLoader.format("treat_out",
+            box.add(new WrapLabel(LanguageModLoader.format("treat_out",
                     Treatments.daysText(Treatments.daysLeft(tr, o, today))))).left();
-            box.add(new VisLabel(LanguageModLoader.getValue(Treatments.riskKey(e.risk())))).left();
+            box.add(new WrapLabel(LanguageModLoader.getValue(Treatments.riskKey(e.risk())))).left();
             box.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(PerceptionStars.whole(Treatments.safetyStars(e.risk())))).left();
             box.row();
-            VisLabel why = new VisLabel(Treatments.whyLine(tr, o));
+            VisLabel why = new WrapLabel(Treatments.whyLine(tr, o));
             why.setColor(UiTheme.color("text.secondary"));
             box.add(why).left().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         Treatments.Advice advice = Treatments.advise(game, tr, today);
-        VisLabel committee = new VisLabel(LanguageModLoader.format("treat_committee_line",
+        VisLabel committee = new WrapLabel(LanguageModLoader.format("treat_committee_line",
                 tr.getDecideBy() != null ? GameFormat.mediumDate(tr.getDecideBy().toLocalDate()) : "",
                 LanguageModLoader.getValue(Treatments.nameKey(advice.option())),
                 LanguageModLoader.getValue(advice.whyKey())));

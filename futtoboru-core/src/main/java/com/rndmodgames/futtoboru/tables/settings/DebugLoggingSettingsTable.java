@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.settings;
 
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -38,7 +39,7 @@ public class DebugLoggingSettingsTable extends VisTable {
     
     private void buildUI() {
         // Title
-        VisLabel titleLabel = new VisLabel(LanguageModLoader.getValue("settings_debug_title"));
+        VisLabel titleLabel = new WrapLabel(LanguageModLoader.getValue("settings_debug_title"));
         titleLabel.setFontScale(UiTheme.fontScale("heading"));
         this.add(titleLabel).colspan(2).pad(UiTheme.space("sm")).row();
         
@@ -110,7 +111,7 @@ public class DebugLoggingSettingsTable extends VisTable {
      * Add a section with category checkboxes
      */
     private void addSection(String sectionTitle, String... categories) {
-        VisLabel sectionLabel = new VisLabel(sectionTitle + ":");
+        VisLabel sectionLabel = new WrapLabel(sectionTitle + ":");
         sectionLabel.setFontScale(UiTheme.fontScale("subheading"));
         this.add(sectionLabel).colspan(2).pad(UiTheme.space("xs")).align(Align.left).row();
         

@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import java.io.BufferedReader;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -187,7 +189,7 @@ public class SettingsScreen implements Screen {
 
         this.game = (Futtoboru) game;
         this.returnScreen = returnScreen;
-        this.stage = new Stage(UiScale.newViewport());
+        this.stage = new UiStage(UiScale.newViewport());
         this.skin = ShellSkin.acquire();
         this.resolutions = availableResolutions();
 
@@ -326,8 +328,8 @@ public class SettingsScreen implements Screen {
 
         // title and key hints
         VisTable header = new VisTable();
-        header.add(new Label(text("settings"), skin.titleStyle)).left().expandX();
-        header.add(new Label(text("settings_keys"), skin.smallDimStyle)).right().bottom();
+        header.add(new WrapLabel(text("settings"), skin.titleStyle)).left().expandX();
+        header.add(new WrapLabel(text("settings_keys"), skin.smallDimStyle)).right().bottom();
         window.add(header).growX().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md")).row();
 
         // tabs
@@ -356,7 +358,7 @@ public class SettingsScreen implements Screen {
 
         // Restore this tab · N unsaved changes · Back · Apply
         restoreButton = skin.quiet(new VisTextButton(text("settings_restore_tab")));
-        unsavedLabel = new Label("", skin.smallAccentStyle);
+        unsavedLabel = new WrapLabel("", skin.smallAccentStyle);
         VisTextButton back = new VisTextButton(text("back"));
         applyButton = skin.primary(new VisTextButton(text("settings_apply")));
         restoreButton.addListener(changed(this::restoreTab));
@@ -565,13 +567,13 @@ public class SettingsScreen implements Screen {
 
         SaveGame current = game.getCurrentGame();
         if (current == null) {
-            Label none = new Label(text("settings_world_none"), skin.smallDimStyle);
+            Label none = new WrapLabel(text("settings_world_none"), skin.smallDimStyle);
             none.setWrap(true);
             pane.add(none).colspan(3).left().width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
             pane.row();
             return;
         }
-        Label intro = new Label(text("settings_world_intro"), skin.smallDimStyle);
+        Label intro = new WrapLabel(text("settings_world_intro"), skin.smallDimStyle);
         intro.setWrap(true);
         // UX-SWEEP: across the three columns (in the dot column alone it pushed the rows past the window)
         pane.add(intro).colspan(3).left().width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
@@ -613,7 +615,7 @@ public class SettingsScreen implements Screen {
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
     private void worldRow(Table pane, String label, String value, String help) {
-        row(pane, null, label, new Label(value, skin.textStyle), help);
+        row(pane, null, label, new WrapLabel(value, skin.textStyle), help);
     }
 
     /** CRAM-MATCH-UI: the match engine and how the watched match looks (nothing here changes a result) */
@@ -672,7 +674,7 @@ public class SettingsScreen implements Screen {
 
     /** GFX-FALLBACK: an empty dim label with a tooltip, filled by {@link #refreshReduced()} */
     private Label reducedMark(String id) {
-        Label mark = new Label("", skin.smallDimStyle);
+        Label mark = new WrapLabel("", skin.smallDimStyle);
         reducedMarks.put(id, mark);
         reducedTips.put(id, new Tooltip.Builder("").target(mark).build());
         return mark;
@@ -730,7 +732,7 @@ public class SettingsScreen implements Screen {
         pane.getCell(box).width(UiTheme.size("settings.select.w"));
         // MOD-01: where the player drops a language pack (the folder read at start)
         if (LanguageModLoader.loadedFolder() != null) {
-            Label folder = new Label(LanguageModLoader.format("language_mods_folder",
+            Label folder = new WrapLabel(LanguageModLoader.format("language_mods_folder",
                     LanguageModLoader.loadedFolder().getPath()), skin.smallDimStyle);
             folder.setWrap(true);
             pane.add();
@@ -750,7 +752,7 @@ public class SettingsScreen implements Screen {
         pane.add();
         pane.add(debugLoggingSettings).colspan(2).left().padTop(UiTheme.space("md"));
         pane.row();
-        Label loggingHelp = new Label(text("settings_debug_logging_help"), skin.smallDimStyle);
+        Label loggingHelp = new WrapLabel(text("settings_debug_logging_help"), skin.smallDimStyle);
         loggingHelp.setWrap(true);
         pane.add();
         pane.add(loggingHelp).colspan(2).left().width(UiTheme.size("settings.help.w"));
@@ -766,11 +768,11 @@ public class SettingsScreen implements Screen {
             dot.setVisible(false);
         }
         pane.add(dot).width(UiTheme.size("settings.dot"));
-        pane.add(new Label(label, skin.textStyle)).width(UiTheme.size("settings.label.w"));
+        pane.add(new WrapLabel(label, skin.textStyle)).width(UiTheme.size("settings.label.w"));
         pane.add(control).expandX();
         pane.row();
         if (help != null) {
-            Label line = new Label(help, skin.smallDimStyle);
+            Label line = new WrapLabel(help, skin.smallDimStyle);
             line.setWrap(true);
             pane.add();
             pane.add();
@@ -1043,7 +1045,7 @@ public class SettingsScreen implements Screen {
         keepSkin = ShellSkin.acquire(); // its own: a new window size may change the screen's skin meanwhile
 
         keepDialog = new VisDialog(text("settings_keep_title"));
-        keepText = new Label(LanguageModLoader.format("settings_keep_text", countdown.secondsLeft()), keepSkin.textStyle);
+        keepText = new WrapLabel(LanguageModLoader.format("settings_keep_text", countdown.secondsLeft()), keepSkin.textStyle);
         keepText.setWrap(true);
         VisTextButton revert = new VisTextButton(text("settings_revert"));
         VisTextButton keep = keepSkin.primary(new VisTextButton(text("settings_keep")));

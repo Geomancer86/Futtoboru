@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.main;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -134,18 +135,18 @@ public class FindBox extends VisTable {
         VisTable list = new VisTable(true);
         list.defaults().left();
         if (hits.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("find_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("find_none"));
             none.setColor(UiTheme.color("text.muted"));
             list.add(none);
         }
         for (Entry<Runnable> hit : hits) {
-            VisLabel kind = new VisLabel(LanguageModLoader.getValue(kindKey(hit.kind())));
+            VisLabel kind = new WrapLabel(LanguageModLoader.getValue(kindKey(hit.kind())));
             kind.setColor(UiTheme.color("text.muted"));
             list.add(kind).width(UiTheme.size("col.short")).padRight(UiTheme.space("sm"));
             LinkLabel link = new LinkLabel(hit.label());
             link.setListener(url -> open(hit));
             list.add(link).left();
-            VisLabel detail = new VisLabel(hit.detail() == null ? "" : hit.detail());
+            VisLabel detail = new WrapLabel(hit.detail() == null ? "" : hit.detail());
             detail.setColor(UiTheme.color("text.secondary"));
             list.add(detail).left().padLeft(UiTheme.space("sm"));
             list.row();

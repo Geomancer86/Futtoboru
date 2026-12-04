@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
@@ -87,7 +88,7 @@ final class GateLeakCard {
     }
 
     private static VisLabel small(String text, String colour) {
-        VisLabel label = new VisLabel(text, UiTheme.style("label.small"));
+        VisLabel label = new WrapLabel(text, UiTheme.style("label.small"));
         label.setWrap(true);
         label.setColor(UiTheme.color(colour));
         return label;

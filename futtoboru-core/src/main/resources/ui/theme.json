@@ -178,6 +178,7 @@
     "panel.list": 560,
     "text.wrap.narrow": 500,
     "text.wrap": 600,
+    "text.wrap.min": 220,
     "history.panel.h": 240,
     "table.squad.fan": 80,
     "error.text.w": 600,

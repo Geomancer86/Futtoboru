@@ -1,6 +1,7 @@
 package com.rndmodgames.components;
 
 import java.io.BufferedReader;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -34,7 +35,7 @@ public class CountryAndCitySelectBox extends VisTable {
 
     private final VisSelectBox<Country> countrySelectBox = new FitSelectBox<>();
     private final VisSelectBox<State> stateSelectBox = new FitSelectBox<>();
-    private final VisLabel stateLabel = new VisLabel("");
+    private final VisLabel stateLabel = new WrapLabel("");
     private final Function<Country, List<String>> towns;
     private final Cell<VisSelectBox<Country>> countryCell;
     private final Cell<VisSelectBox<State>> stateCell;
@@ -54,7 +55,7 @@ public class CountryAndCitySelectBox extends VisTable {
         super(true);
         this.towns = towns;
 
-        VisLabel countryLabel = new VisLabel(LanguageModLoader.getValue("country"));
+        VisLabel countryLabel = new WrapLabel(LanguageModLoader.getValue("country"));
 
         countrySelectBox.setItems(countries.toArray(new Country[countries.size()]));
         countrySelectBox.addListener(new ChangeListener() {

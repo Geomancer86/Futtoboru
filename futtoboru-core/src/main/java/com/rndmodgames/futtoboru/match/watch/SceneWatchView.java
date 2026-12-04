@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.match.watch;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import com.badlogic.gdx.Gdx;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.InputAdapter;
 import com.badlogic.gdx.InputMultiplexer;
@@ -53,9 +55,9 @@ public final class SceneWatchView {
     private final SpriteBatch batch;
     private ViewFrame frame;
     private MatchViewer viewer;
-    private final VisLabel title = new VisLabel();
-    private final VisLabel drill = new VisLabel();
-    private final VisLabel lines = new VisLabel();
+    private final VisLabel title = new WrapLabel();
+    private final VisLabel drill = new WrapLabel();
+    private final VisLabel lines = new WrapLabel();
     private final VisTextButton pauseButton;
     private final VisTextButton nextButton;
     private final VisTextButton skipButton;
@@ -76,7 +78,7 @@ public final class SceneWatchView {
         this.playlist = new ScenePlaylist(session, root);
         this.clubDataId = clubDataId;
         batch = Gdx.gl == null ? null : new SpriteBatch(2000); // headless tests have no GL
-        stage = new Stage(UiScale.newViewport());
+        stage = new UiStage(UiScale.newViewport());
         pauseButton = new VisTextButton(LanguageModLoader.getValue("scene_pause"), UiTheme.style("button.toggle"));
         nextButton = new VisTextButton(LanguageModLoader.getValue("scene_next"));
         skipButton = new VisTextButton(LanguageModLoader.getValue("scene_skip"));

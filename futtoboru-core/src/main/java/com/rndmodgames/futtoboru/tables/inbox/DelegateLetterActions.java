@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -47,7 +48,7 @@ public final class DelegateLetterActions {
         for (Delegate.Item it : b.motions()) {
             VisTable row = new VisTable(true);
             VisTable head = new VisTable();
-            head.add(new VisLabel(it.title())).left().padRight(UiTheme.space("sm"));
+            head.add(new WrapLabel(it.title())).left().padRight(UiTheme.space("sm"));
             head.add(PerceptionCard.verdict(LanguageModLoader.getValue(it.reading().levelKey()), it.reading().rating(),
                     null, false)).left();
             row.add(head).left().row();
@@ -133,7 +134,7 @@ public final class DelegateLetterActions {
                 }
             });
             row.add(button).left();
-            row.add(new VisLabel(it.title())).left();
+            row.add(new WrapLabel(it.title())).left();
             row.add(PerceptionCard.verdict(LanguageModLoader.getValue(it.reading().levelKey()), it.reading().rating(),
                     null, false)).left();
             t.add(row).left().row();
@@ -141,7 +142,7 @@ public final class DelegateLetterActions {
     }
 
     private static void addWrapped(VisTable t, String text, float width) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setWrap(true);
         t.add(l).left().width(width).row();
     }

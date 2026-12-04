@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.history;
 
 import java.time.format.DateTimeFormatter;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -120,7 +121,7 @@ public class MatchHistoryScreenTable extends VisTable {
 
         // Header
         this.row().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
-        VisLabel headerLabel = new VisLabel(LanguageModLoader.getValue("match_history_title"));
+        VisLabel headerLabel = new WrapLabel(LanguageModLoader.getValue("match_history_title"));
         headerLabel.setFontScale(UiTheme.fontScale("title"));
         this.add(headerLabel).colspan(COLUMNS).left().padBottom(UiTheme.space("md")); // U-20 polish: left, like every title
 
@@ -145,12 +146,12 @@ public class MatchHistoryScreenTable extends VisTable {
         // Column headers: date and opponent sort
         this.row().padBottom(UiTheme.space("xs"));
         this.add(controls.heading("history_date", Column.DATE, refresh)).width(UiTheme.size("col.long")).left();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
+        this.add(new WrapLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
         this.add(controls.heading("history_opponent", Column.OPPONENT, refresh)).expandX().left();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_ground"))).width(UiTheme.size("col.value")).left();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_result"))).width(UiTheme.size("col.value")).left();
-        this.add(new VisLabel("")).width(UiTheme.size("col.value"));
+        this.add(new WrapLabel(LanguageModLoader.getValue("history_ground"))).width(UiTheme.size("col.value")).left();
+        this.add(new WrapLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
+        this.add(new WrapLabel(LanguageModLoader.getValue("history_result"))).width(UiTheme.size("col.value")).left();
+        this.add(new WrapLabel("")).width(UiTheme.size("col.value"));
 
         // Separator
         this.row();
@@ -176,10 +177,10 @@ public class MatchHistoryScreenTable extends VisTable {
             String matchDate = r.date() != null
                 ? r.date().format(dateFormatter)
                 : LanguageModLoader.getValue("unknown");
-            VisLabel dateLabel = new VisLabel(matchDate);
+            VisLabel dateLabel = new WrapLabel(matchDate);
             dateLabel.setColor(UiTheme.color("text.secondary"));
             this.add(dateLabel).width(UiTheme.size("col.long")).left();
-            VisLabel comp = new VisLabel(r.competition());
+            VisLabel comp = new WrapLabel(r.competition());
             comp.setColor(UiTheme.color("text.secondary"));
             comp.setEllipsis(true);
             this.add(comp).width(UiTheme.size("col.wide")).left();
@@ -188,12 +189,12 @@ public class MatchHistoryScreenTable extends VisTable {
             VisLabel opponent = matchLink(r.opponent(), match);
             opponent.setName("history-row");
             this.add(opponent).expandX().left();
-            this.add(new VisLabel(LanguageModLoader.getValue(r.home() ? GROUND_KEYS[1] : GROUND_KEYS[2])))
+            this.add(new WrapLabel(LanguageModLoader.getValue(r.home() ? GROUND_KEYS[1] : GROUND_KEYS[2])))
                     .width(UiTheme.size("col.value")).left();
             int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
             int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
             this.add(matchLink(homeGoals + " - " + awayGoals, match)).width(UiTheme.size("col.value")).center();
-            this.add(new VisLabel(LanguageModLoader.getValue(RESULT_KEYS[r.result().ordinal() + 1])))
+            this.add(new WrapLabel(LanguageModLoader.getValue(RESULT_KEYS[r.result().ordinal() + 1])))
                     .width(UiTheme.size("col.value")).left();
             // F-07: a match the ECS engine played can be watched again
             if (com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
@@ -250,7 +251,7 @@ public class MatchHistoryScreenTable extends VisTable {
     private VisLabel matchLink(String text, Match match) {
         // U-20 polish: a plain label in the body font and text colour (a LinkLabel is drawn small and dim by the
         // theme), clickable with the hand cursor; the row's hover band shows it can be clicked
-        VisLabel link = new VisLabel(text);
+        VisLabel link = new WrapLabel(text);
         link.setColor(UiTheme.color("text.primary"));
         link.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
         link.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {

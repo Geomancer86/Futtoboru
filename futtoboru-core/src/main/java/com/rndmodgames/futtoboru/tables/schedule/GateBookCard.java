@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
 import java.math.BigDecimal;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -76,7 +77,7 @@ final class GateBookCard {
             line.add(less).padRight(UiTheme.space("xs"));
             line.add(more).padRight(UiTheme.space("xs"));
             String price = LanguageModLoader.format("gate_price_pence", penceText(pence));
-            VisLabel text = new VisLabel(LanguageModLoader.format("gate_price_row",
+            VisLabel text = new WrapLabel(LanguageModLoader.format("gate_price_row",
                     LanguageModLoader.getValue(names[i]), price, GateBook.describe(GateBook.forecastKind(save, club, kind))),
                     UiTheme.style("label.small"));
             text.setWrap(true);
@@ -200,7 +201,7 @@ final class GateBookCard {
         addPrices(card, save, club, refresh);
         GateBook.Page page = GateBook.of(save, club);
         if (page.rows().isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("gate_book_empty"), UiTheme.style("label.small"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("gate_book_empty"), UiTheme.style("label.small"));
             none.setColor(UiTheme.color("text.muted"));
             card.add(none).left().row();
             return card;
@@ -247,7 +248,7 @@ final class GateBookCard {
             GateBook.Row row = r.ref();
             VisTable lines = new VisTable();
             lines.defaults().left();
-            VisLabel head = new VisLabel(row.friendly()
+            VisLabel head = new WrapLabel(row.friendly()
                     ? LanguageModLoader.format(row.home() ? "gate_book_head_home" : "gate_book_head_away",
                             FriendlyArranger.formatDate(row.date()), row.opponent())
                     : LanguageModLoader.format("gate_book_head_competition", FriendlyArranger.formatDate(row.date()),
@@ -308,7 +309,7 @@ final class GateBookCard {
     }
 
     private static VisLabel small(String text, String colour) {
-        VisLabel label = new VisLabel(text, UiTheme.style("label.small"));
+        VisLabel label = new WrapLabel(text, UiTheme.style("label.small"));
         label.setWrap(true);
         label.setColor(UiTheme.color(colour));
         return label;

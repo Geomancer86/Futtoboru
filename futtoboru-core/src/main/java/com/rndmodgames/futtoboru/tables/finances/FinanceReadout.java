@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.finances;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.engine.finances.FinanceWords;
 import com.rndmodgames.futtoboru.system.GameOptions;
@@ -79,7 +80,7 @@ public final class FinanceReadout {
     private static void line(VisTable card, String titleKey, int band, String word, String why, String figure,
             boolean own, String name) {
         card.add(Cards.header(LanguageModLoader.getValue(titleKey))).left().minWidth(UiTheme.size("col.wide"));
-        VisLabel w = new VisLabel(word);
+        VisLabel w = new WrapLabel(word);
         w.setName(name);
         w.setFontScale(UiTheme.fontScale("subheading"));
         w.setColor(UiTheme.color(token(band)));

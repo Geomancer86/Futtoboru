@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.contracts;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -30,7 +31,7 @@ public class SigningProposalScreenTable extends VisTable {
 
     private final Futtoboru game;
     private MainMenuManager menuManager;
-    private final VisLabel statusLabel = new VisLabel();
+    private final VisLabel statusLabel = new WrapLabel();
 
     public SigningProposalScreenTable(Game parent) {
         super(true);
@@ -48,18 +49,18 @@ public class SigningProposalScreenTable extends VisTable {
         SigningProposal proposal = save != null ? save.getProposedSignings() : null;
         ContractManager manager = game.getGameEngine() != null ? game.getGameEngine().getContractManager() : null;
         if (proposal == null || manager == null) {
-            this.add(new VisLabel(LanguageModLoader.getValue("contracts_proposal_none"))).left().pad(UiTheme.space("lg"))
+            this.add(new WrapLabel(LanguageModLoader.getValue("contracts_proposal_none"))).left().pad(UiTheme.space("lg"))
                     .row();
             this.add(statusLabel).left().row();
             return;
         }
-        VisLabel title = new VisLabel(LanguageModLoader.format("contracts_proposal_title",
+        VisLabel title = new WrapLabel(LanguageModLoader.format("contracts_proposal_title",
                 ContractCalendar.seasonName(proposal.getSeason())));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
         this.addSeparator();
         this.row();
-        VisLabel hint = new VisLabel(LanguageModLoader.format("contracts_proposal_hint", proposal.getReplyBy() != null
+        VisLabel hint = new WrapLabel(LanguageModLoader.format("contracts_proposal_hint", proposal.getReplyBy() != null
                 ? ContractManager.formatDate(proposal.getReplyBy().toLocalDate()) : ""));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
@@ -71,7 +72,7 @@ public class SigningProposalScreenTable extends VisTable {
             VisCheckBox strike = new VisCheckBox(LanguageModLoader.getValue("contracts_proposal_strike"));
             strikes.add(strike);
             rows.add(strike).left();
-            rows.add(new VisLabel(i < proposal.getLines().size() ? proposal.getLines().get(i) : "")).left().row();
+            rows.add(new WrapLabel(i < proposal.getLines().size() ? proposal.getLines().get(i) : "")).left().row();
         }
         this.add(rows).left().row();
 

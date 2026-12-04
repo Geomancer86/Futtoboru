@@ -41,7 +41,7 @@ public class BreadcrumbBar extends VisTable {
         boolean first = true;
         for (Crumb crumb : crumbs) {
             if (!first) {
-                VisLabel sep = new VisLabel(">");
+                VisLabel sep = new WrapLabel(">");
                 sep.setColor(UiTheme.color("text.secondary"));
                 add(sep).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
             }
@@ -54,7 +54,7 @@ public class BreadcrumbBar extends VisTable {
 
     private VisLabel label(Crumb crumb) {
         String token = crumb.current() ? "text.primary" : "text.secondary";
-        VisLabel label = new VisLabel(crumb.label());
+        VisLabel label = new WrapLabel(crumb.label());
         label.setName(CRUMB_PREFIX + crumb.index());
         label.setColor(UiTheme.color(token));
         label.setEllipsis(true);

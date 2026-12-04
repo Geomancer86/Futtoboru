@@ -78,6 +78,6 @@ public final class UiTooltips {
 
     /** A header label from {@code labelKey} with the tooltip {@code tipKey} (may be null). */
     public static VisLabel header(String labelKey, String tipKey) {
-        return tip(new VisLabel(LanguageModLoader.getValue(labelKey)), tipKey);
+        return tip(new WrapLabel(LanguageModLoader.getValue(labelKey)), tipKey);
     }
 }

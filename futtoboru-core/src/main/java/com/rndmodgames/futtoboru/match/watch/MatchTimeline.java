@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.graphics.g2d.Batch;
@@ -39,7 +40,7 @@ public final class MatchTimeline extends Widget {
     private List<Mark> marks = List.of();
     private int minutes = 90;
     private int shownEvents = -1;
-    private final VisLabel halfLabel = new VisLabel(LanguageModLoader.getValue("timeline_half_time"));
+    private final VisLabel halfLabel = new WrapLabel(LanguageModLoader.getValue("timeline_half_time"));
 
     public MatchTimeline(MatchEventLog log) {
         this.log = log;

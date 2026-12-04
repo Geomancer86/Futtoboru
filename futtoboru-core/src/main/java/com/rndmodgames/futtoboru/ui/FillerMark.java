@@ -29,7 +29,7 @@ public final class FillerMark {
 
     /** @return the mark with its tooltip */
     public static VisLabel mark() {
-        VisLabel mark = new VisLabel(LanguageModLoader.getValue("filler_mark"));
+        VisLabel mark = new WrapLabel(LanguageModLoader.getValue("filler_mark"));
         mark.setName(NAME);
         mark.setColor(UiTheme.color("text.muted"));
         UiTooltips.tip(mark, "filler_mark_tip");
@@ -38,7 +38,7 @@ public final class FillerMark {
 
     /** @return the mark for a made-up man, else an empty label (a fixed cell) */
     public static VisLabel markOrEmpty(GameData data, Person person) {
-        return shows(data, person) ? mark() : new VisLabel("");
+        return shows(data, person) ? mark() : new WrapLabel("");
     }
 
     /** @return {@code name} itself for a recorded man; for a made-up one, a row of the name and the mark */

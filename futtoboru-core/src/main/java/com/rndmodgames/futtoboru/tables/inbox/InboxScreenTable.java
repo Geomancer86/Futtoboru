@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.GameFormat;
@@ -54,7 +55,7 @@ public class InboxScreenTable extends VisTable {
     /** QOL-14: what is typed in the tray's search field */
     private String query = "";
     private final com.kotcrab.vis.ui.widget.VisTextField searchField = new com.kotcrab.vis.ui.widget.VisTextField();
-    private final VisLabel listCount = new VisLabel("", UiTheme.style("label.small"));
+    private final VisLabel listCount = new WrapLabel("", UiTheme.style("label.small"));
     
     // Layout components
     private VisTable filtersTable = null;
@@ -231,7 +232,7 @@ public class InboxScreenTable extends VisTable {
 
     /** a label in a token colour (labels inside a button keep the colour they are given) */
     private static VisLabel label(String text, String colorToken, boolean small) {
-        VisLabel label = small ? new VisLabel(text, UiTheme.style("label.small")) : new VisLabel(text);
+        VisLabel label = small ? new WrapLabel(text, UiTheme.style("label.small")) : new WrapLabel(text);
         label.setColor(UiTheme.color(colorToken));
         return label;
     }
@@ -612,7 +613,7 @@ public class InboxScreenTable extends VisTable {
         FriendlyArranger arranger = new FriendlyArranger((Futtoboru) game);
         Long matchId = ((Number) message.getActionData()).longValue();
         if (!arranger.isOpenInvitation(matchId)) {
-            actions.add(new VisLabel(LanguageModLoader.getValue("friendly_invitation_closed"))).left();
+            actions.add(new WrapLabel(LanguageModLoader.getValue("friendly_invitation_closed"))).left();
             return actions;
         }
         for (boolean accept : new boolean[] { true, false }) {
@@ -627,7 +628,7 @@ public class InboxScreenTable extends VisTable {
                     String text = reason != FriendlyArranger.Reason.NONE ? LanguageModLoader.getValue(reason.key)
                             : LanguageModLoader.getValue(accept ? "friendly_invitation_accepted"
                                     : "friendly_invitation_declined");
-                    actions.add(new VisLabel(text)).left();
+                    actions.add(new WrapLabel(text)).left();
                 }
             });
             actions.add(button).padRight(UiTheme.space("xs"));
@@ -781,7 +782,7 @@ public class InboxScreenTable extends VisTable {
         }
         messageDetailTable.add(facts).left().row();
         if (!NewspaperView.isPaper(message)) {
-            VisLabel titleLabel = new VisLabel(message.getTitle() != null ? message.getTitle()
+            VisLabel titleLabel = new WrapLabel(message.getTitle() != null ? message.getTitle()
                     : LanguageModLoader.getValue("inbox_no_title"));
             titleLabel.setFontScale(UiTheme.fontScale("subheading"));
             titleLabel.setWrap(true);

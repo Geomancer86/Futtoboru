@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Tactic;
@@ -27,9 +28,9 @@ public class FamiliarityLine extends VisTable {
         setName(NAME);
         left();
         Familiarity.Reading reading = Familiarity.reading(game, club, tactic);
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue("familiarity_heading"));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("familiarity_heading"));
         add(UiTooltips.tip(heading, "tip_familiarity_heading")).left().width(UiTheme.size("col.number"));
-        VisLabel word = new VisLabel(LanguageModLoader.getValue(Familiarity.word(reading.overall()).key()));
+        VisLabel word = new WrapLabel(LanguageModLoader.getValue(Familiarity.word(reading.overall()).key()));
         word.setName(WORD_NAME);
         VisTable cell = new VisTable();
         cell.add(UiTooltips.tipText(word, layersText(reading))).left().row();

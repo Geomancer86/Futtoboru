@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.history;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -75,7 +76,7 @@ public class HistoryScreenTable extends VisTable {
         content.clear();
         content.top().left();
 
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("history_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("history_title"));
         // U-20 lane D: the title in the title font and the heading colour; prose left at a readable width
         title.setFontScale(UiTheme.fontScale("title"));
         title.setColor(UiTheme.color("text.heading"));
@@ -83,7 +84,7 @@ public class HistoryScreenTable extends VisTable {
         content.addSeparator().pad(UiTheme.space("xs")).row();
 
         if (entries.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("history_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("history_none"));
             none.setWrap(true);
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm")).row();
@@ -94,22 +95,22 @@ public class HistoryScreenTable extends VisTable {
         addSeasonPages();
         heading(LanguageModLoader.getValue("history_honours"));
         VisTable honours = new VisTable(true);
-        honours.add(new VisLabel(LanguageModLoader.getValue("history_season"))).width(UiTheme.size("col.mid")).left();
-        honours.add(new VisLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
-        honours.add(new VisLabel(LanguageModLoader.getValue("history_winner"))).width(UiTheme.size("col.club")).left();
-        honours.add(new VisLabel(LanguageModLoader.getValue("history_runner_up"))).width(UiTheme.size("col.club")).left();
-        honours.add(new VisLabel(LanguageModLoader.getValue("history_source"))).width(UiTheme.size("col.short")).left();
+        honours.add(new WrapLabel(LanguageModLoader.getValue("history_season"))).width(UiTheme.size("col.mid")).left();
+        honours.add(new WrapLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
+        honours.add(new WrapLabel(LanguageModLoader.getValue("history_winner"))).width(UiTheme.size("col.club")).left();
+        honours.add(new WrapLabel(LanguageModLoader.getValue("history_runner_up"))).width(UiTheme.size("col.club")).left();
+        honours.add(new WrapLabel(LanguageModLoader.getValue("history_source"))).width(UiTheme.size("col.short")).left();
         honours.add().row();
         for (HistoryEntry e : HistoryProvider.winners(entries)) {
-            honours.add(new VisLabel(e.season)).left();
-            honours.add(new VisLabel(e.competition)).left();
-            VisLabel winner = new VisLabel(e.winner);
+            honours.add(new WrapLabel(e.season)).left();
+            honours.add(new WrapLabel(e.competition)).left();
+            VisLabel winner = new WrapLabel(e.winner);
             if (e == selected) {
                 winner.setColor(UiTheme.color("state.winner"));
             }
             honours.add(winner).left();
-            honours.add(new VisLabel(e.runnerUp != null ? e.runnerUp : "-")).left();
-            honours.add(new VisLabel(sourceLabel(e))).left();
+            honours.add(new WrapLabel(e.runnerUp != null ? e.runnerUp : "-")).left();
+            honours.add(new WrapLabel(sourceLabel(e))).left();
             if (!e.table.isEmpty() || !e.ties.isEmpty()) {
                 VisTextButton view = new VisTextButton(LanguageModLoader.getValue("history_view"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(view, "tip_ux_history_view");
@@ -182,7 +183,7 @@ public class HistoryScreenTable extends VisTable {
     }
 
     private VisLabel prose(String text, String colour) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setWrap(true);
         label.setColor(UiTheme.color(colour));
         return label;
@@ -212,7 +213,7 @@ public class HistoryScreenTable extends VisTable {
     }
 
     private void heading(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         label.setWrap(true);
@@ -227,7 +228,7 @@ public class HistoryScreenTable extends VisTable {
     private static VisTable table(HistoryEntry e) {
         VisTable tbl = new VisTable(true);
         tbl.add(UiTooltips.header("history_pos", "tip_pos")).width(UiTheme.size("table.league.pos"));
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_club"))).width(UiTheme.size("table.league.club")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_club"))).width(UiTheme.size("table.league.club")).left();
         String[][] stats = { { "history_p", "tip_played" }, { "history_w", "tip_won" }, { "history_d", "tip_drawn" },
                 { "history_l", "tip_lost" }, { "history_f", "tip_goals_for" }, { "history_a", "tip_goals_against" } };
         for (String[] k : stats) {
@@ -236,14 +237,14 @@ public class HistoryScreenTable extends VisTable {
         tbl.add(UiTooltips.header("history_pts", "tip_points")).width(UiTheme.size("table.league.pts"));
         tbl.row();
         for (HistoryEntry.TableRow r : e.table) {
-            tbl.add(new VisLabel(String.valueOf(r.position)));
-            VisLabel club = new VisLabel(r.club);
+            tbl.add(new WrapLabel(String.valueOf(r.position)));
+            VisLabel club = new WrapLabel(r.club);
             if (r.position == 1) {
                 club.setColor(UiTheme.color("state.winner"));
             }
             tbl.add(club).left();
             for (int v : new int[] { r.played, r.won, r.drawn, r.lost, r.goalsFor, r.goalsAgainst, r.points }) {
-                tbl.add(new VisLabel(String.valueOf(v)));
+                tbl.add(new WrapLabel(String.valueOf(v)));
             }
             tbl.row();
         }
@@ -252,26 +253,26 @@ public class HistoryScreenTable extends VisTable {
 
     private static VisTable ties(HistoryEntry e) {
         VisTable tbl = new VisTable(true);
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_round"))).width(UiTheme.size("col.short")).left();
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.mid")).left();
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_home"))).width(UiTheme.size("col.club")).left();
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.score"));
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_away"))).width(UiTheme.size("col.club")).left();
-        tbl.add(new VisLabel(LanguageModLoader.getValue("history_venue"))).width(UiTheme.size("col.wide")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_round"))).width(UiTheme.size("col.short")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.mid")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_home"))).width(UiTheme.size("col.club")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.score"));
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_away"))).width(UiTheme.size("col.club")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_venue"))).width(UiTheme.size("col.wide")).left();
         tbl.row();
         for (HistoryEntry.Tie tie : e.ties) {
-            tbl.add(new VisLabel(tie.round)).left();
-            tbl.add(new VisLabel(tie.date != null ? tie.date : "-")).left();
-            tbl.add(new VisLabel(tie.home)).left();
+            tbl.add(new WrapLabel(tie.round)).left();
+            tbl.add(new WrapLabel(tie.date != null ? tie.date : "-")).left();
+            tbl.add(new WrapLabel(tie.home)).left();
             String score = tie.walkover != null ? LanguageModLoader.getValue("history_walkover")
                     : tie.homeGoals + " - " + tie.awayGoals;
-            tbl.add(new VisLabel(score));
-            tbl.add(new VisLabel(tie.away)).left();
-            tbl.add(new VisLabel(tie.venue != null ? tie.venue : "")).left();
+            tbl.add(new WrapLabel(score));
+            tbl.add(new WrapLabel(tie.away)).left();
+            tbl.add(new WrapLabel(tie.venue != null ? tie.venue : "")).left();
             tbl.row();
         }
         if (e.winner != null) {
-            VisLabel w = new VisLabel(LanguageModLoader.getValue("history_winner") + ": " + e.winner);
+            VisLabel w = new WrapLabel(LanguageModLoader.getValue("history_winner") + ": " + e.winner);
             w.setColor(UiTheme.color("state.winner"));
             tbl.add(w).colspan(6).left().padTop(UiTheme.space("xs")).row();
         }

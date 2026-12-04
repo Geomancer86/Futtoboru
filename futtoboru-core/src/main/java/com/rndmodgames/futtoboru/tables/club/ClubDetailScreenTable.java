@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import java.math.BigDecimal;
@@ -68,7 +69,7 @@ public class ClubDetailScreenTable extends VisTable {
         this.clear();
 
         if (club == null) {
-            this.add(new VisLabel(LanguageModLoader.getValue("club_none_selected")));
+            this.add(new WrapLabel(LanguageModLoader.getValue("club_none_selected")));
             return;
         }
 
@@ -104,7 +105,7 @@ public class ClubDetailScreenTable extends VisTable {
                 String status = isVacant ? LanguageModLoader.getValue("club_vacant") : LanguageModLoader.getValue("club_filled");
 
                 details.row();
-                details.add(new VisLabel(profession.getName())).left().minWidth(UiTheme.size("col.label"));
+                details.add(new WrapLabel(profession.getName())).left().minWidth(UiTheme.size("col.label"));
                 details.add(new StatusChip(status, isVacant ? "status.vacant" : "status.filled")).left()
                         .minWidth(UiTheme.size("col.number")).padRight(UiTheme.space("sm"));
 

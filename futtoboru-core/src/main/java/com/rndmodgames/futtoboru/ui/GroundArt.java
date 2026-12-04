@@ -190,7 +190,7 @@ public final class GroundArt implements Disposable {
                 panel.setBackground(VisUI.getSkin().getDrawable(drawable));
             }
             if (!thumb) {
-                VisLabel none = new VisLabel(LanguageModLoader.getValue("ground_no_picture"));
+                VisLabel none = new WrapLabel(LanguageModLoader.getValue("ground_no_picture"));
                 none.setColor(UiTheme.color("text.muted"));
                 none.setWrap(true);
                 none.setAlignment(Align.center);
@@ -207,12 +207,12 @@ public final class GroundArt implements Disposable {
         panel.add(picture(groundId(stadium), false, maxWidth, maxHeight)).center();
         if (stadium != null) {
             panel.row();
-            VisLabel name = new VisLabel(venueName(stadium, null));
+            VisLabel name = new WrapLabel(venueName(stadium, null));
             name.setFontScale(UiTheme.fontScale("subheading"));
             panel.add(name).center();
             if (stadium.getCapacity() != null) {
                 panel.row();
-                VisLabel capacity = new VisLabel(LanguageModLoader.getValue("ground_capacity") + ": "
+                VisLabel capacity = new WrapLabel(LanguageModLoader.getValue("ground_capacity") + ": "
                         + com.rndmodgames.futtoboru.tables.club.GroundRating.capacityText(stadium, null)); // D46
                 capacity.setColor(UiTheme.color("text.secondary"));
                 panel.add(capacity).center();

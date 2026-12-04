@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -79,7 +80,7 @@ public final class RecruitmentLetterActions {
             t.add(pay).left();
             t.add(ignore).left().row();
             if (why != null) {
-                VisLabel whyLabel = new VisLabel(why);
+                VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setColor(UiTheme.color("state.negative"));
                 t.add(whyLabel).left().colspan(2).row();
             }
@@ -90,7 +91,7 @@ public final class RecruitmentLetterActions {
             if (p == null || p.getPerson() == null) {
                 continue;
             }
-            t.add(new VisLabel(CandidateSourcesText.name(p.getPerson()))).left().width(UiTheme.size("col.label"));
+            t.add(new WrapLabel(CandidateSourcesText.name(p.getPerson()))).left().width(UiTheme.size("col.label"));
             if (ShortlistEntry.OFFERED.equals(e.getStatus())) {
                 VisTextButton add = new VisTextButton(LanguageModLoader.getValue("recruit_add"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(add, "tip_ux_recruit_add");
@@ -104,7 +105,7 @@ public final class RecruitmentLetterActions {
                 if (e.isListed()) {
                     done = LanguageModLoader.getValue("recruit_listed");
                 }
-                VisLabel doneLabel = new VisLabel(done);
+                VisLabel doneLabel = new WrapLabel(done);
                 doneLabel.setColor(UiTheme.color("text.secondary"));
                 t.add(doneLabel).left().colspan(2);
             }

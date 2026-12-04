@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -38,7 +39,7 @@ public final class PetitionLetterActions {
             SupportersMood s = club.getSupporters();
             String answer = s != null && letter.getId() != null && letter.getId().equals(s.getPetitionLetter())
                     && s.getPetitionAnswer() != null ? s.getPetitionAnswer() : SupportersPetitions.Answer.LAPSED.name();
-            t.add(new VisLabel(LanguageModLoader.getValue(switch (answer) {
+            t.add(new WrapLabel(LanguageModLoader.getValue(switch (answer) {
                 case "HEAR" -> "petition_done_hear";
                 case "PROMISE" -> "petition_done_promise";
                 case "STAND" -> "petition_done_stand";

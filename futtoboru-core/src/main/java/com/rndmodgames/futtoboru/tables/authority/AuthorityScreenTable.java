@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.authority;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -99,7 +100,7 @@ public class AuthorityScreenTable extends VisTable {
         content.add(CompetitionUi.title(currentGame.getMainAuthority().getName())).padLeft(pad()).padTop(pad()).row();
         VisTable facts = new VisTable();
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
-        facts.add(new VisLabel(seasonLabel(currentGame))).left().row();
+        facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
         content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
 
@@ -162,10 +163,10 @@ public class AuthorityScreenTable extends VisTable {
     /** one body: its name, what it does, how many circulars it has sent. */
     private VisTable bodyRow(String body, int circulars) {
         VisTable t = new VisTable();
-        VisLabel name = wrapped(new VisLabel(text(BODY_KEY + body)));
+        VisLabel name = wrapped(new WrapLabel(text(BODY_KEY + body)));
         name.setColor(UiTheme.color("text.heading"));
         t.add(name).width(UiTheme.size("col.wide")).left().top();
-        VisLabel role = new VisLabel(text(ROLE_KEY + body));
+        VisLabel role = new WrapLabel(text(ROLE_KEY + body));
         role.setWrap(true);
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
@@ -174,7 +175,7 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     private static VisLabel sub(String text) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setColor(UiTheme.color("text.secondary"));
         return l;
     }
@@ -202,7 +203,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             String name = ((p.getPerson().getName() == null ? "" : p.getPerson().getName()) + " "
                     + (p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname())).trim();
-            t.add(new VisLabel(LanguageModLoader.format("signing_pending_line", name,
+            t.add(new WrapLabel(LanguageModLoader.format("signing_pending_line", name,
                     GameFormat.mediumDate(r.getApproval().toLocalDate())))).row();
             shown++;
         }
@@ -215,10 +216,10 @@ public class AuthorityScreenTable extends VisTable {
         if (meeting == null) {
             t.add(CompetitionUi.dim(text("authority_meeting_none"))).row();
         } else {
-            t.add(new VisLabel(LanguageModLoader.format("authority_meeting_line", GameFormat.mediumDate(meeting.when()),
+            t.add(new WrapLabel(LanguageModLoader.format("authority_meeting_line", GameFormat.mediumDate(meeting.when()),
                     meeting.places(), meeting.retiring()))).row();
             if (meeting.ourClubRetiring()) {
-                VisLabel ours = new VisLabel(text("authority_meeting_ours"));
+                VisLabel ours = new WrapLabel(text("authority_meeting_ours"));
                 ours.setColor(UiTheme.color("state.warning"));
                 t.add(ours).row();
             }
@@ -234,7 +235,7 @@ public class AuthorityScreenTable extends VisTable {
             for (int i = 0; i < Math.min(3, letters.size()); i++) {
                 Message m = letters.get(i);
                 String when = m.getMessageTime() != null ? GameFormat.mediumDate(m.getMessageTime().toLocalDate()) + "  " : "";
-                t.add(new VisLabel(when + (m.getTitle() != null ? m.getTitle() : ""))).row();
+                t.add(new WrapLabel(when + (m.getTitle() != null ? m.getTitle() : ""))).row();
             }
         }
         return t;
@@ -253,7 +254,7 @@ public class AuthorityScreenTable extends VisTable {
         for (AuthorityOverview.Circular c : list) {
             EraProfile.Event e = c.event();
             Object[] args = e.messageArgs().toArray();
-            VisLabel title = new VisLabel(LanguageModLoader.format(e.messageKey() + TITLE, args));
+            VisLabel title = new WrapLabel(LanguageModLoader.format(e.messageKey() + TITLE, args));
             title.setColor(UiTheme.color("text.heading"));
             com.rndmodgames.futtoboru.ui.FillerMark.source(title, e.confidence(), e.sources()); // FILLER-MARK
             t.add(title).left().row();
@@ -261,7 +262,7 @@ public class AuthorityScreenTable extends VisTable {
                     : LanguageModLoader.format("authority_takes_effect", GameFormat.mediumDate(e.effective()));
             t.add(CompetitionUi.dim(text(BODY_KEY + e.authority()) + "  |  "
                     + GameFormat.mediumDate(e.announced()) + "  |  " + status)).left().row();
-            VisLabel body = new VisLabel(LanguageModLoader.format(e.messageKey() + BODY, args));
+            VisLabel body = new WrapLabel(LanguageModLoader.format(e.messageKey() + BODY, args));
             body.setWrap(true);
             t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).left().padBottom(UiTheme.space("sm")).row();
         }
@@ -281,10 +282,10 @@ public class AuthorityScreenTable extends VisTable {
             }
             // TEST-01: wrapped columns (five fixed ones ran 150 px past a 1280x720 window)
             t.add(wrapped(CompetitionUi.dim(text(BODY_KEY + r.getBody())))).width(UiTheme.size("col.wide")).left().top();
-            t.add(wrapped(new VisLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
+            t.add(wrapped(new WrapLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
-            t.add(com.rndmodgames.futtoboru.ui.FillerMark.source(wrapped(new VisLabel(ruleFigure(r))), r.getConfidence(), // FILLER-MARK
+            t.add(com.rndmodgames.futtoboru.ui.FillerMark.source(wrapped(new WrapLabel(ruleFigure(r))), r.getConfidence(), // FILLER-MARK
                     r.getSources())).width(UiTheme.size("col.long")).left().top();
             t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left().top();
             t.row();
@@ -334,7 +335,7 @@ public class AuthorityScreenTable extends VisTable {
             League league = leagues.get(i);
             leaguesListTable.add(CompetitionUi.dim(text(league == top ? "top_level_league" : "authority_other_league")))
                     .width(UiTheme.size("col.label"));
-            VisLabel name = new VisLabel(league.getName());
+            VisLabel name = new WrapLabel(league.getName());
             name.setName(LEAGUE_ROW_NAME + i);
             leaguesListTable.add(name).row();
         }
@@ -355,8 +356,8 @@ public class AuthorityScreenTable extends VisTable {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
         float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
-            teamsListTable.add(new VisLabel(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap);
-            teamsListTable.add(new VisLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
+            teamsListTable.add(new WrapLabel(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap);
+            teamsListTable.add(new WrapLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
                 .width(UiTheme.size("col.mid")).right().padTop(gap);
             if (club.getUrlSource() != null) {
                 teamsListTable.add(new LinkLabel(text("authority_wikipedia"), club.getUrlSource())).left()

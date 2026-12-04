@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.result;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.utils.Align;
@@ -49,14 +50,14 @@ final class MenCountTable {
         table.top().left();
         int span = 2 + columns.size();
         for (boolean home : new boolean[] { true, false }) {
-            VisLabel club = new VisLabel((home ? homeClub : awayClub).getName());
+            VisLabel club = new WrapLabel((home ? homeClub : awayClub).getName());
             club.setColor(UiTheme.color("text.heading"));
             club.setEllipsis(true);
             table.add(club).colspan(span).left().growX().padTop(home ? 0 : UiTheme.space("sm")).row();
             table.add().width(UiTheme.size("col.long"));
             table.add().width(UiTheme.size("col.value"));
             for (Count c : columns) {
-                VisLabel head = new VisLabel(LanguageModLoader.getValue(columnKey(c)));
+                VisLabel head = new WrapLabel(LanguageModLoader.getValue(columnKey(c)));
                 head.setColor(UiTheme.color("text.secondary"));
                 head.setAlignment(Align.center);
                 table.add(head).width(width(c)).center();
@@ -79,10 +80,10 @@ final class MenCountTable {
                 }
                 table.add(name).width(UiTheme.size("col.long")).left();
                 double mark = ratings == null ? 0 : ratings.rating(home, slot);
-                table.add(mark > 0 ? PlayerDetailScreenTable.markStarsCell(mark) : new VisLabel(""))
+                table.add(mark > 0 ? PlayerDetailScreenTable.markStarsCell(mark) : new WrapLabel(""))
                         .width(UiTheme.size("col.value")).left();
                 for (Count c : columns) {
-                    VisLabel v = new VisLabel(cell(men, home, slot, c));
+                    VisLabel v = new WrapLabel(cell(men, home, slot, c));
                     v.setAlignment(Align.center);
                     v.setColor(UiTheme.color(men.count(home, slot, c) > 0 ? "text.primary" : "text.muted"));
                     table.add(v).width(width(c)).center();
@@ -90,12 +91,12 @@ final class MenCountTable {
                 table.row();
             }
         }
-        VisLabel legend = new VisLabel(legend(columns));
+        VisLabel legend = new WrapLabel(legend(columns));
         legend.setWrap(true);
         legend.setColor(UiTheme.color("text.secondary"));
         table.add(legend).colspan(span).growX().left().padTop(UiTheme.space("xs")).row();
         if (ratings != null && ratings.motm() >= 0) {
-            VisLabel motm = new VisLabel(LanguageModLoader.getValue("match_ratings_motm"));
+            VisLabel motm = new WrapLabel(LanguageModLoader.getValue("match_ratings_motm"));
             motm.setColor(UiTheme.color("state.winner"));
             table.add(motm).colspan(span).left().row();
         }

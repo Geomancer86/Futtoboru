@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.dialogs;
 
 import java.io.File;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -152,7 +153,7 @@ public class LoadGameDialog extends VisDialog {
         rows.clear();
 
         VisTable top = new VisTable();
-        top.add(new Label(t("load_keys"), skin.smallDimStyle)).expandX().right();
+        top.add(new WrapLabel(t("load_keys"), skin.smallDimStyle)).expandX().right();
         body.add(top).growX().padBottom(UiTheme.space("sm")).row();
         body.add(skin.divider()).growX().height(skin.hairline).row();
 
@@ -161,7 +162,7 @@ public class LoadGameDialog extends VisDialog {
         list.top();
         list.defaults().growX().padBottom(UiTheme.space("xxs"));
         if (saves.isEmpty()) {
-            list.add(new Label(t("load_empty"), skin.dimStyle)).pad(UiTheme.space("md"));
+            list.add(new WrapLabel(t("load_empty"), skin.dimStyle)).pad(UiTheme.space("md"));
         }
         for (int i = 0; i < saves.size(); i++) {
             list.add(row(i)).row();
@@ -209,7 +210,7 @@ public class LoadGameDialog extends VisDialog {
         row.left();
 
         VisTable title = new VisTable();
-        Label name = new Label(save.getName(), skin.textStyle);
+        Label name = new WrapLabel(save.getName(), skin.textStyle);
         name.setEllipsis(true);
         title.add(name).left().growX().minWidth(UiTheme.space("none"));
         for (SaveList.Badge badge : SaveList.badges(save)) {
@@ -219,7 +220,7 @@ public class LoadGameDialog extends VisDialog {
 
         // F-22: club · date · position in the row; the rest is in the details
         String line = save.isLoadable() ? SaveSlotRow.compact(SaveSlotsData.of(save)) : reason(save.getStatus());
-        Label sub = new Label(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
+        Label sub = new WrapLabel(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
         sub.setEllipsis(true);
         row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
 
@@ -277,31 +278,31 @@ public class LoadGameDialog extends VisDialog {
             }
             VisTable who = new VisTable();
             who.defaults().left();
-            Label clubLabel = new Label(club != null && !club.isEmpty() ? club : t("menu_no_club"),
+            Label clubLabel = new WrapLabel(club != null && !club.isEmpty() ? club : t("menu_no_club"),
                     skin.headingTextStyle);
             clubLabel.setWrap(true);
             who.add(clubLabel).growX().row();
             String sub = join(save.getManager(), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
             if (!sub.isEmpty()) {
-                who.add(new Label(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
+                who.add(new WrapLabel(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
             }
             if (slot.olderSave()) {
-                who.add(new Label(t("save_older_header"), skin.smallDimStyle)).padTop(UiTheme.space("xxs")).row();
+                who.add(new WrapLabel(t("save_older_header"), skin.smallDimStyle)).padTop(UiTheme.space("xxs")).row();
             }
             head.add(who).growX();
             details.add(head).growX().row();
         } else {
-            Label name = new Label(save.getName(), skin.headingTextStyle);
+            Label name = new WrapLabel(save.getName(), skin.headingTextStyle);
             name.setEllipsis(true);
             details.add(name).growX().minWidth(UiTheme.space("none")).row();
 
             VisTable box = new VisTable();
             box.setBackground(skin.dangerBox);
             box.defaults().left().growX();
-            box.add(new Label(t("load_cannot_open"), skin.dangerTextStyle)).row();
+            box.add(new WrapLabel(t("load_cannot_open"), skin.dangerTextStyle)).row();
             String help = save.getStatus() == LoadResult.Status.UNREADABLE ? t("load_damaged_help")
                     : t("load_version_help");
-            Label why = new Label(reason(save.getStatus()) + " " + help, skin.dimStyle);
+            Label why = new WrapLabel(reason(save.getStatus()) + " " + help, skin.dimStyle);
             why.setWrap(true);
             box.add(why).padTop(UiTheme.space("xs"));
             details.add(box).growX().padTop(UiTheme.space("md")).row();
@@ -326,8 +327,8 @@ public class LoadGameDialog extends VisDialog {
     private void fact(Table facts, String key, String value) {
         VisTable cell = new VisTable();
         cell.defaults().left();
-        cell.add(new Label(t(key), skin.smallDimStyle)).row();
-        Label label = new Label(value != null && !value.isEmpty() ? value : t("load_unknown"), skin.textStyle);
+        cell.add(new WrapLabel(t(key), skin.smallDimStyle)).row();
+        Label label = new WrapLabel(value != null && !value.isEmpty() ? value : t("load_unknown"), skin.textStyle);
         label.setEllipsis(true);
         cell.add(label).growX().minWidth(UiTheme.space("none"));
         facts.add(cell).minWidth(UiTheme.space("none")).uniformX();

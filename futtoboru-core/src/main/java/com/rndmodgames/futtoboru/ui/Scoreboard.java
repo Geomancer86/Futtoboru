@@ -26,8 +26,8 @@ public final class Scoreboard extends VisTable {
     /** a chip with no known kit colour */
     public static final String NO_KIT = "text.muted";
 
-    private final VisLabel score = new VisLabel();
-    private final VisLabel clock = new VisLabel();
+    private final VisLabel score = new WrapLabel();
+    private final VisLabel clock = new WrapLabel();
 
     /**
      * @param homeKit the home shirt colour, null when unknown (the neutral grey then)
@@ -139,7 +139,7 @@ public final class Scoreboard extends VisTable {
     }
 
     private VisLabel name(String text, int align) {
-        VisLabel label = new VisLabel(text == null ? "" : text);
+        VisLabel label = new WrapLabel(text == null ? "" : text);
         label.setColor(UiTheme.color(INK));
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setEllipsis(true);

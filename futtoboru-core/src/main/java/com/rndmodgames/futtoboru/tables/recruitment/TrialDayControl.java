@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -64,7 +65,7 @@ public final class TrialDayControl {
         }
         String why = TrialDays.whyNot(save, club, man, today);
         if ("trialday_recent".equals(why) && last != null) {
-            VisLabel held = new VisLabel(LanguageModLoader.format("trialday_held", GameFormat.mediumDate(last.getDate())));
+            VisLabel held = new WrapLabel(LanguageModLoader.format("trialday_held", GameFormat.mediumDate(last.getDate())));
             held.setColor(UiTheme.color("text.secondary"));
             cell.add(held).left();
             return cell;

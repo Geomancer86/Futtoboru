@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.person;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -91,7 +92,7 @@ public final class ResponsibilitiesCard {
             boolean handledByCommittee = policy != null && policy.getPersonId() == null
                     && DelegationPolicy.ROLE_COMMITTEE.equals(policy.getRole());
 
-            card.add(new VisLabel(categoryWord(key))).left().padRight(UiTheme.space("md"));
+            card.add(new WrapLabel(categoryWord(key))).left().padRight(UiTheme.space("md"));
             VisTable controls = new VisTable(true);
             controls.left();
             if (trainerEligible && self != null) {
@@ -115,7 +116,7 @@ public final class ResponsibilitiesCard {
             anyRow = true;
         }
         if (!anyRow && person.getJudgement() == null) {
-            card.add(new VisLabel(LanguageModLoader.getValue("pd_responsibilities_none"))).left().row();
+            card.add(new WrapLabel(LanguageModLoader.getValue("pd_responsibilities_none"))).left().row();
         }
         return card;
     }

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
@@ -57,7 +58,7 @@ public final class FixtureLetterActions {
     /** Adds the Counter button (or the line saying a counter is out) to the letter's action row. */
     public static void addTo(VisTable actions, SaveGame game, Long matchId, Runnable refresh) {
         if (FixtureOffers.counterPending(game, matchId)) {
-            actions.add(new VisLabel(LanguageModLoader.getValue("fixture_counter_sent"))).left();
+            actions.add(new WrapLabel(LanguageModLoader.getValue("fixture_counter_sent"))).left();
             return;
         }
         if (!FixtureOffers.canCounter(game, matchId)) {

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.Comparator;
@@ -100,7 +101,7 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.defaults().left().growX();
 
         if (selectedLeague == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("league_none_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("league_none_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
         float gap = UiTheme.space("md");
@@ -202,7 +203,7 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.add(UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("league_rules")), "league_rules")).pad(gap, pad, UiTheme.space("xs"), pad).row();
         String pointsSystem = LanguageModLoader.format("league_points_system", rules.getPointsForWin(),
                 rules.getPointsForDraw(), rules.getPointsForLoss());
-        contentTable.add(new VisLabel(pointsSystem)).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        contentTable.add(new WrapLabel(pointsSystem)).padLeft(pad).padTop(UiTheme.space("xxs")).row();
         StringBuilder tieBreakers = new StringBuilder();
         java.util.List<com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker> tieBreakingOrder = rules.getTieBreakingOrder();
         for (int i = 0; i < tieBreakingOrder.size(); i++) {
@@ -211,11 +212,11 @@ public class LeagueDetailScreenTable extends VisTable {
             }
             tieBreakers.append(formatTieBreaker(tieBreakingOrder.get(i)));
         }
-        contentTable.add(new VisLabel(LanguageModLoader.format("league_tie_breakers", tieBreakers))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        contentTable.add(new WrapLabel(LanguageModLoader.format("league_tie_breakers", tieBreakers))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
         String matchFormat = rules.getMatchFormat() == com.rndmodgames.futtoboru.data.CompetitionRules.MatchFormat.DOUBLE_ROUND_ROBIN
             ? LanguageModLoader.getValue("league_format_double")
             : LanguageModLoader.getValue("league_format_single");
-        contentTable.add(new VisLabel(LanguageModLoader.format("league_format", matchFormat))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        contentTable.add(new WrapLabel(LanguageModLoader.format("league_format", matchFormat))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
 
         // Past Champions Section
         if (selectedLeague.getEditions() != null && !selectedLeague.getEditions().isEmpty()) {
@@ -230,11 +231,11 @@ public class LeagueDetailScreenTable extends VisTable {
                     String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
                     VisTable historyRow = new VisTable();
                     historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
-                    VisLabel champ = new VisLabel(LanguageModLoader.format("competitions_champion", championName));
+                    VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
                     champ.setColor(UiTheme.color("state.winner"));
                     historyRow.add(champ).width(UiTheme.size("col.club")).left();
                     if (runnerUp != null) {
-                        historyRow.add(new VisLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
+                        historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
                     }
                     contentTable.add(historyRow).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
                 }
@@ -284,7 +285,7 @@ public class LeagueDetailScreenTable extends VisTable {
             if (r.own()) {
                 row.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("table.row.own")));
             }
-            VisLabel place = new VisLabel(String.valueOf(r.position()), Align.right);
+            VisLabel place = new WrapLabel(String.valueOf(r.position()), Align.right);
             LeagueZones.Kind zone = zones.get(r.position());
             if (zone != null) {
                 place.setColor(UiTheme.color(zone.colourToken)); // LG-1892g: a word and a colour, the legend names it
@@ -296,7 +297,7 @@ public class LeagueDetailScreenTable extends VisTable {
                     seasonDate, crestScale);
             crest.setName(CREST_ROW_NAME);
             row.add(crest).padRight(UiTheme.space("xs"));
-            VisLabel name = new VisLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"));
+            VisLabel name = new WrapLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"));
             name.setEllipsis(true);
             if (r.own()) {
                 name.setColor(UiTheme.color("accent"));
@@ -304,10 +305,10 @@ public class LeagueDetailScreenTable extends VisTable {
             row.add(name).width(UiTheme.size("table.league.club")).left();
             int[] stats = { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst() };
             for (int v : stats) {
-                row.add(new VisLabel(String.valueOf(v), Align.right)).width(UiTheme.size("table.league.stat")).right();
+                row.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("table.league.stat")).right();
             }
-            row.add(new VisLabel(goalAverageText(r.goalAverage()), Align.right)).width(UiTheme.size("table.league.gavg")).right();
-            row.add(new VisLabel(String.valueOf(r.points()), Align.right)).width(UiTheme.size("table.league.pts")).right();
+            row.add(new WrapLabel(goalAverageText(r.goalAverage()), Align.right)).width(UiTheme.size("table.league.gavg")).right();
+            row.add(new WrapLabel(String.valueOf(r.points()), Align.right)).width(UiTheme.size("table.league.pts")).right();
             row.add(formChips(r.form())).width(UiTheme.size("table.league.form")).padLeft(UiTheme.space("sm")).left();
             row.addListener(new ClickListener() {
                 @Override
@@ -326,7 +327,7 @@ public class LeagueDetailScreenTable extends VisTable {
             legend.add(CompetitionUi.dim(LanguageModLoader.getValue("league_zone_legend"))).left();
             for (LeagueZones.Kind kind : LeagueZones.Kind.values()) {
                 if (zones.containsValue(kind)) {
-                    VisLabel word = new VisLabel(LanguageModLoader.getValue(kind.wordKey));
+                    VisLabel word = new WrapLabel(LanguageModLoader.getValue(kind.wordKey));
                     word.setColor(UiTheme.color(kind.colourToken));
                     legend.add(word).left();
                 }
@@ -367,7 +368,7 @@ public class LeagueDetailScreenTable extends VisTable {
 
     /** a club name, in the accent when it is the player's club */
     private VisLabel ownLabel(Club club, int align) {
-        VisLabel label = new VisLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"), align);
+        VisLabel label = new WrapLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"), align);
         label.setEllipsis(true);
         Club own = currentGame != null ? currentGame.getCurrentClub() : null;
         if (own != null && own == club) {
@@ -378,7 +379,7 @@ public class LeagueDetailScreenTable extends VisTable {
 
     /** Places gained since the last matchday: "+2" green, "-1" red, "=" muted. */
     private static VisLabel movementLabel(int movement) {
-        VisLabel l = new VisLabel(movement > 0 ? "+" + movement : movement < 0 ? String.valueOf(movement) : "=");
+        VisLabel l = new WrapLabel(movement > 0 ? "+" + movement : movement < 0 ? String.valueOf(movement) : "=");
         l.setColor(UiTheme.color(movement > 0 ? "state.positive" : movement < 0 ? "state.negative" : "text.muted"));
         return l;
     }

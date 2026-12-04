@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.util.function.Consumer;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.function.IntConsumer;
 import java.util.function.Predicate;
 
@@ -90,7 +91,7 @@ public final class ListControls<C> {
     /** A column heading: a click sorts by it, a second click reverses. A null column is a plain heading. */
     public VisLabel heading(String key, C c, Runnable refresh) {
         String arrow = sorts(c) ? (descending ? " v" : " ^") : "";
-        VisLabel label = new VisLabel(LanguageModLoader.getValue(key) + arrow);
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(key) + arrow);
         if (c != null) {
             label.setName("sort-" + c.toString().toLowerCase(java.util.Locale.ROOT)); // QOL-13: tests click it
             label.addListener(new ClickListener() {
@@ -139,7 +140,7 @@ public final class ListControls<C> {
      */
     public static VisSelectBox<String> choice(VisTable bar, String labelKey, java.util.List<String> names,
             int selected, IntConsumer pick, Runnable refresh) {
-        bar.add(new VisLabel(LanguageModLoader.getValue(labelKey))).left();
+        bar.add(new WrapLabel(LanguageModLoader.getValue(labelKey))).left();
         VisSelectBox<String> box = new VisSelectBox<>();
         box.setName("filter-" + labelKey);
         Array<String> items = new Array<>();
@@ -183,7 +184,7 @@ public final class ListControls<C> {
 
     /** QOL-13: the words line a list shows when its filter leaves nothing (never a blank), named "filter-none". */
     public static VisLabel noneLine(String key) {
-        VisLabel none = new VisLabel(LanguageModLoader.getValue(key));
+        VisLabel none = new WrapLabel(LanguageModLoader.getValue(key));
         none.setName("filter-none");
         none.setWrap(true);
         none.setColor(UiTheme.color("text.muted"));

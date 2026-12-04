@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.match.watch;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import com.badlogic.gdx.Gdx;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.InputAdapter;
 import com.badlogic.gdx.InputMultiplexer;
@@ -119,10 +121,10 @@ public final class MatchWatchView {
     private final boolean shakeAllowed;
     private final MatchViewer viewer;
 
-    private final VisLabel scoreLabel = new VisLabel();
-    private final VisLabel minuteLabel = new VisLabel();
-    private final VisLabel orderNote = new VisLabel();
-    private final VisLabel ordersTitle = new VisLabel(LanguageModLoader.getValue("watch_orders"));
+    private final VisLabel scoreLabel = new WrapLabel();
+    private final VisLabel minuteLabel = new WrapLabel();
+    private final VisLabel orderNote = new WrapLabel();
+    private final VisLabel ordersTitle = new WrapLabel(LanguageModLoader.getValue("watch_orders"));
     /** U-20 lane C: the orders and the controls, dressed in the front-end theme ({@link #dressDock}) */
     private final VisTable dock = new VisTable();
     /** the theme skin that dresses the dock; taken on the first frame (GL thread), given back in dispose */
@@ -135,15 +137,15 @@ public final class MatchWatchView {
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
     private final VisTable banner = new VisTable();
-    private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
-    private final VisLabel bannerSub = new VisLabel();
+    private final VisLabel bannerTitle = new WrapLabel(LanguageModLoader.getValue("watch_goal_banner"));
+    private final VisLabel bannerSub = new WrapLabel();
     /** E-21n: "Playing the rest of the match..." over the frozen pitch while skipping. */
     private final VisTable skipBox = new VisTable();
     /** D-10: the caption of the goal replay ("HOW THE GOAL CAME: Ross, 30 min."), a strip of newsprint at the foot */
     private final VisTable replayCard = new VisTable();
-    private final VisLabel replayCaption = new VisLabel();
+    private final VisLabel replayCaption = new WrapLabel();
     private String goalCaption = "";
-    private final VisLabel skipLine = new VisLabel(LanguageModLoader.getValue("watch_skip_playing"));
+    private final VisLabel skipLine = new WrapLabel(LanguageModLoader.getValue("watch_skip_playing"));
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
     private PreMatchCard introCard;
@@ -154,7 +156,7 @@ public final class MatchWatchView {
     private HalfTimeScene halfTime;
     private boolean halfTimeStarted;
     private boolean halfTimePanelPending;
-    private final VisLabel tossLine = new VisLabel();
+    private final VisLabel tossLine = new WrapLabel();
     private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
@@ -199,9 +201,9 @@ public final class MatchWatchView {
     /** the open stats panel carries the half-time talk (the men's list gets less room) */
     private boolean statsTalks;
     /** WATCH-QOL: the engine this match is played on, under the clock */
-    private final VisLabel engineNote = new VisLabel();
+    private final VisLabel engineNote = new WrapLabel();
     /** WATCH-QOL: the keys, one line under the controls */
-    private final VisLabel keysHint = new VisLabel();
+    private final VisLabel keysHint = new WrapLabel();
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
@@ -256,7 +258,7 @@ public final class MatchWatchView {
     /** MD-02d: how long the "minute N" card has been up between clips */
     private double cardSeconds;
     private final VisTable minuteCard = new VisTable();
-    private final VisLabel minuteCardLine = new VisLabel();
+    private final VisLabel minuteCardLine = new WrapLabel();
     private boolean skipping;
     private boolean done;
     private boolean disposed;
@@ -388,7 +390,7 @@ public final class MatchWatchView {
         }
 
         // the ticker column and the controls
-        stage = new Stage(UiScale.newViewport());
+        stage = new UiStage(UiScale.newViewport());
         pauseButton = new VisTextButton(LanguageModLoader.getValue("watch_pause"), UiTheme.style("button.toggle"));
         skipButton = new VisTextButton(LanguageModLoader.getValue("watch_skip"));
         resultButton = new VisTextButton(LanguageModLoader.getValue("watch_continue"));
@@ -656,7 +658,7 @@ public final class MatchWatchView {
         column.setBackground(paper);
         column.pad(UiTheme.space("sm"));
 
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_title"));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("ticker.ink"));
         column.add(title).center().padBottom(UiTheme.space("xs")).row();
@@ -755,7 +757,7 @@ public final class MatchWatchView {
     /** MD-02c: the feed level switch, key / extended / full; the choice is remembered in the game options. */
     private VisTable feed() {
         VisTable t = new VisTable(true);
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_feed"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_feed"));
         title.setColor(UiTheme.color(themedDock() ? "text.secondary" : "ticker.ink"));
         t.add(title).left();
         ButtonGroup<VisTextButton> group = new ButtonGroup<>();
@@ -934,7 +936,7 @@ public final class MatchWatchView {
             orderJudgementBand = band;
             orderJudgement.clearChildren();
             if (band > OrderAdvice.NONE) {
-                VisLabel words = new VisLabel(LanguageModLoader.format("watch_order_judged",
+                VisLabel words = new WrapLabel(LanguageModLoader.format("watch_order_judged",
                         LanguageModLoader.getValue(OrderAdvice.wordKey(band))));
                 words.setColor(UiTheme.color("ticker.ink.soft"));
                 tip(words, "watch_order_judged_tip");
@@ -1935,10 +1937,10 @@ public final class MatchWatchView {
         statsPanel.clear();
         statsPanel.setBackground(tinted("ticker.paper"));
         statsPanel.pad(UiTheme.space("md"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue(statsTitleKey(mode)));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue(statsTitleKey(mode)));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("ticker.ink"));
-        VisLabel score = new VisLabel(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
+        VisLabel score = new WrapLabel(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
                 + awayClub.getName());
         score.setColor(UiTheme.color("ticker.ink"));
         score.setFontScale(UiTheme.fontScale("subheading"));
@@ -2046,10 +2048,10 @@ public final class MatchWatchView {
     /** F-16: the half-time team talk, one choice (default: say nothing); it bites from the second half. */
     private VisTable teamTalks() {
         VisTable t = new VisTable(true);
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_talk"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_talk"));
         title.setColor(UiTheme.color("ticker.ink"));
         t.add(title).colspan(3).left().row();
-        VisLabel note = new VisLabel(LanguageModLoader.getValue("watch_talk_none_note"));
+        VisLabel note = new WrapLabel(LanguageModLoader.getValue("watch_talk_none_note"));
         note.setWrap(true);
         note.setColor(UiTheme.color("ticker.ink.soft"));
         ButtonGroup<VisTextButton> group = new ButtonGroup<>();
@@ -2227,7 +2229,7 @@ public final class MatchWatchView {
         pauseMenu.clear();
         pauseMenu.setBackground(tinted("ticker.paper"));
         pauseMenu.pad(UiTheme.space("md"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_menu_title"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_menu_title"));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("ticker.ink"));
         pauseMenu.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
@@ -2356,9 +2358,9 @@ public final class MatchWatchView {
         float lineW = UiTheme.size("ticker.line.w");
         float wordsW = lineW - UiTheme.size("col.short") * 0.8f;
         for (TickerRow row : rows(printed, text)) {
-            VisLabel minute = new VisLabel(row.minute());
+            VisLabel minute = new WrapLabel(row.minute());
             minute.setColor(UiTheme.color("ticker.ink.soft"));
-            VisLabel words = new VisLabel(row.text());
+            VisLabel words = new WrapLabel(row.text());
             words.setWrap(true);
             words.setColor(UiTheme.color(row.colour()));
             if (row.strong()) {
@@ -2371,7 +2373,7 @@ public final class MatchWatchView {
             }
             // MD-02g: a voice's line carries its small label (captain, trainer, crowd) above the words
             VisTable said = new VisTable();
-            VisLabel voice = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
+            VisLabel voice = new WrapLabel(LanguageModLoader.getValue(row.labelKey()));
             voice.setColor(UiTheme.color("ticker.ink.soft"));
             said.add(voice).left().row();
             said.add(words).width(wordsW).left();

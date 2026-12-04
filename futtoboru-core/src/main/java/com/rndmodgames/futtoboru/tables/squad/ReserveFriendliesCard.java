@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.time.LocalDate;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.Map;
 
@@ -84,7 +85,7 @@ public class ReserveFriendliesCard extends VisTable {
         setBackground("button");
         pad(UiTheme.space("sm"));
         top().left();
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue("reserve_friendly_heading"));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("reserve_friendly_heading"));
         heading.setFontScale(UiTheme.fontScale("subheading"));
         heading.setColor(UiTheme.color("text.heading"));
         UiTooltips.tip(heading, "tip_reserve_friendly_heading");
@@ -105,7 +106,7 @@ public class ReserveFriendliesCard extends VisTable {
             any = true;
             String line = LanguageModLoader.format(f.isHome() ? "reserve_friendly_row_home" : "reserve_friendly_row_away",
                     GameFormat.weekdayDate(f.getDate()), opponentName(f.getOpponentId(), f.getOpponentName()));
-            VisLabel label = new VisLabel(line);
+            VisLabel label = new WrapLabel(line);
             label.setWrap(true);
             arranged.add(label).left().width(UiTheme.size("col.xwide"));
             if (f.isOpen()) {
@@ -121,7 +122,7 @@ public class ReserveFriendliesCard extends VisTable {
                 });
                 arranged.add(cancel).left();
             } else {
-                VisLabel off = new VisLabel(LanguageModLoader.format("reserve_friendly_called_off",
+                VisLabel off = new WrapLabel(LanguageModLoader.format("reserve_friendly_called_off",
                         f.getReason() != null ? LanguageModLoader.getValue(f.getReason()) : ""));
                 off.setWrap(true);
                 off.setColor(UiTheme.color("text.muted"));
@@ -130,7 +131,7 @@ public class ReserveFriendliesCard extends VisTable {
             arranged.row();
         }
         if (!any) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("reserve_friendly_none"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("reserve_friendly_none"));
             none.setColor(UiTheme.color("text.muted"));
             arranged.add(none).left();
         }
@@ -146,7 +147,7 @@ public class ReserveFriendliesCard extends VisTable {
         form.setName("reserveFriendliesForm");
         List<LocalDate> days = ReserveFriendlies.freeDays(game, club, today);
         if (days.isEmpty()) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("reserve_friendly_no_free_day"));
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("reserve_friendly_no_free_day"));
             none.setColor(UiTheme.color("text.muted"));
             none.setWrap(true);
             add(none).left().width(UiTheme.size("col.xwide")).padTop(UiTheme.space("xs"));
@@ -184,11 +185,11 @@ public class ReserveFriendliesCard extends VisTable {
         groundBox.setItems(grounds);
         fillOpponents();
 
-        form.add(new VisLabel(LanguageModLoader.getValue("reserve_friendly_day"))).left();
+        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_day"))).left();
         form.add(dayBox).left();
-        form.add(new VisLabel(LanguageModLoader.getValue("reserve_friendly_against"))).left();
+        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_against"))).left();
         form.add(opponentBox).left();
-        form.add(new VisLabel(LanguageModLoader.getValue("reserve_friendly_ground"))).left();
+        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_ground"))).left();
         form.add(groundBox).left();
         VisTextButton arrange = new VisTextButton(LanguageModLoader.getValue("reserve_friendly_arrange"));
         arrange.setName("reserveFriendlyArrange");
@@ -203,7 +204,7 @@ public class ReserveFriendliesCard extends VisTable {
         add(form).left().padTop(UiTheme.space("xs"));
         row();
         if (note != null) {
-            VisLabel n = new VisLabel(note);
+            VisLabel n = new WrapLabel(note);
             n.setName("reserveFriendlyNote");
             n.setWrap(true);
             n.setColor(UiTheme.color("text.secondary"));
@@ -253,7 +254,7 @@ public class ReserveFriendliesCard extends VisTable {
             return;
         }
         LocalDate day = last.getDate().toLocalDate();
-        VisLabel heading = new VisLabel(LanguageModLoader.format("reserve_friendly_looked_heading",
+        VisLabel heading = new WrapLabel(LanguageModLoader.format("reserve_friendly_looked_heading",
                 GameFormat.mediumDate(last.getDate()), last.getGoalsFor(), last.getGoalsAgainst(),
                 opponentName(last.getOpponentId(), last.getOpponentName())));
         heading.setColor(UiTheme.color("text.secondary"));
@@ -269,12 +270,12 @@ public class ReserveFriendliesCard extends VisTable {
             if (p == null || mark == null) {
                 continue;
             }
-            looked.add(new VisLabel(TeamSheets.nameOf(p))).left().width(UiTheme.size("col.wide"));
+            looked.add(new WrapLabel(TeamSheets.nameOf(p))).left().width(UiTheme.size("col.wide"));
             VisTable cell = new VisTable();
-            cell.add(new VisLabel(LanguageModLoader.getValue(Trials.wordsKey(mark)))).left().row();
+            cell.add(new WrapLabel(LanguageModLoader.getValue(Trials.wordsKey(mark)))).left().row();
             cell.add(PerceptionCard.stars(Trials.markStars(mark))).left();
             looked.add(cell).left();
-            VisLabel why = new VisLabel(LanguageModLoader.format("reserve_friendly_looked_why",
+            VisLabel why = new WrapLabel(LanguageModLoader.format("reserve_friendly_looked_why",
                     LanguageModLoader.getValue(MatchFitness.wordKey(MatchFitness.of(p, today))),
                     SecondEleven.whyLine(p, day, false)));
             why.setWrap(true);

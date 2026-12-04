@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
 import java.util.List;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -58,7 +59,7 @@ public class TacticLedgerView extends VisTable {
     private void rebuild() {
         clearChildren();
         List<TacticLedger.Row> all = TacticLedger.rows(game, club);
-        VisLabel heading = new VisLabel(LanguageModLoader.getValue("ledger_heading"));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("ledger_heading"));
         heading.setColor(UiTheme.color("text.heading"));
         add(UiTooltips.tip(heading, "tip_ledger_heading")).left().padRight(UiTheme.space("md"));
         VisTextButton toggle = new VisTextButton(
@@ -78,7 +79,7 @@ public class TacticLedgerView extends VisTable {
         row();
         List<TacticLedger.Row> rows = TacticLedger.grouped(all, season);
         if (rows.isEmpty()) {
-            VisLabel empty = new VisLabel(LanguageModLoader.getValue("ledger_empty"));
+            VisLabel empty = new WrapLabel(LanguageModLoader.getValue("ledger_empty"));
             empty.setName("ledgerEmpty");
             empty.setColor(UiTheme.color("text.muted"));
             add(empty).left().colspan(2).padTop(UiTheme.space("xs"));
@@ -110,11 +111,11 @@ public class TacticLedgerView extends VisTable {
                 }
             });
             table.add(name).left().width(UiTheme.size("col.wide"));
-            table.add(new VisLabel(String.valueOf(t[TacticLedger.N]))).left();
-            table.add(new VisLabel(String.valueOf(t[TacticLedger.W]))).left();
-            table.add(new VisLabel(String.valueOf(t[TacticLedger.D]))).left();
-            table.add(new VisLabel(String.valueOf(t[TacticLedger.L]))).left();
-            table.add(new VisLabel(t[TacticLedger.GF] + " - " + t[TacticLedger.GA])).left();
+            table.add(new WrapLabel(String.valueOf(t[TacticLedger.N]))).left();
+            table.add(new WrapLabel(String.valueOf(t[TacticLedger.W]))).left();
+            table.add(new WrapLabel(String.valueOf(t[TacticLedger.D]))).left();
+            table.add(new WrapLabel(String.valueOf(t[TacticLedger.L]))).left();
+            table.add(new WrapLabel(t[TacticLedger.GF] + " - " + t[TacticLedger.GA])).left();
             table.add(verdict(t, "ledgerVerdict" + i)).left();
             table.row();
         }
@@ -125,7 +126,7 @@ public class TacticLedgerView extends VisTable {
     }
 
     private static VisLabel header(String key, String tip) {
-        VisLabel l = new VisLabel(LanguageModLoader.getValue(key));
+        VisLabel l = new WrapLabel(LanguageModLoader.getValue(key));
         l.setColor(UiTheme.color("text.muted"));
         if (tip != null) {
             UiTooltips.tip(l, tip);
@@ -153,7 +154,7 @@ public class TacticLedgerView extends VisTable {
     /** The verdict of a bucket: a word and stars on the share of points; "too few matches" under the minimum. */
     private static Actor verdict(long[] t, String name) {
         if (t[TacticLedger.N] < TacticLedger.MIN_JUDGED) {
-            VisLabel few = new VisLabel(LanguageModLoader.getValue("ledger_too_few"));
+            VisLabel few = new WrapLabel(LanguageModLoader.getValue("ledger_too_few"));
             few.setName(name);
             few.setColor(UiTheme.color("text.muted"));
             return few;
@@ -161,7 +162,7 @@ public class TacticLedgerView extends VisTable {
         PerceptionStars.Rating rating = PerceptionStars.onScale(TacticLedger.share(t), TacticLedger.STAR_CUTS);
         String word = LanguageModLoader.getValue(WORD_KEYS[PerceptionStars.band(TacticLedger.share(t),
                 TacticLedger.STAR_CUTS) - 1]);
-        VisLabel w = new VisLabel(word);
+        VisLabel w = new WrapLabel(word);
         w.setName(name);
         VisTable cell = new VisTable();
         cell.add(w).left().padRight(UiTheme.space("xs"));
@@ -176,13 +177,13 @@ public class TacticLedgerView extends VisTable {
         d.setName("ledgerDetail");
         d.top().left();
         long[] t = r.bucket("t");
-        VisLabel title = new VisLabel(LanguageModLoader.format("ledger_detail_title", displayName(r),
+        VisLabel title = new WrapLabel(LanguageModLoader.format("ledger_detail_title", displayName(r),
                 systemName(r.shape(), r.passing())));
         title.setColor(UiTheme.color("text.heading"));
         d.add(title).left().colspan(2);
         d.row();
         if (!r.from().isEmpty()) {
-            VisLabel edited = new VisLabel(LanguageModLoader.format("ledger_edited_from", r.from()));
+            VisLabel edited = new WrapLabel(LanguageModLoader.format("ledger_edited_from", r.from()));
             edited.setName("ledgerEditedFrom");
             edited.setColor(UiTheme.color("text.muted"));
             d.add(edited).left().colspan(2);
@@ -224,11 +225,11 @@ public class TacticLedgerView extends VisTable {
         if (c[0] > 0) {
             double mean = c[1] / 10.0 / c[0];
             VisTable cell = new VisTable();
-            VisLabel word = new VisLabel(LanguageModLoader.getValue(Cohesion.word(mean).key()));
+            VisLabel word = new WrapLabel(LanguageModLoader.getValue(Cohesion.word(mean).key()));
             word.setName("ledgerUnderstanding");
             cell.add(word).left().padRight(UiTheme.space("xs"));
             cell.add(PerceptionCard.stars(Cohesion.stars(mean))).left();
-            d.add(new VisLabel(LanguageModLoader.getValue("ledger_understanding"))).left().width(UiTheme.size("col.wide"));
+            d.add(new WrapLabel(LanguageModLoader.getValue("ledger_understanding"))).left().width(UiTheme.size("col.wide"));
             d.add(cell).left();
             d.row();
         }
@@ -250,13 +251,13 @@ public class TacticLedgerView extends VisTable {
         String[] values = { dec(e[1] / n) + "%", dec(e[2] / n), e[4] > 0 ? dec(100.0 * e[5] / e[4]) + "%" : "-",
                 dec(e[6] / n), dec(e[7] / n), dec(e[8] / n) };
         for (int i = 0; i < keys.length; i++) {
-            VisLabel v = new VisLabel(values[i]);
+            VisLabel v = new WrapLabel(values[i]);
             v.setName("ledgerCount" + i);
-            d.add(new VisLabel(LanguageModLoader.getValue(keys[i]))).left().width(UiTheme.size("col.wide"));
+            d.add(new WrapLabel(LanguageModLoader.getValue(keys[i]))).left().width(UiTheme.size("col.wide"));
             d.add(v).left();
             d.row();
         }
-        VisLabel note = new VisLabel(LanguageModLoader.format("ledger_counted_note", e[0]));
+        VisLabel note = new WrapLabel(LanguageModLoader.format("ledger_counted_note", e[0]));
         note.setColor(UiTheme.color("text.muted"));
         d.add(note).left().colspan(2);
         d.row();
@@ -274,26 +275,26 @@ public class TacticLedgerView extends VisTable {
         if (b[TacticLedger.N] <= 0 && b[TacticLedger.MIN] <= 0) {
             return;
         }
-        VisLabel v = new VisLabel(LanguageModLoader.format("ledger_split_line", b[TacticLedger.N], b[TacticLedger.W],
+        VisLabel v = new WrapLabel(LanguageModLoader.format("ledger_split_line", b[TacticLedger.N], b[TacticLedger.W],
                 b[TacticLedger.D], b[TacticLedger.L], b[TacticLedger.GF], b[TacticLedger.GA]));
         v.setName("ledgerSplit_" + key);
-        d.add(new VisLabel(label)).left().width(UiTheme.size("col.wide"));
+        d.add(new WrapLabel(label)).left().width(UiTheme.size("col.wide"));
         d.add(v).left();
         d.row();
     }
 
     private static void line(VisTable d, String labelKey, String text, String name) {
-        VisLabel v = new VisLabel(text);
+        VisLabel v = new WrapLabel(text);
         if (name != null) {
             v.setName(name);
         }
-        d.add(new VisLabel(LanguageModLoader.getValue(labelKey))).left().width(UiTheme.size("col.wide"));
+        d.add(new WrapLabel(LanguageModLoader.getValue(labelKey))).left().width(UiTheme.size("col.wide"));
         d.add(v).left();
         d.row();
     }
 
     private static VisLabel sub(String key) {
-        VisLabel l = new VisLabel(LanguageModLoader.getValue(key));
+        VisLabel l = new WrapLabel(LanguageModLoader.getValue(key));
         l.setColor(UiTheme.color("state.warning"));
         return l;
     }

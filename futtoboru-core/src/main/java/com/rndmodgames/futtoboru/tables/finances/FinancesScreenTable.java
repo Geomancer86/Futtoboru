@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.finances;
 
 import java.math.BigDecimal;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.finances.FinanceForecast;
 import com.rndmodgames.futtoboru.engine.finances.FinanceWords;
@@ -71,7 +72,7 @@ public class FinancesScreenTable extends VisTable {
 
         Club club = game.getSession().getGame().getCurrentClub();
         if (club == null) {
-            this.add(new VisLabel(LanguageModLoader.getValue("finances_no_club"))).left().pad(UiTheme.space("lg")).row();
+            this.add(new WrapLabel(LanguageModLoader.getValue("finances_no_club"))).left().pad(UiTheme.space("lg")).row();
             return;
         }
         float gap = UiTheme.space("sm");
@@ -242,7 +243,7 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         VisTable left = new VisTable();
         left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
-        VisLabel balanceLabel = hover(new VisLabel(Money.format(balance)), balance);
+        VisLabel balanceLabel = hover(new WrapLabel(Money.format(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
         left.add(balanceLabel).left();
@@ -282,7 +283,7 @@ public class FinancesScreenTable extends VisTable {
             }
         });
         card.add(button).left();
-        VisLabel hint = new VisLabel(LanguageModLoader.getValue("finances_travel_policy_hint"));
+        VisLabel hint = new WrapLabel(LanguageModLoader.getValue("finances_travel_policy_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.secondary"));
         card.add(hint).left().growX().padLeft(UiTheme.space("sm"));
@@ -336,7 +337,7 @@ public class FinancesScreenTable extends VisTable {
     private VisTable stat(String label, BigDecimal amount) {
         VisTable t = new VisTable();
         t.add(tipped(Cards.header(bare(label)), label)).left().row();
-        VisLabel value = hover(new VisLabel(Money.format(amount)), amount);
+        VisLabel value = hover(new WrapLabel(Money.format(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
         value.setColor(UiTheme.color(stateToken(amount)));
         t.add(value).left().padTop(UiTheme.space("xxs"));
@@ -377,7 +378,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     private void amount(VisTable t, String text, String token, BigDecimal money) {
-        VisLabel l = hover(new VisLabel(text), money);
+        VisLabel l = hover(new WrapLabel(text), money);
         l.setAlignment(Align.right);
         if (token != null) {
             l.setColor(UiTheme.color(token));
@@ -388,10 +389,10 @@ public class FinancesScreenTable extends VisTable {
     /** the total of a table: a rule above, the label and the amount in the subheading font, the amount right */
     private void totalRow(VisTable t, String label, BigDecimal amount, String token, int columns) {
         t.addSeparator().colspan(columns).padTop(UiTheme.space("xxs"));
-        VisLabel l = tipped(new VisLabel(bare(label)), label);
+        VisLabel l = tipped(new WrapLabel(bare(label)), label);
         l.setFontScale(UiTheme.fontScale("subheading"));
         t.add(l).left();
-        VisLabel a = hover(new VisLabel(Money.format(amount)), amount);
+        VisLabel a = hover(new WrapLabel(Money.format(amount)), amount);
         a.setFontScale(UiTheme.fontScale("subheading"));
         a.setAlignment(Align.right);
         if (token != null) {
@@ -439,7 +440,7 @@ public class FinancesScreenTable extends VisTable {
     private void namedRow(VisTable t, String name, String category, BigDecimal amount) {
         BigDecimal money = amount != null ? amount : BigDecimal.ZERO;
         category(t, category);
-        VisLabel l = hover(new VisLabel(Money.format(money)), money);
+        VisLabel l = hover(new WrapLabel(Money.format(money)), money);
         l.setName(name);
         l.setAlignment(Align.right);
         if (money.signum() == 0) {
@@ -564,13 +565,13 @@ public class FinancesScreenTable extends VisTable {
                 b.getActualInterest(), b.getActualInterest().signum() == 0);
         // the total: a rule, then the three columns emphasised
         t.addSeparator().colspan(4).padTop(UiTheme.space("xxs"));
-        VisLabel total = new VisLabel(bare(LanguageModLoader.getValue("finances_total_expenditure")));
+        VisLabel total = new WrapLabel(bare(LanguageModLoader.getValue("finances_total_expenditure")));
         total.setFontScale(UiTheme.fontScale("subheading"));
         t.add(total).left();
         boolean onBudget = b.actualSpend().compareTo(b.spendToDate()) <= 0;
         BigDecimal[] totals = { b.expectedSpend(), b.spendToDate(), b.actualSpend() };
         for (int i = 0; i < totals.length; i++) {
-            VisLabel l = hover(new VisLabel(Money.format(totals[i])), totals[i]);
+            VisLabel l = hover(new WrapLabel(Money.format(totals[i])), totals[i]);
             l.setFontScale(UiTheme.fontScale("subheading"));
             l.setAlignment(Align.right);
             if (i == totals.length - 1) {

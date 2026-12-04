@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.season;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -45,7 +46,7 @@ public class AnnualMeetingScreenTable extends VisTable {
     /** The club the meeting belongs to, kept after the player leaves it (he has no club then). */
     private Club club;
     private final List<ButtonGroup<VisTextButton>> pickers = new ArrayList<>();
-    private final VisLabel statusLabel = new VisLabel();
+    private final VisLabel statusLabel = new WrapLabel();
 
     public AnnualMeetingScreenTable(Game parent) {
         super(true);
@@ -66,16 +67,16 @@ public class AnnualMeetingScreenTable extends VisTable {
         SaveGame save = game.getSession().getGame();
         AnnualMeetingPage page = save != null && club != null ? AnnualMeetingPage.of(save, club) : null;
         if (page == null) {
-            this.add(new VisLabel(text("agm_screen_none"))).pad(UiTheme.space("lg"));
+            this.add(new WrapLabel(text("agm_screen_none"))).pad(UiTheme.space("lg"));
             return;
         }
 
-        VisLabel title = new VisLabel(LanguageModLoader.format("agm_heading", Season.label(page.seasonYear)));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("agm_heading", Season.label(page.seasonYear)));
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "agm_heading"); // QOL-06
         this.add(title).left().row();
         if (page.leagueName != null) { // ALL-01c: whose meeting (the Football League or the Alliance)
-            VisLabel league = new VisLabel(LanguageModLoader.format("agm_screen_league", page.leagueName));
+            VisLabel league = new WrapLabel(LanguageModLoader.format("agm_screen_league", page.leagueName));
             league.setColor(UiTheme.color("text.secondary"));
             this.add(league).left().row();
         }
@@ -98,7 +99,7 @@ public class AnnualMeetingScreenTable extends VisTable {
     }
 
     private void heading(VisTable into, String key) {
-        VisLabel h = new VisLabel(text(key));
+        VisLabel h = new WrapLabel(text(key));
         h.setFontScale(UiTheme.fontScale("subheading"));
         h.setColor(UiTheme.color("text.heading"));
         into.add(h).left().padTop(UiTheme.space("sm")).row();
@@ -112,19 +113,19 @@ public class AnnualMeetingScreenTable extends VisTable {
         columns.add(side("agm_screen_spending", page.spending)).left();
         body.add(columns).left().row();
         if (page.balanceStart != null && page.balanceEnd != null) {
-            body.add(new VisLabel(LanguageModLoader.format("agm_screen_balance", Money.format(page.balanceStart),
+            body.add(new WrapLabel(LanguageModLoader.format("agm_screen_balance", Money.format(page.balanceStart),
                     Money.format(page.balanceEnd)))).left().row();
         }
     }
 
     private VisTable side(String titleKey, List<Line> lines) {
         VisTable t = new VisTable(true);
-        VisLabel head = new VisLabel(text(titleKey));
+        VisLabel head = new WrapLabel(text(titleKey));
         head.setColor(UiTheme.color("text.secondary"));
         t.add(head).left().colspan(2).row();
         for (Line l : lines) {
-            t.add(new VisLabel(text(AnnualMeetingPage.lineKey(l)))).left().width(UiTheme.size("col.label"));
-            t.add(new VisLabel(Money.format(l.getAmount()))).right().width(UiTheme.size("col.number")).row();
+            t.add(new WrapLabel(text(AnnualMeetingPage.lineKey(l)))).left().width(UiTheme.size("col.label"));
+            t.add(new WrapLabel(Money.format(l.getAmount()))).right().width(UiTheme.size("col.number")).row();
         }
         return t;
     }
@@ -137,25 +138,25 @@ public class AnnualMeetingScreenTable extends VisTable {
                             page.targetPosition)
                     : LanguageModLoader.format("agm_screen_place", page.place, page.leagueSize != null ? page.leagueSize : page.place);
             boolean met = page.targetPosition != null && page.place <= page.targetPosition;
-            VisLabel l = new VisLabel(line);
+            VisLabel l = new WrapLabel(line);
             l.setColor(UiTheme.color(page.targetPosition == null ? "text.primary" : met ? "state.positive" : "state.negative"));
             body.add(l).left().row();
         }
-        VisLabel vote = new VisLabel(page.voteLine()
+        VisLabel vote = new WrapLabel(page.voteLine()
                 + (page.votesFor != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)
                         ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
         vote.setWrap(true);
         vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
         body.add(vote).left().width(UiTheme.size("text.wrap")).row();
         if (page.leagueGrowsTo != null && page.extraPlaces != null) { // LG-14: the meeting grew the League
-            VisLabel grows = new VisLabel(LanguageModLoader.format("agm_screen_league_grows", page.leagueGrowsTo,
+            VisLabel grows = new WrapLabel(LanguageModLoader.format("agm_screen_league_grows", page.leagueGrowsTo,
                     page.extraPlaces));
             grows.setWrap(true);
             body.add(grows).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
         }
         String second = page.secondBallotLine();
         if (second != null) { // LG-1892b: the second ballot, for the Second Division
-            VisLabel ballot = new VisLabel(second);
+            VisLabel ballot = new WrapLabel(second);
             ballot.setName(SECOND_BALLOT_NAME);
             ballot.setWrap(true);
             ballot.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot) ? "state.positive"
@@ -164,14 +165,14 @@ public class AnnualMeetingScreenTable extends VisTable {
         }
         String company = page.companyLine();
         if (company != null) { // GRD-03c: the limited-company motion, in the minutes
-            VisLabel motion = new VisLabel(company);
+            VisLabel motion = new WrapLabel(company);
             motion.setName(COMPANY_MOTION_NAME);
             motion.setWrap(true);
             motion.setColor(UiTheme.color(AnnualMeetingRecord.MOTION_CARRIED.equals(page.companyMotion) ? "state.positive" : "state.negative"));
             body.add(motion).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
         }
         if (page.supporters != null) { // FAN-01: the supporters are heard
-            VisLabel heard = new VisLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
+            VisLabel heard = new WrapLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
             heard.setWrap(true);
             body.add(heard).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
         }
@@ -180,14 +181,14 @@ public class AnnualMeetingScreenTable extends VisTable {
     private void addQuestions(VisTable body, AnnualMeetingPage page) {
         heading(body, "agm_screen_questions");
         if (!page.settled) {
-            VisLabel hint = new VisLabel(text("agm_screen_hint"));
+            VisLabel hint = new WrapLabel(text("agm_screen_hint"));
             hint.setColor(UiTheme.color("text.muted"));
             hint.setWrap(true);
             body.add(hint).left().width(UiTheme.size("text.wrap")).row();
         }
         for (int q = 0; q < page.questions.size(); q++) {
             Question question = page.questions.get(q);
-            VisLabel ask = new VisLabel(LanguageModLoader.format(AnnualMeetingPage.questionKey(question),
+            VisLabel ask = new WrapLabel(LanguageModLoader.format(AnnualMeetingPage.questionKey(question),
                     question.getMember().isEmpty() ? text("agm_screen_a_member") : question.getMember(),
                     Money.format(question.getAmount())));
             ask.setWrap(true);
@@ -219,11 +220,11 @@ public class AnnualMeetingScreenTable extends VisTable {
 
     private void addNext(VisTable body, AnnualMeetingPage page) {
         heading(body, "agm_screen_next");
-        VisLabel next = new VisLabel(page.nextTarget != null
+        VisLabel next = new WrapLabel(page.nextTarget != null
                 ? LanguageModLoader.format("agm_screen_next_target", page.nextTarget) : text("agm_screen_next_none"));
         next.setWrap(true);
         body.add(next).left().width(UiTheme.size("text.wrap")).row();
-        VisLabel terms = new VisLabel(text(page.termsKey()));
+        VisLabel terms = new WrapLabel(text(page.termsKey()));
         terms.setWrap(true);
         terms.setColor(UiTheme.color(page.termsOffered ? "state.positive" : "state.negative"));
         body.add(terms).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
@@ -243,7 +244,7 @@ public class AnnualMeetingScreenTable extends VisTable {
         }
         heading(body, "agm_tickets_heading");
         VisTable row = new VisTable(true);
-        VisLabel text = new VisLabel(line);
+        VisLabel text = new WrapLabel(line);
         text.setName(TICKETS_NAME);
         text.setWrap(true);
         if (!page.settled) {
@@ -279,7 +280,7 @@ public class AnnualMeetingScreenTable extends VisTable {
     private void addButtons(AnnualMeetingPage page) {
         VisTable bottom = new VisTable(true);
         if (page.settled) {
-            bottom.add(new VisLabel(text(page.settledKey()))).left();
+            bottom.add(new WrapLabel(text(page.settledKey()))).left();
             if (menuManager != null) { // AN-01: the season page, at the end of the meeting
                 VisTextButton pageButton = new VisTextButton(text("season_page_open"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(pageButton, "tip_ux_season_page_open");

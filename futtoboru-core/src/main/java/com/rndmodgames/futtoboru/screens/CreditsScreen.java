@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ui.UiStage;
 import com.badlogic.gdx.Game;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input.Keys;
 import com.badlogic.gdx.Screen;
@@ -40,7 +42,7 @@ public class CreditsScreen implements Screen {
 
     public CreditsScreen(Game game) {
         this.game = game;
-        this.stage = new Stage(UiScale.newViewport());
+        this.stage = new UiStage(UiScale.newViewport());
         this.skin = ShellSkin.acquire();
 
         skin.backdrop(stage);
@@ -54,7 +56,7 @@ public class CreditsScreen implements Screen {
         panel.setBackground(skin.panel);
         panel.defaults().left().width(width);
 
-        panel.add(new Label(text("credits_title"), skin.titleStyle)).padBottom(UiTheme.space("lg")).row();
+        panel.add(new WrapLabel(text("credits_title"), skin.titleStyle)).padBottom(UiTheme.space("lg")).row();
 
         section(panel, "credits_team");
         panel.add(wrapped(text("credits_team_text"))).padBottom(UiTheme.space("lg")).row();
@@ -64,7 +66,7 @@ public class CreditsScreen implements Screen {
 
         section(panel, "credits_licences");
         for (String key : LICENCES) {
-            panel.add(new Label(text(key), skin.textStyle)).padBottom(UiTheme.space("xxs")).row();
+            panel.add(new WrapLabel(text(key), skin.textStyle)).padBottom(UiTheme.space("xxs")).row();
         }
         Label note = wrapped(text("credits_licence_note"));
         note.setStyle(skin.smallDimStyle);
@@ -104,7 +106,7 @@ public class CreditsScreen implements Screen {
     }
 
     private Label wrapped(String value) {
-        Label label = new Label(value, skin.dimStyle);
+        Label label = new WrapLabel(value, skin.dimStyle);
         label.setWrap(true);
         return label;
     }

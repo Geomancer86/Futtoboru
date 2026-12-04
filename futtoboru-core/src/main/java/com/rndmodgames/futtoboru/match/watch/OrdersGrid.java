@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.watch;
 
 import java.util.ArrayList;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 import java.util.function.Consumer;
 
@@ -31,7 +32,7 @@ final class OrdersGrid extends VisTable {
     private final List<String> labels = new ArrayList<>();
     private final List<StarRating> stars = new ArrayList<>();
     private final List<VisLabel> words = new ArrayList<>();
-    private final VisLabel note = new VisLabel();
+    private final VisLabel note = new WrapLabel();
     private final boolean intervalOnly;
 
     /**
@@ -42,7 +43,7 @@ final class OrdersGrid extends VisTable {
             Consumer<OrderMenu.Choice> give) {
         super(true);
         this.intervalOnly = intervalOnly && !atBreak; // at the break a new shape waits only for the kick-off
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_orders_half"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_orders_half"));
         title.setColor(UiTheme.color(ink));
         UiTooltips.tip(title, "watch_orders_half_tip");
         add(title).colspan(COLUMNS).left().row();
@@ -83,7 +84,7 @@ final class OrdersGrid extends VisTable {
         int band = OrderAdvice.band(c.kind(), c.arg(), goalDiff, minute);
         StarRating rating = new StarRating(OrderAdvice.stars(band));
         String wordKey = OrderAdvice.wordKey(band);
-        VisLabel word = new VisLabel(wordKey == null ? "" : LanguageModLoader.getValue(wordKey));
+        VisLabel word = new WrapLabel(wordKey == null ? "" : LanguageModLoader.getValue(wordKey));
         word.setColor(UiTheme.color(inkSoft));
         word.setFontScale(UiTheme.fontScale("small"));
         VisTable cell = new VisTable();
