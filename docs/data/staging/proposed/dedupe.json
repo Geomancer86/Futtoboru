@@ -18401,5 +18401,49 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1902-04-17 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "ernie-islip-1892",
+    "drop": "ernie-islip-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-10-10 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-evans-1889",
+    "drop": "jack-h-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-01-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-hunter-1900",
+    "drop": "bill-hunter-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1921.htm",
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-08-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-gallacher-1904",
+    "drop": "sam-gallacher-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q16077731"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1904-12-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
