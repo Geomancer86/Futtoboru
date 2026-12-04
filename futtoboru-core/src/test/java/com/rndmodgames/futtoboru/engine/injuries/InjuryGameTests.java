@@ -116,7 +116,16 @@ class InjuryGameTests extends BaseTest {
         List<String> second = new ArrayList<>();
         int mine = 0;
         int ai = 0;
+        // TRAVEL-01: an away side's journey adds to its men's fatigue at kick-off (and fatigue scales the knock), so
+        // each run starts from the same fatigue, as the same seed on the same world must give the same injuries
+        java.util.Map<Player, Double> fresh = new java.util.IdentityHashMap<>();
+        for (Club c : clubs) {
+            for (Player p : c.getPlayers()) {
+                fresh.put(p, p.getFatigue());
+            }
+        }
         for (int run = 0; run < 2; run++) {
+            fresh.forEach(Player::setFatigue);
             MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(1888));
             for (int r = 0; r < 6; r++) {
                 for (int i = 0; i < clubs.size(); i++) {

@@ -163,7 +163,7 @@ class ContractsTests extends BaseTest {
         for (int d = 0; d < 8; d++) {
             world.engine.continueGame();
         }
-        List<ClubExpenses> weeks = mine.getExpensesHistory();
+        List<ClubExpenses> weeks = weekly(mine);
         assertEquals(2, weeks.size(), "two weeks booked in eight days, once each: " + weeks.size());
         assertEquals(7, java.time.temporal.ChronoUnit.DAYS.between(weeks.get(0).getPeriodStart(),
                 weeks.get(1).getPeriodStart()));
@@ -178,12 +178,26 @@ class ContractsTests extends BaseTest {
         }
         world.game.setGameDate(LocalDateTime.of(1888, 6, 1, 4, 0));
         world.engine.continueGame();
-        assertEquals(1, mine.getExpensesHistory().size());
-        assertEquals(0, summer.compareTo(mine.getExpensesHistory().get(0).getPlayerWages()), "summer pay only");
+        assertEquals(1, weekly(mine).size());
+        assertEquals(0, summer.compareTo(weekly(mine).get(0).getPlayerWages()), "summer pay only");
 
         // after the engagement's end nothing is due
         assertEquals(0, ContractTerms.weeklyPay(mine.getPlayerContracts().get(0), LocalDate.of(1889, 5, 1)).signum());
         assertEquals(0, ContractTerms.weeklyPay(mine.getPlayerContracts().get(0), LocalDate.of(1888, 3, 31)).signum());
+    }
+
+    /**
+     * The club's weekly wage records: one-off records (TRAVEL-01 away fares, famous friendly guarantees, fees) share the
+     * expense history but are not a week's wages.
+     */
+    private static List<ClubExpenses> weekly(Club club) {
+        List<ClubExpenses> out = new ArrayList<>();
+        for (ClubExpenses e : club.getExpensesHistory()) {
+            if (!com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
+                out.add(e);
+            }
+        }
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------ retained list
