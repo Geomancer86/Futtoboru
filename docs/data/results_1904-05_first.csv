@@ -1,307 +1,307 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,aston-villa,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,aston-villa,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,aston-villa,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-09-01,aston-villa,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-09-03,aston-villa,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-09-03,ardwick,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-09-03,newcastle-united,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-09-03,notts-county,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-09-03,preston-north-end,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-09-03,wolverhampton-wanderers,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-09-05,sunderland,notts-county,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-09-05,wolverhampton-wanderers,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-09-10,blackburn-rovers,aston-villa,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-09-10,derby-county,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-09-10,everton,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-09-10,nottingham-forest,bury,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-09-10,stoke,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-09-10,sunderland,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-09-10,sheffield-wednesday,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-09-10,royal-arsenal,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-09-12,aston-villa,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-09-17,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-09-17,middlesbrough,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-09-17,newcastle-united,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-09-17,notts-county,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-09-17,wolverhampton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-09-24,everton,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-09-24,ardwick,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-09-24,nottingham-forest,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-09-24,small-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-09-24,sunderland,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-09-24,sheffield-wednesday,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-09-24,royal-arsenal,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-01,aston-villa,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-10-01,bury,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-01,middlesbrough,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-10-01,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-10-01,nottingham-forest,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-10-01,wolverhampton-wanderers,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-10-06,nottingham-forest,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-10-08,everton,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-10-08,ardwick,preston-north-end,6,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-10-08,notts-county,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-10-08,sunderland,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-10-08,sheffield-wednesday,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-10-08,royal-arsenal,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-15,aston-villa,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-10-15,blackburn-rovers,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-15,bury,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-10-15,middlesbrough,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-10-15,newcastle-united,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-10-15,nottingham-forest,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-10-15,wolverhampton-wanderers,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-10-22,everton,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-10-22,stoke,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-10-22,sunderland,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-10-22,royal-arsenal,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-29,aston-villa,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-10-29,blackburn-rovers,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-10-29,bury,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-10-29,nottingham-forest,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-10-29,preston-north-end,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-10-29,sunderland,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-10-29,sheffield-wednesday,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-10-29,wolverhampton-wanderers,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-11-05,everton,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-11-05,newcastle-united,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-11-05,sheffield-united,wolverhampton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-11-05,royal-arsenal,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-11-09,ardwick,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-11-12,aston-villa,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-11-12,blackburn-rovers,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-11-12,nottingham-forest,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-11-12,sunderland,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-11-12,sheffield-wednesday,everton,5,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-11-12,wolverhampton-wanderers,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-11-12,royal-arsenal,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-11-14,ardwick,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-11-19,derby-county,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-11-19,everton,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-11-19,ardwick,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-11-19,newcastle-united,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-11-19,preston-north-end,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-11-19,sheffield-united,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-11-26,aston-villa,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-11-26,nottingham-forest,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-11-26,sunderland,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-11-26,sheffield-wednesday,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-11-26,wolverhampton-wanderers,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-03,everton,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-12-03,ardwick,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-03,newcastle-united,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-12-03,preston-north-end,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-12-03,sheffield-united,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-12-03,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-03,stoke,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-10,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-12-10,bury,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-10,everton,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-12-10,nottingham-forest,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-12-10,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-17,ardwick,derby-county,6,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-12-17,newcastle-united,sheffield-wednesday,6,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1904-12-17,notts-county,royal-arsenal,1,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-17,preston-north-end,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-12-17,sheffield-united,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-17,small-heath,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-12-17,wolverhampton-wanderers,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-24,aston-villa,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-12-24,blackburn-rovers,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-24,everton,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-12-24,nottingham-forest,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-12-24,sunderland,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-24,royal-arsenal,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-26,aston-villa,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-26,blackburn-rovers,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-26,nottingham-forest,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1904-12-26,preston-north-end,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-12-26,wolverhampton-wanderers,everton,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-27,derby-county,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-12-27,nottingham-forest,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-27,sheffield-wednesday,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-28,sheffield-united,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1904-12-31,everton,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1904-12-31,nottingham-forest,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1904-12-31,small-heath,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1904-12-31,stoke,aston-villa,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1904-12-31,sunderland,preston-north-end,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1904-12-31,royal-arsenal,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-01-02,newcastle-united,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-01-02,sunderland,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-01-07,aston-villa,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-01-07,bury,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-01-07,ardwick,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-01-07,middlesbrough,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-01-07,newcastle-united,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-01-07,preston-north-end,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-01-07,sheffield-united,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-01-07,wolverhampton-wanderers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-01-14,everton,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-01-14,ardwick,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-01-14,nottingham-forest,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-01-14,sunderland,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-01-14,royal-arsenal,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-01-21,aston-villa,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-01-21,blackburn-rovers,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-01-21,bury,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-01-21,newcastle-united,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-01-21,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-01-21,sheffield-united,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-01-21,wolverhampton-wanderers,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-01-28,derby-county,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-01-28,everton,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-01-28,ardwick,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-01-28,stoke,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-01-28,sunderland,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-01-28,royal-arsenal,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-02-11,derby-county,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-02-11,everton,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-02-11,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-02-11,sheffield-united,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-02-11,small-heath,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-02-11,royal-arsenal,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-02-25,derby-county,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-02-25,everton,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-02-25,ardwick,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-02-25,newcastle-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-02-25,notts-county,wolverhampton-wanderers,3,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-02-25,small-heath,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-02-25,stoke,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-02-25,royal-arsenal,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-03-04,derby-county,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-03-04,middlesbrough,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-03-04,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-03-11,derby-county,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-03-11,everton,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-03-11,ardwick,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-03-11,newcastle-united,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-03-11,notts-county,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-03-11,small-heath,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-03-11,stoke,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-03-18,aston-villa,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-03-18,bury,newcastle-united,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-03-18,nottingham-forest,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-03-18,sunderland,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-03-18,wolverhampton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-03-18,royal-arsenal,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-03-25,middlesbrough,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-03-25,notts-county,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-03-25,small-heath,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-04-01,blackburn-rovers,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-04-01,nottingham-forest,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-04-01,sunderland,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-04-01,wolverhampton-wanderers,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-04-01,royal-arsenal,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-04-05,everton,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-04-05,newcastle-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-04-08,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-04-08,middlesbrough,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-04-08,newcastle-united,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-04-08,notts-county,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-04-08,stoke,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-04-08,wolverhampton-wanderers,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-04-15,everton,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html
+1905-04-15,ardwick,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-04-15,royal-arsenal,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-04-21,ardwick,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-04-21,newcastle-united,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-04-22,bury,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html
+1905-04-22,newcastle-united,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-04-22,wolverhampton-wanderers,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-04-22,royal-arsenal,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.WoolwichArsenal.html
+1905-04-24,nottingham-forest,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NottinghamForest.html
+1905-04-24,sunderland,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Sunderland.html
+1905-04-24,wolverhampton-wanderers,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-04-26,sheffield-wednesday,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
+1905-04-27,aston-villa,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.Wolves.html
+1905-04-29,aston-villa,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.ManchesterCity.html
+1905-04-29,middlesbrough,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1904-05/ClubResults/1904-05.NewcastleUnited.html
 ,blackburn-rovers,bury,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,blackburn-rovers,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,blackburn-rovers,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,newcastle-united,2,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,sheffield-united,7,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bury,sheffield-wednesday,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bury,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,derby-county,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,derby-county,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,everton,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,derby-county,6,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,preston-north-end,6,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,notts-county,2,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,middlesbrough,sheffield-wednesday,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,middlesbrough,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,sheffield-wednesday,6,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,newcastle-united,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,bury,5,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,nottingham-forest,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,preston-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,sheffield-united,1,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,notts-county,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,wolverhampton-wanderers,3,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,notts-county,royal-arsenal,1,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,nottingham-forest,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,preston-north-end,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,preston-north-end,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,stoke,5,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-united,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,wolverhampton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-united,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,bury,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,small-heath,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,aston-villa,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,stoke,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,stoke,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,notts-county,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,preston-north-end,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,everton,5,5,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,middlesbrough,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,sheffield-wednesday,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,sheffield-wednesday,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,everton,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,wolverhampton-wanderers,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,newcastle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,royal-arsenal,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
