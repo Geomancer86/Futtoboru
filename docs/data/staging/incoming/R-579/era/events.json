@@ -1,0 +1,30 @@
+[
+  {
+    "id": "league-1929-new-member-york-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1929-06-01",
+    "effective": "1929-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1929-new-member-york-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "R-579: York City were elected to the Third Division North in 1929, replacing Ashington, who failed re-election after finishing 22nd in 1928-29 (City Ground list: \"Replaced With: York City\"; the Wikipedia League page marks Ashington \"Failed re-election\" and prints York City as the new team of 1929-30). The date 1 June 1929 is a placeholder (month certainty): no source read prints the meeting day, month or votes. York City first appear in docs/data/results_1929-30_third_north.csv (7th of 22)."
+  }
+]

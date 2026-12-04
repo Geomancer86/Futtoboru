@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1928-29,1,charlton-athletic,42,23,8,11,86,60,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,2,crystal-palace,42,23,8,11,81,67,54,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,3,norwich-city,42,20,12,10,96,57,52,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,4,plymouth-argyle,42,20,12,10,83,51,52,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,5,fulham,42,21,10,11,101,71,52,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,6,queens-park-rangers,42,19,14,9,82,61,52,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,7,luton-town,42,19,11,12,89,73,49,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,8,watford,42,19,10,13,79,74,48,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,9,afc-bournemouth,42,19,9,14,84,77,47,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,10,swindon-town,42,15,13,14,75,72,43,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,11,coventry-city,42,14,14,14,62,57,42,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,12,southend-united,42,15,11,16,80,75,41,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,13,brentford,42,14,10,18,56,60,38,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,14,walsall,42,13,12,17,73,79,38,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,15,brighton-and-hove-albion,42,16,6,20,58,76,38,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,16,northampton-town,42,13,9,20,69,86,35,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,17,newport-county,42,14,6,22,69,81,34,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,18,torquay-united,42,14,6,22,66,84,34,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,19,bristol-rovers,42,13,7,22,60,79,33,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,20,merthyr-town,42,11,8,23,55,103,30,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,21,exeter-city,42,9,11,22,67,88,29,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League
+1928-29,22,new-brompton,42,10,9,23,43,83,29,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League

@@ -1,0 +1,244 @@
+[
+  {
+    "id": "rhyl-athletic-1928",
+    "name": "Rhyl Athletic",
+    "fullName": "Rhyl Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Rhyl Athletic as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "wellingborough-town-1928",
+    "name": "Wellingborough Town",
+    "fullName": "Wellingborough Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Wellingborough Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "woking-1928",
+    "name": "Woking",
+    "fullName": "Woking",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Woking as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "annfield-plain",
+    "name": "Annfield Plain",
+    "fullName": "Annfield Plain",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Annfield Plain as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "lancaster-town",
+    "name": "Lancaster Town",
+    "fullName": "Lancaster Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Lancaster Town as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "shirebrook",
+    "name": "Shirebrook",
+    "fullName": "Shirebrook",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Shirebrook as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "barking-town",
+    "name": "Barking Town",
+    "fullName": "Barking Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Barking Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "horwich-rmi",
+    "name": "Horwich RMI",
+    "fullName": "Horwich RMI",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Horwich RMI as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "guildford-city",
+    "name": "Guildford City",
+    "fullName": "Guildford City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Guildford City as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "peterborough-and-fletton-united",
+    "name": "Peterborough & Fletton United",
+    "fullName": "Peterborough & Fletton United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Peterborough & Fletton United as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "yeovil-and-petters-united",
+    "name": "Yeovil & Petter's United",
+    "fullName": "Yeovil & Petter's United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Yeovil & Petter's United as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "newark-town",
+    "name": "Newark Town",
+    "fullName": "Newark Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Newark Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "margate",
+    "name": "Margate",
+    "fullName": "Margate",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Margate as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "shildon",
+    "name": "Shildon",
+    "fullName": "Shildon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Shildon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "thames",
+    "name": "Thames",
+    "fullName": "Thames",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Thames as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "tunbridge-wells-rangers-1929",
+    "name": "Tunbridge Wells Rangers",
+    "fullName": "Tunbridge Wells Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Tunbridge Wells Rangers as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "nunhead",
+    "name": "Nunhead",
+    "fullName": "Nunhead",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Nunhead as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "wimbledon",
+    "name": "Wimbledon",
+    "fullName": "Wimbledon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Wimbledon as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "scunthorpe-and-lindsey-united",
+    "name": "Scunthorpe & Lindsey United",
+    "fullName": "Scunthorpe & Lindsey United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Scunthorpe & Lindsey United as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "manchester-central",
+    "name": "Manchester Central",
+    "fullName": "Manchester Central",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Manchester Central as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "barry-1929",
+    "name": "Barry",
+    "fullName": "Barry",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Barry as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "dagenham-town",
+    "name": "Dagenham Town",
+    "fullName": "Dagenham Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Dagenham Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "caernarfon-athletic",
+    "name": "Caernarfon Athletic",
+    "fullName": "Caernarfon Athletic",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Caernarfon Athletic as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "aldershot-1929",
+    "name": "Aldershot",
+    "fullName": "Aldershot",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "R-579: table-only record: Aldershot as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  }
+]
