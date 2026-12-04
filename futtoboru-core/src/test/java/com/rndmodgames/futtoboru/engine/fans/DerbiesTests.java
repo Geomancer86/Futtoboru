@@ -44,6 +44,7 @@ class DerbiesTests extends BaseTest {
         Club burnley = club(game, "burnley");
         Club blackburn = club(game, "blackburn-rovers");
         Club stoke = club(game, "stoke");
+        burnley.setStature(null); // STATURE: neutral gate factor, so only the derby pull is measured
         Match derby = match(burnley, blackburn);
         Match plain = match(burnley, stoke);
         assertTrue(Derbies.isDerby(game, derby));

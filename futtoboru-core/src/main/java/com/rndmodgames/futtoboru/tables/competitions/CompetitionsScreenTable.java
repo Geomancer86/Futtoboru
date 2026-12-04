@@ -2,9 +2,20 @@ package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.Authority;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.tables.authority.AuthorityDirectory;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.League;
@@ -49,6 +60,13 @@ public class CompetitionsScreenTable extends VisTable {
     Futtoboru game;
     SaveGame currentGame;
     com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
+    /** MC-05: the country the lists are narrowed to (null = all); only offered when there is more than one */
+    private Country filter;
+
+    /** the names of the filter's buttons and of the country headings, for the headless tests */
+    public static final String FILTER_ALL = "competitions-filter-all";
+    public static final String FILTER_PREFIX = "competitions-filter-";
+    public static final String GROUP_PREFIX = "competitions-group-";
     
     public CompetitionsScreenTable(Game parent) {
     
@@ -100,27 +118,66 @@ public class CompetitionsScreenTable extends VisTable {
             this.add(CompetitionUi.dim(LanguageModLoader.format("competitions_your_league", yours.getName())))
                 .padLeft(pad).row();
         }
-        // --- LEAGUES SECTION ---
-        VisTable leagueRows = section(LanguageModLoader.getValue("competitions_leagues"),
-            LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
-            LanguageModLoader.getValue("competitions_country"));
+        // MC-05: the rows of both sections first, so the country filter knows every country
+        List<CompetitionListing.Row> leagueRows = new ArrayList<>();
         for (League league : leagues) {
             if (league == null) {
                 continue;
             }
             final League leagueForClick = league;
             int clubCount = (league.getLeagueClubs() != null) ? league.getLeagueClubs().size() : 0;
-            String countryName = (league.getCountry() != null && league.getCountry().getCommonName() != null)
-                ? league.getCountry().getCommonName()
-                : LanguageModLoader.getValue("unknown");
-            addRow(leagueRows, league.getName() != null ? league.getName() : LanguageModLoader.getValue("competitions_unnamed_league"),
-                clubCount, countryName, () -> {
+            Competition record = dataCompetition(Leagues.dataIdOf(currentGame, league));
+            Country country = league.getCountry() != null ? league.getCountry() : countryOf(record);
+            leagueRows.add(new CompetitionListing.Row(
+                league.getName() != null ? league.getName() : LanguageModLoader.getValue("competitions_unnamed_league"),
+                clubCount, country, authorityOf(record), () -> {
                     if (menuManager != null) {
                         menuManager.setSelectedLeague(leagueForClick);
                         menuManager.setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
                     }
-                });
+                }));
         }
+        List<CompetitionListing.Row> cupRows = new ArrayList<>();
+        List<Competition> cups = currentGame.getAllCups();
+        if (cups != null) {
+            for (Competition cup : cups) {
+                if (cup == null) continue;
+                final Competition cupForClick = cup;
+                int participantCount = 0;
+                if (cup.getEditions() != null && !cup.getEditions().isEmpty()) {
+                    CompetitionEdition latestEdition = cup.getEditions().get(cup.getEditions().size() - 1);
+                    if (latestEdition.getParticipantClubs() != null) {
+                        participantCount = latestEdition.getParticipantClubs();
+                    }
+                }
+                Competition record = cup.getAuthorityId() != null || cup.getCountryId() != null ? cup
+                    : dataCompetition(cup.getDataId());
+                cupRows.add(new CompetitionListing.Row(
+                    cup.getName() != null ? cup.getName() : LanguageModLoader.getValue("competitions_unnamed_cup"),
+                    participantCount, countryOf(record), authorityOf(record), () -> {
+                        if (menuManager != null) {
+                            menuManager.setSelectedCup(cupForClick);
+                            menuManager.setActiveMainScreen(GameScreenId.CUP_DETAIL);
+                        }
+                    }));
+            }
+        }
+        List<CompetitionListing.Row> everything = new ArrayList<>(leagueRows);
+        everything.addAll(cupRows);
+        List<Country> countries = CompetitionListing.countries(everything);
+        if (filter != null && countries.stream().noneMatch(c -> CompetitionListing.sameCountry(c, filter))) {
+            filter = null; // that country has no competition any more
+        }
+        if (countries.size() > 1) {
+            this.add(filterBar(countries)).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+        }
+        boolean grouping = countries.size() > 1;
+
+        // --- LEAGUES SECTION ---
+        VisTable leagueTable = section(LanguageModLoader.getValue("competitions_leagues"),
+            LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
+            LanguageModLoader.getValue("competitions_country"));
+        addRows(leagueTable, CompetitionListing.grouped(CompetitionListing.filter(leagueRows, filter)), grouping);
 
         // LG-1892g: the test matches between the divisions, once a series exists
         com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests =
@@ -130,29 +187,12 @@ public class CompetitionsScreenTable extends VisTable {
         }
 
         // --- CUPS SECTION ---
-        List<com.rndmodgames.futtoboru.data.Competition> cups = currentGame.getAllCups();
-        if (cups != null && !cups.isEmpty()) {
-            VisTable cupRows = section(LanguageModLoader.getValue("competitions_cups"),
+        List<CompetitionListing.Row> shownCups = CompetitionListing.grouped(CompetitionListing.filter(cupRows, filter));
+        if (!shownCups.isEmpty()) {
+            VisTable cupTable = section(LanguageModLoader.getValue("competitions_cups"),
                 LanguageModLoader.getValue("competitions_cup_name"), LanguageModLoader.getValue("competitions_teams"),
                 LanguageModLoader.getValue("competitions_country"));
-            for (com.rndmodgames.futtoboru.data.Competition cup : cups) {
-                if (cup == null) continue;
-                final com.rndmodgames.futtoboru.data.Competition cupForClick = cup;
-                int participantCount = 0;
-                if (cup.getEditions() != null && !cup.getEditions().isEmpty()) {
-                    com.rndmodgames.futtoboru.data.CompetitionEdition latestEdition = cup.getEditions().get(cup.getEditions().size() - 1);
-                    if (latestEdition.getParticipantClubs() != null) {
-                        participantCount = latestEdition.getParticipantClubs();
-                    }
-                }
-                addRow(cupRows, cup.getName() != null ? cup.getName() : LanguageModLoader.getValue("competitions_unnamed_cup"),
-                    participantCount, LanguageModLoader.getValue("competitions_country_england"), () -> {
-                        if (menuManager != null) {
-                            menuManager.setSelectedCup(cupForClick);
-                            menuManager.setActiveMainScreen(GameScreenId.CUP_DETAIL);
-                        }
-                    });
-            }
+            addRows(cupTable, shownCups, grouping);
         }
 
         // RES-03b: the reserve competitions of the season (second elevens and local sides)
@@ -174,18 +214,99 @@ public class CompetitionsScreenTable extends VisTable {
         rows.add(CompetitionUi.header(nameHeader, com.badlogic.gdx.utils.Align.left)).width(UiTheme.size("col.xwide")).left();
         rows.add(CompetitionUi.header(countHeader, com.badlogic.gdx.utils.Align.right)).width(UiTheme.size("col.mid")).right();
         rows.add(CompetitionUi.header(countryHeader, com.badlogic.gdx.utils.Align.left)).width(UiTheme.size("col.label"))
-            .padLeft(UiTheme.space("lg")).left().row();
+            .padLeft(UiTheme.space("lg")).left();
+        rows.add(CompetitionUi.header(LanguageModLoader.getValue("competitions_authority"), com.badlogic.gdx.utils.Align.left))
+            .width(UiTheme.size("col.xwide")).padLeft(UiTheme.space("lg")).left().row();
         this.add(rows).padLeft(pad).row();
         return rows;
     }
 
-    /** a competition row: the name as a link to its detail screen, the count right, the country */
-    private static void addRow(VisTable rows, String name, int count, String country, Runnable open) {
-        com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(name);
-        link.setListener(url -> open.run());
+    /** MC-05: the country filter: All countries, then a button per country (only built when there are two or more) */
+    private VisTable filterBar(List<Country> countries) {
+        VisTable bar = new VisTable(true);
+        bar.add(CompetitionUi.dim(LanguageModLoader.getValue("competitions_filter"))).left();
+        bar.add(filterButton(LanguageModLoader.getValue("competitions_filter_all"), null, FILTER_ALL)).left();
+        int i = 0;
+        for (Country c : countries) {
+            bar.add(filterButton(AuthorityDirectory.countryName(c), c, FILTER_PREFIX + i++)).left();
+        }
+        return bar;
+    }
+
+    private VisTextButton filterButton(String label, final Country country, String name) {
+        VisTextButton b = new VisTextButton(label);
+        b.setName(name);
+        // the filter in force is the button that cannot be pressed again
+        b.setDisabled(country == null ? filter == null : CompetitionListing.sameCountry(country, filter));
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                filter = country;
+                updateDynamicComponents();
+            }
+        });
+        return b;
+    }
+
+    /** the rows, with a country heading before each country's rows when the screen holds more than one country */
+    private void addRows(VisTable rows, List<CompetitionListing.Row> list, boolean grouping) {
+        String lastKey = null;
+        for (CompetitionListing.Row row : list) {
+            String key = CompetitionListing.key(row.country());
+            if (grouping && !key.equals(lastKey)) {
+                VisLabel heading = new VisLabel(row.country() == null ? LanguageModLoader.getValue("unknown")
+                    : AuthorityDirectory.countryName(row.country()));
+                heading.setName(GROUP_PREFIX + key);
+                heading.setColor(UiTheme.color("text.heading"));
+                rows.add(heading).colspan(4).left().padTop(UiTheme.space("sm")).row();
+            }
+            lastKey = key;
+            addRow(rows, row);
+        }
+    }
+
+    /** the competition's data record (leagues and cups of competitions.json), or null */
+    private static Competition dataCompetition(String dataId) {
+        if (dataId == null) {
+            return null;
+        }
+        List<Competition> data = DatabaseLoader.getInstance().getCompetitions();
+        if (data != null) {
+            for (Competition c : data) {
+                if (c != null && dataId.equals(c.getDataId())) {
+                    return c;
+                }
+            }
+        }
+        return null;
+    }
+
+    private static Country countryOf(Competition record) {
+        return record == null ? null : DatabaseLoader.getInstance().getCountryById(record.getCountryId());
+    }
+
+    private static Authority authorityOf(Competition record) {
+        if (record == null || record.getAuthorityId() == null || DatabaseLoader.getInstance().getAuthorities() == null) {
+            return null;
+        }
+        for (Authority a : DatabaseLoader.getInstance().getAuthorities()) {
+            if (a != null && record.getAuthorityId().equals(a.getId())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    /** a competition row: the name as a link to its detail screen, the count right, the country, the governing body */
+    private static void addRow(VisTable rows, CompetitionListing.Row row) {
+        com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(row.name());
+        link.setListener(url -> row.open().run());
         float gap = UiTheme.space("xs");
         rows.add(link).left().padTop(gap);
-        rows.add(new VisLabel(String.valueOf(count), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
-        rows.add(new VisLabel(country)).left().padLeft(UiTheme.space("lg")).padTop(gap).row();
+        rows.add(new VisLabel(String.valueOf(row.count()), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
+        rows.add(new VisLabel(row.country() != null ? AuthorityDirectory.countryName(row.country())
+            : LanguageModLoader.getValue("unknown"))).left().padLeft(UiTheme.space("lg")).padTop(gap);
+        rows.add(new VisLabel(row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
+            .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
     }
 }

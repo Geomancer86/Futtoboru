@@ -344,6 +344,7 @@ public class TrainingScreenTable extends VisTable {
         VisTable buttons = new VisTable(true);
         VisTextButton save = new VisTextButton(text("training_save"));
         save.setName("gridEveryWeek");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(save, "tip_ux_training_save");
         save.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -363,6 +364,7 @@ public class TrainingScreenTable extends VisTable {
             }
         });
         VisTextButton era = new VisTextButton(text("training_use_era"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(era, "tip_ux_training_use_era");
         era.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -448,6 +450,7 @@ public class TrainingScreenTable extends VisTable {
             who.setItems(names);
             who.setSelectedIndex(Math.max(0, asked));
             VisTextButton ask = new VisTextButton(text("training_guest_invite"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(ask, "tip_ux_training_guest_invite");
             ask.setName("guestAsk");
             ask.addListener(new ChangeListener() {
                 @Override
@@ -457,6 +460,7 @@ public class TrainingScreenTable extends VisTable {
                 }
             });
             VisTextButton withdraw = new VisTextButton(text("training_guest_withdraw"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(withdraw, "tip_ux_training_guest_withdraw");
             withdraw.setName("guestWithdraw");
             withdraw.setDisabled(asked < 0);
             withdraw.addListener(new ChangeListener() {
@@ -557,6 +561,7 @@ public class TrainingScreenTable extends VisTable {
                     PerceptionStars.onScale(agree, TrainingMethods.FIT_CUTS), null, false)).left()
                     .padRight(UiTheme.space("sm"));
             VisTextButton take = new VisTextButton(text("training_regime_take"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(take, "tip_ux_training_regime_take");
             take.setDisabled(agree == TrainingMethods.KINDS.size());
             take.addListener(new ChangeListener() {
                 @Override
@@ -676,6 +681,7 @@ public class TrainingScreenTable extends VisTable {
             if (trainer != null) {
                 String name = (trainer.getName() + " " + trainer.getLastname()).trim();
                 VisTextButton dismiss = new VisTextButton(text("training_trainer_dismiss"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(dismiss, "tip_ux_training_trainer_dismiss");
                 dismiss.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
@@ -731,6 +737,7 @@ public class TrainingScreenTable extends VisTable {
             // STARS-02 (D46): his skill as stars, as unsure as a letter is
             line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(man)))).left();
             VisTextButton engage = new VisTextButton(text("training_trainer_engage"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(engage, "tip_ux_training_trainer_engage");
             engage.setDisabled(search.getEngaged() != null || search.getVoted().contains(id));
             engage.addListener(new ChangeListener() {
                 @Override
@@ -848,6 +855,7 @@ public class TrainingScreenTable extends VisTable {
             name.setWrap(true);
             line.add(name).left().width(UiTheme.size("text.wrap"));
             VisTextButton book = new VisTextButton(text("training_week_book"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(book, "tip_ux_training_week_book");
             book.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

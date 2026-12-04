@@ -77,6 +77,8 @@ class MenuEntriesTests {
         assertEquals(GameScreenId.INBOX, MenuEntries.entryScreenFor(GameScreenId.INBOX));
         // UI-LINKS-A (LINK-03): the country page highlights the Personal details entry (its usual source)
         assertEquals(GameScreenId.PERSON_DETAILS, MenuEntries.entryScreenFor(GameScreenId.COUNTRY));
+        // MC-05: the governing bodies (tree and one body's page) highlight the Authority entry
+        assertEquals(GameScreenId.AUTHORITY, MenuEntries.entryScreenFor(GameScreenId.AUTHORITIES));
     }
 
     @Test

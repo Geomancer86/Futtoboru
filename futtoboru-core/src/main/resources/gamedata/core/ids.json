@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1197,
+  "next": 1234,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1064,7 +1064,41 @@
       "rate-max": 1080,
       "new-post-days": 1081,
       "min-gain": 1082,
-      "new-season-days": 1083
+      "new-season-days": 1083,
+      "derby-win-weight": 1197,
+      "derby-defeat-weight": 1198,
+      "derby-letter-days": 1199,
+      "press-sharp-at": 1203,
+      "press-soft-at": 1204,
+      "press-needles-sharp": 1205,
+      "press-attention-per-band": 1206,
+      "press-statement-days": 1207,
+      "press-ai-blunt-below": 1208,
+      "press-ai-civil-above": 1209,
+      "press-praise-men-relation": 1210,
+      "press-praise-men-supporters": 1211,
+      "press-praise-men-confidence": 1212,
+      "press-blame-referee-relation": 1213,
+      "press-blame-referee-supporters": 1214,
+      "press-blame-referee-confidence": 1215,
+      "press-promise-better-relation": 1216,
+      "press-promise-better-supporters": 1217,
+      "press-promise-better-confidence": 1218,
+      "press-no-comment-relation": 1219,
+      "press-no-comment-supporters": 1220,
+      "press-no-comment-confidence": 1221,
+      "press-leak-rumour-relation": 1222,
+      "press-leak-rumour-supporters": 1223,
+      "press-leak-rumour-confidence": 1224,
+      "motion-admission-step-percent": 1225,
+      "motion-admission-max-percent": 1226,
+      "motion-admission-mood": 1227,
+      "motion-trainer-rise-percent": 1228,
+      "motion-famous-guarantee-pence": 1229,
+      "motion-famous-notice-days": 1230,
+      "motion-hard-admission": 1231,
+      "motion-hard-trainer": 1232,
+      "motion-hard-famous": 1233
     },
     "spirits-rule": {
       "level": 1084,
@@ -1082,7 +1116,10 @@
       "long-injury": 1096,
       "result-weight": 1151,
       "why-low": 1152,
-      "why-high": 1153
+      "why-high": 1153,
+      "derby-word-win": 1200,
+      "derby-word-draw": 1201,
+      "derby-word-loss": 1202
     },
     "discipline-rule": {
       "man-week-rate": 1097,

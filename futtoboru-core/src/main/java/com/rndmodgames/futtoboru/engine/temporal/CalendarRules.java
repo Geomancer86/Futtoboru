@@ -42,7 +42,12 @@ public final class CalendarRules {
 
         /** The date in the season starting in {@code startYear} (July to December that year, else the next). */
         public LocalDate in(int startYear) {
-            LocalDate day = anchor.atYear(yearOf(anchor.getMonth(), startYear));
+            return in(startYear, false);
+        }
+
+        /** MC-03: the date in the season of {@code startYear}; an inverted (calendar-year) season has every month in that year. */
+        public LocalDate in(int startYear, boolean inverted) {
+            LocalDate day = anchor.atYear(inverted ? startYear : yearOf(anchor.getMonth(), startYear));
             return day.with(onOrAfter ? TemporalAdjusters.nextOrSame(weekday) : TemporalAdjusters.previousOrSame(weekday));
         }
 
@@ -123,11 +128,29 @@ public final class CalendarRules {
     final DayRule leagueCloses;
     final DayOfWeek midweek;
     final List<MonthDay> noLeagueOn;
+    /** MC-03: a calendar-year season (southern hemisphere: Argentina 1891 = Mar to Nov 1891), labelled "1891" */
+    final boolean inverted;
+    /** MC-03: the month a date starts the next season (April in England; January for an inverted season) */
+    final Month seasonTurns;
+    /** MC-03: the day the world rolls the season over (1 May in England); in the next calendar year when inverted */
+    final MonthDay rollover;
+    /** MC-03: the day the country's league is founded on, when its authority does not give it (17 April in 1888) */
+    final MonthDay founding;
     /** Competition data id -> its cup calendar, in data order */
     final Map<String, Cup> cups;
 
     CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
             List<Cup> cupList) {
+        this(leagueOpens, leagueCloses, midweek, noLeagueOn, cupList, false, SEASON_TURNS, MonthDay.of(Month.MAY, 1),
+                MonthDay.of(Month.APRIL, 17));
+    }
+
+    CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
+            List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding) {
+        this.inverted = inverted;
+        this.seasonTurns = seasonTurns;
+        this.rollover = rollover;
+        this.founding = founding;
         this.leagueOpens = leagueOpens;
         this.leagueCloses = leagueCloses;
         this.midweek = midweek;
@@ -150,6 +173,29 @@ public final class CalendarRules {
         return DEFAULTS.cups.values().iterator().next();
     }
 
+    /** MC-03: the season (start year) a date belongs to under these rules */
+    public int seasonOf(LocalDate date) {
+        if (inverted) {
+            return date.getYear();
+        }
+        return date.getMonthValue() >= seasonTurns.getValue() ? date.getYear() : date.getYear() - 1;
+    }
+
+    /** MC-03: the year a month-day of the season starting in {@code startYear} falls in under these rules */
+    int yearIn(Month month, int startYear) {
+        return inverted ? startYear : yearOf(month, startYear);
+    }
+
+    /** MC-03: the season's label: "1891-92", or "1891" for a calendar-year season */
+    public String label(int startYear) {
+        return inverted ? String.valueOf(startYear) : com.rndmodgames.futtoboru.data.Season.label(startYear);
+    }
+
+    /** MC-03: the day the world rolls the season starting in {@code startYear} over (1 May 1889 for 1888-89) */
+    public LocalDate rolloverDay(int startYear) {
+        return rollover.atYear(inverted ? startYear + 1 : yearOf(rollover.getMonth(), startYear));
+    }
+
     /** @return the year a date rule's month falls in for the season starting in {@code startYear} (July-June) */
     static int yearOf(Month month, int startYear) {
         return month.getValue() >= RULES_YEAR_TURNS.getValue() ? startYear : startYear + 1;
@@ -160,9 +206,22 @@ public final class CalendarRules {
     /** Season start year -> its rules, from the game data (DatabaseLoader installs them at load) */
     private static volatile NavigableMap<Integer, CalendarRules> bySeason = new TreeMap<>();
 
+    /** MC-03: country data id -> season start year -> that country's rules (a country without any keeps bySeason) */
+    private static volatile Map<String, NavigableMap<Integer, CalendarRules>> byCountry = new LinkedHashMap<>();
+
     /** Replaces the rules read from the game data (season start year -> rules); an empty map = code defaults. */
     public static void install(Map<Integer, CalendarRules> rules) {
+        install(rules, Map.of());
+    }
+
+    /** MC-03: the same with the calendars of other countries (country data id -> season start year -> rules). */
+    public static void install(Map<Integer, CalendarRules> rules, Map<String, Map<Integer, CalendarRules>> countries) {
         bySeason = new TreeMap<>(rules);
+        Map<String, NavigableMap<Integer, CalendarRules>> m = new LinkedHashMap<>();
+        for (Map.Entry<String, Map<Integer, CalendarRules>> e : countries.entrySet()) {
+            m.put(e.getKey(), new TreeMap<>(e.getValue()));
+        }
+        byCountry = m;
     }
 
     /** LOAD-02: true when the game data gives the season starting in {@code startYear} a calendar of its own */
@@ -173,6 +232,28 @@ public final class CalendarRules {
     /** The rules installed now (tests restore them after installing their own) */
     static Map<Integer, CalendarRules> installed() {
         return new TreeMap<>(bySeason);
+    }
+
+    /** MC-03: the country calendars installed now (tests restore them) */
+    static Map<String, Map<Integer, CalendarRules>> installedCountries() {
+        Map<String, Map<Integer, CalendarRules>> m = new LinkedHashMap<>();
+        byCountry.forEach((k, v) -> m.put(k, new TreeMap<>(v)));
+        return m;
+    }
+
+    /**
+     * MC-03: the rules of a country's season starting in {@code startYear}: the country's own latest calendar from
+     * then back; a country with none (or null, England) follows {@link #forSeason(int)}.
+     */
+    public static CalendarRules forSeason(int startYear, String countryDataId) {
+        NavigableMap<Integer, CalendarRules> own = countryDataId == null ? null : byCountry.get(countryDataId);
+        Map.Entry<Integer, CalendarRules> e = own == null ? null : own.floorEntry(startYear);
+        return e != null ? e.getValue() : forSeason(startYear);
+    }
+
+    /** MC-03: true when the game data gives this country a calendar of its own */
+    public static boolean hasOwn(String countryDataId) {
+        return countryDataId != null && byCountry.containsKey(countryDataId);
     }
 
     /** The rules of the season starting in {@code startYear}: its own, else the latest earlier season's, else defaults */
@@ -196,8 +277,12 @@ public final class CalendarRules {
         DayRule closes = DEFAULTS.leagueCloses;
         DayOfWeek midweek = DEFAULTS.midweek;
         List<MonthDay> noMatch = DEFAULTS.noLeagueOn;
+        MonthDay founding = DEFAULTS.founding;
         JsonValue league = calendar.get("league");
         if (league != null) {
+            if (league.has("founding")) {
+                founding = monthDay(league.getString("founding"));
+            }
             opens = dayRule(league.get("opens"), opens);
             closes = dayRule(league.get("closes"), closes);
             midweek = weekday(league.getString("midweek", null), midweek);
@@ -229,7 +314,11 @@ public final class CalendarRules {
         if (list == null) {
             cups.addAll(DEFAULTS.cups.values());
         }
-        return new CalendarRules(opens, closes, midweek, noMatch, cups);
+        boolean inverted = calendar.getBoolean("inverted", false);
+        Month turns = calendar.has("seasonTurns") ? Month.of(monthDay(calendar.getString("seasonTurns")).getMonthValue())
+                : inverted ? Month.JANUARY : DEFAULTS.seasonTurns;
+        MonthDay rollover = calendar.has("rollover") ? monthDay(calendar.getString("rollover")) : DEFAULTS.rollover;
+        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding);
     }
 
     private static DayRule dayRule(JsonValue v, DayRule def) {

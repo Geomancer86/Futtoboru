@@ -23,6 +23,8 @@ public class Authority implements Serializable {
 
     //
     private Long id;
+    /** MC-01: the id in authorities.json (null on an authority from an old save) */
+    private String dataId;
     private String name;
     private String shortName;
     private String description;
@@ -43,6 +45,7 @@ public class Authority implements Serializable {
     public Authority copyForGame() {
         Authority copy = new Authority();
         copy.id = id;
+        copy.dataId = dataId;
         copy.name = name;
         copy.shortName = shortName;
         copy.description = description;
@@ -62,6 +65,14 @@ public class Authority implements Serializable {
 
     public void setId(Long id) {
         this.id = id;
+    }
+
+    public String getDataId() {
+        return dataId;
+    }
+
+    public void setDataId(String dataId) {
+        this.dataId = dataId;
     }
 
     public String getName() {

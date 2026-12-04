@@ -94,7 +94,9 @@ public final class MenuEntries {
             Map.entry(GameScreenId.MATCH_PREVIEW, GameScreenId.SCHEDULE),
             Map.entry(GameScreenId.MATCH_RESULT, GameScreenId.SCHEDULE),
             // UI-LINKS-A (LINK-03): the country page is reached from a nationality link, most often on a person page
-            Map.entry(GameScreenId.COUNTRY, GameScreenId.PERSON_DETAILS));
+            Map.entry(GameScreenId.COUNTRY, GameScreenId.PERSON_DETAILS),
+            // MC-05: the governing bodies are reached from the Authority screen
+            Map.entry(GameScreenId.AUTHORITIES, GameScreenId.AUTHORITY));
 
     private MenuEntries() {
     }

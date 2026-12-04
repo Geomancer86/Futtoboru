@@ -34,8 +34,18 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UX-02: D60 P4: sortable/filterable table helper, wired to the main list screens | WORKSTATION | `ws/UX-02` | 2026-12-04 |
 | RIV-01: D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same | WORKSTATION | `ws/RIV-01` | 2026-12-04 |
 | STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
+| UX-D9a: D54 UX-D9 (D60): match-UI polish on the ECS watch screen | WORKSTATION | `ws/UX-D9a` | 2026-12-04 |
+| MC-03: D58 rails 3+4 (D60): per-country/league SeasonCalendar incl. southern-hemisphere seasons; ScriptsLoader uses each edition's country + data founding date | WORKSTATION | `ws/MC-03` | 2026-12-04 |
+| TRAVEL-01: D60 P5: travel plans for away matches (train/brake, same day/overnight; cost vs freshness; AI policy) | WORKSTATION | `ws/TRAVEL-01` | 2026-12-04 |
+| UX-01: D60 P4: forward navigation + breadcrumb over NavigationHistory | WORKSTATION | `ws/UX-01` | 2026-12-04 |
+| SCO-1890: D60 P2: Scotland 1890 - second league live: per-country rollover, callers wired by competition country, Scottish League 1890-91 + SFA, Scottish clubs | WORKSTATION | `ws/SCO-1890` | 2026-12-04 |
+| MC-05: D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league | WORKSTATION | `ws/MC-05` | 2026-12-04 |
+| UX-03: D60 P4: tooltip pass over screens lacking tips | WORKSTATION | `ws/UX-03` | 2026-12-04 |
+| PRESS-01: D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds | WORKSTATION | `ws/PRESS-01` | 2026-12-04 |
+| WEATHER-01: D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work | WORKSTATION | `ws/WEATHER-01` | 2026-12-04 |
+| CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
+| ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
-| ES-USTED (D60 P8): Spanish register pass — usted for letters, committee, press, officials; tú between players; accents fixed; a register test | BOOK3PRO | `b3/ES-USTED` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

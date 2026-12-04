@@ -247,6 +247,9 @@ public class SaveGame implements Serializable {
     /** VH-6a: rumours of a man's drinking heard from observers (engine/discipline/DrinkRumours). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DrinkRumour> drinkRumours = new ArrayList<>();
 
+    /** WEATHER-01: the player's calls on an unfit or doubtful ground (engine/temporal/GroundCalls). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.GroundCall> groundCalls = new ArrayList<>();
+
     /** DIS-02: FA complaints, hearings and suspensions of every club (engine/discipline/FaCommissions). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.FaCase> faCases = new ArrayList<>();
 
@@ -644,6 +647,14 @@ public class SaveGame implements Serializable {
             drinkRumours = new ArrayList<>();
         }
         return drinkRumours;
+    }
+
+    /** @return the ground calls (never null) */
+    public List<com.rndmodgames.futtoboru.data.GroundCall> getGroundCalls() {
+        if (groundCalls == null) {
+            groundCalls = new ArrayList<>();
+        }
+        return groundCalls;
     }
 
     /** @return the FA cases (never null) */

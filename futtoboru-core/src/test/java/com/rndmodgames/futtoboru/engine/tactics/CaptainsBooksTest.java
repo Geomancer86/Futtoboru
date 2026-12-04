@@ -143,6 +143,20 @@ class CaptainsBooksTest {
     private static final CaptainsBooks.Situation BEHIND = new CaptainsBooks.Situation(0, 2, true, true, false, true);
 
     @Test
+    void theDangerManLineIsOnTheListAndReadsTheirScoring() {
+        BookTrigger.When w = BookTrigger.When.DANGER_MAN_UNMARKED;
+        assertTrue(CaptainsBooks.whenChoices().stream().anyMatch(c -> c.when() == w && c.minute() == 0));
+        assertFalse(w.hasMinute());
+        assertFalse(w.atHalf(), "a situation in play, read with the captain's delay");
+        assertEquals("tac_book_when_danger_man_unmarked", w.labelKey());
+        BookTrigger t = BookTrigger.plan(w, 0, BookTrigger.Then.HOLDING);
+        assertTrue(t.isValid());
+        assertFalse(CaptainsBooks.holdsAtInterval(t, LEVEL));
+        assertTrue(CaptainsBooks.holdsAtInterval(t,
+                new CaptainsBooks.Situation(1, 1, false, false, false, false, true)));
+    }
+
+    @Test
     void anEmptyBookReadsNothingAndDrawsNothing() {
         Club c = club();
         RandomSource stream = RandomSource.seeded(1L);

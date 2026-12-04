@@ -154,12 +154,12 @@ public class JobBoardScreenTable extends VisTable {
         // Header: club, division and wage sort
         jobsListTable.row();
         jobsListTable.add(controls.heading("table_club", Column.CLUB, refresh)).width(UiTheme.size("col.wide"));
-        jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.label"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.wide"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.number"));
+        jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.number"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.label"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.value"));
         jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.number"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.label"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.value"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.number"));
         jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
         jobsListTable.row();
         jobsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
@@ -184,28 +184,29 @@ public class JobBoardScreenTable extends VisTable {
             jobsListTable.add(clubName).width(UiTheme.size("col.wide"));
             VisLabel divisionName = new VisLabel(r.division());
             divisionName.setEllipsis(true);
-            jobsListTable.add(divisionName).width(UiTheme.size("col.label"));
+            jobsListTable.add(divisionName).width(UiTheme.size("col.number"));
             // STARS-03 (D46): the club's standing as he hears it, in words and stars
-            jobsListTable.add(standing(currentGame, observer, club)).left().width(UiTheme.size("col.wide"));
-            jobsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.number"));
+            jobsListTable.add(standing(currentGame, observer, club)).left().width(UiTheme.size("col.label"));
+            jobsListTable.add(cut(profession.getName())).width(UiTheme.size("col.value"));
             // QOL-13: the wage in words against the board, the figure after it
             String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
                     salaries)]);
-            jobsListTable.add(new VisLabel(LanguageModLoader.format("jobs_wage_line", word,
+            jobsListTable.add(cut(LanguageModLoader.format("jobs_wage_line", word,
                     Money.format(job.getSalary())))).width(UiTheme.size("col.wide"));
-            jobsListTable.add(new VisLabel(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.number"));
-            jobsListTable.add(new VisLabel(job.getApplicationDeadline() != null
+            jobsListTable.add(cut(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.value"));
+            jobsListTable.add(cut(job.getApplicationDeadline() != null
                     ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
-                    : LanguageModLoader.getValue("not_available"))).width(UiTheme.size("col.label"));
+                    : LanguageModLoader.getValue("not_available"))).width(UiTheme.size("col.number"));
 
             JobApplication application = owner != null ? jobManager.getApplicationFor(owner, job) : null;
             VisTextButton applyButton;
             if (application != null) {
                 // one application per post: its state (a chip) instead of Apply
-                jobsListTable.add(StatusChip.of(application.getStatus())).left();
+                jobsListTable.add(StatusChip.of(application.getStatus())).left().width(UiTheme.size("col.number"));
                 continue;
             } else {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(applyButton, "tip_ux_jobs_apply");
                 final Long jobId = job.getId();
                 applyButton.addCaptureListener(new InputListener() {
                     @Override
@@ -225,13 +226,20 @@ public class JobBoardScreenTable extends VisTable {
         }
     }
 
+    /** FIX-RED: a cell's text, cut with an ellipsis past its column (the eight columns fit 1280x720 at 1.0x) */
+    private static VisLabel cut(String text) {
+        VisLabel label = new VisLabel(text);
+        label.setEllipsis(true);
+        return label;
+    }
+
     /**
      * STARS-03 (D46): a club's standing by hearsay ({@link ClubHearsay}) as its word and stars, the figure only with
      * "Show figures", the sources on hover (also the club browser's column).
      */
     static VisTable standing(SaveGame game, Club observer, Club club) {
         ClubHearsay.Facts facts = ClubHearsay.factsOf(game, observer, club);
-        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(facts);
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(game, observer, club); // D60 P6: stature behind it
         VisTable cell = PerceptionCard.verdict(LanguageModLoader.getValue(ClubHearsay.wordKey(r)),
                 PerceptionStars.onScale(r, ClubHearsay.CUTS),
                 r.seen() ? com.rndmodgames.localization.GameFormat.integer(Math.round(r.centre())) : null, false);

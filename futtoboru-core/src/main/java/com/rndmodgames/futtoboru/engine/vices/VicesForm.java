@@ -106,6 +106,18 @@ public final class VicesForm {
         return num("conv-dip") * (1 - days / span) * Math.max(0, scale);
     }
 
+    /**
+     * ENG-SIDE: one man's share of {@link #sideFactor}, for the ECS engine, which plays men, not a side: 1 less his
+     * drink wobble and his convalescence dip on that day (exactly 1 for a sober, well man or a null day).
+     */
+    public static double manFactor(Player p, LocalDate day) {
+        if (p == null || day == null) {
+            return 1.0;
+        }
+        double dip = wobble(p, day) + convalescence(p, day);
+        return dip == 0 ? 1.0 : 1.0 - dip;
+    }
+
     /** @return the factor on a side's form from its eleven's drink and illness (1 for a sober, well side) */
     public static double sideFactor(List<Player> onField, LocalDate day) {
         if (onField == null || onField.isEmpty() || day == null) {

@@ -201,6 +201,7 @@ public final class SavePruning {
         game.getTrainerSearches().forEach(t -> ids.add(t.getLetter()));
         game.getDisciplineCases().forEach(d -> ids.add(d.getLetterId()));
         game.getDrinkRumours().forEach(d -> ids.add(d.getLetterId()));
+        game.getGroundCalls().forEach(g -> ids.add(g.getLetterId()));
         game.getUnrestRequests().forEach(u -> ids.add(u.getLetterId()));
         game.getTreatments().forEach(t -> ids.add(t.getLetterId()));
         if (game.getAllianceFounding() != null) {

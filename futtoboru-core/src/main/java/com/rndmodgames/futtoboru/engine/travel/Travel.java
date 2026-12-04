@@ -1,0 +1,225 @@
+package com.rndmodgames.futtoboru.engine.travel;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubExpenses;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.season.GroundPlaces;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
+
+/**
+ * TRAVEL-01 (D60 P5): a side's journey to an away match. The distance is the great-circle distance between the two
+ * grounds ({@link GroundPlaces}) times a rail factor; the plan (means, same day or the night before) sets the cost,
+ * which the away club pays into its expenses, and the freshness the men arrive with: a long same-day trip tires them
+ * (added to each man's {@link Fatigue}, so the instant result and the ECS engine read it as they read any tiredness),
+ * a night at a hotel removes most of it. A long same-day trip may also run late (one line in the report; kick-off is
+ * never moved). Pure apart from {@link #atKickOff}; it draws only from the stream it is given, so a match always reads
+ * the same. Home and neutral matches never come here. Every number is a placeholder (D30, {@link TravelRules}).
+ */
+public final class Travel {
+
+    private Travel() {
+    }
+
+    /**
+     * The way between two grounds.
+     *
+     * @param km     track distance
+     * @param known  false when a ground has no known place (the rules' default length is used)
+     * @param season the season's start year (rail)
+     */
+    public record Journey(double km, boolean known, int season) {
+
+        /** @return true when the rail reaches the towns this season (all League towns by 1888) */
+        public boolean rail(TravelRules rules) {
+            return season >= rules.get("rail-from-season");
+        }
+
+        /** @return the hours on the road by a means */
+        public double hours(TravelRules rules, TravelPlan.Mode mode) {
+            if (mode == TravelPlan.Mode.BRAKE) {
+                return km / rules.get("brake-kmh");
+            }
+            return km / rules.get("train-kmh") + 0.5; // the walk and the wait at the stations
+        }
+    }
+
+    /**
+     * One plan weighed for one journey.
+     *
+     * @param plan        the plan
+     * @param hours       hours on the road, one way
+     * @param costPence   the whole party's cost, pence (there and back, and the night)
+     * @param fatigueAdd  fatigue each man arrives with on top of his own
+     * @param lateChance  the chance of arriving late, 0..1
+     */
+    public record Option(TravelPlan plan, double hours, int costPence, double fatigueAdd, double lateChance) {
+    }
+
+    /** @return the journey between two grounds (data ids) in a season; unknown places count the rules' default length */
+    public static Journey journey(TravelRules rules, String fromGround, String toGround, int season) {
+        boolean known = GroundPlaces.of(fromGround) != null && GroundPlaces.of(toGround) != null;
+        double km = known ? GroundPlaces.km(fromGround, toGround) * rules.get("rail-factor") : rules.get("unknown-km");
+        return new Journey(km, known, season);
+    }
+
+    /** @return true when the club may go by this means: a brake only for a short trip (or where there is no rail) */
+    public static boolean allowed(TravelRules rules, Journey j, TravelPlan.Mode mode) {
+        if (mode == TravelPlan.Mode.BRAKE) {
+            return j.km() <= rules.get("brake-max-km") || !j.rail(rules);
+        }
+        return j.rail(rules);
+    }
+
+    /** @return the plan weighed: cost, freshness and the chance of a late arrival */
+    public static Option option(TravelRules rules, Journey j, TravelPlan plan) {
+        double hours = j.hours(rules, plan.mode());
+        int party = rules.whole("party");
+        double cost;
+        double perHour;
+        switch (plan.mode()) {
+        case BRAKE -> {
+            cost = rules.get("brake-hire-pence-per-km") * j.km() * 2;
+            perHour = rules.get("fatigue-per-hour-brake");
+        }
+        case SALOON -> {
+            cost = rules.get("fare-third-pence-per-km") * rules.get("fare-saloon-mul") * j.km() * 2 * party;
+            perHour = rules.get("fatigue-per-hour-third") * rules.get("fatigue-saloon-mul");
+        }
+        default -> {
+            cost = rules.get("fare-third-pence-per-km") * j.km() * 2 * party;
+            perHour = rules.get("fatigue-per-hour-third");
+        }
+        }
+        if (plan.overnight()) {
+            cost += rules.get("hotel-pence-per-man") * party;
+        }
+        double tire = Math.min(rules.get("fatigue-max"), perHour * Math.max(0, hours - rules.get("fatigue-free-hours")));
+        if (plan.overnight()) {
+            tire *= rules.get("overnight-keep");
+        }
+        double late = 0;
+        if (!plan.overnight() && hours >= rules.get("late-min-hours")) {
+            late = Math.min(rules.get("late-cap"),
+                    rules.get("late-base") + rules.get("late-per-hour") * (hours - rules.get("late-min-hours")));
+            if (plan.mode() == TravelPlan.Mode.SALOON) {
+                late *= rules.get("late-saloon-mul");
+            }
+        }
+        return new Option(plan, hours, (int) Math.round(cost), Math.round(tire * 100) / 100.0, late);
+    }
+
+    /** @return the plans open to the club on this journey, with what each costs and gives */
+    public static List<Option> options(TravelRules rules, Journey j) {
+        List<Option> out = new ArrayList<>();
+        for (TravelPlan p : TravelPlan.all()) {
+            if (allowed(rules, j, p.mode())) {
+                out.add(option(rules, j, p));
+            }
+        }
+        return out;
+    }
+
+    /**
+     * The standing policy of an AI club (and the player's club until he sets one): the brake for a short trip, the
+     * train on the day for a middling one, the night before for a long one when the books bear it, a saloon when they
+     * are rich.
+     *
+     * @param balancePence the club's balance, pence
+     */
+    public static TravelPlan aiPlan(TravelRules rules, Journey j, long balancePence) {
+        if (allowed(rules, j, TravelPlan.Mode.BRAKE) && j.km() <= rules.get("brake-max-km")) {
+            return new TravelPlan(TravelPlan.Mode.BRAKE, false);
+        }
+        if (!j.rail(rules)) {
+            return new TravelPlan(TravelPlan.Mode.BRAKE, j.hours(rules, TravelPlan.Mode.BRAKE) > rules.get("ai-overnight-hours"));
+        }
+        boolean long_ = j.hours(rules, TravelPlan.Mode.THIRD) > rules.get("ai-overnight-hours");
+        long comfort = Math.round(rules.get("ai-comfort-pounds") * 240);
+        long rich = Math.round(rules.get("ai-rich-pounds") * 240);
+        if (long_ && balancePence >= rich) {
+            return new TravelPlan(TravelPlan.Mode.SALOON, true);
+        }
+        if (long_ && balancePence >= comfort) {
+            return new TravelPlan(TravelPlan.Mode.THIRD, true);
+        }
+        return new TravelPlan(TravelPlan.Mode.THIRD, false);
+    }
+
+    /**
+     * The plan a club travels by: the one chosen for this match, else its standing policy, else {@link #aiPlan}; a
+     * plan not open on this journey (a brake for a long trip) gives way to the next.
+     */
+    public static TravelPlan planFor(TravelRules rules, Match match, Club club, Journey j) {
+        TravelPlan chosen = TravelPlan.decode(match != null ? match.getAwayTravel() : null);
+        if (chosen == null || !allowed(rules, j, chosen.mode())) {
+            chosen = TravelPlan.decode(club != null ? club.getTravelPolicy() : null);
+        }
+        if (chosen == null || !allowed(rules, j, chosen.mode())) {
+            long pence = club != null && club.getClubBalance() != null
+                    ? club.getClubBalance().multiply(BigDecimal.valueOf(240)).longValue() : 0;
+            chosen = aiPlan(rules, j, pence);
+        }
+        return chosen;
+    }
+
+    /** @return true when the match is one the away side travels to: not neutral, both clubs known */
+    public static boolean awayTrip(Match match, boolean neutral) {
+        return match != null && !neutral && match.getHomeClubId() != null && match.getAwayClubId() != null;
+    }
+
+    /**
+     * Makes the away side's journey once, at kick-off: books the cost, tires the men who play, rolls a late arrival
+     * on {@code random}. Later calls on the same match do nothing.
+     *
+     * @param men    the away side's eleven
+     * @param random the match's travel stream (always drawn from twice, so the stream does not depend on the plan)
+     * @return the plan made, or null when it was already made or the match is not an away trip
+     */
+    public static Option atKickOff(TravelRules rules, Match match, boolean neutral, Club home, Club away,
+            List<Player> men, RandomSource random, LocalDateTime now) {
+        if (!awayTrip(match, neutral) || home == null || away == null || match.getAwayTravelPence() != null) {
+            return null;
+        }
+        String from = away.getStadium() != null ? away.getStadium().getDataId() : null;
+        String to = home.getStadium() != null ? home.getStadium().getDataId() : null;
+        int season = now != null ? (now.getMonthValue() >= 7 ? now.getYear() : now.getYear() - 1) : 1888;
+        Journey j = journey(rules, from, to, season);
+        Option o = option(rules, j, planFor(rules, match, away, j));
+        double roll = random.nextDouble();
+        int span = rules.whole("late-minutes-span");
+        int extra = random.nextInt(span + 1);
+        int late = roll < o.lateChance() ? rules.whole("late-minutes-min") + extra : 0;
+        double add = o.fatigueAdd() + (late > 0 ? rules.get("late-fatigue") : 0);
+        if (men != null) {
+            for (Player p : men) {
+                Fatigue.add(p, add);
+            }
+        }
+        book(away, o.costPence(), now);
+        match.setAwayTravel(o.plan().encode());
+        match.setAwayTravelPence(o.costPence());
+        match.setAwayLateMinutes(late);
+        return o;
+    }
+
+    /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */
+    static void book(Club club, int pence, LocalDateTime now) {
+        BigDecimal cost = Shortlists.pounds(pence);
+        ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
+        e.setOtherExpenses(cost);
+        e.calculateTotal();
+        club.addExpense(e);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        club.setClubBalance(balance.subtract(cost));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
+    }
+}

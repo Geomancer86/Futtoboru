@@ -157,6 +157,7 @@ public class RetainedListScreenTable extends VisTable {
         VisTextButton send = new VisTextButton(ready > 0 ? LanguageModLoader.format("retained_send_count", ready)
                 : text("retained_send_none"), UiTheme.style("button.primary"));
         send.setName("send");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(send, "tip_ux_retained_send");
         send.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -420,6 +421,7 @@ public class RetainedListScreenTable extends VisTable {
             RetainedTerms.Action action) {
         VisTextButton button = new VisTextButton(text(action.key()));
         button.setName(action.id());
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "tip_ux_" + action.key());
         String man = lastName(p);
         button.addListener(new ChangeListener() {
             @Override
@@ -557,9 +559,11 @@ public class RetainedListScreenTable extends VisTable {
             VisTable stepper = new VisTable(true);
             VisTextButton less = new VisTextButton(text("contracts_less"));
             less.setName("wage-less");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(less, "tip_ux_retained_wage_less");
             less.addListener(termsChange(() -> manager.changeOfferedWage(currentClub, c, -1), p, c));
             VisTextButton more = new VisTextButton(text("contracts_more"));
             more.setName("wage-more");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(more, "tip_ux_retained_wage_more");
             more.addListener(termsChange(() -> manager.changeOfferedWage(currentClub, c, 1), p, c));
             VisLabel offered = new VisLabel(Money.format(c.getOfferedWage()));
             offered.setName("terms-offer");
@@ -688,6 +692,7 @@ public class RetainedListScreenTable extends VisTable {
     private VisTextButton followButton(ContractManager manager, boolean trainer, String key) {
         VisTextButton button = new VisTextButton(text(key));
         button.setName(trainer ? "follow-trainer" : "follow-committee");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, trainer ? "tip_ux_retained_follow_trainer" : "tip_ux_retained_follow_committee");
         button.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

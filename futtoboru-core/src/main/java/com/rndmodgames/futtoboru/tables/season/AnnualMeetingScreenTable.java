@@ -256,6 +256,7 @@ public class AnnualMeetingScreenTable extends VisTable {
 
     private VisTextButton ticketButton(String key, int direction, VisLabel line) {
         VisTextButton b = new VisTextButton(text(key));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, direction < 0 ? "tip_ux_ticket_less" : "tip_ux_ticket_more");
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -281,6 +282,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             bottom.add(new VisLabel(text(page.settledKey()))).left();
             if (menuManager != null) { // AN-01: the season page, at the end of the meeting
                 VisTextButton pageButton = new VisTextButton(text("season_page_open"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(pageButton, "tip_ux_season_page_open");
                 pageButton.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
@@ -293,6 +295,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             return;
         }
         accept = new VisTextButton(text("agm_screen_accept"), UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(accept, "tip_ux_agm_accept");
         accept.setDisabled(true);
         accept.addListener(new ChangeListener() {
             @Override

@@ -85,6 +85,8 @@ public class DatabaseLoader {
     private HashMap<String, Person> personsByDataId = new HashMap<>();
     private HashMap<String, Profession> professionsByDataId = new HashMap<>();
     private HashMap<String, Competition> competitionsByDataId = new HashMap<>();
+    private HashMap<String, Authority> authoritiesByDataId = new HashMap<>();
+    private HashMap<String, String> competitionAuthorities = new HashMap<>(); // MC-03: competition data id -> authority id
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
@@ -283,6 +285,13 @@ public class DatabaseLoader {
                 for (int i = 0; i < competitions.size(); i++) {
                     Competition fresh = competitions.get(i);
                     if (fresh.getId() != null && fresh.getId().equals(competition.getId())) {
+                        // MC-05: a save from before MC-01 knows no authority or country of its competitions: the data does
+                        if (competition.getAuthorityId() == null) {
+                            competition.setAuthorityId(fresh.getAuthorityId());
+                        }
+                        if (competition.getCountryId() == null) {
+                            competition.setCountryId(fresh.getCountryId());
+                        }
                         competitions.set(i, competition);
                         competitionsByDataId.values().removeIf(c -> c == fresh);
                         if (competition.getDataId() != null) {
@@ -353,6 +362,8 @@ public class DatabaseLoader {
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
         press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
+        com.rndmodgames.futtoboru.engine.messages.PressRules.install(
+                com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
         DataReport report = data.getReport();
         for (String error : report.getErrors()) {
@@ -370,7 +381,7 @@ public class DatabaseLoader {
         loadContinents(data);
         loadCountries(data);
         loadNames(data);
-        loadAuthorities(dataIds);
+        loadAuthorities(data, dataIds);
         loadProfessions(data);
         loadOccupations(data);
         loadModifiers(data, dataIds);
@@ -379,6 +390,7 @@ public class DatabaseLoader {
         loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
         loadSeasons(data, dataIds, rng);
         loadGrounds(data);
+        numberAuthorities(data, dataIds);
 
         if (dataIds.peek() >= IdAllocator.GAME_START) {
             Log.error(Log.DATA_LOADING, "GameData",
@@ -390,6 +402,8 @@ public class DatabaseLoader {
     private void clear() {
         seasons = new ArrayList<>();
         authorities = new ArrayList<>();
+        authoritiesByDataId = new HashMap<>();
+        competitionAuthorities = new HashMap<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
         countries = new ArrayList<>();
@@ -471,19 +485,79 @@ public class DatabaseLoader {
     }
 
     /**
-     * TODO: authorities are not in the data yet; the IFAB is the only (hard-coded) one
+     * MC-01 (D58): the authorities of authorities.json. The IFAB (the main authority) keeps the first derived id it
+     * always had, so saves and the ids after it do not move; the others take theirs at the end of the build
+     * ({@link #numberAuthorities}), after everything else has taken its derived ids.
      */
-    private void loadAuthorities(IdAllocator dataIds) {
-        Authority ifab = new Authority();
-        ifab.setId(dataIds.nextId());
-        ifab.setName("International Football Association Board");
-        ifab.setShortName("IFAB");
-        ifab.setFoundingDate(LocalDateTime.of(1886, Month.JUNE, 2, 19, 30, 00)); // 2 June 1886
-        ifab.setCountry(getCountryByDataId("england"));
-        ifab.setLevel(1); // Top Level
-        ifab.setParent(null); // No Authority on Top
-        authorities.add(ifab);
-        mainAuthority = ifab;
+    private void loadAuthorities(GameData data, IdAllocator dataIds) {
+        Map<String, String> parents = new HashMap<>();
+        for (DataRecord r : data.records("authority", null)) {
+            Authority authority = new Authority();
+            authority.setDataId(r.str("id"));
+            authority.setName(r.str("name"));
+            authority.setShortName(r.str("shortName", null));
+            authority.setSourceUrl(r.first("sources"));
+            authority.setFoundingDate(LocalDateTime.parse(r.str("founded")));
+            authority.setCountry(countriesByDataId.get(r.ref("country")));
+            authority.setLevel(r.has("level") ? r.integer("level") : 1);
+            if (r.str("parent", null) != null) {
+                parents.put(r.str("id"), r.str("parent"));
+            }
+            authorities.add(authority);
+            authoritiesByDataId.put(authority.getDataId(), authority);
+            if (mainAuthority == null) {
+                authority.setId(dataIds.nextId());
+                mainAuthority = authority; // the first record is the law body on top
+            }
+        }
+        for (Map.Entry<String, String> e : parents.entrySet()) {
+            Authority parent = authoritiesByDataId.get(e.getValue());
+            if (parent == null) {
+                Log.error(Log.DATA_LOADING, "GameData", "authority " + e.getKey() + ": unknown parent " + e.getValue());
+            } else {
+                authoritiesByDataId.get(e.getKey()).setParent(parent);
+            }
+        }
+        Log.info(Log.DATA_LOADING, "FINISHED LOADING " + authorities.size() + " AUTHORITIES");
+    }
+
+    /** MC-01: derived ids for the authorities that have none yet, then the competitions' authority links. */
+    private void numberAuthorities(GameData data, IdAllocator dataIds) {
+        for (Authority authority : authorities) {
+            if (authority.getId() == null) {
+                authority.setId(dataIds.nextId());
+            }
+        }
+        for (DataRecord r : data.all(GameData.COMPETITION)) {
+            Competition competition = competitionsByDataId.get(r.id());
+            Authority authority = r.str("authority", null) == null ? null : authoritiesByDataId.get(r.str("authority"));
+            if (competition != null && authority != null) {
+                competition.setAuthorityId(authority.getId());
+            } else if (competition != null && r.str("authority", null) != null) {
+                Log.error(Log.DATA_LOADING, "GameData", "competition " + r.id() + ": unknown authority " + r.str("authority"));
+            }
+        }
+    }
+
+    private Country countriesById(Long id) {
+        for (Country c : countriesByDataId.values()) {
+            if (c.getId().equals(id)) {
+                return c;
+            }
+        }
+        return null;
+    }
+
+    /** MC-03: when the authority of a competition (competitions.json `authority`) was founded, or null. */
+    private LocalDateTime authorityFounded(Competition competition) {
+        String authorityId = competitionAuthorities.get(competition.getDataId());
+        Authority authority = authorityId == null ? null : authoritiesByDataId.get(authorityId);
+        return authority != null ? authority.getFoundingDate() : null;
+    }
+
+    /** MC-01 (D58): an authority by its id in authorities.json, or null. */
+    public Authority getAuthorityByDataId(String dataId) {
+        return dataId == null ? null : authoritiesByDataId.get(dataId);
     }
 
     private void loadProfessions(GameData data) {
@@ -558,6 +632,10 @@ public class DatabaseLoader {
             competition.setFullname(r.str("longName", r.str("name")));
             competition.setUrlSource(r.first("sources"));
             competition.setCompetitionType(r.str("type"));
+            competitionAuthorities.put(competition.getDataId(), r.str("authority", null)); // MC-03
+            if (r.ref("country") != null) {
+                competition.setCountryId(countriesByDataId.get(r.ref("country")).getId()); // MC-01
+            }
             competitions.add(competition);
             competitionsByDataId.put(competition.getDataId(), competition);
         }
@@ -588,6 +666,8 @@ public class DatabaseLoader {
      */
     private void loadCalendars(GameData data) {
         Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules> calendars = new HashMap<>();
+        Map<String, Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules>> countryCalendars =
+                new HashMap<>();
         Map<String, java.util.NavigableMap<Integer, com.rndmodgames.futtoboru.engine.cup.NeutralVenues.Rules>> neutral =
                 new HashMap<>();
         for (DataRecord r : data.all(GameData.SEASON)) {
@@ -597,6 +677,21 @@ public class DatabaseLoader {
                 calendars.put(startYear, com.rndmodgames.futtoboru.engine.temporal.CalendarRules.read(r.raw("calendar"),
                         i -> first(r.refs("calendar.cups[" + i + "].competition"))));
             }
+            // MC-03 (D58 rail 3): the calendars of other countries, keyed by the country's own season year
+            com.badlogic.gdx.utils.JsonValue own = r.raw("countryCalendars");
+            int n = 0;
+            for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
+                String country = first(r.refs("countryCalendars[" + n + "].country"));
+                if (country == null) {
+                    continue; // unknown country (reported by GameData)
+                }
+                final int at = n;
+                com.rndmodgames.futtoboru.engine.temporal.CalendarRules rules =
+                        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.read(c,
+                                i -> first(r.refs("countryCalendars[" + at + "].cups[" + i + "].competition")));
+                countryCalendars.computeIfAbsent(country, k -> new HashMap<>())
+                        .put(rules.seasonOf(LocalDateTime.parse(r.str("start")).toLocalDate()), rules);
+            }
             for (DataRecord e : r.children()) {
                 if (e.raw("neutralVenues") != null && e.ref("competition") != null) {
                     neutral.computeIfAbsent(e.ref("competition"), k -> new java.util.TreeMap<>()).put(startYear,
@@ -605,7 +700,7 @@ public class DatabaseLoader {
                 }
             }
         }
-        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars);
+        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
     }
@@ -734,7 +829,7 @@ public class DatabaseLoader {
             }
 
             // Season scripts (league and cup creation) from the editions
-            ScriptsLoader.load(season, editions);
+            ScriptsLoader.load(season, editions, id -> countriesById(id), c -> authorityFounded(c));
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + seasons.size() + " SEASONS");
     }

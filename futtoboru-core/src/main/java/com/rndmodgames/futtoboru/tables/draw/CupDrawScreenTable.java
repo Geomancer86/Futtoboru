@@ -303,6 +303,7 @@ public class CupDrawScreenTable extends VisTable {
         // Show draw buttons if draw is not complete and we have teams to reveal
         if (!allRevealed && drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex < drawOrder.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_draw_next");
             nextButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -316,6 +317,7 @@ public class CupDrawScreenTable extends VisTable {
             buttonTable.add(nextButton).padRight(UiTheme.space("xs"));
 
             drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
             drawAllButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

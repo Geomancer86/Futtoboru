@@ -12,6 +12,8 @@
   "files": [
     "aliases.json",
     "areas.json",
+    "authorities.json",
+    "club/stature.json",
     "clubs.json",
     "competitions.json",
     "committee/rules.json",
@@ -78,6 +80,7 @@
     "training/rules.json",
     "training/templates.json",
     "training/tuning.json",
-    "training/weeks.json"
+    "training/weeks.json",
+    "travel/tuning.json"
   ]
 }

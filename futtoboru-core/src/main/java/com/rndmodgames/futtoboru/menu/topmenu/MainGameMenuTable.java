@@ -76,6 +76,8 @@ public class MainGameMenuTable extends VisTable {
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
+    /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
+    VisTextButton forwardButton = new VisTextButton(LanguageModLoader.getValue("nav_forward"));
     VisTextButton backButton = new VisTextButton(LanguageModLoader.getValue("back"));  // U-04b: Back on drill-down screens (also Esc)
     BusyBar processingBusyBar = new BusyBar();  // Progress indicator during game processing
     
@@ -274,6 +276,22 @@ public class MainGameMenuTable extends VisTable {
         // go back to (it used to sit in front, its space kept while hidden, which indented the club)
         dynamicMainGameMenuTable.add(clubIdentity()).left();
         dynamicMainGameMenuTable.add(backButton).left().padLeft(UiTheme.space("md"));
+        // UX-01: Forward beside Back, shown while Back has left a page to return to
+        forwardButton.setVisible(false);
+        forwardButton.setName("nav-forward");
+        backButton.setName("nav-back");
+        forwardButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (mainMenuManager != null) {
+                    mainMenuManager.goForward();
+                }
+            }
+        });
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(backButton, "nav_back_tip");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(forwardButton, "nav_forward_tip");
+        forwardCell = dynamicMainGameMenuTable.add(forwardButton).left();
+        setForwardButtonVisible(false);
 
         add(dynamicMainGameMenuTable).expandX().left();
         
@@ -312,6 +330,7 @@ public class MainGameMenuTable extends VisTable {
         // U-20h: the ranks of the bar's buttons (the walker gives every other widget the theme)
         dateTimeWidget.dress(skin);
         skin.quiet(backButton);
+        skin.quiet(forwardButton);
         skin.primary(continueGameButton);
         skin.primary(matchPreviewButton);
         skin.primary(matchResultButton);
@@ -1238,6 +1257,18 @@ public class MainGameMenuTable extends VisTable {
     public void setBackButtonVisible(boolean visible) {
         backButton.setVisible(visible);
     }
+
+    /** UX-01: shows or hides the Forward button */
+    public void setForwardButtonVisible(boolean visible) {
+        forwardButton.setVisible(visible);
+        if (forwardCell != null) { // a hidden Forward keeps no room in the bar (it is narrow at 1280)
+            forwardCell.width(visible ? com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth : com.badlogic.gdx.scenes.scene2d.ui.Value.zero)
+                    .padLeft(visible ? UiTheme.space("xs") : 0f);
+            dynamicMainGameMenuTable.invalidateHierarchy();
+        }
+    }
+
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTextButton> forwardCell;
 
     public MainMenuManager getMainMenuManager() {
         return mainMenuManager;

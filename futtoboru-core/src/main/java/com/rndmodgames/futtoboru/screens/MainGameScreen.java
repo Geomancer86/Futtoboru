@@ -97,6 +97,12 @@ public class MainGameScreen implements Screen {
         gameWindowTable.add(mainGameMenu).colspan(2).growX().minWidth(UiTheme.space("none")).top() /* PT-FIX-SQUASH: the bar never widens the window's columns */.padBottom(UiTheme.size("game.gap"));
         gameWindowTable.row();
 
+        // UX-01: the breadcrumb under the top bar: the last few pages, each one a click away
+        breadcrumbBar = new com.rndmodgames.futtoboru.ui.BreadcrumbBar(i -> menuManager.goToCrumb(i));
+        gameWindowTable.add(breadcrumbBar).colspan(2).growX().minWidth(UiTheme.space("none")).left()
+                .padLeft(UiTheme.space("xs")).padBottom(UiTheme.size("game.gap"));
+        gameWindowTable.row();
+
         // Takes care of Buttons Menu Dynamically
         mainTable = new VisTable(true);
         menuManager = new MainMenuManager(game, currentGame, mainTable, skin);
@@ -114,6 +120,7 @@ public class MainGameScreen implements Screen {
          * TODO: fix / decouple / couple the menu managers to avoid too much passing objects around
          */
         mainGameMenu.setMainMenuManager(menuManager);
+        menuManager.setBreadcrumbBar(breadcrumbBar);
 
         // E-21f: the preview's Watch match opens the match screen over this one
         menuManager.setWatchLauncher(this::startWatch);
@@ -162,6 +169,8 @@ public class MainGameScreen implements Screen {
     /** the game window: the top bar across, the menu on the left, the screen's panel (PT1-03: they fill the window) */
     private VisTable gameWindowTable;
     private VisTable sidebar;
+    /** UX-01: the trail of pages under the top bar */
+    private com.rndmodgames.futtoboru.ui.BreadcrumbBar breadcrumbBar;
     private VisTable contentPanel;
 
     /** U-20h: the theme of the front end, held while the screen lives; a new theme or UI scale builds a new screen */
@@ -193,6 +202,10 @@ public class MainGameScreen implements Screen {
             public boolean touchDown(int screenX, int screenY, int pointer, int button) {
                 if (watch == null && com.rndmodgames.futtoboru.menu.BackInput.mouseGoesBack(button, isDialogOpen())) {
                     menuManager.goBack();
+                    return true;
+                }
+                if (watch == null && com.rndmodgames.futtoboru.menu.BackInput.mouseGoesForward(button, isDialogOpen())) {
+                    menuManager.goForward(); // UX-01
                     return true;
                 }
                 return false;
@@ -281,6 +294,22 @@ public class MainGameScreen implements Screen {
                         return false;
                     }
                     return menuManager.goBack();
+
+                /**
+                 * ALT+LEFT / ALT+RIGHT - Back and Forward (UX-01), with the same guards as Space
+                 */
+                case Keys.LEFT: case Keys.RIGHT: {
+                    boolean alt = Gdx.input.isKeyPressed(Keys.ALT_LEFT) || Gdx.input.isKeyPressed(Keys.ALT_RIGHT);
+                    boolean modal = isDialogOpen();
+                    boolean typing = isTyping();
+                    if (com.rndmodgames.futtoboru.menu.BackInput.keyGoesBack(keycode, alt, modal, typing)) {
+                        return menuManager.goBack();
+                    }
+                    if (com.rndmodgames.futtoboru.menu.BackInput.keyGoesForward(keycode, alt, modal, typing)) {
+                        return menuManager.goForward();
+                    }
+                    return false;
+                }
 
                 default:
                     return false;
@@ -382,6 +411,10 @@ public class MainGameScreen implements Screen {
         ended.dispose();
         show(); // the game screen's input again
         menuManager.matchWatched(session);
+        java.util.function.Consumer<com.rndmodgames.futtoboru.menu.MainMenuManager> link = ended.takePendingLink();
+        if (link != null) { // UX-D9a: a name clicked on the full-time panel opens its page over the result
+            link.accept(menuManager);
+        }
     }
 
     @Override

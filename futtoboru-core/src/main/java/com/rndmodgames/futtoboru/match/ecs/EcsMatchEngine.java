@@ -16,8 +16,10 @@ import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
 import com.rndmodgames.futtoboru.match.ecs.body.KitParams;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventDetector;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
 import com.rndmodgames.futtoboru.match.ecs.laws.Officials;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
@@ -41,7 +43,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.43"; // TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
+    public static final String ENGINE_VERSION = "ecs-0.45"; // ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -163,6 +165,9 @@ public final class EcsMatchEngine {
         /** TAC-05: the score at the break (-1 until the second half). */
         private int halfHome = -1, halfAway = -1;
         private boolean talked;
+        /** TAC-14: shots and goals so far by player ref, read from the log up to entry {@code dangerRead}. */
+        private final int[] dangerShots = new int[32], dangerGoals = new int[32];
+        private int dangerRead;
         /** A-14A: ticks with the ball dead (restart pending) and throw-ins awarded; read after each tick, never hashed. */
         private long deadBallTicks;
         private int throwIns;
@@ -405,7 +410,39 @@ public final class EcsMatchEngine {
                 case HEAVY_GROUND -> book.heavyGround();
                 case FROZEN_GROUND -> book.frozenGround();
                 case MAN_HURT -> (tc.offMask | tc.passengerMask) != 0;
+                case DANGER_MAN_UNMARKED -> dangerManShowing(side == Team.HOME ? Team.AWAY : Team.HOME);
             };
+        }
+
+        /**
+         * TAC-14: has the other side's most dangerous man (the one with the most goals, then shots, so far) scored or
+         * had two shots. Read from the event log, only counting the events not yet read; no draw, nothing hashed.
+         */
+        private boolean dangerManShowing(Team foe) {
+            MatchEventLog log = s.events().log();
+            for (; dangerRead < log.size(); dangerRead++) {
+                MatchEventType type = log.type(dangerRead);
+                if (type != MatchEventType.SHOT && type != MatchEventType.GOAL) {
+                    continue;
+                }
+                MatchEvent e = log.get(dangerRead);
+                int ref = e.actor();
+                if (ref < 0 || ref >= dangerShots.length || (type == MatchEventType.GOAL && e.ownGoal())) {
+                    continue;
+                }
+                if (type == MatchEventType.SHOT) {
+                    dangerShots[ref]++;
+                } else {
+                    dangerGoals[ref]++;
+                }
+            }
+            for (int slot = 0; slot < 16; slot++) {
+                int ref = foe.ordinal() * 16 + slot;
+                if (dangerGoals[ref] > 0 || dangerShots[ref] >= CaptainBook.DANGER_SHOTS) {
+                    return true;
+                }
+            }
+            return false;
         }
 
         /** TAC-05: the side plays into a wind down the ground of at least {@link CaptainBook#WIND_AGAINST_MS}. */

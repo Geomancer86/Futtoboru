@@ -192,6 +192,13 @@ public final class Fatigue {
         return p != null && p.getFatigue() != null ? p.getFatigue() : start();
     }
 
+    /** TRAVEL-01: a journey tires a man (more when {@code delta} is positive), kept within 0..100. */
+    public static void add(Player p, double delta) {
+        if (p != null && delta != 0) {
+            set(p, of(p) + delta);
+        }
+    }
+
     static void set(Player p, double f) {
         p.setFatigue(Math.round(Math.max(0, Math.min(100, f)) * 100) / 100.0);
     }
@@ -296,6 +303,23 @@ public final class Fatigue {
         f /= onField.size();
         e /= onField.size();
         return (1.0 - resultWeight() * Math.max(0, f - resultPivot()) / 100.0) * (1.0 - rustWeight() * (100 - e) / 100.0);
+    }
+
+    /**
+     * ENG-SIDE: one man's share of {@link #sideFactor}, for the ECS engine, which plays men, not a side: x (1 -
+     * {@link #RESULT_WEIGHT} x (fatigue - pivot) / 100) above the pivot, x (1 - {@link #RUST_WEIGHT} x (100 - edge) /
+     * 100) for rust (null day: no rust). Exactly 1 for a settled man (fatigue at or below the pivot, match fit).
+     */
+    public static double manFactor(Player p, LocalDate day) {
+        if (p == null) {
+            return 1.0;
+        }
+        double tired = Math.max(0, of(p) - resultPivot());
+        double rust = day != null ? 100 - edge(p, day) : 0;
+        if (tired == 0 && rust == 0) {
+            return 1.0;
+        }
+        return (1.0 - resultWeight() * tired / 100.0) * (1.0 - rustWeight() * rust / 100.0);
     }
 
     /** @return the factor on the man's knock chance: 1 at the settled level ({@link #START}, so the calibrated knock rate holds), less when fresh, up to 1 + 0.7 x {@link #KNOCK_EXTRA} worn out */

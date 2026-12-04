@@ -45,10 +45,13 @@ public record CaptainBook(int captainSlot, List<Rule> rules, Plan chasing, Plan 
     /** placeholder (D30): a wind of at least this, m/s along the ground, is one to play against. */
     public static final double WIND_AGAINST_MS = 4.0;
 
+    /** TAC-14: shots by one man that make him the danger man (a goal does too). */
+    public static final int DANGER_SHOTS = 2;
+
     /** The situation (the game's {@code BookTrigger.When}, by name). */
     public enum When {
         BEHIND_AFTER, BEHIND_BY_TWO_AFTER, AHEAD_AFTER, AHEAD_BY_TWO_AFTER, LEVEL_AT_HALF, AHEAD_AT_HALF,
-        BEHIND_AT_HALF, AGAINST_WIND, HEAVY_GROUND, FROZEN_GROUND, MAN_HURT;
+        BEHIND_AT_HALF, AGAINST_WIND, HEAVY_GROUND, FROZEN_GROUND, MAN_HURT, DANGER_MAN_UNMARKED;
 
         /** True for a situation read at the break (no delay to act on it). */
         public boolean atHalf() {

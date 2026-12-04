@@ -36,6 +36,8 @@ public final class Adjudicator {
     private final RandomSource noise;
     /** B-19: the voices (hearing and the crowd's pressure), null before B-19 or with the layer off. */
     private Voice voice;
+    /** ERA-94: the referee's full control (1895): he judges what he sees, so no appeal need be heard. */
+    private boolean fullControl;
     private double pressureGain, refereePressureGain, maxLeanFactor = 1;
     /** ENG-LINESMEN (1891+): share of a linesman's club lean in his flag, and how far the referee trusts a flag. */
     private double linesmanLeanFactor = LawsParams.DEFAULT_LINESMAN_LEAN_FACTOR,
@@ -84,6 +86,11 @@ public final class Adjudicator {
      * ENG-LINESMEN: from 1891 a linesman's club lean in his flag is {@code partisanship x lean x leanFactor}; the
      * referee counts a flag as a reading of {@code flagTrust} standard deviations, weighted by the linesman's view.
      */
+    /** ERA-94: the referee's full control (IFAB 1895): an appeal no official heard is still decided. */
+    public void setFullControl(boolean fullControl) {
+        this.fullControl = fullControl;
+    }
+
     public void setLinesmen(double leanFactor, double flagTrust) {
         if (!(leanFactor >= 0 && leanFactor <= 1) || !(flagTrust >= 0)) {
             throw new IllegalArgumentException("linesman lean 0..1, flag trust >= 0");
@@ -117,7 +124,7 @@ public final class Adjudicator {
         double g0 = noise.nextGaussian();
         double g1 = noise.nextGaussian();
         double g2 = noise.nextGaussian();
-        if (voice != null && mustBeHeard && count > 0 && !voice.heard(officials, count, x, y, appealingTeam)) {
+        if (voice != null && mustBeHeard && !fullControl && count > 0 && !voice.heard(officials, count, x, y, appealingTeam)) {
             record.unheard = true;
             record.appealingTeam = appealingTeam;
             record.evidence = evidence;

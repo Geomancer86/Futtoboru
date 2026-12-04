@@ -84,7 +84,7 @@ public final class FinanceReadout {
         w.setFontScale(UiTheme.fontScale("subheading"));
         w.setColor(UiTheme.color(token(band)));
         card.add(w).left().padRight(UiTheme.space("sm"));
-        card.add(new StarRating(stars(band, own))).left().padRight(UiTheme.space("sm"));
+        card.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(stars(band, own))).left().padRight(UiTheme.space("sm"));
         String rest = figure == null ? why : LanguageModLoader.format("finances_why_with_figure", why, figure);
         VisLabel reason = Cards.tinted(rest, "text.secondary");
         reason.setName(name + "-why");

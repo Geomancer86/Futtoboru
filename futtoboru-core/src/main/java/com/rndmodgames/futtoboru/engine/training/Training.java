@@ -429,7 +429,7 @@ public final class Training {
         }
         MessageManager messages = ctx.messages();
         TrainingRules rules = ctx.rules();
-        TrainingTuning.setDay(today.toLocalDate()); // TR-1: the era of the tuning numbers follows the day
+        TrainingTuning.setDay(today.toLocalDate(), ctx.database()); // TR-1: the era of the tuning numbers follows the day
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club == null || club.getPlayers() == null) {
                 continue;

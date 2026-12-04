@@ -372,8 +372,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     /** PITCH-01b: the engine's ground for the fixture: its pitch's size under the Laws and kit of its season. */
     public static com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitchParams(MatchFixture fixture) {
         com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = pitchOf(fixture);
-        int year = fixture.kickOff() == null ? 1888 : Math.max(1888, seasonStartYear(fixture.kickOff()));
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(year, p.lengthYd(), p.widthYd());
+        if (fixture.kickOff() == null) {
+            return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(1888, p.lengthYd(), p.widthYd());
+        }
+        // ERA-94: nets and markings (twelve-yard line 1891, penalty area 1902) from the era data of the match's day
+        java.time.LocalDate date = fixture.kickOff().toLocalDate();
+        if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
+            date = java.time.LocalDate.of(1888, 7, 1);
+        }
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(era().at(date), p.lengthYd(), p.widthYd());
     }
 
     /**
@@ -672,7 +679,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 Position pos = shape.slot(s).position();
                 Long playerId = gameSheet.getPlayerId(s);
                 Player p = playerId != null ? squad.get(playerId) : null;
-                inputs.add(p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), -RATED_SCALE_OFFSET));
+                inputs.add(p == null ? standIn(pos)
+                        : shifted(onTheDay(inputs(p, pos, fixture), p, fixture), -RATED_SCALE_OFFSET));
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
@@ -747,7 +755,45 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 sh(a.dexterity(), shift), sh(a.stamina(), shift), sh(a.endurance(), shift), sh(a.strength(), shift),
                 a.age(), a.condition(), a.shinPads(), sh(a.kicking(), shift), sh(a.technique(), shift),
                 sh(a.heading(), shift), sh(a.handling(), shift), sh(a.dribbling(), shift), sh(a.tackling(), shift),
-                sh(a.concentration(), shift), a.traits().map(r -> sh(r, shift)));
+                sh(a.concentration(), shift), a.traits().map(r -> sh(r, shift)), a.knock());
+    }
+
+    /**
+     * ENG-SIDE: the man as he is on the day, the per-man share of what the instant result applies to the side
+     * (TR-3a {@code Fatigue.sideFactor}, VH-4b {@code VicesForm.sideFactor}): his ratings x his fatigue, rust, drink
+     * wobble and illness dip ({@link #dayFactor}), and his chance of being hurt in a contact x the fatigue-scaled knock
+     * ({@code Fatigue.knockFactor}) x his constitution's (VH-3a {@code Constitution.knockFactor}). No draw. A settled
+     * man (factors exactly 1) is returned as he is, bit for bit.
+     */
+    static AthleteInputs onTheDay(AthleteInputs a, Player p, MatchFixture fixture) {
+        java.time.LocalDate day = fixture != null && fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null;
+        AthleteInputs out = scaled(a, dayFactor(p, day));
+        double knock = com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p)
+                * com.rndmodgames.futtoboru.engine.injuries.Constitution.knockFactor(p); // VH-3a: 1 at the mean
+        return knock == 1.0 ? out : out.withKnock(Math.max(0.01, knock));
+    }
+
+    /** ENG-SIDE: the factor on his ratings on {@code day} (fatigue and rust x drink and illness); 1 when settled. */
+    static double dayFactor(Player p, java.time.LocalDate day) {
+        return com.rndmodgames.futtoboru.engine.training.Fatigue.manFactor(p, day)
+                * com.rndmodgames.futtoboru.engine.vices.VicesForm.manFactor(p, day);
+    }
+
+    /** ENG-SIDE: every rating x {@code factor} (clamped to 3..23); age, condition and pads kept. */
+    static AthleteInputs scaled(AthleteInputs a, double factor) {
+        if (factor == 1.0) {
+            return a;
+        }
+        return new AthleteInputs(a.position(), sc(a.speed(), factor), sc(a.acceleration(), factor),
+                sc(a.dexterity(), factor), sc(a.stamina(), factor), sc(a.endurance(), factor),
+                sc(a.strength(), factor), a.age(), a.condition(), a.shinPads(), sc(a.kicking(), factor),
+                sc(a.technique(), factor), sc(a.heading(), factor), sc(a.handling(), factor),
+                sc(a.dribbling(), factor), sc(a.tackling(), factor), sc(a.concentration(), factor),
+                a.traits().map(r -> sc(r, factor)), a.knock());
+    }
+
+    private static double sc(double r, double factor) {
+        return Math.max(STAND_IN_RATING, Math.min(23, r * factor));
     }
 
     private static double sh(double r, double shift) {

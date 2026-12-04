@@ -232,7 +232,12 @@ SPECS = {
                     "reElectionUntil": ("int", False), "annualMeetingAfterDays": ("int", False),
                     "annualMeetingConfidence": ("enum:confidence", False),
                     # GD-PACK2: the level of the competition in the pyramid (1 = top); wins over the rule file
-                    "level": ("int", False)},
+                    "level": ("int", False),
+                    # MC-01 (D58): the country and the authority (authorities.json id) that run it
+                    "country": ("ref:country", False), "authority": ("str", False)},
+    "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
+                  "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
+                  "founded": ("datetime", True), "sources": ("strs", True)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),
@@ -264,7 +269,8 @@ SPECS = {
                "generated": ("bool", False)},
     "season": {"id": ("str", True), "name": ("str", True), "description": ("str", False),
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
-               "editions": ("list:edition", True), "calendar": ("obj:calendar", False)},
+               "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
+               "countryCalendars": ("list:calendar", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
@@ -289,9 +295,10 @@ SPECS = {
     # A date rule is a month-day and a weekday: the first such weekday on or after it, or the last on or before it;
     # months from July on fall in the season's first year, January to June in the next.
     "calendar": {"league": ("obj:calendar_league", False), "cups": ("list:calendar_cup", False),
-                 "notes": ("str", False)},
+                 "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
+                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
-                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False),
+                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
     "calendar_cup": {"competition": ("ref:competition", True), "opens": ("obj:day_rule", True),
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),
@@ -492,11 +499,19 @@ SPECS = {
     "vice_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # D60 P6: one club-stature number for an era (ceiling points, yearly step cap)
+    "stature_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                       "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     # TR-1 (D30): one training tuning number for an era; `text` carries a name (a district) where the value is not a number
     "training_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "text": ("str", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
+    # TRAVEL-01 (D30): one match-travel tuning number for an era
+    "travel_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                      "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
@@ -516,7 +531,7 @@ SPECS = {
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),
-    "names.json": ("names", None), "competitions.json": ("competition", "competition"),
+    "names.json": ("names", None), "authorities.json": ("authority", None), "competitions.json": ("competition", "competition"),
     "clubs.json": ("club", "club"), "grounds.json": ("ground", "ground"), "people.json": ("person", "person"),
     "recruitment/rules.json": ("rule", "rule"), "recruitment/wages.json": ("wage", "wage"),
     "recruitment/origins.json": ("origin", "origin"), "recruitment/origin_clubs.json": ("origin_club", "origin-club"),
@@ -533,7 +548,9 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
+    "club/stature.json": ("stature_tuning", None),
     "training/tuning.json": ("training_tuning", None),
+    "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
@@ -1065,12 +1082,26 @@ TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "
 TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
 
 
+TRAVEL_TUNING_GROUPS = ("travel",)
 TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles", "grid")
+
+
+STATURE_TUNING_GROUPS = ("ceiling", "mover")
+
+
+def check_stature_tuning(data, where: str, rep: Report):
+    """D60 P6: as check_vice_tuning, for the club-stature groups."""
+    check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
 
 
 def check_training_tuning(data, where: str, rep: Report):
     """TR-1: as check_vice_tuning, for the training groups."""
     check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
+
+
+def check_travel_tuning(data, where: str, rep: Report):
+    """TRAVEL-01: as check_vice_tuning, for the travel group."""
+    check_vice_tuning(data, where, rep, TRAVEL_TUNING_GROUPS)
 
 
 def check_vice_tuning(data, where: str, rep: Report, groups=TUNING_GROUPS):
@@ -1364,6 +1395,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
+               "club/stature.json": check_stature_tuning,
+               "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,

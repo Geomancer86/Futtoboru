@@ -31,8 +31,18 @@ public final class WatchMenTable extends VisTable {
     private static final Count[] COLUMNS = { Count.SHOTS, Count.ON_TARGET, Count.GOALS, Count.SAVES, Count.FOULS,
             Count.OFFSIDES, Count.TACKLES, Count.PASSES };
 
+    /** UX-D9a: makes a man's name a link once the match is over; null (or a null answer) leaves plain words */
+    public interface NameLinks {
+        VisLabel name(int ref, String surname);
+    }
+
     public WatchMenTable(PlayerMatchStats men, String homeName, String awayName, IntFunction<String> surnameOf,
             String ink, String soft) {
+        this(men, homeName, awayName, surnameOf, ink, soft, null);
+    }
+
+    public WatchMenTable(PlayerMatchStats men, String homeName, String awayName, IntFunction<String> surnameOf,
+            String ink, String soft, NameLinks links) {
         super(true);
         setName(NAME);
         top().left();
@@ -58,11 +68,15 @@ public final class WatchMenTable extends VisTable {
             }
             row();
             for (int slot : slots) {
-                String surname = surnameOf == null ? null : surnameOf.apply(MatchEvent.ref(home ? 0 : 1, slot));
-                VisLabel name = new VisLabel(surname != null ? surname : "?");
+                int ref = MatchEvent.ref(home ? 0 : 1, slot);
+                String surname = surnameOf == null ? null : surnameOf.apply(ref);
+                VisLabel name = links == null || surname == null ? null : links.name(ref, surname);
+                if (name == null) {
+                    name = new VisLabel(surname != null ? surname : LanguageModLoader.getValue("uxd9a_unknown"));
+                    name.setColor(UiTheme.color(ink));
+                }
                 name.setName(ROW_NAME);
                 name.setEllipsis(true);
-                name.setColor(UiTheme.color(ink));
                 add(name).width(UiTheme.size("col.long")).left();
                 for (Count c : columns) {
                     VisLabel v = new VisLabel(cell(men, home, slot, c));

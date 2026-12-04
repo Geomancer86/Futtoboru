@@ -67,6 +67,8 @@ public class ContractManager {
     public static final String MESSAGE_RETAINED_LIST = "RETAINED_LIST";
     public static final String MESSAGE_REPLIES = "RETAINED_REPLIES";
     public static final String MESSAGE_CLOSE_SEASON = "CLOSE_SEASON";
+    /** D60 P6: the letter when the player's club rises or falls a word of stature */
+    public static final String MESSAGE_STATURE = "CLUB_STATURE";
     /** BUG-12: the letter proposing the men the committee would sign on 1 May (needs a reply) */
     public static final String MESSAGE_SIGNING_PROPOSAL = "SIGNING_PROPOSAL";
     /** BUG-12: the letter saying the committee signed the proposed men unanswered */
@@ -502,6 +504,21 @@ public class ContractManager {
                 : com.rndmodgames.futtoboru.engine.season.Ageing.run(g, season, day)) {
             if (mine != null && r.club() != null && mine.getId() != null && mine.getId().equals(r.club().getId())) {
                 retired.add(name(r.player()) + " (" + r.age() + ")");
+            }
+        }
+        // D60 P6: every club's stature moves once, by the season that ended (before its money starts again)
+        for (com.rndmodgames.futtoboru.engine.club.ClubStature.Change c
+                : com.rndmodgames.futtoboru.engine.club.ClubStature.rollover(g,
+                        DatabaseLoader.getInstance().getGameData(), season)) {
+            if (mine != null && c.crossed() && mine.getId() != null && mine.getId().equals(c.club().getId())) {
+                boolean rose = c.after() > c.before();
+                String word = LanguageModLoader.getValue(
+                        com.rndmodgames.futtoboru.engine.club.ClubStature.wordKey(c.bandAfter()));
+                letter(mine, MESSAGE_STATURE, LanguageModLoader.format(
+                        rose ? "stature_rise_title" : "stature_fall_title", mine.getName(), word),
+                        LanguageModLoader.format(rose ? "stature_rise_body" : "stature_fall_body", mine.getName(),
+                                word, ContractCalendar.seasonName(season)),
+                        false);
             }
         }
         // clubs without engagements are not run by contracts (hand-built test clubs): left alone

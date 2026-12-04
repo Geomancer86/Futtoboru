@@ -29,6 +29,14 @@ public final class MatchInjuries {
      * a carried-off man's return, and the days out from the kind's range.
      */
     public static List<MatchInjury> roll(List<Player> side, InjuryRules rules, RandomSource rng) {
+        return roll(side, rules, rng, 1.0);
+    }
+
+    /**
+     * WEATHER-01: the same draws with each man's knock chance times {@code knockFactor} (a frozen or sodden ground the
+     * secretary chose to play on); 1 is the plain roll.
+     */
+    public static List<MatchInjury> roll(List<Player> side, InjuryRules rules, RandomSource rng, double knockFactor) {
         List<MatchInjury> out = new ArrayList<>();
         InjuryKind[] order = { InjuryKind.CARRIED_OFF, InjuryKind.PASSENGER, InjuryKind.KNOCK };
         for (Player p : side) {
@@ -37,7 +45,7 @@ public final class MatchInjuries {
             InjuryKind hit = null;
             for (InjuryKind k : order) {
                 // TR-3a: a tired man is knocked a little more often (no extra draw)
-                cum += rules.get(k).chancePerMatch * (k == InjuryKind.KNOCK ? com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p) * Constitution.knockFactor(p) : 1.0); // VH-3a
+                cum += rules.get(k).chancePerMatch * (k == InjuryKind.KNOCK ? com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p) * Constitution.knockFactor(p) * knockFactor : 1.0); // VH-3a, WEATHER-01
                 if (u < cum) {
                     hit = k;
                     break;

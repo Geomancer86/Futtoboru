@@ -472,6 +472,12 @@ class ScreenSweepTest {
                             + ": " + describe(button));
                 }
             }
+            // (e) UX-03: a button with a short or iconic label says what it does on hover
+            if (actor instanceof VisTextButton && ((VisTextButton) actor).getText().toString().trim().length() <= 3
+                    && !((VisTextButton) actor).getText().toString().trim().isEmpty() && !hasTooltip(actor)
+                    && !inside(actor, "ShellChoice")) { // the settings choices are their own words
+                add(findings, seen, where + ": (e) short-label button without a tooltip: " + describe(actor));
+            }
             // (d) labels
             if (actor instanceof Label) {
                 labelsChecked++;
@@ -570,6 +576,16 @@ class ScreenSweepTest {
     private static boolean isGame(EventListener listener) {
         String name = listener.getClass().getName();
         return !name.startsWith("com.badlogic.gdx.") && !name.startsWith("com.kotcrab.vis.ui.");
+    }
+
+    /** UX-03: whether {@code actor} sits inside a parent of the class {@code simpleName} */
+    private static boolean inside(Actor actor, String simpleName) {
+        for (Actor a = actor.getParent(); a != null; a = a.getParent()) {
+            if (a.getClass().getSimpleName().equals(simpleName)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static boolean hasTooltip(Actor actor) {

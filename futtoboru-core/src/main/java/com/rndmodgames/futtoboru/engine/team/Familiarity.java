@@ -176,7 +176,7 @@ public final class Familiarity {
         int length = Cohesion.length(match);
         int goalsFor = nz(home ? match.getHomeGoals() : match.getAwayGoals());
         int goalsAgainst = nz(home ? match.getAwayGoals() : match.getHomeGoals());
-        learn(game, club, segments(match, home, sheet, length), length, goalsFor > goalsAgainst);
+        learn(game, club, segments(match, home, sheet, length, club), length, goalsFor > goalsAgainst);
     }
 
     /**
@@ -286,6 +286,14 @@ public final class Familiarity {
      * match's log for that side at its minute (a shape, a style, an instruction: one instruction holds at a time).
      */
     public static List<Segment> segments(Match match, boolean home, TeamSheet sheet, int length) {
+        return segments(match, home, sheet, length, null);
+    }
+
+    /**
+     * TAC-14: as above, and a switch to the captain's book's chasing or holding plan (a TACTIC order) counts for the
+     * library tactic the book names (found in {@code club}'s library; null club: the switch is not followed).
+     */
+    public static List<Segment> segments(Match match, boolean home, TeamSheet sheet, int length, Club club) {
         List<Segment> out = new ArrayList<>();
         Tactic base = sheet.getTactic();
         List<MatchCommand> orders;
@@ -300,6 +308,7 @@ public final class Familiarity {
         Team side = home ? Team.HOME : Team.AWAY;
         Tactic plan = base.copy(); // shape and style as ordered, without the instruction
         TeamInstruction instruction = TeamInstruction.NONE;
+        Tactic bookPlan = null; // TAC-14: the book plan in force, null on the plan of the sheet
         Tactic current = base;
         int from = 0;
         for (MatchCommand c : orders) {
@@ -321,10 +330,14 @@ public final class Familiarity {
                 case STYLE -> plan.setLegacyStyle(
                         TeamStyle.values()[c.arg()] == TeamStyle.DRIBBLING ? ClubStyle.DRIBBLING : ClubStyle.COMBINATION);
                 case INSTRUCTION -> instruction = TeamInstruction.values()[c.arg()];
+                case TACTIC -> {
+                    bookPlan = com.rndmodgames.futtoboru.engine.tactics.CaptainsBooks.planOfSlot(club, sheet, c.arg());
+                    instruction = TeamInstruction.NONE;
+                }
                 default -> {
                 }
             }
-            current = TacticInstructions.withInstruction(plan, instruction);
+            current = TacticInstructions.withInstruction(bookPlan != null ? bookPlan : plan, instruction);
         }
         if (length > from) {
             out.add(new Segment(current, length - from));

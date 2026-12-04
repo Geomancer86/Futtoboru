@@ -126,6 +126,33 @@ class CaptainBookEngineTest {
     }
 
     @Test
+    void theDangerManRuleFiresOnceTheirBestManHasShotTwiceOrScored() {
+        CaptainBook danger = new CaptainBook(9,
+                List.of(new CaptainBook.Rule(CaptainBook.When.DANGER_MAN_UNMARKED, 0, CaptainBook.Then.ORDER,
+                        TeamInstruction.PRESS)),
+                null, null, false, false);
+        EcsMatchInput.Side home = new EcsMatchInput.Side(sheet(13), TeamStyle.COMBINATION, List.of(), null, danger);
+        EcsMatchInput.Side away = new EcsMatchInput.Side(sheet(20), TeamStyle.COMBINATION, List.of(), null);
+        EcsMatchInput in = new EcsMatchInput("danger", new UniformPitch(Surface.MUDDY, 0.8), 0.0, 10, home, away,
+                false, 0);
+        EcsMatchEngine.Live live = played(in);
+        int awayShots = 0;
+        for (int i = 0; i < live.events().size(); i++) {
+            if (live.events().type(i) == com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SHOT
+                    && live.events().get(i).side() == Team.AWAY) {
+                awayShots++;
+            }
+        }
+        assertTrue(awayShots >= 2, "the stronger side shot: " + awayShots);
+        assertTrue(live.commands().stream().anyMatch(c -> c.side() == Team.HOME
+                && c.kind() == MatchCommand.Kind.INSTRUCTION && c.arg() == TeamInstruction.PRESS.ordinal()),
+                "the captain went to the man " + live.commands());
+        EcsMatchResult r = live.result();
+        assertEquals(r.finalStateHash(),
+                new EcsMatchEngine().replay(in, rng(in.matchKey()), live.commands()).finalStateHash(), "replays");
+    }
+
+    @Test
     void aSideWithNoBookPlaysAsBefore() {
         EcsMatchEngine.Live none = played(input("plain", CaptainBook.NONE));
         EcsMatchInput.Side home = new EcsMatchInput.Side(sheet(20), TeamStyle.COMBINATION, List.of(), null);

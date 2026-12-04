@@ -135,6 +135,7 @@ public class MyApplicationsScreenTable extends VisTable {
                             .anyMatch(o -> finalJobOpening.getId().equals(o.getJobOpeningId()));
             if (offerWaiting) {
                 VisTextButton viewOfferButton = new VisTextButton(LanguageModLoader.getValue("jobs_view_offer"), UiTheme.style("button.primary"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(viewOfferButton, "tip_ux_jobs_view_offer");
                 viewOfferButton.addCaptureListener(new com.badlogic.gdx.scenes.scene2d.InputListener() {
                     @Override
                     public boolean touchDown(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y, int pointer, int button) {
