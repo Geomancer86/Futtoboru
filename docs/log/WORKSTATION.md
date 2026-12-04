@@ -1057,3 +1057,4 @@
 - 2026-12-03 · MERGE (research) · R-471 @ ea702951 · Scottish results dated, 3 grid errors fixed by RSSSF (validate.py 0 errors); branch deleted (D49). CLAIM R-473 Irish League results CSVs.
 - 2026-12-03 · MERGE (research) · R-469 @ 9318f62a · 793 Scottish/Alliance scorer rows (574 Scottish matched to results by PM); branch deleted (D49). CLAIM R-474 Alliance results dates.
 - 2026-12-03 · MERGE (research) · R-473 @ 4ad1af41 · Irish League results CSVs 1890-93 (validate.py 0 errors); branch deleted (D49). CLAIM R-475 Scottish Cup 1888-93.
+- 2026-12-03 · MERGE (research) · R-474 @ d3b7ee70 · 210 Alliance results dated (validate.py 0 errors); branch deleted (D49). CLAIM R-476 footballsite crowds/dates 1888-93.

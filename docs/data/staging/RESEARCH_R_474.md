@@ -37,3 +37,7 @@ The R-469 note compared two different matches (the 8 Oct and 16 Apr games).
 ## Next
 - Date the remaining 186 rows (Wednesday, Sunderland Albion, Grimsby, Walsall, Crewe, Bootle, Darwen, Lincoln, Burton, St George's against each other): club histories; Owl Football Historian is archive-only.
 - Forest match scorers from thecityground for the R-469 Alliance list.
+
+## Fold (R-474, 2026-12-03)
+- `incoming/R-474/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
