@@ -18456,5 +18456,60 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1890-12-31 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "william-robb-1895",
+    "drop": "william-robb-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1895-03-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-hufton-1892",
+    "drop": "ted-hufton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-11-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-clough-1902",
+    "drop": "jack-clough-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q18810975"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-05-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "don-ashman-1902",
+    "drop": "don-ashman-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q23806399"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-10-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-clarke-1900",
+    "drop": "george-clarke-crystal-palace-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q19654782"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-07-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

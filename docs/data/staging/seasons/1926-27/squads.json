@@ -818,7 +818,7 @@
       "billy-callender-1903",
       "bob-greener-1899",
       "jimmy-hamilton-1904",
-      "george-clarke-crystal-palace-1865",
+      "george-clarke-1900",
       "bill-turner-1901",
       "bert-harry-1897",
       "charles-cross-1900"
@@ -1133,7 +1133,7 @@
       "reg-freeman-middlesbrough-1865",
       "joe-miller-middlesbrough-1865",
       "maurice-webster-1899",
-      "don-ashman-middlesbrough-1865",
+      "don-ashman-1902",
       "billy-pease-middlesbrough-1865",
       "jimmy-mcclelland-middlesbrough-1865",
       "jackie-carr-1892",
@@ -1750,7 +1750,7 @@
   {
     "club": "west-ham-united",
     "players": [
-      "ted-hufton-1865",
+      "ted-hufton-1892",
       "jack-hebden-1900",
       "tommy-hodgson-west-ham-united-1865",
       "george-carter-west-ham-united-1865",

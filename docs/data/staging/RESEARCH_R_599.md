@@ -70,3 +70,42 @@ As R-598: nickname forenames (Jock, Dai, Dixie, Tim, Dally, Raich, Sep, Sandy, P
 
 ## Next
 - R-599b: Newport County, Aldershot, Clapton Orient, Coventry, Reading, Exeter, Millwall: Wikipedia season pages or club sites (not worked here).
+
+## Fold (R-599, 2026-12-04)
+- `incoming/R-599/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 721 new, 0 identical, 32 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 85 new, 0 identical, 0 differing, 2 squads unioned
+- `seasons/1933-34/squads.json`: 85 new, 0 identical, 0 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alec-reid-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-dexter-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-hasson-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-mcnaughton-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-moralee-afc-bournemouth-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-eden-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-mckinlay-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-porter-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-bauld-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-farrell-brighton-and-hove-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `daniel-cassidy-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dave-walker-brighton-and-hove-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-byrne-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eugene-ocallaghan-tottenham-hotspur-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gavin-nisbet-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-anderson-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-henderson-barnsley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-rounce-queens-park-rangers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hal-tate-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-marsden-brighton-and-hove-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-hayward-afc-bournemouth-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-russell-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-horton-charlton-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jim-hammond-fulham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johnny-price-fulham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ken-gunn-swansea-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `len-hargreaves-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `les-vernon-bury-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `matt-gray-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-mcsevich-afc-bournemouth-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-graham-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-lake-coventry-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
