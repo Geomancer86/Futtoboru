@@ -131,9 +131,10 @@ public class DesktopLauncher {
             Log.info(Log.SYSTEM_INIT, "DesktopLauncher", "borderless fullscreen " + display.width + "x" + display.height);
         }
 
-        // TODO: set Futtoboru icon
-//        configuration.setWindowIcon("libgdx128.png", "libgdx64.png", "libgdx32.png", "libgdx16.png");
-        
+        // window and taskbar icon (original art, tools/art/make_icon.py); largest first, GLFW picks the best fit
+        configuration.setWindowIcon(com.badlogic.gdx.Files.FileType.Internal, "icon/icon-256.png", "icon/icon-128.png",
+                "icon/icon-64.png", "icon/icon-48.png", "icon/icon-32.png", "icon/icon-16.png");
+
         //
         return configuration;
     }
