@@ -1283,3 +1283,4 @@
 - 2026-12-04 · MERGE (research) · R-600 @ e8dfe460 · 992 men 1934-36 (validate 0 errors, age check 0); branch deleted (D49). R-709 queued (R-703 bugs).
 - 2026-12-04 · MERGE (research) · R-601 @ 0525db8b · 885 men 1936-38 (validate 0 errors, age check 0); branch deleted (D49). Pack E squad batches closed (D61).
 - 2026-12-04 · MERGE (research) · R-701 (positions 319 rows), R-702 (evidence 337 rows, restored after a fold collapse; staging.py key_of fixed + test), R-703 (ground history 58 rows) · branches deleted (D49).
+- 2026-12-04 · MERGE (research) · R-704 @ 67e63df4 · 23 money rows 1888-99 (placed directly; validate 0 errors); branch deleted (D49). CLAIM R-709 ground fixes.
