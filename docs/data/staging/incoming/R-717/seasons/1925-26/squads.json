@@ -1,0 +1,34 @@
+[
+ {
+  "club": "aberdare-athletic",
+  "players": [
+   "david-james-1899",
+   "john-richard-smith-1898",
+   "william-taylor-1898"
+  ]
+ },
+ {
+  "club": "merthyr-town",
+  "players": [
+   "thomas-potter-smith-1901"
+  ]
+ },
+ {
+  "club": "newport-county",
+  "players": [
+   "francis-edward-taylor-1901"
+  ]
+ },
+ {
+  "club": "queens-park-rangers",
+  "players": [
+   "john-paterson-1897"
+  ]
+ },
+ {
+  "club": "coventry-city",
+  "players": [
+   "norman-findlay-1890"
+  ]
+ }
+]

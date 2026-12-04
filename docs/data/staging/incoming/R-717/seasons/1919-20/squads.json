@@ -1,0 +1,45 @@
+[
+ {
+  "club": "notts-county",
+  "players": [
+   "ralph-vincent-hoten-1896",
+   "horace-cope-1899"
+  ]
+ },
+ {
+  "club": "derby-county",
+  "players": [
+   "frederic-julian-howard-1895",
+   "blakey-martin-1891",
+   "james-moore-1889"
+  ]
+ },
+ {
+  "club": "preston-north-end",
+  "players": [
+   "james-miller-1889",
+   "arthur-rosbotham-1892",
+   "george-daniels-1898",
+   "william-clifton-1865"
+  ]
+ },
+ {
+  "club": "bradford-park-avenue",
+  "players": [
+   "george-lisle-crowther-1892"
+  ]
+ },
+ {
+  "club": "oldham-athletic",
+  "players": [
+   "elliot-pilkington-1865",
+   "peter-bell-oldham-athletic-1865"
+  ]
+ },
+ {
+  "club": "everton",
+  "players": [
+   "joe-donnachie-1882"
+  ]
+ }
+]
