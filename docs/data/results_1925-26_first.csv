@@ -1,48 +1,48 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,ardwick,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,burnley,8,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,bury,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,everton,4,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,huddersfield-town,1,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,leicester-fosse,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,royal-arsenal,2,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,small-heath,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,ardwick,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,burnley,10,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,cardiff-city,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,aston-villa,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackburn-rovers,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-10,ardwick,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1925-26/
+1926-03-17,ardwick,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-03-29,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-10-24,ardwick,burnley,8,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-26,ardwick,bury,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-08-29,ardwick,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-09-19,ardwick,everton,4,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-02-06,ardwick,huddersfield-town,1,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-04-27,ardwick,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-05,ardwick,leicester-fosse,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-02-27,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-19,ardwick,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-09-12,ardwick,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-11-21,ardwick,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-11-07,ardwick,royal-arsenal,2,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1925-26/
+1925-11-04,ardwick,sheffield-united,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-04-02,ardwick,small-heath,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-10-03,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-01-16,ardwick,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-01-01,ardwick,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-03-13,ardwick,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-11-28,aston-villa,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1925-26/
+1925-12-12,aston-villa,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-04-26,aston-villa,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-08-29,aston-villa,burnley,10,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-03-06,aston-villa,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-10-31,aston-villa,cardiff-city,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-04-03,aston-villa,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-11-14,aston-villa,huddersfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-02-03,aston-villa,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-03-10,aston-villa,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-04-06,aston-villa,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-09-12,aston-villa,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-09-07,aston-villa,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season date:https://www.thevillablog.co.uk/results/1925-26/
+1925-09-26,aston-villa,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-04-02,aston-villa,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/ date:https://www.dailyafc.com/results/1925-26/
+1926-03-20,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-10-17,aston-villa,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-10-05,aston-villa,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-04-17,aston-villa,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1926-02-13,aston-villa,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-12-26,aston-villa,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
+1925-10-10,blackburn-rovers,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-04-24,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,blackburn-rovers,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,burnley,6,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -53,17 +53,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackburn-rovers,newton-heath,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-10,blackburn-rovers,newton-heath,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,blackburn-rovers,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,blackburn-rovers,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-11-21,blackburn-rovers,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,blackburn-rovers,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,small-heath,4,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,tottenham-hotspur,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,blackburn-rovers,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bolton-wanderers,ardwick,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bolton-wanderers,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-11-14,bolton-wanderers,ardwick,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-09-19,bolton-wanderers,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,bolton-wanderers,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,burnley,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -74,17 +74,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bolton-wanderers,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-03-17,bolton-wanderers,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,bolton-wanderers,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bolton-wanderers,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-28,bolton-wanderers,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,bolton-wanderers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,small-heath,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bolton-wanderers,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burnley,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burnley,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-06,burnley,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-01-02,burnley,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,burnley,blackburn-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -95,17 +95,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burnley,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burnley,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-06,burnley,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,burnley,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,burnley,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-19,burnley,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,burnley,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,tottenham-hotspur,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,west-bromwich-albion,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,burnley,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bury,ardwick,6,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bury,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-25,bury,ardwick,6,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-10-24,bury,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,bury,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,bolton-wanderers,0,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,burnley,8,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -116,17 +116,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bury,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-11-21,bury,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,bury,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,bury,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-03-27,bury,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,bury,sheffield-united,7,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,bury,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,cardiff-city,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,cardiff-city,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-01-02,cardiff-city,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-03-13,cardiff-city,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,cardiff-city,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,burnley,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -137,17 +137,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,cardiff-city,leicester-fosse,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,cardiff-city,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-24,cardiff-city,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,cardiff-city,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,cardiff-city,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-27,cardiff-city,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,cardiff-city,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,cardiff-city,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,everton,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,everton,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-10,everton,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-11-21,everton,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,everton,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -158,17 +158,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,everton,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,everton,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-11-07,everton,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,everton,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,everton,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-03-13,everton,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,everton,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,everton,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,huddersfield-town,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,huddersfield-town,aston-villa,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-26,huddersfield-town,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-03-27,huddersfield-town,aston-villa,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,huddersfield-town,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -179,17 +179,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,huddersfield-town,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,huddersfield-town,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-03-13,huddersfield-town,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,huddersfield-town,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,huddersfield-town,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-05,huddersfield-town,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,huddersfield-town,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,huddersfield-town,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leeds-united,ardwick,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leeds-united,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-12,leeds-united,ardwick,3,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-09-05,leeds-united,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,leeds-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -200,17 +200,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leeds-united,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leeds-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-03,leeds-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,leeds-united,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leeds-united,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-06,leeds-united,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,leeds-united,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,tottenham-hotspur,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leeds-united,west-ham-united,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leicester-fosse,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leicester-fosse,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-17,leicester-fosse,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-10-10,leicester-fosse,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,leicester-fosse,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,bolton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -221,17 +221,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leicester-fosse,leeds-united,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leicester-fosse,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-28,leicester-fosse,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,leicester-fosse,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,leicester-fosse,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-07,leicester-fosse,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,leicester-fosse,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,tottenham-hotspur,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,leicester-fosse,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,liverpool,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,liverpool,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-17,liverpool,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-01-01,liverpool,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,liverpool,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -242,17 +242,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,liverpool,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,leicester-fosse,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,newcastle-united,6,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,liverpool,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-19,liverpool,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,liverpool,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,liverpool,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-01-23,liverpool,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,liverpool,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,liverpool,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newcastle-united,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newcastle-united,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-05-01,newcastle-united,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-01-23,newcastle-united,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,newcastle-united,blackburn-rovers,1,7,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,bolton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -263,38 +263,38 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,newcastle-united,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newcastle-united,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-14,newcastle-united,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,newcastle-united,notts-county,6,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newcastle-united,royal-arsenal,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-03,newcastle-united,royal-arsenal,7,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,newcastle-united,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,newcastle-united,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,ardwick,1,6,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,burnley,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,cardiff-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,sunderland,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,newton-heath,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,notts-county,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,notts-county,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-01-23,newton-heath,ardwick,1,6,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-09-02,newton-heath,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season date:https://www.thevillablog.co.uk/results/1925-26/
+1925-11-28,newton-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-12-25,newton-heath,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-09-26,newton-heath,burnley,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-04-03,newton-heath,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-04-28,newton-heath,cardiff-city,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-03-20,newton-heath,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-10-31,newton-heath,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-02-13,newton-heath,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-09-16,newton-heath,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-03-10,newton-heath,liverpool,3,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-10-10,newton-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-04-05,newton-heath,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-09-05,newton-heath,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season date:https://www.dailyafc.com/results/1925-26/
+1925-12-12,newton-heath,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-11-14,newton-heath,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-04-21,newton-heath,sunderland,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-10-17,newton-heath,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-05-01,newton-heath,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-01-02,newton-heath,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1926-04-03,notts-county,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-02-06,notts-county,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,notts-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -306,37 +306,37 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,notts-county,newton-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,notts-county,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-02,notts-county,newton-heath,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
+1925-12-26,notts-county,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,notts-county,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,tottenham-hotspur,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,notts-county,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,bury,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,cardiff-city,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,royal-arsenal,west-ham-united,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-united,ardwick,8,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-03-20,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1925-26/
+1926-04-05,royal-arsenal,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/ date:https://www.dailyafc.com/results/1925-26/
+1926-04-03,royal-arsenal,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-10-10,royal-arsenal,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-02-03,royal-arsenal,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-11-14,royal-arsenal,bury,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-10-17,royal-arsenal,cardiff-city,5,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-10-31,royal-arsenal,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-04-17,royal-arsenal,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-09-26,royal-arsenal,leeds-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-08-31,royal-arsenal,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-09-12,royal-arsenal,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-02-13,royal-arsenal,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-01-16,royal-arsenal,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season date:https://www.dailyafc.com/results/1925-26/
+1925-12-25,royal-arsenal,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-03-17,royal-arsenal,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1926-05-01,royal-arsenal,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-11-28,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-08-29,royal-arsenal,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-12-12,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-09-21,royal-arsenal,west-ham-united,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
+1925-10-26,sheffield-united,ardwick,8,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-11-07,sheffield-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,burnley,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -348,16 +348,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,leicester-fosse,2,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,newcastle-united,4,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-24,sheffield-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,sheffield-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sheffield-united,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-24,sheffield-united,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,sheffield-united,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,tottenham-hotspur,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sheffield-united,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,small-heath,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,small-heath,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-08-31,small-heath,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1926-02-27,small-heath,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,burnley,1,7,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -369,16 +369,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,small-heath,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,small-heath,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-19,small-heath,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,small-heath,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,small-heath,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-19,small-heath,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,small-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,small-heath,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sunderland,ardwick,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sunderland,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-13,sunderland,ardwick,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-19,sunderland,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,sunderland,blackburn-rovers,6,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -390,16 +390,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sunderland,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sunderland,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-05,sunderland,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,sunderland,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,sunderland,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-10,sunderland,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,sunderland,sheffield-united,6,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,sunderland,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tottenham-hotspur,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tottenham-hotspur,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-05,tottenham-hotspur,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-05,tottenham-hotspur,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,tottenham-hotspur,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -411,16 +411,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,tottenham-hotspur,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tottenham-hotspur,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-02-27,tottenham-hotspur,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,tottenham-hotspur,notts-county,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,tottenham-hotspur,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-01-02,tottenham-hotspur,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,tottenham-hotspur,sheffield-united,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,tottenham-hotspur,west-ham-united,4,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-bromwich-albion,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-bromwich-albion,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-09-23,west-bromwich-albion,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-10-03,west-bromwich-albion,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,west-bromwich-albion,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,bolton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,burnley,5,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -432,16 +432,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-bromwich-albion,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-12-19,west-bromwich-albion,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,west-bromwich-albion,notts-county,4,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-bromwich-albion,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1926-04-24,west-bromwich-albion,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,west-bromwich-albion,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,sunderland,2,5,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-bromwich-albion,west-ham-united,7,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-ham-united,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-ham-united,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-31,west-ham-united,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season
+1925-12-25,west-ham-united,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.thevillablog.co.uk/results/1925-26/
 ,west-ham-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,bolton-wanderers,6,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
@@ -453,9 +453,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-ham-united,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-ham-united,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-08-29,west-ham-united,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_United_F.C._season
 ,west-ham-united,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
-,west-ham-united,royal-arsenal,0,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-10-05,west-ham-united,royal-arsenal,0,4,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League date:https://www.dailyafc.com/results/1925-26/
 ,west-ham-united,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
 ,west-ham-united,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
