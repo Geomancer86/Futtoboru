@@ -87,6 +87,17 @@ public class Club implements Serializable {
     private List<Tactic> tactics = new ArrayList<>();
     /** TAC-01: the id of the library tactic in force on the standing sheet; null = none chosen. Optional in saves. */
     private String activeTacticId;
+    /**
+     * TAC-11: the library id of the club's identity (its usual way of playing, {@code engine.team.AiTactics}); null =
+     * none (the committee re-picks shape and style every match). Optional in saves.
+     */
+    private String identityTacticId;
+    /** TAC-11: "sourced" (from evidence, tactics/identities.json) or "derived" (from the eleven). Optional. */
+    private String identityBasis;
+    /** TAC-11: when the club last gave up its passing game after a poor run (null: never). Optional. */
+    private java.time.LocalDateTime identityChanged;
+    /** TAC-11: the passing step it gave up then (for the papers' line). Optional. */
+    private String identityGivenUp;
 
     /** RES-01: the second eleven's last matches, newest last (a few only). Optional in saves. */
     private List<ReserveResult> reserveResults = new ArrayList<>();
@@ -397,6 +408,38 @@ public class Club implements Serializable {
 
     public void setActiveTacticId(String activeTacticId) {
         this.activeTacticId = activeTacticId;
+    }
+
+    public String getIdentityTacticId() {
+        return identityTacticId;
+    }
+
+    public void setIdentityTacticId(String identityTacticId) {
+        this.identityTacticId = identityTacticId;
+    }
+
+    public String getIdentityBasis() {
+        return identityBasis;
+    }
+
+    public void setIdentityBasis(String identityBasis) {
+        this.identityBasis = identityBasis;
+    }
+
+    public java.time.LocalDateTime getIdentityChanged() {
+        return identityChanged;
+    }
+
+    public void setIdentityChanged(java.time.LocalDateTime identityChanged) {
+        this.identityChanged = identityChanged;
+    }
+
+    public String getIdentityGivenUp() {
+        return identityGivenUp;
+    }
+
+    public void setIdentityGivenUp(String identityGivenUp) {
+        this.identityGivenUp = identityGivenUp;
     }
 
     /** RES-01: the player's second-eleven sheet, null when the committee picks it. */

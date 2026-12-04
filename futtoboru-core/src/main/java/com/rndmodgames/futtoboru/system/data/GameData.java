@@ -1163,8 +1163,8 @@ public class GameData {
             if (f.equals("engine/ticks.json") || f.equals("engine/brains.json") || f.startsWith("engine/trees/")) {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
-            if (f.equals("tactics/options.json")) {
-                continue; // TAC-01 tactics catalogue (engine.tactics.TacticCatalogue); validate.py
+            if (f.equals("tactics/options.json") || f.equals("tactics/identities.json")) {
+                continue; // TAC-01 catalogue (TacticCatalogue), TAC-11 club identities (ClubIdentities); validate.py
             }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);

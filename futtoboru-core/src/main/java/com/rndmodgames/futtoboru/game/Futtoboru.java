@@ -673,6 +673,8 @@ public class Futtoboru extends Game {
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(loaded, randomOf(this));
         // TAC-10: a career from before the ledger gets one from the matches that still hold their sheets
         com.rndmodgames.futtoboru.engine.report.TacticLedger.backfill(loaded, randomOf(this));
+        // TAC-11: an AI club without an identity (an older save) gets its usual way of playing (no dice)
+        com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(loaded);
         this.jobManager = null;
         this.clubStaffManager = null;
         initializeJobSystem();

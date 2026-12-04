@@ -88,3 +88,49 @@ def test_a_counter_between_defaults_is_an_error(pack):
 def test_a_gated_default_is_an_error(pack):
     errors = edit(pack, lambda d: step(d, "rushKeeper", "atCorners").update(untilSeason=1892))
     assert any("default step cannot be era-gated" in e for e in errors)
+
+
+# ---------------------------------------------------------------------------------------------- TAC-11 identities
+
+IDS = Path("core") / "tactics" / "identities.json"
+
+
+def edit_ids(pack, change):
+    f = pack / IDS
+    data = json.loads(f.read_text(encoding="utf-8"))
+    change(data)
+    f.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    return validate.validate(pack).errors
+
+
+def entry(data, club):
+    return next(c for c in data["clubs"] if c["club"] == club)
+
+
+def test_shipped_identities_cover_every_core_club_and_preston_is_sourced():
+    data = json.loads((ROOT / IDS).read_text(encoding="utf-8"))
+    clubs = json.loads((ROOT / "core" / "clubs.json").read_text(encoding="utf-8"))
+    assert {c["club"] for c in data["clubs"]} == {c["id"] for c in clubs}
+    preston = entry(data, "preston-north-end")
+    assert preston["basis"] == "sourced" and preston["settings"]["passing"] == "combination"
+    assert entry(data, "everton")["settings"]["passing"] == "longShort"
+
+
+def test_an_identity_step_must_exist_in_the_catalogue(pack):
+    errors = edit_ids(pack, lambda d: entry(d, "bootle")["settings"].update(passing="tikiTaka"))
+    assert any("unknown step `tikiTaka`" in e for e in errors)
+
+
+def test_a_sourced_identity_needs_a_source(pack):
+    errors = edit_ids(pack, lambda d: entry(d, "bootle").pop("source"))
+    assert any("`source` must be" in e for e in errors)
+
+
+def test_a_derived_identity_has_no_steps(pack):
+    errors = edit_ids(pack, lambda d: entry(d, "stoke").update(settings={"passing": "dribbling"}))
+    assert any("derived identity has no `settings`" in e for e in errors)
+
+
+def test_an_identity_names_a_real_club(pack):
+    errors = edit_ids(pack, lambda d: d["clubs"].append({"club": "real-madrid", "basis": "derived"}))
+    assert any("real-madrid" in e for e in errors)
