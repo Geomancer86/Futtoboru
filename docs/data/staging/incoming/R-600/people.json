@@ -315,7 +315,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at leicester-fosse in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -364,7 +365,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at leicester-fosse in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -1783,7 +1785,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -1795,7 +1798,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -1807,7 +1811,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -1869,7 +1874,8 @@
     "confidence": "unverified",
     "sources": [
       "https://bounder.friardale.co.uk/Results/1934.htm",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth 1909-10-09 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -1881,7 +1887,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -1905,7 +1912,20 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://bounder.friardale.co.uk/Results/1934.htm"
+      "https://bounder.friardale.co.uk/Results/1934.htm",
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-martin-luton-town-1865",
+    "firstName": "George",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -5253,7 +5273,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5941"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5941",
+      "https://en.wikipedia.org/wiki/List_of_Reading_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at reading in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -5502,6 +5523,18 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5943"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at doncaster-rovers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ike-tate-doncaster-rovers-1865",
+    "firstName": "Ike",
+    "lastName": "Tate",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at doncaster-rovers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -6140,7 +6173,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964",
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -6152,7 +6186,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964",
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -6164,7 +6199,8 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5964",
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -6203,6 +6239,42 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth 1912-07-10 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-olsen-swansea-town-1865",
+    "firstName": "Tommy",
+    "lastName": "Olsen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tudor-martin-swansea-town-1865",
+    "firstName": "Tudor",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reuben-simons-swansea-town-1865",
+    "firstName": "Reuben",
+    "lastName": "Simons",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "jack-moody-chesterfield-fc-1865",
@@ -6721,6 +6793,18 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bradford-park-avenue in 1934-35; birth 1911-02-05 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "bob-danskin-bradford-park-avenue-1865",
+    "firstName": "Bob",
+    "lastName": "Danskin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bradford_(Park_Avenue)_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bradford-park-avenue in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "adam-mitchell-1908",
     "firstName": "Adam",
     "lastName": "Mitchell",
@@ -6937,6 +7021,90 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth 1915-02-10 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "arthur-eggleston-bury-1865",
+    "firstName": "Arthur",
+    "lastName": "Eggleston",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-whitfield-bury-1865",
+    "firstName": "Billy",
+    "lastName": "Whitfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-gemmell-bury-1865",
+    "firstName": "Jimmy",
+    "lastName": "Gemmell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "willie-chalmers-bury-1865",
+    "firstName": "Willie",
+    "lastName": "Chalmers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-matthewson-bury-1865",
+    "firstName": "George",
+    "lastName": "Matthewson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-bell-bury-1865",
+    "firstName": "Andy",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "davy-jones-bury-1865",
+    "firstName": "Davy",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "david-jones-1914",
     "firstName": "David",
     "lastName": "Jones",
@@ -6981,7 +7149,8 @@
     "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://bounder.friardale.co.uk/Results/1935.htm"
+      "https://bounder.friardale.co.uk/Results/1935.htm",
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at charlton-athletic in 1934-35; birth 1910-09-08 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -7161,7 +7330,8 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at coventry-city in 1934-35; birth 1912-06-09 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -7176,6 +7346,30 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at coventry-city in 1934-35; birth 1911-06-30 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-lake-coventry-city-1865",
+    "firstName": "William",
+    "lastName": "Lake",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at coventry-city in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-mason-coventry-city-1865",
+    "firstName": "George",
+    "lastName": "Mason",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at coventry-city in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "bob-bigg-1911",
@@ -7257,7 +7451,8 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth 1910-10-04 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -7274,6 +7469,108 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth 1910-10-08 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "johnny-price-fulham-1865",
+    "firstName": "Johnny",
+    "lastName": "Price",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-hammond-fulham-1865",
+    "firstName": "Jim",
+    "lastName": "Hammond",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "syd-gibbons-fulham-1865",
+    "firstName": "Syd",
+    "lastName": "Gibbons",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-hindson-fulham-1865",
+    "firstName": "Jimmy",
+    "lastName": "Hindson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-tootill-fulham-1865",
+    "firstName": "Alf",
+    "lastName": "Tootill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-tompkins-fulham-1865",
+    "firstName": "Jimmy",
+    "lastName": "Tompkins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "johnny-arnold-fulham-1865",
+    "firstName": "Johnny",
+    "lastName": "Arnold",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "mike-keeping-fulham-1865",
+    "firstName": "Mike",
+    "lastName": "Keeping",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players",
+      "https://bounder.friardale.co.uk/Results/1935.htm"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "harry-randle-1906",
     "firstName": "Harry",
     "lastName": "Randle",
@@ -7281,9 +7578,22 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at new-brompton in 1934-35; birth 1906-07-31 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-holland-new-brompton-1865",
+    "firstName": "Tom",
+    "lastName": "Holland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at new-brompton in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "cliff-hubbard-1911",
@@ -7344,6 +7654,18 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at hull-city in 1934-35; birth 1915-10-29 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "stanley-denby-hull-city-1865",
+    "firstName": "Stanley",
+    "lastName": "Denby",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at hull-city in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "billy-cairns-1912",
@@ -7437,9 +7759,46 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1934-35; birth 1914-01-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-cave-northampton-town-1865",
+    "firstName": "William",
+    "lastName": "Cave",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-riches-northampton-town-1865",
+    "firstName": "Len",
+    "lastName": "Riches",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "danny-tolland-northampton-town-1865",
+    "firstName": "Danny",
+    "lastName": "Tolland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "alf-worton-1914",
@@ -7515,6 +7874,30 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at norwich-city in 1934-35; birth 1910-08-24 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "billy-mckinlay-nottingham-forest-1865",
+    "firstName": "Billy",
+    "lastName": "McKinlay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at nottingham-forest in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-pugh-nottingham-forest-1865",
+    "firstName": "Bob",
+    "lastName": "Pugh",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at nottingham-forest in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "ernest-steele-1908",
     "firstName": "Ernest",
     "lastName": "Steele",
@@ -7571,10 +7954,37 @@
     "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players",
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1934-35; birth 1912-06-14 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "matt-gray-oldham-athletic-1865",
+    "firstName": "Matt",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players",
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-seymour-oldham-athletic-1865",
+    "firstName": "Tommy",
+    "lastName": "Seymour",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "sam-kirkwood-1910",
@@ -7599,6 +8009,66 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth 1902-10-09 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-barrie-queens-park-rangers-1865",
+    "firstName": "Walter",
+    "lastName": "Barrie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-blackman-queens-park-rangers-1865",
+    "firstName": "Jack",
+    "lastName": "Blackman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alec-farmer-queens-park-rangers-1865",
+    "firstName": "Alec",
+    "lastName": "Farmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-mason-queens-park-rangers-1865",
+    "firstName": "Bill",
+    "lastName": "Mason",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "richard-march-queens-park-rangers-1865",
+    "firstName": "Richard",
+    "lastName": "March",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "billy-boyd-1905",
@@ -7793,6 +8263,42 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swindon-town in 1934-35; birth 1914-04-14 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "harry-cousins-swindon-town-1865",
+    "firstName": "Harry",
+    "lastName": "Cousins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swindon-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-duckworth-swindon-town-1865",
+    "firstName": "Tom",
+    "lastName": "Duckworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swindon-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alan-fowler-swindon-town-1865",
+    "firstName": "Alan",
+    "lastName": "Fowler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swindon-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "albert-clarke-1916",
     "firstName": "Albert",
     "lastName": "Clarke",
@@ -7812,7 +8318,8 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth 1911-08-15 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -7829,6 +8336,66 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth 1911-01-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "lew-tapp-torquay-united-1865",
+    "firstName": "Lew",
+    "lastName": "Tapp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-maggs-torquay-united-1865",
+    "firstName": "Percy",
+    "lastName": "Maggs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "leslie-lievesley-torquay-united-1865",
+    "firstName": "Leslie",
+    "lastName": "Lievesley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-jones-torquay-united-1865",
+    "firstName": "Jack",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "morton-morgan-torquay-united-1865",
+    "firstName": "Morton",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at torquay-united in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "richard-twiss-1909",
     "firstName": "Richard",
     "lastName": "Twiss",
@@ -7839,6 +8406,78 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth 1909-11-11 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-moralee-afc-bournemouth-1865",
+    "firstName": "Bill",
+    "lastName": "Moralee",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alfie-white-afc-bournemouth-1865",
+    "firstName": "Alfie",
+    "lastName": "White",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-mellors-afc-bournemouth-1865",
+    "firstName": "Dick",
+    "lastName": "Mellors",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "eddie-parris-afc-bournemouth-1865",
+    "firstName": "Eddie",
+    "lastName": "Parris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-pincott-afc-bournemouth-1865",
+    "firstName": "Fred",
+    "lastName": "Pincott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "willie-smith-afc-bournemouth-1865",
+    "firstName": "Willie",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "george-summerbee-1914",
@@ -7863,6 +8502,102 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at aldershot in 1934-35; birth 1895-03-20 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bobby-farrell-brighton-and-hove-albion-1865",
+    "firstName": "Bobby",
+    "lastName": "Farrell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dave-walker-brighton-and-hove-albion-1865",
+    "firstName": "Dave",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-brett-brighton-and-hove-albion-1865",
+    "firstName": "Frank",
+    "lastName": "Brett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-king-brighton-and-hove-albion-1865",
+    "firstName": "Ernie",
+    "lastName": "King",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-martin-brighton-and-hove-albion-1865",
+    "firstName": "Ted",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-darling-brighton-and-hove-albion-1865",
+    "firstName": "Len",
+    "lastName": "Darling",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-thomson-brighton-and-hove-albion-1865",
+    "firstName": "Charlie",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-stevens-brighton-and-hove-albion-1865",
+    "firstName": "Jack",
+    "lastName": "Stevens",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "albert-banfield-1912",
@@ -9154,66 +9889,6 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at plymouth-argyle in 1935-36; birth 1911-01-29 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
-    "id": "alf-tootill-fulham-1865",
-    "firstName": "Alf",
-    "lastName": "Tootill",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "james-hindson-fulham-1865",
-    "firstName": "James",
-    "lastName": "Hindson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "mike-keeping-fulham-1865",
-    "firstName": "Mike",
-    "lastName": "Keeping",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "syd-gibbons-fulham-1865",
-    "firstName": "Syd",
-    "lastName": "Gibbons",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "jimmy-tompkins-fulham-1865",
-    "firstName": "Jimmy",
-    "lastName": "Tompkins",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "bert-worsley-1911",
     "firstName": "Bert",
     "lastName": "Worsley",
@@ -9222,7 +9897,8 @@
     "confidence": "unverified",
     "sources": [
       "https://bounder.friardale.co.uk/Results/1935.htm",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth 1911-09-20 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -9230,30 +9906,6 @@
     "id": "eddie-perry-fulham-1865",
     "firstName": "Eddie",
     "lastName": "Perry",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "jim-hammond-fulham-1865",
-    "firstName": "Jim",
-    "lastName": "Hammond",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1935.htm"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at fulham in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "johnny-arnold-fulham-1865",
-    "firstName": "Johnny",
-    "lastName": "Arnold",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -9734,7 +10386,8 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000",
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -9747,7 +10400,8 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000",
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -9812,20 +10466,8 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
-    ],
-    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "matt-gray-oldham-athletic-1865",
-    "firstName": "Matt",
-    "lastName": "Gray",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000",
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -9838,7 +10480,8 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
-      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+      "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000",
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -9865,6 +10508,18 @@
     "sources": [
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5978",
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6000"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-williamson-oldham-athletic-1865",
+    "firstName": "Tommy",
+    "lastName": "Williamson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at oldham-athletic in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -12094,7 +12749,8 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at coventry-city in 1935-36; birth 1915-05-14 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -12171,6 +12827,42 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1935-36; birth 1914-12-03 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "billy-thayne-northampton-town-1865",
+    "firstName": "Billy",
+    "lastName": "Thayne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-gormlie-northampton-town-1865",
+    "firstName": "Bill",
+    "lastName": "Gormlie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sid-russell-northampton-town-1865",
+    "firstName": "Sid",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "dennis-roberts-1918",
     "firstName": "Dennis",
     "lastName": "Roberts",
@@ -12226,7 +12918,8 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1935-36; birth 1910-10-11 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
@@ -12327,6 +13020,18 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1935-36; birth 1917-01-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "joe-riley-afc-bournemouth-1865",
+    "firstName": "Joe",
+    "lastName": "Riley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "andy-love-1905",
     "firstName": "Andy",
     "lastName": "Love",
@@ -12349,6 +13054,18 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1935-36; birth 1910-04-28 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-marriott-brighton-and-hove-albion-1865",
+    "firstName": "Ernie",
+    "lastName": "Marriott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at brighton-and-hove-albion in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "francis-mcgurk-1909",
@@ -12423,6 +13140,30 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1935-36; birth 1911-04-08 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
+    "id": "john-finlayson-luton-town-1865",
+    "firstName": "John",
+    "lastName": "Finlayson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-nelson-luton-town-1865",
+    "firstName": "Jack",
+    "lastName": "Nelson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at luton-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "fred-briggs-1908",
     "firstName": "Fred",
     "lastName": "Briggs",
@@ -12445,6 +13186,18 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1935-36; birth 1915-08-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "stan-moore-swansea-town-1865",
+    "firstName": "Stan",
+    "lastName": "Moore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
+    ],
+    "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
     "id": "albert-hall-1918",

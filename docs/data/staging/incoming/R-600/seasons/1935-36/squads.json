@@ -25,7 +25,14 @@
       "george-bellis-1904",
       "george-farrow-1913",
       "richard-twiss-1909",
-      "wally-akers-1917"
+      "wally-akers-1917",
+      "bill-moralee-afc-bournemouth-1865",
+      "alfie-white-afc-bournemouth-1865",
+      "dick-mellors-afc-bournemouth-1865",
+      "eddie-parris-afc-bournemouth-1865",
+      "fred-pincott-afc-bournemouth-1865",
+      "willie-smith-afc-bournemouth-1865",
+      "joe-riley-afc-bournemouth-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -269,7 +276,15 @@
       "alec-law-1910",
       "bert-stephens-1909",
       "oliver-brown-1908",
-      "tommy-prest-1908"
+      "tommy-prest-1908",
+      "bobby-farrell-brighton-and-hove-albion-1865",
+      "dave-walker-brighton-and-hove-albion-1865",
+      "ernie-king-brighton-and-hove-albion-1865",
+      "ted-martin-brighton-and-hove-albion-1865",
+      "len-darling-brighton-and-hove-albion-1865",
+      "charlie-thomson-brighton-and-hove-albion-1865",
+      "jack-stevens-brighton-and-hove-albion-1865",
+      "ernie-marriott-brighton-and-hove-albion-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -372,8 +387,14 @@
       "ralph-evans-1915",
       "sam-earl-1915",
       "tommy-chester-1907",
-      "william-chalmers-1907",
-      "william-graham-1914"
+      "william-graham-1914",
+      "jimmy-porter-bury-1865",
+      "billy-whitfield-bury-1865",
+      "jimmy-gemmell-bury-1865",
+      "willie-chalmers-bury-1865",
+      "george-matthewson-bury-1865",
+      "andy-bell-bury-1865",
+      "davy-jones-bury-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -516,7 +537,9 @@
       "clarrie-bourton-1908",
       "ernie-curtis-1907",
       "george-mcnestry-1908",
-      "leslie-jones-1911"
+      "leslie-jones-1911",
+      "william-lake-coventry-city-1865",
+      "george-mason-coventry-city-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -650,7 +673,6 @@
     "club": "fulham",
     "players": [
       "alf-tootill-fulham-1865",
-      "james-hindson-fulham-1865",
       "mike-keeping-fulham-1865",
       "bert-barrett-fulham-1865",
       "syd-gibbons-fulham-1865",
@@ -669,7 +691,9 @@
       "joe-birch-1904",
       "maurice-edelston-1918",
       "tommy-burdett-1915",
-      "william-price-1903"
+      "william-price-1903",
+      "johnny-price-fulham-1865",
+      "jimmy-hindson-fulham-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -766,7 +790,8 @@
       "george-maddison-1902",
       "jack-acquroff-1911",
       "john-quantick-1909",
-      "leo-dunne-1908"
+      "leo-dunne-1908",
+      "stanley-denby-hull-city-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -800,7 +825,9 @@
       "joe-calvert-1907",
       "percy-grosvenor-1911",
       "roger-heywood-1909",
-      "tony-carroll-1906"
+      "tony-carroll-1906",
+      "arthur-maw-leicester-fosse-1865",
+      "fred-sharman-leicester-fosse-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -856,7 +883,15 @@
       "henry-kingham-1904",
       "jack-hodge-1906",
       "joe-payne-1914",
-      "wilf-crompton-luton-town-1865"
+      "wilf-crompton-luton-town-1865",
+      "hugh-mcginnigle-luton-town-1865",
+      "tom-mackey-luton-town-1865",
+      "george-martin-luton-town-1865",
+      "joe-coen-luton-town-1865",
+      "tom-smith-luton-town-1865",
+      "george-stephenson-luton-town-1865",
+      "john-finlayson-luton-town-1865",
+      "jack-nelson-luton-town-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -946,7 +981,8 @@
       "george-ballsom-1912",
       "george-tadman-1914",
       "harry-randle-1906",
-      "jimmy-watson-1914"
+      "jimmy-watson-1914",
+      "tom-holland-new-brompton-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1021,7 +1057,13 @@
       "jack-billingham-1914",
       "james-mcguire-1911",
       "tommy-bell-1906",
-      "tommy-robinson-1909"
+      "tommy-robinson-1909",
+      "william-cave-northampton-town-1865",
+      "len-riches-northampton-town-1865",
+      "danny-tolland-northampton-town-1865",
+      "billy-thayne-northampton-town-1865",
+      "bill-gormlie-northampton-town-1865",
+      "sid-russell-northampton-town-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1058,7 +1100,9 @@
       "harry-smith-1908",
       "jimmy-barrington-1901",
       "johnny-dent-1903",
-      "oswald-bowden-1912"
+      "oswald-bowden-1912",
+      "billy-mckinlay-nottingham-forest-1865",
+      "bob-pugh-nottingham-forest-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1094,7 +1138,9 @@
       "tommy-davis-oldham-athletic-1865",
       "fred-leedham-oldham-athletic-1865",
       "bill-ridding-1911",
-      "jack-shaw-1916"
+      "jack-shaw-1916",
+      "tommy-seymour-oldham-athletic-1865",
+      "tommy-williamson-oldham-athletic-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1185,7 +1231,11 @@
       "johnny-rowe-1907",
       "peter-molloy-1909",
       "samuel-abel-1908",
-      "tommy-cheetham-1910"
+      "tommy-cheetham-1910",
+      "walter-barrie-queens-park-rangers-1865",
+      "alec-farmer-queens-park-rangers-1865",
+      "bill-mason-queens-park-rangers-1865",
+      "richard-march-queens-park-rangers-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1196,7 +1246,8 @@
       "fred-briggs-1908",
       "johnny-mapson-1917",
       "tommy-tait-1908",
-      "william-robertson-1907"
+      "william-robertson-1907",
+      "billy-wright-reading-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1484,7 +1535,15 @@
       "john-harris-1917",
       "tom-emanuel-1915",
       "walter-bussey-1904",
-      "wilfred-milne-1899"
+      "wilfred-milne-1899",
+      "sid-lawrence-swansea-town-1865",
+      "joe-lloyd-swansea-town-1865",
+      "harry-hanford-1907",
+      "tommy-olsen-swansea-town-1865",
+      "jack-warner-swansea-town-1865",
+      "stan-moore-swansea-town-1865",
+      "tudor-martin-swansea-town-1865",
+      "reuben-simons-swansea-town-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1492,7 +1551,10 @@
     "club": "swindon-town",
     "players": [
       "frank-peters-1910",
-      "stan-wilcockson-1905"
+      "stan-wilcockson-1905",
+      "harry-cousins-swindon-town-1865",
+      "tom-duckworth-swindon-town-1865",
+      "alan-fowler-swindon-town-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
@@ -1503,7 +1565,12 @@
       "albert-hutchinson-1910",
       "fred-beedall-1911",
       "george-daniels-1912",
-      "phil-joslin-1916"
+      "phil-joslin-1916",
+      "lew-tapp-torquay-united-1865",
+      "percy-maggs-torquay-united-1865",
+      "leslie-lievesley-torquay-united-1865",
+      "jack-jones-torquay-united-1865",
+      "morton-morgan-torquay-united-1865"
     ],
     "notes": "R-600: men placed here by a printed full name with this club and season (XI or season squad) or a Wikidata/Wikipedia span covering the season; not the whole squad."
   },
