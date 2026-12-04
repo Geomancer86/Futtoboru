@@ -19,6 +19,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-R1: D61 F8 realism suite (pushed e59b76d4e, merge held until develop is green; D60 PM merges it in its first batch): CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
 | RULE-DIV: D61 F6: league.divisions / league.promotion read as the one source where SecondDivision/TestMatches use other params (1892 two divisions, 1898 automatic promotion); both engines unaffected | WORKSTATION | `ws/RULE-DIV` | 2026-12-04 |
 | WORLD-D: D61 Q-2 / F9 design: docs/design/WORLD_SETTINGS.md (Historical / Living History / Sandbox, activation classes read at load, world pressures, meetings that vote V-class rules, cards) | WORKSTATION | `ws/WORLD-D` | 2026-12-04 |
+| TR-IND (D60 P5): individual training on the TR-2 grid — a man's own work for N weeks (sprints, ball practice, rest a weak leg, walking cure), forecast in words + stars, limits; AI the same | BOOK3PRO | `b3/TR-IND` | 2026-12-04 |
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
