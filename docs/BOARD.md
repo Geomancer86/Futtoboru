@@ -34,8 +34,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UX-02: D60 P4: sortable/filterable table helper, wired to the main list screens | WORKSTATION | `ws/UX-02` | 2026-12-04 |
 | RIV-01: D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same | WORKSTATION | `ws/RIV-01` | 2026-12-04 |
 | STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
-| TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
-| ES-USTED (D60 P8): Spanish register pass — usted for letters, committee, press, officials; tú between players; accents fixed; a register test | BOOK3PRO | `b3/ES-USTED` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

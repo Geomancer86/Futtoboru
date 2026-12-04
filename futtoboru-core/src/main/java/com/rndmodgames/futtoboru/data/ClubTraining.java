@@ -43,6 +43,14 @@ public class ClubTraining implements Serializable {
     private Long profileTrainer;
     /** TR-6a: pence the club has spent on training (regimes and weeks away) since the game began (optional). */
     private Long spentPence;
+    /**
+     * TR-2: the standing week grid when it holds more than {@link #days} (afternoons, paces of a cell's own); null =
+     * the single-session week of {@link #days} (optional: an older save trains to its template's grid).
+     */
+    private TrainingGrid grid;
+    /** TR-2: a grid for one week only (the Monday it is for); afterwards the standing week again (optional). */
+    private TrainingGrid weekGrid;
+    private LocalDateTime weekGridStart;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -198,6 +206,31 @@ public class ClubTraining implements Serializable {
             rivalNewsSeen = new java.util.HashMap<>();
         }
         rivalNewsSeen.put(String.valueOf(clubId), day.toString());
+    }
+
+    /** @return TR-2: the standing grid with afternoons or paces of its own, or null (the single-session week) */
+    public TrainingGrid getGrid() {
+        return grid;
+    }
+
+    public void setGrid(TrainingGrid grid) {
+        this.grid = grid;
+    }
+
+    /** @return TR-2: the one-week grid, or null */
+    public TrainingGrid getWeekGrid() {
+        return weekGrid;
+    }
+
+    /** @return the Monday the one-week grid is for, or null */
+    public LocalDateTime getWeekGridStart() {
+        return weekGridStart;
+    }
+
+    /** TR-2: a grid for the week starting {@code weekStart} only (null grid: none). */
+    public void setWeekGrid(TrainingGrid grid, LocalDateTime weekStart) {
+        this.weekGrid = grid;
+        this.weekGridStart = grid != null ? weekStart : null;
     }
 
     /** @return pence spent on training since the game began */

@@ -1065,7 +1065,7 @@ TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "
 TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
 
 
-TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
+TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles", "grid")
 
 
 def check_training_tuning(data, where: str, rep: Report):

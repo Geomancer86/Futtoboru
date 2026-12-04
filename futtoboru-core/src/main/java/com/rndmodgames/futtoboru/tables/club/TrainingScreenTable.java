@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.ClubTraining;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.SpecialTrainingWeek;
+import com.rndmodgames.futtoboru.data.TrainingGrid;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.data.jobs.TrainerSearch;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.MethodArrivals;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
+import com.rndmodgames.futtoboru.engine.training.TrainingGrids;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -47,7 +49,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * G-09: the Training screen of the player's club (club menu): the trainer and the squad's condition in words, the
  * week's plan (an activity a day Monday to Saturday, Sunday rest) and its intensity, a special week away before the
- * next cup tie, and what the last weeks did, in period words.
+ * next cup tie, and what the last weeks did, in period words. TR-2: the plan is a week grid (a morning and an
+ * afternoon a day, each with its pace), with the trainer's forecast of each day in words and stars and a why line,
+ * applied to every week or to this week only.
  */
 public class TrainingScreenTable extends VisTable {
 
@@ -66,10 +70,19 @@ public class TrainingScreenTable extends VisTable {
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
     private static final String WEEK_WHY = "training_week_why_";
+    /** TR-2: the grid's key prefixes (keys in all four bundles, checked by TrainingGridTests) */
+    private static final String WHY_AM = "training_grid_why_am_";
+    private static final String WHY_PM = "training_grid_why_pm_";
+    private static final String GRID_LEGS = "training_grid_legs_";
+    private static final String GRID_SHARP = "training_grid_sharp_";
+    private static final String GRID_RISK = "training_grid_risk_";
+    private static final String GRID_PACE = "training_grid_pace_";
 
     private final Futtoboru game;
     /** The last booking's answer (shown once after the button). */
     private Training.Booking lastBooking;
+    /** TR-2: the grid being edited, not yet applied (null: none). */
+    private TrainingGrid draft;
     /** TRN-01: the committee's last answer about an applicant (shown once). */
     private TrainerHiring.Outcome lastEngage;
 
@@ -198,30 +211,112 @@ public class TrainingScreenTable extends VisTable {
         body.add(who).colspan(2).left().width(UiTheme.size("text.wrap"));
         body.row();
 
+        // TR-2: the week grid, Monday to Saturday by morning and afternoon, each cell a session and its pace, with
+        // the trainer's forecast of each day (legs, sharpening, risk) in words and stars and a why line
+        java.time.LocalDate today = current.getGameDate().toLocalDate();
+        final TrainingGrid grid = draft != null ? draft : TrainingGrids.gridOn(club, today, rules).copy();
         List<TrainingRules.Activity> activities = rules.activities();
         String[] labels = new String[activities.size()];
+        String[] pmLabels = new String[activities.size() + 1];
+        pmLabels[0] = text("training_grid_pm_none");
         for (int i = 0; i < labels.length; i++) {
             labels[i] = text(ACTIVITY + keyOf(activities.get(i).id()));
+            pmLabels[i + 1] = labels[i];
         }
-        List<String> days = Training.planDays(club, year, rules);
-        List<VisSelectBox<String>> boxes = new ArrayList<>();
+        List<TrainingRules.Intensity> intensities = rules.intensities();
+        String[] paces = new String[intensities.size() + 1];
+        paces[0] = text("training_grid_pace_week");
+        for (int i = 0; i < intensities.size(); i++) {
+            paces[i + 1] = text(GRID_PACE + keyOf(intensities.get(i).id()));
+        }
+        int skill = Training.trainerSkill(current, club, TrainingRules.PHYSICAL);
+        java.time.LocalDate monday = TrainingGrids.monday(today);
         for (int d = 0; d < ClubTraining.DAYS; d++) {
+            final int weekday = d;
             labelCol(body, text(DAY_KEYS[d]));
-            VisSelectBox<String> box = new VisSelectBox<>();
-            box.setItems(labels);
-            box.setSelectedIndex(Math.max(0, indexOf(activities, days.get(d))));
-            boxes.add(box);
-            body.add(box).colspan(1).left();
+            VisTable cell = new VisTable(true);
+            cell.top().left();
+            TrainingGrids.DayForecast fc = TrainingGrids.forecast(club, grid, d, monday, rules);
+            if (fc.matchDay()) {
+                cell.add(Cards.dim(text("training_grid_match_day"))).colspan(3).left();
+                cell.row();
+            } else {
+                cell.add(Cards.dim(text("training_grid_am"))).left().width(UiTheme.size("col.mid"));
+                VisSelectBox<String> am = new VisSelectBox<>();
+                am.setName("gridAm_" + d);
+                am.setItems(labels);
+                am.setSelectedIndex(Math.max(0, indexOf(activities, grid.am(d))));
+                cell.add(am).left().width(UiTheme.size("col.club"));
+                VisSelectBox<String> amPace = paceBox(paces, intensities, grid.amPace(d));
+                amPace.setName("gridAmPace_" + d);
+                cell.add(amPace).left().width(UiTheme.size("col.long"));
+                cell.row();
+                am.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        edit(grid).setAm(weekday, activities.get(Math.max(0, am.getSelectedIndex())).id());
+                        updateDynamicComponents();
+                    }
+                });
+                amPace.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        edit(grid).setAmPace(weekday, paceOf(intensities, amPace.getSelectedIndex()));
+                        updateDynamicComponents();
+                    }
+                });
+                cell.add(Cards.dim(text("training_grid_pm"))).left().width(UiTheme.size("col.mid"));
+                VisSelectBox<String> pm = new VisSelectBox<>();
+                pm.setName("gridPm_" + d);
+                pm.setItems(pmLabels);
+                pm.setSelectedIndex(grid.pm(d) == null ? 0 : Math.max(0, indexOf(activities, grid.pm(d))) + 1);
+                pm.setDisabled(fc.eve());
+                cell.add(pm).left().width(UiTheme.size("col.club"));
+                VisSelectBox<String> pmPace = paceBox(paces, intensities, grid.pmPace(d));
+                pmPace.setName("gridPmPace_" + d);
+                pmPace.setDisabled(fc.eve() || grid.pm(d) == null);
+                cell.add(pmPace).left().width(UiTheme.size("col.long"));
+                cell.row();
+                pm.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        int i = pm.getSelectedIndex();
+                        edit(grid).setPm(weekday, i <= 0 ? null : activities.get(i - 1).id());
+                        updateDynamicComponents();
+                    }
+                });
+                pmPace.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        edit(grid).setPmPace(weekday, paceOf(intensities, pmPace.getSelectedIndex()));
+                        updateDynamicComponents();
+                    }
+                });
+                VisTable verdicts = new VisTable(true);
+                verdicts.add(PerceptionCard.verdict(text(GRID_LEGS + fc.legsBand()),
+                        TrainingGrids.stars(fc.legsBand(), skill), null, false)).left();
+                verdicts.add(PerceptionCard.verdict(text(GRID_SHARP + fc.sharpBand()),
+                        TrainingGrids.stars(fc.sharpBand(), skill), null, false)).left();
+                verdicts.add(PerceptionCard.verdict(text(GRID_RISK + fc.riskBand()),
+                        TrainingGrids.stars(6 - fc.riskBand(), skill), null, false)).left();
+                cell.add(verdicts).colspan(3).left();
+                cell.row();
+            }
+            VisLabel why = Cards.dim(whyOf(training, grid, d, fc, rules));
+            why.setName("gridWhy_" + d);
+            why.setWrap(true);
+            cell.add(why).colspan(3).left().width(UiTheme.size("text.wrap.narrow"));
+            cell.row();
+            body.add(cell).colspan(1).left();
             body.row();
         }
         labelCol(body, text("training_day_sun"));
         body.add(new VisLabel(text("training_activity_rest"))).colspan(1).left();
         body.row();
 
-        List<TrainingRules.Intensity> intensities = rules.intensities();
-        String[] levels = new String[intensities.size()];
         int chosen = 0;
-        String now = Training.intensityOf(club, year, rules);
+        String now = grid.getIntensity() != null ? grid.getIntensity() : Training.intensityOf(club, year, rules);
+        String[] levels = new String[intensities.size()];
         for (int i = 0; i < levels.length; i++) {
             levels[i] = text(INTENSITY + keyOf(intensities.get(i).id()));
             if (intensities.get(i).id().equals(now)) {
@@ -230,21 +325,40 @@ public class TrainingScreenTable extends VisTable {
         }
         labelCol(body, text("training_intensity"));
         VisSelectBox<String> intensity = new VisSelectBox<>();
+        intensity.setName("gridWeekPace");
         intensity.setItems(levels);
         intensity.setSelectedIndex(chosen);
+        intensity.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                edit(grid).setIntensity(intensities.get(Math.max(0, intensity.getSelectedIndex())).id());
+                updateDynamicComponents();
+            }
+        });
         body.add(intensity).colspan(1).left();
         body.row();
+        if (draft != null) {
+            wrap(body, text("training_grid_unsaved"));
+        }
 
         VisTable buttons = new VisTable(true);
         VisTextButton save = new VisTextButton(text("training_save"));
+        save.setName("gridEveryWeek");
         save.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                List<String> picked = new ArrayList<>();
-                for (VisSelectBox<String> b : boxes) {
-                    picked.add(activities.get(Math.max(0, b.getSelectedIndex())).id());
-                }
-                Training.setPlan(club, picked, intensities.get(Math.max(0, intensity.getSelectedIndex())).id());
+                TrainingGrids.setGrid(club, grid, true, current.getGameDate());
+                draft = null;
+                updateDynamicComponents();
+            }
+        });
+        VisTextButton once = new VisTextButton(text("training_grid_this_week"));
+        once.setName("gridThisWeek");
+        once.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                TrainingGrids.setGrid(club, grid, false, current.getGameDate());
+                draft = null;
                 updateDynamicComponents();
             }
         });
@@ -253,10 +367,12 @@ public class TrainingScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 Training.useEraPlan(club);
+                draft = null;
                 updateDynamicComponents();
             }
         });
         buttons.add(save).left();
+        buttons.add(once).left();
         buttons.add(era).left();
         body.add(buttons).colspan(2).left().padTop(UiTheme.space("xs"));
         body.row();
@@ -271,6 +387,7 @@ public class TrainingScreenTable extends VisTable {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
                     Training.applyTemplate(club, tpl.id(), rules);
+                    draft = null;
                     updateDynamicComponents();
                 }
             });
@@ -457,6 +574,58 @@ public class TrainingScreenTable extends VisTable {
             body.add(advice).left();
             body.row();
         }
+    }
+
+    /** TR-2: the draft being edited (the shown grid becomes it on the first change) */
+    private TrainingGrid edit(TrainingGrid shown) {
+        if (draft == null) {
+            draft = shown;
+        }
+        return draft;
+    }
+
+    private static VisSelectBox<String> paceBox(String[] paces, List<TrainingRules.Intensity> intensities,
+            String pace) {
+        VisSelectBox<String> box = new VisSelectBox<>();
+        box.setItems(paces);
+        int at = 0;
+        for (int i = 0; i < intensities.size(); i++) {
+            if (intensities.get(i).id().equals(pace)) {
+                at = i + 1;
+            }
+        }
+        box.setSelectedIndex(at);
+        return box;
+    }
+
+    /** @return the pace id of a pace box's index (0: the week's, null) */
+    private static String paceOf(List<TrainingRules.Intensity> intensities, int index) {
+        return index <= 0 ? null : intensities.get(index - 1).id();
+    }
+
+    /** TR-2 (D46): one line on why the day's cells do what they do */
+    static String whyOf(ClubTraining training, TrainingGrid grid, int d, TrainingGrids.DayForecast fc,
+            TrainingRules rules) {
+        if (fc.matchDay()) {
+            return text("training_grid_why_match");
+        }
+        StringBuilder s = new StringBuilder(text(WHY_AM + whyKind(rules.activity(grid.am(d)))));
+        if (training.isCaptainDay(d) && !TrainingRules.REST.equals(rules.activity(grid.am(d)).group())) {
+            s.append(' ').append(text("training_grid_why_captain"));
+        }
+        if (fc.eve()) {
+            s.append(' ').append(text("training_grid_why_eve"));
+        } else if (grid.pm(d) != null) {
+            s.append(' ').append(text(WHY_PM + whyKind(rules.activity(grid.pm(d)))));
+        }
+        return s.toString();
+    }
+
+    private static String whyKind(TrainingRules.Activity a) {
+        if (TrainingRules.REST.equals(a.group())) {
+            return "rest";
+        }
+        return TrainingRules.TECHNICAL.equals(a.group()) ? "ball" : "sprints".equals(a.id()) ? "sprints" : "runs";
     }
 
     private static int indexOf(List<TrainingRules.Activity> activities, String id) {
