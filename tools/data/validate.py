@@ -1870,6 +1870,25 @@ TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-
 TACTIC_SOURCE_TAGS = ("H", "M", "L")
 
 
+def tactic_era_seasons(root: Path | None):
+    """TAC-13: era event id -> the season start year its `effective` date falls in (July onwards: that year), read from
+    the core pack's era/events.json; None when the file is not there."""
+    f = root / "core" / "era" / "events.json" if root is not None else None
+    if f is None or not f.is_file():
+        return None
+    try:
+        events = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    out = {}
+    for e in events if isinstance(events, list) else []:
+        m = re.fullmatch(r"(\d{4})-(\d{2})-\d{2}", str(e.get("effective", "")))
+        if isinstance(e.get("id"), str) and m:
+            year, month = int(m.group(1)), int(m.group(2))
+            out[e["id"]] = year if month >= 7 else year - 1
+    return out
+
+
 def check_tactics_options(data, where: str, rep: Report, root: Path | None = None):
     """TAC-01 (Tactics Core): tactics/options.json, the one option catalogue every match engine compiles. Groups,
     settings of 2-4 steps with a listed default, and per step a label, a 'what it does' and a counter text key, a source
@@ -1900,6 +1919,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
     knobs = set(knobs)
     bundles = read_bundle_values(root) if root is not None else None
     english = bundles.get("BaseBundle_en_uk") if bundles else None
+    era_seasons = tactic_era_seasons(root)  # TAC-13: era event id -> first season start year it is in force
 
     def text_key(v, w, field):
         if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
@@ -1981,7 +2001,8 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             pw = f"{pw} `{pid}`"
             for k in p:
                 if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
-                             "shape", "legacyStyle", "instruction", "note", "instant", "ecs"):
+                             "shape", "legacyStyle", "instruction", "note", "instant", "ecs", "eraFrom", "eraUntil",
+                             "gateKey", "needsEngine"):
                     rep.error(pw, f"unknown field `{k}`")
             ref = f"{sid}:{pid}"
             if ref in steps:
@@ -1992,15 +2013,36 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             source(p.get("source"), pw)
             fr, un = p.get("fromSeason"), p.get("untilSeason")
             for k, v in (("fromSeason", fr), ("untilSeason", un)):
-                if v is not None and (not is_int(v) or not 1850 <= v <= 2100):
-                    rep.error(pw, f"`{k}` must be a season start year")
+                if v is not None and (not is_int(v) or not 1888 <= v <= 2100):
+                    rep.error(pw, f"`{k}` must be a season start year within the data range (1888 on)")
             if is_int(fr) and is_int(un) and fr > un:
                 rep.error(pw, "`fromSeason` is after `untilSeason`")
             is_default = pid == s.get("default")
-            if is_default and (fr is not None or un is not None):
+            if is_default and (fr is not None or un is not None or p.get("needsEngine")):
                 rep.error(pw, "a default step cannot be era-gated (it is the fallback)")
+            # TAC-13: every gate has a reason key; a gate that names an era event matches the era timeline
+            needs = p.get("needsEngine")
+            if needs is not None and needs is not True:
+                rep.error(pw, "`needsEngine` must be true when present")
+            if fr is not None or un is not None or needs:
+                text_key(p.get("gateKey"), pw, "gateKey")
+            elif "gateKey" in p:
+                rep.error(pw, "`gateKey` on a step with no gate")
+            for field, bound, delta in (("eraFrom", fr, 0), ("eraUntil", un, -1)):
+                ev = p.get(field)
+                if ev is None:
+                    continue
+                if bound is None:
+                    rep.error(pw, f"`{field}` needs {'fromSeason' if field == 'eraFrom' else 'untilSeason'}")
+                elif era_seasons is None or ev not in era_seasons:
+                    rep.error(pw, f"`{field}` `{ev}` is not an era event (core era/events.json)")
+                elif bound != era_seasons[ev] + delta:
+                    rep.error(pw, f"`{'fromSeason' if field == 'eraFrom' else 'untilSeason'}` {bound} differs from "
+                                  f"era event `{ev}` (season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
             if sid == "shape":
-                if p.get("shape") not in TACTIC_SHAPES:
+                if p.get("shape") is None and needs:
+                    pass  # a later-era placeholder with no TeamShape yet (it can never be chosen)
+                elif p.get("shape") not in TACTIC_SHAPES:
                     rep.error(pw, f"`shape` must be one of {TACTIC_SHAPES}")
                 elif p["shape"] in shapes:
                     rep.error(pw, f"shape `{p['shape']}` twice")
