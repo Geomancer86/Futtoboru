@@ -1135,3 +1135,4 @@
 - 2026-12-04 · MERGE · ENG-SIDE @ 8da62780a · fatigue/rust, drink/illness form and constitution knock reach ECS; settled = bit-identical; 1888-89 contract 4.43 g/g Branch deleted (D49).
 - 2026-12-04 · MERGE · MC-01 @ 7b599fe5a · authorities.json (IFAB, FA, SFA, FAW, IFA, Football League); competitions carry country + authority Branch deleted (D49).
 - 2026-12-04 · MERGE · RIV-01 @ b0553ef6a · RIV-01b derby days: derby-week letter, heavier committee weight on derby results (AI same), 'Play for the town' word, The Derby paper section Branch deleted (D49).
+- 2026-12-04 · MERGE · UX-02 @ 68df7fa93 · SortableList helper: club list + registrations sortable/filterable (words+stars sort on hidden value) Branch deleted (D49).
