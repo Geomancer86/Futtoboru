@@ -1,0 +1,52 @@
+[
+ {
+  "club": "accrington",
+  "players": [
+   "william-shuttleworth-1865",
+   "john-charles-ditchfield-1870",
+   "william-almond-tottenham-hotspur-1865",
+   "john-kay-horne-1862",
+   "joseph-clegg-1869",
+   "john-stevenson-1861",
+   "harry-lea-accrington-1865",
+   "thomas-lea-1865"
+  ],
+  "notes": "R-731: Wikipedia infobox rows covering 1892-93 (Shuttleworth 1890-93, Ditchfield 1892-93, Almond 1892-93 [staged william-almond-tottenham-hotspur-1865: exact name, birth 1868-04-05 equal, Northwich 1893-94 and Tottenham row tie him], Horne 1892-93, Clegg 1891-94, Stevenson 1888-93, H. Lea 1892-93, T. Lea 1892-93)."
+ },
+ {
+  "club": "northwich-victoria",
+  "players": [
+   "joseph-hilrick-barr-1868",
+   "william-longden-1866"
+  ],
+  "notes": "R-731: Wikipedia infobox rows Barr 1891-1893 and Longden 1890-1893 at Northwich Victoria."
+ },
+ {
+  "club": "bootle",
+  "players": [
+   "hope-robertson-1868"
+  ],
+  "moves": [
+   {
+    "person": "hope-robertson-1868",
+    "from": "everton",
+    "to": "bootle",
+    "date": "1892",
+    "source": "https://en.wikipedia.org/wiki/Hope_Robertson"
+   }
+  ],
+  "notes": "R-731: Wikipedia Hope Robertson (lead Hope Ramsey Robertson, b. 17 Jan 1868), infobox row 1892 Bootle, 10 apps; Bootle's only League season was 1892-93 (same reading as John Whitehead). Staged hope-robertson-1868 is the only staged man of that name, birth equal."
+ },
+ {
+  "club": "walsall",
+  "players": [
+   "norman-forsyth-1865",
+   "sammy-holmes-1865",
+   "joe-turner-walsall-1865",
+   "joseph-tonks-1872",
+   "charles-richard-shaw-1862",
+   "harry-richard-yates-1861"
+  ],
+  "notes": "R-731: Wikipedia List of Walsall F.C. seasons, 1892-93 row, top goalscorer cell: Norman Forsyth, Sammy Holmes, Joe Turner (staged Forsyth and Holmes are the only men of those exact names and sit in Walsall 1893-94). Joseph Tonks (staged joseph-tonks-1872, birth equal; Wikipedia Jack Tonks row 1890-1894 Walsall Town Swifts), Shaw (1888-93 Walsall), Yates (1890-98 Walsall)."
+ }
+]
