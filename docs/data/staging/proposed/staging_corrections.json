@@ -211177,5 +211177,27 @@
     ],
     "notes": "Wikipedia: James Hamilton born 7 June 1869 Glasgow (staged 1869-06), centre forward, Queen's Park 1884-1894",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harold-kay-crewe-alexandra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harold_Kay_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harold-kay-crewe-alexandra-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harold_Kay_(footballer)"
+    ],
+    "applied": true
   }
 ]
