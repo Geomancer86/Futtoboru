@@ -11,11 +11,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | VH-2a (vices audit, VH-2): the VH lanes' vice/illness/treatment numbers into one gameplay data file with era ranges (placeholders, values unchanged) + validator/pytest; options setting 'Vices: shown / softened' (wording + player rumour letters; engine unchanged for all clubs) | BOOK3PRO | `b3/VH-2a` | 2026-12-03 |
+| FIX-OFFERTEXT (D31, producer playtest 12-03 #4, routed to B3 contracts by WS): the contract offer-terms component renders text vertically (wrapped labels with no width); every wrapped label on the offer/renewal dialogs gets a real width; headless layout test | BOOK3PRO | `b3/FIX-OFFERTEXT` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
-| **⚠ TR-6a-RELAND (BOOK3PRO, owed — re-posted, my row was dropped in a concurrent BOARD edit):** WS reverted b3/TR-6a on develop (it broke `NewGameClubsTests…DailyAttributeDriftRunOncePerClub`, Swifts drift 17→16, un-re-pinned seeded expectation — D31; see WORKSTATION.md 12-03). **`TrainingProfiles.java` is ABSENT on develop now. b3/TR-7a AND b3/TR-6b both depend on TR-6a's profiles — re-land TR-6a first, with that drift-model test updated to the new AI training `share`.** VH-3a was KEPT (TrainingTests re-pinned 17→16 by WS); VH-2a/VH-7a are safe | BOOK3PRO | `b3/TR-6a-reland` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
