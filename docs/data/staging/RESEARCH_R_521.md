@@ -23,3 +23,19 @@ Branch `ws/R-R-521`, 2026-12-04. Sonnet lane.
 1. Scottish clubs 1898-1905 (600 men): Wikidata gives almost nothing; use Wikipedia club season pages / londonhearts player lists for births.
 2. A dedupe pass on the cross-club namesakes listed above (one Wikidata item each).
 3. Second names for the near-miss list (Downie, Peddie, Bonthron, McRoberts) from the article's full-name line.
+
+## Fold (R-521, 2026-12-04)
+- `incoming/R-521/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 149 new, 1 identical, 10 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'george-layton-1865', 'born', '"1865"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'born', '"1874-02-28"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'born', '"1874-11-17"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-crompton-1865', 'born', '"1879-09-26"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-linacre-1865', 'born', '"1880-06-20"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'tommy-davidson-1865', 'born', '"1873-04-30"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-blyth-1865', 'born', '"1869-10-16"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-marshall-1865-2', 'born', '"1872-11-24"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-marshall-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

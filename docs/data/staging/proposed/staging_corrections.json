@@ -3198,9 +3198,12 @@
     "old": "1865",
     "new": "1869-10-16",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bob_Blyth"
+      "https://en.wikipedia.org/wiki/Bob_Blyth",
+      "https://www.wikidata.org/wiki/Q4931861"
     ],
-    "applied": true
+    "applied": true,
+    "kind": "person",
+    "notes": "R-521: Wikidata P54 statement lists preston-north-end (exact name Bob Blyth); birth as printed on Wikidata/Wikipedia."
   },
   {
     "id": "tom-dunbar-1865",
@@ -10759,9 +10762,10 @@
     "old": "1865",
     "new": "1872-11-24",
     "sources": [
-      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q16901171"
     ],
-    "notes": "R-34: Henry James Hall Marshall, St Bernard's 1891-92 (the London Hearts page of 16 May 1892 and 1891-92 pages). Same man as harry-marshall-1865 (Hearts 1892). R-97 Wikidata: Harry Marshall (Q16901171), club celtic",
+    "notes": "R-34: Henry James Hall Marshall, St Bernard's 1891-92 (the London Hearts page of 16 May 1892 and 1891-92 pages). Same man as harry-marshall-1865 (Hearts 1892). R-97 Wikidata: Harry Marshall (Q16901171), club celtic R-521: Wikidata P54 statement lists celtic (exact name Harry Marshall); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -10771,7 +10775,8 @@
     "old": "placeholder",
     "new": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q16901171"
     ],
     "notes": "R-34: birth from his Wikipedia page R-97 Wikidata: Harry Marshall (Q16901171), club celtic",
     "applied": true
@@ -10927,9 +10932,10 @@
     "old": "1865",
     "new": "1874-02-28",
     "sources": [
-      "https://en.wikipedia.org/wiki/James_Blessington"
+      "https://en.wikipedia.org/wiki/James_Blessington",
+      "https://www.wikidata.org/wiki/Q6129876"
     ],
-    "notes": "R-34: James Blessington, Hibernian 1890-92 per Wikipedia (same man as james-blessington-1865). R-90: Wikipedia player page matched by exact name and club (leicester-fosse); birth from the linked Wikidata item (precision kept: day); birthplace Linlithgow. R-97 Wikidata: James Blessington (Q6129876), club leicester-fosse",
+    "notes": "R-34: James Blessington, Hibernian 1890-92 per Wikipedia (same man as james-blessington-1865). R-90: Wikipedia player page matched by exact name and club (leicester-fosse); birth from the linked Wikidata item (precision kept: day); birthplace Linlithgow. R-97 Wikidata: James Blessington (Q6129876), club leicester-fosse R-521: Wikidata P54 statement lists leicester-fosse (exact name James Blessington); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -10939,7 +10945,8 @@
     "old": "placeholder",
     "new": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/James_Blessington"
+      "https://en.wikipedia.org/wiki/James_Blessington",
+      "https://www.wikidata.org/wiki/Q6129876"
     ],
     "notes": "R-34: birth from his Wikipedia page R-90: sourced birth (Wikipedia/Wikidata), see the born row. R-97 Wikidata: James Blessington (Q6129876), club leicester-fosse",
     "applied": true
@@ -30456,7 +30463,7 @@
       "https://en.wikipedia.org/wiki/Bob_Birket",
       "https://www.wikidata.org/wiki/Q4931837"
     ],
-    "notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: Wikipedia player page matched by exact name and club (blackpool); birth from the linked Wikidata item (precision kept: day); birthplace Weeton-with-Preese. R-97 Wikidata: Bob Birkett (Q4931837), club blackpool",
+    "notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: Wikipedia player page matched by exact name and club (blackpool); birth from the linked Wikidata item (precision kept: day); birthplace Weeton-with-Preese. R-97 Wikidata: Bob Birkett (Q4931837), club blackpool R-521: Wikidata P54 statement lists blackpool (exact name Bob Birkett); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -35854,9 +35861,10 @@
     "old": "1865",
     "new": "1873-04-30",
     "sources": [
-      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
+      "https://www.wikidata.org/wiki/Q20807304"
     ],
-    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only R-521: Wikidata P54 statement lists bury (exact name Tommy Davidson); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -48540,12 +48548,13 @@
     "kind": "person",
     "id": "bob-crompton-1865",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bob_Crompton"
+      "https://en.wikipedia.org/wiki/Bob_Crompton",
+      "https://www.wikidata.org/wiki/Q676318"
     ],
     "field": "born",
     "old": "1865",
     "new": "1879-09-26",
-    "notes": "R-90: Wikipedia player page matched by exact name and club (blackburn-rovers); birth from the linked Wikidata item (precision kept: day); birthplace Blackburn.",
+    "notes": "R-90: Wikipedia player page matched by exact name and club (blackburn-rovers); birth from the linked Wikidata item (precision kept: day); birthplace Blackburn. R-521: Wikidata P54 statement lists blackburn-rovers (exact name Bob Crompton); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -51648,12 +51657,13 @@
     "kind": "person",
     "id": "harry-linacre-1865",
     "sources": [
-      "https://en.wikipedia.org/wiki/Harry_Linacre"
+      "https://en.wikipedia.org/wiki/Harry_Linacre",
+      "https://www.wikidata.org/wiki/Q10484465"
     ],
     "field": "born",
     "old": "1865",
     "new": "1880-06-20",
-    "notes": "R-90: Wikipedia player page matched by exact name and club (nottingham-forest); birth from the linked Wikidata item (precision kept: day); birthplace Aston-on-Trent.",
+    "notes": "R-90: Wikipedia player page matched by exact name and club (nottingham-forest); birth from the linked Wikidata item (precision kept: day); birthplace Aston-on-Trent. R-521: Wikidata P54 statement lists derby-county (exact name Harry Linacre); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   },
   {
@@ -74686,7 +74696,8 @@
       "https://www.wikidata.org/wiki/Q5541601",
       "https://en.wikipedia.org/wiki/George_Layton_(footballer)"
     ],
-    "applied": true
+    "applied": true,
+    "notes": "R-521: Wikidata P54 statement lists small-heath (exact name George Layton); birth as printed on Wikidata/Wikipedia."
   },
   {
     "kind": "person",
@@ -186465,6 +186476,1942 @@
       "https://www.lfchistory.net/games/4207"
     ],
     "notes": "R-520: printed with his full name at aston-villa in 1903-04 on the cited lfchistory.net game page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "di-jones-ardwick-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Di_Jones",
+      "https://www.wikidata.org/wiki/Q5270039"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists ardwick (exact name Di Jones); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-gillespie-ardwick-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-10-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billie_Gillespie",
+      "https://www.wikidata.org/wiki/Q4911843"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists ardwick (exact name Billy Gillespie); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-bell-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-10-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bell",
+      "https://www.wikidata.org/wiki/Q3439401"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newton-heath (exact name Alex Bell); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-roberts-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-04-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Roberts_(footballer)",
+      "https://www.wikidata.org/wiki/Q2916117"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newton-heath (exact name Charlie Roberts); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-fitchett-newton-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Fitchett",
+      "https://www.wikidata.org/wiki/Q6112501"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newton-heath (exact name Jack Fitchett); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johnny-mcmillan-small-heath-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists small-heath (exact name Johnny McMillan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "richard-jones-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Jones_(footballer,_born_1875)",
+      "https://www.wikidata.org/wiki/Q25206996"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists leicester-fosse (exact name Richard Jones); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-sheffield-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Sheffield_(footballer)",
+      "https://www.wikidata.org/wiki/Q22087144"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists leicester-fosse (exact name Jack Sheffield); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-smith-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-03-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Smith_(footballer,_born_1884)",
+      "https://www.wikidata.org/wiki/Q7966161"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists leicester-fosse (exact name Walter Smith); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-mounteney-leicester-fosse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-02-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Mounteney",
+      "https://www.wikidata.org/wiki/Q4799778"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists leicester-fosse (exact name Arthur Mounteney); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-brown-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1870)",
+      "https://www.wikidata.org/wiki/Q4931948"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Bob Brown); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-shepherd-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-09-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Shepherd_(footballer)",
+      "https://www.wikidata.org/wiki/Q1996373"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Albert Shepherd); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "herbert-broomfield-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-12-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Broomfield",
+      "https://www.wikidata.org/wiki/Q5733693"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Herbert Broomfield); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-halliday-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-04-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Halliday_(footballer)",
+      "https://www.wikidata.org/wiki/Q10557160"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Fred Halliday); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-bannister-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Bannister",
+      "https://www.wikidata.org/wiki/Q4912149"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Billy Bannister); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-barlow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Barlow_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q7814868"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Tom Barlow); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-hynds-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hynds",
+      "https://www.wikidata.org/wiki/Q7819548"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bolton-wanderers (exact name Tommy Hynds); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edgar-chadwick-blackpool-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick",
+      "https://www.wikidata.org/wiki/Q940333"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackpool (exact name Edgar Chadwick); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-monks-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Monks_(footballer,_born_1875)",
+      "https://www.wikidata.org/wiki/Q95506236"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Albert Monks); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-dewhurst-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Dewhurst",
+      "https://www.wikidata.org/wiki/Q26251067"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Jack Dewhurst); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lorenzo-evans-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-03-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lorenzo_Evans",
+      "https://www.wikidata.org/wiki/Q6680703"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Lorenzo Evans); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kelly-houlker-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelly_Houlker",
+      "https://www.wikidata.org/wiki/Q6386085"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Kelly Houlker); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morgan-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-09-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)",
+      "https://www.wikidata.org/wiki/Q277859"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Hugh Morgan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-whittaker-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-09-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Whittaker",
+      "https://www.wikidata.org/wiki/Q7966412"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Walter Whittaker); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-jackson-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-12-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Jackson_(footballer,_born_1876)",
+      "https://www.wikidata.org/wiki/Q96409815"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Thomas Jackson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-somers-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Somers",
+      "https://www.wikidata.org/wiki/Q16857062"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Peter Somers); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-eastham-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Eastham",
+      "https://www.wikidata.org/wiki/Q6112274"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists blackburn-rovers (exact name Jack Eastham); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-caie-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-06-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Caie",
+      "https://www.wikidata.org/wiki/Q20807101"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name Alex Caie); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-gardner-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-04-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Gardner_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q16066891"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name Andy Gardner); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-agnew-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-12-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)",
+      "https://www.wikidata.org/wiki/Q2577792"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name William Agnew); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-davidson-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-04-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
+      "https://www.wikidata.org/wiki/Q20807304"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name Tommy Davidson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-benson-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-02-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Benson_(footballer)",
+      "https://www.wikidata.org/wiki/Q887808"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name Bob Benson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jock-rutherford-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Rutherford",
+      "https://www.wikidata.org/wiki/Q1380490"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists newcastle-united (exact name Jock Rutherford); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "duncan-ronaldson-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-04-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_Ronaldson",
+      "https://www.wikidata.org/wiki/Q28844113"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Duncan Ronaldson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-ross-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Ross_(footballer,_born_1874)",
+      "https://www.wikidata.org/wiki/Q16066824"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name William Ross); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-mcconnell-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_McConnell",
+      "https://www.wikidata.org/wiki/Q28815278"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Alex McConnell); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-reynolds-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-09-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1881)",
+      "https://www.wikidata.org/wiki/Q1313404"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Jack Reynolds); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-singleton-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-09-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Singleton",
+      "https://www.wikidata.org/wiki/Q28857957"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Harry Singleton); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-hogg-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hogg_(footballer)",
+      "https://www.wikidata.org/wiki/Q28549780"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Robert Hogg); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-dunn-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-12-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Dunn",
+      "https://www.wikidata.org/wiki/Q28504188"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Archibald Dunn); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dave-gardner-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)",
+      "https://www.wikidata.org/wiki/Q16029908"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Dave Gardner); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-mochan-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-06-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Mochan",
+      "https://www.wikidata.org/wiki/Q28816413"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Charles Mochan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-hemmingfield-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Hemmingfield",
+      "https://www.wikidata.org/wiki/Q4909386"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Bill Hemmingfield); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "langford-baker-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Langford_Baker",
+      "https://www.wikidata.org/wiki/Q28324678"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Langford Baker); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gordon-coles-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-11-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Coles",
+      "https://www.wikidata.org/wiki/Q28474201"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Gordon Coles); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "percy-turner-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-08-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Turner",
+      "https://www.wikidata.org/wiki/Q20979680"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Percy Turner); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-rouse-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-11-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Rouse_(footballer)",
+      "https://www.wikidata.org/wiki/Q5496184"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Fred Rouse); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-mountain-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-07-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Mountain_(footballer)",
+      "https://www.wikidata.org/wiki/Q28823238"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name George Mountain); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "martin-higgins-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Higgins",
+      "https://www.wikidata.org/wiki/Q28549754"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Martin Higgins); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "colin-mclatchie-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-11-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_McLatchie",
+      "https://www.wikidata.org/wiki/Q4275819"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Colin McLatchie); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-gardner-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-04-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Gardner_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q16066891"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Andy Gardner); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-mcdiarmid-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_McDiarmid",
+      "https://www.wikidata.org/wiki/Q28815614"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name George McDiarmid); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-long-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Long_(footballer)",
+      "https://www.wikidata.org/wiki/Q28740785"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Jimmy Long); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-appleyard-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-11-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Appleyard",
+      "https://www.wikidata.org/wiki/Q4907931"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Bill Appleyard); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paddy-gray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Gray_(footballer)",
+      "https://www.wikidata.org/wiki/Q28528617"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists grimsby-town (exact name Paddy Gray); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernie-watts-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Watts_(footballer,_born_1872)",
+      "https://www.wikidata.org/wiki/Q5394791"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name Ernie Watts); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-mcdonald-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_McDonald_(footballer)",
+      "https://www.wikidata.org/wiki/Q7693505"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name Ted McDonald); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-lewis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Lewis_(footballer,_born_1875)",
+      "https://www.wikidata.org/wiki/Q96379357"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name George Lewis); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-warner-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Warner",
+      "https://www.wikidata.org/wiki/Q93107826"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name Alf Warner); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-ross-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Ross_(footballer,_born_1874)",
+      "https://www.wikidata.org/wiki/Q16066824"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name William Ross); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dickie-joynes-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-08-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dickie_Joynes",
+      "https://www.wikidata.org/wiki/Q5273698"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists notts-county (exact name Dickie Joynes); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-dorsett-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-08-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dorsett",
+      "https://www.wikidata.org/wiki/Q5538584"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name George Dorsett); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-nock-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Nock_(footballer,_born_1875)",
+      "https://www.wikidata.org/wiki/Q6250577"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name John Nock); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-lee-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Lee_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q4912887"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Billy Lee); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ike-webb-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ike_Webb",
+      "https://www.wikidata.org/wiki/Q5995708"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Ike Webb); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dan-nurse-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Nurse",
+      "https://www.wikidata.org/wiki/Q75050386"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Dan Nurse); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-davies-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Davies_(footballer)",
+      "https://www.wikidata.org/wiki/Q25206940"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Arthur Davies); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-cave-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Cave_(footballer)",
+      "https://www.wikidata.org/wiki/Q94248395"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name George Cave); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-pheasant-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-02-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Pheasant",
+      "https://www.wikidata.org/wiki/Q7693602"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Ted Pheasant); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-bowden-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bowden_(footballer)",
+      "https://www.wikidata.org/wiki/Q6130034"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name James Bowden); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-jack-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-11-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Jack",
+      "https://www.wikidata.org/wiki/Q7965239"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Walter Jack); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-worton-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Worton",
+      "https://www.wikidata.org/wiki/Q91199711"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Tommy Worton); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-dunn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-12-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Dunn",
+      "https://www.wikidata.org/wiki/Q28504188"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Archibald Dunn); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "amos-adams-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amos_Adams_(footballer)",
+      "https://www.wikidata.org/wiki/Q4747818"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Amos Adams); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-brown-west-bromwich-albion-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-11-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Brown_(footballer,_born_1883)",
+      "https://www.wikidata.org/wiki/Q5667545"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists west-bromwich-albion (exact name Harry Brown); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-hitch-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-07-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Hitch",
+      "https://www.wikidata.org/wiki/Q49005155"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name Alf Hitch); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-linacre-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Linacre",
+      "https://www.wikidata.org/wiki/Q10484465"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name Harry Linacre); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-sharp-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-02-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Sharp",
+      "https://www.wikidata.org/wiki/Q3124862"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name Jack Sharp); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-hughes-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Hughes_(footballer)",
+      "https://www.wikidata.org/wiki/Q10459260"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name Ted Hughes); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-kitchen-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Kitchen",
+      "https://www.wikidata.org/wiki/Q5541367"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name George Kitchen); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-brearley-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Brearley",
+      "https://www.wikidata.org/wiki/Q6223023"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name John Brearley); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-owen-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Owen",
+      "https://www.wikidata.org/wiki/Q66983805"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name Billy Owen); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sidney-sugden-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-10-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidney_Sugden",
+      "https://www.wikidata.org/wiki/Q20641532"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name Sidney Sugden); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-robinson-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Robinson_(footballer,_born_1878)",
+      "https://www.wikidata.org/wiki/Q5543964"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name George Robinson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-norris-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Norris_(footballer)",
+      "https://www.wikidata.org/wiki/Q41451077"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name Bob Norris); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-kirwan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-02-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan",
+      "https://www.wikidata.org/wiki/Q724087"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists everton (exact name Jack Kirwan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-bedingfield-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Bedingfield",
+      "https://www.wikidata.org/wiki/Q5485267"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists aston-villa (exact name Frank Bedingfield); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-ferguson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Ferguson_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q6790495"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sunderland (exact name Matthew Ferguson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-hewitt-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-05-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hewitt_(footballer,_born_1881)",
+      "https://www.wikidata.org/wiki/Q358851"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sunderland (exact name Joe Hewitt); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-hogg-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hogg",
+      "https://www.wikidata.org/wiki/Q4498662"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sunderland (exact name Billy Hogg); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ralph-gaudie-aston-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Gaudie",
+      "https://www.wikidata.org/wiki/Q7287529"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists aston-villa (exact name Ralph Gaudie); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-watson-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-10-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q6201523"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sunderland (exact name Jimmy Watson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-mccombie-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-06-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McCombie",
+      "https://www.wikidata.org/wiki/Q4275787"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sunderland (exact name Andy McCombie); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-leigh-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Leigh_(footballer)",
+      "https://www.wikidata.org/wiki/Q27831202"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists aston-villa (exact name Walter Leigh); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "herbert-winterhalder-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Winterhalder",
+      "https://www.wikidata.org/wiki/Q15997447"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Herbert Winterhalder); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ben-warren-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-05-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Warren_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q816630"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists derby-county (exact name Ben Warren); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "herbert-chapman-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-01-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Chapman",
+      "https://www.wikidata.org/wiki/Q313784"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Herbert Chapman); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-goodall-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-06-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goodall",
+      "https://www.wikidata.org/wiki/Q4786692"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists derby-county (exact name Archie Goodall); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-becton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-05-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Becton",
+      "https://www.wikidata.org/wiki/Q741041"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Frank Becton); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-morris-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-08-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)",
+      "https://www.wikidata.org/wiki/Q5085268"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists derby-county (exact name Charlie Morris); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernest-needham-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-01-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernest_Needham",
+      "https://www.wikidata.org/wiki/Q3057106"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Ernest Needham); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-kay-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Kay",
+      "https://www.wikidata.org/wiki/Q26998100"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Alec Kay); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-needham-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-08-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Needham",
+      "https://www.wikidata.org/wiki/Q15997993"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists sheffield-united (exact name Archie Needham); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-clark-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-03-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Clark_(footballer)",
+      "https://www.wikidata.org/wiki/Q4760520"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists stoke (exact name Andy Clark); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-forrest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Forrest_(footballer,_born_1878)",
+      "https://www.wikidata.org/wiki/Q6112548"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists stoke (exact name Jack Forrest); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-walker-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Walker_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q16030107"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists wolverhampton-wanderers (exact name George Walker); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dick-betteley-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-07-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Betteley",
+      "https://www.wikidata.org/wiki/Q5272673"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists wolverhampton-wanderers (exact name Dick Betteley); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hill-griffiths-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hill_Griffiths",
+      "https://www.wikidata.org/wiki/Q66849442"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists wolverhampton-wanderers (exact name Hill Griffiths); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-fleming-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-05-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Fleming_(footballer,_born_1869)",
+      "https://www.wikidata.org/wiki/Q5539316"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists wolverhampton-wanderers (exact name George Fleming); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adam-haywood-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-03-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Haywood",
+      "https://www.wikidata.org/wiki/Q4679207"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists wolverhampton-wanderers (exact name Adam Haywood); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-macdonald-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q4912927"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists stoke (exact name Billy MacDonald); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-macdonald-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)",
+      "https://www.wikidata.org/wiki/Q4912927"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-jefferson-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Jefferson",
+      "https://www.wikidata.org/wiki/Q4932927"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bradford-city (exact name Bob Jefferson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-garvey-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Garvey_(footballer)",
+      "https://www.wikidata.org/wiki/Q6134520"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bradford-city (exact name James Garvey); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-davidson-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-02-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)",
+      "https://www.wikidata.org/wiki/Q4756765"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists middlesbrough (exact name Andrew Davidson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johnny-mcmillan-bradford-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bradford-city (exact name Johnny McMillan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-wall-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-02-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Wall",
+      "https://www.wikidata.org/wiki/Q2028098"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists barnsley (exact name George Wall); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-hewitson-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-02-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hewitson",
+      "https://www.wikidata.org/wiki/Q4932783"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists barnsley (exact name Bob Hewitson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "isaac-tomlinson-chesterfield-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Tomlinson",
+      "https://www.wikidata.org/wiki/Q6077221"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists chesterfield-town (exact name Isaac Tomlinson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-cornan-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-05-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Cornan",
+      "https://www.wikidata.org/wiki/Q5485966"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists barnsley (exact name Frank Cornan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "aaron-jones-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aaron_Jones_(footballer,_born_1881)",
+      "https://www.wikidata.org/wiki/Q4662130"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists barnsley (exact name Aaron Jones); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dick-ray-chesterfield-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-02-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Ray",
+      "https://www.wikidata.org/wiki/Q4115927"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists chesterfield-town (exact name Dick Ray); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-walders-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Walders",
+      "https://www.wikidata.org/wiki/Q5240775"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burnley (exact name David Walders); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-ross-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-02-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Ross_(footballer,_born_1878)",
+      "https://www.wikidata.org/wiki/Q4758435"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burnley (exact name Andrew Ross); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-walders-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Walders",
+      "https://www.wikidata.org/wiki/Q6115631"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burnley (exact name Jack Walders); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-clegg-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-05-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Clegg",
+      "https://www.wikidata.org/wiki/Q89037911"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bury (exact name Joe Clegg); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hogan-burnley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-10-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hogan",
+      "https://www.wikidata.org/wiki/Q1388881"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burnley (exact name Jimmy Hogan); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-langham-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Langham",
+      "https://www.wikidata.org/wiki/Q4912880"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists gainsborough-trinity (exact name Billy Langham); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-twigg-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-08-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Twigg",
+      "https://www.wikidata.org/wiki/Q16067038"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists gainsborough-trinity (exact name Alf Twigg); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-eggett-doncaster-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Eggett",
+      "https://www.wikidata.org/wiki/Q31489156"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists doncaster-rovers (exact name Jack Eggett); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-foxall-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Foxall",
+      "https://www.wikidata.org/wiki/Q10464852"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists gainsborough-trinity (exact name Frank Foxall); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-floyd-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Floyd",
+      "https://www.wikidata.org/wiki/Q19518378"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists gainsborough-trinity (exact name Bill Floyd); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matt-moralee-doncaster-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Moralee",
+      "https://www.wikidata.org/wiki/Q6789088"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists doncaster-rovers (exact name Matt Moralee); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-gilson-bristol-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Gilson",
+      "https://www.wikidata.org/wiki/Q20807635"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bristol-city (exact name Alf Gilson); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-capes-bristol-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-02-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Capes",
+      "https://www.wikidata.org/wiki/Q4798198"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bristol-city (exact name Arthur Capes); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-fisher-bristol-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Fisher_(footballer)",
+      "https://www.wikidata.org/wiki/Q10510082"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bristol-city (exact name Albert Fisher); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-dean-bristol-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-01-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Dean",
+      "https://www.wikidata.org/wiki/Q4721655"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists bristol-city (exact name Alf Dean); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "clem-beddow-burton-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clem_Beddow",
+      "https://www.wikidata.org/wiki/Q5131161"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burton-united (exact name Clem Beddow); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-aston-burton-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Aston",
+      "https://www.wikidata.org/wiki/Q5084459"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burton-united (exact name Charlie Aston); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-buist-lincoln-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Buist_(footballer)",
+      "https://www.wikidata.org/wiki/Q10556662"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name George Buist); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-pallister-lincoln-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Pallister",
+      "https://www.wikidata.org/wiki/Q10557627"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name William Pallister); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-goodall-glossop-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-06-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goodall",
+      "https://www.wikidata.org/wiki/Q4786692"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists glossop-north-end (exact name Archie Goodall); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-laverick-lincoln-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Laverick",
+      "https://www.wikidata.org/wiki/Q10557281"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name Charles Laverick); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-spiksley-glossop-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-01-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Spiksley",
+      "https://www.wikidata.org/wiki/Q1414201"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists glossop-north-end (exact name Fred Spiksley); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-bromage-burton-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-05-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Bromage",
+      "https://www.wikidata.org/wiki/Q5667515"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists burton-united (exact name Harry Bromage); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "magnus-odonnell-lincoln-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magnus_O%27Donnell",
+      "https://www.wikidata.org/wiki/Q16067026"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name Magnus O'Donnell); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-boden-glossop-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Boden_(footballer)",
+      "https://www.wikidata.org/wiki/Q6222331"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists glossop-north-end (exact name John Boden); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hartley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-10-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley",
+      "https://www.wikidata.org/wiki/Q6200309"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name Jimmy Hartley); birth as printed on Wikidata/Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edward-brown-lincoln-city-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Brown_(footballer)",
+      "https://www.wikidata.org/wiki/Q16066990"
+    ],
+    "notes": "R-521: Wikidata P54 statement lists lincoln-city (exact name Edward Brown); birth as printed on Wikidata/Wikipedia.",
     "applied": true
   }
 ]
