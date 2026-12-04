@@ -1,0 +1,49 @@
+[
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-mcleod-1866",
+      "james-mcgregor-dumbarton-1865",
+      "william-nash-1865",
+      "albert-saunderson-dumbarton-1865",
+      "robert-hendry-dumbarton-1865",
+      "david-mcleod-dumbarton-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  },
+  {
+    "club": "dundee",
+    "ground": null,
+    "players": [
+      "jim-buttar-dundee-1865",
+      "william-craik-dundee-1865",
+      "bill-ferrier-dundee-1865",
+      "bill-graham-dundee-1865",
+      "william-maxwell-dundee-1865",
+      "bill-mckie-dundee-1865",
+      "george-mcnaughton-dundee-1865",
+      "george-reid-1865",
+      "john-ritchie-dundee-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "robert-allison-st-mirren-1865",
+      "archie-brash-st-mirren-1865",
+      "bertrand-fyfe-st-mirren-1865",
+      "harry-hamilton-1865",
+      "robert-mcfarlane-1865-2",
+      "johnny-mullen-st-mirren-1865",
+      "john-white-st-mirren-1865",
+      "james-wilson-st-mirren-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1893-94/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  }
+]
