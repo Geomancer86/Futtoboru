@@ -23,3 +23,16 @@ Branch `ws/R-R-557`, 2026-12-04. Sonnet lane. Method of R-536/R-553.
 1. 1420 placeholder men: Scottish clubs need club season pages (londonhearts, scottishleague, fitbastats are not Wikidata sources) or full-name Wikipedia articles; Wikidata labels there are nicknames (Davie, Willie, Bobby): a pair decision needs a page printing both forms.
 2. Foreign clubs (Wiener AC, Pforzheim, Milan, Genoa, Leipzig, 38 men) not queried (outside the brief's club list).
 3. Ids with two Wikidata births (list above): read the player article for one decision.
+
+## Fold (R-557, 2026-12-04)
+- `incoming/R-557/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 89 new, 0 identical, 8 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'bob-crompton-1865', 'born', '"1879-09-26"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'born', '"1874-11-17"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'danny-steel-1865', 'born', '"1884-05-02"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-linacre-nottingham-forest-1865', 'born', '"1880-06-20"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'charlie-roberts-1865', 'born', '"1883-04-06"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alex-raisbeck-1865-2', 'born', '"1878-12-26"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alex-raisbeck-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

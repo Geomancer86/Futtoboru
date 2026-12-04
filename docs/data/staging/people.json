@@ -51293,9 +51293,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
-      "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics_%E2%80%93_Men's_team_squads"
+      "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics_%E2%80%93_Men's_team_squads",
+      "http://footballandthefirstworldwar.org/arsenal-squad-191415/",
+      "https://www.wikidata.org/wiki/Q665052"
     ],
-    "notes": "R-73: forward, Great Britain XI of the 1912 Stockholm Olympic final (gold); club on the squads page: Glossop North End. Nationality assumed England (Great Britain team)."
+    "notes": "R-73: forward, Great Britain XI of the 1912 Stockholm Olympic final (gold); club on the squads page: Glossop North End. Nationality assumed England (Great Britain team). Merged duplicate gordon-hoare-1865. R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "ivan-sharpe-1889",
@@ -51548,9 +51550,10 @@
       "https://www.englandstats.com/matches.php?mid=108",
       "http://nifootball.blogspot.com/2010/11/088-11-february-1911.html",
       "https://www.lfchistory.net/games/4240",
-      "https://www.wikidata.org/wiki/Q1996373"
+      "https://www.wikidata.org/wiki/Q1996373",
+      "https://www.bounder.friardale.co.uk/Results/1914.htm"
     ],
-    "notes": "R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Bolton Wanderers. Birth: 1885-09-10 per https://en.wikipedia.org/wiki/Albert_Shepherd_(footballer). | R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 11 Feb 1911 v Ireland (Baseball Ground, Derby) for Newcastle United. Merged duplicate albert-shepherd-bolton-wanderers-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for bolton-wanderers in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Bolton Wanderers. Birth: 1885-09-10 per https://en.wikipedia.org/wiki/Albert_Shepherd_(footballer). | R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 11 Feb 1911 v Ireland (Baseball Ground, Derby) for Newcastle United. Merged duplicate albert-shepherd-bolton-wanderers-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for bolton-wanderers in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate albert-shepherd-1865. R-554: placed at bradford-city in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "albert-wilkes-1875",
@@ -57110,9 +57113,12 @@
       "https://en.wikipedia.org/wiki/Billy_Hibbert",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=107",
-      "https://www.londonhearts.com/scotland/games/19100402.html"
+      "https://www.londonhearts.com/scotland/games/19100402.html",
+      "https://www.lfchistory.net/games/3897",
+      "https://www.lfchistory.net/games/3917",
+      "https://www.wikidata.org/wiki/Q10418209"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Bury. Clubs named in the cap sources: Bury. Birth from his Wikipedia page; identification by name, club and era.",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Bury. Clubs named in the cap sources: Bury. Birth from his Wikipedia page; identification by name, club and era. Merged duplicate billy-hibbert-1865. R-545: printed in the line-up(s) at newcastle-united in 1911-12 (https://www.lfchistory.net/games/3897, https://www.lfchistory.net/games/3917). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default.",
     "knownAs": "Billy Hibbert"
   },
   {
@@ -60927,20 +60933,6 @@
       "https://en.wikipedia.org/wiki/Percy_Sands"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1919 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1919 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
-  },
-  {
-    "id": "archie-gray-1865",
-    "firstName": "Archie",
-    "lastName": "Gray",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
-      "https://www.lfchistory.net/games/4246",
-      "https://www.lfchistory.net/games/4266"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "david-neave-1865",
@@ -65269,11 +65261,12 @@
     "id": "archibald-mackie-1865",
     "firstName": "Archibald",
     "lastName": "Mackie",
-    "born": "1865",
+    "born": "1888-01-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.londonhearts.com/scores/games/191312131.html"
+      "https://www.londonhearts.com/scores/games/191312131.html",
+      "https://www.wikidata.org/wiki/Q20712933"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
@@ -67380,11 +67373,12 @@
     "id": "harry-fletcher-1865-2",
     "firstName": "Harry",
     "lastName": "Fletcher",
-    "born": "1865",
+    "born": "1878-05-11",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.londonhearts.com/scores/games/190708311.html"
+      "https://www.londonhearts.com/scores/games/190708311.html",
+      "https://www.wikidata.org/wiki/Q27830731"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
@@ -70276,12 +70270,13 @@
     "id": "john-stewart-wright-1865",
     "firstName": "John Stewart",
     "lastName": "Wright",
-    "born": "1865",
+    "born": "1890",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.londonhearts.com/scores/games/191109231.html",
-      "https://www.londonhearts.com/scores/games/191309271.html"
+      "https://www.londonhearts.com/scores/games/191309271.html",
+      "https://www.wikidata.org/wiki/Q72941859"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (greenock-morton; 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
@@ -79671,9 +79666,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_Tottenham_Hotspur_F.C._season",
-      "https://en.wikipedia.org/wiki/Jack_Curtis_(footballer,_born_1888)"
+      "https://en.wikipedia.org/wiki/Jack_Curtis_(footballer,_born_1888)",
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q6111941"
     ],
-    "notes": "R-89: name as printed on the 1908-09 page for this club (tottenham-hotspur); birth not given, placeholder 1865; nationality not checked (England by default)."
+    "notes": "R-89: name as printed on the 1908-09 page for this club (tottenham-hotspur); birth not given, placeholder 1865; nationality not checked (England by default). Merged duplicate jack-curtis-stockport-county-1865. R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "robert-steel-1865",
@@ -83960,9 +83957,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield",
-      "https://en.wikipedia.org/wiki/Fred_Blackman"
+      "https://en.wikipedia.org/wiki/Fred_Blackman",
+      "http://footballandthefirstworldwar.org/leeds-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q5494642"
     ],
-    "notes": "R-92: named on 1910_FA_Charity_Shield (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Charity_Shield (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). Merged duplicate fred-blackman-leeds-city-1865. R-554: placed at leeds-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leeds-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "billy-booth-1865",
@@ -84536,11 +84535,12 @@
     "id": "soldier-wilson-1865",
     "firstName": "Soldier",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1883-07-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Leeds_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Leeds_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q10529408"
     ],
     "notes": "R-90: goalscorer named in the match tables of the 1905-06 Leeds City season page (no squad table, no first-name or nationality given beyond the page text; England assumed); birth not given, placeholder 1865."
   },
@@ -87662,11 +87662,12 @@
     "id": "peter-fairclough-1865",
     "firstName": "Peter",
     "lastName": "Fairclough",
-    "born": "1865",
+    "born": "1893",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q60685138"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87674,11 +87675,12 @@
     "id": "peter-gartland-1865",
     "firstName": "Peter",
     "lastName": "Gartland",
-    "born": "1865",
+    "born": "1893-05-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q27178412"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87698,11 +87700,12 @@
     "id": "jock-henderson-1865-2",
     "firstName": "Jock",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1895",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6207355"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality as printed (flag/code) on the page."
   },
@@ -87737,11 +87740,12 @@
     "id": "jimmy-stephenson-1865",
     "firstName": "Jimmy",
     "lastName": "Stephenson",
-    "born": "1865",
+    "born": "1894",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q6201356"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87775,12 +87779,13 @@
     "id": "jim-molyneux-1865",
     "firstName": "Jim",
     "lastName": "Molyneux",
-    "born": "1865",
+    "born": "1895",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season",
+      "https://www.wikidata.org/wiki/Q10423097"
     ],
     "notes": "R-94: named on 1915_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87830,12 +87835,13 @@
     "id": "andy-walker-1865",
     "firstName": "Andy",
     "lastName": "Walker",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season",
+      "https://www.wikidata.org/wiki/Q4761441"
     ],
     "notes": "R-94: named on 1915_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87857,12 +87863,13 @@
     "id": "bob-thomson-1865",
     "firstName": "Bob",
     "lastName": "Thomson",
-    "born": "1865",
+    "born": "1890-12-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season",
+      "https://www.wikidata.org/wiki/Q4934189"
     ],
     "notes": "R-94: named on 1915_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87870,12 +87877,13 @@
     "id": "bob-mcneil-1865",
     "firstName": "Bob",
     "lastName": "McNeil",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Chelsea_F.C._season",
+      "https://www.wikidata.org/wiki/Q4933379"
     ],
     "notes": "R-94: named on 1915_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87925,11 +87933,12 @@
     "id": "william-mclaren-1865",
     "firstName": "William",
     "lastName": "McLaren",
-    "born": "1865",
+    "born": "1887",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q8015479"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality as printed (flag/code) on the page."
   },
@@ -87951,11 +87960,12 @@
     "id": "john-connor-1865",
     "firstName": "John",
     "lastName": "Connor",
-    "born": "1865",
+    "born": "1893",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6226925"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88002,23 +88012,27 @@
     "id": "bob-reid-1865",
     "firstName": "Bob",
     "lastName": "Reid",
-    "born": "1865",
+    "born": "1887-05-15",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4933755",
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
     ],
-    "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality as printed (flag/code) on the page."
+    "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality as printed (flag/code) on the page. Merged duplicate bob-reid-burnley-1865. R-545: printed in the line-up(s) at burnley in 1910-11, burnley in 1911-12 (https://bounder.friardale.co.uk/Results/1910.htm, https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "james-wood-1865-2",
     "firstName": "James",
     "lastName": "Wood",
-    "born": "1865",
+    "born": "1893-03-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6145772"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88084,12 +88098,13 @@
     "id": "ernest-blackwell-1865",
     "firstName": "Ernest",
     "lastName": "Blackwell",
-    "born": "1865",
+    "born": "1894-07-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10526928"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -101343,9 +101358,11 @@
       "https://www.wikidata.org/wiki/Q4798218",
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_Cardiff_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Cardiff_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Cardiff_City_F.C._season",
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.lfchistory.net/games/4013"
     ],
-    "notes": "R-110: birth 1893-10-30 from Wikidata (https://www.wikidata.org/wiki/Q4798218, SPARQL, exact name + Cardiff City in his club list); named on the Cardiff City season pages of Wikipedia (1919-20, 1920-21)."
+    "notes": "R-110: birth 1893-10-30 from Wikidata (https://www.wikidata.org/wiki/Q4798218, SPARQL, exact name + Cardiff City in his club list); named on the Cardiff City season pages of Wikipedia (1919-20, 1920-21). Merged duplicate arthur-cashmore-1865. R-554: placed at oldham-athletic in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4013). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "joe-clark-1890",
@@ -103384,9 +103401,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
-      "https://www.wikidata.org/wiki/Q7407682"
+      "https://www.wikidata.org/wiki/Q7407682",
+      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/"
     ],
-    "notes": "R-111: birth 1893-08-02 from Wikidata (https://www.wikidata.org/wiki/Q7407682, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+    "notes": "R-111: birth 1893-08-02 from Wikidata (https://www.wikidata.org/wiki/Q7407682, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one. Merged duplicate sam-irving-1865. R-554: placed at bristol-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/bristol-city-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "john-jennings-1865",
@@ -467346,9 +467364,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1680031",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://footballandthefirstworldwar.org/fulham-squad-191415/"
     ],
-    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1903-1907, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-524: Wikidata P54 full statement (club list holds royal-arsenal) with span 1903-1907, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default. Merged duplicate jim-bellamy-1865. R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "george-brown-1880",
@@ -474902,9 +474921,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Blackpool_F.C._season",
-      "https://en.wikipedia.org/wiki/William_Fiske_(footballer)"
+      "https://en.wikipedia.org/wiki/William_Fiske_(footballer)",
+      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q8009082"
     ],
-    "notes": "R-539: full name as printed on the page for blackpool in 1907-08; birth as printed; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-539: full name as printed on the page for blackpool in 1907-08; birth as printed; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate william-fiske-1865. R-554: placed at nottingham-forest in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "horace-brindley-1885",
@@ -475002,9 +475023,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ernald_Scattergood"
+      "https://en.wikipedia.org/wiki/Ernald_Scattergood",
+      "https://www.lfchistory.net/games/4012",
+      "https://www.wikidata.org/wiki/Q5392611"
     ],
-    "notes": "R-539: full name as printed on the page for derby-county in 1907-08; birth as printed; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-539: full name as printed on the page for derby-county in 1907-08; birth as printed; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate ernald-scattergood-1865. R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.lfchistory.net/games/4012). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "ted-garry-1885",
@@ -480222,25 +480245,13 @@
     "id": "jimmy-hay-1865",
     "firstName": "Jimmy",
     "lastName": "Hay",
-    "born": "1865",
+    "born": "1881-02-09",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3897",
-      "https://www.lfchistory.net/games/3917"
-    ],
-    "notes": "R-545: printed in the line-up(s) at newcastle-united in 1911-12 (https://www.lfchistory.net/games/3897, https://www.lfchistory.net/games/3917). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "billy-hibbert-1865",
-    "firstName": "Billy",
-    "lastName": "Hibbert",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/3897",
-      "https://www.lfchistory.net/games/3917"
+      "https://www.lfchistory.net/games/3917",
+      "https://www.wikidata.org/wiki/Q6200322"
     ],
     "notes": "R-545: printed in the line-up(s) at newcastle-united in 1911-12 (https://www.lfchistory.net/games/3897, https://www.lfchistory.net/games/3917). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -481576,20 +481587,6 @@
       "https://bounder.friardale.co.uk/Results/1911.htm"
     ],
     "notes": "R-545: printed in the line-up(s) at bradford-park-avenue in 1910-11, bradford-park-avenue in 1911-12 (https://bounder.friardale.co.uk/Results/1910.htm, https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "bob-reid-burnley-1865",
-    "firstName": "Bob",
-    "lastName": "Reid",
-    "born": "1887-05-15",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://bounder.friardale.co.uk/Results/1910.htm",
-      "https://bounder.friardale.co.uk/Results/1911.htm",
-      "https://www.wikidata.org/wiki/Q4933755"
-    ],
-    "notes": "R-545: printed in the line-up(s) at burnley in 1910-11, burnley in 1911-12 (https://bounder.friardale.co.uk/Results/1910.htm, https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tom-splitt-1865",
@@ -483397,9 +483394,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3926",
-      "https://www.wikidata.org/wiki/Q57729257"
+      "https://www.wikidata.org/wiki/Q57729257",
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/"
     ],
-    "notes": "R-549: printed in the line-up(s) at everton in 1912-13 (https://www.lfchistory.net/games/3926). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: printed in the line-up(s) at everton in 1912-13 (https://www.lfchistory.net/games/3926). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate ernie-gault-stockport-county-1865. R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "percy-wright-1865",
@@ -485319,11 +485317,12 @@
     "id": "leslie-scott-1865",
     "firstName": "Leslie",
     "lastName": "Scott",
-    "born": "1865",
+    "born": "1895",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q6531130"
     ],
     "notes": "R-549: printed in the line-up(s) at sunderland in 1913-14 (https://www.bounder.friardale.co.uk/Results/1913.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -486075,9 +486074,12 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q2860156",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/Archie_Gray_(footballer,_born_1877)"
+      "https://en.wikipedia.org/wiki/Archie_Gray_(footballer,_born_1877)",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
+      "https://www.lfchistory.net/games/4246",
+      "https://www.lfchistory.net/games/4266"
     ],
-    "notes": "R-549: Wikidata P54 full statement (club list holds fulham) with a span covering 1912-13, 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: Wikidata P54 full statement (club list holds fulham) with a span covering 1912-13, 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Merged duplicate archie-gray-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "jimmy-torrance-1889",
@@ -486814,9 +486816,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q18128696",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/Alfred_Thompson_(footballer,_born_1891)"
+      "https://en.wikipedia.org/wiki/Alfred_Thompson_(footballer,_born_1891)",
+      "http://footballandthefirstworldwar.org/arsenal-squad-191415/"
     ],
-    "notes": "R-549: Wikidata P54 full statement (club list holds glossop-north-end) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: Wikidata P54 full statement (club list holds glossop-north-end) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Merged duplicate alfred-thompson-1865. R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jack-brennan-1892",
@@ -487033,9 +487036,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q8001656",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/Wilf_Gillow"
+      "https://en.wikipedia.org/wiki/Wilf_Gillow",
+      "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/"
     ],
-    "notes": "R-549: Wikidata P54 full statement (club list holds blackpool) with a span covering 1912-13, 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: Wikidata P54 full statement (club list holds blackpool) with a span covering 1912-13, 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Merged duplicate wilf-gillow-1865. R-554: placed at preston-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "bill-taylor-1886",
@@ -487121,9 +487125,11 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q4587827",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/George_Jobey"
+      "https://en.wikipedia.org/wiki/George_Jobey",
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.lfchistory.net/games/4012"
     ],
-    "notes": "R-549: Wikidata P54 full statement (club list holds royal-arsenal) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: Wikidata P54 full statement (club list holds royal-arsenal) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Merged duplicate george-jobey-bradford-park-avenue-1865. R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4012). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "joe-lievesley-1883",
@@ -487405,11 +487411,12 @@
     "id": "sam-lyon-1865",
     "firstName": "Sam",
     "lastName": "Lyon",
-    "born": "1865",
+    "born": "1890-11-20",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/barnsley-191415/"
+      "http://footballandthefirstworldwar.org/barnsley-191415/",
+      "https://www.wikidata.org/wiki/Q27628444"
     ],
     "notes": "R-554: placed at barnsley in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/barnsley-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -487606,11 +487613,12 @@
     "id": "william-wallace-bolton-wanderers-1865",
     "firstName": "William",
     "lastName": "Wallace",
-    "born": "1865",
+    "born": "1893",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4014"
+      "https://www.lfchistory.net/games/4014",
+      "https://www.wikidata.org/wiki/Q22162789"
     ],
     "notes": "R-554: placed at bolton-wanderers in 1914-15 by a fetched page (https://www.lfchistory.net/games/4014). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -487668,18 +487676,6 @@
     "notes": "R-554: placed at bradford-city in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4004). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "albert-shepherd-1865",
-    "firstName": "Albert",
-    "lastName": "Shepherd",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm"
-    ],
-    "notes": "R-554: placed at bradford-city in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jimmy-marshall-1865",
     "firstName": "Jimmy",
     "lastName": "Marshall",
@@ -487734,18 +487730,6 @@
     "notes": "R-554: placed at bradford-city in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "ernald-scattergood-1865",
-    "firstName": "Ernald",
-    "lastName": "Scattergood",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4012"
-    ],
-    "notes": "R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.lfchistory.net/games/4012). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "ernie-scattergood-bradford-park-avenue-1865",
     "firstName": "Ernie",
     "lastName": "Scattergood",
@@ -487782,19 +487766,6 @@
       "https://www.bounder.friardale.co.uk/Results/1914.htm"
     ],
     "notes": "R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "george-jobey-bradford-park-avenue-1865",
-    "firstName": "George",
-    "lastName": "Jobey",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm",
-      "https://www.lfchistory.net/games/4012"
-    ],
-    "notes": "R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4012). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "alex-watson-bradford-park-avenue-1865",
@@ -487862,11 +487833,12 @@
     "id": "herbert-blake-1865",
     "firstName": "Herbert",
     "lastName": "Blake",
-    "born": "1865",
+    "born": "1894-08-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/"
+      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/",
+      "https://www.wikidata.org/wiki/Q10467850"
     ],
     "notes": "R-554: placed at bristol-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/bristol-city-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -487946,18 +487918,6 @@
     "id": "george-gane-bristol-city-1865",
     "firstName": "George",
     "lastName": "Gane",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/"
-    ],
-    "notes": "R-554: placed at bristol-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/bristol-city-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "sam-irving-1865",
-    "firstName": "Sam",
-    "lastName": "Irving",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
@@ -488218,11 +488178,12 @@
     "id": "jack-forrest-clapton-orient-1865",
     "firstName": "Jack",
     "lastName": "Forrest",
-    "born": "1865",
+    "born": "1892",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/"
+      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/",
+      "https://www.wikidata.org/wiki/Q65081849"
     ],
     "notes": "R-554: placed at clapton-orient in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/clapton-orient-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488278,11 +488239,12 @@
     "id": "james-jeyes-1865",
     "firstName": "James",
     "lastName": "Jeyes",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/"
+      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/",
+      "https://www.wikidata.org/wiki/Q62027549"
     ],
     "notes": "R-554: placed at clapton-orient in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/clapton-orient-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488302,11 +488264,12 @@
     "id": "eddie-king-1865",
     "firstName": "Eddie",
     "lastName": "King",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/"
+      "http://footballandthefirstworldwar.org/clapton-orient-squad-191415/",
+      "https://www.wikidata.org/wiki/Q22097797"
     ],
     "notes": "R-554: placed at clapton-orient in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/clapton-orient-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488442,12 +488405,13 @@
     "id": "billy-kirsopp-1865",
     "firstName": "Billy",
     "lastName": "Kirsopp",
-    "born": "1865",
+    "born": "1892-04-21",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1914.htm",
-      "https://www.lfchistory.net/games/4019"
+      "https://www.lfchistory.net/games/4019",
+      "https://www.wikidata.org/wiki/Q59656530"
     ],
     "notes": "R-554: placed at everton in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4019). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488467,13 +488431,14 @@
     "id": "jimmy-galt-1865",
     "firstName": "Jimmy",
     "lastName": "Galt",
-    "born": "1865",
+    "born": "1885-08-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1914.htm",
       "https://www.lfchistory.net/games/4002",
-      "https://www.lfchistory.net/games/4019"
+      "https://www.lfchistory.net/games/4019",
+      "https://www.wikidata.org/wiki/Q16026177"
     ],
     "notes": "R-554: placed at everton in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4002, https://www.lfchistory.net/games/4019). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488481,11 +488446,12 @@
     "id": "william-maughan-1865",
     "firstName": "William",
     "lastName": "Maughan",
-    "born": "1865",
+    "born": "1894-07-01",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://footballandthefirstworldwar.org/fulham-squad-191415/"
+      "https://footballandthefirstworldwar.org/fulham-squad-191415/",
+      "https://www.wikidata.org/wiki/Q27831205"
     ],
     "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488505,11 +488471,12 @@
     "id": "george-cannon-1865",
     "firstName": "George",
     "lastName": "Cannon",
-    "born": "1865",
+    "born": "1891-02-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://footballandthefirstworldwar.org/fulham-squad-191415/"
+      "https://footballandthefirstworldwar.org/fulham-squad-191415/",
+      "https://www.wikidata.org/wiki/Q20807114"
     ],
     "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488576,18 +488543,6 @@
     "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth from Wikidata Q5295159: a full p:P54/ps:P54 statement whose club is fulham with a span covering 1914-15, label equal to the printed name. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jim-bellamy-1865",
-    "firstName": "Jim",
-    "lastName": "Bellamy",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://footballandthefirstworldwar.org/fulham-squad-191415/"
-    ],
-    "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "sam-forrest-1865",
     "firstName": "Sam",
     "lastName": "Forrest",
@@ -488615,11 +488570,12 @@
     "id": "arthur-wood-1865",
     "firstName": "Arthur",
     "lastName": "Wood",
-    "born": "1865",
+    "born": "1890-05-08",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://footballandthefirstworldwar.org/fulham-squad-191415/"
+      "https://footballandthefirstworldwar.org/fulham-squad-191415/",
+      "https://www.wikidata.org/wiki/Q4800734"
     ],
     "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488687,11 +488643,12 @@
     "id": "harold-sparkes-1865",
     "firstName": "Harold",
     "lastName": "Sparkes",
-    "born": "1865",
+    "born": "1896",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/glossop-squad-191415/"
+      "http://footballandthefirstworldwar.org/glossop-squad-191415/",
+      "https://www.wikidata.org/wiki/Q27178205"
     ],
     "notes": "R-554: placed at glossop-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/glossop-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488819,11 +488776,12 @@
     "id": "jack-allen-1865",
     "firstName": "Jack",
     "lastName": "Allen",
-    "born": "1865",
+    "born": "1891-10-16",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/glossop-squad-191415/"
+      "http://footballandthefirstworldwar.org/glossop-squad-191415/",
+      "https://www.wikidata.org/wiki/Q6110988"
     ],
     "notes": "R-554: placed at glossop-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/glossop-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488831,11 +488789,12 @@
     "id": "william-blanchard-1865",
     "firstName": "William",
     "lastName": "Blanchard",
-    "born": "1865",
+    "born": "1889-02-09",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28363866"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488843,11 +488802,12 @@
     "id": "ernie-whitchurch-1865",
     "firstName": "Ernie",
     "lastName": "Whitchurch",
-    "born": "1865",
+    "born": "1891-08-07",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28935174"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488855,11 +488815,12 @@
     "id": "george-rampton-1865",
     "firstName": "George",
     "lastName": "Rampton",
-    "born": "1865",
+    "born": "1888-10-28",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28844118"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488879,11 +488840,12 @@
     "id": "percy-summers-grimsby-town-1865",
     "firstName": "Percy",
     "lastName": "Summers",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q23618648"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488891,11 +488853,12 @@
     "id": "david-kenny-1865",
     "firstName": "David",
     "lastName": "Kenny",
-    "born": "1865",
+    "born": "1891-05-22",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28671650"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488903,11 +488866,12 @@
     "id": "tommy-spink-grimsby-town-1865",
     "firstName": "Tommy",
     "lastName": "Spink",
-    "born": "1865",
+    "born": "1887-11-13",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q26997735"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488927,11 +488891,12 @@
     "id": "fred-atkin-1865",
     "firstName": "Fred",
     "lastName": "Atkin",
-    "born": "1865",
+    "born": "1886-12-10",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28312913"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -488939,11 +488904,12 @@
     "id": "john-quin-1865",
     "firstName": "John",
     "lastName": "Quin",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/"
+      "http://footballandthefirstworldwar.org/grimsby-town-1914-15/",
+      "https://www.wikidata.org/wiki/Q28836818"
     ],
     "notes": "R-554: placed at grimsby-town in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/grimsby-town-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489101,11 +489067,12 @@
     "id": "jack-lyon-1865",
     "firstName": "Jack",
     "lastName": "Lyon",
-    "born": "1865",
+    "born": "1893-11-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/hull-city-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/hull-city-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q95148453"
     ],
     "notes": "R-554: placed at hull-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/hull-city-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489197,18 +489164,6 @@
     "id": "jack-mcquillan-leeds-city-1865",
     "firstName": "Jack",
     "lastName": "McQuillan",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/leeds-squad-1914-15/"
-    ],
-    "notes": "R-554: placed at leeds-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leeds-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "fred-blackman-leeds-city-1865",
-    "firstName": "Fred",
-    "lastName": "Blackman",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
@@ -489379,11 +489334,12 @@
     "id": "norman-whitfield-1865",
     "firstName": "Norman",
     "lastName": "Whitfield",
-    "born": "1865",
+    "born": "1896-04-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q27831192"
     ],
     "notes": "R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489467,11 +489423,12 @@
     "id": "jimmy-harrold-1865",
     "firstName": "Jimmy",
     "lastName": "Harrold",
-    "born": "1865",
+    "born": "1892-03-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q27178242"
     ],
     "notes": "R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489491,11 +489448,12 @@
     "id": "tommy-roberts-leicester-fosse-1865",
     "firstName": "Tommy",
     "lastName": "Roberts",
-    "born": "1865",
+    "born": "1895-11-29",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q7819810"
     ],
     "notes": "R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489565,11 +489523,12 @@
     "id": "billy-mills-1865",
     "firstName": "Billy",
     "lastName": "Mills",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q46585456"
     ],
     "notes": "R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489893,11 +489852,12 @@
     "id": "james-montgomery-1865",
     "firstName": "James",
     "lastName": "Montgomery",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4028"
+      "https://www.lfchistory.net/games/4028",
+      "https://www.wikidata.org/wiki/Q6139945"
     ],
     "notes": "R-554: placed at newton-heath in 1914-15 by a fetched page (https://www.lfchistory.net/games/4028). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489930,11 +489890,12 @@
     "id": "walter-spratt-1865",
     "firstName": "Walter",
     "lastName": "Spratt",
-    "born": "1865",
+    "born": "1892-10-01",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4028"
+      "https://www.lfchistory.net/games/4028",
+      "https://www.wikidata.org/wiki/Q7966177"
     ],
     "notes": "R-554: placed at newton-heath in 1914-15 by a fetched page (https://www.lfchistory.net/games/4028). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -489942,11 +489903,12 @@
     "id": "arthur-allman-1865",
     "firstName": "Arthur",
     "lastName": "Allman",
-    "born": "1865",
+    "born": "1890-12-24",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm"
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.wikidata.org/wiki/Q4797806"
     ],
     "notes": "R-554: placed at newton-heath in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490013,18 +489975,6 @@
     "notes": "R-554: placed at nottingham-forest in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "william-fiske-1865",
-    "firstName": "William",
-    "lastName": "Fiske",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/"
-    ],
-    "notes": "R-554: placed at nottingham-forest in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "edward-laxton-1865",
     "firstName": "Edward",
     "lastName": "Laxton",
@@ -490078,11 +490028,12 @@
     "id": "harry-jones-nottingham-forest-1865",
     "firstName": "Harry",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1891-05-24",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q10517792"
     ],
     "notes": "R-554: placed at nottingham-forest in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490090,11 +490041,12 @@
     "id": "john-powell-1865",
     "firstName": "John",
     "lastName": "Powell",
-    "born": "1865",
+    "born": "1892-06-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q27831187"
     ],
     "notes": "R-554: placed at nottingham-forest in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490224,19 +490176,6 @@
     "notes": "R-554: placed at oldham-athletic in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "arthur-cashmore-1865",
-    "firstName": "Arthur",
-    "lastName": "Cashmore",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm",
-      "https://www.lfchistory.net/games/4013"
-    ],
-    "notes": "R-554: placed at oldham-athletic in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4013). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "bill-goodwin-1865",
     "firstName": "Bill",
     "lastName": "Goodwin",
@@ -490252,11 +490191,12 @@
     "id": "jimmy-broad-1865",
     "firstName": "Jimmy",
     "lastName": "Broad",
-    "born": "1865",
+    "born": "1891-11-10",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1914.htm"
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.wikidata.org/wiki/Q6199675"
     ],
     "notes": "R-554: placed at oldham-athletic in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490348,11 +490288,12 @@
     "id": "john-barbour-preston-north-end-1865",
     "firstName": "John",
     "lastName": "Barbour",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q21997405"
     ],
     "notes": "R-554: placed at preston-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490360,18 +490301,6 @@
     "id": "duncan-grant-1865",
     "firstName": "Duncan",
     "lastName": "Grant",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/"
-    ],
-    "notes": "R-554: placed at preston-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "wilf-gillow-1865",
-    "firstName": "Wilf",
-    "lastName": "Gillow",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
@@ -490403,18 +490332,6 @@
       "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/"
     ],
     "notes": "R-554: placed at preston-north-end in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "alfred-thompson-1865",
-    "firstName": "Alfred",
-    "lastName": "Thompson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/arsenal-squad-191415/"
-    ],
-    "notes": "R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "frank-bradshaw-1884",
@@ -490450,11 +490367,12 @@
     "id": "arthur-kempton-1865",
     "firstName": "Arthur",
     "lastName": "Kempton",
-    "born": "1865",
+    "born": "1889-01-29",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/arsenal-squad-191415/"
+      "http://footballandthefirstworldwar.org/arsenal-squad-191415/",
+      "https://www.wikidata.org/wiki/Q59076152"
     ],
     "notes": "R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490479,18 +490397,6 @@
     "id": "alf-fletcher-1865",
     "firstName": "Alf",
     "lastName": "Fletcher",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/arsenal-squad-191415/"
-    ],
-    "notes": "R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "gordon-hoare-1865",
-    "firstName": "Gordon",
-    "lastName": "Hoare",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
@@ -490652,11 +490558,12 @@
     "id": "william-ashmole-1865",
     "firstName": "William",
     "lastName": "Ashmole",
-    "born": "1865",
+    "born": "1892",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q26212461"
     ],
     "notes": "R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490700,11 +490607,12 @@
     "id": "john-costello-1865",
     "firstName": "John",
     "lastName": "Costello",
-    "born": "1865",
+    "born": "1890-05-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q22017461"
     ],
     "notes": "R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -490793,33 +490701,9 @@
     "notes": "R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jack-curtis-stockport-county-1865",
-    "firstName": "Jack",
-    "lastName": "Curtis",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/"
-    ],
-    "notes": "R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "tommy-evans-1865",
     "firstName": "Tommy",
     "lastName": "Evans",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/"
-    ],
-    "notes": "R-554: placed at stockport-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "ernie-gault-stockport-county-1865",
-    "firstName": "Ernie",
-    "lastName": "Gault",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
@@ -490974,11 +490858,12 @@
     "id": "john-eadon-1865",
     "firstName": "John",
     "lastName": "Eadon",
-    "born": "1865",
+    "born": "1889-09-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4022"
+      "https://www.lfchistory.net/games/4022",
+      "https://www.wikidata.org/wiki/Q6231000"
     ],
     "notes": "R-554: placed at tottenham-hotspur in 1914-15 by a fetched page (https://www.lfchistory.net/games/4022). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -491001,11 +490886,12 @@
     "id": "harold-bache-1865",
     "firstName": "Harold",
     "lastName": "Bache",
-    "born": "1865",
+    "born": "1889-04-20",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4001"
+      "https://www.lfchistory.net/games/4001",
+      "https://www.wikidata.org/wiki/Q5660010"
     ],
     "notes": "R-554: placed at west-bromwich-albion in 1914-15 by a fetched page (https://www.lfchistory.net/games/4001). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },

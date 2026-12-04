@@ -15861,5 +15861,181 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1893-08-11 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "archie-gray-1878",
+    "drop": "archie-gray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
+      "https://www.lfchistory.net/games/4246"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-08-24 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-hibbert-1884",
+    "drop": "billy-hibbert-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3897",
+      "https://www.lfchistory.net/games/3917"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-09-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-shepherd-1885",
+    "drop": "albert-shepherd-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.wikidata.org/wiki/Q1996373"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-09-10 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ernald-scattergood-1887",
+    "drop": "ernald-scattergood-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4012",
+      "https://www.wikidata.org/wiki/Q5392611"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-05-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-irving-1893",
+    "drop": "sam-irving-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/bristol-city-squad-191415/",
+      "https://www.wikidata.org/wiki/Q7407682"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-08-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jim-bellamy-1881",
+    "drop": "jim-bellamy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://footballandthefirstworldwar.org/fulham-squad-191415/",
+      "https://www.wikidata.org/wiki/Q1680031"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1881-09-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "william-fiske-1885",
+    "drop": "william-fiske-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/nottingham-forest-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q8009082"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-08-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-cashmore-1893",
+    "drop": "arthur-cashmore-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.lfchistory.net/games/4013"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-10-30 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "wilf-gillow-1892",
+    "drop": "wilf-gillow-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/preston-north-end-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q8001656"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-07-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "alfred-thompson-1891",
+    "drop": "alfred-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/arsenal-squad-191415/",
+      "https://www.wikidata.org/wiki/Q18128696"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-04-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "gordon-hoare-1884",
+    "drop": "gordon-hoare-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/arsenal-squad-191415/",
+      "https://www.wikidata.org/wiki/Q665052"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-04-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-reid-1865",
+    "drop": "bob-reid-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-05-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-curtis-1865",
+    "drop": "jack-curtis-stockport-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q6111941"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-12-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-blackman-1865",
+    "drop": "fred-blackman-leeds-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/leeds-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q5494642"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-02-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ernie-gault-everton-1865",
+    "drop": "ernie-gault-stockport-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/stockport-county-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q57729257"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-09-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-jobey-1885",
+    "drop": "george-jobey-bradford-park-avenue-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1914.htm",
+      "https://www.lfchistory.net/games/4012"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-07-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

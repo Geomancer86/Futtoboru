@@ -1161,3 +1161,4 @@
 - 2026-12-04 · MERGE (research) · R-554 @ 24397115 · squads 1914-15 all ≥ 14 (validate 0 errors, age check 0); branch deleted (D49). Pack C: every season 1905-15 staged; --pack-ready start seasons = only 'clubs not in core'. CLAIM R-557 births 1905/1914 + Scottish, R-558 national/showpiece events 1905-15.
 - 2026-12-04 · MERGE (research) · R-556 @ 3f9d3144 · 32 new-country clubs + 102 id notes (one name-only tie removed; validate 0 errors); branch deleted (D49). CLAIM R-559 short Second Division squads 1907-14.
 - 2026-12-04 · MERGE (research) · R-558 @ 0f35b6ba · 55 national/showpiece events 1905-15 (validate 0 errors); branch deleted (D49). CLAIM R-560 Scottish squads 1905-15.
+- 2026-12-04 · MERGE (research) · R-557 @ e48964b5 · 78 births + 16 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-561 Scottish births from articles.
