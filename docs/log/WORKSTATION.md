@@ -1050,3 +1050,4 @@
 - 2026-12-03 · MERGE (research) · R-459 @ 837c6dfb · no full-view annuals (HathiTrust dead); branch deleted (D49). CLAIM R-461 northern + county FA finals.
 - 2026-12-03 · MERGE (research) · R-460 @ e5be4038 (club history ceiling), R-458 @ a761b5a7 (61 Pack A moves), R-461 @ adcd2863 (northern finals; Northumberland 1889 + Durham 1891-93 held); branches deleted (D49). CLAIM R-462 heritage sites, R-463 Pack A births/moves.
 - 2026-12-03 · CLAIM R-464 goalscorers 1888-93.
+- 2026-12-03 · MERGE (research) · R-462 @ ac4a0b9f (heritage ceiling, 8 moves), R-463 @ e5e17f0c (48 moves; Egan held), R-464 @ bb340025 (1,739 goalscorer rows 1888-93); branches deleted (D49). CLAIM R-465 Pack A identities, R-466 cup final line-ups, R-467 scorers check + extend.
