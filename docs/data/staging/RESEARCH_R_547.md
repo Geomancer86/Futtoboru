@@ -25,3 +25,9 @@ Branch `ws/R-R-547`. Staged: `era/events.json` (10 press table events), `propose
 1. Southern League Welsh Section 1920-21 and the 1919-20 table events.
 2. Club records for the Welsh slugs above (Llanbradach, Merthyr Vale, Pontlottyn, Troedyrhiw Stars, Hadley Castle CW, Northern Nomads).
 3. A second table source for the three Southern Division Two goal mismatches (RSSSF Southern League final tables).
+
+## Fold (R-547, 2026-12-04)
+- `incoming/R-547/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
