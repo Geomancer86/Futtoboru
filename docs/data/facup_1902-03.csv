@@ -1,4 +1,234 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Q0,1902-09-20,darwen,padiham,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r,1902-09-23,padiham,darwen,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r2,1902-09-30,padiham,darwen,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,leyton,west-ham-garfield,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,upton-park-fc,boleyn-castle,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,chatham-town,maidstone-united-1897,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r,1902-09-29,maidstone-united-1897,chatham-town,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r2,1902-09-29,maidstone-united-1897,chatham-town,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;page prints both dated 29 September
+Q0,1902-09-20,rotherham-town,attercliffe-fc,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,workington,frizington-white-star,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,darlington-st-augustines,tow-law,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,leadgate-park,darlington,0,5,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,,swanscombe,folkestone,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q0,1902-09-20,leytonstone,woodford,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r,1902-09-25,woodford,leytonstone,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,fulham,civil-service,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,crouch-end,west-hampstead,6,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,trawden-forest,bacup-borough,3,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r,1902-09-23,bacup-borough,trawden-forest,4,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,lowestoft-town,norwich-city,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,bromley,west-croydon,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,kirkley,great-yarmouth-town,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,deptford-town,cray-wanderers,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,willesden-town,war-office,3,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0r,1902-09-25,war-office,willesden-town,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,frizington-town,mossbay-exchange,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,apsley,berkhamsted-town,7,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,bedford-queens-works,leighton-cee-springs,4,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,hove,brighton-athletic,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,chelmsford,olympic,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q0,1902-09-20,newhaven-cement-works,hastings-and-st-leonards,2,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,blackpool,black-lane-temperance,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,barrow,mossbay-exchange,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,shoreham,worthing,4,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,sheffield-fc,rotherham-town,1,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,upton-park-fc,chelmsford,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,padiham,rossendale-united,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,newark-fc,boston-town,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,shrewsbury-town,wellington-town,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,stockton,stockton-st-johns,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,,stockton,stockton-st-johns,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,whitby-town,scarborough,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,norwich-ceyms,lowestoft-town,0,5,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,tow-law,darlington,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,darlington,tow-law,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,,brierley-hill-alliance-fc,halesowen,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,willington-athletic,sunderland-royal-rovers,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,stockport-county,stalybridge-rovers,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,ilkeston-town-1882,belper-town,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,,sittingbourne,swanscombe,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,frizington-white-star,black-diamonds,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,black-diamonds,frizington-white-star,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,hinckley-town,whitwick-white-cross,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,whitwick-white-cross,hinckley-town,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,fulham,crouch-end,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,accrington-stanley,bacup-borough,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,oswestry-united,royal-welsh-warehouse-newtown,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,crook-town,darlington-st-hildas,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,darlington-st-hildas,crook-town,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,rochdale-town,white-star-wanderers,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,west-croydon,godalming,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,maidstone-united-1897,cray-wanderers,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,welshpool,chirk,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,kirkley,kings-lynn,4,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,desborough-town,raunds-town,6,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,bristol-east,bristol-st-george,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,bristol-st-george,bristol-east,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,woodford,leyton,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,grantham-avenue,worksop-town,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,willesden-town,hampstead,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,derby-hills-ivanhoe,stapleford-town,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,,stapleford-town,derby-hills-ivanhoe,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,brighton-and-hove-albion,brighton-amateurs,14,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,,thornhill-united,channing-rovers,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,bedford-queens-works,apsley,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,,burton-united,sutton-town-afc,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q1,1902-10-04,hastings-and-st-leonards,st-leonards,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,irthlingborough-town,rushden,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,tunbridge-wells,eastbourne-old-town,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,north-hants-ironworks,freemantle,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,allsops,newhall-red-rose,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,st-helens-recreation,earlestown,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,basingstoke,eastleigh-athletic,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,richmond-town,croydon-wanderers,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-08,croydon-wanderers,richmond-town,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,st-helens-town,wigan-united,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1r,1902-10-09,wigan-united,st-helens-town,1,5,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q1,1902-10-04,luton-amateur,wolverton-town,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,blackpool,rochdale-town,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,barrow,black-diamonds,7,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,shoreham,brighton-and-hove-albion,0,12,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,walsall,brierley-hill-alliance-fc,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,rotherham-town,thornhill-united,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,swindon-town,chippenham-town,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,morpeth-harriers,shankhouse,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,belper-town,stapleford-town,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,whitby-town,stockton,1,7,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,poole,weymouth,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,tow-law,crook-town,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,1902-10-22,crook-town,tow-law,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r2,1902-10-25,tow-law,crook-town,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;disqualified as printed
+Q2,1902-10-18,chesham-generals,chesham-town,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,sittingbourne,maidstone-united-1897,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,stalybridge-rovers,buxton,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,wellington-town,stafford-rangers,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,gresley-rovers,coalville-town,5,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,wycombe-wanderers,aylesbury-united,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,fulham,willesden-town,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,1902-10-23,fulham,willesden-town,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;home/away order as printed
+Q2,1902-10-18,accrington-stanley,rossendale-united,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,oswestry-united,chirk,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,west-croydon,richmond-town,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,richmond-association,southall,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,maidenhead-norfolkians,maidenhead,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,kirkley,lowestoft-town,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,1902-10-23,lowestoft-town,kirkley,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,woodford,upton-park-fc,4,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,grantham-avenue,newark-fc,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,1902-10-23,newark-fc,grantham-avenue,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,royston-united,hemsworth,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,,royston-united,hemsworth,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q2,1902-10-18,keswick,shaddongate-united,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,bedford-queens-works,luton-amateur,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,,burton-united,newhall-red-rose,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q2,1902-10-18,irthlingborough-town,desborough-town,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,tunbridge-wells,hastings-and-st-leonards,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,market-harborough-town,whitwick-white-cross,1,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,caerphilly,aberaman-athletic,1,7,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,north-hants-ironworks,eastleigh-athletic,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2r,1902-10-22,eastleigh-athletic,north-hants-ironworks,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,sunderland-west-end,sunderland-royal-rovers,3,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,st-helens-recreation,st-helens-town,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q2,1902-10-18,glastonbury,bristol-east,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,chesterfield-town,newark-fc,6,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,nelson,barrow,3,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-06,barrow,nelson,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,south-bank,sunderland-royal-rovers,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-06,sunderland-royal-rovers,south-bank,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,southall,aylesbury-united,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,watford,fulham,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-06,fulham,watford,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,rotherham-town,royston-united,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,crewe-alexandra,glossop-north-end,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,oswaldtwistle-rovers,rochdale-town,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,burslem-port-vale,stalybridge-rovers,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,gainsborough-trinity,doncaster-rovers,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,belper-town,barnsley,1,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,wrexham,nantwich-town,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,bishop-auckland,morpeth-harriers,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,ilford,hastings-and-st-leonards,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,tow-law,stockton,1,5,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,brierley-hill-alliance-fc,stafford-rangers,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,stourbridge,oswestry-united,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,wellingborough-town,whitwick-white-cross,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,chesham-generals,marlow,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-06,marlow,chesham-generals,2,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,new-brompton,clapton,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,gresley-rovers,kettering,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,,kidderminster-harriers,hereford,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;walkover (page prints W-W, side not named)"
+Q3,1902-11-01,oxford-city,brentford,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-05,brentford,oxford-city,5,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,queens-park-rangers,luton-town,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,wallsend-park-villa,gateshead-ner,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,west-croydon,lowestoft-town,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,eastleigh-athletic,staple-hill,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,maidstone-united-1897,woodford,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,coventry-city,aberaman-athletic,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,maidenhead-norfolkians,shepherds-bush,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-06,shepherds-bush,maidenhead-norfolkians,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,yeovil-town,swindon-town,0,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,bristol-east,poole,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-05,poole,bristol-east,4,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,keswick,southport-central,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,whiteheads,street,6,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,brighton-and-hove-albion,grays-united,5,5,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3r,1902-11-05,grays-united,brighton-and-hove-albion,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,burton-united,northampton-town,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,irthlingborough-town,leicester-fosse,0,1,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;page prints ""Irtlingborough Town"""
+Q3,1902-11-01,newton-heath,accrington-stanley,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,st-helens-recreation,rhyl-1900,18,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q3,1902-11-01,luton-amateur,west-norwood,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,southport-central,barrow,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,luton-town,lowestoft-town,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,gainsborough-trinity,rotherham-town,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,swindon-town,poole,7,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,stockton,bishop-auckland,1,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,ilford,brighton-and-hove-albion,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,stourbridge,kidderminster-harriers,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4r,1902-11-19,kidderminster-harriers,stourbridge,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4r2,1902-11-24,stourbridge,kidderminster-harriers,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,wellingborough-town,leicester-fosse,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,wallsend-park-villa,sunderland-royal-rovers,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,fulham,luton-amateur,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,barnsley,chesterfield-town,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,brentford,southall,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,shepherds-bush,chesham-generals,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,maidstone-united-1897,new-brompton,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,glossop-north-end,wrexham,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,coventry-city,stafford-rangers,5,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,whiteheads,eastleigh-athletic,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,burton-united,kettering,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,newton-heath,oswaldtwistle-rovers,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q4,1902-11-15,st-helens-recreation,burslem-port-vale,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,luton-town,fulham,6,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,bishop-auckland,sunderland-royal-rovers,8,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,new-brompton,ilford,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,barnsley,gainsborough-trinity,3,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,brentford,shepherds-bush,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5r,1902-12-03,shepherds-bush,brentford,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5r2,1902-12-08,shepherds-bush,brentford,0,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds;home/away order as printed
+Q5,1902-11-29,glossop-north-end,st-helens-recreation,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,coventry-city,kidderminster-harriers,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5r,1902-12-01,kidderminster-harriers,coventry-city,4,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,whiteheads,swindon-town,0,9,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,burton-united,wellingborough-town,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+Q5,1902-11-29,newton-heath,southport-central,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds
+I1,1902-12-13,bristol-city,middlesbrough,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,reading,burnley,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,lincoln-city,west-ham-united,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,luton-town,kidderminster-harriers,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,bishop-auckland,preston-north-end,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,barnsley,swindon-town,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,brentford,royal-arsenal,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1R,1902-12-17,royal-arsenal,brentford,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,bristol-rovers,millwall-athletic,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1R,1902-12-18,millwall-athletic,bristol-rovers,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1R2,1902-12-22,millwall-athletic,bristol-rovers,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,glossop-north-end,new-brompton,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1,1902-12-13,burton-united,newton-heath,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
+I1R,1902-12-17,newton-heath,burton-united,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup;intermediate round (not in the qualifying-rounds page)
 R1,1903-02-07,bury,wolverhampton-wanderers,1,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
 R1,1903-02-07,preston-north-end,ardwick,3,1,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
 R1,1903-02-07,notts-county,southampton,0,0,,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup
