@@ -1,0 +1,73 @@
+[
+  {
+    "club": "dumbarton",
+    "ground": null,
+    "players": [
+      "john-docherty-1865",
+      "andrew-mauchlen-dumbarton-1865",
+      "james-mcgregor-dumbarton-1865",
+      "john-mcnicol-dumbarton-1865",
+      "john-rodger-dumbarton-1865",
+      "samuel-skinner-dumbarton-1865",
+      "daniel-thomson-1865",
+      "john-gillan-1865",
+      "robert-hendry-dumbarton-1865",
+      "leitch-keir-1861",
+      "alex-miller-1865",
+      "henry-mitchell-dumbarton-1865",
+      "william-boyle-1865",
+      "hugh-craig-1865",
+      "john-fraser-dumbarton-1865",
+      "james-gracie-1865",
+      "lewis-mackie-dumbarton-1865",
+      "henry-malloy-dumbarton-1865",
+      "hugh-mcilhany-1865",
+      "thomas-reid-dumbarton-1865",
+      "albert-saunderson-dumbarton-1865",
+      "john-seaton-1865",
+      "willie-speedie-dumbarton-1865",
+      "william-thomson-1865",
+      "hugh-weir-dumbarton-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  },
+  {
+    "club": "dundee",
+    "ground": null,
+    "players": [
+      "joe-devlin-dundee-1865",
+      "james-dundas-1865",
+      "alex-epsie-dundee-1865",
+      "stuart-hall-dundee-1865",
+      "james-robertson-dundee-1865",
+      "tom-stormont-dundee-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  },
+  {
+    "club": "rangers",
+    "ground": null,
+    "players": [
+      "alex-smith-rangers-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  },
+  {
+    "club": "st-mirren",
+    "ground": null,
+    "players": [
+      "thomas-ghee-st-mirren-1865",
+      "donald-greenlees-1865",
+      "harry-hamilton-1865",
+      "john-leonard-st-mirren-1865",
+      "james-mcblane-1865",
+      "johnny-mullen-st-mirren-1865",
+      "archie-richmond-st-mirren-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1896-97/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
+  }
+]
