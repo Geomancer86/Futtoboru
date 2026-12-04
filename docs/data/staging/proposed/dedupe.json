@@ -13966,5 +13966,1801 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1885-06-07 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "benjamin-warren-1879",
+    "drop": "ben-warren-derby-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q816630"
+    ],
+    "notes": "R-553: Wikidata item Q816630 (P54 club Derby County) has label \"Ben Warren\" and alias \"Benjamin Warren\" for one man; both staged ids sit in the Derby County squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "billy-bradshaw-blackburn-rovers-1865",
+    "drop": "billy-bradshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912261"
+    ],
+    "notes": "R-553: Wikidata item Q4912261 (P54 club Blackburn Rovers) has label \"Billy Bradshaw\" and alias \"William Bradshaw\" for one man; both staged ids sit in the Blackburn Rovers squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "jack-sharp-1878",
+    "drop": "jack-sharp-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3124862"
+    ],
+    "notes": "R-553: Wikidata item Q3124862 (P54 club Everton) has label \"Jack Sharp\" and alias \"John Sharp\" for one man; both staged ids sit in the Everton squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "william-scott-1882",
+    "drop": "billy-scott-everton-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913288"
+    ],
+    "notes": "R-553: Wikidata item Q4913288 (P54 club Everton) has label \"Billy Scott\" and alias \"William Edward Scott\" for one man; both staged ids sit in the Everton squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms.",
+    "applied": false
+  },
+  {
+    "keep": "jimmy-windridge-1865",
+    "drop": "james-windridge-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8213952"
+    ],
+    "notes": "R-553: Wikidata item Q8213952 (P54 club Chelsea) has label \"Jimmy Windridge\" and alias \"James Edwin Windridge\" for one man; both staged ids sit in the Chelsea squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms.",
+    "applied": false
+  },
+  {
+    "keep": "sam-aitken-1865",
+    "drop": "samuel-aitken-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7410735"
+    ],
+    "notes": "R-553: Wikidata item Q7410735 (P54 club Middlesbrough) has label \"Samuel Aitken\" and alias \"Sam Aitken\" for one man; both staged ids sit in the Middlesbrough squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "andy-mccombie-newcastle-united-1865",
+    "drop": "andrew-mccombie-1876",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4275787"
+    ],
+    "notes": "R-553: Wikidata item Q4275787 (P54 club Newcastle United) has label \"Andy McCombie\" and alias \"Andrew McCombie\" for one man; both staged ids sit in the Newcastle United squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "alexander-bell-1865",
+    "drop": "alex-bell-1882",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3439401"
+    ],
+    "notes": "R-553: Wikidata item Q3439401 (P54 club Manchester United) has label \"Alex Bell\" and alias \"Alexander Bell\" for one man; both staged ids sit in the Manchester United squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "bert-gosnell-1880",
+    "drop": "albert-gosnell-newcastle-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895088"
+    ],
+    "notes": "R-553: Wikidata item Q4895088 (P54 club Newcastle United) has label \"Bert Gosnell\" and alias \"Albert Gosnell\" for one man; both staged ids sit in the Newcastle United squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "andy-aitken-1877",
+    "drop": "andrew-aitken-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760346"
+    ],
+    "notes": "R-553: Wikidata item Q4760346 (P54 club Leicester City) has label \"Andy Aitken\" and alias \"Andrew Aitken\" for one man; both staged ids sit in the Leicester City squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "johnny-mcmillan-1871",
+    "drop": "john-mcmillan-glossop-north-end-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-553: Wikidata item Q6267262 (P54 club Glossop North End) has label \"Johnny McMillan\" and alias \"John Stuart McMillan\" for one man; both staged ids sit in the Glossop North End squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms.",
+    "applied": false
+  },
+  {
+    "keep": "james-watson-1865",
+    "drop": "jimmy-watson-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201523"
+    ],
+    "notes": "R-553: Wikidata item Q6201523 (P54 club Sunderland) has label \"Jimmy Watson\" and alias \"James Watson\" for one man; both staged ids sit in the Sunderland squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "william-hogg-1879",
+    "drop": "billy-hogg-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4498662"
+    ],
+    "notes": "R-553: Wikidata item Q4498662 (P54 club Sunderland) has label \"Billy Hogg\" and alias \"William Hogg\" for one man; both staged ids sit in the Sunderland squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "john-kidd-1865-2",
+    "drop": "jack-kidd-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113469"
+    ],
+    "notes": "R-553: Wikidata item Q6113469 (P54 club Birmingham City) has label \"Jack Kidd\" and alias \"John W. Kidd\" for one man; both staged ids sit in the Birmingham City squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-sharp-royal-arsenal-1865",
+    "drop": "james-sharp-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10408230"
+    ],
+    "notes": "R-553: Wikidata item Q10408230 (P54 club Arsenal) has label \"Jimmy Sharp\" and alias \"James Sharp\" for one man; both staged ids sit in the Arsenal squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-ashcroft-1878",
+    "drop": "james-ashcroft-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1380045"
+    ],
+    "notes": "R-553: Wikidata item Q1380045 (P54 club Arsenal) has label \"Jimmy Ashcroft\" and alias \"James Ashcroft\" for one man; both staged ids sit in the Arsenal squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "andy-ducat-1865",
+    "drop": "andy-ducat-1886",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q504527"
+    ],
+    "notes": "R-553: Wikidata item Q504527 (P54 club Arsenal) has label \"Andy Ducat\" and alias \"Andrew Ducat\" for one man; both staged ids sit in the Arsenal squads of 1906-14. PM (R-553 fold): downgraded to probable — the Wikidata alias carries the long form with a middle name (or the births differ), not the staged form; not merged without a page printing both forms.",
+    "applied": false
+  },
+  {
+    "keep": "bob-bonthron-1865",
+    "drop": "robert-bonthron-newton-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4931871"
+    ],
+    "notes": "R-553: Wikidata item Q4931871 (P54 club Manchester United) has label \"Bob Bonthron\" and alias \"Robert Pollock Bonthron\" for one man; both staged ids sit in the Manchester United squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "jack-hall-1865",
+    "drop": "john-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10407953"
+    ],
+    "notes": "R-553: Wikidata item Q10407953 (P54 club Middlesbrough) has label \"Jack Hall\" and alias \"John Henry Hall\" for one man; both staged ids sit in the Middlesbrough squads of 1906-14.",
+    "applied": true
+  },
+  {
+    "keep": "tom-handley-1886",
+    "drop": "tom-handley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7816074"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-02-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-dawson-1882",
+    "drop": "arthur-dawson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4285",
+      "https://www.wikidata.org/wiki/Q4798427"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-01-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "andrew-davidson-1878",
+    "drop": "andrew-davidson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4286",
+      "https://www.lfchistory.net/games/4292"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-02-24 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bert-hodgkinson-1884",
+    "drop": "bert-hodgkinson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4286",
+      "https://www.wikidata.org/wiki/Q4895128"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-08-10 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-waterall-1884",
+    "drop": "tommy-waterall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4300",
+      "https://www.lfchistory.net/games/4320"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-10-24 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "wally-hardinge-1886",
+    "drop": "wally-hardinge-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4340",
+      "https://www.bounder.friardale.co.uk/Results/1907.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-02-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "hugh-adamson-1885",
+    "drop": "hugh-adamson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4356",
+      "https://www.bounder.friardale.co.uk/Results/1907.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-04-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jonathan-morley-1884",
+    "drop": "jonathan-morley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4329",
+      "https://www.wikidata.org/wiki/Q6273961"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1884-01-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-betteley-1880",
+    "drop": "dick-betteley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q5272673"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-07-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-kennedy-1882",
+    "drop": "george-kennedy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q16059325"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-03-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-hakin-1882",
+    "drop": "tommy-hakin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q7819481"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-10-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "rupert-cawthorne-1879",
+    "drop": "rupert-cawthorne-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q7380264"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1879-04-13 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-kennedy-1883",
+    "drop": "jimmy-kennedy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q6200544"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-05-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-gates-1883",
+    "drop": "george-gates-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q20807586"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-06-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-oliver-1882",
+    "drop": "frank-oliver-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q20876573"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-11-30 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bertie-elkin-1886",
+    "drop": "bertie-elkin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q10470331"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-10-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "evelyn-lintott-1883-2",
+    "drop": "evelyn-lintott-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4384"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-11-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-chaplin-1888",
+    "drop": "george-chaplin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-09-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-elliott-1889",
+    "drop": "george-elliott-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4434"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-01-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-hardman-1882",
+    "drop": "harold-hardman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4384"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-04-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-maskrey-1880",
+    "drop": "harry-maskrey-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4423"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-10-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-humphreys-1880",
+    "drop": "percy-humphreys-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q3899705"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-12-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "teddy-davison-1887",
+    "drop": "teddy-davison-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-09-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-berry-1888",
+    "drop": "arthur-berry-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3849",
+      "https://www.lfchistory.net/games/3863"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-01-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-beare-1885",
+    "drop": "george-beare-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3863",
+      "https://www.lfchistory.net/games/3885"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-10-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "pat-flanagan-1889",
+    "drop": "pat-flanagan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3878",
+      "https://www.lfchistory.net/games/3880"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-09-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-vizard-1889",
+    "drop": "ted-vizard-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3883",
+      "https://www.lfchistory.net/games/3900"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-06-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-clennell-1889",
+    "drop": "joe-clennell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3906",
+      "https://www.wikidata.org/wiki/Q6209123"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-02-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-shinton-1883",
+    "drop": "fred-shinton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q5496261"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1883-03-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-harris-1891",
+    "drop": "jack-harris-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-11-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bert-freeman-1885",
+    "drop": "bert-freeman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1885-10-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-gillespie-1891",
+    "drop": "billy-gillespie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-08-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-leonard-1886",
+    "drop": "harry-leonard-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q5670563"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-07-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ivan-sharpe-1889",
+    "drop": "ivan-sharpe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q1803383"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-06-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-halligan-1886",
+    "drop": "billy-halligan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q10493196"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-02-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "chris-young-1886",
+    "drop": "chris-young-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q5108546"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-05-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-mayson-1886",
+    "drop": "tommy-mayson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q7819663"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-12-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-quinn-1892",
+    "drop": "peter-quinn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q7176494"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-12-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ronald-brebner-1881",
+    "drop": "ronald-brebner-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3922",
+      "https://www.wikidata.org/wiki/Q722256"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1881-09-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-malcolm-1889",
+    "drop": "george-malcolm-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-06-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "len-moorwood-1888",
+    "drop": "len-moorwood-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3944",
+      "https://www.wikidata.org/wiki/Q6521892"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1888-09-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-morris-1893",
+    "drop": "fred-morris-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3944"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1893-08-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "danny-shea-1887",
+    "drop": "danny-shea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-11-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-harrison-1892",
+    "drop": "george-harrison-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3961"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-07-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-bauchop-1886",
+    "drop": "jimmy-bauchop-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3971"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1886-05-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gill-1894",
+    "drop": "jimmy-gill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3982"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1894-11-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-rowley-1891",
+    "drop": "walter-rowley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3983"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1891-04-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "nils-middelboe-1887",
+    "drop": "nils-middelboe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q303795"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-10-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "max-woosnam-1892",
+    "drop": "max-woosnam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q1894347"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1892-09-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-brittan-1894",
+    "drop": "harold-brittan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q2799405"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1894-11-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-taylor-1887",
+    "drop": "ted-taylor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q6555484"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1887-03-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "louis-bookman-1890",
+    "drop": "louis-bookman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q6686771"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-11-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-chedgzoy-1889",
+    "drop": "sam-chedgzoy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q459024"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1889-01-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "andy-clark-1865",
+    "drop": "andy-clark-leeds-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q4760520"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-03-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "donald-mcleod-1865",
+    "drop": "donald-mcleod-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-05-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-brown-1865",
+    "drop": "arthur-brown-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4381"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-04-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-brown-1865",
+    "drop": "arthur-brown-fulham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-04-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "vivian-woodward-1865",
+    "drop": "vivian-woodward-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4419"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-06-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tom-collins-1865",
+    "drop": "tom-collins-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3872",
+      "https://www.lfchistory.net/games/3893"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-04-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-raybould-1865",
+    "drop": "sam-raybould-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1907.htm",
+      "https://www.wikidata.org/wiki/Q2633755"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-06-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-raybould-1865",
+    "drop": "sam-raybould-royal-arsenal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4369"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-06-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-raybould-1865",
+    "drop": "sam-raybould-chesterfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q2633755"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-06-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-brawn-1878",
+    "drop": "billy-brawn-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4339",
+      "https://www.lfchistory.net/games/4358"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-08-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-humphreys-1880",
+    "drop": "percy-humphreys-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q3899705"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-12-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-bannister-1865",
+    "drop": "jimmy-bannister-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q4101416"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-09-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "freddie-wilcox-1865",
+    "drop": "freddie-wilcox-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4294",
+      "https://www.lfchistory.net/games/4319"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-12-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tim-coleman-1881",
+    "drop": "tim-coleman-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3862",
+      "https://www.lfchistory.net/games/3865"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-10-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tim-coleman-1881",
+    "drop": "tim-coleman-fulham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q681023"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-10-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-robertson-1865-2",
+    "drop": "george-robertson-sheffield-wednesday-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q5543952"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-03-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "lady-woodger-1883",
+    "drop": "george-woodger-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-09-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-cantrell-1865",
+    "drop": "jimmy-cantrell-notts-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1907.htm",
+      "https://www.wikidata.org/wiki/Q6199753"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-05-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-hewitt-1865",
+    "drop": "joe-hewitt-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q358851"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-05-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-west-1865",
+    "drop": "alf-west-notts-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3892",
+      "https://www.lfchistory.net/games/3910"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-12-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-box-1865",
+    "drop": "arthur-box-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798059"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-09-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "vince-hayes-1865",
+    "drop": "vince-hayes-bradford-park-avenue-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q387620"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-03-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-bradshaw-1865",
+    "drop": "frank-bradshaw-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3904",
+      "https://www.wikidata.org/wiki/Q2903374"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-05-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "willie-mciver-1865",
+    "drop": "willie-mciver-stockport-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q20876741"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1876-12-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-lunn-1865",
+    "drop": "tommy-lunn-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q7819644"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-07-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "archie-kyle-1865",
+    "drop": "archie-kyle-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4362"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-07-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-king-1865",
+    "drop": "arthur-king-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3971"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-08-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "colin-hampton-1865",
+    "drop": "colin-michael-kenneth-hampton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191009031.html",
+      "https://www.londonhearts.com/scores/games/191112231.html"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-09-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "david-howie-1865",
+    "drop": "david-howie-bradford-park-avenue-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q5235190"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-07-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-chapman-1865",
+    "drop": "george-chapman-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-10-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-halley-1865",
+    "drop": "george-halley-bradford-park-avenue-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q5540167"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-10-29 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-mounteney-1865",
+    "drop": "arthur-mounteney-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4410"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-02-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-mounteney-1865",
+    "drop": "arthur-mounteney-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q4799778"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-02-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jackie-chalmers-1865",
+    "drop": "jackie-chalmers-royal-arsenal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3878",
+      "https://www.lfchistory.net/games/3880"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-10-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-rouse-1865",
+    "drop": "fred-rouse-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4339",
+      "https://www.bounder.friardale.co.uk/Results/1907.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-11-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-browell-1865",
+    "drop": "george-browell-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q28378339"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-11-21 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "edmund-eyre-1865",
+    "drop": "edmund-eyre-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3891",
+      "https://www.wikidata.org/wiki/Q5339444"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-12-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-martin-1865",
+    "drop": "frank-martin-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q22018912"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-07-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-baddeley-1865",
+    "drop": "sam-baddeley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7407129"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-07-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-staniforth-1865",
+    "drop": "fred-staniforth-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q5496330"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-11-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sam-bowyer-1865",
+    "drop": "sam-bowyer-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q7407244"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-10-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-travers-1865",
+    "drop": "george-travers-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/George_Travers"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-11-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-travers-1865",
+    "drop": "george-travers-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q5545301"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-11-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-bentley-1865",
+    "drop": "frank-bentley-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4428"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-10-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "max-seeburg-1865",
+    "drop": "max-seeburg-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q1913451"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-09-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-walton-1865",
+    "drop": "joe-walton-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4417"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-01-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-ford-1865",
+    "drop": "joe-ford-nottingham-forest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q10454176"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-05-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-hunter-1865-2",
+    "drop": "george-hunter-oldham-athletic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3919",
+      "https://www.wikidata.org/wiki/Q1587744"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-08-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-hunter-1865-2",
+    "drop": "george-hunter-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-08-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-needham-1865",
+    "drop": "jack-needham-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-03-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-glendenning-1865",
+    "drop": "bob-glendenning-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3957"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-06-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-lillycrop-1865",
+    "drop": "george-lillycrop-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3964"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-12-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-foxall-1865",
+    "drop": "frank-foxall-sheffield-wednesday-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-03-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "james-macauley-1865",
+    "drop": "james-macauley-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3969"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-11-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ben-hall-1865",
+    "drop": "ben-hall-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q4885773"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-03-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-bentley-1865",
+    "drop": "alf-bentley-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3883",
+      "https://www.lfchistory.net/games/3900"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-09-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-bentley-1865",
+    "drop": "alf-bentley-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.lfchistory.net/games/3981"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-09-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-bovill-1865",
+    "drop": "john-bovill-chesterfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q6222621"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-03-21 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-henry-1865",
+    "drop": "billy-henry-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-09-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ben-shearman-1865",
+    "drop": "ben-shearman-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.lfchistory.net/games/4425"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-12-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-taylor-1865",
+    "drop": "harry-taylor-huddersfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5672763"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-08-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-herbert-1865",
+    "drop": "billy-herbert-glossop-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.wikidata.org/wiki/Q4912700"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-08-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-whalley-1865",
+    "drop": "arthur-whalley-blackpool-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Blackpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q4476127"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-02-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-browell-1865",
+    "drop": "tommy-browell-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3904",
+      "https://www.wikidata.org/wiki/Q7819257"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1892-10-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-browell-1865",
+    "drop": "tommy-browell-hull-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1892-10-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "wally-masterman-1865",
+    "drop": "wally-masterman-gainsborough-trinity-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://bounder.friardale.co.uk/Results/1911.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-01-29 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-mitchell-1890",
+    "drop": "frank-mitchell-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3961",
+      "https://www.wikidata.org/wiki/Q5488481"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1890-05-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-clennell-1889",
+    "drop": "joe-clennell-blackpool-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1910.htm",
+      "https://www.wikidata.org/wiki/Q6209123"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-02-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-clennell-1889",
+    "drop": "joe-clennell-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1913.htm",
+      "https://www.wikidata.org/wiki/Q6209123"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-02-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "andy-mccombie-sunderland-1865",
+    "drop": "andy-mccombie-newcastle-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4206",
+      "https://en.wikipedia.org/wiki/Andy_McCombie"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1876-06-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-brown-1880",
+    "drop": "george-brown-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4363",
+      "https://www.wikidata.org/wiki/Q5537311"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-01-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "william-agnew-sunderland-1865",
+    "drop": "william-agnew-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4275",
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-12-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-kyle-royal-arsenal-1865",
+    "drop": "peter-kyle-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4378",
+      "https://www.wikidata.org/wiki/Q7175307"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-09-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-thompson-1884",
+    "drop": "george-thompson-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4321",
+      "https://www.lfchistory.net/games/4325"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-03-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-batty-1865",
+    "drop": "billy-batty-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1909.htm",
+      "https://www.wikidata.org/wiki/Q16067230"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-07-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jonathan-morley-1884",
+    "drop": "jonathan-morley-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3913",
+      "https://www.wikidata.org/wiki/Q6273961"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-01-29 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-newton-1883",
+    "drop": "frank-newton-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q10429790"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-10-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "proctor-hall-1882",
+    "drop": "proctor-hall-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q7247521"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-12-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-wilcox-1878",
+    "drop": "harry-wilcox-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1906.htm",
+      "https://www.wikidata.org/wiki/Q5673365"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-01-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-kennedy-1882",
+    "drop": "george-kennedy-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4382"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-03-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-kennedy-1883",
+    "drop": "jimmy-kennedy-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4428",
+      "https://www.wikidata.org/wiki/Q6200544"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-05-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-cartwright-1865",
+    "drop": "bill-cartwright-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-06-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-cartwright-1865",
+    "drop": "bill-cartwright-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3971",
+      "https://www.lfchistory.net/games/3989"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-06-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-freeman-1887",
+    "drop": "charlie-freeman-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-08-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "david-mclean-preston-north-end-1865",
+    "drop": "david-mclean-sheffield-wednesday-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3889",
+      "https://www.lfchistory.net/games/3907"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1887-12-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "findlay-weir-1865",
+    "drop": "findlay-weir-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.bounder.friardale.co.uk/Results/1913.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-04-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-peart-1888",
+    "drop": "jack-peart-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://www.lfchistory.net/games/4363"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1888-10-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "willis-rippon-1886",
+    "drop": "willis-rippon-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://bounder.friardale.co.uk/Results/1908.htm",
+      "https://bounder.friardale.co.uk/Results/1909.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-05-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "john-mctavish-1885",
+    "drop": "john-mctavish-tottenham-hotspur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3872",
+      "https://www.lfchistory.net/games/3893"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-06-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "benny-green-1883",
+    "drop": "benny-green-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3895",
+      "https://www.wikidata.org/wiki/Q4889992"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-02-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "levy-thorpe-1865",
+    "drop": "levy-thorpe-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3968",
+      "https://www.lfchistory.net/games/3985"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-11-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-brennan-1892",
+    "drop": "jack-brennan-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3978",
+      "https://www.wikidata.org/wiki/Q15987596"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1892-12-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-smith-1886",
+    "drop": "joe-smith-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://www.wikidata.org/wiki/Q6212405"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-06-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

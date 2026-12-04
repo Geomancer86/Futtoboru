@@ -66,7 +66,7 @@
     "club": "dundee",
     "players": [
       "william-muir-1865",
-      "james-sharp-1865-3",
+      "jimmy-sharp-royal-arsenal-1865",
       "james-jeffrey-1865-2",
       "alex-halkett-1865-2",
       "richard-hill-boyle-1865",
@@ -254,7 +254,7 @@
       "jimmy-howie-newcastle-united-1865",
       "edward-mcintyre-newcastle-united-1865",
       "robert-mccoll-newcastle-united-1865",
-      "andy-mccombie-newcastle-united-1865"
+      "andy-mccombie-sunderland-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190404251.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4190, https://www.lfchistory.net/games/4206). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "st-james-park-newcastle"
@@ -666,8 +666,7 @@
       "henry-small-1865",
       "john-christie-1865-2",
       "tommy-arkesden-1878",
-      "john-willie-sutcliffe-1868-newton-heath",
-      "alex-bell-1882"
+      "john-willie-sutcliffe-1868-newton-heath"
     ],
     "notes": "R-82: Manchester United (club id newton-heath, renamed 24 April 1902): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain not stated). Mangnall is the page's manager line. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season R-524: men placed at newton-heath in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q3182547, https://www.wikidata.org/wiki/Q3439401, https://www.wikidata.org/wiki/Q5728410, https://www.wikidata.org/wiki/Q6226038, https://www.wikidata.org/wiki/Q7819183)",
     "ground": "bank-street-clayton"
@@ -739,8 +738,7 @@
       "sam-wolstenholme-1878",
       "tommy-mcdermott-everton-1865",
       "jim-sheridan-everton-1865",
-      "william-balmer-1865",
-      "jack-sharp-everton-1865"
+      "william-balmer-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4184, https://www.lfchistory.net/games/4208). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "goodison-park"
@@ -753,7 +751,7 @@
       "sandy-mcallister-1865",
       "dick-jackson-1865",
       "james-farquhar-1865",
-      "andrew-mccombie-1876",
+      "andy-mccombie-sunderland-1865",
       "william-hogg-1879",
       "alf-common-1880",
       "james-watson-1865",
@@ -761,13 +759,10 @@
       "dusty-rhodes-1865",
       "george-arthur-bridgett-1882",
       "albert-lindsay-sunderland-1865",
-      "andy-mccombie-sunderland-1865",
-      "jimmy-watson-sunderland-1865",
       "billy-farquhar-sunderland-1865",
       "dicky-jackson-sunderland-1865",
       "john-craggs-sunderland-1865",
       "robbie-robinson-sunderland-1865",
-      "billy-hogg-sunderland-1865",
       "george-bridgett-sunderland-1865",
       "ernie-rhodes-sunderland-1865",
       "alexander-barrie-sunderland-1865",
@@ -842,12 +837,11 @@
       "arnie-whittaker-1865",
       "willie-mciver-1865",
       "adam-bowman-1865",
-      "billy-bradshaw-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
       "bob-evans-1865",
       "bob-crompton-1865",
       "tom-riley-blackburn-rovers-1865",
       "jimmy-moir-blackburn-rovers-1865",
-      "billy-bradshaw-blackburn-rovers-1865",
       "walter-whittaker-1878",
       "george-smith-blackburn-rovers-1865",
       "fred-pentland-blackburn-rovers-1865",
@@ -879,13 +873,12 @@
       "john-dick-1877",
       "jimmy-jackson-1865-2",
       "archie-cross-1865",
-      "james-ashcroft-1878",
+      "jimmy-ashcroft-1878",
       "tommy-briercliffe-1865",
       "bill-gooing-1865",
       "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
-      "jimmy-ashcroft-1878",
       "william-bradshaw-1882",
       "harry-thorpe-1880-royal-arsenal",
       "jim-bellamy-1881",
@@ -973,7 +966,6 @@
       "john-hogg-1865-2",
       "sam-aitken-1865",
       "joe-blackett-middlesbrough-1865",
-      "samuel-aitken-middlesbrough-1865",
       "andy-mcguigan-middlesbrough-1865",
       "robert-atherton-middlesbrough-1865",
       "sandy-brown-middlesbrough-1865",
@@ -1151,7 +1143,6 @@
       "ben-hall-1865",
       "walter-whittaker-derby-county-1865",
       "charlie-morris-derby-county-1865",
-      "ben-warren-derby-county-1865",
       "johnny-may-1865",
       "john-mercer-derby-county-1865",
       "william-hodgkinson-derby-county-1865"

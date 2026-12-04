@@ -150,7 +150,7 @@
   {
     "club": "motherwell",
     "players": [
-      "colin-michael-kenneth-hampton-1865",
+      "colin-hampton-1865",
       "james-wilson-1865-3",
       "patrick-kelly-1865",
       "hugh-mcneil-1865-3",
@@ -403,7 +403,7 @@
       "hugh-edmonds-newton-heath-1865",
       "leslie-hofton-1865",
       "arthur-whalley-1865",
-      "alex-bell-1882",
+      "alexander-bell-1865",
       "enoch-west-1865",
       "jackie-sheldon-1865"
     ],
@@ -465,7 +465,6 @@
       "bert-leavey-1865",
       "ephraim-longworth-1865",
       "john-mcconnell-1865",
-      "john-mcdonald-1865",
       "donald-mckinlay-1865",
       "ronald-orr-1865-2",
       "jack-parkinson-1865-2",
@@ -475,9 +474,10 @@
       "james-speakman-1865",
       "tadger-stewart-1865",
       "harold-uren-1865",
-      "alf-west-1865"
+      "alf-west-1865",
+      "john-mcdonald-1865-4"
     ],
-    "notes": "R-92: the 24 men of the 1910-11 appearances and goals table (nationalities as printed there for new men). Source: https://en.wikipedia.org/wiki/1910%E2%80%9311_Liverpool_F.C._season",
+    "notes": "R-92: the 24 men of the 1910-11 appearances and goals table (nationalities as printed there for new men). Source: https://en.wikipedia.org/wiki/1910%E2%80%9311_Liverpool_F.C._season PM (R-553 fold): john-mcdonald-1865 -> john-mcdonald-1865-4 (the man born 1886, Wikidata Q6247639; split from the 1895-96 Newcastle/Rangers man).",
     "ground": "anfield"
   },
   {
@@ -574,12 +574,12 @@
       "george-hilsdon-1885",
       "james-windridge-1865",
       "marshall-mcewan-chelsea-1865",
-      "vivian-woodward-chelsea-1865",
+      "vivian-woodward-1865",
       "hugh-dolby-1865",
-      "billy-brawn-chelsea-1865",
+      "billy-brawn-1878",
       "evan-jones-1865",
-      "bill-cartwright-chelsea-1865",
-      "charlie-freeman-chelsea-1865",
+      "bill-cartwright-1865",
+      "charlie-freeman-1887",
       "jack-whitley-chelsea-1865",
       "kenneth-mckenzie-1865",
       "norman-fairgray-chelsea-1865"
@@ -639,9 +639,9 @@
       "archie-devine-1886",
       "frank-thompson-1885",
       "bob-torrance-1865",
-      "harry-maskrey-1865",
+      "harry-maskrey-1880",
       "bob-campbell-1865",
-      "george-chaplin-1865",
+      "george-chaplin-1888",
       "harry-hampton-bradford-city-1865",
       "jimmy-blair-1865",
       "dickie-bond-1865",
@@ -840,7 +840,7 @@
       "robert-evans-1865",
       "joshua-smith-1865",
       "james-mcguire-1865",
-      "wally-hardinge-1865",
+      "wally-hardinge-1886",
       "billy-peake-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3847, https://www.lfchistory.net/games/3860"
@@ -853,20 +853,20 @@
       "val-harris-1865",
       "robert-young-everton-1865",
       "harry-makepeace-everton-1865",
-      "arthur-berry-1865",
+      "arthur-berry-1888",
       "james-gourlay-everton-1865",
       "bertie-freeman-1865",
       "sandy-young-1865",
       "bob-turner-everton-1865",
       "william-stevenson-1865",
-      "george-beare-1865"
+      "george-beare-1885"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3849, https://www.lfchistory.net/games/3863"
   },
   {
     "club": "sheffield-wednesday",
     "players": [
-      "teddy-davison-1865",
+      "teddy-davison-1887",
       "jimmy-spoors-1865",
       "billy-lloyd-1865",
       "tom-brittleton-1882",
@@ -875,7 +875,7 @@
       "harry-chapman-1865",
       "michael-dowling-1865",
       "andrew-wilson-1879",
-      "george-robertson-sheffield-wednesday-1865",
+      "george-robertson-1865-2",
       "walter-holbem-sheffield-wednesday-1865",
       "mann-paterson-1865"
     ],
@@ -892,7 +892,7 @@
       "fred-staniforth-1865",
       "ernest-owers-1865",
       "alan-foster-1865",
-      "ben-shearman-bristol-city-1865",
+      "ben-shearman-1865",
       "eddie-jones-1865",
       "reuben-marr-1865",
       "willie-clark-bristol-city-1865",
@@ -906,17 +906,17 @@
     "players": [
       "ed-bulling-1865",
       "tom-morris-1865",
-      "jimmy-kennedy-tottenham-hotspur-1865",
+      "jimmy-kennedy-1883",
       "jabez-darnell-1865",
       "jack-curtis-1865",
       "billy-minter-1865",
-      "percy-humphreys-1865",
+      "percy-humphreys-1880",
       "bert-middlemiss-1865",
-      "tommy-lunn-tottenham-hotspur-1865",
-      "tom-collins-tottenham-hotspur-1865",
+      "tommy-lunn-1865",
+      "tom-collins-1865",
       "fred-wilkes-1865",
-      "frank-bentley-tottenham-hotspur-1865",
-      "john-mctavish-tottenham-hotspur-1865"
+      "frank-bentley-1865",
+      "john-mctavish-1885"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3853, https://www.lfchistory.net/games/3872"
   },
@@ -924,12 +924,12 @@
     "club": "middlesbrough",
     "players": [
       "tim-williamson-1884",
-      "donald-mcleod-middlesbrough-1865",
+      "donald-mcleod-1865",
       "james-weir-1865",
       "andrew-jackson-middlesbrough-1865",
       "edward-verrill-1865",
       "bob-gibson-middlesbrough-1865",
-      "george-elliott-1865",
+      "george-elliott-1889",
       "fred-pentland-1865",
       "samuel-mcclure-1865",
       "jimmy-nicholl-middlesbrough-1865",
@@ -952,7 +952,7 @@
       "john-thompson-preston-north-end-1865",
       "ernest-bannister-preston-north-end-1865",
       "arthur-winterhalder-1865",
-      "arthur-mounteney-preston-north-end-1865",
+      "arthur-mounteney-1865",
       "david-galbraith-1865",
       "tommy-rodway-preston-north-end-1865",
       "jack-hall-preston-north-end-1865",
@@ -976,7 +976,7 @@
       "herbert-morley-1865",
       "ben-craythorne-notts-county-1865",
       "jerry-dean-notts-county-1865",
-      "jimmy-cantrell-notts-county-1865"
+      "jimmy-cantrell-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3856, https://www.lfchistory.net/games/3875"
   },
@@ -1027,7 +1027,7 @@
       "tommy-tait-1865",
       "harry-low-1865",
       "jackie-mordue-sunderland-1865",
-      "tim-coleman-sunderland-1865",
+      "tim-coleman-1881",
       "john-cowell-sunderland-1865",
       "george-holley-1885",
       "george-bridgett-sunderland-1865",
@@ -1052,8 +1052,8 @@
       "roddy-mceachrane-1865",
       "david-greenaway-1865",
       "alf-common-1865",
-      "jackie-chalmers-royal-arsenal-1865",
-      "pat-flanagan-1865",
+      "jackie-chalmers-1865",
+      "pat-flanagan-1889",
       "charlie-lewis-1865",
       "john-peart-1865",
       "angus-mckinnon-1865",
@@ -1104,12 +1104,12 @@
     "club": "leicester-fosse",
     "players": [
       "jonathan-starbuck-1865",
-      "billy-henry-leicester-fosse-1865",
+      "billy-henry-1865",
       "sam-currie-1889",
       "arthur-randle-1865",
       "teddy-king-1865",
       "fred-threlfall-leicester-fosse-1865",
-      "george-travers-leicester-fosse-1865",
+      "george-travers-1865",
       "john-hall-leicester-fosse-1865",
       "davie-walker-1865",
       "syd-owen-1885",
@@ -1131,7 +1131,7 @@
       "billy-micklewright-1865",
       "archibald-needham-1865",
       "billy-blunt-1886",
-      "jack-needham-wolverhampton-wanderers-1865",
+      "jack-needham-1865",
       "alf-walker-1865",
       "john-hill-1865",
       "billy-harrison-1865",
@@ -1149,16 +1149,16 @@
       "william-robinson-bolton-wanderers-1865",
       "ernie-whiteside-1865",
       "david-stokes-1865",
-      "fred-shinton-1865",
+      "fred-shinton-1883",
       "billy-hughes-1865",
-      "joe-hewitt-bolton-wanderers-1865",
+      "joe-hewitt-1865",
       "joe-smith-1889-2",
       "william-stott-1865",
       "sam-marsh-1865",
       "sam-greenhalgh-1865",
       "harold-hilton-1865",
       "tommy-barber-1865",
-      "ted-vizard-1865"
+      "ted-vizard-1889"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
   },
@@ -1190,7 +1190,7 @@
       "george-beare-1885",
       "arthur-wolstenholme-1865",
       "fred-morley-1890",
-      "joe-clennell-blackpool-1865",
+      "joe-clennell-1889",
       "jack-cox-1865",
       "arthur-evans-1865",
       "george-shaw-blackpool-1865"
@@ -1261,7 +1261,7 @@
       "george-browell-1865",
       "james-mcintosh-hull-city-1865",
       "davy-gordon-1865",
-      "tommy-browell-hull-city-1865",
+      "tommy-browell-1865",
       "walter-smith-hull-city-1865",
       "gordon-wright-1884",
       "tommy-nevins-1865",
@@ -1283,7 +1283,7 @@
       "jim-smith-fulham-1865",
       "wattie-white-fulham-1865",
       "fred-harrison-1880",
-      "arthur-brown-fulham-1865",
+      "arthur-brown-1865",
       "willie-walker-1865",
       "alf-marshall-1865",
       "bobby-burns-1865"
@@ -1294,7 +1294,7 @@
     "club": "bradford-park-avenue",
     "players": [
       "bob-mason-1865",
-      "vince-hayes-bradford-park-avenue-1865",
+      "vince-hayes-1865",
       "arthur-dixon-1865",
       "charles-milnes-1865",
       "jim-parker-bradford-park-avenue-1865",
@@ -1322,10 +1322,10 @@
       "benny-green-1883",
       "billy-lomas-1865",
       "charlie-bates-1865",
-      "jack-harris-1865",
+      "jack-harris-1891",
       "tom-bamford-1865",
       "willie-mclaren-burnley-1865",
-      "bert-freeman-1865",
+      "bert-freeman-1885",
       "tommy-mayson-1886"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"
@@ -1340,7 +1340,7 @@
       "harry-lowe-gainsborough-trinity-1865",
       "tom-elliott-1865",
       "john-pattinson-1865",
-      "wally-masterman-gainsborough-trinity-1865",
+      "wally-masterman-1865",
       "william-parker-1865",
       "george-verrill-1865",
       "john-foxall-1865"
@@ -1357,7 +1357,7 @@
       "stan-cubberley-1865",
       "hugh-roberts-1882",
       "billy-mcleod-leeds-city-1865",
-      "billy-gillespie-1865",
+      "billy-gillespie-1891",
       "joe-enright-1865",
       "fred-croot-leeds-city-1865",
       "john-harkins-1865",
@@ -1394,8 +1394,8 @@
       "james-denby-1865",
       "herbert-munday-chesterfield-town-1865",
       "teddy-revill-chesterfield-town-1865",
-      "sam-raybould-chesterfield-town-1865",
-      "john-bovill-chesterfield-town-1865",
+      "sam-raybould-1865",
+      "john-bovill-1865",
       "thomas-stevens-chesterfield-town-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1910-11 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1910.htm"

@@ -1157,3 +1157,4 @@
 - 2026-12-04 · MERGE (research) · R-551 @ df2de502 · 7 conflicts decided by two sources (validate 0 errors, validate.py 0, pytest subset 104); branch deleted (D49). CLAIM R-554 squads 1914-15.
 - 2026-12-04 · MERGE (research) · R-552 @ 8f0708cd · 112 new-country events 1905-15 (validate 0 errors); branch deleted (D49). CLAIM R-555 new-countries gaps.
 - 2026-12-04 · MERGE (research) · R-555 @ 58327298 · 79 new-country events + 57 final-date corrections (validate 0 errors, hook rc 0); branch deleted (D49). CLAIM R-556 new-country clubs.
+- 2026-12-04 · MERGE (research) · R-553 · 396 births, 161 merges, 4 pairs downgraded, McDonald split (validate 0 errors, age check 0); branch deleted (D49).

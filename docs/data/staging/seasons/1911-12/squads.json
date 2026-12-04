@@ -289,7 +289,7 @@
   {
     "club": "motherwell",
     "players": [
-      "colin-michael-kenneth-hampton-1865",
+      "colin-hampton-1865",
       "james-wilson-1865-3",
       "patrick-kelly-1865",
       "james-buchan-1865",
@@ -381,7 +381,7 @@
       "bill-hastings-1865-2",
       "billy-jones-1865",
       "thomas-jones-1865",
-      "jack-kidd-1865",
+      "john-kidd-1865-2",
       "jack-mckay-1865",
       "charlie-millington-1884",
       "david-morris-1865",
@@ -470,7 +470,7 @@
       "ernest-mullineux-1865-2",
       "george-smart-1865",
       "george-turner-1865",
-      "sam-baddeley-1865-2",
+      "sam-baddeley-1865",
       "archie-dyke-1865",
       "jock-grieve-1865",
       "harold-hardman-1882",
@@ -538,7 +538,7 @@
       "andrew-donnelly-1865",
       "dick-duckworth-1865",
       "charlie-roberts-newton-heath-1865",
-      "alex-bell-1882",
+      "alexander-bell-1865",
       "ezra-royals-1865",
       "oscar-linkson-1865",
       "jimmy-hodge-1865",
@@ -595,7 +595,7 @@
       "wilfred-bartrop-1865",
       "harry-tufnell-1865",
       "george-lillycrop-1865",
-      "george-travers-1865-2",
+      "george-travers-1865",
       "jimmy-moore-1865",
       "fred-martin-barnsley-1865",
       "bert-leavey-barnsley-1865",
@@ -875,8 +875,8 @@
       "roddy-mceachrane-1865",
       "david-greenaway-1865",
       "alf-common-1865",
-      "jackie-chalmers-royal-arsenal-1865",
-      "pat-flanagan-1865",
+      "jackie-chalmers-1865",
+      "pat-flanagan-1889",
       "charlie-lewis-1865",
       "john-peart-1865",
       "angus-mckinnon-1865",
@@ -895,9 +895,9 @@
       "ernie-whiteside-1865",
       "david-stokes-1865",
       "harold-hilton-1865",
-      "alf-bentley-bolton-wanderers-1865",
+      "alf-bentley-1865",
       "joe-smith-1889-2",
-      "ted-vizard-1865",
+      "ted-vizard-1889",
       "jack-feebery-1865",
       "jimmy-fay-bolton-wanderers-1865",
       "billy-hughes-1865"
@@ -913,13 +913,13 @@
       "val-harris-1865",
       "robert-young-everton-1865",
       "harry-makepeace-everton-1865",
-      "george-beare-1865",
+      "george-beare-1885",
       "frank-jefferies-1865",
       "willie-jordan-1865",
       "james-gourlay-everton-1865",
       "tom-fleetwood-1865",
-      "tommy-browell-everton-1865",
-      "frank-bradshaw-everton-1865",
+      "tommy-browell-1865",
+      "frank-bradshaw-1865",
       "william-davidson-everton-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3885, https://www.lfchistory.net/games/3904"
@@ -949,7 +949,7 @@
       "bob-crompton-1865",
       "arthur-cowell-1886",
       "albert-walmsley-1865",
-      "george-chapman-blackburn-rovers-1865",
+      "george-chapman-1865",
       "billy-bradshaw-blackburn-rovers-1865",
       "johnny-orr-1865",
       "bill-davies-1865",
@@ -958,23 +958,23 @@
       "james-johnston-blackburn-rovers-1865",
       "percy-smith-blackburn-rovers-1865",
       "eddie-latheron-1887",
-      "joe-clennell-1865"
+      "joe-clennell-1889"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3888, https://www.lfchistory.net/games/3906"
   },
   {
     "club": "sheffield-wednesday",
     "players": [
-      "teddy-davison-1865",
+      "teddy-davison-1887",
       "jimmy-spoors-1865",
       "tom-brittleton-1882",
       "findlay-weir-1865",
       "jimmy-campbell-sheffield-wednesday-1865",
       "jack-burkinshaw-1865",
       "ted-glennon-1865",
-      "david-mclean-sheffield-wednesday-1865",
+      "david-mclean-preston-north-end-1865",
       "andrew-wilson-1879",
-      "george-robertson-sheffield-wednesday-1865",
+      "george-robertson-1865-2",
       "ted-worrall-1865",
       "sam-kirkman-1865"
     ],
@@ -1004,14 +1004,14 @@
     "club": "middlesbrough",
     "players": [
       "tim-williamson-1884",
-      "donald-mcleod-middlesbrough-1865",
+      "donald-mcleod-1865",
       "james-weir-1865",
       "william-duguid-middlesbrough-1865",
       "edward-verrill-1865",
-      "george-elliott-1865",
+      "george-elliott-1889",
       "billy-james-1865",
       "samuel-cail-1865",
-      "edmund-eyre-middlesbrough-1865",
+      "edmund-eyre-1865",
       "andrew-jackson-middlesbrough-1865",
       "jimmy-windridge-middlesbrough-1865",
       "jimmy-nicholl-middlesbrough-1865"
@@ -1023,7 +1023,7 @@
     "players": [
       "albert-iremonger-1865",
       "herbert-morley-1865",
-      "alf-west-notts-county-1865",
+      "alf-west-1865",
       "teddy-emberton-1865",
       "arthur-clamp-1865",
       "ben-craythorne-notts-county-1865",
@@ -1041,12 +1041,12 @@
   {
     "club": "tottenham-hotspur",
     "players": [
-      "tommy-lunn-tottenham-hotspur-1865",
-      "tom-collins-tottenham-hotspur-1865",
+      "tommy-lunn-1865",
+      "tom-collins-1865",
       "charlie-brittan-1865",
       "teddy-lightfoot-1865",
       "jabez-darnell-1865",
-      "john-mctavish-tottenham-hotspur-1865",
+      "john-mctavish-1885",
       "ernie-newman-1865",
       "billy-minter-1865",
       "bert-middlemiss-1865",
@@ -1070,11 +1070,11 @@
       "tommy-galloway-1865",
       "billy-wareing-1865",
       "john-thompson-preston-north-end-1865",
-      "benny-green-preston-north-end-1865",
+      "benny-green-1883",
       "david-anderson-preston-north-end-1865",
       "herbert-bradley-preston-north-end-1865",
       "charlie-mcfadyen-1865",
-      "jonathan-morley-preston-north-end-1865",
+      "jonathan-morley-1884",
       "james-mcknight-preston-north-end-1865",
       "robert-thompson-preston-north-end-1865",
       "herbert-danson-preston-north-end-1865"
@@ -1124,7 +1124,7 @@
       "joe-brooks-1865",
       "bernard-wilkinson-1878",
       "albert-sturgess-1882",
-      "wally-hardinge-1865"
+      "wally-hardinge-1886"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3898, https://www.lfchistory.net/games/3918"
   },
@@ -1142,7 +1142,7 @@
       "evan-jones-oldham-athletic-1865",
       "joe-donnachie-1885",
       "alf-toward-1865",
-      "george-hunter-oldham-athletic-1865",
+      "george-hunter-1865-2",
       "bill-montgomery-oldham-athletic-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.lfchistory.net/games/3899, https://www.lfchistory.net/games/3919"
@@ -1177,21 +1177,21 @@
       "norman-fairgray-chelsea-1865",
       "billy-brown-1865",
       "jack-whitley-chelsea-1865",
-      "charlie-freeman-chelsea-1865",
+      "charlie-freeman-1887",
       "george-dodd-chelsea-1865",
       "robert-buchanan-chelsea-1865",
       "thomas-hewitt-1865",
       "jack-harrow-1865",
       "william-read-1865",
       "george-johnson-chelsea-1865",
-      "bill-cartwright-chelsea-1865"
+      "bill-cartwright-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
   {
     "club": "stockport-county",
     "players": [
-      "willie-mciver-stockport-county-1865",
+      "willie-mciver-1865",
       "ralph-goodwin-stockport-county-1865",
       "joseph-graham-stockport-county-1865",
       "david-melville-stockport-county-1865",
@@ -1222,7 +1222,7 @@
       "stan-cubberley-1865",
       "hugh-roberts-1882",
       "billy-mcleod-leeds-city-1865",
-      "billy-gillespie-1865",
+      "billy-gillespie-1891",
       "joe-enright-1865",
       "jimmy-fortune-leeds-city-1865",
       "joe-moran-1865",
@@ -1247,8 +1247,8 @@
       "davie-donald-1865",
       "charlie-betts-derby-county-1865",
       "frank-buckley-derby-county-1865",
-      "harry-leonard-1865",
-      "ivan-sharpe-1865"
+      "harry-leonard-1886",
+      "ivan-sharpe-1889"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1262,9 +1262,9 @@
       "ted-collins-1865",
       "albert-bishop-1865",
       "billy-harrison-1865",
-      "billy-halligan-1865",
+      "billy-halligan-1886",
       "harry-parsonage-1865",
-      "jack-needham-wolverhampton-wanderers-1865",
+      "jack-needham-1865",
       "tommy-yule-1865",
       "robert-young-wolverhampton-wanderers-1865",
       "sammy-brooks-1890"
@@ -1275,10 +1275,10 @@
     "club": "leicester-fosse",
     "players": [
       "fred-mearns-leicester-fosse-1865",
-      "billy-henry-leicester-fosse-1865",
+      "billy-henry-1865",
       "bob-thompson-1865",
       "arthur-randle-1865",
-      "ben-hall-leicester-fosse-1865",
+      "ben-hall-1865",
       "dick-butler-1865",
       "tommy-benfield-1865",
       "shirley-hubbard-1865",
@@ -1290,7 +1290,7 @@
       "percy-hanger-1865",
       "teddy-king-1865",
       "freddie-osborn-1865",
-      "percy-humphreys-leicester-fosse-1865"
+      "percy-humphreys-1880"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1305,13 +1305,13 @@
       "george-spilman-1865",
       "edward-bullivant-1865",
       "john-foxall-1865",
-      "wally-masterman-gainsborough-trinity-1865",
+      "wally-masterman-1865",
       "william-parker-1865",
       "cliff-jones-gainsborough-trinity-1865",
       "fred-coe-1865",
       "herbert-lounds-1865",
       "william-jex-1865",
-      "chris-young-1865"
+      "chris-young-1886"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1321,16 +1321,16 @@
       "tommy-lonsdale-1892",
       "sid-wheelhouse-1865",
       "tony-arrowsmith-1865",
-      "max-seeburg-grimsby-town-1865",
+      "max-seeburg-1865",
       "jimmy-gordon-grimsby-town-1865",
-      "frank-martin-grimsby-town-1865",
-      "fred-staniforth-grimsby-town-1865",
+      "frank-martin-1865",
+      "fred-staniforth-1865",
       "archibald-hubbard-1865",
-      "arthur-mounteney-grimsby-town-1865",
+      "arthur-mounteney-1865",
       "john-hodgkinson-1865",
       "gus-huxford-1865",
-      "george-browell-grimsby-town-1865",
-      "tommy-mayson-1865"
+      "george-browell-1865",
+      "tommy-mayson-1886"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1351,7 +1351,7 @@
       "walter-dudley-nottingham-forest-1865",
       "frank-saunders-1865",
       "grenville-morris-1877",
-      "joe-ford-nottingham-forest-1865"
+      "joe-ford-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1365,9 +1365,9 @@
       "billy-watson-1865",
       "thomas-snowdon-1865",
       "dick-lindley-1865",
-      "bert-freeman-1865",
+      "bert-freeman-1885",
       "charlie-bates-1865",
-      "jack-harris-1865",
+      "jack-harris-1891",
       "david-taylor-1865-3",
       "willie-mclaren-burnley-1865",
       "billy-nesbitt-1865",
@@ -1407,7 +1407,7 @@
       "alec-logan-bristol-city-1865",
       "peter-wilson-1865",
       "levi-copestake-bristol-city-1865",
-      "sam-bowyer-bristol-city-1865"
+      "sam-bowyer-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1433,7 +1433,7 @@
       "james-proctor-1865",
       "george-raitt-1865",
       "james-richardson-1865",
-      "harry-taylor-huddersfield-town-1865",
+      "harry-taylor-1865",
       "robert-thomson-huddersfield-town-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm, https://en.wikipedia.org/wiki/1911%E2%80%9312_Huddersfield_Town_A.F.C._season"
@@ -1448,7 +1448,7 @@
       "robert-nesbitt-1865",
       "arthur-wolstenholme-1865",
       "james-dollin-1865",
-      "peter-quinn-1865",
+      "peter-quinn-1892",
       "jack-cox-1865",
       "david-gaskill-1865",
       "george-dale-1865",
@@ -1471,7 +1471,7 @@
       "joe-hodgkinson-1865",
       "jimmy-mcewen-glossop-north-end-1865",
       "jimmy-carney-1865",
-      "billy-herbert-glossop-north-end-1865",
+      "billy-herbert-1865",
       "jim-moore-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
@@ -1487,7 +1487,7 @@
       "davy-gordon-1865",
       "vinney-townend-1865",
       "harry-chapman-hull-city-1865",
-      "tommy-browell-hull-city-1865",
+      "tommy-browell-1865",
       "arthur-temple-1865",
       "ned-neve-1865",
       "jack-houghton-1865",
@@ -1505,7 +1505,7 @@
       "hugh-mcdonald-bradford-park-avenue-1865",
       "arthur-dixon-1865",
       "sam-blackham-1865",
-      "george-halley-bradford-park-avenue-1865",
+      "george-halley-1865",
       "jim-parker-bradford-park-avenue-1865",
       "jack-scott-bradford-park-avenue-1865",
       "willie-kivlichan-bradford-park-avenue-1865",
@@ -1516,7 +1516,7 @@
       "sandy-watson-1865",
       "herbert-dainty-bradford-park-avenue-1865",
       "tommy-little-1893",
-      "david-howie-bradford-park-avenue-1865"
+      "david-howie-1865"
     ],
     "notes": "R-545: men a fetched page places at this club in 1911-12 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://bounder.friardale.co.uk/Results/1911.htm"
   },
@@ -1530,9 +1530,9 @@
       "fred-mavin-1865",
       "wattie-white-fulham-1865",
       "jim-smith-fulham-1865",
-      "tim-coleman-fulham-1865",
+      "tim-coleman-1881",
       "bert-pearce-1865",
-      "arthur-brown-fulham-1865",
+      "arthur-brown-1865",
       "willie-walker-1865",
       "bob-clifford-fulham-1865",
       "tommy-spink-1865"
