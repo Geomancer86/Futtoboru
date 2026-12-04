@@ -287,6 +287,8 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> eraSchedule = new java.util.TreeMap<>();
     /** W-03: how each scheduled event came into force, id to "{@code yyyy-mm-dd how}" (historical, vote, sandbox). */
     private java.util.Map<String, String> eraLedger = new java.util.TreeMap<>();
+    /** W-04: the pressure ledger, word to its last monthly levels (0-100, comma separated, oldest first); empty = not written. */
+    private java.util.Map<String, String> pressureLedger = new java.util.TreeMap<>();
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -473,6 +475,18 @@ public class SaveGame implements Serializable {
             eraLedger = new java.util.TreeMap<>();
         }
         return eraLedger;
+    }
+
+    /** W-04: the pressure ledger (never null; empty in Historical and older saves). Read through engine.era.PressureLedger. */
+    public java.util.Map<String, String> getPressureLedger() {
+        if (pressureLedger == null) {
+            pressureLedger = new java.util.TreeMap<>();
+        }
+        return pressureLedger;
+    }
+
+    public void setPressureLedger(java.util.Map<String, String> pressureLedger) {
+        this.pressureLedger = pressureLedger;
     }
 
     public void setEraLedger(java.util.Map<String, String> eraLedger) {
