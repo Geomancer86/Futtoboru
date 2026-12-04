@@ -5,10 +5,10 @@ R1,1933-11-25,barrow,doncaster-rovers,4,2,,,SRC:https://en.wikipedia.org/wiki/19
 R1,1933-11-25,bath-city,charlton-athletic,0,0,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
 R1R,1933-11-29,charlton-athletic,bath-city,3,1,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
 R1,1933-11-25,watford,reading,0,3,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
-R1,1933-11-25,walsall,spennymoor,4,0,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
+R1,1933-11-25,walsall,spennymoor-united,4,0,,,"SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_A.F.C. (R-587: printed Spennymoor United, linked to Spennymoor United A.F.C. (formed 1904); the id spennymoor is the Town side of 1890)"
 R1,1933-11-25,folkestone,bristol-rovers,0,0,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
 R1R,1933-11-29,bristol-rovers,folkestone,3,1,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
-R1,1933-11-25,gainsborough-trinity,altrincham-1933,1,0,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
+R1,1933-11-25,gainsborough-trinity,altrincham,1,0,,,"SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup repoint:https://en.wikipedia.org/wiki/Altrincham_F.C. (R-587: printed Altrincham, linked to Altrincham F.C., the article the Cheshire Senior Cup page links for the 1904-05 to 1918-19 finals)"
 R1,1933-11-25,ilford,swindon-town,2,4,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
 R1,1933-11-25,tranmere-rovers,newark-town,7,0,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
 R1,1933-11-25,sutton-town,rochdale,2,1,,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup
