@@ -1045,3 +1045,4 @@
 - 2026-12-03 · MERGE (research) · R-452 @ 03f5d757 · 76 county cup finals 1893-98; branch deleted (D49). CLAIM R-455 Rosebery Cup + Scottish minor leagues.
 - 2026-12-03 · MERGE (research) · R-453 @ 9b4b17bd · 13 Scottish minor-club placements (3 copied grounds removed); branch deleted (D49). CLAIM R-456 club colours 1888-93.
 - 2026-12-03 · MERGE (research) · R-454 @ 37b41aea · Birmingham/Staffs scores confirmed, Wharncliffe 1890 three games, Alliance grounds' crowds; branch deleted (D49). CLAIM R-457 Welsh Newspapers Online.
+- 2026-12-03 · MERGE (research) · R-455 @ 3bf52d82 (Rosebery Cup, Scottish minor leagues; 6 rebuilt tables flagged), R-457 @ e5251dda (Welsh Newspapers Online 403 → dead); branches deleted (D49). CLAIM R-458 Pack A moves, R-459 football annuals 1889-93.

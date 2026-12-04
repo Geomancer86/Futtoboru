@@ -17,3 +17,8 @@ Branch `ws/R-R-457`, 2026-12-03. Result: NOTHING STAGED. The source is dead for 
 1. Another free newspaper-text source for the Birmingham/Staffordshire finals (HathiTrust/Google Books full text of sporting annuals, Wikisource).
 2. Retry newspapers.library.wales in a later batch only if the 403 was transient (one page, no workaround).
 3. Northumberland/Durham FA and club-history PDFs for the 10 northern finals.
+
+## Fold (R-457, 2026-12-03)
+- `incoming/R-457/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
