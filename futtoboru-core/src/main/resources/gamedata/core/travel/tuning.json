@@ -378,5 +378,335 @@
   "confidence": "placeholder",
   "sources": [],
   "notes": "XI2-FR (D30, D28 A): days ahead an AI club looks for a date for a second-eleven friendly; estimate"
+ },
+ {
+  "id": "travel-sea-anchor-year-1-1888",
+  "group": "travel",
+  "key": "sea-anchor-year-1",
+  "value": 1900,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first anchor year of the ocean crossing time (steamer, UK to the River Plate); estimate"
+ },
+ {
+  "id": "travel-sea-days-1-1888",
+  "group": "travel",
+  "key": "sea-days-1",
+  "value": 24,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days at sea UK to South America in the first anchor year (about 3-4 weeks around 1900); estimate"
+ },
+ {
+  "id": "travel-sea-anchor-year-2-1888",
+  "group": "travel",
+  "key": "sea-anchor-year-2",
+  "value": 1925,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): second anchor year of the ocean crossing time; estimate"
+ },
+ {
+  "id": "travel-sea-days-2-1888",
+  "group": "travel",
+  "key": "sea-days-2",
+  "value": 16,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days at sea UK to South America in the second anchor year (about 2-3 weeks by the 1920s); estimate"
+ },
+ {
+  "id": "travel-sea-days-min-1888",
+  "group": "travel",
+  "key": "sea-days-min",
+  "value": 12,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fewest days an ocean crossing takes in any year; estimate"
+ },
+ {
+  "id": "travel-sea-days-max-1888",
+  "group": "travel",
+  "key": "sea-days-max",
+  "value": 32,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most days an ocean crossing takes in any year; estimate"
+ },
+ {
+  "id": "travel-sea-fare-pounds-per-man-1888",
+  "group": "travel",
+  "key": "sea-fare-pounds-per-man",
+  "value": 22,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): ocean fare, second class, one way, per man, pounds; estimate"
+ },
+ {
+  "id": "travel-sea-fatigue-per-day-1888",
+  "group": "travel",
+  "key": "sea-fatigue-per-day",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue per day at sea (the men can train on deck, little more); estimate"
+ },
+ {
+  "id": "travel-sea-fatigue-max-1888",
+  "group": "travel",
+  "key": "sea-fatigue-max",
+  "value": 9,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most fatigue an ocean crossing adds; estimate"
+ },
+ {
+  "id": "travel-ferry-from-season-1888",
+  "group": "travel",
+  "key": "ferry-from-season",
+  "value": 1888,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first season a ferry serves the short sea crossings (Irish Sea); estimate"
+ },
+ {
+  "id": "travel-ferry-hours-1888",
+  "group": "travel",
+  "key": "ferry-hours",
+  "value": 8,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): hours of a short ferry crossing, one way; estimate"
+ },
+ {
+  "id": "travel-ferry-fare-pence-per-man-1888",
+  "group": "travel",
+  "key": "ferry-fare-pence-per-man",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): ferry fare one way per man, pence; estimate"
+ },
+ {
+  "id": "travel-ferry-fatigue-1888",
+  "group": "travel",
+  "key": "ferry-fatigue",
+  "value": 1.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue a ferry crossing adds; estimate"
+ },
+ {
+  "id": "travel-tour-from-season-1888",
+  "group": "travel",
+  "key": "tour-from-season",
+  "value": 1904,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first season (start year) English clubs are asked on a summer tour to South America; estimate"
+ },
+ {
+  "id": "travel-tour-min-stature-1888",
+  "group": "travel",
+  "key": "tour-min-stature",
+  "value": 30,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature points a club needs to be invited on a tour; estimate"
+ },
+ {
+  "id": "travel-tour-games-1888",
+  "group": "travel",
+  "key": "tour-games",
+  "value": 4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): friendlies played on a tour; estimate"
+ },
+ {
+  "id": "travel-tour-game-gap-days-1888",
+  "group": "travel",
+  "key": "tour-game-gap-days",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days between two tour friendlies; estimate"
+ },
+ {
+  "id": "travel-tour-first-departure-days-1888",
+  "group": "travel",
+  "key": "tour-first-departure-days",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): departure, days after 1 May; estimate"
+ },
+ {
+  "id": "travel-tour-latest-return-days-1888",
+  "group": "travel",
+  "key": "tour-latest-return-days",
+  "value": 118,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): latest day home, days after 1 May; estimate"
+ },
+ {
+  "id": "travel-tour-offer-window-days-1888",
+  "group": "travel",
+  "key": "tour-offer-window-days",
+  "value": 40,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days after 1 May the invitation stays open; estimate"
+ },
+ {
+  "id": "travel-tour-keep-pence-per-man-day-1888",
+  "group": "travel",
+  "key": "tour-keep-pence-per-man-day",
+  "value": 60,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): keep of a man a day away from home, pence; estimate"
+ },
+ {
+  "id": "travel-tour-guarantee-pounds-1888",
+  "group": "travel",
+  "key": "tour-guarantee-pounds",
+  "value": 900,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the hosts' guarantee for the whole tour, pounds, before the stature factor; estimate"
+ },
+ {
+  "id": "travel-tour-guarantee-stature-mul-1888",
+  "group": "travel",
+  "key": "tour-guarantee-stature-mul",
+  "value": 0.01,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the guarantee grows by this share of the base per stature point (0.8 + points x this); estimate"
+ },
+ {
+  "id": "travel-tour-gate-pounds-1888",
+  "group": "travel",
+  "key": "tour-gate-pounds",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): a tour friendly's gate, pounds; estimate"
+ },
+ {
+  "id": "travel-tour-gate-share-1888",
+  "group": "travel",
+  "key": "tour-gate-share",
+  "value": 0.4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the visitors' share of a tour friendly's gate; estimate"
+ },
+ {
+  "id": "travel-tour-return-fatigue-per-game-1888",
+  "group": "travel",
+  "key": "tour-return-fatigue-per-game",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue each tour friendly adds; estimate"
+ },
+ {
+  "id": "travel-tour-goal-par-1888",
+  "group": "travel",
+  "key": "tour-goal-par",
+  "value": 1.6,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): goals a side of equal stature scores in a tour friendly; estimate"
+ },
+ {
+  "id": "travel-tour-goal-edge-1888",
+  "group": "travel",
+  "key": "tour-goal-edge",
+  "value": 40,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature points that double the goals; estimate"
+ },
+ {
+  "id": "travel-tour-host-stature-1888",
+  "group": "travel",
+  "key": "tour-host-stature",
+  "value": 35,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature of a generated host side; estimate"
+ },
+ {
+  "id": "travel-tour-ai-chance-1888",
+  "group": "travel",
+  "key": "tour-ai-chance",
+  "value": 0.25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): chance an AI club that is invited accepts the tour; estimate"
+ },
+ {
+  "id": "travel-tour-ai-max-1888",
+  "group": "travel",
+  "key": "tour-ai-max",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most AI clubs on tour in one summer; estimate"
+ },
+ {
+  "id": "travel-tour-ai-reserve-mul-1888",
+  "group": "travel",
+  "key": "tour-ai-reserve-mul",
+  "value": 2.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): an AI club needs its tour cost times this in the bank; estimate"
+ },
+ {
+  "id": "travel-tour-rumour-chance-1888",
+  "group": "travel",
+  "key": "tour-rumour-chance",
+  "value": 0.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): chance the tour's paper mentions a man the hosts admired (news only, no signing); estimate"
  }
 ]

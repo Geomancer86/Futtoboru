@@ -60,7 +60,8 @@ final class TravelCard {
         String name = LanguageModLoader.getValue(o.plan().nameKey())
                 + (standing ? " " + LanguageModLoader.getValue("hub_travel_standing") : "");
         VisLabel line = new WrapLabel(LanguageModLoader.format("hub_travel_line", name, hours(o),
-                Money.format(Shortlists.pounds(o.costPence())), arriveWord(base, o.fatigueAdd())));
+                Money.format(Shortlists.pounds(o.costPence())), arriveWord(base, o.fatigueAdd()))
+                + (o.sea() != null ? " " + seaLine(o.sea()) : ""));
         line.setName(LINE_NAME);
         line.setWrap(true);
         strip.add(line).left().growX().padRight(UiTheme.space("sm"));
@@ -106,6 +107,9 @@ final class TravelCard {
             String word = arriveWord(base, o.fatigueAdd());
             String text = LanguageModLoader.format("travel_option_line", hours(o),
                     Money.format(Shortlists.pounds(o.costPence())), word);
+            if (o.sea() != null) {
+                text += " " + seaLine(o.sea());
+            }
             if (o.lateChance() > 0) {
                 text += " " + LanguageModLoader.getValue("travel_option_late");
             }
@@ -129,6 +133,12 @@ final class TravelCard {
         });
         card.add(keep).colspan(3).left().padTop(UiTheme.space("sm"));
         return card;
+    }
+
+    /** SEA-LEG-01: the water on the journey, in words ("12 days at sea each way", "a ferry crossing of about 8 hours") */
+    static String seaLine(Travel.SeaLeg sea) {
+        return sea.ocean() ? LanguageModLoader.format("travel_sea_ocean", sea.days())
+                : LanguageModLoader.format("travel_sea_ferry", String.format(java.util.Locale.ROOT, "%.0f", sea.hours()));
     }
 
     /** hours as one decimal, "3.5" */

@@ -65,6 +65,15 @@ public class ScheduleScreenTable extends VisTable {
         right.top();
         right.add(MonthView.upcomingCard(save, skin, this::open)).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
+        if (currentClub != null) { // TOUR-01: the close-season tour (shows only when there is one to show)
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
+            TourCard tours = new TourCard(save, currentClub,
+                    com.rndmodgames.futtoboru.engine.travel.TravelRules.of(db != null ? db.getGameData() : null),
+                    this::rebuild);
+            if (tours.isVisible()) {
+                right.add(tours).growX().padTop(UiTheme.space("md")).row();
+            }
+        }
         right.add(GateBookCard.build(save, currentClub, skin, this::rebuild, gateBookView)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
         right.add(GateLeakCard.build(save, currentClub, skin, Futtoboru.randomOf(game), this::rebuild)).growX()
                 .padTop(UiTheme.space("md")).row(); // GRD-02

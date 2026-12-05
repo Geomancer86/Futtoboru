@@ -1146,6 +1146,15 @@ public class FuttoboruGameEngine {
         // XI2-FR (D31): the AI clubs arrange second-eleven friendlies (Mondays), by the rules of the player's screen
         step("reserves.friendlies.ai", () -> com.rndmodgames.futtoboru.engine.team.ReserveFriendlies.arrangeAi(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+        // TOUR-01 (D31): close-season tours abroad: the AI clubs take their invitations, parties sail, play and come home
+        step("tours", () -> com.rndmodgames.futtoboru.engine.travel.Tours.daily(gameInstance.getCurrentGame(),
+                com.rndmodgames.futtoboru.engine.travel.TravelRules.of(gameInstance.getSession().database() != null
+                        ? gameInstance.getSession().database().getGameData() : null),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), m -> {
+                    if (gameInstance.getCurrentGame().getCurrentClub() != null) {
+                        messageManager.deliverMessage(m);
+                    }
+                }));
         // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
         step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
         // PRICE-AI: when the player hands the gate to his committee, it prices his coming home matches for his chosen

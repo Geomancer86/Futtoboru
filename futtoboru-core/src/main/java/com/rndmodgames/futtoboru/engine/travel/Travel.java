@@ -34,8 +34,21 @@ public final class Travel {
      * @param km     track distance
      * @param known  false when a ground has no known place (the rules' default length is used)
      * @param season the season's start year (rail)
+     * @param sea    SEA-LEG-01: the water between the grounds (a ferry, an ocean crossing), or null
      */
-    public record Journey(double km, boolean known, int season) {
+    public record Journey(double km, boolean known, int season, SeaLeg sea) {
+
+        public Journey(double km, boolean known, int season) {
+            this(km, known, season, null);
+        }
+
+        /** @return the hours on land, without the sea leg */
+        public double landHours(TravelRules rules, TravelPlan.Mode mode) {
+            if (mode == TravelPlan.Mode.BRAKE) {
+                return km / rules.get("brake-kmh");
+            }
+            return km / rules.get("train-kmh") + 0.5; // the walk and the wait at the stations
+        }
 
         /** @return true when the rail reaches the towns this season (all League towns by 1888) */
         public boolean rail(TravelRules rules) {
@@ -44,10 +57,7 @@ public final class Travel {
 
         /** @return the hours on the road by a means */
         public double hours(TravelRules rules, TravelPlan.Mode mode) {
-            if (mode == TravelPlan.Mode.BRAKE) {
-                return km / rules.get("brake-kmh");
-            }
-            return km / rules.get("train-kmh") + 0.5; // the walk and the wait at the stations
+            return landHours(rules, mode) + (sea != null ? sea.hours() : 0);
         }
     }
 
@@ -60,14 +70,76 @@ public final class Travel {
      * @param fatigueAdd  fatigue each man arrives with on top of his own
      * @param lateChance  the chance of arriving late, 0..1
      */
-    public record Option(TravelPlan plan, double hours, int costPence, double fatigueAdd, double lateChance) {
+    public record Option(TravelPlan plan, double hours, int costPence, double fatigueAdd, double lateChance,
+            SeaLeg sea) {
+
+        public Option(TravelPlan plan, double hours, int costPence, double fatigueAdd, double lateChance) {
+            this(plan, hours, costPence, fatigueAdd, lateChance, null);
+        }
+    }
+
+    /**
+     * SEA-LEG-01: the water on a journey, one way.
+     *
+     * @param ocean     true for an ocean crossing (days at sea), false for a short ferry (hours)
+     * @param days      days at sea (0 for a ferry)
+     * @param hours     hours on the water
+     * @param farePence the fare of one man, one way, pence
+     */
+    public record SeaLeg(boolean ocean, int days, double hours, int farePence) {
+    }
+
+    /** the landmass a place lies on, for the sea leg: "ireland", "sa" (South America) or "gb" (Great Britain and the rest) */
+    static String zone(GroundPlaces.Place p) {
+        if (p == null) {
+            return "gb";
+        }
+        if (p.lat() < 15 && p.lon() < -30) {
+            return "sa";
+        }
+        if (p.lat() > 51.3 && p.lat() < 55.5 && p.lon() < -5.4) {
+            return "ireland";
+        }
+        return "gb";
+    }
+
+    /** @return days at sea UK to South America in a season (the two anchors, straight between, kept within the bounds) */
+    public static int oceanDays(TravelRules rules, int season) {
+        double y1 = rules.get("sea-anchor-year-1");
+        double y2 = rules.get("sea-anchor-year-2");
+        double d1 = rules.get("sea-days-1");
+        double d2 = rules.get("sea-days-2");
+        double d = d1 + (season - y1) * (d2 - d1) / (y2 - y1);
+        return (int) Math.round(Math.max(rules.get("sea-days-min"), Math.min(rules.get("sea-days-max"), d)));
+    }
+
+    /** @return the one-way ocean crossing of a season */
+    public static SeaLeg ocean(TravelRules rules, int season) {
+        int days = oceanDays(rules, season);
+        return new SeaLeg(true, days, days * 24.0, (int) Math.round(rules.get("sea-fare-pounds-per-man") * 240));
+    }
+
+    /** @return the water between two zones in a season, or null when they share a landmass */
+    static SeaLeg seaBetween(TravelRules rules, String a, String b, int season) {
+        if (a.equals(b)) {
+            return null;
+        }
+        if (a.equals("sa") || b.equals("sa")) {
+            return ocean(rules, season);
+        }
+        if (season < rules.get("ferry-from-season")) {
+            return null;
+        }
+        return new SeaLeg(false, 0, rules.get("ferry-hours"), rules.whole("ferry-fare-pence-per-man"));
     }
 
     /** @return the journey between two grounds (data ids) in a season; unknown places count the rules' default length */
     public static Journey journey(TravelRules rules, String fromGround, String toGround, int season) {
         boolean known = GroundPlaces.of(fromGround) != null && GroundPlaces.of(toGround) != null;
         double km = known ? GroundPlaces.km(fromGround, toGround) * rules.get("rail-factor") : rules.get("unknown-km");
-        return new Journey(km, known, season);
+        SeaLeg sea = known
+                ? seaBetween(rules, zone(GroundPlaces.of(fromGround)), zone(GroundPlaces.of(toGround)), season) : null;
+        return new Journey(km, known, season, sea);
     }
 
     /** @return true when the club may go by this means: a brake only for a short trip (or where there is no rail) */
@@ -80,7 +152,7 @@ public final class Travel {
 
     /** @return the plan weighed: cost, freshness and the chance of a late arrival */
     public static Option option(TravelRules rules, Journey j, TravelPlan plan) {
-        double hours = j.hours(rules, plan.mode());
+        double hours = j.landHours(rules, plan.mode());
         int party = rules.whole("party");
         double cost;
         double perHour;
@@ -101,6 +173,9 @@ public final class Travel {
         if (plan.overnight()) {
             cost += rules.get("hotel-pence-per-man") * party;
         }
+        if (j.sea() != null) {
+            cost += (double) j.sea().farePence() * 2 * party;
+        }
         double tire = Math.min(rules.get("fatigue-max"), perHour * Math.max(0, hours - rules.get("fatigue-free-hours")));
         if (plan.overnight()) {
             tire *= rules.get("overnight-keep");
@@ -113,7 +188,13 @@ public final class Travel {
                 late *= rules.get("late-saloon-mul");
             }
         }
-        return new Option(plan, hours, (int) Math.round(cost), Math.round(tire * 100) / 100.0, late);
+        if (j.sea() != null) {
+            tire += j.sea().ocean()
+                    ? Math.min(rules.get("sea-fatigue-max"), rules.get("sea-fatigue-per-day") * j.sea().days())
+                    : rules.get("ferry-fatigue");
+        }
+        return new Option(plan, hours + (j.sea() != null ? j.sea().hours() : 0), (int) Math.round(cost),
+                Math.round(tire * 100) / 100.0, late, j.sea());
     }
 
     /** @return the plans open to the club on this journey, with what each costs and gives */
@@ -200,7 +281,7 @@ public final class Travel {
         Journey j = journey(rules, from, to, season);
         Option o = option(rules, j, planFor(rules, match, away, j));
         if (costMul != 1.0) {
-            o = new Option(o.plan(), o.hours(), (int) Math.round(o.costPence() * costMul), o.fatigueAdd(), o.lateChance());
+            o = new Option(o.plan(), o.hours(), (int) Math.round(o.costPence() * costMul), o.fatigueAdd(), o.lateChance(), o.sea());
         }
         double roll = random.nextDouble();
         int span = rules.whole("late-minutes-span");

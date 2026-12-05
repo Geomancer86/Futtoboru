@@ -75,6 +75,7 @@ attributes.snapshots
 expenses.weekly
 friendlies.ai
 reserves.friendlies.ai
+tours
 gate.ai
 gate.committee
 clubs.matches

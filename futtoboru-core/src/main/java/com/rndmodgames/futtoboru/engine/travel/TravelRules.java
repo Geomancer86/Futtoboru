@@ -45,6 +45,40 @@ public final class TravelRules {
         DEFAULTS.put("ai-overnight-hours", 3.5);
         DEFAULTS.put("ai-comfort-pounds", 150.0);
         DEFAULTS.put("ai-rich-pounds", 600.0);
+        // SEA-LEG-01 / TOUR-01 (D30): the sea leg and the summer tours
+        DEFAULTS.put("sea-anchor-year-1", 1900.0);
+        DEFAULTS.put("sea-days-1", 24.0);
+        DEFAULTS.put("sea-anchor-year-2", 1925.0);
+        DEFAULTS.put("sea-days-2", 16.0);
+        DEFAULTS.put("sea-days-min", 12.0);
+        DEFAULTS.put("sea-days-max", 32.0);
+        DEFAULTS.put("sea-fare-pounds-per-man", 22.0);
+        DEFAULTS.put("sea-fatigue-per-day", 0.5);
+        DEFAULTS.put("sea-fatigue-max", 9.0);
+        DEFAULTS.put("ferry-from-season", 1888.0);
+        DEFAULTS.put("ferry-hours", 8.0);
+        DEFAULTS.put("ferry-fare-pence-per-man", 120.0);
+        DEFAULTS.put("ferry-fatigue", 1.0);
+        DEFAULTS.put("tour-from-season", 1904.0);
+        DEFAULTS.put("tour-min-stature", 30.0);
+        DEFAULTS.put("tour-games", 4.0);
+        DEFAULTS.put("tour-game-gap-days", 3.0);
+        DEFAULTS.put("tour-first-departure-days", 14.0);
+        DEFAULTS.put("tour-latest-return-days", 118.0);
+        DEFAULTS.put("tour-offer-window-days", 40.0);
+        DEFAULTS.put("tour-keep-pence-per-man-day", 60.0);
+        DEFAULTS.put("tour-guarantee-pounds", 900.0);
+        DEFAULTS.put("tour-guarantee-stature-mul", 0.01);
+        DEFAULTS.put("tour-gate-pounds", 120.0);
+        DEFAULTS.put("tour-gate-share", 0.4);
+        DEFAULTS.put("tour-return-fatigue-per-game", 1.5);
+        DEFAULTS.put("tour-goal-par", 1.6);
+        DEFAULTS.put("tour-goal-edge", 40.0);
+        DEFAULTS.put("tour-host-stature", 35.0);
+        DEFAULTS.put("tour-ai-chance", 0.25);
+        DEFAULTS.put("tour-ai-max", 3.0);
+        DEFAULTS.put("tour-ai-reserve-mul", 2.0);
+        DEFAULTS.put("tour-rumour-chance", 0.3);
     }
 
     /** The code defaults alone (tests, headless tools, no game data). */

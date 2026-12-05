@@ -478,6 +478,17 @@ public class Club implements Serializable {
         this.secondSheet = secondSheet;
     }
 
+    /** TOUR-01: close-season tours accepted (and the last few done); optional in saves, new field appended */
+    private List<Tour> tours = new ArrayList<>();
+
+    /** TOUR-01: the club's tours (never null; old saves have none). */
+    public List<Tour> getTours() {
+        if (tours == null) {
+            tours = new ArrayList<>();
+        }
+        return tours;
+    }
+
     /** XI2-FR: second-eleven friendlies arranged (and the last few called off or played); optional in saves */
     private List<ReserveFriendly> reserveFriendlies = new ArrayList<>();
 
