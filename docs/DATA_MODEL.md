@@ -40,7 +40,8 @@ What changes from season to season (ground, balance, squad) lives in the season 
 Optional packs (later season packs such as pack A 1893-98, third-party mods) ship as folders next to the saves, not
 in the jar. `GameData` reads them after the classpath packs, in folder-name order; each folder is a pack with the core
 layout: its own `pack.json` (`id` = the folder name; third-party mods use `author.slug`), and its **own `ids.json`**
-with a number range no loaded pack uses (the next free block of 100 000: `python tools/data/assign_ids.py --mod
+with a number range no loaded pack uses (a third-party mod: the next free block of 10 000 of the mod band, a
+season pack: a pack-band block, see "Runtime numbers"; `python tools/data/assign_ids.py --mod
 <folder>`). A pack may add seasons (`seasons/<id>/season.json`, rules only unless in `startSeasons`), squads in another
 pack's season (its clubs in the 1888-89 start world), clubs, grounds, people, competitions, era `events.json` (never a
 second `baseline.json`) and `startSeasons` (appended; the first loaded start season stays the default).
@@ -71,11 +72,32 @@ second `baseline.json`) and `startSeasons` (appended; the first loaded start sea
   a `saveVersion`. The `legacyId` / `legacyIds` fields used for the switch are gone (slice 2).
 
 ## Runtime numbers: `ids.json` (P2-5)
-Each pack has an append-only registry `ids.json`: `range` (the pack's block of numbers, core 1-89 999 (it was cut to 49 999 by PACK-AR93, which left no room for the staged people that a core promotion
-would number; widened back on 5 Dec), a mod the next free block of 100 000 from 100 000, a start pack a block of
-100 000 from 800 000 down, then season-1893 at 90 000-99 999 (PACK-AR93); a further start pack needs a new rule (an id-space lane)), `next` (the next free number, never lowered), `ids` (kind -> data id -> number) and
-`retired` (kind -> ids removed for good). The game uses the number as the record's runtime id, so a save that holds
-runtime ids keeps pointing at the same records when the data is corrected.
+Each pack has an append-only registry `ids.json`: `range` (the pack's block of numbers, see the bands below), `next`
+(the next free number, never lowered), `ids` (kind -> data id -> number) and `retired` (kind -> ids removed for good).
+The game uses the number as the record's runtime id, so a save that holds runtime ids keeps pointing at the same
+records when the data is corrected.
+
+**Number bands (ID-SPACE, 5 Dec).** A pack's `range` lies inside one band (validate.py, `GameData`, `IdAllocator.bandOf`):
+
+| Band | Numbers | Who |
+|---|---|---|
+| core | 1-89 999 | `core` only (cut to 49 999 by PACK-AR93, widened back on 5 Dec for the staged people a promotion numbers) |
+| country | 90 000-99 999 | `season-1893` (PACK-AR93, Argentina) |
+| mod | 100 000-199 999 | third-party mods: `assign_ids.py --mod` gives each the lowest free block of 10 000 (an older mod's 100 000 block still loads) |
+| pack | 200 000-899 999 | season and start packs (in the jar or as mod folders, D56), one block of 10 000 each |
+
+Pack blocks taken: 800 000 season-1889-90, **810 000-819 999 reserved for `season-1890-91` (PACK-90)**,
+700 000 season-1892-93, 600 000 season-1893-94, 500 000 season-1898-99, 400 000 season-1905-06, 300 000
+season-1919-20, 200 000 season-1925-26 (each `x00 000-x09 999`). The English start packs once declared 100 000 each
+and used under 2 000; ID-SPACE cut each range to its first block of 10 000, so no number moved. **Hand-out order** for
+a new pack (`validate.free_block`, used by `assign_ids.py` and `build_start_pack.py`): its reserved block if
+`RESERVED_BLOCKS` names it, else the highest slab of 100 000 first (800 000, 700 000, ... 200 000) and the lowest free
+block of 10 000 inside it, skipping blocks reserved for other packs; so the next pack after PACK-90 gets 820 000. That
+leaves 62 free pack blocks. Reserve a block for a planned pack by adding it to `RESERVED_BLOCKS` in validate.py and to
+the list above. A pack that would outgrow 10 000 numbers needs a new rule (a second block is not supported).
+- **Checks:** a range crossing a band edge, a non-core pack in the core band, a shipped pack in the mod band or a pack
+  in another pack's reserved block is an error; `tools/data/test_id_space.py` diffs every number against the
+  ids.json of the pre-ID-SPACE tree, `origin/develop` and `HEAD` (a number never changes or vanishes).
 - **Adding a record:** run `python tools/data/assign_ids.py` (gives it the next free number, touches nothing else).
 - **Removing a record:** leave its entry and add its id to `retired`; the number is never handed out again.
 - **Renaming:** only the alias (above); the new id inherits the old id's number.
