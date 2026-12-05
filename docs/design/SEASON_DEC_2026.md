@@ -1,7 +1,7 @@
 # Season plan, December 2026: "The secretary's desk" (SEASON-DEC)
 
 The lane cards and the dated schedule for the gameplay and QoL season of review FUT-02 (results R-FUT-11 to R-FUT-18).
-**Status: the plan of record, waiting for the producer's answers to R-FUT-D10 to D23. It assumes option A everywhere.**
+**Status (2026-12-05): answered (D41 = all A); every lane card below has a MERGE/DONE line in the machine logs. By §36's rule a card is "done" only once a sitting has played it: sitting 4 (season end + rollover) is still to play. Follow-up: the Season 2.5 patch and Season 3 pack on the BOARD.**
 Rules: [../../CLAUDE.md](../../CLAUDE.md), [../VISION.md](../VISION.md), [../CODE_GUIDE.md](../CODE_GUIDE.md),
 [INTERFACE_GUIDE.md](INTERFACE_GUIDE.md). Script of the sittings: [../PLAYTEST.md](../PLAYTEST.md).
 Checked against the code on develop `f5a7c394` (after `v0.6.1-alpha`; U-21 and E-21n are in). Nothing was run or played.
