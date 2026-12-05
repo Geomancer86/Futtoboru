@@ -158,7 +158,10 @@ class AiRetainedListTests extends BaseTest {
         }
     }
 
-    /** FIX-DEBT (D31): a club with nothing left to pay a professional fills its squad with amateurs at 1 May */
+    /**
+     * FIX-DEBT (D31): a club with nothing left to pay fills its squad at 1 May without paying asking wages; a short club
+     * (MEANS-01 rule 1) engages professionals at the least wage (FIX-SOAK4), anyone else as an amateur
+     */
     @Test
     void aClubWithNoMeansLeftSignsAmateurs() {
         Club poor = world.club(2);
@@ -179,7 +182,11 @@ class AiRetainedListTests extends BaseTest {
         for (PlayerContract c : poor.getPlayerContracts()) {
             if (!before.contains(c.getPlayerId())) {
                 signed++;
-                assertTrue(c.isAmateur(), "a man signed with no means left is an amateur");
+                // MEANS-01 rule 1 + FIX-SOAK4: a short club is never turned amateur; with no means left a professional
+                // is engaged at the least wage, never at his asking
+                assertTrue(c.isAmateur()
+                        || ContractBand.shillings(c.getWeeklyWage()) == StartingTerms.MIN_WAGE_SHILLINGS,
+                        "a man signed with no means left is an amateur or on the least wage: " + c.getWeeklyWage());
             }
         }
         assertTrue(signed > 0, "the committee signed men: " + poor.getPlayerContracts().size());

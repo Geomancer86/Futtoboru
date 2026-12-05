@@ -145,6 +145,26 @@ public final class StartingTerms {
                 .divide(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS), 2, RoundingMode.HALF_UP);
     }
 
+    /**
+     * FIX-RED460 (D31): the load's {@link #fit} runs before a club has a stature (MEANS-01 rule 2 reads it, D60 P6),
+     * so a club of less than middling stature started its first day over the means every later wage vote reads
+     * (Derby: a bill of 22.40 a week on means of 21.07, every rise voted down). Once {@code ClubStature.ensureAll} has
+     * run on a new game, every club's professionals are cut to the means of today's season by the same rule; a club
+     * already within them is left alone. Draw-free; the player's club and the AI's alike.
+     */
+    public static void refitToMeans(SaveGame g) {
+        if (g == null || g.getAllClubs() == null || g.getGameDate() == null) {
+            return;
+        }
+        int season = ContractCalendar.seasonOf(g.getGameDate().toLocalDate());
+        for (Club club : g.getAllClubs()) {
+            BigDecimal means = club != null && club.getPlayerContracts() != null ? meansOf(g, club, season) : null;
+            if (means != null) {
+                cutToMeans(club, means);
+            }
+        }
+    }
+
     /** Every professional's wage and summer pay times the share that brings their bill within {@code means}. */
     static void cutToMeans(Club club, BigDecimal means) {
         BigDecimal pros = BigDecimal.ZERO;

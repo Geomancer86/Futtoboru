@@ -51,8 +51,15 @@ class PlaceTests extends BaseTest {
                     return text.replace("\"grounds.json\",", "\"grounds.json\", \"places.json\",");
                 }
                 if (path.equals("core/ids.json")) {
-                    return text.replace("\"place\": {}", "\"place\": {\"preston\": 1463, \"bootle\": 1464}")
-                            .replace("\"next\": 1463", "\"next\": 1465");
+                    // The test places take the file's live `next` numbers, so a later real record never collides.
+                    java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"next\": (\\d+)").matcher(text);
+                    if (!m.find()) {
+                        throw new IllegalStateException("core/ids.json has no next");
+                    }
+                    int next = Integer.parseInt(m.group(1));
+                    return text.replace("\"place\": {}",
+                            "\"place\": {\"preston\": " + next + ", \"bootle\": " + (next + 1) + "}")
+                            .replace(m.group(), "\"next\": " + (next + 2));
                 }
                 if (path.equals("core/clubs.json") && clubPlace != null) {
                     return text.replaceFirst("\"id\": \"preston-north-end\",",

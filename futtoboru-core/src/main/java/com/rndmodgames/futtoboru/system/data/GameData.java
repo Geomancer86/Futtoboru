@@ -285,7 +285,7 @@ public class GameData {
                 "reElectionUntil", "int", "annualMeetingAfterDays", "int", "annualMeetingConfidence",
                 "enum:confidence", "level", "int", "country", "ref:country", "authority", "str",
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
-                "founded", "datetime", "founders", "refs:club",
+                "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
                 "replaces", "ref:competition");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
@@ -1919,18 +1919,23 @@ public class GameData {
                     rec.refs.add(new DataRecord.Ref(path, type.substring(4), v.asString(), path.equals(field) ? -1 : 0,
                             where));
                 }
-            } else if (type.startsWith("refs:")) {
+            } else if (type.startsWith("refs:") || type.startsWith("refs?:")) {
                 if (!isListOfStrings(v)) {
                     expect(false, v, where, "a list of ids");
                     break;
                 }
+                // FOUND-DIV3 (as validate.py): refs?: an id only a later pack holds (a founder in a core-only tree)
+                boolean soft = type.startsWith("refs?:");
                 String path = refPath(field, where, rec);
                 Map<String, Integer> seen = new LinkedHashMap<>();
                 int i = 0;
                 for (JsonValue x = v.child; x != null; x = x.next, i++) {
                     seen.merge(x.asString(), 1, Integer::sum);
                     if (rec != null) {
-                        rec.refs.add(new DataRecord.Ref(path, type.substring(5), x.asString(), i, where + "[" + i + "]"));
+                        DataRecord.Ref ref = new DataRecord.Ref(path, type.substring(soft ? 6 : 5), x.asString(), i,
+                                where + "[" + i + "]");
+                        ref.soft = soft;
+                        rec.refs.add(ref);
                     }
                 }
                 for (Map.Entry<String, Integer> s : seen.entrySet()) {
@@ -2928,6 +2933,11 @@ public class GameData {
                         continue;
                     }
                     if (resolve(ref.kind, ref.id) == null) {
+                        if (ref.soft) { // FOUND-DIV3: left out of the list, as validate.py warns
+                            report.warn(ref.where, ref.kind + " `" + ref.id + "` is in no loaded pack");
+                            ref.dropped = true;
+                            continue;
+                        }
                         report.error(ref.where, "unknown " + ref.kind + " `" + ref.id + "`");
                         ref.dropped = true;
                         if (ref.index < 0) {
