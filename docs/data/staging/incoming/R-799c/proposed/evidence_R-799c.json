@@ -1,0 +1,32 @@
+[
+  {
+    "person": "tom-reid-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 1,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM, Tom=Tommy): printed 'Tommy Reid' = staged 'Tom Reid' (Tom=Tommy, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tommy-cooper-burslem-port-vale-1865",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 11,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM, Tom=Tommy): printed 'Tom Cooper' = staged 'Tommy Cooper' (Tom=Tommy, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  }
+]
