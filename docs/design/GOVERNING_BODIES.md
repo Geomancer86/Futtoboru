@@ -252,7 +252,7 @@ tests green; new numbers are `placeholder` (D30).
 |---|---|---|---|---|
 | GBH-01 | FA member clubs by country (bug) | S | none | country scope on `memberClubs`; `fa` = England; test: a Scottish League club is not an FA voter in 1890-91 |
 | GBH-02 | Body schema v2 at load | S | GBH-01 | optional `kind`, `country`, `authority`, `parents`, dated `members`, `powers`, `offices`, `dissolved`, `founding`, majority per power; `tools/data/validate.py` checks of §5.2; old file parses identical |
-| GBH-03 | Core bodies for 1888-1893 Britain | S | GBH-02, R-730 | `sfa`, `faw`, `ifa`, `scottish-league` bodies; powers on the existing three; `scottish-league` authority record (core edits after 16 Dec, Scotland rows under the D60 P2 exception) |
+| GBH-03 | Core bodies for 1888-1893 Britain | S | GBH-02, R-730 | `sfa`, `faw`, `ifa`, `scottish-league` bodies; powers on the existing three; `scottish-league` authority record (core edits allowed now, D68; Scotland rows under the D60 P2 exception); DONE in ws/GBH-0203 (no `meets` on the new four: no meeting fires) |
 | GBH-04 | Power router | M | GBH-02 | `Bodies.owner(power, country, date)`; events gain optional `power`; Meetings picks the owner; identity test over all core events; re-attribution rows from R-730 |
 | GBH-05 | Authorities screen: the tree | S | GBH-02 | the Authorities page shows parents, members, powers by date and next meeting; headless layout test (D46) |
 | GBH-06 | Living: foundings and power moves | M | GBH-04, W-04 | founding motions and power-transfer motions with anchor ±8, the 3-a-year cap, long stop; `internationals` reader; seeded determinism test |

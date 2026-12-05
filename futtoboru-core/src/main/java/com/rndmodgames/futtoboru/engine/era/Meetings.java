@@ -159,7 +159,7 @@ public final class Meetings {
         LivingHistoryData data = data();
         ensureSeeded(game, base, data);
         List<String> out = new ArrayList<>();
-        for (Body body : data.bodies()) {
+        for (Body body : data.meetingBodies()) {
             if (today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
                 for (Motion m : meet(game, body, today, root, data.constants(), base, data).motions()) {
                     if (m.carried()) {
