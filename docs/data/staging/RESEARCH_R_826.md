@@ -10,3 +10,8 @@ Sources: RSSSF arg14.html and arg15.html (Ciullini; arg1914.html not tried), es 
 ## Notes
 - Page text came through a summarising fetch tool in round chunks; every season was re-added club by club against the printed table, which is how dropped or wrong lines would have shown up. 1914 rows were not cross-checked against es Wikipedia (not read in time).
 - "Quilmes" in 1915 is mapped to quilmes-cricket-club (as in R-821). New club record: Floresta (no Argentine id existed; floresta-esporte-clube is Brazilian).
+
+## Fold (R-826, 2026-12-05)
+- `incoming/R-826/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

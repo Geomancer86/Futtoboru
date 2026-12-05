@@ -9,7 +9,8 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina"
   ],
   "editions": [
     {
@@ -71,6 +72,42 @@
         "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
       ],
       "notes": "APEA: AA das Palmeiras, Mackenzie, Paulistano, Sao Bento, Scottish Wanderers, Ypiranga; 30 rows. The 6 June Sao Bento 1-1 Scottish Wanderers was played but points were awarded to Sao Bento; Paulistano-Sao Bento (28 October) was not played (row without score). AA das Palmeiras champions. RSSSF and pt Wikipedia print the same rows; the table is pt Wikipedia's (RSSSF prints Paulistano 10 games and Sao Bento 1 point). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1915",
+      "competition": "argentine-primera-division",
+      "name": "1915 Argentine Primera Division",
+      "participants": [
+        "racing-club-avellaneda",
+        "club-atletico-san-isidro",
+        "river-plate-buenos-aires",
+        "porteno-athletic-club",
+        "platense",
+        "estudiantes-la-plata",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "estudiantes-buenos-aires",
+        "ferro-carril-oeste",
+        "argentino-de-quilmes",
+        "gimnasia-y-esgrima-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "boca-juniors",
+        "banfield-athletic-club",
+        "quilmes-cricket-club",
+        "hispano-argentino",
+        "club-atletico-tigre",
+        "estudiantil-porteno",
+        "belgrano-athletic-club",
+        "club-atletico-atlanta",
+        "kimberley-athletic-club",
+        "club-atletico-defensores-de-belgrano",
+        "comercio-football-club-buenos-aires",
+        "floresta-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg15.html"
+      ],
+      "notes": "One league after the AFA and FAF merged, 25 clubs, single double round-robin of 24 matches each (300 matches; RSSSF page arg15.html). Racing Club and San Isidro finished level on 46 points; Racing won the championship playoff 1-0 on 6 January 1916 (results_1915_argentina_playoff.csv; the playoff is not in the printed table). Racing's last league match was 2 January 1916. Kimberley, Defensores de Belgrano, Comercio and Floresta were relegated. Quilmes v Estudiantes (BA) of 18 April (printed 0:4) was annulled and replayed on 1 November. Five matches are printed as awards without a score (wp-lp / lp-wp) and three printed scores carry a note that a club lost the points (Banfield v Porteno 10 October, Banfield v San Isidro 31 October, Racing v Independiente 12 December); the printed scores are kept and the table counts the points as awarded. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -126,6 +163,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1915, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg15.html",
+          "notes": "First match printed 4 April 1915 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg15.html",
+          "notes": "Last league match of the calendar year 26 December 1915; two more fall in January 1916 (league 2 January, playoff 6 January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg15.html"
+        ],
+        "notes": "Matches on Sundays with midweek rounds (Thursdays in May, Tuesday 29 June, Saturday and Monday dates printed); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
     }
   ]
 }

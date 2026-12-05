@@ -11,7 +11,8 @@
   "countries": [
     "bolivia",
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina"
   ],
   "editions": [
     {
@@ -91,6 +92,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1914.htm"
       ],
       "notes": "APEA: AA das Palmeiras, Mackenzie, Paulistano, Sao Bento (AA Sao Bento), Scottish Wanderers, Ypiranga; 30 rows, no unplayed match. Sao Bento champions (title match Paulistano 1-2 Sao Bento, 1 November). RSSSF and pt Wikipedia equal; the printed table gives Paulistano GF 22, Mackenzie GA 14, Scottish Wanderers GA 23, the rows 23, 16 and 22. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1914",
+      "competition": "argentine-primera-division",
+      "name": "1914 Argentine Primera Division (AFA)",
+      "participants": [
+        "racing-club-avellaneda",
+        "estudiantes-buenos-aires",
+        "boca-juniors",
+        "banfield-athletic-club",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "platense",
+        "club-atletico-san-isidro",
+        "estudiantil-porteno",
+        "quilmes-cricket-club",
+        "belgrano-athletic-club",
+        "ferro-carril-oeste",
+        "comercio-football-club-buenos-aires",
+        "ferrocarril-sud-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg14.html"
+      ],
+      "notes": "The Asociacion Argentina de Football Copa Campeonato, 14 clubs (RSSSF page arg14.html, from La Nacion and La Prensa). Racing Club won (23 points, unbeaten), Estudiantes (BA) second. Ferrocarril Sud was dissolved after 7 matches: those seven results (printed with scores) were annulled and are rows without goals; they do not enter the printed table of 13 clubs and 12 games each. Two matches suspended (Huracan v Boca Juniors 21 May in 81 minutes, replayed 9 August; Ferro Carril Oeste v Racing 9 August in 85 minutes, replayed 18 October) are rows without goals, the replays carry the results. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-faf-primera-division-1914",
+      "competition": "argentine-faf-primera-division",
+      "name": "1914 Argentine FAF Primera Division",
+      "participants": [
+        "porteno-athletic-club",
+        "estudiantes-la-plata",
+        "club-atletico-independiente",
+        "kimberley-athletic-club",
+        "gimnasia-y-esgrima-buenos-aires",
+        "hispano-argentino",
+        "club-atletico-atlanta",
+        "floresta-buenos-aires",
+        "club-atletico-tigre",
+        "argentino-de-quilmes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg14.html"
+      ],
+      "notes": "The dissident Federacion Argentina de Football league, third season; the AFA and the FAF merged for 1915. Ten clubs started, eight are in the printed table (14 games each; RSSSF page arg14.html). Porteno won, unbeaten (24 points). Tigre was ejected after 14 matches and Argentino de Quilmes lost its affiliation after 7: all their results (printed with scores) were annulled and are rows without goals. Floresta v Kimberley (4 October, printed 2:3) was suspended in 66 minutes and the points went to Kimberley; the printed score is kept and the table adds up with it. Floresta withdrew from the 1 November match v Independiente (printed lp-wp, award to Independiente). Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -171,6 +218,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1914, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg14.html",
+          "notes": "First match printed 29 March 1914, AFA round 1 (RSSSF); the FAF league began 5 April. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg14.html",
+          "notes": "Last match printed 29 November 1914, FAF Atlanta v Gimnasia y Esgrima (RSSSF); the AFA's last is 8 November. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg14.html"
+        ],
+        "notes": "Two top leagues this year: the AFA (29 Mar to 8 Nov) and the dissident FAF (5 Apr to 29 Nov). No midweek day or no-match day is printed beyond the dated matches."
+      },
+      "notes": "Calendar-year season: label 1914, every month in the start year (inverted)."
     }
   ]
 }

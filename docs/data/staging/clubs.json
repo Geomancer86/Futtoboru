@@ -82268,5 +82268,16 @@
       "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
     ],
     "notes": "R-825: 1915 LPF Paulista club (12 matches, 5 points; table and rows only)."
+  },
+  {
+    "id": "floresta-buenos-aires",
+    "name": "Floresta",
+    "fullName": "Floresta",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg14.html",
+      "https://www.rsssf.org/tablesa/arg15.html"
+    ],
+    "notes": "R-826: played the 1914 FAF Primera (last of eight, 14 games) and the 1915 AFA Primera (last of 25, relegated; RSSSF 'Floresta'). Town, founding year and full name not researched."
   }
 ]
