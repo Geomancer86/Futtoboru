@@ -1390,11 +1390,13 @@
     "club": "sheffield-wednesday",
     "ground": "olive-grove",
     "sources": [
-      "https://en.wikipedia.org/wiki/Olive_Grove"
+      "https://en.wikipedia.org/wiki/Olive_Grove",
+      "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
     ],
     "confidence": "unverified",
-    "notes": "Tenancy printed: opened 1887 (first match 12 Sep 1887); Wednesday there \"just over a decade\"; page implies lease ended after 1898-99, years not exact. Range is partly implied, not both ends printed. PM 2026-12-04: held, not applied to the squad — the page does not print both ends of a range covering the season.",
-    "hold": true
+    "notes": "Tenancy printed: opened 1887 (first match 12 Sep 1887); Wednesday there \"just over a decade\"; page implies lease ended after 1898-99, years not exact. Range is partly implied, not both ends printed. PM 2026-12-04: held, not applied to the squad — the page does not print both ends of a range covering the season. PM 2026-12-04: released — the club history page prints that Wednesday built Olive Grove in 1887 and played its opening match there on 12 Sep 1887; the club page prints the move for 1899-1900. Range 1887 to end of 1898-99, both ends printed.",
+    "hold": false
   },
   {
     "season": "1898-99",

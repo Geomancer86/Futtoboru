@@ -73,11 +73,13 @@
     "ground": "olive-grove",
     "sources": [
       "https://en.wikipedia.org/wiki/Olive_Grove",
-      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+      "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
     ],
     "confidence": "unverified",
-    "notes": "Printed: Olive Grove page opened 1887 (first match 12 Sep 1887); Hillsborough Stadium page: during 1898-99 Wednesday were told the Olive Grove land was needed for railway expansion and \"were allowed to remain there for the rest of that season but had to find a new ground for the next season\". Range 1887 to end of 1898-99. PM: still held — 1887 is the ground opening; no page says Wednesday moved in then.",
-    "hold": true
+    "notes": "Printed: Olive Grove page opened 1887 (first match 12 Sep 1887); Hillsborough Stadium page: during 1898-99 Wednesday were told the Olive Grove land was needed for railway expansion and \"were allowed to remain there for the rest of that season but had to find a new ground for the next season\". Range 1887 to end of 1898-99. PM: still held — 1887 is the ground opening; no page says Wednesday moved in then. PM 2026-12-04: released — the club history page prints that Wednesday built Olive Grove in 1887 and played its opening match there on 12 Sep 1887; the club page prints the move for 1899-1900. Range 1887 to end of 1898-99, both ends printed.",
+    "hold": false
   },
   {
     "season": "1898-99",

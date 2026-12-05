@@ -836,7 +836,8 @@
       "william-dryburgh-1865",
       "arthur-brady-sheffield-wednesday-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4620 https://www.lfchistory.net/games/4636"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4620 https://www.lfchistory.net/games/4636 Ground source: https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C. ('in 1887 built the Olive Grove ground'; caption: opening match at Olive Grove, The Wednesday v Blackburn Rovers, 12 September 1887) + https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C. ('would have to find a new ground for the 1899–1900 season') + https://en.wikipedia.org/wiki/Hillsborough_Stadium (remained at Olive Grove for the rest of 1898-99).",
+    "ground": "olive-grove"
   },
   {
     "club": "bolton-wanderers",
