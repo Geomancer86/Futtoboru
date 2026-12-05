@@ -108,6 +108,8 @@ public final class MatchReport {
         VARIANTS.put("report_penalty_scored", 2);
         VARIANTS.put("report_penalty_saved", 2);
         VARIANTS.put("report_penalty_missed", 2);
+        // RULE-90: 1890-91, the penalty kick proposed and put off: the cry for it after a foul under the bar
+        VARIANTS.put("report_penalty_debate", 3);
     }
 
     /** E-17: most sentences a report from events may have (one without events has 3 to 6). */
@@ -127,6 +129,12 @@ public final class MatchReport {
     static final int LATE = 75;
     /** Share of matches with a goal (before nets) whose report has a disputed goal. */
     static final double DISPUTED_CHANCE = 0.12;
+    /**
+     * RULE-90: share of close matches (a draw with goals or a one-goal margin) whose report, while the penalty kick is
+     * proposed but not law ({@link EraRules#penaltyKickDebated}), tells of a foul under the bar the kick would have
+     * punished. D30 placeholder: no source counts such cries.
+     */
+    static final double PENALTY_DEBATE_CHANCE = 0.15;
 
     enum Situation {
         GOALLESS("goalless"), DRAW("draw"), NARROW("narrow"), COMFORTABLE("comfortable"), ROUT("rout");
@@ -303,6 +311,8 @@ public final class MatchReport {
         /** MATCH-05: the penalty kicks and their sentence's own stream */
         private final List<MatchFacts.Penalty> penalties;
         private final RandomSource penaltyRandom;
+        /** RULE-90: the penalty-debate sentence's own stream, so the other sentences read as before */
+        private final RandomSource debateRandom;
         /** REF-01: the officials (null: unnamed) */
         private final MatchOfficials.Crew crew;
         /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92), not two deciding umpires */
@@ -319,6 +329,7 @@ public final class MatchReport {
             this.tossRandom = RandomSource.seeded(facts.seed()).fork("report-toss:" + facts.matchKey());
             this.penalties = penalties != null ? penalties : List.of();
             this.penaltyRandom = RandomSource.seeded(facts.seed()).fork("report-penalty:" + facts.matchKey());
+            this.debateRandom = RandomSource.seeded(facts.seed()).fork("report-penalty-debate:" + facts.matchKey());
         }
 
         MatchReport write() {
@@ -432,6 +443,13 @@ public final class MatchReport {
             if (!penalties.isEmpty() && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
                 sentences.add(penaltySentence(penalties.get(0)));
             }
+            // RULE-90: while the penalty kick is proposed but not law (1890-91), a close match may end in the cry for it
+            if (penalties.isEmpty() && sentences.size() + 1 < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                String debate = debateSentence(s, loser);
+                if (debate != null) {
+                    sentences.add(debate);
+                }
+            }
             sentences.add(close(s, winner, loser));
             // MATCH-04: who won the toss and why it mattered, second, while the report has room for it
             if (toss != null && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
@@ -476,6 +494,23 @@ public final class MatchReport {
                         : "report_wind_little"), num(with), num(against))));
             }
             return out.toString();
+        }
+
+        /**
+         * RULE-90: the penalty kick McCrum proposed and the Board put off in June 1890: in a close match of the season
+         * that waits for it, the side a goal down (either side in a draw) had a shot stopped under the bar by a foul,
+         * and the paper says the proposed kick would have punished it. Null when the era, the score or the draw says no.
+         */
+        private String debateSentence(Situation s, String loser) {
+            if (!EraRules.penaltyKickDebated(f.date()) || (s != Situation.NARROW && s != Situation.DRAW)
+                    || debateRandom.nextDouble() >= PENALTY_DEBATE_CHANCE) {
+                return null;
+            }
+            boolean homeWronged = s == Situation.DRAW ? debateRandom.nextBoolean() : f.home().equals(loser);
+            String wronged = homeWronged ? f.home() : f.away();
+            String other = homeWronged ? f.away() : f.home();
+            String group = "report_penalty_debate";
+            return format(group + "_" + (1 + debateRandom.nextInt(VARIANTS.get(group))), wronged, other);
         }
 
         /** MATCH-05: a penalty kick: who was given it, who took it and how it ended. */
