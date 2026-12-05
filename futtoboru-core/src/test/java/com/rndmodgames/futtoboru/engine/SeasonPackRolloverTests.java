@@ -65,8 +65,9 @@ class SeasonPackRolloverTests extends BaseTest {
         }
         assertEquals(members, new LinkedHashSet<>(next.getParticipantClubsIds()), "the save's members after the vote");
         assertEquals(LocalDateTime.of(1889, 9, 7, 0, 0), next.getStartDate(), "the pack's calendar opens the season");
-        assertEquals(LocalDateTime.of(1889, 9, 1, 0, 0), nextLeagueSeason(shipped).getStartDate(),
-                "no calendar of its own: 1 September as before");
+        // START-89: the shipped season-1889-90 pack carries the same 1889-90 calendar (its rules apply to every career)
+        assertEquals(LocalDateTime.of(1889, 9, 7, 0, 0), nextLeagueSeason(shipped).getStartDate(),
+                "the shipped 1889-90 calendar opens the season");
         // the shipped run's vote, the same men and clubs: the same members
         Set<Long> shippedMembers = new LinkedHashSet<>(nextLeagueSeason(shipped).getParticipantClubsIds());
         assertEquals(shippedMembers, new LinkedHashSet<>(next.getParticipantClubsIds()));

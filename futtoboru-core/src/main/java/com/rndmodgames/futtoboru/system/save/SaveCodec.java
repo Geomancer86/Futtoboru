@@ -415,6 +415,24 @@ public final class SaveCodec {
     }
 
     /**
+     * START-89: the declared start season the saved game started in (its {@code game.gameStartDate}), or null (the
+     * default start season: every save made before START-89 started in 1888-89).
+     */
+    static String startSeasonOf(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        String start = game == null ? null : game.getString("gameStartDate", null);
+        if (start == null) {
+            return null;
+        }
+        try {
+            GameData data = DatabaseLoader.getInstance().getGameData();
+            return DatabaseLoader.startSeasonOf(data, java.time.LocalDateTime.parse(start));
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    /**
      * PT1-13b: the second part of {@link #decode} (render thread): the database rebuilt from the game's seed, the
      * game read and bound to it. Never throws.
      */
@@ -429,6 +447,8 @@ public final class SaveCodec {
             if (seed != null && seed.isLong()) {
                 DatabaseLoader.setRandom(RandomSource.seeded(seed.asLong()).fork("database"));
             }
+            // START-89: the database is built for the season the game started in (1888-89 when the save says none)
+            DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {

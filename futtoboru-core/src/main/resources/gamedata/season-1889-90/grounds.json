@@ -1,0 +1,470 @@
+[
+  {
+    "id": "alloa-athletic-ground",
+    "name": "Alloa Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+    ],
+    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "amblers-field-shrewsbury",
+    "name": "Ambler's Field",
+    "description": "Shrewsbury Town's ground at Copthorne 1889-93, before the move to Gay Meadow in 1910.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C."
+    ],
+    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "athletic-ground-cobridge",
+    "name": "Athletic Ground, Cobridge",
+    "description": "Burslem Port Vale's home ground in 1892-93 (Wikipedia: Athletic Ground, Cobridge), their first League season. Highest home crowd 2,000 (v Darwen, 1 October 1892), lowest 500 (v Grimsby, 17 February 1893).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+    ],
+    "notes": "Opening year, capacity, landlord and rent not on the page fetched. Staged moorland-road-burslem was the club's ground from 1884 (R-08); when the move happened is not established here. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "bangor-ground",
+    "name": "Bangor ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+    ],
+    "notes": "START-89: generated ground for bangor 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bank-park",
+    "name": "Bank Park",
+    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+    ],
+    "capacity": 3000,
+    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
+  },
+  {
+    "id": "barley-bank",
+    "name": "Barley Bank",
+    "capacity": 12500,
+    "description": "Darwen's ground, originally the home of Darwen Cricket Club with football played in the north-west corner. A 1,200-seat covered stand stood on the western touchline and a temporary stand went up on the east side in the season. Record crowd 14,000 for a friendly with Blackburn Rovers on 18 March 1882.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barley_Bank",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://www.stevesfootballstats.uk/barley_bank_darwen.html"
+    ],
+    "notes": "Capacity 12,500 as given for 1889-90 on the Football Alliance season page; opened year not found (cricket ground older than the football club's 1875 association start). Ownership and rent not found. R-07: Wikipedia gives no opening date or capacity. Western covered stand seated 1,200, embankment along the rest of that touchline, temporary stand on the east side in the season; the main stand later moved to the Anchor Ground. Coordinates 53.7019, -2.4783. | R-418: Darwen's average League home gate 1891-92, their first League season, 4,920 (Wikipedia 1891-92 Football League) against the 12,500 capacity staged here. Admission prices not found. | R-454: stevesfootballstats.uk lists 39 matches at Barley Bank 1888-93; highest crowd listed 10,000 (Darwen 3-5 Blackburn Rovers, League, 17 Oct 1891); 8,000 v Preston (1 Jan 1892) and 8,000 v Blackburn (2 Sep 1893); 1892-93 Division Two gates 1,000 to 6,000. Highest listed crowds only, below the staged 12,500 and the 14,000 friendly of 1882."
+  },
+  {
+    "id": "belfast-ymca-ground",
+    "name": "Belfast YMCA ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/YMCA_F.C._(Belfast)"
+    ],
+    "notes": "START-89: generated ground for belfast-ymca 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "builth-ground",
+    "name": "Builth ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Builth_Wells"
+    ],
+    "notes": "START-89: generated ground for builth 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "cambuslang-ground",
+    "name": "Cambuslang ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang_F.C."
+    ],
+    "notes": "START-89: generated ground for cambuslang 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "chillingham-road-heaton",
+    "name": "Chillingham Road",
+    "description": "Newcastle East End's ground in Heaton from 1884 to 1892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C."
+    ],
+    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "chirk-ground",
+    "name": "Chirk ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk_AAA_F.C."
+    ],
+    "notes": "START-89: generated ground for chirk 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "clapton-ground",
+    "name": "Clapton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton_F.C."
+    ],
+    "notes": "START-89: generated ground for clapton 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "clifton-grove-rotherham",
+    "name": "Clifton Grove",
+    "description": "Rotherham Town's ground from 1891, moved from nearby Clifton Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/Clifton_Grove"
+    ],
+    "notes": "Capacity not given. R-23: opened 26 September 1891 for a Midland League game v Grantham Rovers; highest League crowd 3,000 v Grimsby Town in 1893. Capacity, landlord and rent not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1891,
+    "capacity": 3000
+  },
+  {
+    "id": "cliftonville-ground",
+    "name": "Cliftonville ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+    ],
+    "notes": "START-89: generated ground for cliftonville 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "corinthians-ground",
+    "name": "Corinthians ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Corinthian_F.C."
+    ],
+    "notes": "START-89: generated ground for corinthians 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "cowlairs-ground",
+    "name": "Cowlairs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowlairs_F.C."
+    ],
+    "notes": "START-89: generated ground for cowlairs 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "derby-midland-ground",
+    "name": "Derby Midland ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+    ],
+    "notes": "START-89: generated ground for derby-midland 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "distillery-ground",
+    "name": "Distillery ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ],
+    "notes": "START-89: generated ground for distillery 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "faulkner-street",
+    "name": "Faulkner Street",
+    "opened": 1885,
+    "description": "Chester's first ground from the 1885 merger; the club left the Old Showground in 1899 (its Faulkner Street years are not dated further). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "R-35: opening 1885 = the club's formation; the page names Faulkner Street 'its initial home' and gives no capacity. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "hampden-park-1884",
+    "name": "Hampden Park (second)",
+    "opened": 1884,
+    "ownedByClub": false,
+    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "hibernian-ground",
+    "name": "Hibernian ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernian_F.C."
+    ],
+    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "john-o-gaunts",
+    "name": "John O'Gaunt's",
+    "opened": 1884,
+    "description": "Lincoln City's first ground, provided by the local brewer Robert Dawber, used 1884 to 1895 before the move to Sincil Bank. Capacity not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "notes": "R-07: Wikipedia's Sincil Bank page says only that Lincoln City played at John O'Gaunt's from the club's founding in 1884 until the move to Sincil Bank (opened 1895). Landlord, capacity and record not found (the dedicated page URL returned 404). R-23: Sincil Bank was built in 1894 and opened in 1895 (no figures for John O'Gaunt's). Sincil Bank itself is staged as sincil-bank. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "kilbirnie-ground",
+    "name": "Kilbirnie ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "leicester-fosse-ground",
+    "name": "Leicester Fosse ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    ],
+    "notes": "START-89: generated ground for leicester-fosse 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "linfield-ground",
+    "name": "Linfield ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linfield_F.C."
+    ],
+    "notes": "START-89: generated ground for linfield 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "lone-moor-road",
+    "name": "Lone Moor Road",
+    "description": "St Columb's Court's original ground in Derry; the club moved to Celtic Park in 1894-1900 and the Brandywell from 1900.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
+    ],
+    "notes": "R-38: opening year and capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "manor-ground-plumstead",
+    "name": "Manor Ground",
+    "opened": 1888,
+    "ownedByClub": true,
+    "description": "Arsenal's ground at Plumstead, south-east London, near the Ridgeway. Used 1888-90 as Royal Arsenal, left for the Invicta Ground in 1890 because of rent, and back from 1893 (Woolwich Arsenal's first League season) until 26 April 1913 (1-1 v Middlesbrough).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+    ],
+    "notes": "R-54: first match 30 March 1888, Royal Arsenal 3-0 Millwall Rovers. Wikipedia's infobox gives a capacity of 33,000 (a later figure, after 1904; not staged for 1893). The article says the club bought the ground with money raised by a share issue (limited company formed 1893); a main stand and banks of terracing; average attendance about 6,000 in 1893-94. Rent not given (the Invicta's owner raising the rent is why the club left it). Coordinates 51.4914, 0.0872. The Invicta Ground (1890-93, Plumstead) is not staged. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "merchiston-park",
+    "name": "Merchiston Park",
+    "opened": 1881,
+    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+    ],
+    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "molineux",
+    "name": "Molineux",
+    "opened": 1889,
+    "ownedByClub": false,
+    "description": "Wolverhampton Wanderers' home from 1889; the grounds were sold to the Northampton Brewery, which rented them to the club. First League match there 7 September 1889, a 2-0 win over Notts County before about 4,000. Replaces Dudley Road (1881-1889) for 1890-91.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "R-07: first League match 7 September 1889, 2-0 v Notts County before 4,000. Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves; Wolves bought the freehold in 1923. Capacity and early stands not given by Wikipedia. Coordinates 52.5903, -2.1303. | R-80: Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves (rent not given); freehold bought 1923, so ownedByClub false for 1895-1914. No stands, capacity or record for 1889-1914 on the page. | R-418: Wolves' average League home gate 1888-89 3,727 (at Dudley Road), 1889-90 5,530, 1890-91 5,845, 1891-92 4,850, 1892-93 5,520 (Wikipedia League season pages, the last four at Molineux). Admission prices and capacity not found. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "motherwell-ground",
+    "name": "Motherwell ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motherwell_F.C."
+    ],
+    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "newcastle-road",
+    "name": "Newcastle Road",
+    "description": "Sunderland's home ground from 1886 until 1898 (then Roker Park, opened 10 September 1898). Opening date not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Newcastle_Road_(stadium)",
+      "https://en.wikipedia.org/wiki/Newcastle_Road",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "opened": 1886,
+    "capacity": 15000,
+    "ownedByClub": false,
+    "notes": "R-07: first match a 3-3 friendly v Birtley on 10 April 1886; last League match 23 April 1898 (4-0 v Nottingham Forest). Capacity an estimate of 15,000, often exceeded; record 21,000 for the 1891 FA Cup tie v Everton (date not given). Land owned by the Thompson sisters (shipyard family): rent 15 pounds in the first year, 100 pounds by 1896; shipyard labourers helped build the stands. Coordinates 54.9190, -1.3867. | R-418: Sunderland's average League home gate: 1890-91 6,091 (Wikipedia Newcastle Road) against 5,950 (Wikipedia 1890-91 Football League, european-football-statistics table): the two pages disagree; 1891-92 8,225; 1892-93 7,815 (League season pages). Rent: GBP 15 first year (1886), GBP 100 by 1896 (Newcastle Road page). Admission prices not found. | R-451: Wikipedia (Newcastle Road): first home League game 13 September 1890, a defeat v Burnley (attendance not printed); stands built with help of labourers from the Thompson yards (no build dates printed); estimated capacity 15,000; record 21,000 for an 1891 FA Cup tie v Everton (date not printed); rent 15 pounds in the first year, 100 by 1896; final League game 23 April 1898 (4-0 v Nottingham Forest), club moved to Roker Park summer 1898."
+  },
+  {
+    "id": "newmilns-ground",
+    "name": "Newmilns ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newmilns"
+    ],
+    "notes": "START-89: generated ground for newmilns 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "north-road",
+    "name": "North Road",
+    "capacity": 15000,
+    "ownedByClub": false,
+    "description": "Newton Heath LYR's ground beside the railway yard, 1878-1893. The site belonged to Manchester Cathedral and was leased to the club through the Lancashire and Yorkshire Railway, which paid a nominal rent. The club bought two 1,000-seat grandstands in 1891; it was evicted in 1893 and moved to Bank Street, Clayton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C.",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://www.stevesfootballstats.uk/north_road_manchester.html"
+    ],
+    "notes": "Capacity about 12,000 originally (an estimate in the sources), about 15,000 after 1891. Opened year not staged: the club used the field from its founding in 1878, first recorded matches 1880. R-07: capacity about 12,000 originally, about 15,000 after two 1,000-seat grandstands were bought in 1891 (sold for 100 pounds when the club left in 1893). Record about 15,000 v Sunderland on 4 March 1893 (League); a friendly v Gorton Villa on 5 September 1889 drew a similar crowd. Landlord Manchester Cathedral; the railway company paid a nominal rent that the cathedral later raised (amount not found). First competitive match 27 October 1883. Coordinates 53.5036, -2.1989. | R-418: Newton Heath's average League home gate 1892-93 7,080 (Wikipedia 1892-93 Football League) at this ground in its first League season. Admission prices not found. | R-454: stevesfootballstats.uk lists 18 matches at North Road 1890-93; highest crowd listed 13,000 (Newton Heath 0-5 Sunderland, League, 4 Mar 1893), then 10,000 v Blackburn (5 Nov 1892), v Stoke (31 Mar 1893) and v Preston (1 Apr 1893); 1892-93 home gates 3,000 to 13,000; the three FA Cup ties carry no crowd. Highest listed crowds only, not a capacity or record. No opening, capacity or rent printed.",
+    "opened": 1878
+  },
+  {
+    "id": "old-carthusians-ground",
+    "name": "Old Carthusians ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
+    ],
+    "notes": "START-89: generated ground for old-carthusians 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "old-westminsters-ground",
+    "name": "Old Westminsters ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
+    ],
+    "notes": "START-89: generated ground for old-westminsters 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "oswestry-ground",
+    "name": "Oswestry ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
+    ],
+    "notes": "START-89: generated ground for oswestry 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "oxford-university-ground",
+    "name": "Oxford University ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
+    ],
+    "notes": "START-89: generated ground for oxford-university 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "partick-thistle-ground",
+    "name": "Partick Thistle ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+    ],
+    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rangers-ground",
+    "name": "Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rangers_F.C."
+    ],
+    "notes": "START-89: generated ground for rangers 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "renton-ground",
+    "name": "Renton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C."
+    ],
+    "notes": "START-89: generated ground for renton 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "ruthin-ground",
+    "name": "Ruthin ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup"
+    ],
+    "notes": "START-89: generated ground for ruthin 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "st-bernards-ground",
+    "name": "St Bernard's ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Bernard%27s_F.C."
+    ],
+    "notes": "START-89: generated ground for st-bernards 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "swifts-ground",
+    "name": "Swifts ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swifts_F.C."
+    ],
+    "notes": "START-89: generated ground for swifts 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "ulster-ground",
+    "name": "Ulster ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ulster_F.C."
+    ],
+    "notes": "START-89: generated ground for ulster 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wellingborough-grammar-school-ground",
+    "name": "Wellingborough Grammar School ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_School"
+    ],
+    "notes": "START-89: generated ground for wellingborough-grammar-school 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wynnstay-park",
+    "name": "Wynnstay Park",
+    "description": "Druids' home near Ruabon from 1878, on part of the Williams-Wynn estate, about forty years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C."
+    ],
+    "notes": "Capacity not given. Druids first played at Plasmadoc Park by permission of the MP George Hammond Whalley and lost it on his death in 1878. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  }
+]

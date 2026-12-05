@@ -8,6 +8,7 @@ import pytest
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import packcopy  # noqa: E402
 import validate  # noqa: E402
 
 ROOT = validate.DEFAULT_ROOT
@@ -34,7 +35,7 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
 @pytest.fixture
 def pack(tmp_path):
     dst = tmp_path / "gamedata"
-    shutil.copytree(ROOT, dst)
+    packcopy.copy_core(ROOT, dst)  # START-89: core only (shipped start-season packs point at core)
     shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
     return dst
 

@@ -206,6 +206,47 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * START-89: the season step offers 1888-89 and 1889-90 (two cards that fit at 1280x720 and 2560x1440); picking
+     * 1889-90 builds its world, so the club step lists that season's clubs (Preston first among them) and still fits.
+     */
+    @Test
+    void seasonStepOffers1889AndItsClubsFit() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            List<String> ids = new ArrayList<>();
+            for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
+                ids.add(o.season().getDataId());
+            }
+            assertEquals(List.of("1888-89", "1889-90"), ids);
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(0, false);
+                String where = size[0] + "x" + size[1] + " season step";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertEquals(2, grid.getChildren().size, where + ": a card per start season");
+            }
+            screen.pickSeasonAt(1);
+            assertEquals("1889-90", screen.choices().season().getDataId());
+            assertEquals("1889-90", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+            assertNotNull(screen.choices().season().getSeasonScripts(), "the picked season is the built one");
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step 1889-90";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertNotNull(grid.findActor("club:preston-north-end"), where + ": Preston can be picked");
+            }
+            screen.pickSeasonAt(0); // the next test meets the default world again
+            assertEquals("1888-89", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+        } finally {
+            screen.dispose();
+        }
+    }
+
     /** DESK-PRESET: the Your start step carries the desk dial (Secretary's desk first) and its why line, fitting */
     @Test
     void deskPresetDialFitsAndFollowsThePick() {

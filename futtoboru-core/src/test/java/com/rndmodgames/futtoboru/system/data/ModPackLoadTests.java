@@ -23,7 +23,7 @@ import org.junit.jupiter.api.io.TempDir;
  */
 class ModPackLoadTests {
 
-    private static final GameData CORE = GameData.loadDefault();
+    private static final GameData CORE = GameData.load(SeasonPackFixture.coreOnly()); // START-89: core only
 
     @TempDir
     Path mods;
@@ -52,7 +52,7 @@ class ModPackLoadTests {
 
     @Test
     void noModsFolderMeansCoreOnly() {
-        GameData data = GameData.load(new GameData.ClasspathSource("gamedata"), mods.resolve("absent").toFile());
+        GameData data = GameData.load(SeasonPackFixture.coreOnly(), mods.resolve("absent").toFile());
         assertEquals(List.of("core"), data.getPacks());
         assertEquals(CORE.getReport().getErrors(), data.getReport().getErrors());
         assertNull(GameData.getModsFolder(), "tests never read the machine's mods folder");
@@ -148,7 +148,7 @@ class ModPackLoadTests {
     }
 
     private GameData load() {
-        return GameData.load(new GameData.ClasspathSource("gamedata"), mods.toFile());
+        return GameData.load(SeasonPackFixture.coreOnly(), mods.toFile());
     }
 
     private static void assertSkipped(GameData data, String pack, String why) {

@@ -602,6 +602,8 @@ public class GameData {
     private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
+    /** START-89: the start season picked at New Game or read from a save ({@link #useStartSeason}); null = default */
+    private volatile String chosenStartSeason;
     /** H-05: text entries read, waiting for their keys to be resolved. */
     private final List<PendingText> pendingTexts = new ArrayList<>();
     /** H-05: language -> kind (club, person) -> canonical id -> text. */
@@ -907,6 +909,42 @@ public class GameData {
         return any;
     }
 
+    /**
+     * START-89: the declared start seasons that have a live {@code season.json} (what New Game's season step offers),
+     * in load order.
+     */
+    public List<String> startableSeasons() {
+        List<String> out = new ArrayList<>();
+        for (String id : startSeasons) {
+            DataRecord r = get(SEASON, id);
+            if (r != null && !out.contains(r.id())) {
+                out.add(r.id());
+            }
+        }
+        return out;
+    }
+
+    /** START-89: true when {@code id} is a declared start season with a live {@code season.json} (case ignored) */
+    public boolean isStartSeason(String id) {
+        if (id == null) {
+            return false;
+        }
+        for (String s : startableSeasons()) {
+            if (s.equalsIgnoreCase(id)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * START-89: the start season the next database build uses ({@link #startSeason()}); null, or a season that is
+     * not a declared start season, = the default (the first declared one).
+     */
+    public void useStartSeason(String id) {
+        chosenStartSeason = id;
+    }
+
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order */
     public List<String> getStartSeasons() {
         return Collections.unmodifiableList(startSeasons);
@@ -920,6 +958,13 @@ public class GameData {
      */
     public String startSeason() {
         List<DataRecord> seasons = all(SEASON);
+        if (chosenStartSeason != null && isStartSeason(chosenStartSeason)) {
+            for (DataRecord r : seasons) {
+                if (r.id().equalsIgnoreCase(chosenStartSeason)) {
+                    return r.id();
+                }
+            }
+        }
         for (String id : startSeasons) {
             for (DataRecord r : seasons) {
                 if (r.id().equalsIgnoreCase(id)) {

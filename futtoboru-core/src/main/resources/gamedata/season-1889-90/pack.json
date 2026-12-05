@@ -1,0 +1,25 @@
+{
+  "id": "season-1889-90",
+  "name": "Season 1889-90 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1889-90"
+  ],
+  "startSeasons": [
+    "1889-90"
+  ],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1889-90/contracts.json",
+    "seasons/1889-90/economy.json",
+    "seasons/1889-90/history.json",
+    "seasons/1889-90/season.json",
+    "seasons/1889-90/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

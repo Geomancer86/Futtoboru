@@ -1,0 +1,388 @@
+{
+  "club": {
+    "arbroath": {
+      "hook": "Los Red Lichties",
+      "history": [
+        "El Arbroath se fundó el 1 de julio de 1878 y ganó la primera Forfarshire Cup en 1883. El 12 de septiembre de 1885 venció 36-0 al Bon Accord en la Copa de Escocia, aún la mayor victoria del fútbol de primer nivel. Jugaba en Gayfield y vestía de granate. El portero Ned Doig defendió la portería de Escocia contra Irlanda en marzo de 1889."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arbroath_F.C."
+      ]
+    },
+    "bangor": {
+      "hook": "El equipo del norte de Gales que ganó la Copa de Gales en 1889 con un gol en el último cuarto de hora.",
+      "history": [
+        "El Bangor se fundó en 1876 y jugaba en Maes-y-Dref, en el barrio de Hirael, un campo del que se quejaban los equipos visitantes. En 1888-89 ganó la Copa de Gales, venciendo 7-0 al St Asaph, 4-1 al Ruthin, 3-2 al Wrexham en la semifinal en Chester y 2-1 al Northwich Victoria en la final en el Racecourse el 22 de abril de 1889.",
+        "Cuatro hombres del Bangor jugaron con Gales ese año: Hughes, R. O. Jones, William Lewis y Leary."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bangor_City_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup"
+      ]
+    },
+    "belfast-ymca": {
+      "hook": "Un equipo de la Asociación Cristiana de Jóvenes de Belfast que renunció en la Navidad de 1891.",
+      "history": [
+        "El equipo de la YMCA se formó en 1883. Jugó en la Irish League solo en 1891-92 y sumó un punto.",
+        "Renunció el 19 de diciembre de 1891 y se disolvió en 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/YMCA_F.C._(Belfast)",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+      ]
+    },
+    "builth": {
+      "hook": "Builth: un equipo del centro de Gales con un delantero internacional.",
+      "history": [
+        "Builth, en Breconshire, envió al delantero Edmund Gwynne Howell a la selección de Gales en 1890 y 1891, con tres goles en sus partidos. No se ha hallado historia del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Builth_Wells"
+      ]
+    },
+    "chester": {
+      "hook": "Chester: una fusión de 1885 que ingresó en The Combination en 1890.",
+      "history": [
+        "El Chester FC se formó en agosto de 1885 por la fusión del Chester Rovers y el Old King's Scholars, y jugó en Faulkner Street. Sus primeros años fueron de amistosos y alguna eliminatoria de copa; en 1890 ingresó en The Combination. Tres de sus hombres fueron internacionales con Gales en 1890-91: Bob Lee Roberts, Sam Jones y Ben Lewis."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chester_City_F.C."
+      ]
+    },
+    "chirk": {
+      "hook": "Un pueblo minero y de castillo en la frontera que ganó la Copa de Gales cuatro veces en seis años.",
+      "history": [
+        "El Chirk AAA se formó en 1876, el año de la propia asociación galesa, con obreros del castillo de Chirk y de la mina Black Park. Jugó amistosos hasta octubre de 1877 y entonces entró en la Copa de Gales.",
+        "Ganó la copa en 1887 y 1888 y de nuevo en 1890, al vencer 1-0 al Wrexham en el Racecourse, y en 1892, al vencer 2-1 al Westminster Rovers. El pueblo aportó veinte hombres a la selección de Gales; en estos años, Billy Owen, Peter Griffiths, Jack Mates, Joe Davies y William Egan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chirk_AAA_F.C.",
+        "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      ]
+    },
+    "clapton": {
+      "hook": "Un club amateur de Hackney Downs que se quedó con el campo de Spotted Dog y viajó a Amberes en 1890.",
+      "history": [
+        "El Clapton nació en 1877 como Downs Football Club en Hackney Downs y tomó el nombre de Clapton un año después. Tras pasar por North Millfield y otros campos, se instaló en 1887 en el Old Spotted Dog Ground, en Forest Gate, que inauguró con un empate 1-1 ante el Old Carthusians el 29 de septiembre de 1888.",
+        "Entró en la FA Cup en 1888-89 y ganó la London Senior Cup y la Middlesex Senior Cup esa temporada. En 1890 fue el primer club británico en jugar en el continente, al vencer 7-0 a un equipo belga en Amberes.",
+        "No jugó en ninguna liga hasta que empezó la Southern League en 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clapton_F.C."
+      ]
+    },
+    "cliftonville": {
+      "hook": "El club más antiguo de Irlanda, fundado por John McAlery en 1879.",
+      "history": [
+        "El Cliftonville se fundó el 20 de septiembre de 1879 por John McAlery; su primer partido registrado fue una derrota 2-1 ante los Quidnunces el 29 de septiembre de 1879. McAlery fue una figura clave en la creación de la Asociación Irlandesa de Fútbol en 1880, y el Cliftonville perdió la primera final de la Copa de Irlanda, 1-0 ante el Moyola Park, el 9 de abril de 1881.",
+        "Ganó la Copa de Irlanda de 1882-83 (5-0 al Ulster) y juega en Solitude desde 1890. El primer presidente de la Liga Irlandesa, M. McNeice, era del club (14 de marzo de 1890), y en 1891 el Cliftonville fue el primer club irlandés en usar focos.",
+        "Ganó la liga en 1905-06 (compartida) y 1909-10 y esperó 88 años hasta el título de 1997-98; ganó la Floodlit Cup en 1996 y el Antrim Shield en 1997. En 1999 se canceló la final de la Copa de Irlanda por un jugador inelegible y se dio la copa al Portadown."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cliftonville_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League",
+        "https://en.wikipedia.org/wiki/Irish_Cup"
+      ]
+    },
+    "corinthians": {
+      "hook": "Los amateurs por excelencia: el club londinense que nutrió a la selección inglesa y jamás entró en una copa.",
+      "history": [
+        "El Corinthian FC se fundó en Londres el 28 de septiembre de 1882 por N. L. Jackson, secretario adjunto de la FA, para reunir a los mejores aficionados. Sus estatutos le prohibían disputar copas o premios, así que solo jugaba amistosos y partidos benéficos, y evitaba los sábados para que sus hombres pudieran seguir jugando en sus clubes.",
+        "A finales de la década de 1880 la mayoría de las internacionalidades inglesas fueron para corinthians: Moon, los hermanos Walters, Dewhurst, Lindley, Daft, Dunn y muchos más llevaban su nombre junto al de su club. No tenía campo propio y pedía prestados terrenos en Londres."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Corinthian_F.C."
+      ]
+    },
+    "darwen": {
+      "hook": "Una ciudad algodonera de Lancashire que perdió por un solo voto el duodécimo puesto de la Liga y encontró su sitio en la Alliance.",
+      "history": [
+        "El Darwen nació en 1870 como club de fútbol y críquet por iniciativa de un vecino y los hijos del dueño de una fábrica de algodón, y se pasó al fútbol asociación en 1875. Jugaba en Barley Bank, el campo del club de críquet, con el terreno de fútbol en una esquina. Se le atribuye al campo el primer partido con luz artificial de Lancashire, en 1878.",
+        "Cuando se formó la Football League en 1888, el Darwen perdió por un voto frente al Accrington la última plaza. En 1889 ingresó en la Football Alliance, donde pasó tres temporadas discretas. Fue elegido para la Liga en 1891, acabó último y descendió cuando se creó la Segunda División.",
+        "El Darwen fue socio fundador de la Football Alliance y acabó sexto de doce con 22 puntos en 22 partidos, con 70 goles a favor y 75 en contra. Al terminar la temporada pidió una plaza en la Liga junto con otros cuatro clubes de la Alliance, y fue rechazado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+        "https://en.wikipedia.org/wiki/Barley_Bank",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ]
+    },
+    "derby-midland": {
+      "hook": "El equipo propio del Midland Railway, subcampeón de la primera Midland League y desaparecido a los dos años.",
+      "history": [
+        "El Derby Midland se formó en 1881 como equipo de los talleres del Midland Railway y jugaba en Midland Station, en Derby. Participó en la FA Cup desde 1883-84, con una carrera hasta los octavos de final en 1889-90 que terminó con un 2-1 en Bootle.",
+        "Estuvo en The Combination de 1888-89 y fue socio fundador de la Midland League en 1889, acabando segundo por detrás del Lincoln City en 1889-90 y cuarto en 1890-91. También ganó la Derbyshire Senior Cup en 1889-90.",
+        "En 1891 la compañía ferroviaria dejó de emplear futbolistas profesionales. El comité planeó una fusión con el Derby County, pero la Midland League se negó a admitir lo que habría sido un segundo equipo, y el club se acabó."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Derby_Midland_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "distillery": {
+      "hook": "El club de la destilería Dunville, pionero de los focos.",
+      "history": [
+        "El Distillery se formó en noviembre de 1880 por socios del V. R. Distillery Cricket Club, de la destilería de whisky Dunville de Belfast, para jugar en invierno. Jugó en Daisy Hill (1880-82), Broadway (1882-87) y desde 1887 en Grosvenor Park, y ganó tres Copas de Irlanda seguidas desde 1883-84.",
+        "Miembro fundador de la Irish League en 1890, ganó la liga en 1895-96, 1898-99, 1900-01, 1902-03, 1905-06 (compartida) y 1962-63, y doce Copas de Irlanda en total. El 30 de diciembre de 1952 jugó el primer partido completo con luz artificial de Irlanda, contra el Burnley, y el 24 de diciembre de 1953 el primer partido de liga con focos de las islas británicas.",
+        "Perdió 8-3 en el global ante el Benfica en la Copa de Europa 1963-64, dejó Grosvenor Park en 1971 tras un incendio, se mudó al New Grosvenor Stadium de Ballyskeagh en 1980 y pasó a llamarse Lisburn Distillery en 1999."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+      ]
+    },
+    "druids": {
+      "hook": "El club de Ruabon que ganó la Copa de Gales cinco veces y luego no pudo seguir al juego hacia el profesionalismo.",
+      "history": [
+        "El Druids empezó en octubre de 1872 como Ruabon Rovers, pasó a ser Plasmadoc y tomó el nombre de Druids en 1876. Jugó en Plasmadoc Park hasta la muerte del diputado que lo cedía en 1878, luego en Wynnstay Park, en la finca de los Williams-Wynn, y ganó la Copa de Gales en 1880, 1881, 1882, 1885 y 1886.",
+        "El profesionalismo lo desangró: se fusionó con el Ruabon Wanderers en 1888 y, después de 1887-88, no volvió a llegar a la primera ronda de la FA Cup. En 1890-91 ganó la Welsh Senior League, su primer título de liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Druids_F.C."
+      ]
+    },
+    "dumbarton-athletic": {
+      "hook": "El otro club de Dumbarton",
+      "history": [
+        "El Dumbarton Athletic se fundó en 1881, quizá entre los obreros del astillero Denny, y jugaba en St James' Park, en Glasgow Road. Su mejor Copa de Escocia llegó a cuartos de final en 1888-89, y Alex Latta jugó con Escocia contra Inglaterra ese abril. El 8 de agosto de 1889 el club se unió a su vecino mayor, el Dumbarton, que asumió sus deudas de 168 libras."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumbarton_Athletic_F.C."
+      ]
+    },
+    "east-stirlingshire": {
+      "hook": "La Shire: cricketistas de Bainsford que ganaron cuatro veces seguidas la Stirlingshire Cup.",
+      "history": [
+        "El East Stirlingshire nació como Bainsford Britannia, equipo de fútbol del club de cricket Bainsford Bluebonnets de Falkirk, y adoptó su nombre en 1881. Ganó las cuatro primeras Stirlingshire Cup, con un 9-0 al Falkirk en 1888, y llegó a cuartos de la Copa de Escocia en 1888-89 y 1890-91. Excluido de la Liga escocesa, jugó en ligas regionales hasta 1900. Dio a Gales al medio Humphrey Jones y a Escocia a Archibald Ritchie en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+      ]
+    },
+    "kilbirnie": {
+      "hook": "Kilbirnie: el club ayrshire de Frank Watt.",
+      "history": [
+        "Kilbirnie, en el norte de Ayrshire, era el club de Frank Watt, que fue internacional con Escocia en 1889, 1890 y 1891 y más tarde jugó en el Queen's Park y el Rangers. Poco más se sabe del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kilbirnie"
+      ]
+    },
+    "leith-athletic": {
+      "hook": "Un club del puerto de Leith que ocupó el lugar del Cowlairs.",
+      "history": [
+        "El Leith Athletic se fundó en 1887 y fue elegido para la Liga en 1891 en lugar del Cowlairs.",
+        "Acabó cuarto de doce en 1891-92 con 25 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leith_Athletic_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "lincoln-city": {
+      "hook": "Los aficionados de Lincoln se hicieron profesionales y dieron el paso a la Alliance.",
+      "history": [
+        "El Lincoln City se formó en 1884 tras la disolución del Lincoln Rovers y jugaba en John O'Gaunt's, un campo cedido por el cervecero Robert Dawber.",
+        "Se hizo profesional en 1891-92 e ingresó en la Football Alliance, acabando noveno con 17 puntos. En 1892 fue socio fundador de la Segunda División de la Liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      ]
+    },
+    "motherwell": {
+      "hook": "Los Steelmen: Glencairn y Alpha se fusionaron en un pub de Merry Street en 1886.",
+      "history": [
+        "El Motherwell se formó el 17 de mayo de 1886 cuando Glencairn y Alpha acordaron fusionarse en el pub de Baillie, en Merry Street; debutó con un 3-2 al Hamilton Academical. A veces los partidos empezaban con menos jugadores porque llegaban tarde de las acerías.",
+        "El club se hizo profesional el 5 de agosto de 1893 y fue elegido para la Liga. Jugo en Roman Road y Dalziel Park antes de instalarse en Fir Park, en terrenos de Lord Hamilton de Dalzell, en 1895 o 1896, y en 1913 cambió el azul por el granate y ambar, los colores de carreras de ese lord. John 'Sailor' Hunter fue entrenador desde 1911."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Motherwell_F.C.",
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ]
+    },
+    "newcastle-west-end": {
+      "hook": "Los primeros inquilinos de St James' Park, liquidados en 1892 tras perder a sus jugadores ante el East End.",
+      "history": [
+        "El Newcastle West End empezó en agosto de 1882 como sección de fútbol del West End Cricket Club, jugó primero en Town Moor y desde 1885 en St James' Park.",
+        "Fue fundador de la Northern League y acabó segundo en 1889-90, igualado a puntos con el campeón. La pérdida de Tom Watson ante el East End lo debilitó, y se disolvió en 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+        "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+      ]
+    },
+    "newmilns": {
+      "hook": "Newmilns: el club de Hughie Wilson en el valle del Irvine",
+      "history": [
+        "El Newmilns, pueblo textil del valle del Irvine en Ayrshire, fue el club de Hughie Wilson, que ganó su primera internacionalidad con Escocia desde allí, contra Gales en marzo de 1890, y después fichó por el Sunderland. Poco más se sabe del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newmilns"
+      ]
+    },
+    "newton-heath": {
+      "hook": "El club de los talleres de vagones del ferrocarril de un suburbio de Manchester, un peldaño por debajo de la Liga.",
+      "history": [
+        "El Newton Heath LYR se formó el 5 de marzo de 1878 en el departamento de Carruajes y Vagones del depósito del Lancashire and Yorkshire Railway. Jugaba en North Road, junto a la playa de vías, en un campo que pertenecía a la catedral de Manchester y se arrendaba a través de la compañía ferroviaria.",
+        "Fue miembro de The Combination en 1888-89 y uno de los doce clubes de la Football Alliance la temporada siguiente. En 1892 el club quitaría \"LYR\" de su nombre y algún día sería el Manchester United, pero eso quedaba muy lejos.",
+        "El Newton Heath jugó la primera temporada de la Alliance en North Road y acabó octavo de doce con 20 puntos en 22 partidos, con 40 goles a favor y 44 en contra. En verano pidió una plaza en la Liga junto con otros cuatro clubes de la Alliance, y fue rechazado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ]
+    },
+    "oswestry": {
+      "hook": "Un club de críquet de la frontera y el primer ganador inglés de la Copa de Gales.",
+      "history": [
+        "El Oswestry se formó a partir del club de críquet el 4 de septiembre de 1875 y jugaba en el Cricket Ground. En 1884 ganó la Copa de Gales tras un empate sin goles y una repetición por 1-0 ante el Druids en Wrexham, el primer club inglés en lograrlo, y en 1885 perdió la final ante el Druids en la prórroga.",
+        "Llewelyn Kenrick y Seth Powell jugaron en el club. La página de Wikipedia dice que el club se disolvió en 1891, para ser sucedido por el Oswestry United; los sorteos de la Copa de Gales de 1890-91 y 1891-92 aún llevan el nombre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
+      ]
+    },
+    "oxford-university": {
+      "hook": "Los universitarios que ganaron la Copa FA de 1874.",
+      "history": [
+        "El Oxford University AFC se formó el 9 de noviembre de 1871. Ganó la Copa FA en 1874, 2-0 a los Royal Engineers, y perdió las finales de 1873, 1877 y 1880, tras la cual dejó la competición.",
+        "Su partido anual contra Cambridge comenzó el 30 de marzo de 1874. En 1889-91 hombres de Oxford como Currey, Jackson y Wilkinson aún lograron internacionalidades con Inglaterra, normalmente también como corinthians."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
+      ]
+    },
+    "partick-thistle": {
+      "hook": "Los Jags de Maryhill: un equipo en el borde de Glasgow, fuera de la Liga.",
+      "history": [
+        "El Partick Thistle se formó en 1876 en Partick, entonces un burgo independiente junto a Glasgow, y jugó su primer partido conocido en Overnewton Park. En sus primeros años el club cambió de campo una y otra vez y quedó fuera de la nueva Liga escocesa de 1890; en 1891 ingresó en la Scottish Football Alliance. Sus jugadores siguieron siendo internacionales: William Paul jugó con Escocia contra Gales en 1889 y 1890, y John McCorkindale en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+      ]
+    },
+    "queen-of-the-south-wanderers": {
+      "hook": "El club de Dumfries expulsado por la Federación Escocesa por profesionalismo en 1889.",
+      "history": [
+        "El Queen of the South Wanderers se fundó en Dumfries en 1876 y jugó en Nunholm, Caledonian Park y, desde 1887, Cresswell Park. Su veterano David Calderhead jugó con Escocia contra Irlanda el 9 de marzo de 1889.",
+        "Ese mismo año la Federación Escocesa expulsó al club, su junta y a dos jugadores por profesionalismo, y se disolvió. Un nuevo club, el Leafield Swifts, tomó más tarde el nombre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
+      ]
+    },
+    "queens-park": {
+      "hook": "El club más antiguo de Escocia, estrictamente amateur, la casa de Hampden.",
+      "history": [
+        "El Queen's Park se fundó el 9 de julio de 1867 en el 3 de Eglinton Terrace, Glasgow, y tomó su nombre, por un solo voto, del parque recreativo Queen's Park de Crosshill. Viste camiseta a aros blancos y negros desde 1873 y ganó diez veces la Copa de Escocia (1874-76, 1880-82, 1884, 1886, 1890, 1893), además de las finales de la Copa FA de 1884 y 1885.",
+        "El club fue y siguió siendo estrictamente amateur (lema 'Ludere causa ludendi'), así que rechazó la Liga Escocesa de 1890 y jugó solo copas y amistosos. Sus hombres formaban el núcleo de Escocia: trece lograron internacionalidades en el Home Championship 1888-92. Su segundo Hampden Park se abrió en octubre de 1884."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
+      ]
+    },
+    "rotherham-town": {
+      "hook": "El club de Arthur Wharton y campeón de la Midland League de 1891-92.",
+      "history": [
+        "El Rotherham Town empezó en 1878 como Lunar Rovers y pasó a ser Rotherham Town tras cambiar de nombre. Fue fundador de la Midland League en 1889 y se mudó a Clifton Grove en 1891.",
+        "El portero Arthur Wharton jugó en él desde 1889. Ganó la Midland League en 1891-92 con 27 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "sheffield-united": {
+      "hook": "El equipo de fútbol de un club de críquet, iniciado en un hotel en marzo de 1889 y en la Liga tres años después.",
+      "history": [
+        "El Sheffield United se fundó el 22 de marzo de 1889 en el Adelphi Hotel por Charles Clegg, como sección de fútbol del Sheffield United Cricket Club, formado en 1854. Jugaba en Bramall Lane, terreno que el club de críquet había arrendado al duque de Norfolk en 1855.",
+        "En sus primeras temporadas jugó en la Midland League, acabando quinto en 1890-91, y luego en la Northern League, donde fue tercero en 1891-92 como miembro nuevo. Después fue invitado a ser socio fundador de la Segunda División de la Football League en 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html",
+        "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League"
+      ]
+    },
+    "shrewsbury-town": {
+      "hook": "Un club inglés que ganó la Copa de Gales en 1891 en Oswestry.",
+      "history": [
+        "El Shrewsbury Town se formó en 1886 tras la desaparición del Shropshire Wanderers, y jugó en el Racecourse de Monkmoor, luego en Ambler's Field, en Copthorne, desde 1889. Fue socio fundador de la Shropshire and District League en 1890-91.",
+        "Esa temporada ganó la Copa de Gales, venciendo al Builth, al Oswestry, 5-0 al Mold en la semifinal y 5-2 al Wrexham en la final en el Oswestry Cricket Field el lunes de Pascua, 30 de marzo de 1891. En febrero de 1890 había vencido 18-0 al Wellington Town, con ocho goles de Bowdler."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C.",
+        "https://www.rsssf.org/tablesw/wal1891.html"
+      ]
+    },
+    "st-bernards": {
+      "hook": "Un club de Edimburgo nacido de una fusión, dejado fuera de la primera Liga.",
+      "history": [
+        "El St Bernard's se formó en 1878 por la fusión del United FC y un club de rugby del mismo nombre. No fue elegido para la Liga en 1890.",
+        "Ese año la SFA lo expulsó por profesionalismo encubierto, y el Renton fue castigado por jugar contra él bajo otro nombre. Volvió a la SFA en 1892 y jugó en la Scottish Alliance."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Bernard%27s_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/Scottish_Football_Alliance"
+      ]
+    },
+    "st-columbs-court": {
+      "hook": "St Columb's Court de Derry",
+      "history": [
+        "El St Columb's Court se formó en Derry en 1886, se afilió a la federación irlandesa en 1888 y jugaba de rojo en su campo de Lone Moor Road. James Wilton fue internacional con Irlanda desde el club en 1889 y 1890, y Robert Stewart en 1890. El Court ganó la Copa del Condado de Londonderry en 1890-91 y 1891-92."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
+      ]
+    },
+    "sunderland": {
+      "hook": "Un club de maestros del río Wear, incorporado a la Liga en la tercera temporada en lugar del Stoke.",
+      "history": [
+        "El Sunderland nació en octubre de 1879 como Sunderland and District Teachers, fundado por el maestro James Allan; el propio club fecha su creación formal el 25 de septiembre de 1880. Desde 1886 jugó en Newcastle Road.",
+        "En 1890 la Liga no reeligió al Stoke y el Sunderland fue votado para la tercera temporada. Acabó séptimo en 1890-91 con 23 puntos, tras una deducción de dos. Su plantilla de circunstancias se apoyó mucho en escoceses como el portero Ned Doig, llegado del Blackburn Rovers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
+    },
+    "ulster": {
+      "hook": "El club de Ballynafeigh, en Belfast, dos veces subcampeón por detrás del Linfield.",
+      "history": [
+        "El Ulster nació en 1877 como club de rugby del Ulster Cricket Club y pasó al fútbol asociación en 1882-83. Ganó la Copa de Irlanda en 1886-87.",
+        "Como socio fundador de la Irish League fue subcampeón tanto en 1890-91 como en 1891-92."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ulster_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+      ]
+    },
+    "wellingborough-grammar-school": {
+      "hook": "Un maestro de Wellingborough",
+      "history": [
+        "El Wellingborough Grammar School, en Northamptonshire, era donde enseñaba John Challen. Jugó con Gales contra Inglaterra en Wrexham en marzo de 1890, anotado como miembro del personal del colegio, y también jugó con los Corinthians. No se sabe nada de un equipo del colegio o del profesorado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wellingborough_School"
+      ]
+    },
+    "wynnstay": {
+      "hook": "Wynnstay: un nombre de Ruabon en una alineación",
+      "history": [
+        "Wynnstay es el nombre que figura junto al lateral William P. Jones en el equipo de Gales que perdió 5-0 ante Escocia en Paisley en marzo de 1890. Toma su nombre de la finca de Wynnstay, en Ruabon, donde jugaba el Druids. No se sabe nada más del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Druids_F.C."
+      ]
+    }
+  }
+}

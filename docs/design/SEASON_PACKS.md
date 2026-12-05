@@ -95,7 +95,13 @@ data, real members and all. Two more hard-codes: `findUpcomingEdition` matches t
 | Cup exemptions name a club now outside the world's top | the rule uses the save's last cup and table, not the real list |
 
 ## 6. Pending decisions
-**D-2 Start seasons at 1.0.**
+**D-2 Start seasons at 1.0.** **START-89 (producer 4 Dec): B for 1889-90.** The classpath pack `gamedata/season-1889-90/`
+(listed in `index.txt`, `startSeasons: ["1889-90"]`, ids block 800 000) is built from staging by
+`python tools/data/build_start_pack.py --season 1889-90` (staged squads + the clubs, grounds and men core lacks;
+short squads topped up to 11 with `generated` men, D65; missing grounds/capacities generated, D67; contracts and
+economy carried from 1888-89 as placeholders). New Game lists every declared start season; picking one rebuilds the
+database for it (`DatabaseLoader.chooseStartSeason`, `GameData.useStartSeason`); a save rebuilds for the season of its
+`gameStartDate`. Core stays 1888-89 only; PACK-89 retires the pack when it promotes the season into core.
 - **A (rec): 1888-89 only.** `startSeasons: ["1888-89"]`. Later packs need only rules, the newcomer listing, clubs and
   reference; thin squads (1889-90 has 5 empty) cost nothing in play. LOAD-02 stays small (start state = 1888-89).
   `WorldOptions.nonDefaultSeason` is never true; one save fixture line; the playtest script stays one path.

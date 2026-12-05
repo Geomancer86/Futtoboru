@@ -35,7 +35,7 @@ public final class ModPacks {
 
     /** The shipped data plus the fixture mods folder. */
     public static GameData load() {
-        return GameData.load(new GameData.ClasspathSource("gamedata"), folder());
+        return GameData.load(SeasonPackFixture.coreOnly(), folder());
     }
 
     /** Copies the fixture pack folder to {@code mods/<name>} (a new mods folder under {@code dir}) */

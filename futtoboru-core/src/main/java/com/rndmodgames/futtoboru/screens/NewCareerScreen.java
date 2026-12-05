@@ -219,6 +219,24 @@ public class NewCareerScreen implements Screen {
 
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
+        // START-89: a start season the database is not built for builds its world now (its clubs for the next steps)
+        Season built = builder.useSeason(season);
+        if (built != season) {
+            for (int i = 0; i < seasons.size(); i++) {
+                SeasonOption o = seasons.get(i);
+                if (o.season() == season) {
+                    seasons.set(i, new SeasonOption(built, o.name(), o.description(), o.startDate(), o.urlSource(),
+                            o.countries(), o.research()));
+                }
+            }
+            Profession p = choices.profession();
+            if (p != null && p.getDataId() != null) {
+                Profession fresh = game.getSession().database().getProfessionByDataId(p.getDataId());
+                choices.profession(fresh != null ? fresh : p);
+            }
+            choices.club(null);
+        }
+        season = built;
         choices.season(season);
         countries = builder.countries(season);
         List<Country> selected = new ArrayList<>();
@@ -675,6 +693,19 @@ public class NewCareerScreen implements Screen {
         }
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
+        }
+    }
+
+    /** START-89: the season cards in order (what the season step shows) */
+    List<SeasonOption> seasonOptions() {
+        return seasons;
+    }
+
+    /** START-89: a season card clicked (its world is built when the database holds another season) */
+    void pickSeasonAt(int index) {
+        SeasonOption option = seasons.get(index);
+        if (option.season() != choices.season()) {
+            pickSeason(option.season());
         }
     }
 
