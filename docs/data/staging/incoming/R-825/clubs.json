@@ -1,0 +1,26 @@
+[
+  {
+    "id": "maranhao-sao-paulo",
+    "name": "Maranhao",
+    "fullName": "Maranhao (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ],
+    "notes": "R-825: 1915 LPF Paulista club (12 matches, 5 points; table and rows only)."
+  },
+  {
+    "id": "vicentino-sao-paulo",
+    "name": "Vicentino",
+    "fullName": "Vicentino (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1915_(LPF)",
+      "http://www.rsssfbrasil.com/tablessz/sp1915.htm"
+    ],
+    "notes": "R-825: 1915 LPF Paulista club (12 matches, 5 points; table and rows only)."
+  }
+]
