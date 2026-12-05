@@ -1,0 +1,50 @@
+{
+  "id": "1916-17",
+  "name": "1916-17 Season",
+  "description": "The 1916-17 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1916-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablese/eng17.html",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+  ],
+  "countries": [
+    "england",
+    "scotland",
+    "ireland"
+  ],
+  "editions": [
+    {
+      "id": "scottish-league-1916-17",
+      "competition": "scottish-league",
+      "name": "1916-17 Scottish League Division One",
+      "participants": [
+        "celtic",
+        "greenock-morton",
+        "rangers",
+        "airdrieonians",
+        "third-lanark",
+        "kilmarnock",
+        "st-mirren",
+        "motherwell",
+        "dumbarton",
+        "partick-thistle",
+        "hamilton-academical",
+        "clyde",
+        "falkirk",
+        "heart-of-midlothian",
+        "ayr-united",
+        "dundee",
+        "hibernian",
+        "queens-park",
+        "raith-rovers",
+        "aberdeen"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League"
+      ],
+      "notes": "R-566: Scottish League Division One 1916-17, final table (W D L GF GA as printed; played and points computed, the page prints neither). The 20/18-club grid in docs/data/scottish_results_1916-17.csv reproduces every row in code (20 clubs)."
+    }
+  ]
+}

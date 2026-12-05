@@ -259,9 +259,16 @@ def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
             and (d / "season.json").exists()]
 
 
+# PACK-19: Leeds City was expelled after 8 games of 1919-20 and Port Vale took over its fixtures and record (the
+# sourced table credits Port Vale with all 42, league_table_1919-20_second.csv); the edition lists Port Vale
+TAKEOVER = {"football-league-second-1919-20": {"leeds-city": "burslem-port-vale"}}
+
+
 def season_results(season: str, root: Path, editions: set) -> list:
     """The season's real results (reference, D17) from the docs/data CSVs in results_csv_to_json's shape: the League
-    (one file, or `_first` + `_second` divisions) and the cup's proper rounds; only editions the season declares."""
+    (one file, or `_first` + `_second` divisions) and the cup's proper rounds; only editions the season declares.
+    A club that took over another's fixtures and record mid-season (TAKEOVER) is credited with its matches, as the
+    season's sourced table does."""
     import csv
     import results_csv_to_json as rc
     aliases = (_read(root / "core" / "aliases.json") or {}).get("club", {})
@@ -281,7 +288,13 @@ def season_results(season: str, root: Path, editions: set) -> list:
         if any(not r["date"] and r["home_goals"] != "" for r in rows):
             print(f"note: {name} has played matches without a date; {edition} results left out")
             continue
-        out += [rc.record(r, edition, aliases, cup) for r in rows]
+        recs = [rc.record(r, edition, aliases, cup) for r in rows]
+        for old, new in TAKEOVER.get(edition, {}).items():
+            for r in recs:
+                for side in ("home", "away"):
+                    if r[side] == old:
+                        r[side] = new
+        out += recs
     return out
 
 
@@ -365,6 +378,10 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
                                f"editions and real results are reference only (D17).")
         for k in ("calendar", "scripts"):  # history seasons give no rules: careers keep the calendars they had
             hrec.pop(k, None)
+        # PACK-19: a history season brings no new competition (the 1915-19 wartime regional leagues): every loaded
+        # competition joins each career's lists, so their editions stay out and their tables live in history.json
+        own = have["competition"] | need["competition"]
+        hrec["editions"] = [ed for ed in hrec.get("editions", []) if ed.get("competition") in own]
         hist_recs[hs] = (hrec, _read(hdir / "history.json"))
         for ed in hrec.get("editions", []):
             need["competition"].add(ed.get("competition"))

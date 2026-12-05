@@ -6,14 +6,35 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-09-03,gainsborough-trinity,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-09-03,leeds-city,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-09-03,leicester-fosse,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1910-09-03,bradford-park-avenue,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-03,huddersfield-town,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-03,stockport-county,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-09-05,burnley,glossop-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-09-05,wolverhampton-wanderers,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-09-05,lincoln-city,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-05,stockport-county,blackpool,1,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-05,west-bromwich-albion,bradford-park-avenue,3,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-06,small-heath,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-06,stockport-county,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-06,west-bromwich-albion,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-07,small-heath,hull-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-07,stockport-county,bradford-park-avenue,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-07,west-bromwich-albion,lincoln-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-08,small-heath,lincoln-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-08,stockport-county,clapton-orient,0,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-09,stockport-county,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-09,west-bromwich-albion,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-09-10,chelsea,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-09-10,glossop-north-end,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-09-10,huddersfield-town,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-09-10,lincoln-city,gainsborough-trinity,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-09-10,west-bromwich-albion,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-09-10,wolverhampton-wanderers,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-09-10,blackpool,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-10,bradford-park-avenue,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-10,clapton-orient,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-10,small-heath,stockport-county,1,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-12,stockport-county,hull-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-09-14,lincoln-city,glossop-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-09-17,burnley,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-09-17,fulham,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
@@ -22,6 +43,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-09-17,leicester-fosse,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-09-17,stockport-county,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-09-17,wolverhampton-wanderers,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-09-17,barnsley,blackpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-17,bradford-park-avenue,west-bromwich-albion,3,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-17,clapton-orient,derby-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-09-24,bolton-wanderers,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-09-24,chelsea,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-09-24,clapton-orient,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
@@ -29,6 +53,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-09-24,huddersfield-town,leeds-city,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-09-24,small-heath,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-09-24,west-bromwich-albion,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
+1910-09-24,barnsley,bradford-park-avenue,7,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-24,blackpool,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-09-24,lincoln-city,stockport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-10-01,barnsley,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-10-01,bradford-park-avenue,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-10-01,burnley,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
@@ -37,24 +64,37 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-10-01,leeds-city,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-10-01,leicester-fosse,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-10-01,wolverhampton-wanderers,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-10-01,derby-county,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-01,stockport-county,lincoln-city,3,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-10-08,blackpool,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-10-08,clapton-orient,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-10-08,fulham,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-10-08,glossop-north-end,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-10-08,hull-city,gainsborough-trinity,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-10-08,west-bromwich-albion,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
+1910-10-08,barnsley,bolton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-08,bradford-park-avenue,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-08,derby-county,lincoln-city,5,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-08,stockport-county,small-heath,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-10-15,burnley,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-10-15,chelsea,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-10-15,gainsborough-trinity,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-10-15,leeds-city,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-10-15,leicester-fosse,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-10-15,wolverhampton-wanderers,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-10-15,barnsley,clapton-orient,1,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-15,bolton-wanderers,derby-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-15,huddersfield-town,small-heath,7,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-15,west-bromwich-albion,stockport-county,4,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-10-22,bolton-wanderers,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-10-22,bradford-park-avenue,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-10-22,fulham,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-10-22,glossop-north-end,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-10-22,huddersfield-town,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-10-22,lincoln-city,wolverhampton-wanderers,1,5,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-10-22,barnsley,derby-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-22,blackpool,clapton-orient,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-22,hull-city,small-heath,4,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-10-26,gainsborough-trinity,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-10-29,chelsea,lincoln-city,7,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-10-29,clapton-orient,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
@@ -63,12 +103,18 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-10-29,leicester-fosse,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-10-29,stockport-county,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-10-29,wolverhampton-wanderers,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-10-29,barnsley,hull-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-29,blackpool,derby-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-10-29,bolton-wanderers,west-bromwich-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-11-05,bolton-wanderers,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-11-05,burnley,leeds-city,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-11-05,fulham,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-11-05,glossop-north-end,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-11-05,small-heath,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-11-05,west-bromwich-albion,leicester-fosse,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1910-11-05,barnsley,huddersfield-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-05,bradford-park-avenue,hull-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-05,clapton-orient,lincoln-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-11-12,barnsley,fulham,4,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-11-12,chelsea,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-11-12,glossop-north-end,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
@@ -76,11 +122,18 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-11-12,leicester-fosse,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-11-12,stockport-county,burnley,4,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-11-12,wolverhampton-wanderers,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-11-12,blackpool,bradford-park-avenue,4,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-12,clapton-orient,huddersfield-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-12,lincoln-city,derby-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-11-19,bolton-wanderers,leeds-city,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-11-19,burnley,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-11-19,fulham,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-11-19,hull-city,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-11-19,west-bromwich-albion,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
+1910-11-19,barnsley,lincoln-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-19,blackpool,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-19,bradford-park-avenue,small-heath,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-19,clapton-orient,stockport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-11-26,barnsley,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-11-26,chelsea,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-11-26,derby-county,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
@@ -88,26 +141,47 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-11-26,leicester-fosse,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-11-26,stockport-county,leeds-city,0,4,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-11-26,wolverhampton-wanderers,fulham,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-11-26,blackpool,lincoln-city,5,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-26,bolton-wanderers,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-11-26,small-heath,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-12-03,bradford-park-avenue,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-12-03,burnley,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-12-03,fulham,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-12-03,leeds-city,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1910-12-03,small-heath,glossop-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
+1910-12-03,barnsley,stockport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-03,blackpool,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-03,bolton-wanderers,huddersfield-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-03,hull-city,clapton-orient,1,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-12-10,chelsea,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-12-10,clapton-orient,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-12-10,glossop-north-end,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-12-10,leicester-fosse,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-12-10,wolverhampton-wanderers,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-12-10,barnsley,leeds-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-10,blackpool,small-heath,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-10,bolton-wanderers,hull-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-10,derby-county,stockport-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-10,huddersfield-town,lincoln-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-12-17,burnley,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1910-12-17,fulham,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-12-17,gainsborough-trinity,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1910-12-17,hull-city,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-12-17,leeds-city,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1910-12-17,barnsley,small-heath,2,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-17,bolton-wanderers,bradford-park-avenue,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-17,clapton-orient,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-17,huddersfield-town,derby-county,0,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-12-24,chelsea,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1910-12-24,clapton-orient,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-12-24,glossop-north-end,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-12-24,leicester-fosse,stockport-county,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1910-12-24,wolverhampton-wanderers,leeds-city,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-12-24,barnsley,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-24,bolton-wanderers,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-24,bradford-park-avenue,lincoln-city,6,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-24,derby-county,hull-city,2,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-24,small-heath,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1910-12-26,bradford-park-avenue,glossop-north-end,6,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1910-12-26,burnley,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-12-26,clapton-orient,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
@@ -128,6 +202,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1910-12-31,lincoln-city,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1910-12-31,small-heath,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1910-12-31,wolverhampton-wanderers,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1910-12-31,bradford-park-avenue,stockport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-31,huddersfield-town,clapton-orient,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1910-12-31,hull-city,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-01-02,blackpool,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-01-02,glossop-north-end,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-01-02,stockport-county,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
@@ -137,6 +214,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-01-07,gainsborough-trinity,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-01-07,leeds-city,glossop-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-01-07,leicester-fosse,wolverhampton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-01-07,blackpool,stockport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-07,bolton-wanderers,small-heath,5,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-07,clapton-orient,bradford-park-avenue,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-07,hull-city,derby-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,blackpool,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,bolton-wanderers,lincoln-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,clapton-orient,small-heath,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,derby-county,bradford-park-avenue,4,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,huddersfield-town,stockport-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-14,west-bromwich-albion,hull-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-01-21,bolton-wanderers,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1911-01-21,chelsea,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-01-21,glossop-north-end,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
@@ -144,6 +231,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-01-21,hull-city,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-01-21,lincoln-city,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-01-21,small-heath,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
+1911-01-21,bradford-park-avenue,barnsley,2,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-21,clapton-orient,blackpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-21,derby-county,west-bromwich-albion,1,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-01-28,burnley,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1911-01-28,derby-county,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-01-28,fulham,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
@@ -151,14 +241,24 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-01-28,leeds-city,huddersfield-town,5,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-01-28,leicester-fosse,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-01-28,wolverhampton-wanderers,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-01-28,bradford-park-avenue,blackpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-01-28,hull-city,barnsley,5,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-02-04,gainsborough-trinity,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-02-04,small-heath,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
+1911-02-04,bolton-wanderers,barnsley,4,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-04,derby-county,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-04,huddersfield-town,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-04,hull-city,lincoln-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-04,west-bromwich-albion,clapton-orient,3,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-02-11,burnley,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-02-11,chelsea,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-02-11,gainsborough-trinity,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-02-11,leeds-city,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-02-11,leicester-fosse,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-02-11,wolverhampton-wanderers,blackpool,0,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-02-11,bolton-wanderers,stockport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-11,derby-county,barnsley,5,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-11,lincoln-city,bradford-park-avenue,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-02-13,fulham,bradford-park-avenue,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-02-18,blackpool,chelsea,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-02-18,bradford-park-avenue,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
@@ -166,9 +266,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-02-18,glossop-north-end,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1911-02-18,hull-city,leeds-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-02-18,lincoln-city,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1911-02-18,clapton-orient,barnsley,3,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-18,derby-county,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-18,huddersfield-town,west-bromwich-albion,0,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-02-25,gainsborough-trinity,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-02-25,leeds-city,fulham,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-02-25,leicester-fosse,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1911-02-25,clapton-orient,bolton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-25,derby-county,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-25,hull-city,blackpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-02-25,lincoln-city,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-02-28,huddersfield-town,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-03-04,bradford-park-avenue,leeds-city,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-03-04,burnley,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
@@ -177,11 +284,16 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-03-04,huddersfield-town,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1911-03-04,lincoln-city,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-03-04,small-heath,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
+1911-03-04,hull-city,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-03-04,west-bromwich-albion,barnsley,3,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-03-06,chelsea,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-03-11,blackpool,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-03-11,gainsborough-trinity,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-03-11,leicester-fosse,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-03-11,wolverhampton-wanderers,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-03-11,derby-county,clapton-orient,3,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-03-11,huddersfield-town,barnsley,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-03-11,hull-city,bradford-park-avenue,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-03-15,derby-county,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-03-18,bolton-wanderers,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-03-18,burnley,stockport-county,5,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
@@ -190,6 +302,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-03-18,hull-city,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-03-18,small-heath,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-03-18,west-bromwich-albion,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-03-18,huddersfield-town,blackpool,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-03-18,lincoln-city,clapton-orient,0,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-03-20,burnley,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1911-03-20,chelsea,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-03-20,clapton-orient,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
@@ -199,6 +313,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-03-25,leicester-fosse,fulham,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-03-25,stockport-county,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-03-25,wolverhampton-wanderers,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-03-25,small-heath,barnsley,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-03-25,west-bromwich-albion,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-03-27,leeds-city,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-03-28,glossop-north-end,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-03-29,blackpool,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
@@ -210,12 +326,17 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-04-01,huddersfield-town,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-04-01,hull-city,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-04-01,leeds-city,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
+1911-04-01,lincoln-city,blackpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-01,small-heath,bolton-wanderers,2,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-04-08,barnsley,gainsborough-trinity,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-04-08,chelsea,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-04-08,derby-county,leeds-city,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-04-08,glossop-north-end,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-04-08,leicester-fosse,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-04-08,wolverhampton-wanderers,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-04-08,huddersfield-town,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-08,hull-city,stockport-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-08,lincoln-city,west-bromwich-albion,1,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-04-14,barnsley,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-04-14,blackpool,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
 1911-04-14,chelsea,leeds-city,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
@@ -229,6 +350,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-04-15,gainsborough-trinity,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-04-15,leeds-city,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-04-15,west-bromwich-albion,glossop-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
+1911-04-15,hull-city,huddersfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-15,lincoln-city,bolton-wanderers,1,3,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-15,small-heath,blackpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-15,stockport-county,derby-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-04-17,clapton-orient,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html
 1911-04-17,fulham,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Fulham.html
 1911-04-17,leicester-fosse,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
@@ -239,6 +364,11 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-04-22,glossop-north-end,hull-city,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Glossop.html
 1911-04-22,leicester-fosse,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
 1911-04-22,wolverhampton-wanderers,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
+1911-04-22,bradford-park-avenue,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-22,lincoln-city,huddersfield-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-22,small-heath,clapton-orient,0,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-22,stockport-county,barnsley,2,2,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-22,west-bromwich-albion,derby-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
 1911-04-24,wolverhampton-wanderers,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1911-04-26,bolton-wanderers,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html
 1911-04-29,burnley,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Burnley.html
@@ -246,136 +376,6 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-04-29,gainsborough-trinity,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Chelsea.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Gainsborough.html
 1911-04-29,leeds-city,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.Wolves.html
 1911-04-29,stockport-county,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1910-11/ClubResults/1910-11.LeicesterFosse.html
-,barnsley,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,bradford-park-avenue,7,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,clapton-orient,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,leeds-city,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,barnsley,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,bradford-park-avenue,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,blackpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bolton-wanderers,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,barnsley,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,lincoln-city,6,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,stockport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,bradford-park-avenue,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,clapton-orient,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,barnsley,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,bradford-park-avenue,4,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,hull-city,2,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,derby-county,west-bromwich-albion,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,derby-county,0,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,hull-city,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,small-heath,7,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,huddersfield-town,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,barnsley,5,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,bradford-park-avenue,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,clapton-orient,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,hull-city,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,hull-city,1,4,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,lincoln-city,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,stockport-county,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,small-heath,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,clapton-orient,0,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,stockport-county,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,barnsley,3,3,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
-,west-bromwich-albion,stockport-county,4,2,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1911-04-29,lincoln-city,hull-city,1,4,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-29,small-heath,bradford-park-avenue,1,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"
+1911-04-29,west-bromwich-albion,bolton-wanderers,2,0,,"SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-19)"

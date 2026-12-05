@@ -1,0 +1,169 @@
+{
+  "id": "1913-14",
+  "name": "1913-14 Season",
+  "description": "The 1913-14 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1913-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+    "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1913-14",
+      "competition": "football-league",
+      "name": "1913-14 Football League First Division",
+      "participants": [
+        "blackburn-rovers",
+        "aston-villa",
+        "middlesbrough",
+        "oldham-athletic",
+        "west-bromwich-albion",
+        "bolton-wanderers",
+        "sunderland",
+        "chelsea",
+        "bradford-city",
+        "sheffield-united",
+        "newcastle-united",
+        "burnley",
+        "ardwick",
+        "newton-heath",
+        "everton",
+        "liverpool",
+        "tottenham-hotspur",
+        "sheffield-wednesday",
+        "preston-north-end",
+        "derby-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1913-14_first.csv, reproduced from the 380 results in code). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1913-14",
+      "competition": "football-league-second",
+      "name": "1913-14 Football League Second Division",
+      "participants": [
+        "notts-county",
+        "bradford-park-avenue",
+        "royal-arsenal",
+        "leeds-city",
+        "barnsley",
+        "clapton-orient",
+        "hull-city",
+        "bristol-city",
+        "wolverhampton-wanderers",
+        "bury",
+        "fulham",
+        "stockport-county",
+        "huddersfield-town",
+        "small-heath",
+        "grimsby-town",
+        "blackpool",
+        "glossop-north-end",
+        "leicester-fosse",
+        "lincoln-city",
+        "nottingham-forest"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1913-14_second.csv, reproduced from the 380 results in code). Glossop is `glossop-north-end`, Birmingham `small-heath`, Bradford (Park Avenue) `bradford-park-avenue`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1913-14",
+      "competition": "fa-cup",
+      "name": "1913-14 FA Cup",
+      "participants": [
+        "small-heath",
+        "southend-united",
+        "burnley",
+        "south-shields",
+        "liverpool",
+        "barnsley",
+        "preston-north-end",
+        "bristol-rovers",
+        "new-brompton",
+        "blackpool",
+        "blackburn-rovers",
+        "middlesbrough",
+        "aston-villa",
+        "stoke",
+        "sheffield-wednesday",
+        "notts-county",
+        "bolton-wanderers",
+        "burslem-port-vale",
+        "wolverhampton-wanderers",
+        "southampton",
+        "west-bromwich-albion",
+        "grimsby-town",
+        "sunderland",
+        "chatham-town",
+        "derby-county",
+        "northampton-town",
+        "swindon-town",
+        "newton-heath",
+        "leicester-fosse",
+        "tottenham-hotspur",
+        "newcastle-united",
+        "sheffield-united",
+        "ardwick",
+        "fulham",
+        "queens-park-rangers",
+        "bristol-city",
+        "glossop-north-end",
+        "everton",
+        "portsmouth",
+        "exeter-city",
+        "west-ham-united",
+        "chesterfield-town",
+        "plymouth-argyle",
+        "lincoln-city",
+        "bradford-city",
+        "royal-arsenal",
+        "millwall-athletic",
+        "chelsea",
+        "hull-city",
+        "bury",
+        "leeds-city",
+        "gainsborough-trinity",
+        "clapton-orient",
+        "nottingham-forest",
+        "oldham-athletic",
+        "brighton-and-hove-albion",
+        "crystal-palace",
+        "norwich-city",
+        "bradford-park-avenue",
+        "reading",
+        "huddersfield-town",
+        "london-caledonians",
+        "swansea-town",
+        "merthyr-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "placeholder",
+          "notes": "Round 1 proper has 64 clubs; the qualifying rounds and the split of exempt League/Southern League clubs were not read in this lane, so the count 52 is carried from the 1907-08 pack (36 League clubs + 16 Southern League clubs) as a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+        ],
+        "notes": "1913-14: Round 1 proper Sat 1914-01-10; replays 14 and 15 January; R2 01-31 (replay 02-04), R3 02-21 (replay 02-25), R4 03-07 (replays 11, 12 and 16 March), SF 03-28 (replay 04-01), F 04-25. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1913-14.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Chesterfield `chesterfield-town`, Port Vale `burslem-port-vale`. The real entry is reference (D17)."
+    }
+  ]
+}

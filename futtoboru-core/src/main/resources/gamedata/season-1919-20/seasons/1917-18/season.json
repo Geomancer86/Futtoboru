@@ -1,0 +1,48 @@
+{
+  "id": "1917-18",
+  "name": "1917-18 Season",
+  "description": "The 1917-18 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1917-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablese/eng18.html",
+    "https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League",
+    "https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League",
+    "https://en.wikipedia.org/wiki/1917%E2%80%9318_in_English_football"
+  ],
+  "countries": [
+    "england",
+    "scotland",
+    "ireland"
+  ],
+  "editions": [
+    {
+      "id": "scottish-league-1917-18",
+      "competition": "scottish-league",
+      "name": "1917-18 Scottish League Division One",
+      "participants": [
+        "rangers",
+        "celtic",
+        "kilmarnock",
+        "greenock-morton",
+        "motherwell",
+        "partick-thistle",
+        "dumbarton",
+        "queens-park",
+        "clydebank",
+        "heart-of-midlothian",
+        "st-mirren",
+        "hamilton-academical",
+        "third-lanark",
+        "falkirk",
+        "airdrieonians",
+        "hibernian",
+        "clyde",
+        "ayr-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League"
+      ],
+      "notes": "R-566: Scottish League Division One 1917-18, final table (W D L GF GA as printed; played and points computed, the page prints neither). The 20/18-club grid in docs/data/scottish_results_1917-18.csv reproduces every row in code (18 clubs)."
+    }
+  ]
+}

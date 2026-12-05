@@ -1,0 +1,169 @@
+{
+  "id": "1914-15",
+  "name": "1914-15 Season",
+  "description": "The 1914-15 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1914-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League",
+    "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1914-15",
+      "competition": "football-league",
+      "name": "1914-15 Football League First Division",
+      "participants": [
+        "everton",
+        "oldham-athletic",
+        "blackburn-rovers",
+        "burnley",
+        "ardwick",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "sunderland",
+        "bradford-park-avenue",
+        "west-bromwich-albion",
+        "bradford-city",
+        "middlesbrough",
+        "liverpool",
+        "aston-villa",
+        "newcastle-united",
+        "notts-county",
+        "bolton-wanderers",
+        "newton-heath",
+        "chelsea",
+        "tottenham-hotspur"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1914-15_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1914-15",
+      "competition": "football-league-second",
+      "name": "1914-15 Football League Second Division",
+      "participants": [
+        "derby-county",
+        "preston-north-end",
+        "barnsley",
+        "wolverhampton-wanderers",
+        "royal-arsenal",
+        "small-heath",
+        "hull-city",
+        "huddersfield-town",
+        "clapton-orient",
+        "blackpool",
+        "bury",
+        "fulham",
+        "bristol-city",
+        "stockport-county",
+        "leeds-city",
+        "lincoln-city",
+        "grimsby-town",
+        "nottingham-forest",
+        "leicester-fosse",
+        "glossop-north-end"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1914-15_second.csv, checked against the 380 results). Birmingham is `small-heath`, Arsenal `royal-arsenal`, Glossop `glossop-north-end`, Bradford Park Avenue `bradford-park-avenue`. Re-election: history.json."
+    },
+    {
+      "id": "fa-cup-1914-15",
+      "competition": "fa-cup",
+      "name": "1914-15 FA Cup",
+      "participants": [
+        "small-heath",
+        "crystal-palace",
+        "blackpool",
+        "sheffield-united",
+        "darlington",
+        "bradford-city",
+        "bristol-city",
+        "cardiff-city",
+        "burnley",
+        "huddersfield-town",
+        "bury",
+        "plymouth-argyle",
+        "liverpool",
+        "stockport-county",
+        "preston-north-end",
+        "ardwick",
+        "rochdale",
+        "new-brompton",
+        "south-shields",
+        "fulham",
+        "southampton",
+        "luton-town",
+        "reading",
+        "wolverhampton-wanderers",
+        "nottingham-forest",
+        "norwich-city",
+        "aston-villa",
+        "exeter-city",
+        "sheffield-wednesday",
+        "newton-heath",
+        "bolton-wanderers",
+        "notts-county",
+        "grimsby-town",
+        "northampton-town",
+        "middlesbrough",
+        "goole-town",
+        "derby-county",
+        "leeds-city",
+        "everton",
+        "barnsley",
+        "tottenham-hotspur",
+        "sunderland",
+        "queens-park-rangers",
+        "glossop-north-end",
+        "bristol-rovers",
+        "southend-united",
+        "west-ham-united",
+        "newcastle-united",
+        "brighton-and-hove-albion",
+        "lincoln-city",
+        "millwall-athletic",
+        "clapton-orient",
+        "hull-city",
+        "west-bromwich-albion",
+        "chelsea",
+        "swindon-town",
+        "croydon-common",
+        "oldham-athletic",
+        "bradford-park-avenue",
+        "portsmouth",
+        "swansea-town",
+        "blackburn-rovers",
+        "royal-arsenal",
+        "merthyr-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 8,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia 1914-15 FA Cup: 36 of the 40 League clubs entered at the first round proper, joined by the 12 winners of the sixth qualifying round; Lincoln City, Nottingham Forest, Glossop and Leicester Fosse entered at the sixth qualifying round (only Leicester Fosse went out there, losing to Swansea Town); sixteen Southern League sides were given byes to make 64). Exempt count 52 = 36 + 16 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+        ],
+        "notes": "1914-15: extra preliminary round Sat 12 Sep 1914, preliminary round 26 Sep, five more qualifying rounds 10 Oct, 24 Oct, 7 Nov, 21 Nov, 5 Dec and a sixth qualifying round 19 Dec 1914 (calendar table; more than 90 early ties were not contested because of withdrawals and forfeits). Round 1 proper Sat 9 January 1915 (36 League clubs + 12 sixth-round winners + 16 Southern League clubs with byes), R2 Sat 30 Jan, R3 Sat 20 Feb, R4 Sat 6 Mar, semi-finals Sat 27 Mar 1915, final Sat 24 Apr 1915 at Old Trafford (moved from Crystal Palace). Individual ties carry their own printed dates in docs/data/facup_1914-15.csv."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1914-15.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`. `goole-town` is a minimal record added by R-541. The real entry is reference (D17)."
+    }
+  ]
+}
