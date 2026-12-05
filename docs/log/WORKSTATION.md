@@ -1458,3 +1458,4 @@
 - 2026-12-05 · CLAIM · CAREER-05
 - 2026-12-05 · MERGE · DIFF-03 @ 0d9187e2 · Custom panel (rows as words, summary line), Settings ease-only per row to its Easy value, bounds refused at record and load, difficultyStart -> 'made easier', tags on Load list + Committee career card; DifficultyReadersTests custom values moved in-bounds. Clean merge. Branch deleted.
 - 2026-12-05 · CLAIM · W-11
+- 2026-12-05 · MERGE · CAREER-05 @ 548d5a36 · secretary style familiarity (SecretaryCraft.styles; grows at half the club rate, 40-match half-life fade), lifts the new club's book at hireStaff (player + AI + SecretaryMoves), why line names the old club, profile best three styles; clean merge. Branch deleted.
