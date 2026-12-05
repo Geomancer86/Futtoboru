@@ -8,16 +8,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-CUPDRAW: UI inventory 4 Dec: seeded 1888 game, no FA Cup draw within 120 days (cup "No ties drawn yet" on 18 Oct); Cup draw screen renders a blank panel | WORKSTATION | `ws/FIX-CUPDRAW` | 2026-12-04 |
-| QOL2-U1: Season 2 QoL round (producer 4 Dec, scope B): top bar priority layout, balance/date never truncate, secondary actions to overflow | WORKSTATION | `ws/QOL2-U1` | 2026-12-04 |
-| QOL2-U2: shared table fit at 1280 (Club browser, Squad, Candidates, Retained list, Team sheet, Match history): no clipped cells, pinned action column, scroll reset | WORKSTATION | `ws/QOL2-U2` | 2026-12-04 |
-| QOL2-U3: live numbers from one source (Committee expectations, Finances verdict, Personal details league/place, load dialog position, inbox counts, "season not started") | WORKSTATION | `ws/QOL2-U3` | 2026-12-04 |
-| QOL2-U4: one Fixtures screen (merge Schedule + Calendar), compact calendar cells, W/D/L colours, friendly form side panel | WORKSTATION | `ws/QOL2-U4` | 2026-12-04 |
-| QOL2-U5: formats: one game date formatter, plurals, GBP-sd without small caps, date picker for hand-over | WORKSTATION | `ws/QOL2-U5` | 2026-12-04 |
-| QOL2-U6: EmptyState widget (cup draw, negotiation, job board, registrations, applications) + breadcrumbs without duplicates, title = crumb | WORKSTATION | `ws/QOL2-U6` | 2026-12-04 |
-| QOL2-U7: Home: Today's business grouped + urgent first, widgets above the fold (opponent stars, table slice, balance trend, last result) | WORKSTATION | `ws/QOL2-U7` | 2026-12-04 |
 | QOL2-U8: Candidates compact rows + detail side panel + one next-step line (after U2) | WORKSTATION | `ws/QOL2-U8` | 2026-12-04 |
-| QOL2-U10: V-01 screenshot tour reaches the 10 missing screens + fixes its 4 broken steps | WORKSTATION | `ws/QOL2-U10` | 2026-12-04 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
