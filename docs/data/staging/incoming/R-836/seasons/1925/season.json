@@ -1,0 +1,90 @@
+{
+  "id": "1925",
+  "name": "1925 Season",
+  "description": "Staged pack for the 1925 season (calendar-year season): the Rio de Janeiro and Sao Paulo championships (rules and reference; start state stays 1888-89).",
+  "start": "1925-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925",
+    "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-amea-1925",
+      "competition": "campeonato-carioca-amea",
+      "name": "1925 Campeonato Carioca (AMEA)",
+      "participants": [
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "botafogo-football-club",
+        "sport-club-brasil-rio",
+        "vasco-da-gama",
+        "sao-cristovao-rio",
+        "syrio-e-libanez-rio",
+        "helenico-rio",
+        "clube-de-regatas-do-flamengo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+      ],
+      "notes": "AMEA league (pt Wikipedia names the AMEA as organiser): 10 clubs, 18 matches each, 90 rows; Flamengo champions, Vasco joined from the LMDT. Two walkovers (Fluminense-America, Botafogo-Bangu) are rows without goals and the table counts them. The LMDT 1925 tournament (unofficial, no table printed) is not staged."
+    },
+    {
+      "id": "campeonato-paulista-apea-1925",
+      "competition": "campeonato-paulista-apea",
+      "name": "1925 Campeonato Paulista (APEA)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "internacional-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "auto-audax-sao-paulo",
+        "portuguesa-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "esporte-clube-sirio",
+        "club-athletico-ypiranga-sao-paulo",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "germania-sao-paulo",
+        "clube-athletico-paulistano"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+      ],
+      "notes": "12 clubs, single round (62 rows); AA Sao Bento champions; AA das Palmeiras abandoned (7 void rows, printed table cancels its matches). Table equals the rows except one 1-1 draw (Palestra Italia-Germania) that the printed table counts as a Germania win (exceptions). The page lists no other league. Competition assumed APEA."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+          "notes": "First match printed 1925-04-19 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+          "notes": "Last match printed 1925-12-20 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925",
+          "http://www.rsssfbrasil.com/tablessz/sp1925.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1925, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ]
+}

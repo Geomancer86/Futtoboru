@@ -1,0 +1,88 @@
+{
+  "id": "1923",
+  "name": "1923 Season",
+  "description": "Staged pack for the 1923 season (calendar-year season): the Rio de Janeiro and Sao Paulo championships (rules and reference; start state stays 1888-89).",
+  "start": "1923-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-1923",
+      "competition": "campeonato-carioca",
+      "name": "1923 Campeonato Carioca (Serie A)",
+      "participants": [
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "andarahy-rio",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1923.htm"
+      ],
+      "notes": "Serie A only: 8 clubs, 14 matches each, 56 rows; Vasco da Gama champions (first season in Serie A). Two matches awarded to Vasco and Sao Cristovao (Andarahy fielded an irregular player) and one walkover (Botafogo did not appear) are rows without goals; the table counts them and the goals of the two awarded matches (see exceptions). Serie B (Villa Isabel champions after a tie-break) is not staged; the Botafogo v Villa Isabel qualifier is in the _playoff file. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1923",
+      "competition": "campeonato-paulista-apea",
+      "name": "1923 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "clube-athletico-paulistano",
+        "esporte-clube-sirio",
+        "palestra-italia-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "internacional-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+      ],
+      "notes": "First round of 12 clubs, second round of 8; Paulistano abandoned after 8 matches (void rows, printed table drops it); Corinthians champions. One walkover (Palestra Italia 0 x WO Corinthians, 'awarded 0-1' printed) is a row without goals. The RSSSF table differs from the rows in goals for six clubs (pt Wikipedia equals the rows; see exceptions). Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "notes": "First match printed 1923-04-15 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "notes": "Last match printed 1923-10-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1923.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1923.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ]
+}
