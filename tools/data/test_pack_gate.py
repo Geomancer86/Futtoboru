@@ -195,3 +195,68 @@ def test_generated_positions_count_at_l2_not_l3(tmp_path):
     by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
     assert by["G2.positions"]["measured"] == 0.0 and by["G2.positions"]["generated"] == 100.0
     assert by["G2.positions"]["pass"] == {"L1": True, "L2": True, "L3": False}
+
+
+def _no_capacity(staging):
+    _w(staging / "grounds.json", [{"id": "ewood", "name": "Ewood"}])
+
+
+def test_generated_capacity_counts_at_l2_not_l3_and_sourced_is_kept(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G1.capacity"]["measured"] == 100.0 and by["G1.capacity"]["generated"] == 100.0  # sourced 20000 kept
+    assert pack_gate.measure(SEASON, staging, core_root)["_detail"]["capacity_generated_by"] == {"record": 0, "stands": 0, "baseline": 0}
+    _no_capacity(staging)
+    res = pack_gate.evaluate(SEASON, staging, core_root)
+    by = {c["key"]: c for c in res["conditions"]}
+    assert by["G1.capacity"]["measured"] == 0.0 and by["G1.capacity"]["generated"] == 100.0
+    assert by["G1.capacity"]["pass"] == {"L1": True, "L2": True, "L3": False}
+    assert res["detail"]["capacity_generated_by"]["baseline"] == 1
+    assert "0% / 100%" in "\n".join(pack_gate.render(res, "L2"))
+
+
+def test_generated_capacity_basis_record_then_stands_then_baseline():
+    import gen_fill
+    rows = [{"ground": "g", "season": SEASON, "capacity": None, "recordGate": [{"crowd": 12000, "date": "1891"},
+                                                                              {"crowd": 99999, "date": "1950"}]}]
+    rec = gen_fill.record_attendance(rows, "g", SEASON)
+    assert rec == 12000  # the 1950 crowd is after the season
+    cap, basis = gen_fill.capacity_for("g", SEASON, record=rec)
+    assert basis == "record" and 12000 <= cap <= 15500 and cap % 500 == 0
+    assert gen_fill.stand_total([{"ground": "g", "season": SEASON, "stands": {"a": 3000, "b": 2200}}], "g", SEASON) == 5200
+    cap, basis = gen_fill.capacity_for("g", SEASON, stands=5200)
+    assert basis == "stands" and cap == 5500
+    cap, basis = gen_fill.capacity_for("g", SEASON, size="small")
+    assert basis == "baseline" and 3000 <= cap <= 5000
+    assert gen_fill.capacity_for("g", SEASON, record=rec) == gen_fill.capacity_for("g", SEASON, record=rec)  # deterministic
+
+
+def test_ground_history_record_drives_the_pack_gate_basis(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    _no_capacity(staging)
+    _w(staging / "proposed" / "ground_history_R-1.json", [{"ground": "ewood", "season": SEASON, "capacity": None,
+                                                           "recordGate": [{"crowd": 18000, "date": "1892-03-01"}]}])
+    assert pack_gate.measure(SEASON, staging, core_root)["_detail"]["capacity_generated_by"]["record"] == 1
+    _w(staging / "proposed" / "ground_history_R-1.json", [{"ground": "ewood", "season": SEASON, "capacity": 16000}])
+    m = pack_gate.measure(SEASON, staging, core_root)  # a sourced row wins: nothing generated
+    assert m["G1.capacity"] == 100.0 and m["_detail"]["capacity_generated_by"]["record"] == 0
+
+
+def _econ_status(staging, **over):
+    p = staging / "seasons" / SEASON / "economy_provenance.json"
+    rows = json.loads(p.read_text(encoding="utf-8"))
+    for field, status in over.items():
+        f = "economy" if field in ("leagueAdmissionPence", "prizeMoneyPence") else "contracts"
+        rows[f]["league"][field]["status"] = status
+    _w(p, rows)
+
+
+def test_economy_filled_counts_at_l2_not_l3(tmp_path):
+    staging, core_root = _fixture(tmp_path, economy=True)
+    _econ_status(staging, prizeMoneyPence="inherit-sourced", seasonWageMin="generated")
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G2.economy"]["measured"] == 0 and by["G2.economy"]["generated"] == 1
+    assert by["G2.economy"]["pass"] == {"L1": True, "L2": True, "L3": False}
+    _econ_status(staging, prizeMoneyPence="inherited")  # plain inherited is not enough at L2
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G2.economy"]["generated"] == 0 and by["G2.economy"]["pass"]["L2"] is False

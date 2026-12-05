@@ -91,8 +91,11 @@
         "inheritedFrom": "core placeholder"
       },
       "prizeMoneyPence": {
-        "status": "missing",
-        "value": null
+        "status": "generated",
+        "value": 2400,
+        "pence": 2400,
+        "confidence": "placeholder",
+        "note": "generated D67: era baseline (placeholder, tools/data/economy_build.py); replace when research finds the figure."
       }
     },
     "other": {
@@ -294,19 +297,18 @@
         "pence": 0.85
       },
       "seasonWageMin": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 20,
-        "confidence": "unverified",
         "pence": 240,
-        "inheritedFrom": "1888-89"
+        "inheritedFrom": "1888-89",
+        "confidence": "placeholder"
       },
       "seasonWageMax": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 160,
-        "printed": "£8 a week (playing season)",
         "pence": 1920,
-        "confidence": "unverified",
-        "inheritedFrom": "1925-26"
+        "inheritedFrom": "1925-26",
+        "confidence": "placeholder"
       },
       "summerWageMin": {
         "status": "inherited",

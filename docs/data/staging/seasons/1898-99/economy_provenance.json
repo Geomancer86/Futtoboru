@@ -95,8 +95,11 @@
         "inheritedFrom": "core placeholder"
       },
       "prizeMoneyPence": {
-        "status": "missing",
-        "value": null
+        "status": "generated",
+        "value": 2400,
+        "pence": 2400,
+        "confidence": "placeholder",
+        "note": "generated D67: era baseline (placeholder, tools/data/economy_build.py); replace when research finds the figure."
       }
     },
     "other": {
@@ -298,19 +301,18 @@
         "pence": 0.85
       },
       "seasonWageMin": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 20,
-        "confidence": "unverified",
         "pence": 240,
-        "inheritedFrom": "1888-89"
+        "inheritedFrom": "1888-89",
+        "confidence": "placeholder"
       },
       "seasonWageMax": {
-        "status": "inherited",
-        "value": 100,
-        "printed": "100s a week (best players of Aston Villa, Newcastle United and Sunderland)",
-        "pence": 1200,
-        "confidence": "unverified",
-        "inheritedFrom": "1890-91"
+        "status": "inherit-sourced",
+        "value": 80,
+        "pence": 960,
+        "inheritedFrom": "1905-06",
+        "confidence": "placeholder"
       },
       "summerWageMin": {
         "status": "inherited",
