@@ -1583,3 +1583,5 @@
 
 - 2026-12-05 · DONE · CAL-25 · merged (ecs-0.50: 5+ wins 7.8 -> 11.3% (real 11.5), penalties 40 -> 71-73%, bands held by probe; refereeDiscretionShare 0.105; slow CAL-E gate to confirm on Jenkins); STATUS docs conflict merged by hand
 - 2026-12-05 · CLAIM · PASS-WHY · last Season 2.5 card
+- 2026-12-05 · MERGE (develop) · ARG-AI @ d2de5863 (Argentine league AI-only in other careers: real 1893-1900, simulated 1901+, Competitions card + paper Abroad) + research (R-806..R-815, GOLD-DATA 866->0) into develop; staged people unioned with GEN-WAR; FIX core id range 1-49,999 -> 1-89,999 (PACK-AR93 cut left staging no room; season-1893 keeps 90,000-99,999; a further start pack needs an id-space rule); guards + pack load tests green; Jenkins not reachable from here (off LAN).
+- 2026-12-05 · MERGE (research) · R-817 (first-season gaps at ceiling) + R-818 (Argentina 1901-05); gate skips abandoned rows; CLAIM ARG-AI-2 (builder for resources/foreign/argentina.csv so researched seasons replace simulated ones).
