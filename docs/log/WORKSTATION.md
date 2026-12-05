@@ -1505,3 +1505,4 @@
 - 2026-12-05 · FIX (research) · 6 press cup-final events 1907-13 relabelled rule -> authority; G3 1906-09 and 1911-12 now 100% (1912-13 50%: ifab-1912 goalkeeper handling law to D61; 1905-06 press/fa-1905 events held for PACK-05). CLAIM R-800.
 - 2026-12-05 · FIX (research) · retired staged ifab-1912-goalkeeper-handling-penalty-area-only (uncoded duplicate of core ifab-1912-keeper-penalty-area, coded, ERA-25; its source https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football) is R-538's Laws of the Game history page) and its ACT-01 row (core id already listed).
 - 2026-12-05 · MERGE (research) · R-799 @ 450480ae · short-name pass, 18 rows; 1919-20 evidence 15%, 1925-26 15.5%; validate 0 errors; branch deleted (D49).
+- 2026-12-05 · MERGE (research) · R-800 @ 04f4d1de · Derby 1921-22 squad; 1912-13 Div2 results parked in proposed (111 rows single unsourced site); validate 0 errors, age 0.
