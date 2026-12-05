@@ -1,0 +1,55 @@
+[
+  {
+    "id": "chilean-challenge-cup",
+    "name": "Challenge Cup (Chile)",
+    "longName": "Challenge Cup of the Football Association of Chile",
+    "type": "CUP",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://asifuch.cl/challenge-cup-1896-el-primer-campeonato-de-futbol-de-la-historia-en-chile/"
+    ],
+    "notes": "R-816. First Chilean competition: the Football Association of Chile (founded 19 June 1895, Valparaíso) held no 1895 tournament; the Challenge Cup 1896 was knockout, 14 May to 15 August 1896, Valparaíso champion. 1897 was knockout too (Valparaíso champion). Name \"Challenge Cup (Chile)\" is a series label, not a printed title."
+  },
+  {
+    "id": "football-association-of-chile-championship",
+    "name": "Football Association of Chile Championship",
+    "longName": "Challenge Cup 1898 (first league format), Football Association of Chile",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-816. First Chilean competition played as a league: es Wikipedia calls the 1898 Challenge Cup a round-robin (\"todos contra todos\"), its first in that format; later editions (1900 Copa McClelland) kept it. Name is a series label."
+  },
+  {
+    "id": "venezuelan-primera-division",
+    "name": "Venezuelan Primera Division",
+    "longName": "Campeonato de Primera División de Venezuela (amateur era)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816. First tournament of the amateur era, 1921, Caracas, organised by the Federación Venezolana de Fútbol (es Wikipedia); the page says little information was found. Name is a series label."
+  },
+  {
+    "id": "colombian-primera-division",
+    "name": "Colombian Primera Division",
+    "longName": "Campeonato Profesional Colombiano (Dimayor)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816. First national league, 1948: Dimayor set up on 27 June 1948 in Barranquilla (Adefútbol meeting); ten clubs, home and away, 90 matches, 15 August to 19 December 1948. Points 2 for a win, 1 for a draw (implied by the printed table). Name is a series label."
+  },
+  {
+    "id": "guayaquil-amateur-championship",
+    "name": "Guayaquil Amateur Championship",
+    "longName": "Campeonato Amateur de Guayaquil (Federación Deportiva del Guayas)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816. First championship in Ecuador printed by es Wikipedia: began 1922, organised by the Federación Deportiva del Guayas; replaced by the professional Campeonato de Guayaquil (Asoguayas) in 1951. The 1922 season page there is a red link. Format unknown, so type LEAGUE is a placeholder. Name is a series label."
+  }
+]

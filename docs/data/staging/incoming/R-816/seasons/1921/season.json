@@ -1,0 +1,54 @@
+{
+  "id": "1921",
+  "name": "1921 Season",
+  "description": "Staged pack for the 1921 season (calendar-year season): the first Venezuelan Primera División tournament of the amateur era, Caracas (rules and reference; start state stays 1888-89).",
+  "start": "1921-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+  ],
+  "countries": [
+    "venezuela"
+  ],
+  "editions": [
+    {
+      "id": "venezuelan-primera-division-1921",
+      "competition": "venezuelan-primera-division",
+      "name": "1921 Venezuelan Primera División (amateur)",
+      "participants": [
+        "americas-fc-caracas",
+        "centro-atletico-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+      ],
+      "notes": "es Wikipedia: \"at least two teams\" took part, Las Américas Fútbol Club (champion, its first title) and Centro Atlético Sport Club (runner-up); no full participant list, format, matches, dates or table printed (\"No se ha encontrado mucha información\"). So the results CSV is header only and the table CSV holds the two placings with no numbers. Organised in Caracas by the Federación Venezolana de Fútbol (the page; a federation of 1921 is not confirmed). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)",
+          "notes": "No dates printed in the page read; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+        ],
+        "notes": "No dates printed."
+      },
+      "notes": "Calendar-year season: label 1921, every month in the start year (inverted)."
+    }
+  ]
+}

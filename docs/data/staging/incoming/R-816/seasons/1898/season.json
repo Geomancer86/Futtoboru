@@ -1,0 +1,106 @@
+{
+  "id": "1898",
+  "name": "1898 Season",
+  "description": "Staged pack for the 1898 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1898-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1898.html",
+    "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n",
+    "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+  ],
+  "countries": [
+    "argentina",
+    "chile"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1898",
+      "competition": "argentine-primera-division",
+      "name": "1898 Argentine Association Football League",
+      "participants": [
+        "lomas-athletic",
+        "lobos-athletic-club",
+        "belgrano-athletic-club",
+        "lanus-athletic-club",
+        "united-banks",
+        "palermo-athletic-club",
+        "banfield-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1898.html",
+        "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Seven clubs as printed by RSSSF (Lomas, Lobos, Belgrano, Lanus, United Banks, Palermo, Banfield Athletic Clubs) and en Wikipedia. Format: each club 12 matches, two against each of the other six; RSSSF regular matches 1 May to 28 August (en Wikipedia: 43 matches in total). Points rule not stated; the printed points equal 2 a win and 1 a draw (implied). Lomas and Lobos tied on 20 points; a playoff followed. RSSSF marks two Banfield fixtures (25 May, 19 June) not played and prints several Banfield results from 3 July as awarded to opponents. United Banks is new; Lobos returns; Flores Athletic and Belgrano Athletic \"B\" are absent (en Wikipedia). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1898",
+      "competition": "football-association-of-chile-championship",
+      "name": "1898 Challenge Cup (Chile, league format)",
+      "participants": [
+        "valparaiso-fc",
+        "valparaiso-wanderers",
+        "badminton-valparaiso",
+        "victoria-rangers-valparaiso",
+        "escuela-naval-valparaiso",
+        "britannia-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+      ],
+      "notes": "Six clubs, round-robin (es Wikipedia: \"todos contra todos\", the first edition in that format); seven were listed first, Western Athletic Club was replaced by Badminton after Victoria Rangers absorbed it. The page prints the final standings only (from Reid, Illustrated Sporting Annual of Chili 1898-99, p. 102) and no matches, dates or scores, so the results CSV is header only. The unequal played counts (5, 5, 5, 4, 3, 4) show unfinished fixtures, and the printed goals do not balance (GF 35, GA 24; the page says so). Points 2 a win, 1 a draw (implied by the table). Valparaíso champion with 9 of 10 points. 1897 and 1896 were knockout cups (the 1896 cup is chilean-challenge-cup-1896)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1898.html",
+          "notes": "First match printed 1 May 1898. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1898.html",
+          "notes": "Last regular match printed 28 August 1898 (RSSSF); playoff 28 August and 11 September. Weekday is the calendar day of the date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1898.html",
+          "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1898, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Challenge_Cup_1898",
+          "notes": "Dates not printed; the participant list is cited to The Chilian Times of 28 May 1898. Placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Challenge_Cup_1898",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+        ],
+        "notes": "No match dates printed in the page read."
+      },
+      "notes": "Calendar-year season: label 1898, every month in the start year (inverted)."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "valparaiso-wanderers",
+    "name": "Valparaíso Wanderers",
+    "fullName": "Valparaíso Wanderers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: Valparaíso side of the Football Association of Chile cups, 1896 (lost 0-8 to Victoria Rangers), 1897 (runners-up, 0-3 to Valparaíso in the final) and 1898 (second, 8 points). Listed by es Wikipedia apart from Santiago Wanderers (staged santiago-wanderers); whether the two are one club is not printed in the pages read, so no tie is made. Nothing else read."
+  },
+  {
+    "id": "victoria-rangers-valparaiso",
+    "name": "Victoria Rangers",
+    "fullName": "Victoria Rangers",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: Valparaíso club of the 1896 to 1898 Football Association of Chile championships (es Wikipedia page for 1898: Western Athletic Club was absorbed by Victoria Rangers). Nothing else read."
+  },
+  {
+    "id": "chilian-fc",
+    "name": "Chilian",
+    "fullName": "Chilian",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897"
+    ],
+    "notes": "R-816: entered the 1896 and 1897 Football Association of Chile cups (1896 semi-final lost 0-5 to Mackay and Sutherland). The pages read give only the name \"Chilian\"; town and founding not printed."
+  },
+  {
+    "id": "national-valparaiso",
+    "name": "National",
+    "fullName": "National",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897"
+    ],
+    "notes": "R-816: \"National\" of the 1896 and 1897 cups (lost 0-1 to Mackay and Sutherland in 1896). es Wikipedia names \"Valparaíso National\" for 1899 (Football Association of Chile table); the 1896 page prints only \"National\". NOT santiago-national (founded 1900 in Santiago)."
+  },
+  {
+    "id": "santiago-club-fc",
+    "name": "Santiago Club",
+    "fullName": "Santiago Club",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896"
+    ],
+    "notes": "R-816: named in the 1896 Challenge Cup first round (Chilian v Santiago Club, walkover). Nothing else read."
+  },
+  {
+    "id": "santiago-athletic-club",
+    "name": "Santiago Athletic",
+    "fullName": "Santiago Athletic",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896"
+    ],
+    "notes": "R-816: named in the 1896 Challenge Cup first round (Valparaíso v Santiago Athletic, walkover). Nothing else read."
+  },
+  {
+    "id": "escuela-naval-valparaiso",
+    "name": "Escuela Naval",
+    "fullName": "Escuela Naval",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: naval school side of the 1897 and 1898 championships (1898: 3 played, 1 point). Nothing else read."
+  },
+  {
+    "id": "britannia-valparaiso",
+    "name": "Britannia",
+    "fullName": "Britannia",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898"
+    ],
+    "notes": "R-816: entered the 1897 cup (lost 1-11 to Valparaíso) and the 1898 championship (4 played, lost all four, 0 points). Town taken from the Valparaíso competition, not printed."
+  },
+  {
+    "id": "atletico-municipal-medellin",
+    "name": "Atlético Municipal",
+    "fullName": "Atlético Municipal",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Medellín club, one of the ten clubs of the 1948 Colombian professional league (sixth, 18 points). Nothing else read."
+  },
+  {
+    "id": "deportes-caldas-manizales",
+    "name": "Deportes Caldas",
+    "fullName": "Deportes Caldas",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Manizales club of the 1948 Colombian professional league (third, 20 points). staged once-caldas and once-deportivo-de-manizales say the Once Deportivo and Deportes Caldas merged in 1961 into Once Caldas; this record is the 1948 club, no tie to once-caldas is made."
+  },
+  {
+    "id": "universidad-nacional-bogota",
+    "name": "Universidad Nacional",
+    "fullName": "Universidad Nacional",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816: Bogotá club that played its 1948 home games in Pereira (es Wikipedia); last of the ten, 8 points. Nothing else read. NOT pumas-unam (Mexico)."
+  },
+  {
+    "id": "americas-fc-caracas",
+    "name": "Las Américas",
+    "fullName": "Américas Fútbol Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816: champion of the 1921 first amateur-era tournament of the Venezuelan Primera División, Caracas (es Wikipedia: \"Las Américas Fútbol Club\", its first title; the page also says \"Américas\"). A magazine quoted there says the Salesians held a semi-official championship that América won. Nothing else read."
+  },
+  {
+    "id": "centro-atletico-sport-club-caracas",
+    "name": "Centro Atlético",
+    "fullName": "Centro Atlético Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816: runner-up of the 1921 Venezuelan championship, Caracas (es Wikipedia, quoting Arráiz on its strength at the time). Nothing else read."
+  },
+  {
+    "id": "racing-club-guayaquil",
+    "name": "Racing Club",
+    "fullName": "Racing Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816: champion of the first Campeonato Amateur de Guayaquil, 1922 (also 1924, 1931 per the page). Town Guayaquil from the competition; nothing else read. NOT racing-club-avellaneda."
+  },
+  {
+    "id": "oriente-guayaquil",
+    "name": "Oriente",
+    "fullName": "Oriente",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816: runner-up of the 1922 Campeonato Amateur de Guayaquil and champion of 1923 (es Wikipedia). Nothing else read."
+  }
+]
