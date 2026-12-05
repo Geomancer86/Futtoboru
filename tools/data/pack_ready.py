@@ -105,7 +105,8 @@ LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-prim
                  "campeonato-carioca-amea": "_rio-amea", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
                  "la-paz-football-association-championship": "_bolivia",
                  "football-association-of-chile-championship": "_chile",
-                 "santiago-football-association-league": "_chile-santiago", "venezuelan-primera-division": "_venezuela",
+                 "santiago-football-association-league": "_chile-santiago",
+                 "liga-central-de-football-de-santiago": "_chile-santiago", "venezuelan-primera-division": "_venezuela",
                  "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
 
 

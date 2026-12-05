@@ -10,7 +10,9 @@
     "venezuela",
     "argentina",
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -146,6 +148,54 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
       ],
       "notes": "12 clubs, double round-robin of 22 matches each (132 rows); Paulistano champions. Rows equal the printed table except one win/loss pair of Paulistano and Ypiranga (RSSSF and pt Wikipedia print the same table; see exceptions). Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "paraguayan-primera-division-1921",
+      "competition": "paraguayan-primera-division",
+      "name": "1921 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "cerro-porteno",
+        "presidente-hayes-asuncion",
+        "atlantida-sport-club-asuncion",
+        "atletico-triunfo-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs, points only (sum 180). Season opened 8 May 1921 (Olimpia 1-2 Cerro Porteno) and ended 9 April 1922. Guarani top. Atletico Triunfo last (figure 5 assumed by the source), relegated. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1921",
+      "competition": "football-association-of-chile-championship",
+      "name": "1921 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed)."
+    },
+    {
+      "id": "santiago-football-association-league-1921",
+      "competition": "santiago-football-association-league",
+      "name": "1921 Asociacion de Football de Santiago",
+      "participants": [
+        "gimnastico-arturo-prat-santiago",
+        "brigada-central-santiago",
+        "magallanes",
+        "internado-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1921"
+      ],
+      "notes": "Series Copa Republica (Gimnastico and Magallanes tied on 13, shared) and Copa Chile (Internado and Brigada Central tied on 13, shared); no tables printed. The series deciders were not held (Magallanes and Internado students away); Gimnastico and Brigada Central played the Copa Union and agreed to share it, no score printed."
     }
   ],
   "countryCalendars": [
@@ -252,6 +302,57 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1921, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1921, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 08.05 of 1921 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1921, every month in the start year (inverted)."
     }
   ]
 }

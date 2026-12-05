@@ -10,7 +10,8 @@
     "ecuador",
     "argentina",
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -151,6 +152,31 @@
         "http://www.rsssfbrasil.com/tablessz/sp1922.htm"
       ],
       "notes": "First round of 12 clubs (66 matches), second round of the best 8 (28 matches, to 4 Feb 1923); the printed table adds both. Corinthians champions. 94 rows; table equals the rows for every club. Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "football-association-of-chile-championship-1922",
+      "competition": "football-association-of-chile-championship",
+      "name": "1922 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1922",
+      "competition": "santiago-football-association-league",
+      "name": "1922 Asociacion de Football de Santiago",
+      "participants": [
+        "brigada-central-santiago",
+        "audax-italiano"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1922"
+      ],
+      "notes": "Series Copa Republica (Brigada Central, 17 points) and Copa Chile (Audax Italiano, 2-0 v General Borgono in its final); Copa Union final 7 Jan 1923 Brigada Central 0-0 Audax Italiano, both named champions. No tables."
     }
   ],
   "countryCalendars": [
@@ -256,6 +282,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1922, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
     }
   ]
 }

@@ -10,7 +10,9 @@
     "argentina",
     "brazil",
     "peru",
-    "uruguay"
+    "uruguay",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -159,6 +161,58 @@
         "https://1891.uy/campeonatos/1/1919/partidos"
       ],
       "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Universal-Penarol of 6 Jul awarded to Penarol (printed walkover; es Wikipedia: Universal left the field at 0-0). RSSSF counts it differently from es Wikipedia (see table_exceptions). Rows staged: the 18 Penarol matches only (1891.uy). Liverpool and Uruguay Onward promoted."
+    },
+    {
+      "id": "paraguayan-primera-division-1919",
+      "competition": "paraguayan-primera-division",
+      "name": "1919 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sastre-sport-asuncion",
+        "marte-atletico-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs (single round, 90 matches). Points only; Sol de America's figure is not printed (estimated 23 by the source, giving 180 in all). 1 row: River Plate 16-0 Marte Atletico, 12 Oct. Cerro Porteno top (champions by position: RSSSF states no champion). Marte Atletico last, relegated. The 1918 relegation playoff is staged in results_1919_paraguay_playoff.csv. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1919",
+      "competition": "football-association-of-chile-championship",
+      "name": "1919 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed)."
+    },
+    {
+      "id": "santiago-football-association-league-1919",
+      "competition": "santiago-football-association-league",
+      "name": "1919 Asociacion de Football de Santiago",
+      "participants": [
+        "gimnastico-arturo-prat-santiago",
+        "liverpool-santiago",
+        "arco-iris-santiago",
+        "eleuterio-ramirez-santiago",
+        "maestranza-atletico-santiago",
+        "cinco-de-abril-santiago",
+        "britania-santiago",
+        "maestranza-electrica-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1919"
+      ],
+      "notes": "Copa Union: eight clubs, single round of 9 dates (as printed; seven games each); points only. Gimnastico, Liverpool and Arco Iris level on 11 and all named champions ('after tying'), no playoff or tiebreak printed; the infobox names Eleuterio Ramirez runner-up although the table puts it 4th with 9. No match results."
     }
   ],
   "countryCalendars": [
@@ -263,6 +317,57 @@
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "10-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 12.10 of 1919 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1919, every month in the start year (inverted)."
     }

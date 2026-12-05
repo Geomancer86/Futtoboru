@@ -11,7 +11,9 @@
     "brazil",
     "bolivia",
     "peru",
-    "uruguay"
+    "uruguay",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -168,6 +170,55 @@
         "https://1891.uy/campeonatos/1/1916/partidos"
       ],
       "notes": "Nine clubs, double round-robin of 16 rounds (72 matches). All 72 scores staged from the es Wikipedia results grid (home club in the row, no dates printed); dates only for the 16 Penarol matches (1891.uy). The grid reproduces the es Wikipedia table; the RSSSF table differs for Wanderers, River Plate, Universal and Reformers (table_exceptions). No relegation; Charley promoted."
+    },
+    {
+      "id": "paraguayan-primera-division-1916",
+      "competition": "paraguayan-primera-division",
+      "name": "1916 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "olimpia-asuncion",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "sol-de-america-asuncion",
+        "mariscal-lopez-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Seven clubs (Copa El Diario, Olimpia's third title so it kept the cup). RSSSF prints Olimpia 12 played, 11-0-1, 22 points and points only for the others (sum 84 of 84 for 7 clubs, 12 games each); one row staged (Cerro Porteno 2-1 Olimpia, 8 Oct). Champion Olimpia. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1916",
+      "competition": "football-association-of-chile-championship",
+      "name": "1916 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). RSSSF prints one result in this section, undated and with no stage: Santiago Wanderers 4-0 Everton FC (not staged). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1916",
+      "competition": "santiago-football-association-league",
+      "name": "1916 Asociacion de Football de Santiago",
+      "participants": [
+        "magallanes",
+        "instituto-nacional-santiago",
+        "gimnastico-arturo-prat-santiago",
+        "liverpool-santiago",
+        "arco-iris-santiago",
+        "benjamin-davila-santiago",
+        "morning-star-santiago",
+        "cinco-de-abril-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1916"
+      ],
+      "notes": "Copa Union A: eight clubs, single round-robin; points only as printed (13, 10, 9, 7, 6, 5, 2, 2; Cinco de Abril has no position). No match results. Magallanes champions (third title), Instituto Nacional runner-up."
     }
   ],
   "countryCalendars": [
@@ -297,6 +348,57 @@
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1916"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1916, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1916, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "10-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 08.10 of 1916 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1916, every month in the start year (inverted)."
     }

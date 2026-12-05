@@ -10,7 +10,9 @@
     "argentina",
     "brazil",
     "peru",
-    "uruguay"
+    "uruguay",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -135,6 +137,57 @@
         "https://1891.uy/campeonatos/1/1918/partidos"
       ],
       "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). RSSSF and es Wikipedia tables agree. Rows staged: the 19 Penarol rows (1891.uy), one annulled match (9 May Penarol-Wanderers, replayed 7 Jul), the 18 played equal the table (15-2-1, 43-5). Misiones relegated, Belgrano promoted."
+    },
+    {
+      "id": "paraguayan-primera-division-1918",
+      "competition": "paraguayan-primera-division",
+      "name": "1918 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "marte-atletico-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1918"
+      ],
+      "notes": "Nine clubs, 16 played each (RSSSF and es Wikipedia). Cerro Porteno and Nacional level on 21: a championship playoff, abandoned on 10 Nov 1918 at 1-2 after 105 minutes, continued 12 Jan 1919 (2-2 after extra time), replayed 1-1, second replay 4-2 (RSSSF as relayed by a summariser; es Wikipedia prints one final 4-2, 3-0 in extra time, long delayed by the influenza epidemic: conflict kept). Cerro Porteno champions (third title). Sol de America beat Vencedor (Luque) 5-2 in a relegation playoff and stayed up. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1918",
+      "competition": "football-association-of-chile-championship",
+      "name": "1918 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1918",
+      "competition": "santiago-football-association-league",
+      "name": "1918 Asociacion de Football de Santiago",
+      "participants": [
+        "eleuterio-ramirez-santiago",
+        "liverpool-santiago",
+        "magallanes",
+        "britania-santiago",
+        "maestranza-electrica-santiago",
+        "gimnastico-arturo-prat-santiago",
+        "maestranza-atletico-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_A_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1918"
+      ],
+      "notes": "Copa Union A: seven clubs, single round of 6; played, W-D-L and points printed (two points a win checks on every row, 20 wins = 20 losses). Eleuterio Ramirez champions (second title), Liverpool runner-up. No match results."
     }
   ],
   "countryCalendars": [
@@ -239,6 +292,57 @@
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1918, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1918, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. Copied from the 1915 Paraguayan entry."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1918, every month in the start year (inverted)."
     }

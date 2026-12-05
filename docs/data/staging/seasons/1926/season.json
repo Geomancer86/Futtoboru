@@ -9,7 +9,9 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -63,6 +65,57 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1926, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1926, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 09.05 of 1926 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1926, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -149,6 +202,41 @@
         "http://www.rsssfbrasil.com/tablessz/sp1926.htm"
       ],
       "notes": "R-839: 8 clubs in the printed table, 56 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table clube-athletico-paulistano."
+    },
+    {
+      "id": "paraguayan-primera-division-1926",
+      "competition": "paraguayan-primera-division",
+      "name": "1926 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "guarani-asuncion",
+        "presidente-hayes-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs. RSSSF prints Nacional P18 W14 D3 L1 43-13 31 and 19 rows: scored rows give 13-3-1 43-13, the other win is the unscored 'w/o' row (exception). One abandoned at 2-0 (another source 5-1, replayed 9 Jan 1927) and one 'w/o' row: no goals, no side credited. Bracketed Nacional-website points differ for five clubs (exception). Source total 179 of 180. Nacional champions; Sastre Sport relegated. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "santiago-football-association-league-1926",
+      "competition": "santiago-football-association-league",
+      "name": "1926 Asociacion de Football de Santiago",
+      "participants": [
+        "brigada-central-santiago",
+        "gimnastico-arturo-prat-santiago",
+        "santiago-fc-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only (no CSV): Copa Republica Brigada Central (runner-up Gimnastico); Copa Chile Santiago (no runner-up printed)."
     }
   ]
 }

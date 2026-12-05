@@ -571,5 +571,17 @@
       "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
     ],
     "notes": "R-839. From 1926 to 1929 two Sao Paulo championships ran side by side: the APEA (competition campeonato-paulista-apea) and the LAF (Paulistano champions 1926, 1927, 1929; SC Internacional 1928 after a playoff). The 1929 LAF was interrupted before the end and the two leagues merged (page note); 1930 prints one league."
+  },
+  {
+    "id": "liga-central-de-football-de-santiago",
+    "name": "Liga Central de Football de Santiago",
+    "longName": "Primera Division of the Liga Central de Football de Santiago (Serie de Honor 1927, series A-F 1928, one table 1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1928",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929"
+    ],
+    "notes": "R-843. A separately named league: es Wikipedia puts 1927-1929 under the Liga Central de Football de Santiago, the Asociacion de Football de Santiago again in 1930 (santiago-football-association-league). Name is a series label."
   }
 ]

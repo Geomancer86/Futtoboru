@@ -19,3 +19,8 @@ Sources: RSSSF `tablesp/parahist.html` and `tablesc/chilevalparaiso.html` (both 
   - 1927: 5 clubs, 9 rows, table equals rows on every club. 1928: Serie A table (10), other series champions in notes, final round not played. 1929: 11 clubs, 55 rows (undated, no home/away), table equals rows on every club. 1930: 10 clubs, 40 of 45 rows (5 blank pairings): 3 clubs equal, 7 differ (exception).
 - Colo-Colo first appears in the 1928 series F (champions) and then 1929/1930. The Argentine-style national/professional leagues start 1933 (not in scope).
 - Gaps: all matches of 1916-1926; the 1928 series B-F tables (clubs without records); 1929-30 dates and home/away; a few new Santiago clubs hold only a name and years (no founding data); Liverpool (1916-19) and Liverpool Wanderers (1928-30) kept as two ids until a source says they are one.
+
+## Fold (R-843, 2026-12-05)
+- `incoming/R-843/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

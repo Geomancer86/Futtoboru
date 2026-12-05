@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "brazil",
-    "argentina"
+    "argentina",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -194,6 +196,54 @@
         "https://www.rsssf.org/tablesa/arg24.html"
       ],
       "notes": "The AAF Copa Campeonato 1924 (RSSSF arg24.html): 22 clubs, 226 matches played or awarded (RSSSF numbers 27 rounds, with unequal numbers of matches), Boca Juniors champions with 37 points; five matches were never disputed (All Boys-Boca Juniors, Alvear-Huracan, Huracan-Porteno, Progresista-Boca Juniors, Huracan-Sportsman: no rows). Argentinos Juniors withdrew (one award), Platense II withdrew (one award), one match suspended and decided on points. Sportsman is a new club record; Platense (BA, printed 'Platense II' in the table) is mapped to platense-ii-buenos-aires. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "paraguayan-primera-division-1924",
+      "competition": "paraguayan-primera-division",
+      "name": "1924 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "cerro-porteno",
+        "atlantida-sport-club-asuncion",
+        "general-caballero-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Eleven clubs, single round of 10 each (110 points). RSSSF prints Nacional P10 W9 D0 L1 26-8 18 and its 10 rows (equal; one bye on 7 Sep); bracketed figures of the Nacional club website differ for eight clubs: exception. Nacional champions. General Caballero and Sastre Sport relegated. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1924",
+      "competition": "football-association-of-chile-championship",
+      "name": "1924 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1924",
+      "competition": "santiago-football-association-league",
+      "name": "1924 Asociacion de Football de Santiago",
+      "participants": [
+        "jorge-v-santiago",
+        "brigada-central-santiago",
+        "union-espanola"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only (no CSV): Copa Republica Jorge V (runner-up Brigada Central); Copa Chile Union Deportiva Espanola (runner-up Santiago). No season page on es Wikipedia; list of champions of the Asociacion de Football de Santiago only."
     }
   ],
   "countryCalendars": [
@@ -271,6 +321,57 @@
           "https://www.rsssf.org/tablesa/arg24.html"
         ],
         "notes": "Matches on Sundays, with a few midweek dates printed (AAF round 6 on Thursday 29 May); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 22.06 of 1924 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
     }

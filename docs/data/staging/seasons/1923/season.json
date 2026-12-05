@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -189,6 +191,52 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1923"
       ],
       "notes": "First round of 12 clubs, second round of 8; Paulistano abandoned after 8 matches (void rows, printed table drops it); Corinthians champions. One walkover (Palestra Italia 0 x WO Corinthians, 'awarded 0-1' printed) is a row without goals. The RSSSF table differs from the rows in goals for six clubs (pt Wikipedia equals the rows; see exceptions). Competition assumed APEA as in 1917-1920. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "paraguayan-primera-division-1923",
+      "competition": "paraguayan-primera-division",
+      "name": "1923 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Ten clubs, points only (sum 177 of 180). One row dated 6 Jan 1924 (Guarani 2-1 Libertad). Guarani top. (1922: no championship, civil war: RSSSF; nothing staged.) Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1923",
+      "competition": "football-association-of-chile-championship",
+      "name": "1923 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1923",
+      "competition": "santiago-football-association-league",
+      "name": "1923 Asociacion de Football de Santiago",
+      "participants": [
+        "internado-santiago",
+        "brigada-central-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1923"
+      ],
+      "notes": "Series Copa Republica (Brigada Central; runner-up Fundicion Libertad) and Copa Chile (Internado; runner-up Defensor de Chile); Copa Union final 30 May 1924 Brigada Central 0-1 Internado. Internado champions. No tables."
     }
   ],
   "countryCalendars": [
@@ -269,6 +317,57 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1923, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. Copied from the 1915 Paraguayan entry."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1923, every month in the start year (inverted)."
     }
   ]
 }
