@@ -1,0 +1,28 @@
+[
+ {
+  "club": "lomas-athletic",
+  "ground": "lomas-athletic-field",
+  "players": [],
+  "notes": "R-802: ground for 1893 from the Fulbopedia 1893 season page ('Campo de juego en la Av. Meeks entre Italia y Loria'; Lomas home matches listed there) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 ; en Wikipedia has the club on 'a field two blocks from the railway station' from 1892 to 1897 (https://en.wikipedia.org/wiki/Lomas_Athletic_Club), not reconciled with the Meeks address. No further 1893 names found (es Wikipedia 12 names; en, it, es season pages, RSSSF, launion.com.ar and eldiariosur.com print none)."
+ },
+ {
+  "club": "quilmes-club",
+  "ground": "quilmes-old-ground",
+  "players": [],
+  "notes": "R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added."
+ },
+ {
+  "club": "buenos-aires-english-high-school",
+  "ground": "english-high-school-ground",
+  "players": [
+   "juan-mckechnie-1865"
+  ],
+  "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum."
+ },
+ {
+  "club": "buenos-aires-and-rosario-railway",
+  "ground": "buenos-aires-railway-belgrano-ground",
+  "players": [],
+  "notes": "R-802: no player of the 1893 side is named on RSSSF, en/es Wikipedia (club and season pages), Fulbopedia or CIHF bulletin 41. Short of the 11 minimum. Ground: see grounds.json."
+ }
+]
