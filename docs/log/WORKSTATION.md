@@ -1391,3 +1391,4 @@
 - 2026-12-04 · MERGE (research) · R-771 · no new men (no opposition-line-up source for 1896-99); England 1890s squads: free sources exhausted; branch deleted (D49).
 - 2026-12-04 · CLAIM (research) · England 1890s squads exhausted on free sources; next pack per PACKS_ROADMAP = 1.1 Argentina 1893: R-772 structure, R-773 squads.
 - 2026-12-04 · MERGE (research) · R-773 · Argentina 1893 squads: no new men (free sources print none); member ids sent to R-772; branch deleted (D49).
+- 2026-12-04 · PARKED (research) · R-772 Argentina 1893 structure: validator rejects season id 1893; branch ws/R-R-772 kept unmerged; asked the D61 PM for the calendar-year season id form.
