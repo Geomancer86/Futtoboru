@@ -1262,3 +1262,4 @@
 
 - 2026-12-05 · FIX · FIX-SOAK3a (difficulty_mod spec, soak #134 red 1) pushed; FIX-SOAK3 lane on reds 2-3. CLAIM · PROMO-BODIES. Queue after PACK-92: PROMO-PEOPLE (core births R-710/722/725/729/733, R-726 core-id dedupes, Kelso by hand), then follow-on packs 1894-98, START 1898-99.
 - 2026-12-05 · MERGE · PROMO-BODIES @ 53ace3c2 · 25 bodies into core authorities (31 total): R-730 British leagues/county FAs, R-761 FIFA + 9 associations + AFA; Southern League one record; R-734 21 charter rows on ifab/fa/football-league (1906 wage placeholder); ifab majority 0.75 sourced; lane tests + guards + validate + pytest 280 green. GBH-02..05 unblocked. Branch deleted.
+- 2026-12-05 · CLAIM · GBH-0203
