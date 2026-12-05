@@ -296,18 +296,18 @@ public final class ScreenshotTour extends Futtoboru {
             openDraw();
         });
         once("game-league-draw-done", () -> clickShot(LanguageModLoader.getValue("draw_all")));
-        // QOL2-U10: the cup draw comes with the first qualifying round, weeks into the season: wait for its letter
-        // (up to 200 days); no letter or no Draw All button = a PROBLEM line and no capture of a blank panel
+        // QOL2-U10: an exempt club (Preston) draws with the first round proper on 7 Jan (FIX-CUPDRAW): wait for its
+        // letter (up to 300 days); no letter or no Draw All button = a PROBLEM line and no capture of a blank panel
         once("game-cup-draw", () -> {
             finishDraws();
-            if (playUntilCupDraw(200)) {
+            if (playUntilCupDraw(300)) {
                 openDraw();
                 if (getSession().navigation().current() != GameScreenId.CUP_DRAW) {
                     problems.add(passName + ": the cup draw screen did not open");
                     skipShot = true;
                 }
             } else {
-                problems.add(passName + ": no cup draw within 200 days");
+                problems.add(passName + ": no cup draw within 300 days");
                 skipShot = true;
             }
         });

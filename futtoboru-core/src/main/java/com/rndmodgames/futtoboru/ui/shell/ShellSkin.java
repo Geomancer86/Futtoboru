@@ -604,6 +604,9 @@ public final class ShellSkin implements Disposable {
 
     /** the skin on buttons, switches, select boxes, scroll panes, fields, lists and links under the actor */
     public void dress(Actor actor) {
+        if (actor instanceof com.kotcrab.vis.ui.widget.VisRadioButton) {
+            return; // QOL2-U9: a one-of-several choice keeps its round radio look, never a switch
+        }
         if (actor instanceof VisCheckBox) {
             VisCheckBox box = (VisCheckBox) actor;
             if (!stock && box.getStyle() != switchStyle) {
