@@ -391,6 +391,12 @@ public final class AiParams {
      * and reach it; with a shorter flight he would land before the ball, with a longer one go too soon.
      */
     public double keeperDiveLeadS = 0.5;
+    /**
+     * CAL-25 (placeholder D30): facing a penalty kick (1891+) the keeper cannot read a dead ball struck from twelve yards:
+     * he holds his ground until the shot is this many seconds from him, then dives (instead of {@link #keeperDiveLeadS}
+     * and running across with the shot). Before CAL-25 a penalty went in about 40 % of the time; 1891-93 about 70-75 %.
+     */
+    public double penaltyKeeperDiveLeadS = 0.25;
 
     /**
      * E-19e (placeholder D30): perception and decision rates by distance to the ball, for a clock nobody watches
@@ -555,7 +561,8 @@ public final class AiParams {
                 && touchPowerTightWorst >= 0 && touchPowerTightBest >= 0 && dribbleLookM > 0 && dribbleSpaceM > 0
                 && shieldValue >= 0 && lineRoomM > 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
                 && tackleClearM >= 0, "between men");
-        req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
+        req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0 && penaltyKeeperDiveLeadS > 0,
+                "keeper");
         req(trees != null && spotReachedM > 0 && mateFreeM >= 0 && retreatMarginM >= 0 && keeperChargeM >= 0
                 && keeperSpaceM >= 0 && penaltyKeeperOutM >= 0 && penaltyKeeperOutM <= 6 * 0.9144
                 && keeperLongRushMinM >= 0 && keeperLongRushMaxM >= keeperLongRushMinM && keeperLongBallMps >= 0, "stage 2 trees");

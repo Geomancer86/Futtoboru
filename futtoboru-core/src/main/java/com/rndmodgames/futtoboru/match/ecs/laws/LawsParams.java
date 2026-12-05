@@ -102,9 +102,10 @@ public final class LawsParams {
      * FIX-CAL91: the share is the overall take-up (the larger of it and the appeal chance), so it acts only where it
      * tops the tuned appeal chances (ticks.json, CAL-MEN1: trips 0.17, pushes 0.1): 0.15 took up half as many pushes
      * again and put 1891-92 outside its CAL-E bands (home wins 54.9 %, draws 19.7 % v real 62.6 / 12.6); 0.11 keeps the
-     * law a small lift on pushes.
+     * law a small lift on pushes. CAL-25: 0.11 to 0.105 (penalties going in about 70 % made each one taken up worth more;
+     * home wins 1891-92 fell to 55.3 %, just outside the band; 56.8 % at 0.105).
      */
-    public double refereeDiscretionShare = 0.11;
+    public double refereeDiscretionShare = 0.105;
     /**
      * RULE-EFF1 (placeholder D30): impulse from which a contact counts as dangerous play, N·s: the 1889 referee may whistle
      * it unappealed, and from 1892 ({@link RulesProfile#dangerousPlay}) a fair charge this hard that floors a man is a

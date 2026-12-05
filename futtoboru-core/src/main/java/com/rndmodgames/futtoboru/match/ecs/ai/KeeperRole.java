@@ -23,6 +23,7 @@ final class KeeperRole {
 
     /** TAC-03 (placeholder D30): a long-kicking keeper's punt goes this much further per unit of throw weight off. */
     static final double PUNT_GAIN = 0.4;
+    private static final int PENALTY_KICK = com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.PENALTY_KICK.ordinal();
 
     private final AiContext c;
     private final AiReading r;
@@ -140,7 +141,16 @@ final class KeeperRole {
             double tg = depth / toward;
             double yl = by + pc.ballVy * tg;
             if (tg < 2.5 && Math.abs(yl) < postY + 2) {
-                if (dive(i, depth, toward, s, hl, postY)) {
+                // CAL-25: facing a penalty kick nobody has touched since, he holds his ground and dives late
+                boolean penalty = c.play.directFrom == PENALTY_KICK && c.play.restartTeam != c.side[i];
+                if (dive(i, depth, toward, s, hl, postY, penalty ? p.penaltyKeeperDiveLeadS : p.keeperDiveLeadS)) {
+                    return;
+                }
+                if (penalty) {
+                    c.move[i].stop();
+                    if (d < 7 && !ac.armed()) {
+                        armSave(i, d);
+                    }
                     return;
                 }
                 c.go(i, gx + s * 0.6, AiGeometry.clamp(yl, -postY + 0.3, postY - 0.3), c.athlete[i].topSpeed);
@@ -175,12 +185,12 @@ final class KeeperRole {
      * B-01: dive now if the shot (believed) crosses his depth within the lead time, on target or near it, low enough to
      * reach, and wider of him than his standing reach. True if he dived.
      */
-    private boolean dive(int i, double depth, double toward, int s, double hl, double postY) {
+    private boolean dive(int i, double depth, double toward, int s, double hl, double postY, double leadS) {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         double myDepth = s * b.x + hl;
         double t = (depth - myDepth) / toward; // the ball reaches his depth
-        if (t <= 0 || t > p.keeperDiveLeadS) {
+        if (t <= 0 || t > leadS) {
             return false;
         }
         double yAt = pc.ballY + pc.ballVy * t;

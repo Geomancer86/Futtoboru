@@ -102,6 +102,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     /** PITCH-01b: shot speed gained per unit of downhill aim along x (gain x grade; 0: a level ground). */
     private double slopeShot;
     private CrowdSystem crowd;
+    /** CAL-25: the score, for a side that has lost heart (null: no laws, as in drills); looked up once. */
+    private com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent play;
+    private boolean playLooked;
     /** TAC-08: each side's understanding (by {@link Team} ordinal) and whether it plays combination at kick-off. */
     private final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding[] understanding = {
             com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL,
@@ -239,6 +242,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         if (poss == null) {
             poss = new PossessionComponent(); // once per match
             ballEntity.add(poss);
+        }
+        if (!playLooked && a.heartGain > 0) {
+            play = ballEntity.getComponent(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class);
+            playLooked = play != null;
         }
         long tick = world.tickCount();
         int n = cached;
@@ -758,6 +765,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
             if (intent == ActionIntent.SHOT) {
                 factor *= lerp(a.shotNoiseAtSoft, 1, cmd.power); // B-02: placed is truer than struck
+                if (cmd.setPiece == PENALTY_RESTART) {
+                    factor *= a.penaltyNoiseScale; // CAL-25: a dead ball in his own time
+                }
             } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
                 factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
             }
@@ -1187,6 +1197,19 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         }
     }
 
+    /**
+     * CAL-25: the noise multiplier of side {@code team} by the score: 1 until it is {@link ActionParams#heartFromGoals}
+     * behind, then 1 + heartGain per goal of deficit from there (at most {@link ActionParams#heartMaxSteps} steps).
+     */
+    double heart(Team team) {
+        int deficit = play.goals(team.other()) - play.goals(team);
+        double steps = deficit - a.heartFromGoals + 1;
+        if (steps <= 0) {
+            return 1;
+        }
+        return 1 + a.heartGain * Math.min(steps, a.heartMaxSteps);
+    }
+
     /** fatigue x pressure x wet ball x awkward angle x stumble multiplier for player {@code i} aiming at (tx, ty). */
     private double noiseFactor(int i, BallComponent ball, double tx, double ty, double sat) {
         BodyComponent b = body[i];
@@ -1218,6 +1241,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 * (homeGround && b.team == Team.AWAY ? 1 + a.awayNoiseGain : 1);
         if (crowd != null) {
             f *= 1 - CrowdSystem.CONFIDENCE_GAIN * crowd.support(b.x, b.y, b.team);
+        }
+        if (play != null) {
+            f *= heart(b.team);
         }
         lastNoiseFactor = f;
         return f;
