@@ -25,6 +25,9 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeeting;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeetingPage;
+import java.util.List;
 
 /**
  * ALL-01c, headless (a no-op GL and batch) at 1280x720: the annual meeting screen names the league whose meeting it was
@@ -139,6 +142,57 @@ class AnnualMeetingLeagueLayoutTest extends BaseTest {
         screen.setCurrentClub(mine);
         screen.updateDynamicComponents();
         return textOf(screen);
+    }
+
+    /** ROLL-FLOW: a settled meeting's answers are greyed and each says why on hover (PT1-10: no silent grey button) */
+    @Test
+    void aSettledMeetingsAnswersSayWhyTheyAreGrey() {
+        application.setSeed(1889L);
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        Club mine = world.club(0);
+        Person owner = new Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(mine.getId());
+        world.game.setOwner(owner);
+        AnnualMeetingRecord r = new AnnualMeetingRecord();
+        r.setClubId(mine.getId());
+        r.setSeasonYear(1888);
+        r.setPlace(10);
+        r.setLeagueSize(12);
+        r.setVote(AnnualMeetingRecord.VOTE_REELECTED);
+        r.getQuestions().add(new AnnualMeetingRecord.Question(AnnualMeeting.GATES, "Mr Smith", "member",
+                new java.math.BigDecimal("1000")));
+        r.getAnswers().add(1);
+        r.setDecided(true);
+        world.game.getAnnualMeetings().add(r);
+        AnnualMeetingScreenTable screen = new AnnualMeetingScreenTable(application);
+        screen.setCurrentClub(mine);
+        screen.updateDynamicComponents();
+        textOf(screen); // laid out on a stage
+        List<com.kotcrab.vis.ui.widget.VisTextButton> answers = new java.util.ArrayList<>();
+        buttons(screen, answers);
+        answers.removeIf(b -> !b.getText().toString().equals(
+                com.rndmodgames.localization.LanguageModLoader.getValue(AnnualMeetingPage.answerKey(0))));
+        assertFalse(answers.isEmpty(), "the settled answers are shown");
+        for (com.kotcrab.vis.ui.widget.VisTextButton b : answers) {
+            assertTrue(b.isDisabled(), "a settled answer no longer presses");
+            boolean tip = false;
+            for (com.badlogic.gdx.scenes.scene2d.EventListener l : b.getListeners()) {
+                tip |= l.getClass().getName().contains("Tooltip");
+            }
+            assertTrue(tip, "a settled answer says why it is grey");
+        }
+    }
+
+    private static void buttons(Actor actor, List<com.kotcrab.vis.ui.widget.VisTextButton> out) {
+        if (actor instanceof com.kotcrab.vis.ui.widget.VisTextButton) {
+            out.add((com.kotcrab.vis.ui.widget.VisTextButton) actor);
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                buttons(child, out);
+            }
+        }
     }
 
     @Test

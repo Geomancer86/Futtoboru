@@ -385,8 +385,10 @@ public class RetainedListScreenTable extends VisTable {
         VisTable buttons = new VisTable(true);
         buttons.setName("actions");
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
+        // ROLL-FLOW: the presses stack in the column (three side by side ran past the right edge at 1280x720,
+        // "Offer what he asks" cut off on an undecided man)
         for (RetainedTerms.Action action : RetainedTerms.actions(c, more)) {
-            buttons.add(actionButton(manager, p, c, action)).left();
+            buttons.add(actionButton(manager, p, c, action)).left().fillX().row();
         }
         rows.add(buttons).left();
         rows.row();

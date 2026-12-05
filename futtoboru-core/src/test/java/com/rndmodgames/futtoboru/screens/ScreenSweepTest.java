@@ -142,15 +142,7 @@ class ScreenSweepTest {
         NewGameFixture.bind(application, game);
         application.getSession().navigation().reset();
 
-        bundle = new Properties();
-        try (InputStream in = ScreenSweepTest.class.getClassLoader()
-                .getResourceAsStream("mods/language/BaseBundle_en_us.properties")) {
-            assertNotNull(in, "the English bundle");
-            bundle.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-        }
-        for (Object value : bundle.values()) {
-            bundleValues.add(String.valueOf(value).trim());
-        }
+        loadBundle();
 
         GdxNativesLoader.load();
         previousGl = Gdx.gl;
@@ -164,6 +156,23 @@ class ScreenSweepTest {
             loadedVisUi = true;
         }
         Log.addErrorListener(errorListener);
+    }
+
+    /** the English bundle and its values, once (the checks need them; other flow tests reuse {@link #check}) */
+    static synchronized void loadBundle() throws IOException {
+        if (bundle != null) {
+            return;
+        }
+        Properties loaded = new Properties();
+        try (InputStream in = ScreenSweepTest.class.getClassLoader()
+                .getResourceAsStream("mods/language/BaseBundle_en_us.properties")) {
+            assertNotNull(in, "the English bundle");
+            loaded.load(new InputStreamReader(in, StandardCharsets.UTF_8));
+        }
+        for (Object value : loaded.values()) {
+            bundleValues.add(String.valueOf(value).trim());
+        }
+        bundle = loaded;
     }
 
     @AfterAll
@@ -442,7 +451,11 @@ class ScreenSweepTest {
 
     // ------------------------------------------------------------------ the checks
 
-    private static void check(Stage stage, String where, List<String> findings) {
+    /**
+     * The checks (b)-(e) on what the stage shows now; each finding is added to {@code findings} (package: the season-end
+     * flow reuses them on the screens it walks).
+     */
+    static void check(Stage stage, String where, List<String> findings) {
         float stageWidth = stage.getWidth();
         List<Actor> visible = new ArrayList<>();
         collectVisible(stage.getRoot(), visible);
@@ -464,7 +477,10 @@ class ScreenSweepTest {
                         + widestInside(actor));
             }
             // (c) buttons
-            if (actor instanceof Button) {
+            // a check box holds a choice the button beside it reads (the letter's "handle all of these", the
+            // proposal's "Strike"): it ticks by itself, it is not a dead press (ROLL-FLOW)
+            if (actor instanceof Button && !(actor instanceof com.badlogic.gdx.scenes.scene2d.ui.CheckBox)
+                    && !(actor instanceof com.kotcrab.vis.ui.widget.VisCheckBox)) {
                 buttonsChecked++;
                 Button button = (Button) actor;
                 boolean listened = hasGameListener(button);

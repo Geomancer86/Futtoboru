@@ -173,7 +173,7 @@ public class ShortlistScreenTable extends VisTable {
             done.setColor(UiTheme.color("text.secondary"));
             content.add(done).left().row();
         }
-        content.add(rows(save, list, today)).left().top().row();
+        content.add(com.rndmodgames.futtoboru.ui.UiFit.fit(rows(save, list, today))).left().top().row();
         content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
                 .padTop(UiTheme.space("lg")).row();
         content.add(adverts(save, today)).left().top().padTop(UiTheme.space("lg")).row();
@@ -183,6 +183,10 @@ public class ShortlistScreenTable extends VisTable {
         this.align(Align.top);
     }
 
+    /** ROLL-FLOW: the heading index of the source column, and how many headings stack in it (source, suggested, since) */
+    static final int SOURCE_COL = 4;
+    static final int SOURCE_STACK = 3;
+
     private VisTable rows(SaveGame save, List<ShortlistEntry> list, LocalDateTime today) {
         VisTable rows = new VisTable(true);
         String[] headers = { "candidates_col_name", "candidates_col_age", "candidates_col_position",
@@ -191,19 +195,32 @@ public class ShortlistScreenTable extends VisTable {
         CandidateListData.Column[] sorts = { CandidateListData.Column.NAME, CandidateListData.Column.AGE,
                 CandidateListData.Column.POSITION, CandidateListData.Column.CLUB, null, CandidateListData.Column.TIP,
                 CandidateListData.Column.SINCE, CandidateListData.Column.TRAINER, null, null };
+        // ROLL-FLOW: the source, who suggested him and since when share one column, stacked (ten columns side by side
+        // ran a long shortlist ~80 px past both edges of the 1280-wide game screen); each heading still sorts
+        VisTable sourceHead = null;
         for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
             // PT-C04s: a click on a heading sorts by it, a second click reverses
-            rows.add(controls.heading(headers[h], sorts[h], this::updateDynamicComponents)).left();
+            Actor heading = controls.heading(headers[h], sorts[h], this::updateDynamicComponents);
+            if (h >= SOURCE_COL && h < SOURCE_COL + SOURCE_STACK) {
+                if (sourceHead == null) {
+                    sourceHead = new VisTable();
+                    rows.add(sourceHead).left().top();
+                }
+                sourceHead.add(heading).left().row();
+                continue;
+            }
+            rows.add(heading).left();
         }
         rows.row();
+        int columns = headers.length - SOURCE_STACK + 1;
         if (list.isEmpty()) {
-            rows.add(new WrapLabel(text("shortlist_empty"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("shortlist_empty"))).colspan(columns).left();
             return rows;
         }
         List<ShortlistEntry> shown = sorted(save, list, today);
         if (shown.isEmpty()) {
-            rows.add(new WrapLabel(text("candidates_filter_none"))).colspan(headers.length).left();
+            rows.add(new WrapLabel(text("candidates_filter_none"))).colspan(columns).left();
             return rows;
         }
         for (ShortlistEntry e : shown) {
@@ -245,13 +262,17 @@ public class ShortlistScreenTable extends VisTable {
             rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                     .left();
             String playsFor = c != null && c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
-            rows.add(new WrapLabel(playsFor)).left();
-            rows.add(new WrapLabel(CandidateSourcesText.source(e))).left();
-            VisLabel by = new WrapLabel(CandidateSourcesText.suggestedBy(e));
+            // ROLL-FLOW: the free-text columns wrap in a narrow column; the source, who suggested him and since
+            // when are stacked in one (see the headings)
+            rows.add(WrapLabel.wrapped(playsFor)).left().width(UiTheme.size("col.number"));
+            VisTable source = new VisTable();
+            source.add(WrapLabel.wrapped(CandidateSourcesText.source(e))).left().width(UiTheme.size("col.long")).row();
+            VisLabel by = WrapLabel.wrapped(CandidateSourcesText.suggestedBy(e));
             by.setColor(UiTheme.color("text.secondary"));
-            rows.add(by).left();
-            rows.add(new WrapLabel(e.getSince() != null ? GameFormat.mediumDate(e.getSince().toLocalDate()) : "-"))
+            source.add(by).left().width(UiTheme.size("col.long")).row();
+            source.add(new WrapLabel(e.getSince() != null ? GameFormat.mediumDate(e.getSince().toLocalDate()) : "-"))
                     .left();
+            rows.add(source).left().top();
             // STARS-02 (D46): the club view per area in words and stars (as sure as the club is), the figures behind
             // the numbers toggle
             java.util.Map<Perception.Attr, Perception.Range> consensus = Perception.report(save, p, game.random())
@@ -328,13 +349,13 @@ public class ShortlistScreenTable extends VisTable {
             });
             VisTable end = new VisTable(true);
             // HL-B3a: the four actions stacked (side by side they made the row 300 px wide, and 1101 px with an open offer)
-            end.add(remove).left();
+            end.add(remove).left().row(); // ROLL-FLOW: stacked, one a row (side by side the row ran past the edge)
             end.add(CompareCard.button(() -> {
                 comparing = e.getPlayer().equals(comparing) ? null : e.getPlayer();
                 updateDynamicComponents();
             })).left().row();
-            end.add(watchControl(p, today)).left().colspan(2).row();
-            end.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left().colspan(2);
+            end.add(watchControl(p, today)).left().row();
+            end.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left();
             rows.add(end).left();
             rows.row();
         }

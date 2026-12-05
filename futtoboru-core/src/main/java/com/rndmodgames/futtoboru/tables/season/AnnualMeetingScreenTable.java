@@ -202,6 +202,8 @@ public class AnnualMeetingScreenTable extends VisTable {
                 group.add(b);
                 if (page.settled) {
                     b.setDisabled(true);
+                    // ROLL-FLOW: a settled meeting's answers say why they no longer press (PT1-10)
+                    com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "tip_agm_answered");
                     b.setChecked(q < page.answers.size() && page.answers.get(q) == a);
                 } else {
                     b.addListener(new ChangeListener() {
