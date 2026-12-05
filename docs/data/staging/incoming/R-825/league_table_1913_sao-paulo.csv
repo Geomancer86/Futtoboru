@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1913,1,sport-club-americano-sao-paulo,8,5,3,0,24,5,13,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
+1913,2,club-athletico-ypiranga-sao-paulo,8,3,3,2,10,8,9,,SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
+1913,3,internacional-sao-paulo,8,3,2,3,14,13,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
+1913,4,sport-club-corinthians-paulista,8,1,4,3,8,16,6,,SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
+1913,5,germania-sao-paulo,8,2,0,6,9,23,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
+1913,6,santos-futebol-clube,0,0,0,0,0,0,0,"abandoned; its matches were cancelled (RSSSF); pt Wikipedia prints 4 games, 1-0-3, 10-22, 2 points",SRC:http://www.rsssfbrasil.com/tablessz/sp1913.htm
