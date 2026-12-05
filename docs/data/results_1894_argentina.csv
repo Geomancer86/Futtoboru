@@ -4,6 +4,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-04-22,rosario-athletic-club,lobos-athletic-club,5,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-04-29,st-andrews-athletic-ar,retiro-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-05-03,flores-athletic,st-andrews-athletic-ar,3,2,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
+1894-05-06,retiro-athletic-club,lomas-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1894.html;result not found (RSSSF): Lomas won, score not printed; es Wikipedia shows only the winner's goal"
 1894-05-13,lomas-athletic,lobos-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-05-20,lomas-athletic,flores-athletic,6,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-05-24,flores-athletic,rosario-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
@@ -12,10 +13,12 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-06-03,rosario-athletic-club,lomas-athletic,1,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-06-10,flores-athletic,lobos-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-06-10,retiro-athletic-club,st-andrews-athletic-ar,0,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
+1894-06-29,rosario-athletic-club,retiro-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1894.html;result not found (RSSSF): Rosario won, score not printed"
 1894-07-01,flores-athletic,retiro-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-07-08,lomas-athletic,rosario-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-07-09,lobos-athletic-club,rosario-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-07-15,lomas-athletic,retiro-athletic-club,7,0,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
+1894-07-22,rosario-athletic-club,st-andrews-athletic-ar,,,,"SRC:https://www.rsssf.org/tablesa/arg1894.html;result not found (RSSSF): Rosario won, score not printed"
 1894-07-29,lobos-athletic-club,lomas-athletic,0,2,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-08-05,lomas-athletic,st-andrews-athletic-ar,6,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-08-05,retiro-athletic-club,lobos-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
@@ -24,4 +27,5 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-08-29,rosario-athletic-club,flores-athletic,3,1,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-08-29,st-andrews-athletic-ar,lobos-athletic-club,0,7,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
 1894-09-08,st-andrews-athletic-ar,lomas-athletic,0,2,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)
+1894-09-08,lobos-athletic-club,flores-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1894.html;walkover to Lobos (RSSSF, es Wikipedia), no score"
 1894-09-09,retiro-athletic-club,rosario-athletic-club,0,5,,SRC:https://www.rsssf.org/tablesa/arg1894.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1894_(Argentina)

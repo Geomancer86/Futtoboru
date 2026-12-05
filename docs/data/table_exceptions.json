@@ -222,5 +222,22 @@
       "https://www.rsssf.org/tablesa/arg1893.html",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1894",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "lomas-athletic",
+      "rosario-athletic-club",
+      "flores-athletic",
+      "lobos-athletic-club",
+      "st-andrews-athletic-ar",
+      "retiro-athletic-club"
+    ],
+    "reason": "RSSSF prints four 1894 results without a score (Retiro-Lomas 6 May, Rosario-Retiro 29 Jun, Rosario-St Andrew's 22 Jul: winner printed, score \"not found\"; Lobos v Flores 8 Sep walkover to Lobos). results_1894_argentina.csv keeps them without goals, so the computed table lacks those wins/losses; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. Buenos Aires and Rosario Railway took part but its matches were annulled and the printed table omits it. en Wikipedia's uncited table (Rosario 6-2-2, Flores 6-0-4, Lobos 3-3-4) is not adopted.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1894.html"
+    ]
   }
 ]
