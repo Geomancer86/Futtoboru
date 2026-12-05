@@ -1,0 +1,40 @@
+{
+  "id": "1907",
+  "name": "1907 Season",
+  "description": "Staged pack for the 1907 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1907-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1907",
+      "competition": "uruguayan-primera-division",
+      "name": "1907 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "nacional-uruguay",
+        "teutonia-montevideo",
+        "intrepido-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907"
+      ],
+      "notes": "Six clubs; River Plate FC promoted and debuting; RSSSF: Teutonia became Montevideo (es Wikipedia: Montevideo (Deutscher F.K.)), id teutonia-montevideo kept. Montevideo v Nacional not played. Final table only (RSSSF and es Wikipedia agree)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1907, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    }
+  ]
+}

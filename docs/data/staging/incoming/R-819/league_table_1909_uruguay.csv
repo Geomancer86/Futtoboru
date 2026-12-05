@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1909,1,montevideo-wanderers-uruguay,20,17,1,2,46,10,35,champions,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,2,curcc,20,15,4,1,34,16,34,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,3,river-plate-fc-montevideo,20,15,2,3,44,18,32,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,4,nacional-uruguay,20,14,1,5,42,18,29,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,5,dublin-montevideo,20,10,3,7,40,33,23,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,6,central-football-club-montevideo,20,7,2,11,24,31,16,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,7,bristol-montevideo,20,5,5,10,28,40,15,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,8,colon-montevideo,20,5,3,12,27,37,13,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,9,teutonia-montevideo,20,3,5,12,22,39,11,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,10,french-montevideo,20,3,2,15,18,55,8,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909
+1909,11,oriental-montevideo,20,1,2,17,18,46,4,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909

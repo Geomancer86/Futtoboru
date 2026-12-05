@@ -1,0 +1,43 @@
+{
+  "id": "1910",
+  "name": "1910 Season",
+  "description": "Staged pack for the 1910 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1910-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1910",
+      "competition": "uruguayan-primera-division",
+      "name": "1910 Uruguayan Primera Division",
+      "participants": [
+        "river-plate-fc-montevideo",
+        "curcc",
+        "nacional-uruguay",
+        "montevideo-wanderers-uruguay",
+        "central-football-club-montevideo",
+        "dublin-montevideo",
+        "libertad-montevideo",
+        "bristol-montevideo",
+        "french-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910"
+      ],
+      "notes": "Nine clubs, double round-robin of 16 matches each; Libertad promoted. Final table only (RSSSF and es Wikipedia agree)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1910, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    }
+  ]
+}

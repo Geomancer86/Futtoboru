@@ -1,0 +1,65 @@
+{
+  "id": "1908",
+  "name": "1908 Season",
+  "description": "Staged pack for the 1908 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1908-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1908",
+      "competition": "uruguayan-primera-division",
+      "name": "1908 Uruguayan Primera Division",
+      "participants": [
+        "river-plate-fc-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "dublin-montevideo",
+        "bristol-montevideo",
+        "albion-uruguay",
+        "curcc",
+        "teutonia-montevideo",
+        "french-montevideo",
+        "intrepido-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 fixtures, es Wikipedia); 69 scored matches staged, 20 walkovers and one unplayed match (CURCC v Nacional) without a score. Printed RSSSF table and es Wikipedia table differ in a few goals, see table_exceptions_R-819.json. CURCC left after its 10th match, Nacional after its 14th, Intrepido disaffiliated. Montevideo = teutonia-montevideo."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesu/uruhist.html",
+          "notes": "First match printed 1908-04-19 (es Wikipedia fixture list (many matches postponed; last printed date 15/11/1908 is a walkover, last played score 1 November)). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesu/uruhist.html",
+          "notes": "Last match printed 1908-11-15 (es Wikipedia fixture list (many matches postponed; last printed date 15/11/1908 is a walkover, last played score 1 November)). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
+    }
+  ]
+}
