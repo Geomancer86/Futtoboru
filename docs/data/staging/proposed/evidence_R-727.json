@@ -33,15 +33,17 @@
     "person": "fred-erentz-1865",
     "season": "1892-93",
     "club": "newton-heath",
-    "leagueApps": 31,
+    "leagueApps": 29,
     "leagueGoals": 0,
     "cupApps": 1,
     "caps": null,
     "honours": null,
     "captain": false,
-    "notes": "Page prints Frederick Charles Erentz born 1870; staged id says 1865; matched on name (one Erentz in the squad).",
+    "notes": "Page prints Frederick Charles Erentz born 1870; staged id says 1865; matched on name (one Erentz in the squad). RAT-EVFIX: the page table prints League 31, FA Cup 1, total 32, but Newton Heath played 30 League games (table) plus 2 test matches v Small Heath (22 and 27 Apr 1893) and 1 FA Cup tie; mufcinfo.com season page gives him 32 appearances in all and the Wikipedia prose says he missed only the away League match at Derby County on 11 Feb 1893. So 31 counts the 2 test matches: 30 - 1 = 29 League apps (test matches not counted, as for the other clubs).",
     "source": [
-      "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)"
+      "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table and prose)",
+      "https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Test Match competition 2 matches)",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Newton_Heath_F.C._season (30 League games, 2 test matches)"
     ]
   },
   {

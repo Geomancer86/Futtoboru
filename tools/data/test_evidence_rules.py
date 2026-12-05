@@ -63,6 +63,11 @@ def test_null_in_one_file_and_zero_in_another_warns():
     assert any("null in one evidence row and 0 in another" in w for w in warnings)
 
 
+def test_row_without_the_key_is_not_a_null():
+    caps_only = ("evidence_R-715.json", {"person": "a-man-1865", "season": "1892-93", "club": "everton", "caps": 2})
+    assert run(row(leagueGoals=0, cupApps=0), caps_only) == ([], [])
+
+
 def test_files_are_read_and_honours_only_file_skipped(tmp_path):
     staging = tmp_path / "staging"
     (staging / "proposed").mkdir(parents=True)
