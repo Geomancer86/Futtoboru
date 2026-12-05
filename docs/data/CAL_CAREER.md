@@ -72,19 +72,47 @@ Headless, Normal, deterministic (`CareerBots`, `CareerPatternReport`); generated
 | 12 | 10 (learning) | 7 (learning) | 10 (learning) | 6 (green) | 17 (practised) | 18 (practised) | 9 (learning) | 9 (learning) |
 | 15 | 11 (able) | 7 (learning) | 10 (learning) | 6 (green) | 18 (practised) | 19 (master) | 9 (learning) | 9 (learning) |
 
-## (e) AI secretary, season-end step
+## (e) AI secretary, middling club, middling staff
 
 | season | physical | technical | mental | keeper | negotiating | administration | press | tactics |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 7 (learning) | 9 (learning) | 6 (green) | 7 (learning) |
-| 2 | 7 (learning) | 7 (learning) | 7 (learning) | 6 (green) | 8 (learning) | 10 (learning) | 7 (learning) | 8 (learning) |
-| 3 | 8 (learning) | 8 (learning) | 8 (learning) | 7 (learning) | 9 (learning) | 12 (able) | 8 (learning) | 9 (learning) |
-| 4 | 9 (learning) | 9 (learning) | 9 (learning) | 7 (learning) | 9 (learning) | 13 (able) | 9 (learning) | 10 (learning) |
-| 5 | 9 (learning) | 9 (learning) | 9 (learning) | 7 (learning) | 10 (learning) | 14 (able) | 9 (learning) | 11 (able) |
-| 6 | 10 (learning) | 10 (learning) | 10 (learning) | 8 (learning) | 11 (able) | 15 (practised) | 10 (learning) | 12 (able) |
-| 9 | 12 (able) | 12 (able) | 12 (able) | 9 (learning) | 13 (able) | 17 (practised) | 12 (able) | 14 (able) |
-| 12 | 13 (able) | 13 (able) | 13 (able) | 10 (learning) | 15 (practised) | 18 (practised) | 13 (able) | 16 (practised) |
-| 15 | 14 (able) | 14 (able) | 14 (able) | 11 (able) | 16 (practised) | 20 (master) | 14 (able) | 17 (practised) |
+| 1 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 7 (learning) | 9 (learning) | 6 (green) | 6 (green) |
+| 2 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 9 (learning) | 10 (learning) | 6 (green) | 6 (green) |
+| 3 | 7 (learning) | 6 (green) | 7 (learning) | 6 (green) | 10 (learning) | 11 (able) | 6 (green) | 6 (green) |
+| 4 | 7 (learning) | 6 (green) | 7 (learning) | 6 (green) | 11 (able) | 12 (able) | 6 (green) | 7 (learning) |
+| 5 | 8 (learning) | 6 (green) | 7 (learning) | 6 (green) | 12 (able) | 12 (able) | 6 (green) | 7 (learning) |
+| 6 | 8 (learning) | 6 (green) | 7 (learning) | 6 (green) | 13 (able) | 13 (able) | 6 (green) | 7 (learning) |
+| 9 | 9 (learning) | 6 (green) | 8 (learning) | 6 (green) | 15 (practised) | 15 (practised) | 7 (learning) | 8 (learning) |
+| 12 | 10 (learning) | 6 (green) | 9 (learning) | 6 (green) | 17 (practised) | 16 (practised) | 7 (learning) | 9 (learning) |
+| 15 | 11 (able) | 6 (green) | 10 (learning) | 6 (green) | 18 (practised) | 18 (practised) | 8 (learning) | 9 (learning) |
+
+## (e2) AI secretary, leading club, strong staff
+
+| season | physical | technical | mental | keeper | negotiating | administration | press | tactics |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 8 (learning) | 9 (learning) | 6 (green) | 6 (green) |
+| 2 | 7 (learning) | 6 (green) | 7 (learning) | 6 (green) | 10 (learning) | 11 (able) | 6 (green) | 6 (green) |
+| 3 | 7 (learning) | 6 (green) | 7 (learning) | 6 (green) | 12 (able) | 13 (able) | 6 (green) | 7 (learning) |
+| 4 | 8 (learning) | 6 (green) | 8 (learning) | 6 (green) | 14 (able) | 14 (able) | 7 (learning) | 7 (learning) |
+| 5 | 9 (learning) | 6 (green) | 8 (learning) | 6 (green) | 15 (practised) | 15 (practised) | 7 (learning) | 7 (learning) |
+| 6 | 9 (learning) | 6 (green) | 9 (learning) | 6 (green) | 16 (practised) | 15 (practised) | 7 (learning) | 8 (learning) |
+| 9 | 11 (able) | 6 (green) | 10 (learning) | 6 (green) | 18 (practised) | 17 (practised) | 8 (learning) | 8 (learning) |
+| 12 | 12 (able) | 6 (green) | 11 (able) | 6 (green) | 19 (master) | 18 (practised) | 9 (learning) | 9 (learning) |
+| 15 | 13 (able) | 6 (green) | 12 (able) | 6 (green) | 20 (master) | 19 (master) | 9 (learning) | 10 (learning) |
+
+## (e3) AI secretary, small club, village staff
+
+| season | physical | technical | mental | keeper | negotiating | administration | press | tactics |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 8 (learning) | 6 (green) | 6 (green) |
+| 2 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 7 (learning) | 9 (learning) | 6 (green) | 6 (green) |
+| 3 | 6 (green) | 6 (green) | 6 (green) | 6 (green) | 8 (learning) | 10 (learning) | 6 (green) | 6 (green) |
+| 4 | 7 (learning) | 6 (green) | 6 (green) | 6 (green) | 9 (learning) | 10 (learning) | 6 (green) | 6 (green) |
+| 5 | 7 (learning) | 6 (green) | 6 (green) | 6 (green) | 10 (learning) | 11 (able) | 6 (green) | 6 (green) |
+| 6 | 7 (learning) | 6 (green) | 7 (learning) | 6 (green) | 11 (able) | 12 (able) | 6 (green) | 7 (learning) |
+| 9 | 8 (learning) | 6 (green) | 7 (learning) | 6 (green) | 13 (able) | 13 (able) | 6 (green) | 7 (learning) |
+| 12 | 8 (learning) | 6 (green) | 8 (learning) | 6 (green) | 14 (able) | 14 (able) | 7 (learning) | 8 (learning) |
+| 15 | 9 (learning) | 6 (green) | 8 (learning) | 6 (green) | 16 (practised) | 15 (practised) | 7 (learning) | 8 (learning) |
 
 ## Distance from the 2.4 bands
 
@@ -102,4 +130,5 @@ Headless, Normal, deterministic (`CareerBots`, `CareerPatternReport`); generated
 | (c) gain vs (a), season 7 | 30-40% faster | +14% admin, +60% judging | |
 | (d) farm vs (a), largest lead of any skill | never above | 0 levels | hard guard, `FarmBotGuardTest` |
 | (d2) flood vs (a), administration lead | not reachable in play | 1 levels | the game sends no such flood; 6 a week per kind is by design (2.5 rule 2) |
-| (e) AI vs (a), largest gap in words | within one star | 2 | AI has no staff school in this run |
+| (e) AI vs (a), largest gap in words | within one star | 1 | same staff as (a); default desk preset (CAL-CAREER2) |
+| (e)/(e2)/(e3) judging + tactics gain over 15 seasons vs (a) | not above (a) on average | 12 / 17 / 7 vs 15 | the busier club's man learns faster |

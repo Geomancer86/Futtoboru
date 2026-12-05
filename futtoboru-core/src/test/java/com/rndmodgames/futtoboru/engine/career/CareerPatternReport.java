@@ -48,6 +48,16 @@ class CareerPatternReport {
         return now - (judging ? 6 : 8);
     }
 
+    /** CAL-CAREER2: the points of judging (four groups) and tactics a run gained by a season's end */
+    static int judgingTactics(Run run, int season) {
+        int sum = 0;
+        for (String s : List.of(CraftLearning.PHYSICAL, CraftLearning.TECHNICAL, CraftLearning.MENTAL,
+                CraftLearning.KEEPER, CraftLearning.TACTICS)) {
+            sum += run.level(season, s) - 6;
+        }
+        return sum;
+    }
+
     private static String pct(double a, double base) {
         return base <= 0 ? "n/a" : String.format("%+.0f%%", 100 * (a / base - 1));
     }
@@ -63,14 +73,19 @@ class CareerPatternReport {
         Run d = CareerBots.run(new Pattern("(d) farm bot", Kind.FARM, CareerBots.middlingStaff()), SEASONS);
         Run f = CareerBots.run(new Pattern("(d2) farm bot + flood of 10 distinct trivial letters a week", Kind.FLOOD,
                 CareerBots.middlingStaff()), SEASONS);
-        Run e = CareerBots.run(new Pattern("(e) AI secretary, season-end step", Kind.AI, List.of()), SEASONS);
+        Run e = CareerBots.run(new Pattern("(e) AI secretary, middling club, middling staff", Kind.AI,
+                CareerBots.middlingStaff(), "middling"), SEASONS);
+        Run eTop = CareerBots.run(new Pattern("(e2) AI secretary, leading club, strong staff", Kind.AI,
+                CareerBots.strongStaff(), "leading"), SEASONS);
+        Run eVillage = CareerBots.run(new Pattern("(e3) AI secretary, small club, village staff", Kind.AI,
+                CareerBots.villageStaff(), "small"), SEASONS);
 
         StringBuilder out = new StringBuilder();
         out.append("# CAL-CAREER: career-pattern bots (advisory)\n\n");
         out.append("Headless, Normal, deterministic (`CareerBots`, `CareerPatternReport`); generated, not a spec. Levels at the end of "
                 + "each season, word in brackets (green < 7, learning 7-10, able 11-14, practised 15-18, master 19+). "
                 + "Bands are DIFFICULTY.md 2.4; nothing here fails or tunes a number. Only `FarmBotGuardTest` is hard.\n\n");
-        for (Run run : List.of(a, b, c, d, f, e)) {
+        for (Run run : List.of(a, b, c, d, f, e, eTop, eVillage)) {
             out.append("## ").append(run.name).append("\n\n| season |");
             for (String s : CareerBots.SKILLS) {
                 out.append(' ').append(s).append(" |");
@@ -127,7 +142,12 @@ class CareerPatternReport {
             }
         }
         out.append("| (e) AI vs (a), largest gap in words | within one star | ").append(stars)
-                .append(" | AI has no staff school in this run |\n");
+                .append(" | same staff as (a); default desk preset (CAL-CAREER2) |\n");
+        int last = SEASONS - 1;
+        out.append("| (e)/(e2)/(e3) judging + tactics gain over ").append(SEASONS).append(" seasons vs (a) | not above (a) on average | ")
+                .append(judgingTactics(e, last)).append(" / ").append(judgingTactics(eTop, last)).append(" / ")
+                .append(judgingTactics(eVillage, last)).append(" vs ").append(judgingTactics(a, last))
+                .append(" | the busier club's man learns faster |\n");
 
         String text = out.toString();
         System.out.println(text);
