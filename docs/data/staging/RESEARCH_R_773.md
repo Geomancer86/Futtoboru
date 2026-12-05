@@ -9,3 +9,7 @@ Result: no new men, no births, no corrections. Free pages checked print no line-
 - es page for BA&RR: 404.
 
 Squad counts before -> after: Lomas 12 -> 12, Flores 19 -> 19, Quilmes Club 11 -> 11 (surname-led placeholders, births unknown), English High School 0 -> 0, BA&RR 0 -> 0 (1 man in 1891 only). No 1893 line-up for EHS or BA&RR on free pages; the books the pages cite (Escobar Bavio, Iwanczuk) are not online.
+
+## Fold (R-773, 2026-12-04)
+- `incoming/R-773/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
