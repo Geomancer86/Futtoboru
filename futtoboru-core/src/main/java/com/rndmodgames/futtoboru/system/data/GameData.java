@@ -319,7 +319,9 @@ public class GameData {
                 "generated", "bool");
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
                 "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar",
-                "countryCalendars", "list:calendar");
+                "countryCalendars", "list:calendar",
+                // START-89b: men released at the start season's retained lists, free on day one
+                "freeAgents", "refs:person");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");

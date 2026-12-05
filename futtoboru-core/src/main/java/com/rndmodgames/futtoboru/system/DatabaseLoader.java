@@ -915,6 +915,7 @@ public class DatabaseLoader {
             laterSquadSeasons.add(season);
 
             loadSquads(data, season, dataIds, rng, startYear, leagueClubs, null, season.getStartDate());
+            loadFreeAgents(r, season, rng);
 
             // Editions of this season (participants by runtime club id)
             Map<CompetitionEdition, Competition> editions = new LinkedHashMap<>();
@@ -1255,6 +1256,32 @@ public class DatabaseLoader {
                     + " they play as separate copies until the data review (docs/data/REVIEW_1888-89.md)");
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + season.getClubs().size() + " SEASON CLUBS");
+    }
+
+    /**
+     * START-89b: the men a start season lists as free on its first day (released at the retained lists): players
+     * with generated attributes, the slot the free pool is shortest of and the tier 2-3 band of an unrated man; no
+     * club and no contract. {@code NewCareerBuilder} puts them among the game's free agents.
+     */
+    private void loadFreeAgents(DataRecord seasonRecord, Season season, RandomSource rng) {
+        for (String personId : seasonRecord.refs("freeAgents")) {
+            Person person = personsByDataId.get(personId);
+            if (person == null || !squadListed.add(personId)) {
+                continue; // unknown man, or one a squad already holds
+            }
+            Player player = new Player();
+            player.setId(person.getId());
+            player.setPerson(person);
+            RandomSource playerRng = rng.fork("player:" + person.getId());
+            new PlayerAttributeGenerator().generatePlayerAttributes(player, person, season.getStartDate(),
+                    playerRng.fork("attributes"));
+            season.getFreeAgents().add(player);
+        }
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(season.getFreeAgents());
+        for (Player p : season.getFreeAgents()) {
+            com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
+                    rng.fork("player:" + p.getId()).fork("placeholder"));
+        }
     }
 
     private Person copyOf(Person canonical, long runtimeId) {

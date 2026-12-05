@@ -159,5 +159,25 @@
       }
     ],
     "notes": "SJ-89: the 1889-90 calendar rules from the real dates."
-  }
+  },
+  "freeAgents": [
+    "rowland-wright-1861",
+    "frederick-carter-1865",
+    "sidney-clark-1861",
+    "isaac-brown-1866",
+    "martin-king-1861",
+    "philip-roberts-1862",
+    "evan-martin-1861",
+    "owen-harrison-1869",
+    "leonard-lee-1864",
+    "ebenezer-smith-1862",
+    "nathan-roberts-1869",
+    "mark-ward-1861",
+    "lewis-edwards-1869",
+    "louis-robinson-1862",
+    "luke-cook-1865",
+    "israel-carter-1868",
+    "horatio-clarke-1862",
+    "philip-davies-1867"
+  ]
 }
