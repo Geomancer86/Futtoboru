@@ -127,6 +127,18 @@ public final class InboxData {
         return counts;
     }
 
+    /** QOL2-U3: the list title; the unread among the shown letters ride along, so it agrees with the filter counts. */
+    public static String listTitle(List<Message> shown) {
+        int unread = 0;
+        for (Message m : shown) {
+            if (isUnread(m)) {
+                unread++;
+            }
+        }
+        return unread > 0 ? LanguageModLoader.format("inbox_messages_count_unread", shown.size(), unread)
+                : LanguageModLoader.format("inbox_messages_count", shown.size());
+    }
+
     /** Marks every message of the tab read; returns how many changed. */
     public static int markAllRead(List<Message> all, Tab tab) {
         int changed = 0;

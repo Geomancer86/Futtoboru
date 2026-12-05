@@ -79,7 +79,7 @@ public class PersonDetailsScreenTable extends VisTable {
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
         owner = save == null ? null : save.getOwner();
-        ManagerDetailsData data = ManagerDetailsData.of(person, club, today);
+        ManagerDetailsData data = ManagerDetailsData.of(save, person, club, today);
 
         if (person == owner) {
             buildManagerPage(data, save, person);
@@ -130,7 +130,7 @@ public class PersonDetailsScreenTable extends VisTable {
         pair(card, "current_job", PersonDisplay.postName(p, owner));
         if (d.hasClub()) {
             clubPair(card, "current_club", d.club);
-            leaguePair(card, d.club.getCurrentLeague());
+            leaguePair(card, d.league);
         } else {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
         }
@@ -175,7 +175,7 @@ public class PersonDetailsScreenTable extends VisTable {
             return card;
         }
         clubPair(card, "current_club", d.club);
-        leaguePair(card, d.club.getCurrentLeague());
+        leaguePair(card, d.league);
         if (d.inPostSince != null) {
             pair(card, "pd_since", GameFormat.mediumDate(d.inPostSince));
         }
@@ -203,7 +203,9 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
             return card;
         }
-        String place = d.leaguePosition > 0
+        String place = d.played == 0 && d.leaguePosition > 0
+                ? LanguageModLoader.getValue("league_season_not_started") // QOL2-U3
+                : d.leaguePosition > 0
                 ? LanguageModLoader.getValue("pd_place_value").replace("{0}", String.valueOf(d.leaguePosition)).replace("{1}", String.valueOf(d.leagueSize))
                 : PersonDisplay.unknown();
         pair(card, "pd_league_place", place);

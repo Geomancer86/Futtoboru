@@ -28,6 +28,7 @@ public class SaveSummary {
     /** POLISH-01: the world seed and whether it was typed ({@link #withSeed}; optional, null in old saves) */
     private Long seed;
     private boolean seedTyped;
+    private Integer played;
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {
@@ -134,6 +135,17 @@ public class SaveSummary {
     }
 
     /** POLISH-01: the world seed ({@code null} when the header has none) and whether it was typed at New Career. */
+    /** QOL2-U3: the League matches the club had played on the save day (null in older saves). */
+    public SaveSummary withPlayed(Integer played) {
+        this.played = played;
+        return this;
+    }
+
+    /** QOL2-U3: the League matches played on the save day, or null when the save does not say */
+    public Integer getPlayed() {
+        return played;
+    }
+
     public SaveSummary withSeed(Long seed, boolean typed) {
         this.seed = seed;
         this.seedTyped = seed != null && typed;

@@ -351,10 +351,17 @@ public class FinancesScreenTable extends VisTable {
             case HOLDS:
                 line = LanguageModLoader.getValue("finances_forecast_holds");
                 break;
+            case MENDING: // QOL2-U3
+                line = LanguageModLoader.getValue("finances_forecast_mending");
+                break;
+            case IN_DEBT:
+                line = LanguageModLoader.getValue("finances_forecast_in_debt");
+                break;
             default:
                 line = LanguageModLoader.getValue("finances_forecast_unknown");
         }
-        card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT ? "state.negative"
+        card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT || f.kind() == FinanceForecast.Kind.IN_DEBT
+                ? "state.negative" : f.kind() == FinanceForecast.Kind.MENDING ? "state.warning"
                 : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap")).row();
         if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {

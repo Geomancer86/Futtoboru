@@ -32,7 +32,11 @@ public final class FinanceForecast {
         /** the bank facility is used up in {@code weeks} */
         FACILITY,
         /** the facility (or, without one, the balance) is used up already */
-        SPENT
+        SPENT,
+        /** QOL2-U3: the club is overdrawn, the balance rising */
+        MENDING,
+        /** QOL2-U3: the club is overdrawn, the balance not rising */
+        IN_DEBT
     }
 
     /** The forecast: its kind, the weeks (BALANCE, FACILITY), the weekly rate and the last balances (oldest first). */
@@ -68,12 +72,16 @@ public final class FinanceForecast {
             return new Forecast(Kind.UNKNOWN, 0, BigDecimal.ZERO, recent);
         }
         BigDecimal rate = rate(weekly);
+        boolean overdrawn = now.signum() < 0; // QOL2-U3: money in debt never "holds"
+        if (rate.signum() > 0 && overdrawn) {
+            return new Forecast(Kind.MENDING, 0, rate, recent);
+        }
         if (rate.signum() >= 0) {
-            return new Forecast(Kind.HOLDS, 0, rate, recent);
+            return new Forecast(overdrawn ? Kind.IN_DEBT : Kind.HOLDS, 0, rate, recent);
         }
         double weeks = headroom.doubleValue() / -rate.doubleValue();
         if (weeks > HORIZON_WEEKS) {
-            return new Forecast(Kind.HOLDS, 0, rate, recent);
+            return new Forecast(overdrawn ? Kind.IN_DEBT : Kind.HOLDS, 0, rate, recent);
         }
         return new Forecast(limit.signum() > 0 ? Kind.FACILITY : Kind.BALANCE, Math.max(1, (int) Math.floor(weeks)),
                 rate, recent);
