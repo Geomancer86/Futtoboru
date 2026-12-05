@@ -210,6 +210,12 @@ public final class AnnualMeeting {
      */
     public static AnnualMeetingRecord build(Club club, ClubCommittee committee, ReElection vote, Integer place,
             Integer leagueSize, int seasonYear, LocalDateTime from, LocalDateTime now) {
+        return build(club, committee, vote, place, leagueSize, seasonYear, from, now, CommitteeManager.NEW_MAN_DAYS);
+    }
+
+    /** DIFF-02: the same with the days of grace of the committee's level (the player's club only; AI clubs Normal) */
+    public static AnnualMeetingRecord build(Club club, ClubCommittee committee, ReElection vote, Integer place,
+            Integer leagueSize, int seasonYear, LocalDateTime from, LocalDateTime now, int newManDays) {
         AnnualMeetingRecord r = new AnnualMeetingRecord();
         r.setClubId(club.getId());
         r.setSeasonYear(seasonYear);
@@ -249,7 +255,7 @@ public final class AnnualMeeting {
         r.setSecretaryId(committee.getSecretaryId());
         r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), lostPlace(vote, club.getId()))
                 || committee.getSecretaryId() != null
-                        && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.newMan(committee, now));
+                        && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.newMan(committee, now, newManDays));
         return r;
     }
 
@@ -320,8 +326,10 @@ public final class AnnualMeeting {
                     place = i + 1;
                 }
             }
-            AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
             boolean ours = club == own;
+            int graceDays = ours ? CommitteeManager.newManDays(game) : CommitteeManager.NEW_MAN_DAYS; // DIFF-02
+            AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now,
+                    graceDays);
             motion(club, ours, r, now); // GRD-03c: the limited-company motion, debated with the meeting's other business
             r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
             r.setLeagueName(league.getName()); // ALL-01c: whose meeting it was
@@ -334,7 +342,7 @@ public final class AnnualMeeting {
                 }
             }
             if (r.isReengaged() && committee.getSecretaryId() != null
-                    && !CommitteeManager.newMan(committee, now)) {
+                    && !CommitteeManager.newMan(committee, now, graceDays)) {
                 // CAREER-02: the committee keeping its secretary is a mark in his favour (player and AI alike)
                 com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.reelected(
                         CommitteeManager.person(game, committee.getSecretaryId()), CommitteeManager.footballYear(now));

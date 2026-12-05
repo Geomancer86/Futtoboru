@@ -670,7 +670,10 @@ public class CommitteeScreenTable extends VisTable {
             lines.add(LanguageModLoader.format("committee_why_place", GameFormat.integer(place.position()),
                     GameFormat.integer(place.clubs()), GameFormat.integer(c.getTargetPosition())));
         }
-        Integer weeks = CommitteeReadout.weeksToNext(c);
+        boolean mine = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ours(game, club);
+        Integer weeks = mine ? CommitteeReadout.weeksToNext(c,
+                com.rndmodgames.futtoboru.engine.committee.CommitteeManager.dismissBelow(game))
+                : CommitteeReadout.weeksToNext(c);
         String step = LanguageModLoader.getValue(CommitteeReadout.nextStepKey(c.getWarnings()));
         lines.add(weeks == null ? LanguageModLoader.getValue("committee_why_safe")
                 : weeks == 0 ? LanguageModLoader.format("committee_why_now", step)
@@ -678,6 +681,13 @@ public class CommitteeScreenTable extends VisTable {
         if (GameOptions.showFigures()) {
             lines.add(LanguageModLoader.format("committee_why_figure", GameFormat.integer(c.getConfidence()),
                     GameFormat.decimal(CommitteeReadout.weeklyRate(c.getMovers()), 1)));
+        }
+        if (mine) { // DIFF-02: when the level changes how long the committee bears poor standing, the page says so
+            String why = com.rndmodgames.futtoboru.system.newgame.DifficultyDial.why(game,
+                    com.rndmodgames.futtoboru.system.newgame.DifficultyDial.PATIENCE);
+            if (!why.isEmpty()) {
+                lines.add(why);
+            }
         }
         return lines;
     }

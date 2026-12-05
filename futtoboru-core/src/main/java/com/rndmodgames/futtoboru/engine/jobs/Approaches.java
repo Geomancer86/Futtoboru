@@ -77,7 +77,7 @@ public final class Approaches {
             whyArg = club.getName();
         }
         weight += com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, owner); // CAREER-11
-        Integer min = JobManager.minStanding(game, club);
+        Integer min = JobManager.minStandingFor(game, owner, JobManager.minStanding(game, club)); // DIFF-02
         if (weight < pickWeight + APPROACH_MARGIN || JobManager.lacksStanding(owner, min)) {
             return null;
         }
