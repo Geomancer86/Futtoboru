@@ -73,7 +73,7 @@ def check_rows(rows: list, games: dict) -> tuple[list, list]:
             caps.setdefault(r.get("person"), {}).setdefault(r.get("season"), []).append(r["caps"])
     for (person, season), rs in sorted(seen.items(), key=lambda e: tuple(map(str, e[0]))):
         for k in COUNTS:
-            vals = {r.get(k) for _fn, r in rs}
+            vals = {r.get(k) for _fn, r in rs if k in r}  # a file that does not carry the field (R-715 caps rows) says nothing
             if None in vals and 0 in vals:
                 warnings.append(f"{person} {season}: `{k}` is null in one evidence row and 0 in another")
     for person, by_season in sorted(caps.items(), key=lambda e: str(e[0])):

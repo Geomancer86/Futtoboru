@@ -38,18 +38,18 @@
    "club": "aston-villa",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7895,
+   "P": 0.8167,
    "confidence": 1.0,
-   "R": 0.7895,
-   "tier": 4,
+   "R": 0.8167,
+   "tier": 5,
    "keyCentres": {
-    "speed": 16.89,
-    "longShots": 16.89,
-    "heading": 16.89,
-    "acceleration": 16.89,
-    "positioning": 16.89
+    "speed": 17.17,
+    "longShots": 17.17,
+    "heading": 17.17,
+    "acceleration": 17.17,
+    "positioning": 17.17
    },
-   "otherCentre": 13.39,
+   "otherCentre": 13.67,
    "draw": 2,
    "roles": [
     "captain-leader",
@@ -58,7 +58,7 @@
    "age": 28,
    "starsSpread": 0.5,
    "subscores": {
-    "A": 0.8627,
+    "A": 0.8983,
     "O": 0.3333,
     "C": 1.0,
     "H": 0.2857
@@ -78,7 +78,7 @@
    "club": "aston-villa",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1228,
+   "P": 0.15,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -114,18 +114,18 @@
    "club": "bolton-wanderers",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7241,
+   "P": 0.7419,
    "confidence": 0.8,
-   "R": 0.6493,
+   "R": 0.6635,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.49,
-    "stamina": 15.49,
-    "tackling": 15.49,
-    "teamwork": 15.49,
-    "endurance": 15.49
+    "passing": 15.64,
+    "stamina": 15.64,
+    "tackling": 15.64,
+    "teamwork": 15.64,
+    "endurance": 15.64
    },
-   "otherCentre": 11.99,
+   "otherCentre": 12.14,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -133,7 +133,7 @@
    "age": 25,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.9167,
+    "A": 0.9355,
     "O": 0.25
    },
    "evidence": [
@@ -148,24 +148,24 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.0938,
+   "P": 0.1351,
    "confidence": 0.08,
-   "R": 0.3295,
+   "R": 0.3328,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.29,
-    "marking": 12.29,
-    "positioning": 12.29,
-    "strength": 12.29,
-    "heading": 12.29
+    "tackling": 12.33,
+    "marking": 12.33,
+    "positioning": 12.33,
+    "strength": 12.33,
+    "heading": 12.33
    },
-   "otherCentre": 8.79,
+   "otherCentre": 8.83,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.1034,
+    "A": 0.1351,
     "O": 0.3929
    },
    "evidence": [
@@ -180,24 +180,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6207,
+   "P": 0.6129,
    "confidence": 0.56,
-   "R": 0.5365,
+   "R": 0.5469,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.36,
-    "stamina": 12.86,
-    "tackling": 14.36,
-    "teamwork": 12.86,
-    "endurance": 12.86
+    "passing": 14.47,
+    "stamina": 12.97,
+    "tackling": 14.47,
+    "teamwork": 12.97,
+    "endurance": 12.97
    },
-   "otherCentre": 10.86,
+   "otherCentre": 10.97,
    "draw": 2,
    "roles": [],
    "age": 16,
    "starsSpread": 1.16,
    "subscores": {
-    "A": 0.3333,
+    "A": 0.3548,
     "O": 0.9545
    },
    "evidence": [
@@ -212,24 +212,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0351,
+   "P": 0.05,
    "confidence": 0.08,
-   "R": 0.1408,
+   "R": 0.142,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.41,
-    "longShots": 10.41,
-    "heading": 10.41,
-    "acceleration": 10.41,
-    "positioning": 10.41
+    "speed": 10.42,
+    "longShots": 10.42,
+    "heading": 10.42,
+    "acceleration": 10.42,
+    "positioning": 10.42
    },
-   "otherCentre": 6.91,
+   "otherCentre": 6.92,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0686,
+    "A": 0.0763,
     "O": 0.0686
    },
    "evidence": [
@@ -244,18 +244,18 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3684,
+   "P": 0.4,
    "confidence": 0.8,
-   "R": 0.3247,
+   "R": 0.35,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.75,
-    "longShots": 12.25,
-    "heading": 12.25,
-    "acceleration": 11.75,
-    "positioning": 11.25
+    "speed": 12.0,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.0,
+    "positioning": 11.5
    },
-   "otherCentre": 8.75,
+   "otherCentre": 9.0,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -263,7 +263,7 @@
    "age": 20,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.9412,
+    "A": 0.9661,
     "O": 0.1961
    },
    "evidence": [
@@ -278,24 +278,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.1897,
+   "P": 0.2097,
    "confidence": 0.16,
-   "R": 0.391,
-   "tier": 2,
+   "R": 0.4224,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.91,
-    "stamina": 12.91,
-    "tackling": 12.91,
-    "teamwork": 12.91,
-    "endurance": 12.91
+    "passing": 13.22,
+    "stamina": 13.22,
+    "tackling": 13.22,
+    "teamwork": 13.22,
+    "endurance": 13.22
    },
-   "otherCentre": 9.41,
+   "otherCentre": 9.72,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.1458,
+    "A": 0.1452,
     "O": 0.25
    },
    "evidence": [
@@ -310,24 +310,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3448,
+   "P": 0.3548,
    "confidence": 0.8,
-   "R": 0.3617,
+   "R": 0.3765,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.62,
-    "stamina": 12.62,
-    "tackling": 12.62,
-    "teamwork": 12.62,
-    "endurance": 12.62
+    "passing": 12.76,
+    "stamina": 12.76,
+    "tackling": 12.76,
+    "teamwork": 12.76,
+    "endurance": 12.76
    },
-   "otherCentre": 9.12,
+   "otherCentre": 9.26,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4167,
+    "A": 0.4839,
     "O": 0.25
    },
    "evidence": [
@@ -342,18 +342,18 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.4828,
+   "P": 0.5484,
    "confidence": 0.8,
-   "R": 0.4721,
+   "R": 0.5313,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.72,
-    "stamina": 13.72,
-    "tackling": 13.72,
-    "teamwork": 13.72,
-    "endurance": 13.72
+    "passing": 14.31,
+    "stamina": 14.31,
+    "tackling": 14.31,
+    "teamwork": 14.31,
+    "endurance": 14.31
    },
-   "otherCentre": 10.22,
+   "otherCentre": 10.81,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -361,7 +361,7 @@
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6042,
+    "A": 0.6935,
     "O": 0.25
    },
    "evidence": [
@@ -376,24 +376,24 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.5,
+   "P": 0.5676,
    "confidence": 0.8,
-   "R": 0.47,
+   "R": 0.5241,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.7,
-    "marking": 13.7,
-    "positioning": 13.7,
-    "strength": 13.7,
-    "heading": 13.7
+    "tackling": 14.24,
+    "marking": 14.24,
+    "positioning": 14.24,
+    "strength": 14.24,
+    "heading": 14.24
    },
-   "otherCentre": 10.2,
+   "otherCentre": 10.74,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4828,
+    "A": 0.5135,
     "O": 0.3929
    },
    "evidence": [
@@ -408,24 +408,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0351,
+   "P": 0.05,
    "confidence": 0.08,
-   "R": 0.1408,
+   "R": 0.142,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.41,
-    "longShots": 10.41,
-    "heading": 10.41,
-    "acceleration": 10.41,
-    "positioning": 10.41
+    "speed": 10.42,
+    "longShots": 10.42,
+    "heading": 10.42,
+    "acceleration": 10.42,
+    "positioning": 10.42
    },
-   "otherCentre": 6.91,
+   "otherCentre": 6.92,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0686,
+    "A": 0.0763,
     "O": 0.0686
    },
    "evidence": [
@@ -440,18 +440,18 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7586,
+   "P": 0.8387,
    "confidence": 0.8,
-   "R": 0.6928,
+   "R": 0.7635,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.93,
-    "stamina": 15.93,
-    "tackling": 15.93,
-    "teamwork": 15.93,
-    "endurance": 15.93
+    "passing": 16.64,
+    "stamina": 16.64,
+    "tackling": 16.64,
+    "teamwork": 16.64,
+    "endurance": 16.64
    },
-   "otherCentre": 12.43,
+   "otherCentre": 13.14,
    "draw": 2,
    "roles": [
     "captain-leader"
@@ -459,7 +459,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5,
+    "A": 0.5484,
     "O": 0.9091
    },
    "evidence": [
@@ -475,24 +475,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5526,
+   "P": 0.6083,
    "confidence": 0.24,
-   "R": 0.2466,
+   "R": 0.26,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.47,
-    "longShots": 11.47,
-    "heading": 11.47,
-    "acceleration": 11.47,
-    "positioning": 11.47
+    "speed": 11.6,
+    "longShots": 11.6,
+    "heading": 11.6,
+    "acceleration": 11.6,
+    "positioning": 11.6
    },
-   "otherCentre": 7.97,
+   "otherCentre": 8.1,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.64,
    "subscores": {
-    "A": 0.1667,
+    "A": 0.1949,
     "O": 0.7843
    },
    "evidence": [
@@ -507,24 +507,24 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.1875,
+   "P": 0.2162,
    "confidence": 0.16,
-   "R": 0.324,
+   "R": 0.3286,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.24,
-    "marking": 12.24,
-    "positioning": 12.24,
-    "strength": 12.24,
-    "heading": 12.24
+    "tackling": 12.29,
+    "marking": 12.29,
+    "positioning": 12.29,
+    "strength": 12.29,
+    "heading": 12.29
    },
-   "otherCentre": 8.74,
+   "otherCentre": 8.79,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.2069,
+    "A": 0.2162,
     "O": 0.3929
    },
    "evidence": [
@@ -539,24 +539,24 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.9062,
+   "P": 0.9189,
    "confidence": 0.8,
-   "R": 0.795,
-   "tier": 4,
+   "R": 0.8051,
+   "tier": 5,
    "keyCentres": {
-    "tackling": 16.95,
-    "marking": 16.95,
-    "positioning": 16.95,
-    "strength": 16.95,
-    "heading": 16.95
+    "tackling": 17.05,
+    "marking": 17.05,
+    "positioning": 17.05,
+    "strength": 17.05,
+    "heading": 17.05
    },
-   "otherCentre": 13.45,
+   "otherCentre": 13.55,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8966,
+    "A": 0.9189,
     "O": 0.3929
    },
    "evidence": [
@@ -571,24 +571,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7193,
+   "P": 0.75,
    "confidence": 0.08,
-   "R": 0.1955,
+   "R": 0.198,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.96,
-    "longShots": 10.96,
-    "heading": 10.96,
-    "acceleration": 10.96,
-    "positioning": 10.96
+    "speed": 10.98,
+    "longShots": 10.98,
+    "heading": 10.98,
+    "acceleration": 10.98,
+    "positioning": 10.98
    },
-   "otherCentre": 7.46,
+   "otherCentre": 7.48,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0686,
+    "A": 0.0763,
     "O": 0.9314
    },
    "evidence": [
@@ -603,24 +603,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.2759,
+   "P": 0.2903,
    "confidence": 0.4,
-   "R": 0.3679,
+   "R": 0.3939,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.68,
-    "stamina": 12.68,
-    "tackling": 12.68,
-    "teamwork": 12.68,
-    "endurance": 12.68
+    "passing": 12.94,
+    "stamina": 12.94,
+    "tackling": 12.94,
+    "teamwork": 12.94,
+    "endurance": 12.94
    },
-   "otherCentre": 9.18,
+   "otherCentre": 9.44,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.4,
    "subscores": {
-    "A": 0.25,
+    "A": 0.2742,
     "O": 0.25
    },
    "evidence": [
@@ -635,24 +635,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1404,
+   "P": 0.1833,
    "confidence": 0.8,
-   "R": 0.1423,
+   "R": 0.1767,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.42,
-    "longShots": 10.42,
-    "heading": 10.42,
-    "acceleration": 10.42,
-    "positioning": 10.42
+    "speed": 10.77,
+    "longShots": 10.77,
+    "heading": 10.77,
+    "acceleration": 10.77,
+    "positioning": 10.77
    },
-   "otherCentre": 6.92,
+   "otherCentre": 7.27,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.3725,
+    "A": 0.3898,
     "O": 0.0686
    },
    "evidence": [
@@ -667,18 +667,18 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6897,
+   "P": 0.7097,
    "confidence": 0.8,
-   "R": 0.6376,
+   "R": 0.6603,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.38,
-    "stamina": 15.38,
-    "tackling": 15.38,
-    "teamwork": 15.38,
-    "endurance": 15.38
+    "passing": 15.6,
+    "stamina": 15.6,
+    "tackling": 15.6,
+    "teamwork": 15.6,
+    "endurance": 15.6
    },
-   "otherCentre": 11.88,
+   "otherCentre": 12.1,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -686,7 +686,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6042,
+    "A": 0.6935,
     "O": 0.6364
    },
    "evidence": [
@@ -701,24 +701,24 @@
    "club": "burslem-port-vale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.7273,
+   "P": 0.8,
    "confidence": 0.8,
-   "R": 0.6518,
+   "R": 0.71,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 15.52,
-    "areaControl": 15.52,
-    "handToHand": 15.52,
-    "areaPositioning": 15.52,
-    "concentration": 15.52
+    "shotStopping": 16.1,
+    "areaControl": 16.1,
+    "handToHand": 16.1,
+    "areaPositioning": 16.1,
+    "concentration": 16.1
    },
-   "otherCentre": 12.02,
+   "otherCentre": 12.6,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6667,
+    "A": 0.8,
     "O": 0.5
    },
    "evidence": [
@@ -733,24 +733,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0702,
+   "P": 0.0833,
    "confidence": 0.16,
-   "R": 0.1372,
+   "R": 0.1393,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.37,
-    "longShots": 10.37,
-    "heading": 10.37,
-    "acceleration": 10.37,
-    "positioning": 10.37
+    "speed": 10.39,
+    "longShots": 10.39,
+    "heading": 10.39,
+    "acceleration": 10.39,
+    "positioning": 10.39
    },
-   "otherCentre": 6.87,
+   "otherCentre": 6.89,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.1176,
+    "A": 0.1356,
     "O": 0.0686
    },
    "evidence": [
@@ -765,24 +765,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5526,
+   "P": 0.6083,
    "confidence": 0.24,
-   "R": 0.2466,
+   "R": 0.26,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.47,
-    "longShots": 11.47,
-    "heading": 11.47,
-    "acceleration": 11.47,
-    "positioning": 11.47
+    "speed": 11.6,
+    "longShots": 11.6,
+    "heading": 11.6,
+    "acceleration": 11.6,
+    "positioning": 11.6
    },
-   "otherCentre": 7.97,
+   "otherCentre": 8.1,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.64,
    "subscores": {
-    "A": 0.1667,
+    "A": 0.1949,
     "O": 0.7843
    },
    "evidence": [
@@ -797,24 +797,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.1897,
+   "P": 0.2097,
    "confidence": 0.16,
-   "R": 0.391,
-   "tier": 2,
+   "R": 0.4224,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.91,
-    "stamina": 12.91,
-    "tackling": 12.91,
-    "teamwork": 12.91,
-    "endurance": 12.91
+    "passing": 13.22,
+    "stamina": 13.22,
+    "tackling": 13.22,
+    "teamwork": 13.22,
+    "endurance": 13.22
    },
-   "otherCentre": 9.41,
+   "otherCentre": 9.72,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.1458,
+    "A": 0.1452,
     "O": 0.25
    },
    "evidence": [
@@ -829,24 +829,24 @@
    "club": "burslem-port-vale",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.1818,
+   "P": 0.1333,
    "confidence": 0.08,
-   "R": 0.3365,
+   "R": 0.3327,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.37,
-    "areaControl": 12.37,
-    "handToHand": 12.37,
-    "areaPositioning": 12.37,
-    "concentration": 12.37
+    "shotStopping": 12.33,
+    "areaControl": 12.33,
+    "handToHand": 12.33,
+    "areaPositioning": 12.33,
+    "concentration": 12.33
    },
-   "otherCentre": 8.87,
+   "otherCentre": 8.83,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.1111,
+    "A": 0.1333,
     "O": 0.5
    },
    "evidence": [
@@ -861,24 +861,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3509,
+   "P": 0.3667,
    "confidence": 0.8,
-   "R": 0.3107,
+   "R": 0.3233,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.11,
-    "longShots": 12.11,
-    "heading": 12.11,
-    "acceleration": 12.11,
-    "positioning": 12.11
+    "speed": 12.23,
+    "longShots": 12.23,
+    "heading": 12.23,
+    "acceleration": 12.23,
+    "positioning": 12.23
    },
-   "otherCentre": 8.61,
+   "otherCentre": 8.73,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5294,
+    "A": 0.5254,
     "O": 0.3922
    },
    "evidence": [
@@ -893,24 +893,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2456,
+   "P": 0.2667,
    "confidence": 0.8,
-   "R": 0.2265,
+   "R": 0.2433,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.26,
-    "longShots": 11.26,
-    "heading": 11.26,
-    "acceleration": 11.26,
-    "positioning": 11.26
+    "speed": 11.43,
+    "longShots": 11.43,
+    "heading": 11.43,
+    "acceleration": 11.43,
+    "positioning": 11.43
    },
-   "otherCentre": 7.76,
+   "otherCentre": 7.93,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5098,
+    "A": 0.5085,
     "O": 0.2255
    },
    "evidence": [
@@ -925,24 +925,24 @@
    "club": "burslem-port-vale",
    "position": "half-back",
    "pool": "half",
-   "P": 0.2414,
+   "P": 0.2581,
    "confidence": 0.32,
-   "R": 0.3692,
+   "R": 0.3974,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.69,
-    "stamina": 12.69,
-    "tackling": 12.69,
-    "teamwork": 12.69,
-    "endurance": 12.69
+    "passing": 12.97,
+    "stamina": 12.97,
+    "tackling": 12.97,
+    "teamwork": 12.97,
+    "endurance": 12.97
    },
-   "otherCentre": 9.19,
+   "otherCentre": 9.47,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.52,
    "subscores": {
-    "A": 0.2083,
+    "A": 0.2258,
     "O": 0.25
    },
    "evidence": [
@@ -957,24 +957,24 @@
    "club": "burslem-port-vale",
    "position": "full-back",
    "pool": "back",
-   "P": 0.3438,
+   "P": 0.3784,
    "confidence": 0.24,
-   "R": 0.3485,
+   "R": 0.3568,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.48,
-    "marking": 12.48,
-    "positioning": 12.48,
-    "strength": 12.48,
-    "heading": 12.48
+    "tackling": 12.57,
+    "marking": 12.57,
+    "positioning": 12.57,
+    "strength": 12.57,
+    "heading": 12.57
    },
-   "otherCentre": 8.98,
+   "otherCentre": 9.07,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.64,
    "subscores": {
-    "A": 0.3103,
+    "A": 0.3243,
     "O": 0.3929
    },
    "evidence": [
@@ -989,24 +989,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0351,
+   "P": 0.05,
    "confidence": 0.08,
-   "R": 0.1408,
+   "R": 0.142,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.41,
-    "longShots": 10.41,
-    "heading": 10.41,
-    "acceleration": 10.41,
-    "positioning": 10.41
+    "speed": 10.42,
+    "longShots": 10.42,
+    "heading": 10.42,
+    "acceleration": 10.42,
+    "positioning": 10.42
    },
-   "otherCentre": 6.91,
+   "otherCentre": 6.92,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0686,
+    "A": 0.0763,
     "O": 0.0686
    },
    "evidence": [
@@ -1021,24 +1021,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2281,
+   "P": 0.25,
    "confidence": 0.8,
-   "R": 0.2125,
+   "R": 0.23,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.12,
-    "longShots": 11.12,
-    "heading": 11.12,
-    "acceleration": 11.12,
-    "positioning": 11.12
+    "speed": 11.3,
+    "longShots": 11.3,
+    "heading": 11.3,
+    "acceleration": 11.3,
+    "positioning": 11.3
    },
-   "otherCentre": 7.62,
+   "otherCentre": 7.8,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.3922,
+    "A": 0.4068,
     "O": 0.2549
    },
    "evidence": [
@@ -1053,24 +1053,24 @@
    "club": "burslem-port-vale",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1053,
+   "P": 0.1333,
    "confidence": 0.32,
-   "R": 0.1357,
+   "R": 0.1447,
    "tier": 1,
    "keyCentres": {
-    "speed": 10.36,
-    "longShots": 10.36,
-    "heading": 10.36,
-    "acceleration": 10.36,
-    "positioning": 10.36
+    "speed": 10.45,
+    "longShots": 10.45,
+    "heading": 10.45,
+    "acceleration": 10.45,
+    "positioning": 10.45
    },
-   "otherCentre": 6.86,
+   "otherCentre": 6.95,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.52,
    "subscores": {
-    "A": 0.2353,
+    "A": 0.2542,
     "O": 0.0686
    },
    "evidence": [
@@ -1085,24 +1085,24 @@
    "club": "derby-county",
    "position": "forward",
    "pool": "forward",
-   "P": 0.807,
+   "P": 0.8333,
    "confidence": 0.7,
-   "R": 0.6699,
+   "R": 0.6883,
    "tier": 4,
    "keyCentres": {
-    "speed": 14.7,
-    "longShots": 15.7,
-    "heading": 15.7,
-    "acceleration": 14.7,
-    "positioning": 16.2
+    "speed": 14.88,
+    "longShots": 15.88,
+    "heading": 15.88,
+    "acceleration": 14.88,
+    "positioning": 16.38
    },
-   "otherCentre": 12.2,
+   "otherCentre": 12.38,
    "draw": 2,
    "roles": [],
    "age": 29,
    "starsSpread": 0.95,
    "subscores": {
-    "A": 0.6863,
+    "A": 0.678,
     "O": 0.7059
    },
    "evidence": [
@@ -1117,18 +1117,18 @@
    "club": "derby-county",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6579,
+   "P": 0.7333,
    "confidence": 0.7,
-   "R": 0.5655,
-   "tier": 3,
+   "R": 0.6183,
+   "tier": 4,
    "keyCentres": {
-    "speed": 13.16,
-    "longShots": 14.66,
-    "heading": 14.66,
-    "acceleration": 13.16,
-    "positioning": 13.16
+    "speed": 13.68,
+    "longShots": 15.18,
+    "heading": 15.18,
+    "acceleration": 13.68,
+    "positioning": 13.68
    },
-   "otherCentre": 11.16,
+   "otherCentre": 11.68,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -1136,7 +1136,7 @@
    "age": 18,
    "starsSpread": 0.95,
    "subscores": {
-    "A": 0.8039,
+    "A": 0.839,
     "O": 0.4706
    },
    "evidence": [
@@ -1146,34 +1146,103 @@
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
   {
+   "person": "abe-hartley-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "inside-right",
+   "pool": "forward",
+   "P": 0.0,
+   "confidence": 0.06,
+   "R": 0.5222,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.72,
+    "longShots": 14.22,
+    "heading": 14.22,
+    "acceleration": 13.72,
+    "positioning": 13.22
+   },
+   "otherCentre": 10.72,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0339
+   },
+   "evidence": [
+    "R-702:abe-hartley-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
    "person": "alan-maxwell-1865",
    "season": "1892-93",
    "club": "everton",
    "position": "inside-right",
    "pool": "forward",
-   "P": 0.193,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.3833,
+   "confidence": 0.7,
+   "R": 0.435,
+   "tier": 3,
    "keyCentres": {
-    "speed": 12.5,
-    "longShots": 12.5,
-    "heading": 12.5,
-    "acceleration": 12.5,
-    "positioning": 12.5
+    "speed": 13.35,
+    "longShots": 13.35,
+    "heading": 13.35,
+    "acceleration": 13.35,
+    "positioning": 13.35
    },
-   "otherCentre": 9.0,
+   "otherCentre": 9.85,
    "draw": 2,
    "roles": [],
    "age": 23,
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.5763,
     "H": 0.2857
    },
    "evidence": [
     "R-702:alan-maxwell-1865:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-chadwick-1866",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2432,
+   "confidence": 0.18,
+   "R": 0.4571,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.57,
+    "marking": 13.57,
+    "positioning": 13.57,
+    "strength": 13.57,
+    "heading": 13.57
+   },
+   "otherCentre": 10.07,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.2432
+   },
+   "evidence": [
+    "R-702:albert-chadwick-1866:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1183,29 +1252,32 @@
    "club": "everton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3966,
-   "confidence": 0.0,
-   "R": 0.35,
+   "P": 0.3871,
+   "confidence": 0.7,
+   "R": 0.3808,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.5,
-    "stamina": 12.5,
-    "tackling": 12.5,
-    "teamwork": 12.5,
-    "endurance": 12.5
+    "passing": 12.81,
+    "stamina": 12.81,
+    "tackling": 12.81,
+    "teamwork": 12.81,
+    "endurance": 12.81
    },
-   "otherCentre": 9.0,
+   "otherCentre": 9.31,
    "draw": 2,
    "roles": [],
    "age": "unknown",
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.3871,
     "H": 0.4167
    },
    "evidence": [
     "R-702:alec-stewart-1865:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1215,30 +1287,68 @@
    "club": "everton",
    "position": "right-wing",
    "pool": "forward",
-   "P": 0.9561,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.9667,
+   "confidence": 0.7,
+   "R": 0.8433,
+   "tier": 5,
    "keyCentres": {
-    "speed": 12.5,
-    "longShots": 12.5,
-    "heading": 12.5,
-    "acceleration": 12.5,
-    "positioning": 12.5
+    "speed": 17.43,
+    "longShots": 17.43,
+    "heading": 17.43,
+    "acceleration": 17.43,
+    "positioning": 17.43
    },
-   "otherCentre": 9.0,
+   "otherCentre": 13.93,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "tireless-runner"
+   ],
    "age": 25,
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.839,
     "H": 0.8929
    },
    "evidence": [
     "R-702:alex-latta-1867:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-rennie-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3667,
+   "confidence": 0.24,
+   "R": 0.354,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.54,
+    "areaControl": 12.54,
+    "handToHand": 12.54,
+    "areaPositioning": 12.54,
+    "concentration": 12.54
+   },
+   "otherCentre": 9.04,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.3
+   },
+   "evidence": [
+    "R-702:alex-rennie-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1248,23 +1358,26 @@
    "club": "everton",
    "position": "left-wing",
    "pool": "forward",
-   "P": 0.5965,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.7833,
+   "confidence": 0.8,
+   "R": 0.7378,
+   "tier": 4,
    "keyCentres": {
-    "speed": 12.5,
-    "longShots": 12.5,
-    "heading": 12.5,
-    "acceleration": 12.5,
-    "positioning": 12.5
+    "speed": 16.38,
+    "longShots": 16.38,
+    "heading": 16.38,
+    "acceleration": 16.38,
+    "positioning": 16.38
    },
-   "otherCentre": 9.0,
+   "otherCentre": 12.88,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "tireless-runner"
+   ],
    "age": 22,
-   "starsSpread": 2.0,
+   "starsSpread": 0.8,
    "subscores": {
+    "A": 0.7712,
     "C": 0.4,
     "H": 0.8929
    },
@@ -1273,7 +1386,42 @@
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archibald-pinnell-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2,
+   "confidence": 0.18,
+   "R": 0.323,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.23,
+    "areaControl": 12.23,
+    "handToHand": 12.23,
+    "areaPositioning": 12.23,
+    "concentration": 12.23
+   },
+   "otherCentre": 8.73,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.2
+   },
+   "evidence": [
+    "R-702:archibald-pinnell-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1283,23 +1431,24 @@
    "club": "everton",
    "position": "full-back",
    "pool": "back",
-   "P": 0.9844,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.9459,
+   "confidence": 0.8,
+   "R": 0.8576,
+   "tier": 5,
    "keyCentres": {
-    "tackling": 12.5,
-    "marking": 12.5,
-    "positioning": 12.5,
-    "strength": 12.5,
-    "heading": 12.5
+    "tackling": 17.58,
+    "marking": 17.58,
+    "positioning": 17.58,
+    "strength": 17.58,
+    "heading": 17.58
    },
-   "otherCentre": 9.0,
+   "otherCentre": 14.08,
    "draw": 2,
    "roles": [],
    "age": 27,
-   "starsSpread": 2.0,
+   "starsSpread": 0.8,
    "subscores": {
+    "A": 0.7568,
     "C": 1.0,
     "H": 1.0
    },
@@ -1308,7 +1457,9 @@
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)"
+    "https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1318,29 +1469,65 @@
    "club": "everton",
    "position": "full-back",
    "pool": "back",
-   "P": 0.5312,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.6757,
+   "confidence": 0.7,
+   "R": 0.6242,
+   "tier": 4,
    "keyCentres": {
-    "tackling": 12.5,
-    "marking": 12.5,
-    "positioning": 12.5,
-    "strength": 12.5,
-    "heading": 12.5
+    "tackling": 15.24,
+    "marking": 15.24,
+    "positioning": 15.24,
+    "strength": 15.24,
+    "heading": 15.24
    },
-   "otherCentre": 9.0,
+   "otherCentre": 11.74,
    "draw": 2,
    "roles": [],
    "age": "unknown",
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.5811,
     "H": 0.5
    },
    "evidence": [
     "R-702:bob-kelso-1863:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-kelso-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7027,
+   "confidence": 0.6,
+   "R": 0.6232,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.23,
+    "marking": 15.23,
+    "positioning": 15.23,
+    "strength": 15.23,
+    "heading": 15.23
+   },
+   "otherCentre": 11.73,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.1,
+   "subscores": {
+    "A": 0.5811
+   },
+   "evidence": [
+    "R-702:bob-kelso-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1350,23 +1537,24 @@
    "club": "everton",
    "position": "full-back",
    "pool": "back",
-   "P": 0.5625,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.5135,
+   "confidence": 0.8,
+   "R": 0.5116,
+   "tier": 3,
    "keyCentres": {
-    "tackling": 12.5,
-    "marking": 12.5,
-    "positioning": 12.5,
-    "strength": 12.5,
-    "heading": 12.5
+    "tackling": 14.12,
+    "marking": 14.12,
+    "positioning": 14.12,
+    "strength": 14.12,
+    "heading": 14.12
    },
-   "otherCentre": 9.0,
+   "otherCentre": 10.62,
    "draw": 2,
    "roles": [],
    "age": 22,
-   "starsSpread": 2.0,
+   "starsSpread": 0.8,
    "subscores": {
+    "A": 0.4324,
     "C": 0.7,
     "H": 0.1667
    },
@@ -1374,7 +1562,9 @@
     "R-702:charlie-parry-1869:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://en.wikipedia.org/wiki/Charlie_Parry (international appearances table, each cap dated)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1384,29 +1574,32 @@
    "club": "everton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.0455,
-   "confidence": 0.0,
-   "R": 0.35,
+   "P": 0.2667,
+   "confidence": 0.56,
+   "R": 0.3033,
    "tier": 2,
    "keyCentres": {
-    "shotStopping": 12.5,
-    "areaControl": 12.5,
-    "handToHand": 12.5,
-    "areaPositioning": 12.5,
-    "concentration": 12.5
+    "shotStopping": 12.03,
+    "areaControl": 12.03,
+    "handToHand": 12.03,
+    "areaPositioning": 12.03,
+    "concentration": 12.03
    },
-   "otherCentre": 9.0,
+   "otherCentre": 8.53,
    "draw": 2,
    "roles": [],
    "age": 24,
-   "starsSpread": 2.0,
+   "starsSpread": 1.16,
    "subscores": {
+    "A": 0.4667,
     "H": 0.0
    },
    "evidence": [
     "R-702:david-jardine-1867:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1416,29 +1609,32 @@
    "club": "everton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3966,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.4839,
+   "confidence": 0.7,
+   "R": 0.4485,
+   "tier": 3,
    "keyCentres": {
-    "passing": 12.5,
-    "stamina": 12.5,
-    "tackling": 12.5,
-    "teamwork": 12.5,
-    "endurance": 12.5
+    "passing": 13.49,
+    "stamina": 13.49,
+    "tackling": 13.49,
+    "teamwork": 13.49,
+    "endurance": 13.49
    },
-   "otherCentre": 9.0,
+   "otherCentre": 9.99,
    "draw": 2,
    "roles": [],
    "age": 23,
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.5806,
     "H": 0.4167
    },
    "evidence": [
     "R-702:dickie-boyle-1869:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1448,23 +1644,26 @@
    "club": "everton",
    "position": "inside-left",
    "pool": "forward",
-   "P": 0.9123,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.8833,
+   "confidence": 0.8,
+   "R": 0.8178,
+   "tier": 5,
    "keyCentres": {
-    "speed": 12.5,
-    "longShots": 12.5,
-    "heading": 12.5,
-    "acceleration": 12.5,
-    "positioning": 12.5
+    "speed": 17.18,
+    "longShots": 17.18,
+    "heading": 17.18,
+    "acceleration": 17.18,
+    "positioning": 17.18
    },
-   "otherCentre": 9.0,
+   "otherCentre": 13.68,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "tireless-runner"
+   ],
    "age": 23,
-   "starsSpread": 2.0,
+   "starsSpread": 0.8,
    "subscores": {
+    "A": 0.7712,
     "C": 0.8,
     "H": 0.8929
    },
@@ -1473,7 +1672,9 @@
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1483,26 +1684,24 @@
    "club": "everton",
    "position": "right-wing",
    "pool": "forward",
-   "P": 0.7368,
+   "P": 0.6333,
    "confidence": 1.0,
-   "R": 0.7368,
+   "R": 0.6333,
    "tier": 4,
    "keyCentres": {
-    "speed": 16.37,
-    "longShots": 16.37,
-    "heading": 16.37,
-    "acceleration": 16.37,
-    "positioning": 16.37
+    "speed": 15.33,
+    "longShots": 15.33,
+    "heading": 15.33,
+    "acceleration": 15.33,
+    "positioning": 15.33
    },
-   "otherCentre": 12.87,
+   "otherCentre": 11.83,
    "draw": 2,
-   "roles": [
-    "tireless-runner"
-   ],
+   "roles": [],
    "age": 24,
    "starsSpread": 0.5,
    "subscores": {
-    "A": 0.9608,
+    "A": 0.6949,
     "O": 0.8627,
     "C": 0.4,
     "H": 0.0714
@@ -1512,7 +1711,9 @@
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed)",
     "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
-    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table)"
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1522,29 +1723,65 @@
    "club": "everton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.0862,
-   "confidence": 0.0,
-   "R": 0.35,
+   "P": 0.1613,
+   "confidence": 0.42,
+   "R": 0.2801,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.5,
-    "stamina": 12.5,
-    "tackling": 12.5,
-    "teamwork": 12.5,
-    "endurance": 12.5
+    "passing": 11.8,
+    "stamina": 11.8,
+    "tackling": 11.8,
+    "teamwork": 11.8,
+    "endurance": 11.8
    },
-   "otherCentre": 9.0,
+   "otherCentre": 8.3,
    "draw": 2,
    "roles": [],
    "age": 24,
-   "starsSpread": 2.0,
+   "starsSpread": 1.37,
    "subscores": {
+    "A": 0.2742,
     "H": 0.0833
    },
    "evidence": [
     "R-702:hope-robertson-1868:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-bell-1868",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "right-wing",
+   "pool": "forward",
+   "P": 0.1667,
+   "confidence": 0.18,
+   "R": 0.4856,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.86,
+    "longShots": 13.86,
+    "heading": 13.86,
+    "acceleration": 13.86,
+    "positioning": 13.86
+   },
+   "otherCentre": 10.36,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1525
+   },
+   "evidence": [
+    "R-702:jack-bell-1868:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1554,29 +1791,197 @@
    "club": "everton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.0862,
-   "confidence": 0.0,
-   "R": 0.35,
+   "P": 0.0968,
+   "confidence": 0.28,
+   "R": 0.2907,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.5,
-    "stamina": 12.5,
-    "tackling": 12.5,
-    "teamwork": 12.5,
-    "endurance": 12.5
+    "passing": 11.91,
+    "stamina": 11.91,
+    "tackling": 11.91,
+    "teamwork": 11.91,
+    "endurance": 11.91
    },
-   "otherCentre": 9.0,
+   "otherCentre": 8.41,
    "draw": 2,
    "roles": [],
    "age": "unknown",
-   "starsSpread": 2.0,
+   "starsSpread": 1.58,
    "subscores": {
+    "A": 0.1935,
     "H": 0.0833
    },
    "evidence": [
     "R-702:jack-elliott-1865:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-collins-1865-2",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4324,
+   "confidence": 0.54,
+   "R": 0.4654,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.65,
+    "marking": 13.65,
+    "positioning": 13.65,
+    "strength": 13.65,
+    "heading": 13.65
+   },
+   "otherCentre": 10.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.19,
+   "subscores": {
+    "A": 0.4054
+   },
+   "evidence": [
+    "R-702:james-collins-1865-2:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-dewar-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.4762,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.76,
+    "marking": 13.76,
+    "positioning": 13.76,
+    "strength": 13.76,
+    "heading": 13.76
+   },
+   "otherCentre": 10.26,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0405
+   },
+   "evidence": [
+    "R-702:james-dewar-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-mcmillan-1869",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "inside-left",
+   "pool": "forward",
+   "P": 0.1167,
+   "confidence": 0.12,
+   "R": 0.5029,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.03,
+    "longShots": 14.03,
+    "heading": 14.03,
+    "acceleration": 14.03,
+    "positioning": 14.03
+   },
+   "otherCentre": 10.53,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.82,
+   "subscores": {
+    "A": 0.1186
+   },
+   "evidence": [
+    "R-702:james-mcmillan-1869:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-jamieson-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4194,
+   "confidence": 0.6,
+   "R": 0.3981,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.98,
+    "stamina": 12.98,
+    "tackling": 12.98,
+    "teamwork": 12.98,
+    "endurance": 12.98
+   },
+   "otherCentre": 9.48,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.1,
+   "subscores": {
+    "A": 0.4194
+   },
+   "evidence": [
+    "R-702:jimmy-jamieson-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joey-murray-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3667,
+   "confidence": 0.24,
+   "R": 0.354,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.54,
+    "areaControl": 12.54,
+    "handToHand": 12.54,
+    "areaPositioning": 12.54,
+    "concentration": 12.54
+   },
+   "otherCentre": 9.04,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.3
+   },
+   "evidence": [
+    "R-702:joey-murray-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1586,23 +1991,24 @@
    "club": "everton",
    "position": "half-back",
    "pool": "half",
-   "P": 0.7931,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.7742,
+   "confidence": 0.8,
+   "R": 0.6926,
+   "tier": 4,
    "keyCentres": {
-    "passing": 12.5,
-    "stamina": 12.5,
-    "tackling": 12.5,
-    "teamwork": 12.5,
-    "endurance": 12.5
+    "passing": 15.93,
+    "stamina": 15.93,
+    "tackling": 15.93,
+    "teamwork": 15.93,
+    "endurance": 15.93
    },
-   "otherCentre": 9.0,
+   "otherCentre": 12.43,
    "draw": 2,
    "roles": [],
    "age": 27,
-   "starsSpread": 2.0,
+   "starsSpread": 0.8,
    "subscores": {
+    "A": 0.6452,
     "C": 0.5,
     "H": 1.0
    },
@@ -1611,7 +2017,9 @@
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1621,30 +2029,33 @@
    "club": "everton",
    "position": "inside-right",
    "pool": "forward",
-   "P": 0.9561,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.5833,
+   "confidence": 0.7,
+   "R": 0.575,
+   "tier": 3,
    "keyCentres": {
-    "speed": 12.5,
-    "longShots": 12.5,
-    "heading": 12.5,
-    "acceleration": 12.5,
-    "positioning": 12.5
+    "speed": 14.75,
+    "longShots": 14.75,
+    "heading": 14.75,
+    "acceleration": 14.75,
+    "positioning": 14.75
    },
-   "otherCentre": 9.0,
+   "otherCentre": 11.25,
    "draw": 2,
    "roles": [],
    "age": 22,
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.322,
     "H": 0.8929
    },
    "evidence": [
     "R-702:patrick-gordon-1865:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
     "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
-    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)"
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1654,29 +2065,131 @@
    "club": "everton",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.6364,
-   "confidence": 0.0,
-   "R": 0.35,
-   "tier": 2,
+   "P": 0.7333,
+   "confidence": 0.7,
+   "R": 0.6183,
+   "tier": 4,
    "keyCentres": {
-    "shotStopping": 12.5,
-    "areaControl": 12.5,
-    "handToHand": 12.5,
-    "areaPositioning": 12.5,
-    "concentration": 12.5
+    "shotStopping": 15.18,
+    "areaControl": 15.18,
+    "handToHand": 15.18,
+    "areaPositioning": 15.18,
+    "concentration": 15.18
    },
-   "otherCentre": 9.0,
+   "otherCentre": 11.68,
    "draw": 2,
    "roles": [],
    "age": "unknown",
-   "starsSpread": 2.0,
+   "starsSpread": 0.95,
    "subscores": {
+    "A": 0.6667,
     "H": 0.5
    },
    "evidence": [
     "R-702:richard-williams-1865:1892-93",
     "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
-    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)"
+    "https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-jones-1868",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0645,
+   "confidence": 0.12,
+   "R": 0.3299,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.3,
+    "stamina": 12.3,
+    "tackling": 12.3,
+    "teamwork": 12.3,
+    "endurance": 12.3
+   },
+   "otherCentre": 8.8,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.82,
+   "subscores": {
+    "A": 0.0645
+   },
+   "evidence": [
+    "R-702:robert-jones-1868:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-thompson-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.4762,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.76,
+    "marking": 13.76,
+    "positioning": 13.76,
+    "strength": 13.76,
+    "heading": 13.76
+   },
+   "otherCentre": 10.26,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0405
+   },
+   "evidence": [
+    "R-702:robert-thompson-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-thomas-1865",
+   "season": "1892-93",
+   "club": "everton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0667,
+   "confidence": 0.06,
+   "R": 0.333,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.33,
+    "areaControl": 12.33,
+    "handToHand": 12.33,
+    "areaPositioning": 12.33,
+    "concentration": 12.33
+   },
+   "otherCentre": 8.83,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0667
+   },
+   "evidence": [
+    "R-702:william-thomas-1865:1892-93",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player)",
+    "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -1814,18 +2327,18 @@
    "club": "lincoln-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9825,
+   "P": 0.9833,
    "confidence": 0.8,
-   "R": 0.8753,
+   "R": 0.8789,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.75,
-    "longShots": 17.75,
-    "heading": 17.75,
-    "acceleration": 17.75,
-    "positioning": 17.75
+    "speed": 17.79,
+    "longShots": 17.79,
+    "heading": 17.79,
+    "acceleration": 17.79,
+    "positioning": 17.79
    },
-   "otherCentre": 14.25,
+   "otherCentre": 14.29,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -1833,7 +2346,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.9804,
+    "A": 0.9831,
     "O": 0.8431
    },
    "evidence": [
@@ -1848,24 +2361,24 @@
    "club": "lincoln-city",
    "position": "full-back",
    "pool": "back",
-   "P": 0.1406,
+   "P": 0.1757,
    "confidence": 0.16,
-   "R": 0.3165,
+   "R": 0.3221,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.16,
-    "marking": 12.16,
-    "positioning": 12.16,
-    "strength": 12.16,
-    "heading": 12.16
+    "tackling": 12.22,
+    "marking": 12.22,
+    "positioning": 12.22,
+    "strength": 12.22,
+    "heading": 12.22
    },
-   "otherCentre": 8.66,
+   "otherCentre": 8.72,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.1552,
+    "A": 0.1757,
     "O": 0.3929
    },
    "evidence": [
@@ -1977,24 +2490,24 @@
    "club": "lincoln-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4737,
+   "P": 0.5,
    "confidence": 0.8,
-   "R": 0.4682,
+   "R": 0.4922,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.68,
-    "longShots": 13.68,
-    "heading": 13.68,
-    "acceleration": 13.68,
-    "positioning": 13.68
+    "speed": 13.92,
+    "longShots": 13.92,
+    "heading": 13.92,
+    "acceleration": 13.92,
+    "positioning": 13.92
    },
-   "otherCentre": 10.18,
+   "otherCentre": 10.42,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.3529,
+    "A": 0.3729,
     "O": 0.6275
    },
    "evidence": [
@@ -2073,18 +2586,18 @@
    "club": "lincoln-city",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3333,
+   "P": 0.35,
    "confidence": 0.8,
-   "R": 0.356,
+   "R": 0.3722,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.56,
-    "longShots": 12.56,
-    "heading": 12.56,
-    "acceleration": 12.56,
-    "positioning": 12.56
+    "speed": 12.72,
+    "longShots": 12.72,
+    "heading": 12.72,
+    "acceleration": 12.72,
+    "positioning": 12.72
    },
-   "otherCentre": 9.06,
+   "otherCentre": 9.22,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -2092,7 +2605,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.902,
+    "A": 0.9322,
     "O": 0.1569
    },
    "evidence": [
@@ -2139,24 +2652,24 @@
    "club": "lincoln-city",
    "position": "half-back",
    "pool": "half",
-   "P": 0.3103,
+   "P": 0.3226,
    "confidence": 0.8,
-   "R": 0.3183,
+   "R": 0.3281,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.18,
-    "stamina": 12.18,
-    "tackling": 12.18,
-    "teamwork": 12.18,
-    "endurance": 12.18
+    "passing": 12.28,
+    "stamina": 12.28,
+    "tackling": 12.28,
+    "teamwork": 12.28,
+    "endurance": 12.28
    },
-   "otherCentre": 8.68,
+   "otherCentre": 8.78,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.375,
+    "A": 0.4516,
     "O": 0.25
    },
    "evidence": [
@@ -2171,18 +2684,18 @@
    "club": "lincoln-city",
    "position": "full-back",
    "pool": "back",
-   "P": 0.9844,
+   "P": 1.0,
    "confidence": 0.8,
-   "R": 0.8575,
+   "R": 0.87,
    "tier": 5,
    "keyCentres": {
-    "tackling": 17.58,
-    "marking": 17.58,
-    "positioning": 17.58,
-    "strength": 17.58,
-    "heading": 17.58
+    "tackling": 17.7,
+    "marking": 17.7,
+    "positioning": 17.7,
+    "strength": 17.7,
+    "heading": 17.7
    },
-   "otherCentre": 14.08,
+   "otherCentre": 14.2,
    "draw": 2,
    "roles": [],
    "age": 26,
@@ -2363,24 +2876,24 @@
    "club": "newton-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4912,
+   "P": 0.5167,
    "confidence": 0.8,
-   "R": 0.463,
+   "R": 0.4833,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.63,
-    "longShots": 13.63,
-    "heading": 13.63,
-    "acceleration": 13.63,
-    "positioning": 13.63
+    "speed": 13.83,
+    "longShots": 13.83,
+    "heading": 13.83,
+    "acceleration": 13.83,
+    "positioning": 13.83
    },
-   "otherCentre": 10.13,
+   "otherCentre": 10.33,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7059,
+    "A": 0.7203,
     "O": 0.4314
    },
    "evidence": [
@@ -2427,29 +2940,31 @@
    "club": "newton-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.875,
+   "P": 0.8649,
    "confidence": 0.8,
-   "R": 0.77,
+   "R": 0.7619,
    "tier": 4,
    "keyCentres": {
-    "tackling": 16.7,
-    "marking": 16.7,
-    "positioning": 16.7,
-    "strength": 16.7,
-    "heading": 16.7
+    "tackling": 16.62,
+    "marking": 16.62,
+    "positioning": 16.62,
+    "strength": 16.62,
+    "heading": 16.62
    },
-   "otherCentre": 13.2,
+   "otherCentre": 13.12,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8276,
+    "A": 0.8649,
     "O": 0.3929
    },
    "evidence": [
     "R-702:fred-erentz-1865:1892-93",
-    "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)"
+    "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table and prose)",
+    "https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Test Match competition 2 matches)",
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Newton_Heath_F.C._season (30 League games, 2 test matches)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   },
@@ -2459,18 +2974,18 @@
    "club": "newton-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.5862,
+   "P": 0.6613,
    "confidence": 0.8,
-   "R": 0.539,
+   "R": 0.599,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.39,
-    "stamina": 13.89,
-    "tackling": 14.39,
-    "teamwork": 13.39,
-    "endurance": 13.89
+    "passing": 14.99,
+    "stamina": 14.49,
+    "tackling": 14.99,
+    "teamwork": 13.99,
+    "endurance": 14.49
    },
-   "otherCentre": 10.89,
+   "otherCentre": 11.49,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -2478,7 +2993,7 @@
    "age": 19,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.75,
+    "A": 0.8387,
     "O": 0.25
    },
    "evidence": [
@@ -2493,24 +3008,24 @@
    "club": "newton-heath",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.2727,
+   "P": 0.5333,
    "confidence": 0.64,
-   "R": 0.3005,
-   "tier": 2,
+   "R": 0.4673,
+   "tier": 3,
    "keyCentres": {
-    "shotStopping": 12.01,
-    "areaControl": 12.01,
-    "handToHand": 12.01,
-    "areaPositioning": 12.01,
-    "concentration": 12.01
+    "shotStopping": 13.67,
+    "areaControl": 13.67,
+    "handToHand": 13.67,
+    "areaPositioning": 13.67,
+    "concentration": 13.67
    },
-   "otherCentre": 8.51,
+   "otherCentre": 10.17,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.04,
    "subscores": {
-    "A": 0.2222,
+    "A": 0.4,
     "O": 0.5
    },
    "evidence": [
@@ -2525,24 +3040,24 @@
    "club": "nottingham-forest",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.8182,
+   "P": 0.8667,
    "confidence": 0.8,
-   "R": 0.7245,
+   "R": 0.7633,
    "tier": 4,
    "keyCentres": {
-    "shotStopping": 16.25,
-    "areaControl": 16.25,
-    "handToHand": 16.25,
-    "areaPositioning": 16.25,
-    "concentration": 15.25
+    "shotStopping": 16.63,
+    "areaControl": 16.63,
+    "handToHand": 16.63,
+    "areaPositioning": 16.63,
+    "concentration": 15.63
    },
-   "otherCentre": 12.75,
+   "otherCentre": 13.13,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7778,
+    "A": 0.8667,
     "O": 0.5
    },
    "evidence": [
@@ -2591,18 +3106,18 @@
    "club": "preston-north-end",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7544,
+   "P": 0.7667,
    "confidence": 0.8,
-   "R": 0.6735,
+   "R": 0.6833,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.74,
-    "longShots": 15.74,
-    "heading": 15.74,
-    "acceleration": 15.74,
-    "positioning": 15.74
+    "speed": 15.83,
+    "longShots": 15.83,
+    "heading": 15.83,
+    "acceleration": 15.83,
+    "positioning": 15.83
    },
-   "otherCentre": 12.24,
+   "otherCentre": 12.33,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -2625,7 +3140,7 @@
    "club": "sheffield-united",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.0172,
+   "P": 0.0161,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -2642,7 +3157,7 @@
    "age": "unknown",
    "starsSpread": 2.0,
    "subscores": {
-    "A": 0.0208
+    "A": 0.0161
    },
    "evidence": [
     "R-702:arthur-mccabe-1865:1892-93",
@@ -2656,24 +3171,24 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.386,
+   "P": 0.4167,
    "confidence": 0.8,
-   "R": 0.3882,
-   "tier": 2,
+   "R": 0.4192,
+   "tier": 3,
    "keyCentres": {
-    "speed": 12.88,
-    "longShots": 12.88,
-    "heading": 12.88,
-    "acceleration": 12.88,
-    "positioning": 12.88
+    "speed": 13.19,
+    "longShots": 13.19,
+    "heading": 13.19,
+    "acceleration": 13.19,
+    "positioning": 13.19
    },
-   "otherCentre": 9.38,
+   "otherCentre": 9.69,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4412,
+    "A": 0.4492,
     "O": 0.5196
    },
    "evidence": [
@@ -2688,24 +3203,24 @@
    "club": "sheffield-united",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.1379,
+   "P": 0.129,
    "confidence": 0.16,
-   "R": 0.3161,
+   "R": 0.3146,
    "tier": 2,
    "keyCentres": {
-    "passing": 12.16,
-    "stamina": 12.16,
-    "tackling": 12.16,
-    "teamwork": 12.16,
-    "endurance": 12.16
+    "passing": 12.15,
+    "stamina": 12.15,
+    "tackling": 12.15,
+    "teamwork": 12.15,
+    "endurance": 12.15
    },
-   "otherCentre": 8.66,
+   "otherCentre": 8.65,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.0833,
+    "A": 0.0968,
     "O": 0.25
    },
    "evidence": [
@@ -2720,18 +3235,18 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.8438,
+   "P": 0.8919,
    "confidence": 0.8,
-   "R": 0.7888,
-   "tier": 4,
+   "R": 0.8349,
+   "tier": 5,
    "keyCentres": {
-    "tackling": 16.89,
-    "marking": 16.89,
-    "positioning": 16.89,
-    "strength": 16.89,
-    "heading": 16.89
+    "tackling": 17.35,
+    "marking": 17.35,
+    "positioning": 17.35,
+    "strength": 17.35,
+    "heading": 17.35
    },
-   "otherCentre": 13.39,
+   "otherCentre": 13.85,
    "draw": 2,
    "roles": [
     "captain-leader"
@@ -2739,7 +3254,7 @@
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7759,
+    "A": 0.8243,
     "O": 0.9107
    },
    "evidence": [
@@ -2755,24 +3270,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.6875,
+   "P": 0.7297,
    "confidence": 0.8,
-   "R": 0.6638,
+   "R": 0.7051,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.64,
-    "marking": 15.64,
-    "positioning": 15.64,
-    "strength": 15.64,
-    "heading": 15.64
+    "tackling": 16.05,
+    "marking": 16.05,
+    "positioning": 16.05,
+    "strength": 16.05,
+    "heading": 16.05
    },
-   "otherCentre": 12.14,
+   "otherCentre": 12.55,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6207,
+    "A": 0.6757,
     "O": 0.8214
    },
    "evidence": [
@@ -2787,24 +3302,24 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5789,
+   "P": 0.5667,
    "confidence": 0.56,
-   "R": 0.499,
+   "R": 0.5062,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.99,
-    "longShots": 13.99,
-    "heading": 13.99,
-    "acceleration": 13.99,
-    "positioning": 13.99
+    "speed": 14.06,
+    "longShots": 14.06,
+    "heading": 14.06,
+    "acceleration": 14.06,
+    "positioning": 14.06
    },
-   "otherCentre": 10.49,
+   "otherCentre": 10.56,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 1.16,
    "subscores": {
-    "A": 0.2745,
+    "A": 0.2881,
     "O": 0.7255
    },
    "evidence": [
@@ -2819,24 +3334,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.8125,
+   "P": 0.8378,
    "confidence": 0.8,
-   "R": 0.7638,
+   "R": 0.7916,
    "tier": 4,
    "keyCentres": {
-    "tackling": 16.64,
-    "marking": 16.64,
-    "positioning": 15.64,
-    "strength": 16.64,
-    "heading": 16.64
+    "tackling": 16.92,
+    "marking": 16.92,
+    "positioning": 15.92,
+    "strength": 16.92,
+    "heading": 16.92
    },
-   "otherCentre": 13.14,
+   "otherCentre": 13.42,
    "draw": 2,
    "roles": [],
    "age": 19,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7759,
+    "A": 0.8243,
     "O": 0.9643
    },
    "evidence": [
@@ -2851,24 +3366,24 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6579,
+   "P": 0.7,
    "confidence": 0.8,
-   "R": 0.6057,
+   "R": 0.6458,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.06,
-    "longShots": 15.06,
-    "heading": 15.06,
-    "acceleration": 15.06,
-    "positioning": 15.06
+    "speed": 15.46,
+    "longShots": 15.46,
+    "heading": 15.46,
+    "acceleration": 15.46,
+    "positioning": 15.46
    },
-   "otherCentre": 11.56,
+   "otherCentre": 11.96,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.3235,
+    "A": 0.3475,
     "O": 0.7451
    },
    "evidence": [
@@ -2883,24 +3398,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.0469,
+   "P": 0.0946,
    "confidence": 0.08,
-   "R": 0.527,
+   "R": 0.5658,
    "tier": 3,
    "keyCentres": {
-    "tackling": 14.27,
-    "marking": 14.27,
-    "positioning": 14.27,
-    "strength": 14.27,
-    "heading": 14.27
+    "tackling": 14.66,
+    "marking": 14.66,
+    "positioning": 14.66,
+    "strength": 14.66,
+    "heading": 14.66
    },
-   "otherCentre": 10.77,
+   "otherCentre": 11.16,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0517,
+    "A": 0.0946,
     "O": 1.0
    },
    "evidence": [
@@ -2915,18 +3430,18 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8684,
+   "P": 0.9083,
    "confidence": 0.8,
-   "R": 0.7742,
-   "tier": 4,
+   "R": 0.8125,
+   "tier": 5,
    "keyCentres": {
-    "speed": 16.74,
-    "longShots": 16.74,
-    "heading": 16.74,
-    "acceleration": 16.74,
-    "positioning": 16.74
+    "speed": 17.12,
+    "longShots": 17.12,
+    "heading": 17.12,
+    "acceleration": 17.12,
+    "positioning": 17.12
    },
-   "otherCentre": 13.24,
+   "otherCentre": 13.62,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -2934,7 +3449,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6176,
+    "A": 0.6186,
     "O": 0.9314
    },
    "evidence": [
@@ -2949,18 +3464,18 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8684,
+   "P": 0.9083,
    "confidence": 0.8,
-   "R": 0.7742,
-   "tier": 4,
+   "R": 0.8125,
+   "tier": 5,
    "keyCentres": {
-    "speed": 16.74,
-    "longShots": 16.74,
-    "heading": 16.74,
-    "acceleration": 16.74,
-    "positioning": 16.74
+    "speed": 17.12,
+    "longShots": 17.12,
+    "heading": 17.12,
+    "acceleration": 17.12,
+    "positioning": 17.12
    },
-   "otherCentre": 13.24,
+   "otherCentre": 13.62,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -2968,7 +3483,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6176,
+    "A": 0.6186,
     "O": 0.9314
    },
    "evidence": [
@@ -2983,24 +3498,24 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4035,
+   "P": 0.45,
    "confidence": 0.72,
-   "R": 0.4017,
+   "R": 0.4442,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.02,
-    "longShots": 13.02,
-    "heading": 13.02,
-    "acceleration": 13.02,
-    "positioning": 13.02
+    "speed": 13.44,
+    "longShots": 13.44,
+    "heading": 13.44,
+    "acceleration": 13.44,
+    "positioning": 13.44
    },
-   "otherCentre": 9.52,
+   "otherCentre": 9.94,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.3235,
+    "A": 0.3475,
     "O": 0.5882
    },
    "evidence": [
@@ -3015,7 +3530,7 @@
    "club": "sheffield-united",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.0172,
+   "P": 0.0161,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -3032,7 +3547,7 @@
    "age": "unknown",
    "starsSpread": 2.0,
    "subscores": {
-    "A": 0.0208
+    "A": 0.0161
    },
    "evidence": [
     "R-702:joe-brady-1865:1892-93",
@@ -3046,18 +3561,18 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4386,
+   "P": 0.4667,
    "confidence": 0.8,
-   "R": 0.4303,
+   "R": 0.4592,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.3,
-    "longShots": 13.3,
-    "heading": 13.3,
-    "acceleration": 13.3,
-    "positioning": 13.3
+    "speed": 13.59,
+    "longShots": 13.59,
+    "heading": 13.59,
+    "acceleration": 13.59,
+    "positioning": 13.59
    },
-   "otherCentre": 9.8,
+   "otherCentre": 10.09,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -3065,7 +3580,7 @@
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7451,
+    "A": 0.7458,
     "O": 0.3627
    },
    "evidence": [
@@ -3080,24 +3595,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.3125,
+   "P": 0.3514,
    "confidence": 0.9,
-   "R": 0.3381,
+   "R": 0.3769,
    "tier": 2,
    "keyCentres": {
-    "tackling": 12.38,
-    "marking": 12.38,
-    "positioning": 12.38,
-    "strength": 12.38,
-    "heading": 12.38
+    "tackling": 12.77,
+    "marking": 12.77,
+    "positioning": 12.77,
+    "strength": 12.77,
+    "heading": 12.77
    },
-   "otherCentre": 8.88,
+   "otherCentre": 9.27,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5517,
+    "A": 0.6216,
     "O": 0.3929,
     "C": 0.1
    },
@@ -3114,24 +3629,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.9375,
+   "P": 0.973,
    "confidence": 0.8,
-   "R": 0.8638,
+   "R": 0.8997,
    "tier": 5,
    "keyCentres": {
-    "tackling": 17.64,
-    "marking": 17.64,
-    "positioning": 17.64,
-    "strength": 17.64,
-    "heading": 17.64
+    "tackling": 18.0,
+    "marking": 18.0,
+    "positioning": 18.0,
+    "strength": 18.0,
+    "heading": 18.0
    },
-   "otherCentre": 14.14,
+   "otherCentre": 14.5,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.931,
+    "A": 0.9459,
     "O": 0.8571
    },
    "evidence": [
@@ -3146,9 +3661,9 @@
    "club": "sheffield-united",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.5172,
+   "P": 0.5161,
    "confidence": 0.48,
-   "R": 0.4303,
+   "R": 0.4297,
    "tier": 3,
    "keyCentres": {
     "passing": 13.3,
@@ -3163,7 +3678,7 @@
    "age": "unknown",
    "starsSpread": 1.28,
    "subscores": {
-    "A": 0.2917,
+    "A": 0.3226,
     "O": 0.8636
    },
    "evidence": [
@@ -3178,24 +3693,24 @@
    "club": "sheffield-united",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1754,
+   "P": 0.2167,
    "confidence": 0.8,
-   "R": 0.2198,
+   "R": 0.2592,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.2,
-    "longShots": 11.2,
-    "heading": 11.2,
-    "acceleration": 11.2,
-    "positioning": 11.2
+    "speed": 11.59,
+    "longShots": 11.59,
+    "heading": 11.59,
+    "acceleration": 11.59,
+    "positioning": 11.59
    },
-   "otherCentre": 7.7,
+   "otherCentre": 8.09,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4412,
+    "A": 0.4492,
     "O": 0.1765
    },
    "evidence": [
@@ -3210,24 +3725,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.1406,
+   "P": 0.1757,
    "confidence": 0.16,
-   "R": 0.5002,
+   "R": 0.5378,
    "tier": 3,
    "keyCentres": {
-    "tackling": 14.0,
-    "marking": 14.0,
-    "positioning": 14.0,
-    "strength": 14.0,
-    "heading": 14.0
+    "tackling": 14.38,
+    "marking": 14.38,
+    "positioning": 14.38,
+    "strength": 14.38,
+    "heading": 14.38
    },
-   "otherCentre": 10.5,
+   "otherCentre": 10.88,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.76,
    "subscores": {
-    "A": 0.1552,
+    "A": 0.1757,
     "O": 0.3929
    },
    "evidence": [
@@ -3244,16 +3759,16 @@
    "pool": "back",
    "P": 0.0,
    "confidence": 0.0,
-   "R": 0.5687,
-   "tier": 3,
+   "R": 0.6068,
+   "tier": 4,
    "keyCentres": {
-    "tackling": 14.69,
-    "marking": 14.69,
-    "positioning": 13.69,
-    "strength": 14.69,
-    "heading": 14.69
+    "tackling": 15.07,
+    "marking": 15.07,
+    "positioning": 14.07,
+    "strength": 15.07,
+    "heading": 15.07
    },
-   "otherCentre": 11.19,
+   "otherCentre": 11.57,
    "draw": 2,
    "roles": [],
    "age": 19,
@@ -3273,24 +3788,24 @@
    "club": "sheffield-united",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.4545,
+   "P": 0.6,
    "confidence": 0.56,
-   "R": 0.4085,
+   "R": 0.49,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 13.09,
-    "areaControl": 13.09,
-    "handToHand": 13.09,
-    "areaPositioning": 13.09,
-    "concentration": 13.09
+    "shotStopping": 13.9,
+    "areaControl": 13.9,
+    "handToHand": 13.9,
+    "areaPositioning": 13.9,
+    "concentration": 13.9
    },
-   "otherCentre": 9.59,
+   "otherCentre": 10.4,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.16,
    "subscores": {
-    "A": 0.3333,
+    "A": 0.5333,
     "O": 0.5
    },
    "evidence": [
@@ -3305,24 +3820,24 @@
    "club": "sheffield-united",
    "position": "defender",
    "pool": "back",
-   "P": 0.2188,
+   "P": 0.2973,
    "confidence": 0.24,
-   "R": 0.4847,
+   "R": 0.5325,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.85,
-    "marking": 13.85,
-    "positioning": 13.85,
-    "strength": 13.85,
-    "heading": 13.85
+    "tackling": 14.32,
+    "marking": 14.32,
+    "positioning": 14.32,
+    "strength": 14.32,
+    "heading": 14.32
    },
-   "otherCentre": 10.35,
+   "otherCentre": 10.82,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.64,
    "subscores": {
-    "A": 0.2414,
+    "A": 0.2703,
     "O": 0.3929
    },
    "evidence": [
@@ -3337,24 +3852,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.2812,
+   "P": 0.3243,
    "confidence": 0.24,
-   "R": 0.381,
-   "tier": 2,
+   "R": 0.426,
+   "tier": 3,
    "keyCentres": {
-    "tackling": 12.81,
-    "marking": 12.81,
-    "positioning": 11.81,
-    "strength": 12.81,
-    "heading": 12.81
+    "tackling": 13.26,
+    "marking": 13.26,
+    "positioning": 12.26,
+    "strength": 13.26,
+    "heading": 13.26
    },
-   "otherCentre": 9.31,
+   "otherCentre": 9.76,
    "draw": 2,
    "roles": [],
    "age": 19,
    "starsSpread": 1.64,
    "subscores": {
-    "A": 0.2759,
+    "A": 0.2973,
     "O": 0.3929
    },
    "evidence": [
@@ -3369,18 +3884,18 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8621,
+   "P": 0.871,
    "confidence": 0.8,
-   "R": 0.8137,
+   "R": 0.8259,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.14,
-    "stamina": 16.64,
-    "tackling": 17.14,
-    "teamwork": 16.14,
-    "endurance": 16.64
+    "passing": 17.26,
+    "stamina": 16.76,
+    "tackling": 17.26,
+    "teamwork": 16.26,
+    "endurance": 16.76
    },
-   "otherCentre": 13.64,
+   "otherCentre": 13.76,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -3388,7 +3903,7 @@
    "age": 21,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.875,
+    "A": 0.9032,
     "O": 0.5909
    },
    "evidence": [
@@ -3437,18 +3952,18 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8966,
+   "P": 0.9355,
    "confidence": 0.8,
-   "R": 0.8413,
+   "R": 0.8775,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.41,
-    "stamina": 17.41,
-    "tackling": 17.41,
-    "teamwork": 17.41,
-    "endurance": 17.41
+    "passing": 17.78,
+    "stamina": 17.78,
+    "tackling": 17.78,
+    "teamwork": 17.78,
+    "endurance": 17.78
    },
-   "otherCentre": 13.91,
+   "otherCentre": 14.28,
    "draw": 2,
    "roles": [
     "captain-leader",
@@ -3457,7 +3972,7 @@
    "age": 26,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6667,
+    "A": 0.7419,
     "O": 0.8182
    },
    "evidence": [
@@ -3505,24 +4020,24 @@
    "club": "small-heath",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.3636,
+   "P": 0.4667,
    "confidence": 0.9,
-   "R": 0.3623,
-   "tier": 2,
+   "R": 0.455,
+   "tier": 3,
    "keyCentres": {
-    "shotStopping": 12.62,
-    "areaControl": 12.62,
-    "handToHand": 12.62,
-    "areaPositioning": 12.62,
-    "concentration": 12.62
+    "shotStopping": 13.55,
+    "areaControl": 13.55,
+    "handToHand": 13.55,
+    "areaPositioning": 13.55,
+    "concentration": 13.55
    },
-   "otherCentre": 9.12,
+   "otherCentre": 10.05,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5556,
+    "A": 0.7333,
     "O": 0.5,
     "C": 0.0
    },
@@ -3539,24 +4054,24 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8421,
+   "P": 0.85,
    "confidence": 0.8,
-   "R": 0.8235,
+   "R": 0.8333,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.24,
-    "longShots": 17.24,
-    "heading": 17.24,
-    "acceleration": 17.24,
-    "positioning": 17.24
+    "speed": 17.33,
+    "longShots": 17.33,
+    "heading": 17.33,
+    "acceleration": 17.33,
+    "positioning": 17.33
    },
-   "otherCentre": 13.74,
+   "otherCentre": 13.83,
    "draw": 2,
    "roles": [],
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6667,
+    "A": 0.661,
     "O": 0.8235
    },
    "evidence": [
@@ -3571,24 +4086,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.4375,
+   "P": 0.4865,
    "confidence": 0.72,
-   "R": 0.4305,
+   "R": 0.4785,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.3,
-    "marking": 13.3,
-    "positioning": 13.3,
-    "strength": 13.3,
-    "heading": 13.3
+    "tackling": 13.79,
+    "marking": 13.79,
+    "positioning": 13.79,
+    "strength": 13.79,
+    "heading": 13.79
    },
-   "otherCentre": 9.8,
+   "otherCentre": 10.29,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.4138,
+    "A": 0.4595,
     "O": 0.3929
    },
    "evidence": [
@@ -3603,24 +4118,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.4688,
+   "P": 0.5405,
    "confidence": 0.72,
-   "R": 0.453,
+   "R": 0.5175,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.53,
-    "marking": 13.53,
-    "positioning": 13.53,
-    "strength": 13.53,
-    "heading": 13.53
+    "tackling": 14.17,
+    "marking": 14.17,
+    "positioning": 14.17,
+    "strength": 14.17,
+    "heading": 14.17
    },
-   "otherCentre": 10.03,
+   "otherCentre": 10.67,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.92,
    "subscores": {
-    "A": 0.4483,
+    "A": 0.4865,
     "O": 0.3929
    },
    "evidence": [
@@ -3637,16 +4152,16 @@
    "pool": "forward",
    "P": 1.0,
    "confidence": 0.8,
-   "R": 0.9498,
+   "R": 0.9533,
    "tier": 5,
    "keyCentres": {
-    "speed": 18.5,
-    "longShots": 18.5,
-    "heading": 18.5,
-    "acceleration": 18.5,
-    "positioning": 18.5
+    "speed": 18.53,
+    "longShots": 18.53,
+    "heading": 18.53,
+    "acceleration": 18.53,
+    "positioning": 18.53
    },
-   "otherCentre": 15.0,
+   "otherCentre": 15.03,
    "draw": 2,
    "roles": [
     "prolific-scorer",
@@ -3655,7 +4170,7 @@
    "age": 22,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.902,
+    "A": 0.9322,
     "O": 1.0
    },
    "evidence": [
@@ -3670,24 +4185,24 @@
    "club": "small-heath",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.5455,
+   "P": 0.6667,
    "confidence": 0.64,
-   "R": 0.4751,
+   "R": 0.5527,
    "tier": 3,
    "keyCentres": {
-    "shotStopping": 13.75,
-    "areaControl": 13.75,
-    "handToHand": 13.75,
-    "areaPositioning": 13.75,
-    "concentration": 13.75
+    "shotStopping": 14.53,
+    "areaControl": 14.53,
+    "handToHand": 14.53,
+    "areaPositioning": 14.53,
+    "concentration": 14.53
    },
-   "otherCentre": 10.25,
+   "otherCentre": 11.03,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.04,
    "subscores": {
-    "A": 0.4444,
+    "A": 0.6,
     "O": 0.5
    },
    "evidence": [
@@ -3702,24 +4217,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.625,
+   "P": 0.6486,
    "confidence": 0.8,
-   "R": 0.5825,
-   "tier": 3,
+   "R": 0.6105,
+   "tier": 4,
    "keyCentres": {
-    "tackling": 14.82,
-    "marking": 14.82,
-    "positioning": 14.82,
-    "strength": 14.82,
-    "heading": 14.82
+    "tackling": 15.11,
+    "marking": 15.11,
+    "positioning": 15.11,
+    "strength": 15.11,
+    "heading": 15.11
    },
-   "otherCentre": 11.32,
+   "otherCentre": 11.61,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5172,
+    "A": 0.5405,
     "O": 0.9107
    },
    "evidence": [
@@ -3734,24 +4249,24 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.1579,
+   "P": 0.2,
    "confidence": 0.4,
-   "R": 0.5126,
+   "R": 0.54,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.63,
-    "longShots": 14.13,
-    "heading": 14.13,
-    "acceleration": 13.63,
-    "positioning": 13.13
+    "speed": 13.9,
+    "longShots": 14.4,
+    "heading": 14.4,
+    "acceleration": 13.9,
+    "positioning": 13.4
    },
-   "otherCentre": 10.63,
+   "otherCentre": 10.9,
    "draw": 2,
    "roles": [],
    "age": 20,
    "starsSpread": 1.4,
    "subscores": {
-    "A": 0.2549,
+    "A": 0.2712,
     "O": 0.2255
    },
    "evidence": [
@@ -3798,18 +4313,18 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.9298,
+   "P": 0.95,
    "confidence": 0.8,
-   "R": 0.8937,
+   "R": 0.9133,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.94,
-    "longShots": 17.94,
-    "heading": 17.94,
-    "acceleration": 17.94,
-    "positioning": 17.94
+    "speed": 18.13,
+    "longShots": 18.13,
+    "heading": 18.13,
+    "acceleration": 18.13,
+    "positioning": 18.13
    },
-   "otherCentre": 14.44,
+   "otherCentre": 14.63,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -3817,7 +4332,7 @@
    "age": 23,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.7647,
+    "A": 0.7966,
     "O": 0.8824
    },
    "evidence": [
@@ -3832,24 +4347,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.0469,
+   "P": 0.0946,
    "confidence": 0.08,
-   "R": 0.3832,
-   "tier": 2,
+   "R": 0.429,
+   "tier": 3,
    "keyCentres": {
-    "tackling": 12.83,
-    "marking": 12.83,
-    "positioning": 12.83,
-    "strength": 12.83,
-    "heading": 12.83
+    "tackling": 13.29,
+    "marking": 13.29,
+    "positioning": 13.29,
+    "strength": 13.29,
+    "heading": 13.29
    },
-   "otherCentre": 9.33,
+   "otherCentre": 9.79,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0517,
+    "A": 0.0946,
     "O": 0.3929
    },
    "evidence": [
@@ -3864,24 +4379,24 @@
    "club": "small-heath",
    "position": "half-back",
    "pool": "half",
-   "P": 0.5517,
+   "P": 0.5806,
    "confidence": 0.8,
-   "R": 0.5654,
+   "R": 0.5937,
    "tier": 3,
    "keyCentres": {
-    "passing": 14.65,
-    "stamina": 14.15,
-    "tackling": 14.65,
-    "teamwork": 13.65,
-    "endurance": 14.15
+    "passing": 14.94,
+    "stamina": 14.44,
+    "tackling": 14.94,
+    "teamwork": 13.94,
+    "endurance": 14.44
    },
-   "otherCentre": 11.15,
+   "otherCentre": 11.44,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.4583,
+    "A": 0.5161,
     "O": 0.6818
    },
    "evidence": [
@@ -3896,24 +4411,24 @@
    "club": "small-heath",
    "position": "full-back",
    "pool": "back",
-   "P": 0.7188,
+   "P": 0.7568,
    "confidence": 0.8,
-   "R": 0.6575,
+   "R": 0.697,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.58,
-    "marking": 15.58,
-    "positioning": 15.58,
-    "strength": 15.58,
-    "heading": 15.58
+    "tackling": 15.97,
+    "marking": 15.97,
+    "positioning": 15.97,
+    "strength": 15.97,
+    "heading": 15.97
    },
-   "otherCentre": 12.08,
+   "otherCentre": 12.47,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6552,
+    "A": 0.7027,
     "O": 0.3929
    },
    "evidence": [
@@ -3928,18 +4443,18 @@
    "club": "small-heath",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8246,
+   "P": 0.8667,
    "confidence": 0.8,
-   "R": 0.8095,
+   "R": 0.8467,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.09,
-    "longShots": 17.09,
-    "heading": 17.09,
-    "acceleration": 17.09,
-    "positioning": 17.09
+    "speed": 17.47,
+    "longShots": 17.47,
+    "heading": 17.47,
+    "acceleration": 17.47,
+    "positioning": 17.47
    },
-   "otherCentre": 13.59,
+   "otherCentre": 13.97,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -3947,7 +4462,7 @@
    "age": 22,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.902,
+    "A": 0.9322,
     "O": 0.6765
    },
    "evidence": [
@@ -3962,24 +4477,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6842,
+   "P": 0.6667,
    "confidence": 0.08,
-   "R": 0.4171,
+   "R": 0.4428,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.17,
-    "longShots": 13.17,
-    "heading": 13.17,
-    "acceleration": 13.17,
-    "positioning": 13.17
+    "speed": 13.43,
+    "longShots": 13.43,
+    "heading": 13.43,
+    "acceleration": 13.43,
+    "positioning": 13.43
    },
-   "otherCentre": 9.67,
+   "otherCentre": 9.93,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0098,
+    "A": 0.0085,
     "O": 0.9314
    },
    "evidence": [
@@ -3994,24 +4509,24 @@
    "club": "stoke",
    "position": "full-back",
    "pool": "back",
-   "P": 0.5938,
+   "P": 0.6216,
    "confidence": 0.9,
-   "R": 0.5777,
-   "tier": 3,
+   "R": 0.6057,
+   "tier": 4,
    "keyCentres": {
-    "tackling": 14.78,
-    "marking": 14.78,
-    "positioning": 14.78,
-    "strength": 14.78,
-    "heading": 14.78
+    "tackling": 15.06,
+    "marking": 15.06,
+    "positioning": 15.06,
+    "strength": 15.06,
+    "heading": 15.06
    },
-   "otherCentre": 11.28,
+   "otherCentre": 11.56,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.6897,
+    "A": 0.7297,
     "O": 0.3929,
     "C": 0.4
    },
@@ -4028,24 +4543,24 @@
    "club": "stoke",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.9091,
+   "P": 0.9333,
    "confidence": 0.9,
-   "R": 0.8532,
+   "R": 0.875,
    "tier": 5,
    "keyCentres": {
-    "shotStopping": 17.53,
-    "areaControl": 17.53,
-    "handToHand": 17.53,
-    "areaPositioning": 17.53,
-    "concentration": 17.53
+    "shotStopping": 17.75,
+    "areaControl": 17.75,
+    "handToHand": 17.75,
+    "areaPositioning": 17.75,
+    "concentration": 17.75
    },
-   "otherCentre": 14.03,
+   "otherCentre": 14.25,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8889,
+    "A": 0.9333,
     "O": 0.5,
     "C": 1.0
    },
@@ -4062,18 +4577,18 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.6316,
+   "P": 0.7167,
    "confidence": 0.8,
-   "R": 0.584,
-   "tier": 3,
+   "R": 0.658,
+   "tier": 4,
    "keyCentres": {
-    "speed": 14.84,
-    "longShots": 14.84,
-    "heading": 14.84,
-    "acceleration": 14.84,
-    "positioning": 14.84
+    "speed": 15.58,
+    "longShots": 15.58,
+    "heading": 15.58,
+    "acceleration": 15.58,
+    "positioning": 15.58
    },
-   "otherCentre": 11.34,
+   "otherCentre": 12.08,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -4081,7 +4596,7 @@
    "age": 26,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8333,
+    "A": 0.8729,
     "O": 0.451
    },
    "evidence": [
@@ -4096,24 +4611,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2895,
+   "P": 0.3083,
    "confidence": 0.4,
-   "R": 0.3521,
+   "R": 0.3773,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.52,
-    "longShots": 12.52,
-    "heading": 12.52,
-    "acceleration": 12.52,
-    "positioning": 12.52
+    "speed": 12.77,
+    "longShots": 12.77,
+    "heading": 12.77,
+    "acceleration": 12.77,
+    "positioning": 12.77
    },
-   "otherCentre": 9.02,
+   "otherCentre": 9.27,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 1.4,
    "subscores": {
-    "A": 0.2059,
+    "A": 0.2288,
     "O": 0.5196
    },
    "evidence": [
@@ -4128,24 +4643,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0877,
+   "P": 0.1,
    "confidence": 0.32,
-   "R": 0.2959,
+   "R": 0.3199,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.96,
-    "longShots": 11.96,
-    "heading": 11.96,
-    "acceleration": 11.96,
-    "positioning": 11.96
+    "speed": 12.2,
+    "longShots": 12.2,
+    "heading": 12.2,
+    "acceleration": 12.2,
+    "positioning": 12.2
    },
-   "otherCentre": 8.46,
+   "otherCentre": 8.7,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.52,
    "subscores": {
-    "A": 0.1373,
+    "A": 0.1695,
     "O": 0.0686
    },
    "evidence": [
@@ -4160,24 +4675,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.0,
+   "P": 0.0167,
    "confidence": 0.08,
-   "R": 0.3624,
+   "R": 0.3908,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.62,
-    "longShots": 12.62,
-    "heading": 12.62,
-    "acceleration": 12.62,
-    "positioning": 12.62
+    "speed": 12.91,
+    "longShots": 12.91,
+    "heading": 12.91,
+    "acceleration": 12.91,
+    "positioning": 12.91
    },
-   "otherCentre": 9.12,
+   "otherCentre": 9.41,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.88,
    "subscores": {
-    "A": 0.0098,
+    "A": 0.0085,
     "O": 0.0686
    },
    "evidence": [
@@ -4192,18 +4707,18 @@
    "club": "stoke",
    "position": "half-back",
    "pool": "half",
-   "P": 0.6552,
+   "P": 0.6613,
    "confidence": 0.8,
-   "R": 0.6229,
+   "R": 0.627,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.23,
-    "stamina": 15.23,
-    "tackling": 15.23,
-    "teamwork": 15.23,
-    "endurance": 15.23
+    "passing": 15.27,
+    "stamina": 15.27,
+    "tackling": 15.27,
+    "teamwork": 15.27,
+    "endurance": 15.27
    },
-   "otherCentre": 11.73,
+   "otherCentre": 11.77,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -4211,7 +4726,7 @@
    "age": 28,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8125,
+    "A": 0.8387,
     "O": 0.25
    },
    "evidence": [
@@ -4226,24 +4741,24 @@
    "club": "stoke",
    "position": "half-back",
    "pool": "half",
-   "P": 0.4483,
+   "P": 0.4516,
    "confidence": 0.8,
-   "R": 0.4574,
+   "R": 0.4592,
    "tier": 3,
    "keyCentres": {
-    "passing": 13.57,
-    "stamina": 13.57,
-    "tackling": 13.57,
-    "teamwork": 13.57,
-    "endurance": 13.57
+    "passing": 13.59,
+    "stamina": 13.59,
+    "tackling": 13.59,
+    "teamwork": 13.59,
+    "endurance": 13.59
    },
-   "otherCentre": 10.07,
+   "otherCentre": 10.09,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5417,
+    "A": 0.6129,
     "O": 0.25
    },
    "evidence": [
@@ -4258,18 +4773,18 @@
    "club": "stoke",
    "position": "half-back",
    "pool": "half",
-   "P": 0.8276,
+   "P": 0.8065,
    "confidence": 0.8,
-   "R": 0.7608,
+   "R": 0.7431,
    "tier": 4,
    "keyCentres": {
-    "passing": 16.61,
-    "stamina": 16.61,
-    "tackling": 16.61,
-    "teamwork": 16.61,
-    "endurance": 16.61
+    "passing": 16.43,
+    "stamina": 16.43,
+    "tackling": 16.43,
+    "teamwork": 16.43,
+    "endurance": 16.43
    },
-   "otherCentre": 13.11,
+   "otherCentre": 12.93,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -4277,7 +4792,7 @@
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8125,
+    "A": 0.8387,
     "O": 0.5455
    },
    "evidence": [
@@ -4292,24 +4807,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7018,
+   "P": 0.6833,
    "confidence": 0.8,
-   "R": 0.6402,
+   "R": 0.6313,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.4,
-    "longShots": 15.4,
-    "heading": 15.4,
-    "acceleration": 15.4,
-    "positioning": 15.4
+    "speed": 15.31,
+    "longShots": 15.31,
+    "heading": 15.31,
+    "acceleration": 15.31,
+    "positioning": 15.31
    },
-   "otherCentre": 11.9,
+   "otherCentre": 11.81,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.6471,
+    "A": 0.6441,
     "O": 0.5686
    },
    "evidence": [
@@ -4324,18 +4839,18 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.614,
+   "P": 0.65,
    "confidence": 0.9,
-   "R": 0.592,
-   "tier": 3,
+   "R": 0.6273,
+   "tier": 4,
    "keyCentres": {
-    "speed": 14.42,
-    "longShots": 14.92,
-    "heading": 14.92,
-    "acceleration": 14.42,
-    "positioning": 13.92
+    "speed": 14.77,
+    "longShots": 15.27,
+    "heading": 15.27,
+    "acceleration": 14.77,
+    "positioning": 14.27
    },
-   "otherCentre": 11.42,
+   "otherCentre": 11.77,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -4343,7 +4858,7 @@
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7843,
+    "A": 0.8136,
     "O": 0.6078,
     "C": 0.4
    },
@@ -4360,24 +4875,24 @@
    "club": "stoke",
    "position": "full-back",
    "pool": "back",
-   "P": 0.375,
+   "P": 0.4054,
    "confidence": 0.56,
-   "R": 0.4007,
+   "R": 0.4306,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.01,
-    "marking": 13.01,
-    "positioning": 12.01,
-    "strength": 13.01,
-    "heading": 13.01
+    "tackling": 13.31,
+    "marking": 13.31,
+    "positioning": 12.31,
+    "strength": 13.31,
+    "heading": 13.31
    },
-   "otherCentre": 9.51,
+   "otherCentre": 9.81,
    "draw": 2,
    "roles": [],
    "age": 19,
    "starsSpread": 1.16,
    "subscores": {
-    "A": 0.3793,
+    "A": 0.3784,
     "O": 0.3929
    },
    "evidence": [
@@ -4392,7 +4907,7 @@
    "club": "stoke",
    "position": "goalkeeper",
    "pool": "keeper",
-   "P": 0.0455,
+   "P": 0.0,
    "confidence": 0.0,
    "R": 0.35,
    "tier": 2,
@@ -4423,24 +4938,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5088,
+   "P": 0.5333,
    "confidence": 0.8,
-   "R": 0.4858,
+   "R": 0.5113,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.86,
-    "longShots": 13.86,
-    "heading": 13.86,
-    "acceleration": 13.86,
-    "positioning": 13.86
+    "speed": 14.11,
+    "longShots": 14.11,
+    "heading": 14.11,
+    "acceleration": 14.11,
+    "positioning": 14.11
    },
-   "otherCentre": 10.36,
+   "otherCentre": 10.61,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5882,
+    "A": 0.5932,
     "O": 0.5196
    },
    "evidence": [
@@ -4455,24 +4970,24 @@
    "club": "stoke",
    "position": "full-back",
    "pool": "back",
-   "P": 0.7812,
+   "P": 0.8108,
    "confidence": 0.9,
-   "R": 0.7465,
+   "R": 0.776,
    "tier": 4,
    "keyCentres": {
-    "tackling": 16.46,
-    "marking": 16.46,
-    "positioning": 16.46,
-    "strength": 16.46,
-    "heading": 16.46
+    "tackling": 16.76,
+    "marking": 16.76,
+    "positioning": 16.76,
+    "strength": 16.76,
+    "heading": 16.76
    },
-   "otherCentre": 12.96,
+   "otherCentre": 13.26,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8621,
+    "A": 0.8919,
     "O": 0.3929,
     "C": 0.7
    },
@@ -4489,24 +5004,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2632,
+   "P": 0.2833,
    "confidence": 0.8,
-   "R": 0.2893,
+   "R": 0.3113,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.89,
-    "longShots": 11.89,
-    "heading": 11.89,
-    "acceleration": 11.89,
-    "positioning": 11.89
+    "speed": 12.11,
+    "longShots": 12.11,
+    "heading": 12.11,
+    "acceleration": 12.11,
+    "positioning": 12.11
    },
-   "otherCentre": 8.39,
+   "otherCentre": 8.61,
    "draw": 2,
    "roles": [],
    "age": 22,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.5588,
+    "A": 0.5508,
     "O": 0.2745
    },
    "evidence": [
@@ -4521,24 +5036,24 @@
    "club": "stoke",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2895,
+   "P": 0.3083,
    "confidence": 0.4,
-   "R": 0.3521,
+   "R": 0.3773,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.52,
-    "longShots": 12.52,
-    "heading": 12.52,
-    "acceleration": 12.52,
-    "positioning": 12.52
+    "speed": 12.77,
+    "longShots": 12.77,
+    "heading": 12.77,
+    "acceleration": 12.77,
+    "positioning": 12.77
    },
-   "otherCentre": 9.02,
+   "otherCentre": 9.27,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.4,
    "subscores": {
-    "A": 0.2059,
+    "A": 0.2288,
     "O": 0.5196
    },
    "evidence": [
@@ -4553,24 +5068,24 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.3158,
+   "P": 0.3333,
    "confidence": 0.9,
-   "R": 0.3206,
+   "R": 0.3388,
    "tier": 2,
    "keyCentres": {
-    "speed": 12.21,
-    "longShots": 12.21,
-    "heading": 12.21,
-    "acceleration": 12.21,
-    "positioning": 12.21
+    "speed": 12.39,
+    "longShots": 12.39,
+    "heading": 12.39,
+    "acceleration": 12.39,
+    "positioning": 12.39
    },
-   "otherCentre": 8.71,
+   "otherCentre": 8.89,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4118,
+    "A": 0.4237,
     "O": 0.3627,
     "H": 0.5714
    },
@@ -4588,18 +5103,18 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4561,
+   "P": 0.4833,
    "confidence": 0.9,
-   "R": 0.4469,
+   "R": 0.4738,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.47,
-    "longShots": 13.47,
-    "heading": 13.47,
-    "acceleration": 13.47,
-    "positioning": 13.47
+    "speed": 13.74,
+    "longShots": 13.74,
+    "heading": 13.74,
+    "acceleration": 13.74,
+    "positioning": 13.74
    },
-   "otherCentre": 9.97,
+   "otherCentre": 10.24,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -4607,7 +5122,7 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8333,
+    "A": 0.8729,
     "O": 0.3137,
     "H": 0.5714
    },
@@ -4625,24 +5140,24 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.4211,
+   "P": 0.4333,
    "confidence": 0.9,
-   "R": 0.4153,
+   "R": 0.4288,
    "tier": 3,
    "keyCentres": {
-    "speed": 13.15,
-    "longShots": 13.15,
-    "heading": 13.15,
-    "acceleration": 13.15,
-    "positioning": 13.15
+    "speed": 13.29,
+    "longShots": 13.29,
+    "heading": 13.29,
+    "acceleration": 13.29,
+    "positioning": 13.29
    },
-   "otherCentre": 9.65,
+   "otherCentre": 9.79,
    "draw": 2,
    "roles": [],
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5588,
+    "A": 0.5508,
     "O": 0.6471,
     "H": 0.0714
    },
@@ -4659,18 +5174,18 @@
    "club": "sunderland",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.931,
+   "P": 0.9032,
    "confidence": 0.9,
-   "R": 0.8729,
+   "R": 0.8479,
    "tier": 5,
    "keyCentres": {
-    "passing": 17.73,
-    "stamina": 17.73,
-    "tackling": 17.73,
-    "teamwork": 17.73,
-    "endurance": 17.73
+    "passing": 17.48,
+    "stamina": 17.48,
+    "tackling": 17.48,
+    "teamwork": 17.48,
+    "endurance": 17.48
    },
-   "otherCentre": 14.23,
+   "otherCentre": 13.98,
    "draw": 2,
    "roles": [
     "prolific-scorer",
@@ -4679,7 +5194,7 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7083,
+    "A": 0.7742,
     "O": 1.0,
     "H": 0.75
    },
@@ -4697,24 +5212,24 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.7719,
+   "P": 0.8,
    "confidence": 0.9,
-   "R": 0.7311,
+   "R": 0.7588,
    "tier": 4,
    "keyCentres": {
-    "speed": 15.81,
-    "longShots": 16.31,
-    "heading": 16.31,
-    "acceleration": 15.81,
-    "positioning": 15.31
+    "speed": 16.09,
+    "longShots": 16.59,
+    "heading": 16.59,
+    "acceleration": 16.09,
+    "positioning": 15.59
    },
-   "otherCentre": 12.81,
+   "otherCentre": 13.09,
    "draw": 2,
    "roles": [],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4804,
+    "A": 0.4831,
     "O": 0.7843,
     "H": 0.5714
    },
@@ -4732,24 +5247,24 @@
    "club": "sunderland",
    "position": "defender",
    "pool": "back",
-   "P": 0.75,
+   "P": 0.7838,
    "confidence": 0.9,
-   "R": 0.7116,
+   "R": 0.7431,
    "tier": 4,
    "keyCentres": {
-    "tackling": 16.12,
-    "marking": 16.12,
-    "positioning": 16.62,
-    "strength": 16.12,
-    "heading": 16.12
+    "tackling": 16.43,
+    "marking": 16.43,
+    "positioning": 16.93,
+    "strength": 16.43,
+    "heading": 16.43
    },
-   "otherCentre": 12.62,
+   "otherCentre": 12.93,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7241,
+    "A": 0.7838,
     "O": 0.3929,
     "H": 0.75
    },
@@ -4767,18 +5282,18 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.8947,
+   "P": 0.9333,
    "confidence": 0.9,
-   "R": 0.8416,
+   "R": 0.8788,
    "tier": 5,
    "keyCentres": {
-    "speed": 17.42,
-    "longShots": 17.42,
-    "heading": 17.42,
-    "acceleration": 17.42,
-    "positioning": 17.42
+    "speed": 17.79,
+    "longShots": 17.79,
+    "heading": 17.79,
+    "acceleration": 17.79,
+    "positioning": 17.79
    },
-   "otherCentre": 13.92,
+   "otherCentre": 14.29,
    "draw": 2,
    "roles": [
     "prolific-scorer"
@@ -4786,7 +5301,7 @@
    "age": 23,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7255,
+    "A": 0.7203,
     "O": 0.9804,
     "H": 0.5714
    },
@@ -4804,24 +5319,24 @@
    "club": "sunderland",
    "position": "defender",
    "pool": "back",
-   "P": 0.25,
+   "P": 0.2703,
    "confidence": 0.63,
-   "R": 0.2928,
+   "R": 0.3098,
    "tier": 2,
    "keyCentres": {
-    "tackling": 11.93,
-    "marking": 11.93,
-    "positioning": 11.93,
-    "strength": 11.93,
-    "heading": 11.93
+    "tackling": 12.1,
+    "marking": 12.1,
+    "positioning": 12.1,
+    "strength": 12.1,
+    "heading": 12.1
    },
-   "otherCentre": 8.43,
+   "otherCentre": 8.6,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 1.05,
    "subscores": {
-    "A": 0.3448,
+    "A": 0.3514,
     "O": 0.3929,
     "H": 0.1667
    },
@@ -4838,24 +5353,24 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.2105,
+   "P": 0.2333,
    "confidence": 0.9,
-   "R": 0.2259,
+   "R": 0.2488,
    "tier": 2,
    "keyCentres": {
-    "speed": 11.26,
-    "longShots": 11.26,
-    "heading": 11.26,
-    "acceleration": 11.26,
-    "positioning": 11.26
+    "speed": 11.49,
+    "longShots": 11.49,
+    "heading": 11.49,
+    "acceleration": 11.49,
+    "positioning": 11.49
    },
-   "otherCentre": 7.76,
+   "otherCentre": 7.99,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.4804,
+    "A": 0.4831,
     "O": 0.2941,
     "H": 0.0714
    },
@@ -4872,24 +5387,24 @@
    "club": "sunderland",
    "position": "forward",
    "pool": "forward",
-   "P": 0.5263,
+   "P": 0.55,
    "confidence": 0.9,
-   "R": 0.5101,
+   "R": 0.5338,
    "tier": 3,
    "keyCentres": {
-    "speed": 14.1,
-    "longShots": 14.1,
-    "heading": 14.1,
-    "acceleration": 14.1,
-    "positioning": 14.1
+    "speed": 14.34,
+    "longShots": 14.34,
+    "heading": 14.34,
+    "acceleration": 14.34,
+    "positioning": 14.34
    },
-   "otherCentre": 10.6,
+   "otherCentre": 10.84,
    "draw": 2,
    "roles": [],
    "age": "unknown",
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.2941,
+    "A": 0.3051,
     "O": 0.6765,
     "H": 0.5714
    },
@@ -4942,24 +5457,24 @@
    "club": "sunderland",
    "position": "full-back",
    "pool": "back",
-   "P": 0.4062,
+   "P": 0.4595,
    "confidence": 0.9,
-   "R": 0.4022,
+   "R": 0.4512,
    "tier": 3,
    "keyCentres": {
-    "tackling": 13.02,
-    "marking": 13.02,
-    "positioning": 13.02,
-    "strength": 13.02,
-    "heading": 13.02
+    "tackling": 13.51,
+    "marking": 13.51,
+    "positioning": 13.51,
+    "strength": 13.51,
+    "heading": 13.51
    },
-   "otherCentre": 9.52,
+   "otherCentre": 10.01,
    "draw": 2,
    "roles": [],
    "age": 25,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.5862,
+    "A": 0.6486,
     "O": 0.3929,
     "H": 0.1667
    },
@@ -4976,24 +5491,24 @@
    "club": "sunderland",
    "position": "defender",
    "pool": "back",
-   "P": 0.6562,
+   "P": 0.5946,
    "confidence": 1.0,
-   "R": 0.6562,
-   "tier": 4,
+   "R": 0.5946,
+   "tier": 3,
    "keyCentres": {
-    "tackling": 15.56,
-    "marking": 15.56,
-    "positioning": 15.56,
-    "strength": 15.56,
-    "heading": 15.56
+    "tackling": 14.95,
+    "marking": 14.95,
+    "positioning": 14.95,
+    "strength": 14.95,
+    "heading": 14.95
    },
-   "otherCentre": 12.06,
+   "otherCentre": 11.45,
    "draw": 2,
    "roles": [],
    "age": 27,
    "starsSpread": 0.5,
    "subscores": {
-    "A": 0.9655,
+    "A": 0.973,
     "O": 0.3929,
     "C": 0.1,
     "H": 0.75
@@ -5013,18 +5528,18 @@
    "club": "sunderland",
    "position": "midfielder",
    "pool": "half",
-   "P": 0.9655,
+   "P": 0.9677,
    "confidence": 0.9,
-   "R": 0.904,
+   "R": 0.906,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.04,
-    "stamina": 18.04,
-    "tackling": 18.04,
-    "teamwork": 18.04,
-    "endurance": 18.04
+    "passing": 18.06,
+    "stamina": 18.06,
+    "tackling": 18.06,
+    "teamwork": 18.06,
+    "endurance": 18.06
    },
-   "otherCentre": 14.54,
+   "otherCentre": 14.56,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -5032,7 +5547,7 @@
    "age": 24,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9583,
+    "A": 0.9677,
     "O": 0.7273,
     "H": 0.75
    },
