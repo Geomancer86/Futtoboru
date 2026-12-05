@@ -1,0 +1,17 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1903-08-23,reforma-athletic-club-mexico-city,mexico-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-09-08,reforma-athletic-club-mexico-city,cf-pachuca,5,1,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-09-13,mexico-cricket-club,british-club-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-09-16,cf-pachuca,reforma-athletic-club-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-10-04,orizaba-athletic-club,british-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-10-25,reforma-athletic-club-mexico-city,mexico-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-11-01,mexico-cricket-club,orizaba-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-11-02,cf-pachuca,orizaba-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-11-08,reforma-athletic-club-mexico-city,british-club-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-11-29,british-club-mexico-city,reforma-athletic-club-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-12-06,british-club-mexico-city,mexico-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-12-08,mexico-cricket-club,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-12-26,cf-pachuca,mexico-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1903-12-27,orizaba-athletic-club,reforma-athletic-club-mexico-city,0,5,,SRC:https://www.rsssf.org/tablesm/mex1904.html;rescheduled round 12
+1904-01-02,orizaba-athletic-club,cf-pachuca,1,0,,SRC:https://www.rsssf.org/tablesm/mex1904.html
+1904-01-10,orizaba-athletic-club,mexico-cricket-club,0,3,,SRC:https://www.rsssf.org/tablesm/mex1904.html;rescheduled round 3

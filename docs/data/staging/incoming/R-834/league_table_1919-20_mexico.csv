@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1919-20,1,cf-pachuca,5,3,2,0,7,2,8,champions,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,2,germania-fv-mexico-city,5,2,3,0,8,4,7,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,3,club-mexico-city-1910,5,2,2,1,4,3,6,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,4,asturias-mexico-city,5,2,1,2,5,6,5,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,5,club-america-mexico-city,5,1,1,3,8,7,3,"printed ""C. Union/America"" (Centro Union reverted to its original name Club America)",SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,6,deportivo-espanol-mexico-city,5,0,1,4,1,11,1,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,7,tigres-fc-mexico-city,,,,,,,,ejected after missing its last three matches; all its matches annulled (table row printed with dashes),SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,8,real-club-espana-mexico-city,,,,,,,,withdrew (table row printed with dashes),SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-20,9,espana-de-veracruz-mexico-city,,,,,,,,withdrew (table row printed with dashes),SRC:https://www.rsssf.org/tablesm/mex20.html

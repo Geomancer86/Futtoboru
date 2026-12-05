@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912-13,1,club-mexico-city-1910,8,5,1,2,14,10,11,champions; goal average 1.40,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-13,2,cf-pachuca,8,4,2,2,13,6,10,goal average 2.16,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-13,3,rovers-fc-mexico-city,8,4,2,2,15,7,10,goal average 2.14,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-13,4,reforma-athletic-club-mexico-city,8,2,2,4,6,15,6,goal average 0.40,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-13,5,real-club-espana-mexico-city,8,1,1,6,7,17,3,"printed ""Espana FC""; goal average 0.41",SRC:https://www.rsssf.org/tablesm/mex1913.html

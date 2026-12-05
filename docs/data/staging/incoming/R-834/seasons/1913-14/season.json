@@ -1,0 +1,250 @@
+{
+  "id": "1913-14",
+  "name": "1913-14 Season",
+  "description": "Staged pack for the 1913-14 season: First Division and Second Division of 20 clubs each, automatic promotion and relegation of two, re-election of the bottom three of the Second Division (start state stays 1888-89).",
+  "start": "1913-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+    "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex1914.html"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1913-14",
+      "competition": "football-league",
+      "name": "1913-14 Football League First Division",
+      "participants": [
+        "blackburn-rovers",
+        "aston-villa",
+        "middlesbrough",
+        "oldham-athletic",
+        "west-bromwich-albion",
+        "bolton-wanderers",
+        "sunderland",
+        "chelsea",
+        "bradford-city",
+        "sheffield-united",
+        "newcastle-united",
+        "burnley",
+        "ardwick",
+        "newton-heath",
+        "everton",
+        "liverpool",
+        "tottenham-hotspur",
+        "sheffield-wednesday",
+        "preston-north-end",
+        "derby-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1913-14_first.csv, reproduced from the 380 results in code). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1913-14",
+      "competition": "football-league-second",
+      "name": "1913-14 Football League Second Division",
+      "participants": [
+        "notts-county",
+        "bradford-park-avenue",
+        "royal-arsenal",
+        "leeds-city",
+        "barnsley",
+        "clapton-orient",
+        "hull-city",
+        "bristol-city",
+        "wolverhampton-wanderers",
+        "bury",
+        "fulham",
+        "stockport-county",
+        "huddersfield-town",
+        "small-heath",
+        "grimsby-town",
+        "blackpool",
+        "glossop-north-end",
+        "leicester-fosse",
+        "lincoln-city",
+        "nottingham-forest"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1913-14_second.csv, reproduced from the 380 results in code). Glossop is `glossop-north-end`, Birmingham `small-heath`, Bradford (Park Avenue) `bradford-park-avenue`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1913-14",
+      "competition": "fa-cup",
+      "name": "1913-14 FA Cup",
+      "participants": [
+        "small-heath",
+        "southend-united",
+        "burnley",
+        "south-shields",
+        "liverpool",
+        "barnsley",
+        "preston-north-end",
+        "bristol-rovers",
+        "new-brompton",
+        "blackpool",
+        "blackburn-rovers",
+        "middlesbrough",
+        "aston-villa",
+        "stoke",
+        "sheffield-wednesday",
+        "notts-county",
+        "bolton-wanderers",
+        "burslem-port-vale",
+        "wolverhampton-wanderers",
+        "southampton",
+        "west-bromwich-albion",
+        "grimsby-town",
+        "sunderland",
+        "chatham-town",
+        "derby-county",
+        "northampton-town",
+        "swindon-town",
+        "newton-heath",
+        "leicester-fosse",
+        "tottenham-hotspur",
+        "newcastle-united",
+        "sheffield-united",
+        "ardwick",
+        "fulham",
+        "queens-park-rangers",
+        "bristol-city",
+        "glossop-north-end",
+        "everton",
+        "portsmouth",
+        "exeter-city",
+        "west-ham-united",
+        "chesterfield-town",
+        "plymouth-argyle",
+        "lincoln-city",
+        "bradford-city",
+        "royal-arsenal",
+        "millwall-athletic",
+        "chelsea",
+        "hull-city",
+        "bury",
+        "leeds-city",
+        "gainsborough-trinity",
+        "clapton-orient",
+        "nottingham-forest",
+        "oldham-athletic",
+        "brighton-and-hove-albion",
+        "crystal-palace",
+        "norwich-city",
+        "bradford-park-avenue",
+        "reading",
+        "huddersfield-town",
+        "london-caledonians",
+        "swansea-town",
+        "merthyr-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "placeholder",
+          "notes": "Round 1 proper has 64 clubs; the qualifying rounds and the split of exempt League/Southern League clubs were not read in this lane, so the count 52 is carried from the 1907-08 pack (36 League clubs + 16 Southern League clubs) as a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+        ],
+        "notes": "1913-14: Round 1 proper Sat 1914-01-10; replays 14 and 15 January; R2 01-31 (replay 02-04), R3 02-21 (replay 02-25), R4 03-07 (replays 11, 12 and 16 March), SF 03-28 (replay 04-01), F 04-25. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1913-14.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Chesterfield `chesterfield-town`, Port Vale `burslem-port-vale`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1913-14",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1913-14 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "rovers-fc-mexico-city",
+        "club-mexico-city-1910",
+        "reforma-athletic-club-mexico-city",
+        "cf-pachuca",
+        "lamicale-francaise-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1914.html"
+      ],
+      "notes": "Six clubs (L'Amicale Francaise new), 30 matches. Five awards and one abandoned match kept without goals; Round 17 L'Amicale v Club Mexico is printed as disputed (the page ignores the final table's contrary data). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+        "notes": "Placeholder opening rule carried from 1904-05. Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Mon 1 September 1913 and Mon 27 April 1914; the season opening and closing days are not printed on the pages read."
+      },
+      "closes": {
+        "onOrBefore": "04-30",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+        "notes": "Last day: not printed; the rule is a placeholder. Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Mon 1 September 1913 and Mon 27 April 1914."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+      ],
+      "notes": "R-540: both divisions on one calendar; midweek stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1904-05; real fixtures included 25 and 26 December matches, a reference fact only, D17). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup",
+          "notes": "Preliminary round date not read in this lane; the rule gives the first Saturday of September (placeholder)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup",
+          "notes": "1913-14 FA Cup final: Burnley 1-0 Liverpool, Crystal Palace, Sat 25 April 1914 (72,778; Freeman 58; referee Herbert Bamlett, Gateshead). Semi-finals Sat 28 March 1914 (Burnley 0-0 Sheffield United at Old Trafford, replay Wed 1 April 1-0 at Goodison Park; Liverpool 2-0 Aston Villa at White Hart Lane). The fourth-round tie Manchester City v Sheffield United needed a second replay (16 March)."
+        },
+        "properFrom": "01-10",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1913%E2%80%9314_FA_Cup"
+        ],
+        "notes": "R-540: Round 1 proper Sat 1914-01-10; replays 14 and 15 January; R2 01-31 (replay 02-04), R3 02-21 (replay 02-25), R4 03-07, SF 03-28 (replay 04-01), F 04-25. Rounds run two to three weeks apart (kept as a placeholder gap of 14 days); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-540: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
+  }
+}

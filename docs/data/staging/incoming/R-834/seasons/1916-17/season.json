@@ -1,0 +1,287 @@
+{
+  "id": "1916-17",
+  "name": "1916-17 Season",
+  "description": "Staged pack for the 1916-17 season: the Football League and FA Cup suspended for a second war season; regional wartime competitions: Lancashire Section, Midland Section (each a 16-club Principal Tournament and a Subsidiary Tournament of four groups) and the London Combination, the Scottish League Division One of 20 clubs and the Belfast and District League (start state stays 1888-89).",
+  "start": "1916-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablese/eng17.html",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League",
+    "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football",
+    "https://www.rsssf.org/tablesm/mexhist.html"
+  ],
+  "countries": [
+    "england",
+    "scotland",
+    "ireland",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-lancashire-section-1916-17",
+      "competition": "football-league-lancashire-section",
+      "name": "1916-17 Football League Lancashire Section, Principal Tournament",
+      "participants": [
+        "liverpool",
+        "stockport-county",
+        "stoke",
+        "ardwick",
+        "everton",
+        "burnley",
+        "newton-heath",
+        "rochdale",
+        "southport-central",
+        "bolton-wanderers",
+        "blackburn-rovers",
+        "preston-north-end",
+        "bury",
+        "oldham-athletic",
+        "burslem-port-vale",
+        "blackpool"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Lancashire Section, Principal Tournament 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-midland-section-1916-17",
+      "competition": "football-league-midland-section",
+      "name": "1916-17 Football League Midland Section, Principal Tournament",
+      "participants": [
+        "leeds-city",
+        "barnsley",
+        "small-heath",
+        "huddersfield-town",
+        "bradford-park-avenue",
+        "nottingham-forest",
+        "notts-county",
+        "bradford-city",
+        "rotherham-county",
+        "sheffield-united",
+        "hull-city",
+        "chesterfield-town",
+        "sheffield-wednesday",
+        "grimsby-town",
+        "leicester-fosse",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Midland Section, Principal Tournament 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "london-combination-1916-17",
+      "competition": "london-combination",
+      "name": "1916-17 London Combination, Principal Tournament",
+      "participants": [
+        "west-ham-united",
+        "millwall-athletic",
+        "chelsea",
+        "tottenham-hotspur",
+        "royal-arsenal",
+        "fulham",
+        "luton-town",
+        "crystal-palace",
+        "southampton",
+        "queens-park-rangers",
+        "watford",
+        "brentford",
+        "portsmouth",
+        "clapton-orient"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: London Combination, Principal Tournament 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-lancashire-subsidiary-group-a-1916-17",
+      "competition": "football-league-lancashire-subsidiary-group-a",
+      "name": "1916-17 Football League Lancashire Section, Subsidiary Tournament, Group A",
+      "participants": [
+        "rochdale",
+        "bolton-wanderers",
+        "oldham-athletic",
+        "bury"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Lancashire Section, Subsidiary Tournament, Group A 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-lancashire-subsidiary-group-b-1916-17",
+      "competition": "football-league-lancashire-subsidiary-group-b",
+      "name": "1916-17 Football League Lancashire Section, Subsidiary Tournament, Group B",
+      "participants": [
+        "everton",
+        "stockport-county",
+        "liverpool",
+        "southport-central"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Lancashire Section, Subsidiary Tournament, Group B 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-lancashire-subsidiary-group-c-1916-17",
+      "competition": "football-league-lancashire-subsidiary-group-c",
+      "name": "1916-17 Football League Lancashire Section, Subsidiary Tournament, Group C",
+      "participants": [
+        "burnley",
+        "preston-north-end",
+        "blackpool",
+        "blackburn-rovers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Lancashire Section, Subsidiary Tournament, Group C 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-lancashire-subsidiary-group-d-1916-17",
+      "competition": "football-league-lancashire-subsidiary-group-d",
+      "name": "1916-17 Football League Lancashire Section, Subsidiary Tournament, Group D",
+      "participants": [
+        "newton-heath",
+        "stoke",
+        "burslem-port-vale",
+        "ardwick"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Lancashire Section, Subsidiary Tournament, Group D 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-midland-subsidiary-group-a-1916-17",
+      "competition": "football-league-midland-subsidiary-group-a",
+      "name": "1916-17 Football League Midland Section, Subsidiary Tournament, Group A",
+      "participants": [
+        "bradford-park-avenue",
+        "huddersfield-town",
+        "leeds-city",
+        "bradford-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Midland Section, Subsidiary Tournament, Group A 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-midland-subsidiary-group-b-1916-17",
+      "competition": "football-league-midland-subsidiary-group-b",
+      "name": "1916-17 Football League Midland Section, Subsidiary Tournament, Group B",
+      "participants": [
+        "sheffield-united",
+        "sheffield-wednesday",
+        "barnsley",
+        "rotherham-county"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Midland Section, Subsidiary Tournament, Group B 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-midland-subsidiary-group-c-1916-17",
+      "competition": "football-league-midland-subsidiary-group-c",
+      "name": "1916-17 Football League Midland Section, Subsidiary Tournament, Group C",
+      "participants": [
+        "small-heath",
+        "leicester-fosse",
+        "nottingham-forest",
+        "notts-county"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Midland Section, Subsidiary Tournament, Group C 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "football-league-midland-subsidiary-group-d-1916-17",
+      "competition": "football-league-midland-subsidiary-group-d",
+      "name": "1916-17 Football League Midland Section, Subsidiary Tournament, Group D",
+      "participants": [
+        "chesterfield-town",
+        "grimsby-town",
+        "hull-city",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablese/eng17.html"
+      ],
+      "notes": "R-566: Football League Midland Section, Subsidiary Tournament, Group D 1916-17, final table as printed (RSSSF; P W D L GF GA Pts in docs/data/wartime_tables_1916-17.csv, checked in code: P = W+D+L, Pts = 2W+D, goals for = against). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Port Vale `burslem-port-vale`, Southport Vulcan (1918-19) `southport-central`."
+    },
+    {
+      "id": "scottish-league-1916-17",
+      "competition": "scottish-league",
+      "name": "1916-17 Scottish League Division One",
+      "participants": [
+        "celtic",
+        "greenock-morton",
+        "rangers",
+        "airdrieonians",
+        "third-lanark",
+        "kilmarnock",
+        "st-mirren",
+        "motherwell",
+        "dumbarton",
+        "partick-thistle",
+        "hamilton-academical",
+        "clyde",
+        "falkirk",
+        "heart-of-midlothian",
+        "ayr-united",
+        "dundee",
+        "hibernian",
+        "queens-park",
+        "raith-rovers",
+        "aberdeen"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League"
+      ],
+      "notes": "R-566: Scottish League Division One 1916-17, final table (W D L GF GA as printed; played and points computed, the page prints neither). The 20/18-club grid in docs/data/scottish_results_1916-17.csv reproduces every row in code (20 clubs)."
+    },
+    {
+      "id": "belfast-district-league-1916-17",
+      "competition": "belfast-district-league",
+      "name": "1916-17 Belfast and District League",
+      "participants": [
+        "glentoran",
+        "distillery",
+        "linfield",
+        "cliftonville",
+        "glenavon",
+        "belfast-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League"
+      ],
+      "notes": "R-566: Belfast and District League 1916-17, six clubs, 30 matches; table in docs/data/wartime_tables_1916-17.csv and grid in docs/data/irish_results_1916-17.csv (unofficial league, the Irish League being suspended)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1916-17",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1916-17 Mexico Association Foot-ball League",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "cf-pachuca",
+        "germania-fv-mexico-city",
+        "club-mexico-city-1910",
+        "deportivo-espanol-mexico-city",
+        "espana-b-mexico-city",
+        "junior-club-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mexhist.html"
+      ],
+      "notes": "Table only (no match rows printed): six clubs plus Junior Club, which withdrew over disagreements with the league (all its matches annulled). Printed on the RSSSF history page; goals printed as 'GF-GA'. Espanola FC is Real Club Espana as printed; Espanola 'B' is its second team. Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "historyOnly": true
+}
