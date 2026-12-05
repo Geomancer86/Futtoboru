@@ -1,0 +1,34 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1909-05-02,mangueira-rio,haddock-lobo-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-09,botafogo-football-club,fluminense-football-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-09,bangu-athletic-club,america-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; annulled, printed score 0-1, no goals recorded; annulled (printed 0-1); Bangu is not in the printed table"
+1909-05-16,haddock-lobo-rio,america-football-club-rio,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-16,riachuelo-rio,mangueira-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-23,riachuelo-rio,botafogo-football-club,0,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-23,bangu-athletic-club,fluminense-football-club,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; annulled, printed score 0-9, no goals recorded; annulled (printed 0-9); Bangu is not in the printed table"
+1909-05-30,america-football-club-rio,fluminense-football-club,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-05-30,botafogo-football-club,mangueira-rio,24,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-06-06,bangu-athletic-club,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; annulled, printed score 4-2, no goals recorded; annulled (printed 4-2); Bangu is not in the printed table"
+1909-06-13,botafogo-football-club,america-football-club-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-06-13,fluminense-football-club,haddock-lobo-rio,10,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-06-27,america-football-club-rio,mangueira-rio,8,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-07-04,fluminense-football-club,riachuelo-rio,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-07-11,fluminense-football-club,mangueira-rio,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-07-11,botafogo-football-club,haddock-lobo-rio,13,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-07-18,riachuelo-rio,america-football-club-rio,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-07-25,haddock-lobo-rio,riachuelo-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-08-15,haddock-lobo-rio,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; abandoned or interrupted, printed score 2-2, no goals recorded; printed 2-2 and ""Mangueira abandoned""; the printed table counts the 2-2 in the Mangueira GF/GA"
+1909-08-22,fluminense-football-club,botafogo-football-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-08-22,riachuelo-rio,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to riachuelo-rio as printed, no score printed; printed 0-WO (marker beside Mangueira)"
+1909-08-29,america-football-club-rio,haddock-lobo-rio,8,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-09-05,botafogo-football-club,riachuelo-rio,4,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-09-05,fluminense-football-club,america-football-club-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-09-12,botafogo-football-club,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to botafogo-football-club as printed, no score printed; printed 0-WO (marker beside Mangueira); RSSSF note treats it as a symbolic 2-0 that the printed GF/GA does not appear to include"
+1909-09-19,haddock-lobo-rio,fluminense-football-club,1,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-09-26,america-football-club-rio,botafogo-football-club,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-09-26,riachuelo-rio,fluminense-football-club,2,8,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; title match, Campo da rua Magalhaes Castro, referee Jonas Cunha; RSSSF scorer list credits 7 of the 8 Fluminense goals"
+1909-10-03,america-football-club-rio,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to america-football-club-rio as printed, no score printed; printed 0-WO (marker beside Mangueira)"
+1909-10-10,fluminense-football-club,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to fluminense-football-club as printed, no score printed; printed 0-WO (marker beside Mangueira)"
+1909-10-10,haddock-lobo-rio,botafogo-football-club,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to botafogo-football-club as printed, no score printed; printed WO-0 (Haddock Lobo did not attend)"
+1909-10-24,america-football-club-rio,riachuelo-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909-10-31,riachuelo-rio,haddock-lobo-rio,6,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm

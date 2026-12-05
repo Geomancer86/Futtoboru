@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1911-04-02,paysandu-cricket-club,mangueira-rio,5,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Torneio Seletivo, first round (qualifier for one 1st Division place); not in the printed championship table"
+1911-04-09,sao-cristovao-rio,bangu-athletic-club,2,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Torneio Seletivo, first round"
+1911-04-13,sao-cristovao-rio,bangu-athletic-club,2,0,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Torneio Seletivo, tie-breaker"
+1911-04-16,paysandu-cricket-club,sao-cristovao-rio,4,0,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Torneio Seletivo, final; Paysandu qualified for the 1st Division"

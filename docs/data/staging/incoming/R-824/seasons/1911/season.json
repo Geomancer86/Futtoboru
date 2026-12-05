@@ -1,0 +1,109 @@
+{
+  "id": "1911",
+  "name": "1911 Season",
+  "description": "Staged pack for the 1911 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1911-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+    "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1911",
+      "competition": "uruguayan-primera-division",
+      "name": "1911 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "dublin-montevideo",
+        "nacional-uruguay",
+        "bristol-montevideo",
+        "central-football-club-montevideo",
+        "libertad-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+        "https://1891.uy/campeonatos/1/1911/partidos"
+      ],
+      "notes": "Eight clubs, double round-robin of 14 rounds (56 matches, es Wikipedia). Rows staged: the 14 CURCC matches only (1891.uy club database; no free source found prints the other matches); RSSSF and es Wikipedia tables agree. Libertad relegated, Universal promoted."
+    },
+    {
+      "id": "campeonato-carioca-1911",
+      "competition": "campeonato-carioca",
+      "name": "1911 Campeonato Carioca (LMSA)",
+      "participants": [
+        "paysandu-cricket-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "rio-cricket-and-athletic-association",
+        "america-football-club-rio",
+        "riachuelo-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
+      ],
+      "notes": "LMSA first division, four clubs in the printed table (Fluminense champions, America, Rio Cricket, Paysandu), 7 May to 22 Oct 1911 (15 rows). Botafogo played three matches and one interrupted match (1-1 v America, 25 Jun, after a fight between players) and then withdrew; its results are disregarded in the printed table and the league banned it from 1912. Riachuelo closed on 11 May and abandoned the championship. Paysandu qualified through the April Torneio Seletivo (four rows in results_1911_rio_playoff.csv). RSSSF prints the table with the points LOST (Pps); points here are 12 less points lost. Title match America 0-2 Fluminense, 1 Oct. No second (AFRJ) competition is on the RSSSF page for 1911; the AFRJ first appears in 1912."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1911/partidos",
+          "notes": "First printed match 1911-04-19 (Penarol round 1). Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1911/partidos",
+          "notes": "Last printed match 1911-12-03. Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1911/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1911.htm",
+          "notes": "First league match printed 07/05 1911 (RSSSF Brazil). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1911.htm",
+          "notes": "Last league match printed 22/10 1911 (RSSSF Brazil), including replays and play-offs of the rows staged. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    }
+  ]
+}

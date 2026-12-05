@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1907,1,botafogo-football-club,6,5,0,1,14,9,10,champions (shared),SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907,1,fluminense-football-club,6,5,0,1,15,5,10,champions (shared),SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907,3,internacional-rio-de-janeiro,6,1,0,5,2,9,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907,3,paysandu-cricket-club,6,1,0,5,7,15,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm

@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1909,1,fluminense-football-club,10,8,2,0,45,8,18,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909,2,botafogo-football-club,10,7,2,1,53,6,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909,3,america-football-club-rio,10,6,2,2,28,11,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909,4,riachuelo-rio,10,3,1,6,12,32,7,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909,5,haddock-lobo-rio,10,1,2,7,13,53,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
+1909,6,mangueira-rio,10,0,1,9,4,45,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm

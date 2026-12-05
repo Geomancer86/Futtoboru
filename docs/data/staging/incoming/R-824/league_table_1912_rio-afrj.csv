@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912,1,botafogo-football-club,10,9,0,1,41,6,18,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,2,sport-club-americano-rio,10,8,1,1,46,12,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,3,paulistano-football-club-rio,10,4,2,4,17,26,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,4,germania-football-club-rio,10,3,1,6,12,33,7,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,5,cattete-rio,10,3,0,7,16,21,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,6,internacional-football-club-rio-afrj,10,1,0,9,6,40,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm

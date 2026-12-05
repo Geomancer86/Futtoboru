@@ -1,0 +1,112 @@
+{
+  "id": "1915",
+  "name": "1915 Season",
+  "description": "Staged pack for the 1915 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1915-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
+    "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1915",
+      "competition": "uruguayan-primera-division",
+      "name": "1915 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "universal-montevideo",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "central-football-club-montevideo",
+        "reformers-montevideo",
+        "bristol-montevideo",
+        "independencia-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
+        "https://1891.uy/campeonatos/1/1915/partidos"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 rounds (90 matches). Rows staged: the 18 Penarol matches only (1891.uy); RSSSF and es Wikipedia tables agree. Bristol and Independencia relegated, Dublin promoted."
+    },
+    {
+      "id": "campeonato-carioca-1915",
+      "competition": "campeonato-carioca",
+      "name": "1915 Campeonato Carioca",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "rio-cricket-and-athletic-association",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+      ],
+      "notes": "Seven clubs, two turns of six matches each (first-turn champion and overall champion Flamengo), 2 May to 31 Oct 1915 (42 matches) plus a 1 Nov replay of the 18 Jul match America-Fluminense (annulled after a pitch invasion; America won the replay 5-3 per the RSSSF notes). RSSSF prints a first-turn table and a second-turn table that runs over all 12 matches, which is the final table staged. The 2 May Flamengo 2-2 Rio Cricket was awarded to Flamengo (Rio Cricket fielded E. Calvert, not yet 30 days registered); 11 Jul Sao Cristovao did not attend (WO) against Rio Cricket. Rio Cricket, last, lost the relegation play-off to the second-division champion Andarahy (three rows in results_1915_rio_playoff.csv). Points 2 a win, 1 a draw."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1915/partidos",
+          "notes": "First printed match 1915-04-19 (Penarol round 1). Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1915/partidos",
+          "notes": "Last printed match 1915-11-28. Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1915/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1915.htm",
+          "notes": "First league match printed 02/05 1915 (RSSSF Brazil). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-01",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1915.htm",
+          "notes": "Last league match printed 01/11 1915 (RSSSF Brazil), including replays and play-offs of the rows staged. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    }
+  ]
+}
