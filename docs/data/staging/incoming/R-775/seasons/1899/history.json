@@ -1,0 +1,51 @@
+[
+  {
+    "id": "history-league-table-1899",
+    "kind": "other",
+    "date": "1899",
+    "clubs": [
+      "belgrano-athletic-club",
+      "lobos-athletic-club",
+      "lomas-athletic",
+      "lanus-athletic-club"
+    ],
+    "summary": "Final 1899 table as printed by RSSSF (second printed version; position, club, played-won-drawn-lost, goals, points): 1 belgrano-athletic-club 6-5-1-0 8:2 11; 2 lobos-athletic-club 6-4-1-1 4:2 9; 3 lomas-athletic 6-1-1-4 2:8 3; 4 lanus-athletic-club 6-0-1-5 1:3 1. Champions: Belgrano Athletic, confirmed 9 September (0-0 v Lobos at English High School); en Wikipedia: its first title, top scorer Percy Hooton (Belgrano), 3 goals.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1899.html",
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Source conflict kept: RSSSF prints two versions of the table differing only in goals (first version Belgrano 10:2, Lanus 1:5; second Belgrano 8:2, Lanus 1:3); en Wikipedia prints Belgrano 10:2 and Lanus 1:3. en Wikipedia says Lanus completed only two games, the other four being awarded. Reference only (D17)."
+  },
+  {
+    "id": "history-1899-belgrano-champion",
+    "kind": "other",
+    "date": "1899-09-09",
+    "clubs": [
+      "belgrano-athletic-club",
+      "lobos-athletic-club"
+    ],
+    "summary": "RSSSF: Belgrano Athletic Club confirmed as champion on 9 September 1899 after a 0-0 draw with Lobos at English High School.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1899.html"
+    ],
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-1899-withdrawals",
+    "kind": "other",
+    "date": "1899",
+    "clubs": [
+      "palermo-athletic-club",
+      "united-banks",
+      "banfield-athletic-club"
+    ],
+    "summary": "en Wikipedia: Palermo Athletic, United Banks and Banfield left the Association, reducing the league to four teams; Banfield registered with the recently created Segunda Division.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Year only; RSSSF prints no such note for 1899. No second-division edition is staged: no table is printed for it in the sources read. Reference only (D17)."
+  }
+]
