@@ -943,6 +943,9 @@ public class FuttoboruGameEngine {
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
                 newDate.toLocalDate()));
+        // RULE-91: a levy the League calls from its members (five guineas, 19 Sep 1891) is booked on its day, every club
+        step("era.levy", () -> com.rndmodgames.futtoboru.engine.era.LeagueLevy.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate()));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
