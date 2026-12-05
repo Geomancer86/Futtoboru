@@ -8,7 +8,9 @@
   ],
   "countries": [
     "argentina",
-    "brazil"
+    "brazil",
+    "bolivia",
+    "peru"
   ],
   "editions": [
     {
@@ -105,6 +107,44 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(APEA)"
       ],
       "notes": "APEA: 7 clubs, 43 rows, Paulistano champions. RSSSF prints a note that a Santos-Sao Bento match was cancelled but lists only one such match, which both tables count. The table is pt Wikipedia; RSSSF differs (see exceptions). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "la-paz-football-association-championship-1916",
+      "competition": "la-paz-football-association-championship",
+      "name": "1916 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "workmen-la-paz",
+        "old-boys-la-paz",
+        "new-fighters-la-paz",
+        "internacional-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol1916.html",
+        "https://www.rsssf.org/tablesb/bolchamp.html"
+      ],
+      "notes": "RSSSF prints two competitions with no points, results or dates: the Trofeo Buque Quinteros (1 The Strongest, 2 Workmen, 3 Old Boys, 4 New Fighters, 5 Internacional; staged as the table) and the Campeonato 20 Octubre (1 The Strongest, 2 New Fighters, 3 Internacional, 4 Old Boys; not staged as a table). RSSSF list of champions counts both (1916-1 The Strongest over Workmen, 1916-2 The Strongest over New Fighters). Position order only. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1916",
+      "competition": "peruvian-primera-division",
+      "name": "1916 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-jose-galvez-lima",
+        "jorge-chavez-lima",
+        "alianza-lima",
+        "union-miraflores-lima",
+        "sport-juan-bielovucic-lima",
+        "atletico-peruano-lima",
+        "sport-inca-lima",
+        "jorge-chavez-no-2-lima",
+        "sport-tacna-no-1-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1916.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1916"
+      ],
+      "notes": "Nine clubs, two rounds, 21 May to 9 October 1916 (es Wikipedia; the es Wikipedia text says eight clubs, its table and infobox nine). Order from RSSSF (no figures) and es Wikipedia (points only, same order). The points total 100 against 144 for a complete double round robin: points as printed, nothing inferred; no played/W-D-L, no results. RSSSF: promoted Unión Perú, Sportivo Tarapacá Nº 1, Alianza Chorrillos, Fraternal Barranco, Escuela de Artes y Oficios. Sport Juan Bielovucic and Sport Tacna Nº 1 newly promoted; Jorge Chávez Nº 1 back after a licence in 1915. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -159,6 +199,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1916, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1916.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1916.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol1916.html"
+        ],
+        "notes": "No match date is printed."
+      },
+      "notes": "Calendar-year season: label 1916, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1916",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-09",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1916",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1916"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru"
   ],
   "editions": [
     {
@@ -179,6 +180,26 @@
         "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913"
       ],
       "notes": "Five clubs, 8 matches each (a qualifying tournament for aspiring clubs preceded it, won by Cerro Porteno ahead of 10 de Agosto, El Porvenir and River Plate; no results read, not staged). RSSSF prints six main-tournament rows: four dated (3 and 10 Aug, two of them walkovers without score) and two undated (Cerro Porteno 5-0 Nacional; Cerro Porteno 2-2 Olimpia, also reported as 3-1). Conflicts kept: RSSSF Cerro Porteno 7-1-0, 15 points and Guarani 3 points (its note says the Guarani total was missing and computed) v es Wikipedia 13 and 4; es Wikipedia says four teams in its lead and five elsewhere. Segunda Division River Plate; Liga Centenario Libertad (not staged). Season start 1 January is the calendar-year convention."
+    },
+    {
+      "id": "peruvian-primera-division-1913",
+      "competition": "peruvian-primera-division",
+      "name": "1913 Liga Peruana de Football, Primera División",
+      "participants": [
+        "jorge-chavez-lima",
+        "lima-cricket-and-football-club",
+        "alianza-lima",
+        "association-fbc-lima",
+        "atletico-grau-no-1-lima",
+        "sport-jose-galvez-lima",
+        "sport-inca-lima",
+        "union-miraflores-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1913.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913"
+      ],
+      "notes": "RSSSF prints an eight-club order (no points, no results, no dates). es Wikipedia prints seven clubs, 12 played each (double round robin, 5 May to 8 September 1913) with no José Gálvez, Sport Inca 6th and Unión Miraflores 7th: see table_exceptions_R-831.json. Positions 1-5 agree. RSSSF: Association FBC did not enter 1914; Sporting Fry and Atlético Peruano promoted. es Wikipedia names Sport Vitarte and Escuela Militar de Chorrillos as relegated and is inconsistent on Unión Miraflores (promoted and relegated). Position order only: no points, no W-D-L, no results, no dates. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -312,6 +333,31 @@
         "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
       },
       "notes": "Calendar-year season (DATA_MODEL MC-03)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-08",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1913"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

@@ -82542,5 +82542,333 @@
       "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
     ],
     "notes": "R-830: name printed by RSSSF for the 1920 APEA Paulista club in the Mackenzie slot (16 games, 3 points); no source read says whether it is the Mackenzie College club (mackenzie-college-sao-paulo) merged with Portuguesa, so it is a separate record."
+  },
+  {
+    "id": "atletico-grau-no-1-lima",
+    "name": "Atlético Grau Nº 1",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founded 1909; promoted from the 1912 Segunda División; did not enter 1915. Not the Piura club Atlético Grau (club-atletico-grau, founded 1919)."
+  },
+  {
+    "id": "union-miraflores-lima",
+    "name": "Unión Miraflores",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Miraflores, Lima, founded 1911; promoted from the 1912 Segunda División."
+  },
+  {
+    "id": "atletico-peruano-lima",
+    "name": "Atlético Peruano",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Rímac, Lima, founded 1910."
+  },
+  {
+    "id": "sporting-fry-lima",
+    "name": "Sporting Fry",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founding year not given."
+  },
+  {
+    "id": "jorge-chavez-no-2-lima",
+    "name": "Jorge Chávez Nº 2",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: RSSSF \"Jorge Chávez No. 2\"; es Wikipedia calls the same side \"Sportivo Jorge Chávez\" (Callao, founded 1913): the identification follows the matching positions (1915, 1918) in both pages, not a printed statement. Distinct from jorge-chavez-lima (Nº 1)."
+  },
+  {
+    "id": "sport-juan-bielovucic-lima",
+    "name": "Sport Juan Bielovucic",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founded 1911; promoted from the 1915 Segunda División."
+  },
+  {
+    "id": "sport-tacna-no-1-lima",
+    "name": "Sport Tacna Nº 1",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Cercado, Lima, founding year unknown; only the 1916 season, last, relegated."
+  },
+  {
+    "id": "union-peru-lima",
+    "name": "Unión Perú",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1919. Lima is the league city, not a printed address."
+  },
+  {
+    "id": "sportivo-tarapaca-ferrocarril-lima",
+    "name": "Sportivo Tarapacá Ferrocarril",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: RSSSF name (es Wikipedia: Sportivo Tarapacá); promoted for 1917; did not enter 1919. Lima is the league city, not a printed address."
+  },
+  {
+    "id": "alianza-chorrillos-lima",
+    "name": "Alianza Chorrillos",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1920."
+  },
+  {
+    "id": "fraternal-barranco-lima",
+    "name": "Fraternal Barranco",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917; did not enter 1919."
+  },
+  {
+    "id": "escuela-de-artes-y-oficios-lima",
+    "name": "Escuela de Artes y Oficios",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1917, last in 1917; did not enter 1918."
+  },
+  {
+    "id": "sport-progreso-lima",
+    "name": "Sport Progreso",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; runners-up 1920."
+  },
+  {
+    "id": "sportivo-lima",
+    "name": "Sportivo Lima",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; did not enter 1919."
+  },
+  {
+    "id": "association-alianza-lima",
+    "name": "Association Alianza",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1918; played to 1920."
+  },
+  {
+    "id": "sport-huascar-lima",
+    "name": "Sport Huáscar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1919; played to 1920."
+  },
+  {
+    "id": "sport-calavera-lima",
+    "name": "Sport Calavera",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: es Wikipedia: Surco Viejo; promoted for 1919; did not enter 1920."
+  },
+  {
+    "id": "sport-saenz-pena-lima",
+    "name": "Sport Sáenz Peña",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1917.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1917"
+    ],
+    "notes": "R-831: Promoted for 1919, runners-up 1919; played 1920."
+  },
+  {
+    "id": "workmen-la-paz",
+    "name": "Workmen",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: Runners-up of the first 1916 tournament (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "old-boys-la-paz",
+    "name": "Old Boys",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915-1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "la-paz-united",
+    "name": "La Paz United",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "tidy-la-paz",
+    "name": "Tidy",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "union-la-paz",
+    "name": "Union",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Union\"; La Paz FA championship 1915. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "juniors-la-paz",
+    "name": "Juniors",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Juniors\"; La Paz FA championship 1915. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "new-runners-la-paz",
+    "name": "New Runners",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1915 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "internacional-la-paz",
+    "name": "Internacional",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: RSSSF prints only \"Internacional\"; La Paz FA championship 1916. No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "primero-de-mayo-la-paz",
+    "name": "Primero de Mayo",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "ballivian-la-paz",
+    "name": "Ballivián",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "wedding-sport-la-paz",
+    "name": "Wedding Sport",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol15.html",
+      "https://www.rsssf.org/tablesb/bolchamp.html"
+    ],
+    "notes": "R-831: La Paz FA championship 1917 (RSSSF). No founding data read; La Paz is the league city, not a printed address."
+  },
+  {
+    "id": "sportivo-jorge-chavez-lima",
+    "name": "Sportivo Jorge Chávez",
+    "country": "peru",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_1919"
+    ],
+    "notes": "PM 2026-12-05: the name es Wikipedia prints in its 1919-1920 tables; possibly the same club as jorge-chavez-no-2-lima (RSSSF \"Jorge Chávez No. 2\"), but no page prints that, so it is kept apart (never merge on name or position)."
   }
 ]

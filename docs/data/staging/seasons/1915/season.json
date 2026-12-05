@@ -12,7 +12,9 @@
     "brazil",
     "argentina",
     "chile",
-    "paraguay"
+    "paraguay",
+    "bolivia",
+    "peru"
   ],
   "editions": [
     {
@@ -169,6 +171,50 @@
         "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
       ],
       "notes": "Six clubs. RSSSF prints 14 league rows (25 Jul to 7 Nov; one \"lt\", one abandoned at 3-0 after 28 minutes) and a table with played and points (Cerro Porteno and Olimpia 12, Guarani 11, Sol de America 10, Nacional 9, River Plate 6), plus a 25 Sep mid-season table with W-D-L (not staged, uncertain entries). Playoff: 25 Nov Cerro Porteno 1-1 Olimpia, replay 5 Dec Cerro Porteno 7-3 after extra time (3-3 after 90); es Wikipedia prints two legs, 1-1 and 7-4 (3-0 in extra time) without dates: conflict kept. Segunda Division Marte Atletico; Liga Centenario Atlantida (not staged). Season start 1 January is the calendar-year convention."
+    },
+    {
+      "id": "la-paz-football-association-championship-1915",
+      "competition": "la-paz-football-association-championship",
+      "name": "1915 La Paz Football Association Championship",
+      "participants": [
+        "colegio-militar-la-paz",
+        "the-strongest",
+        "nimbles-sport-la-paz",
+        "la-paz-united",
+        "national-club-la-paz",
+        "tidy-la-paz",
+        "the-law-players-la-paz",
+        "workmen-la-paz",
+        "union-la-paz",
+        "juniors-la-paz",
+        "new-runners-la-paz",
+        "new-fighters-la-paz",
+        "old-boys-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol1915.html",
+        "https://www.rsssf.org/tablesb/bolchamp.html"
+      ],
+      "notes": "Thirteen clubs as printed in a numbered list under \"Championship of the La Paz FA\" (RSSSF); the page prints no points, results or dates and does not say the numbers are final positions, but the RSSSF list of champions gives Colegio Militar champions and The Strongest runners-up, as the list does. Position order only. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1915",
+      "competition": "peruvian-primera-division",
+      "name": "1915 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-jose-galvez-lima",
+        "atletico-peruano-lima",
+        "alianza-lima",
+        "union-miraflores-lima",
+        "sport-inca-lima",
+        "jorge-chavez-no-2-lima",
+        "sporting-fry-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1915.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915"
+      ],
+      "notes": "Seven clubs, two rounds, 5 May to 8/9 September 1915 (es Wikipedia; infobox 8 September, text 9 September). Order from RSSSF (no figures) and es Wikipedia (points only; they agree on the order). The points total 63, short of a complete double round robin of 84 (2 a win), and no played/W-D-L is printed: points as printed, nothing inferred. RSSSF: Sporting Fry relegated; Sport Tacna Nº 1, Juan Bielovucic and Jorge Chávez Nº 1 promoted. No results printed. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -301,6 +347,56 @@
         "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
       },
       "notes": "Calendar-year season (DATA_MODEL MC-03)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1915.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol1915.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol1915.html"
+        ],
+        "notes": "No match date is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-09",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1915"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

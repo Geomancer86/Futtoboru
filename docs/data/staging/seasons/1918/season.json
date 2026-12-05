@@ -8,7 +8,8 @@
   ],
   "countries": [
     "argentina",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "editions": [
     {
@@ -84,6 +85,32 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1918"
       ],
       "notes": "Ten clubs (Palestra Italia abandoned after six rounds), 67 rows played to 19 Jan 1919; Paulistano champions; games that did not affect the title were cancelled because of the Spanish flu (printed). Table is pt Wikipedia, equal to the rows for every club; RSSSF prints a different table (see exceptions). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "peruvian-primera-division-1918",
+      "competition": "peruvian-primera-division",
+      "name": "1918 Liga Peruana de Football, Primera División",
+      "participants": [
+        "alianza-lima",
+        "jorge-chavez-no-2-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "alianza-chorrillos-lima",
+        "fraternal-barranco-lima",
+        "sport-progreso-lima",
+        "sport-inca-lima",
+        "atletico-peruano-lima",
+        "sportivo-lima",
+        "union-peru-lima",
+        "sport-vitarte-lima",
+        "jorge-chavez-lima",
+        "association-alianza-lima",
+        "sport-juan-bielovucic-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1918.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918"
+      ],
+      "notes": "Fourteen clubs, two rounds (26 played each), 5 May to 8 September 1918 (es Wikipedia). RSSSF prints only the top two (Sport Alianza, Jorge Chávez No. 2) and the other twelve clubs unranked; positions 3-14 come from es Wikipedia alone. Only the champion has W-D-L, goals and points (es Wikipedia 19-3-4, 54-20, 41; the sum of the printed numbers checks); the others print \"?\". RSSSF: Sportivo Tarapacá Ferrocarril, Fraternal Barranco, Sportivo Lima and Unión Perú did not enter 1919. Sport José Gálvez asked for a licence and did not play; Unión Miraflores declined; Escuela de Artes y Oficios did not take part. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -138,6 +165,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1918, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

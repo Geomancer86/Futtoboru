@@ -14,7 +14,8 @@
     "brazil",
     "argentina",
     "chile",
-    "paraguay"
+    "paraguay",
+    "peru"
   ],
   "editions": [
     {
@@ -202,6 +203,26 @@
         "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1914"
       ],
       "notes": "Six clubs. RSSSF prints 33 league rows from El Nacional (26 Jul 1914 to 24 Jan 1915), many without a score: walkovers, draws marked \"drw\", abandoned, not played, awarded to Guarani (11 Oct), \"lt\" (undefined) and an annulled 2-3 (replay unknown); the abandoned Cerro Porteno v Olimpia was completed on 8 Nov (0-2). Table is position and points only: Olimpia and Cerro Porteno 15, River Plate 9, Sol de America 8, Nacional 6, Guarani 5. Tie playoff Olimpia 2-2, 1-1, 3-2 Cerro Porteno (Bes 96 per RSSSF; not confirmed by contemporary newspapers; Olimpia may have won outright); es Wikipedia prints the same three scores and Olimpia champion, without a table or dates. Segunda Division 10 de Agosto; Liga Centenario Libertad (not staged). Season start 1 January is the calendar-year convention."
+    },
+    {
+      "id": "peruvian-primera-division-1914",
+      "competition": "peruvian-primera-division",
+      "name": "1914 Liga Peruana de Football, Primera División",
+      "participants": [
+        "lima-cricket-and-football-club",
+        "jorge-chavez-lima",
+        "alianza-lima",
+        "sport-inca-lima",
+        "atletico-peruano-lima",
+        "sport-jose-galvez-lima",
+        "atletico-grau-no-1-lima",
+        "sporting-fry-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1914.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914"
+      ],
+      "notes": "RSSSF prints an eight-club order (no points, no results, no dates). es Wikipedia prints seven clubs with points (Lima Cricket 12, Sport Alianza 11, Jorge Chávez Nº 1 10, Sport Inca 10, Atlético Peruano 7, Atlético Grau 3, Sporting Fry 3), no José Gálvez and Alianza ahead of Jorge Chávez: see table_exceptions_R-831.json; the RSSSF order is staged and the points are not (they attach to a different order). Played in two rounds, 5 May to 8 September 1914 (es Wikipedia). RSSSF: Lima Cricket, Jorge Chávez Nº 1 and Atlético Grau did not enter 1915; Unión Miraflores and Jorge Chávez Nº 2 promoted. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -360,6 +381,31 @@
         "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
       },
       "notes": "Calendar-year season (DATA_MODEL MC-03)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-08",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1914"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

@@ -8,7 +8,8 @@
   ],
   "countries": [
     "argentina",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "editions": [
     {
@@ -106,6 +107,27 @@
         "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
       ],
       "notes": "Nine clubs in the table; Santos abandoned and its nine matches are void rows (two printed WO). Palestra Italia and Paulistano level on points; Palestra won the 19 Dec play-off 2-1 (in the _playoff file) and are champions. The printed table includes the play-off goals but not its result (see exceptions). Competition assumed APEA as in 1917-1919 (1920 page not read on pt Wikipedia). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "peruvian-primera-division-1920",
+      "competition": "peruvian-primera-division",
+      "name": "1920 Liga Peruana de Football, Primera División",
+      "participants": [
+        "sport-inca-lima",
+        "sport-progreso-lima",
+        "alianza-lima",
+        "sportivo-jorge-chavez-lima",
+        "sport-jose-galvez-lima",
+        "jorge-chavez-lima",
+        "sport-huascar-lima",
+        "association-alianza-lima",
+        "sport-saenz-pena-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1920.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920"
+      ],
+      "notes": "Nine clubs, two rounds (16 played each), 20 June to 31 October 1920 (es Wikipedia). RSSSF prints positions 1-2 and the other seven unranked; positions 3-9 come from es Wikipedia alone (played only, no W-D-L, goals or points). Promoted: Sport Juan Bielovucic and Unión Barranco (RSSSF); es Wikipedia adds Unión Miraflores and Escuela de Artes y Oficios and is inconsistent on Bielovucic. No results printed. RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -159,6 +181,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1920, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

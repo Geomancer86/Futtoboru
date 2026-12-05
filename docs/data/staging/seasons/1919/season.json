@@ -8,7 +8,8 @@
   ],
   "countries": [
     "argentina",
-    "brazil"
+    "brazil",
+    "peru"
   ],
   "editions": [
     {
@@ -108,6 +109,32 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
       ],
       "notes": "Ten clubs, 84 rows, organised by the APEA (pt Wikipedia); Paulistano champions. Two walkovers (Mackenzie-Minas Gerais awarded to Minas Gerais; Minas Gerais 0 x WO Santos counted by both tables as a Minas Gerais win) are rows without goals. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "peruvian-primera-division-1919",
+      "competition": "peruvian-primera-division",
+      "name": "1919 Liga Peruana de Football, Primera División",
+      "participants": [
+        "alianza-lima",
+        "sport-saenz-pena-lima",
+        "sport-juan-bielovucic-lima",
+        "sport-vitarte-lima",
+        "atletico-peruano-lima",
+        "sport-progreso-lima",
+        "sport-inca-lima",
+        "sportivo-jorge-chavez-lima",
+        "sport-jose-galvez-lima",
+        "association-alianza-lima",
+        "jorge-chavez-lima",
+        "sport-huascar-lima",
+        "sport-calavera-lima",
+        "alianza-chorrillos-lima"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru1919.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919"
+      ],
+      "notes": "Fourteen clubs, two rounds (26 played each), 13 April to 16 November 1919 (es Wikipedia). Only the champion row has W-D-L, goals and points (49-24, 39 = 17*2+5); RSSSF lists positions 1-2 and the other twelve unranked, es Wikipedia the full order with \"?\" for the rest. RSSSF: Juan Bielovucic, Sport Vitarte, Atlético Peruano, Sport Calavera and Alianza Chorrillos did not enter 1920. es Wikipedia is inconsistent on José Gálvez (also listed as retired in 1918). RSSSF \"Sport Alianza\" is staged as alianza-lima (renamed 1920). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -162,6 +189,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1919, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919",
+          "notes": "Period printed by es Wikipedia (first and last round of the whole championship, not match dates); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1919"
+        ],
+        "notes": "No match date is printed; the bounds are the championship period of es Wikipedia."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }

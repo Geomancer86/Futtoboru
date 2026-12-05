@@ -27,3 +27,8 @@ Peru 18: atletico-grau-no-1-lima, union-miraflores-lima, atletico-peruano-lima, 
 
 ## Gaps
 All results and dates 1913-1920 Peru and 1915-1917 Bolivia; played/W-D-L/goals/points of nearly every row; the full 1916 second tournament table; the Segunda Division of Peru (promotions listed only); Bolivian 1918-1920 (none per RSSSF, unverified elsewhere); the Copa Dewar and other cups; DeChalaca and Bolivian history sites were not searched.
+
+## Fold (R-831, 2026-12-05)
+- `incoming/R-831/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
