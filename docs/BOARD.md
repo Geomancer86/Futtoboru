@@ -35,7 +35,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
 | 11 | RULE-EFF2 | F6 batch 2: next uncoded real-effect era events with real readers | Opus | after WS RULE-EFF1; ACT-01 |
 | PACK-92: D68/D61 F1: start packs season-1892-93 and season-1893-94 from staging (START-89 pipeline), gate report; unblocks B3 START-1892 | WORKSTATION | `ws/PACK-92` | 2026-12-05 |
-| GBH-04: D64 power router Bodies.owner(power, country, date); events gain optional power; Meetings picks the owner; identity test over all core events | WORKSTATION | `ws/GBH-04` | 2026-12-05 |
 | CAREER-04b: D67 skills read by the game: R-04 judging spread, ContractTerms (negotiating), PressRelations (press); skills on the profile | WORKSTATION | `ws/CAREER-04b` | 2026-12-05 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
