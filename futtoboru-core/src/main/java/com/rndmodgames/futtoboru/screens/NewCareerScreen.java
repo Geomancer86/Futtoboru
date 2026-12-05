@@ -1307,11 +1307,25 @@ public class NewCareerScreen implements Screen {
             for (int i = 0; i < names.length; i++) {
                 names[i] = selected.get(i).getCommonName();
             }
-            content.add(skin.segmented(names, Math.max(0, selected.indexOf(choices.startingCountry())), i -> {
+            int at = Math.max(0, selected.indexOf(choices.startingCountry()));
+            java.util.function.IntConsumer pick = i -> {
                 choices.startingCountry(selected.get(i));
                 fitClub();
                 rebuildLater();
-            })).left().padBottom(UiTheme.space("md")).row();
+            };
+            ShellChoice bar = skin.segmented(names, at, pick);
+            if (bar.getPrefWidth() <= UiTheme.size("newcareer.content.w")) {
+                content.add(bar).left().padBottom(UiTheme.space("md")).row();
+            } else {
+                // PACK-25: the 1925 world has more countries than one row of segments holds (the bar pushed the
+                // club cards out of the step column): a drop-down, as wide as the longest name
+                com.kotcrab.vis.ui.widget.VisSelectBox<String> box = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+                box.setName("starting-country-box");
+                box.setItems(names);
+                box.setSelectedIndex(at);
+                box.addListener(changed(() -> pick.accept(box.getSelectedIndex())));
+                content.add(box).left().padBottom(UiTheme.space("md")).row();
+            }
         }
 
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();

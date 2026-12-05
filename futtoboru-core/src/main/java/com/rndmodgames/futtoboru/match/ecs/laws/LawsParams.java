@@ -99,8 +99,12 @@ public final class LawsParams {
      * RULE-EFF1 (placeholder D30): from IFAB 1891 ({@link RulesProfile#refereeActsWithoutAppeal}) the chance the referee
      * on the field takes up a real foul or handball that nobody appealed (offside and carrying still wait for an appeal
      * until 1895). Kept low: a referee new to the field still waited for the shout most of the time.
+     * FIX-CAL91: the share is the overall take-up (the larger of it and the appeal chance), so it acts only where it
+     * tops the tuned appeal chances (ticks.json, CAL-MEN1: trips 0.17, pushes 0.1): 0.15 took up half as many pushes
+     * again and put 1891-92 outside its CAL-E bands (home wins 54.9 %, draws 19.7 % v real 62.6 / 12.6); 0.11 keeps the
+     * law a small lift on pushes.
      */
-    public double refereeDiscretionShare = 0.15;
+    public double refereeDiscretionShare = 0.11;
     /**
      * RULE-EFF1 (placeholder D30): impulse from which a contact counts as dangerous play, N·s: the 1889 referee may whistle
      * it unappealed, and from 1892 ({@link RulesProfile#dangerousPlay}) a fair charge this hard that floors a man is a

@@ -242,7 +242,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
             for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
                 ids.add(o.season().getDataId());
             }
-            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20"), ids); // PACK-92, PACK-98, PACK-05, PACK-19
+            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26"), ids); // PACK-92, PACK-98, PACK-05, PACK-19, PACK-25
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
                 screen.buildStepNow(0, false);
@@ -250,7 +250,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(7, grid.getChildren().size, where + ": a card per start season"); // PACK-98, PACK-05, PACK-19
+                assertEquals(8, grid.getChildren().size, where + ": a card per start season"); // PACK-98, PACK-05, PACK-19, PACK-25
             }
             screen.pickSeasonAt(1);
             assertEquals("1889-90", screen.choices().season().getDataId());
@@ -309,6 +309,18 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:huddersfield-town"), where + ": Huddersfield Town (new in 1919) can be picked");
+            }
+            screen.pickSeasonAt(7); // PACK-25: 1925-26, four divisions (two Third sections) on the club step
+            assertEquals("1925-26", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+            assertEquals("england", screen.choices().startingCountry().getDataId(), "the season's own country starts");
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step 1925-26";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertNotNull(grid.findActor("club:charlton-athletic"), where + ": Charlton Athletic (Third South) can be picked");
             }
             screen.pickSeasonAt(0); // the next test meets the default world again
             assertEquals("1888-89", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
