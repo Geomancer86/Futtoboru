@@ -1,0 +1,15 @@
+[
+  {
+    "id": "chilean-primera-division",
+    "name": "Chilean Primera Division",
+    "longName": "Primera Division of the Liga Profesional de Football de Santiago (1933-35; Campeonato Oficial / Campeonato Nacional)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ],
+    "notes": "R-851. The professional league founded in 1933 when eight clubs left the Asociacion de Football de Santiago; the Federacion de Football de Chile recognised the Liga Profesional de Football de Santiago on 29 July 1933. Single round robin each year (8 clubs 1933, 12 in 1934, 6 in 1935). Name is a series label (es Wikipedia 'Primera Division de Chile'); the amateur AFS Division de Honor of the same years is not staged."
+  }
+]
