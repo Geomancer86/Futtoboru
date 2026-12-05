@@ -1389,3 +1389,4 @@
 - 2026-12-04 · CLAIM (research) · R-770 grounds for the 1894-98 follow-on seasons.
 - 2026-12-04 · MERGE (research) · R-769 · 46 new men from opposition line-ups (lfchistory, hattersheritage); 7 club-seasons reach 11 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-771.
 - 2026-12-04 · MERGE (research) · R-771 · no new men (no opposition-line-up source for 1896-99); England 1890s squads: free sources exhausted; branch deleted (D49).
+- 2026-12-04 · CLAIM (research) · England 1890s squads exhausted on free sources; next pack per PACKS_ROADMAP = 1.1 Argentina 1893: R-772 structure, R-773 squads.
