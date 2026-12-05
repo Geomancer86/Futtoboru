@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-1923-09-05,ardwick,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
-1923-10-27,ardwick,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-09-08,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-02-16,ardwick,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-11-17,ardwick,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-04-05,ardwick,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-15,ardwick,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-04-19,ardwick,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-01-19,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-03-01,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-11-03,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-02-13,ardwick,nottingham-forest,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-01,ardwick,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-03-22,ardwick,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-10-06,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
 1923-08-25,ardwick,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-04-18,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-09-22,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-01-01,ardwick,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-29,ardwick,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-05-03,ardwick,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-08-29,aston-villa,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
-1924-04-02,aston-villa,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-01-26,aston-villa,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-10-13,aston-villa,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-12-29,aston-villa,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-09-15,aston-villa,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-09-12,aston-villa,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-04-30,aston-villa,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-11-17,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-12-01,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-04-21,aston-villa,newcastle-united,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-04-19,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-11-03,aston-villa,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-09-29,aston-villa,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-03-12,aston-villa,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
-1923-12-22,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-09-01,aston-villa,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-02-09,aston-villa,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1924-03-15,aston-villa,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-10-27,aston-villa,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-12-25,aston-villa,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-1923-10-20,blackburn-rovers,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-03-01,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,blackburn-rovers,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-08,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,blackburn-rovers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-09-15,bolton-wanderers,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-01-19,bolton-wanderers,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,bolton-wanderers,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,notts-county,7,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-10-20,bolton-wanderers,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,bolton-wanderers,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-03-17,burnley,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-10-06,burnley,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,burnley,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,nottingham-forest,2,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-28,burnley,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,burnley,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,west-ham-united,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-11-24,cardiff-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-01-05,cardiff-city,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,cardiff-city,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-01-26,cardiff-city,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,cardiff-city,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-30,chelsea,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-09-08,chelsea,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,chelsea,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,notts-county,0,6,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-01-05,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,chelsea,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-22,everton,ardwick,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-09-19,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,everton,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,burnley,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-18,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,everton,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,tottenham-hotspur,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-12,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-04-05,huddersfield-town,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,huddersfield-town,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-22,huddersfield-town,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,huddersfield-town,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-01-26,liverpool,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-11-24,liverpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,liverpool,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,cardiff-city,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-02,liverpool,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,liverpool,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,small-heath,6,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-02,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-08,middlesbrough,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,middlesbrough,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,cardiff-city,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,nottingham-forest,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,notts-county,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-11-10,middlesbrough,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-11-10,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-01-01,newcastle-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,newcastle-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-09-01,newcastle-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,newcastle-united,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-02-09,nottingham-forest,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-04-12,nottingham-forest,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,nottingham-forest,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,cardiff-city,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-03-15,nottingham-forest,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,nottingham-forest,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-08,notts-county,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-11-10,notts-county,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,notts-county,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,cardiff-city,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-26,notts-county,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,notts-county,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-03-15,preston-north-end,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-09-22,preston-north-end,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,preston-north-end,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-26,preston-north-end,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,preston-north-end,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-10-13,royal-arsenal,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
-1924-02-16,royal-arsenal,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
-1923-12-01,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-10-27,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-04-05,royal-arsenal,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-01-19,royal-arsenal,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-12-29,royal-arsenal,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-04-21,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-12-15,royal-arsenal,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-03-01,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-11-03,royal-arsenal,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 1923-08-25,royal-arsenal,newcastle-united,1,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-03-22,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-12-27,royal-arsenal,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-05-03,royal-arsenal,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-02-25,royal-arsenal,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-09-29,royal-arsenal,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1924-04-12,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-11-17,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-09-15,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-09-10,royal-arsenal,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-1923-09-01,sheffield-united,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-15,sheffield-united,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,sheffield-united,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,everton,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,middlesbrough,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-02-09,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,sheffield-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,tottenham-hotspur,6,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,west-ham-united,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-12-26,small-heath,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
 1923-08-25,small-heath,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,small-heath,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,bolton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,newcastle-united,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-09-22,small-heath,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,small-heath,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-09-29,sunderland,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-02-13,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,sunderland,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,cardiff-city,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-19,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,sunderland,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-21,tottenham-hotspur,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1924-03-22,tottenham-hotspur,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,tottenham-hotspur,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,everton,2,5,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-11-24,tottenham-hotspur,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,tottenham-hotspur,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-01-05,west-bromwich-albion,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-10-20,west-bromwich-albion,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,west-bromwich-albion,blackburn-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,bolton-wanderers,0,5,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,burnley,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,cardiff-city,2,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,everton,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,huddersfield-town,2,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,notts-county,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1923-09-08,west-bromwich-albion,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,west-bromwich-albion,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,tottenham-hotspur,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-1924-04-26,west-ham-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
-1923-12-26,west-ham-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
-,west-ham-united,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 1923-08-27,west-ham-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
-,west-ham-united,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-08-29,aston-villa,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-01,aston-villa,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-01,blackburn-rovers,bolton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,burnley,cardiff-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,chelsea,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,huddersfield-town,liverpool,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,middlesbrough,nottingham-forest,5,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,newcastle-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-01,notts-county,preston-north-end,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,sheffield-united,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-01,sunderland,tottenham-hotspur,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-01,west-bromwich-albion,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,nottingham-forest,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,notts-county,cardiff-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,preston-north-end,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,sheffield-united,blackburn-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,small-heath,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,sunderland,everton,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,tottenham-hotspur,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,west-bromwich-albion,liverpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-03,west-ham-united,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,nottingham-forest,cardiff-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,notts-county,liverpool,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,preston-north-end,bolton-wanderers,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,sheffield-united,chelsea,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,small-heath,blackburn-rovers,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,sunderland,burnley,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,tottenham-hotspur,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,west-bromwich-albion,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-04,west-ham-united,everton,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,ardwick,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-05,nottingham-forest,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,preston-north-end,cardiff-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,sheffield-united,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,small-heath,bolton-wanderers,0,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,sunderland,blackburn-rovers,5,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,tottenham-hotspur,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,west-bromwich-albion,middlesbrough,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-05,west-ham-united,huddersfield-town,2,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,nottingham-forest,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,preston-north-end,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,sheffield-united,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,small-heath,everton,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,sunderland,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,tottenham-hotspur,blackburn-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,west-bromwich-albion,burnley,0,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-06,west-ham-united,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,nottingham-forest,middlesbrough,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,preston-north-end,huddersfield-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,sheffield-united,newcastle-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,small-heath,liverpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,sunderland,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,tottenham-hotspur,bolton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,west-bromwich-albion,blackburn-rovers,3,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-07,west-ham-united,burnley,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-08,blackburn-rovers,burnley,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,cardiff-city,everton,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,chelsea,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-08,huddersfield-town,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,liverpool,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,nottingham-forest,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,preston-north-end,sheffield-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,small-heath,sunderland,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,tottenham-hotspur,west-ham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-08,west-bromwich-albion,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-10,preston-north-end,newcastle-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-10,royal-arsenal,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-10,sheffield-united,middlesbrough,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-10,small-heath,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-10,sunderland,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-10,tottenham-hotspur,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-10,west-bromwich-albion,bolton-wanderers,0,5,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-11,small-heath,middlesbrough,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-11,sunderland,huddersfield-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-11,tottenham-hotspur,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-11,west-bromwich-albion,cardiff-city,2,4,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-11,west-ham-united,blackburn-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-12,aston-villa,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-12,sunderland,middlesbrough,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-12,tottenham-hotspur,newcastle-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-12,west-bromwich-albion,chelsea,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-12,west-ham-united,bolton-wanderers,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-13,sunderland,newcastle-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-13,tottenham-hotspur,notts-county,1,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-13,west-bromwich-albion,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-13,west-ham-united,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-14,west-bromwich-albion,notts-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-14,west-ham-united,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,aston-villa,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-15,blackburn-rovers,cardiff-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,bolton-wanderers,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-15,burnley,everton,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,huddersfield-town,newcastle-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,liverpool,middlesbrough,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,nottingham-forest,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,notts-county,sheffield-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-15,small-heath,tottenham-hotspur,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-15,sunderland,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-17,west-bromwich-albion,sunderland,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-17,west-ham-united,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-18,west-bromwich-albion,tottenham-hotspur,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-18,west-ham-united,nottingham-forest,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-19,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-19,west-ham-united,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-20,west-ham-united,preston-north-end,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-21,west-ham-united,small-heath,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-22,blackburn-rovers,chelsea,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,bolton-wanderers,burnley,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,cardiff-city,huddersfield-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,everton,liverpool,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,middlesbrough,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,nottingham-forest,sheffield-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,notts-county,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-22,preston-north-end,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-22,small-heath,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-22,west-ham-united,west-bromwich-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,aston-villa,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-29,blackburn-rovers,everton,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,bolton-wanderers,cardiff-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,burnley,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,huddersfield-town,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,liverpool,notts-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,middlesbrough,sheffield-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,newcastle-united,tottenham-hotspur,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-09-29,royal-arsenal,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-29,sunderland,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-06,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
+1923-10-06,blackburn-rovers,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,bolton-wanderers,chelsea,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,burnley,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-06,cardiff-city,liverpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,everton,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,newcastle-united,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,notts-county,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,preston-north-end,sunderland,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-06,sheffield-united,tottenham-hotspur,6,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,aston-villa,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-13,blackburn-rovers,liverpool,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,bolton-wanderers,everton,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,cardiff-city,chelsea,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,huddersfield-town,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,middlesbrough,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,newcastle-united,sheffield-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,nottingham-forest,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,royal-arsenal,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
+1923-10-13,sunderland,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-13,west-ham-united,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,blackburn-rovers,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-20,bolton-wanderers,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-10-20,burnley,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,cardiff-city,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,chelsea,liverpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,everton,newcastle-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,nottingham-forest,sunderland,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,notts-county,west-ham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,preston-north-end,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,tottenham-hotspur,sheffield-united,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-20,west-bromwich-albion,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-27,ardwick,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-27,aston-villa,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-27,burnley,liverpool,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,cardiff-city,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,chelsea,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,everton,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,middlesbrough,notts-county,2,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,preston-north-end,tottenham-hotspur,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-10-27,sheffield-united,small-heath,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-10-27,west-ham-united,sunderland,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-03,aston-villa,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-03,blackburn-rovers,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,bolton-wanderers,huddersfield-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,burnley,preston-north-end,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,cardiff-city,sheffield-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,chelsea,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,everton,sunderland,2,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,liverpool,tottenham-hotspur,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-03,royal-arsenal,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-11-10,blackburn-rovers,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,bolton-wanderers,liverpool,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,burnley,nottingham-forest,2,4,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,cardiff-city,small-heath,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,chelsea,sheffield-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,everton,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-10,middlesbrough,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-11-10,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-10,notts-county,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-10,tottenham-hotspur,sunderland,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,ardwick,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-17,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-17,blackburn-rovers,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,bolton-wanderers,newcastle-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,burnley,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,chelsea,nottingham-forest,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,everton,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,huddersfield-town,sheffield-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-17,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-11-17,small-heath,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,blackburn-rovers,newcastle-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,bolton-wanderers,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,burnley,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,cardiff-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-24,chelsea,notts-county,0,6,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,everton,small-heath,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,huddersfield-town,preston-north-end,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,liverpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-24,nottingham-forest,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-11-24,tottenham-hotspur,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-01,ardwick,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-01,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-01,bolton-wanderers,nottingham-forest,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,burnley,newcastle-united,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,cardiff-city,preston-north-end,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,chelsea,sunderland,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,everton,sheffield-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,huddersfield-town,small-heath,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,liverpool,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-01,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-08,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-08,bolton-wanderers,preston-north-end,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,burnley,small-heath,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,cardiff-city,nottingham-forest,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,chelsea,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,everton,tottenham-hotspur,4,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,huddersfield-town,sunderland,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,liverpool,sheffield-united,2,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-08,middlesbrough,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-08,notts-county,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-15,ardwick,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-15,blackburn-rovers,notts-county,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,bolton-wanderers,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,burnley,middlesbrough,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,cardiff-city,sunderland,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,chelsea,preston-north-end,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,liverpool,nottingham-forest,4,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,newcastle-united,west-bromwich-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-15,royal-arsenal,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-15,sheffield-united,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-22,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-22,blackburn-rovers,small-heath,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,bolton-wanderers,notts-county,7,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,burnley,sunderland,0,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,cardiff-city,tottenham-hotspur,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,chelsea,middlesbrough,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,everton,ardwick,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-22,huddersfield-town,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-22,liverpool,preston-north-end,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,newcastle-united,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-22,west-bromwich-albion,nottingham-forest,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-25,aston-villa,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-26,notts-county,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-26,small-heath,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-26,west-ham-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-27,royal-arsenal,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-29,ardwick,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-29,aston-villa,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-29,blackburn-rovers,sheffield-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,bolton-wanderers,sunderland,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,burnley,tottenham-hotspur,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,everton,notts-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,huddersfield-town,west-ham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,liverpool,small-heath,6,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,newcastle-united,middlesbrough,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,preston-north-end,nottingham-forest,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1923-12-29,royal-arsenal,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-01-01,ardwick,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-01,newcastle-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-01-05,blackburn-rovers,sunderland,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,bolton-wanderers,sheffield-united,4,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,burnley,west-ham-united,5,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,cardiff-city,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-01-05,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-01-05,huddersfield-town,everton,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,middlesbrough,liverpool,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,newcastle-united,notts-county,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,nottingham-forest,tottenham-hotspur,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,small-heath,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-05,west-bromwich-albion,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-12,blackburn-rovers,tottenham-hotspur,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,bolton-wanderers,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,cardiff-city,burnley,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,chelsea,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,liverpool,everton,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,middlesbrough,huddersfield-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,newcastle-united,preston-north-end,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,notts-county,nottingham-forest,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-12,sheffield-united,sunderland,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-19,blackburn-rovers,west-bromwich-albion,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,bolton-wanderers,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-01-19,chelsea,burnley,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,everton,west-ham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,huddersfield-town,tottenham-hotspur,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,middlesbrough,small-heath,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,newcastle-united,sunderland,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,preston-north-end,notts-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-19,royal-arsenal,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-01-19,sheffield-united,nottingham-forest,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,aston-villa,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-01-26,blackburn-rovers,west-ham-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,burnley,west-bromwich-albion,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,cardiff-city,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-01-26,chelsea,tottenham-hotspur,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,liverpool,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-26,middlesbrough,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,newcastle-united,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,notts-county,sunderland,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,sheffield-united,preston-north-end,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-01-26,small-heath,nottingham-forest,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,bolton-wanderers,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,cardiff-city,notts-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,chelsea,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,everton,burnley,3,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,liverpool,huddersfield-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,middlesbrough,sunderland,1,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,newcastle-united,small-heath,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,nottingham-forest,west-ham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-02,tottenham-hotspur,preston-north-end,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,aston-villa,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-02-09,bolton-wanderers,tottenham-hotspur,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,burnley,blackburn-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,cardiff-city,west-bromwich-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,everton,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,liverpool,west-ham-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,nottingham-forest,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-09,notts-county,huddersfield-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,preston-north-end,middlesbrough,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-09,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-02-09,small-heath,newcastle-united,4,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-13,ardwick,nottingham-forest,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-13,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-02-16,ardwick,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-16,bolton-wanderers,west-ham-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,cardiff-city,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,everton,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,huddersfield-town,chelsea,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,liverpool,sunderland,4,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,middlesbrough,tottenham-hotspur,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,nottingham-forest,newcastle-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-16,royal-arsenal,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
+1924-02-16,sheffield-united,notts-county,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,burnley,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,cardiff-city,west-ham-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,chelsea,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,huddersfield-town,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,newcastle-united,everton,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,nottingham-forest,liverpool,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,notts-county,middlesbrough,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,small-heath,sheffield-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-23,sunderland,preston-north-end,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-02-25,royal-arsenal,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-01,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-01,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-01,cardiff-city,bolton-wanderers,3,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,huddersfield-town,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,newcastle-united,chelsea,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,nottingham-forest,everton,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,notts-county,west-bromwich-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,preston-north-end,west-ham-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-01,sunderland,sheffield-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-01,tottenham-hotspur,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,chelsea,bolton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,everton,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,huddersfield-town,cardiff-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,liverpool,burnley,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,middlesbrough,west-bromwich-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,notts-county,newcastle-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,sheffield-united,west-ham-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-08,sunderland,nottingham-forest,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-12,aston-villa,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-15,aston-villa,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-15,chelsea,cardiff-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,everton,bolton-wanderers,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,huddersfield-town,blackburn-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,middlesbrough,burnley,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,newcastle-united,liverpool,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,nottingham-forest,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-15,preston-north-end,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-15,sheffield-united,west-bromwich-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-15,small-heath,notts-county,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-17,burnley,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-22,ardwick,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-22,everton,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,huddersfield-town,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,liverpool,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,middlesbrough,chelsea,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,newcastle-united,burnley,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-22,small-heath,west-ham-united,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,sunderland,notts-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-22,tottenham-hotspur,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-22,west-bromwich-albion,sheffield-united,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,liverpool,bolton-wanderers,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,middlesbrough,blackburn-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,newcastle-united,cardiff-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,nottingham-forest,burnley,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,notts-county,chelsea,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,preston-north-end,everton,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,sheffield-united,huddersfield-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,sunderland,small-heath,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-03-29,tottenham-hotspur,west-bromwich-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-02,aston-villa,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-02,liverpool,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-02,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-05,ardwick,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-05,huddersfield-town,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-05,liverpool,cardiff-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,middlesbrough,bolton-wanderers,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,newcastle-united,blackburn-rovers,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,notts-county,everton,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,preston-north-end,west-bromwich-albion,1,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,royal-arsenal,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-05,tottenham-hotspur,nottingham-forest,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-05,west-ham-united,sheffield-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-12,liverpool,chelsea,3,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,middlesbrough,cardiff-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,newcastle-united,bolton-wanderers,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,nottingham-forest,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-12,notts-county,blackburn-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,preston-north-end,burnley,5,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-12,sheffield-united,everton,4,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-12,west-bromwich-albion,small-heath,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-18,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-18,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-19,ardwick,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-19,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-19,middlesbrough,west-ham-united,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,notts-county,bolton-wanderers,1,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,preston-north-end,blackburn-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,sheffield-united,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,small-heath,cardiff-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-19,tottenham-hotspur,chelsea,0,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-19,west-bromwich-albion,everton,5,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-21,aston-villa,newcastle-united,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-21,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-21,tottenham-hotspur,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-26,nottingham-forest,blackburn-rovers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,notts-county,burnley,2,1,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,preston-north-end,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-26,sheffield-united,bolton-wanderers,0,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,small-heath,chelsea,1,0,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,sunderland,cardiff-city,0,3,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,tottenham-hotspur,everton,2,5,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,west-bromwich-albion,huddersfield-town,2,4,,"SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1924-04-26,west-ham-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-28,burnley,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-30,aston-villa,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-30,chelsea,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-05-03,ardwick,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-05-03,royal-arsenal,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/

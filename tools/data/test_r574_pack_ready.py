@@ -70,9 +70,15 @@ def test_1925_26_offside_goal_totals_match_the_printed_infoboxes():
 
 
 def test_1925_26_dates_are_only_first_division_and_fall_in_the_season():
-    for _, suffix in DIVS[1:]:
-        assert all(r["date"] == "" for r in _rows(f"results_{S}{suffix}.csv"))
-    dated = [r for r in _rows(f"results_{S}_first.csv") if r["date"]]
+    # PACK-25: every other row has a placeholder day by the PACK-92b rule (date_placeholders.py), marked in its source
+    for _, suffix in DIVS:
+        rows = _rows(f"results_{S}{suffix}.csv")
+        assert all(r["date"] for r in rows)
+        guessed = [r for r in rows if "date:PLACEHOLDER" in r["source"]]
+        assert all("1925-09-01" <= r["date"] <= "1926-04-30" for r in guessed)
+        if suffix != "_first":
+            assert len(guessed) == len(rows)
+    dated = [r for r in _rows(f"results_{S}_first.csv") if "date:https://" in r["source"]]
     assert len(dated) == 156 and all("date:https://" in r["source"] for r in dated)
     assert min(r["date"] for r in dated) == "1925-08-29" and max(r["date"] for r in dated) == "1926-05-01"
 

@@ -1,0 +1,46 @@
+{
+  "id": "season-1925-26",
+  "name": "Season 1925-26 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1920-21",
+    "1921-22",
+    "1922-23",
+    "1923-24",
+    "1924-25",
+    "1925-26"
+  ],
+  "startSeasons": [
+    "1925-26"
+  ],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1920-21/history.json",
+    "seasons/1920-21/results.json",
+    "seasons/1920-21/season.json",
+    "seasons/1921-22/history.json",
+    "seasons/1921-22/results.json",
+    "seasons/1921-22/season.json",
+    "seasons/1922-23/history.json",
+    "seasons/1922-23/results.json",
+    "seasons/1922-23/season.json",
+    "seasons/1923-24/history.json",
+    "seasons/1923-24/results.json",
+    "seasons/1923-24/season.json",
+    "seasons/1924-25/history.json",
+    "seasons/1924-25/results.json",
+    "seasons/1924-25/season.json",
+    "seasons/1925-26/contracts.json",
+    "seasons/1925-26/economy.json",
+    "seasons/1925-26/history.json",
+    "seasons/1925-26/results.json",
+    "seasons/1925-26/season.json",
+    "seasons/1925-26/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

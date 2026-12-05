@@ -278,39 +278,6 @@
     "notes": "R-566. 1918-19 only: eight clubs, 14 games each, Middlesbrough first with 21 points (RSSSF England 1918/19). No dates or origin text read."
   },
   {
-    "id": "football-league-third",
-    "name": "Football League Third Division",
-    "longName": "The Football League, Third Division",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
-    ],
-    "notes": "R-564: the Third Division of 1920-21, 22 clubs formed mainly from the Southern League Division One of 1919-20 (Wikipedia 1920-21 League page: \"in effect the Third Division South of the following season\"; from 1921-22 the division was split into North and South with 22 more clubs, per the City Ground). Staged so the 1920-21 season.json edition resolves."
-  },
-  {
-    "id": "football-league-third-north",
-    "name": "Football League Third Division North",
-    "longName": "The Football League, Third Division North",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Third_Division_North"
-    ],
-    "notes": "R-565: formed for 1921-22 from northern clubs (20 clubs, 38 matches each); the champions were promoted to the Second Division and the bottom two went to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42)."
-  },
-  {
-    "id": "football-league-third-south",
-    "name": "Football League Third Division South",
-    "longName": "The Football League, Third Division South",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
-    ],
-    "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42)."
-  },
-  {
     "id": "league-of-ireland",
     "name": "League of Ireland",
     "longName": "The League of Ireland (the Free State League)",

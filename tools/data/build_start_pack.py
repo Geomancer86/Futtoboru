@@ -264,7 +264,7 @@ def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
 TAKEOVER = {"football-league-second-1919-20": {"leeds-city": "burslem-port-vale"}}
 
 
-def season_results(season: str, root: Path, editions: set) -> list:
+def season_results(season: str, root: Path, editions: set, participants: dict | None = None) -> list:
     """The season's real results (reference, D17) from the docs/data CSVs in results_csv_to_json's shape: the League
     (one file, or `_first` + `_second` divisions) and the cup's proper rounds; only editions the season declares.
     A club that took over another's fixtures and record mid-season (TAKEOVER) is credited with its matches, as the
@@ -276,6 +276,10 @@ def season_results(season: str, root: Path, editions: set) -> list:
     files = [(f"results_{season}.csv", f"football-league-{season}", False),
              (f"results_{season}_first.csv", f"football-league-{season}", False),
              (f"results_{season}_second.csv", f"football-league-second-{season}", False),
+             # PACK-25: the Third Division (1920-21) and its North and South sections (from 1921-22)
+             (f"results_{season}_third.csv", f"football-league-third-{season}", False),
+             (f"results_{season}_third_north.csv", f"football-league-third-north-{season}", False),
+             (f"results_{season}_third_south.csv", f"football-league-third-south-{season}", False),
              (f"facup_{season}.csv", f"fa-cup-{season}", True)]
     for name, edition, cup in files:
         path = rc.DOCS / name
@@ -289,6 +293,14 @@ def season_results(season: str, root: Path, editions: set) -> list:
             print(f"note: {name} has played matches without a date; {edition} results left out")
             continue
         recs = [rc.record(r, edition, aliases, cup) for r in rows]
+        # PACK-25: from 1925-26 the cup's `participants` are the 64 of round 3 proper (modern numbering): rounds 1
+        # and 2 proper are qualifying for the edition, so a round with a club the edition does not list stays out
+        clubs = (participants or {}).get(edition)
+        if cup and clubs:
+            early = {r["round"] for r, rec in zip(rows, recs) if rec["home"] not in clubs or rec["away"] not in clubs}
+            recs = [rec for r, rec in zip(rows, recs) if r["round"] not in early]
+            if early:
+                print(f"note: {name}: rounds {', '.join(sorted(early))} have clubs outside the edition; left out")
         for old, new in TAKEOVER.get(edition, {}).items():
             for r in recs:
                 for side in ("home", "away"):
@@ -388,7 +400,8 @@ def build(season: str, pack: str, root: Path, staging: Path) -> dict:
             need["club"].update(ed.get("participants") or [])
         for h in hist_recs[hs][1] or []:
             need["club"].update(h.get("clubs") or [])
-    results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])})
+    results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])},
+                                 {e["id"]: set(e.get("participants") or []) for e in rec.get("editions", [])})
                for s, rec in [*((hs, r[0]) for hs, r in hist_recs.items()), (season, season_rec)]}
     for recs in results.values():
         for r in recs:

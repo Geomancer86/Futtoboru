@@ -36707,33 +36707,6 @@
     "notes": "Crystal Palace won the first Third Division, 1920-21, with 59 points (24-11-7, 70-34) and were promoted to the Second Division; Southampton (54 points) were runners-up; the page marks only Crystal Palace as promoted. Gillingham, bottom (28 points), were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts): 1 Crystal Palace 24-11-7 70-34 59; 2 Southampton 19-16-7 64-28 54; 3 Queens Park Rangers 22-9-11 61-32 53; 4 Swindon Town 21-10-11 73-49 52; 5 Swansea Town 18-15-9 56-45 51; 6 Watford 20-8-14 59-44 48; 7 Millwall 18-11-13 42-30 47; 8 Merthyr Town 15-15-12 60-49 45; 9 Luton Town 16-12-14 61-56 44; 10 Bristol Rovers 18-7-17 68-57 43; 11 Plymouth Argyle 11-21-10 35-34 43; 12 Portsmouth 12-15-15 46-48 39; 13 Grimsby Town 15-9-18 49-59 39; 14 Northampton Town 15-8-19 59-75 38; 15 Newport County 14-9-19 43-64 37; 16 Norwich City 10-16-16 44-53 36; 17 Southend United 14-8-20 44-61 36; 18 Brighton & Hove Albion 14-8-20 42-61 36; 19 Exeter City 10-15-17 39-54 35; 20 Reading 12-7-23 42-59 31; 21 Brentford 9-12-21 42-67 30; 22 Gillingham 8-12-22 34-74 28. Month only."
   },
   {
-    "id": "league-1921-third-division-north-formed",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1921-08-01",
-    "effective": "1921-08-01",
-    "dateCertainty": "season",
-    "scope": {
-      "countries": [
-        "england"
-      ],
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1921-third-division-north-formed",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
-    ],
-    "notes": "For 1921-22 the Third Division became Third Division South and a Third Division North was formed from northern clubs, taking the League from 66 to 86 clubs. Twenty newcomers joined: 18 to the North and 2 to the South (Charlton Athletic and Aberdare Athletic, both from the Southern League). The 18 northern newcomers, with the leagues the page names: Stalybridge Celtic, Nelson, Crewe Alexandra, Southport, Tranmere Rovers and Rochdale (Central League); Ashington, Durham City, Darlington and Hartlepools United (North Eastern League); Accrington Stanley, Barrow and Wigan Borough (Lancashire Combination); Walsall and Wrexham (Birmingham & District League); Chesterfield, Lincoln City and Halifax Town (Midland League). Stockport County (relegated from the Second Division) and Grimsby Town (from the 1920-21 South) completed the 20 of the North table. The page gives no vote counts or meeting date: season certainty. The 1921-22 North played 38 matches each (the South 42)."
-  },
-  {
     "id": "press-1922-liverpool-league-champions",
     "kind": "authority",
     "authority": "football-league",

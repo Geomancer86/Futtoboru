@@ -1480,6 +1480,33 @@
     ]
   },
   {
+    "id": "league-1921-third-division-north-formed",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-08-01",
+    "effective": "1921-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1921-third-division-north-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "notes": "For 1921-22 the Third Division became Third Division South and a Third Division North was formed from northern clubs, taking the League from 66 to 86 clubs. Twenty newcomers joined: 18 to the North and 2 to the South (Charlton Athletic and Aberdare Athletic, both from the Southern League). The 18 northern newcomers, with the leagues the page names: Stalybridge Celtic, Nelson, Crewe Alexandra, Southport, Tranmere Rovers and Rochdale (Central League); Ashington, Durham City, Darlington and Hartlepools United (North Eastern League); Accrington Stanley, Barrow and Wigan Borough (Lancashire Combination); Walsall and Wrexham (Birmingham & District League); Chesterfield, Lincoln City and Halifax Town (Midland League). Stockport County (relegated from the Second Division) and Grimsby Town (from the 1920-21 South) completed the 20 of the North table. The page gives no vote counts or meeting date: season certainty. The 1921-22 North played 38 matches each (the South 42). PACK-25 (D68): moved from staging into core (news only; the Third Division's own record, level 3, is core football-league-third-north)."
+  },
+  {
     "id": "league-1922-maximum-wage-eight",
     "kind": "authority",
     "authority": "football-league",
@@ -1561,8 +1588,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1925-06-01",
-    "effective": "1925-09-01",
-    "dateCertainty": "month",
+    "effective": "1925-08-29",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.offsideOpponents",
@@ -1581,8 +1608,10 @@
     "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
-      "https://en.wikipedia.org/wiki/Offside_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Offside_(association_football)",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "PACK-25: in force from the first League Saturday of 1925-26, 29 August 1925 (the 1925-26 calendar: club season pages show the first matches that day); it was 1 September, so a 1925-26 career played its opening day under the old law."
   },
   {
     "id": "press-1931-laceless-ball",

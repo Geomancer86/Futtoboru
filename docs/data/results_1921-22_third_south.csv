@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,aberdare-athletic,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,charlton-athletic,3,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,exeter-city,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,new-brompton,6,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,newport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,northampton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,norwich-city,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,queens-park-rangers,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,reading,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,swindon-town,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,aberdare-athletic,watford,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,aberdare-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,brighton-and-hove-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,bristol-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,charlton-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,exeter-city,5,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,luton-town,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,merthyr-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,northampton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,plymouth-argyle,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,queens-park-rangers,5,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,swindon-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brentford,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,aberdare-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,bristol-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,exeter-city,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,merthyr-town,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,newport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,northampton-town,7,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,norwich-city,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,portsmouth,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,swindon-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,brighton-and-hove-albion,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,aberdare-athletic,5,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,brighton-and-hove-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,charlton-athletic,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,exeter-city,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,new-brompton,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,merthyr-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,newport-county,3,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,norwich-city,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,plymouth-argyle,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,bristol-rovers,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,aberdare-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,exeter-city,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,new-brompton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,merthyr-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,millwall-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,reading,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,swindon-town,4,5,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,charlton-athletic,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,aberdare-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,brighton-and-hove-albion,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,bristol-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,new-brompton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,merthyr-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,plymouth-argyle,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,portsmouth,1,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,reading,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,southend-united,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,swindon-town,1,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,exeter-city,watford,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,aberdare-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,bristol-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,merthyr-town,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,newport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,northampton-town,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,norwich-city,5,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,plymouth-argyle,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,queens-park-rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,swindon-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,new-brompton,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,aberdare-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,bristol-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,exeter-city,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,new-brompton,7,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,merthyr-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,newport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,northampton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,portsmouth,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,queens-park-rangers,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,reading,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,swindon-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,luton-town,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,aberdare-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,brighton-and-hove-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,bristol-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,millwall-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,northampton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,norwich-city,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,queens-park-rangers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,southend-united,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,swindon-town,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,merthyr-town,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,aberdare-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,bristol-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,charlton-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,exeter-city,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,merthyr-town,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,northampton-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,norwich-city,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,reading,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,swindon-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,millwall-athletic,watford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,aberdare-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,bristol-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,charlton-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,new-brompton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,luton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,merthyr-town,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,southend-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,swansea-town,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,swindon-town,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,newport-county,watford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,aberdare-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,bristol-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,exeter-city,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,merthyr-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,millwall-athletic,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,newport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,norwich-city,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,plymouth-argyle,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,reading,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,southend-united,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,swansea-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,swindon-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,northampton-town,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,aberdare-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,brighton-and-hove-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,bristol-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,merthyr-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,millwall-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,reading,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,southampton,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,swansea-town,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,swindon-town,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,norwich-city,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,aberdare-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,brentford,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,charlton-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,new-brompton,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,millwall-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,queens-park-rangers,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,swansea-town,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,plymouth-argyle,watford,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,aberdare-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,new-brompton,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,merthyr-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,millwall-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,newport-county,4,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,norwich-city,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,plymouth-argyle,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,southampton,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,southend-united,6,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,swindon-town,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,portsmouth,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,aberdare-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,brighton-and-hove-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,bristol-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,merthyr-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,millwall-athletic,6,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,northampton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,southampton,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,swindon-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,queens-park-rangers,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,aberdare-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,brentford,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,bristol-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,new-brompton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,merthyr-town,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,northampton-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,reading,watford,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,aberdare-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,brighton-and-hove-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,charlton-athletic,6,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,merthyr-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,millwall-athletic,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,newport-county,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,northampton-town,8,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,reading,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,southend-united,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,swindon-town,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southampton,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,aberdare-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,brighton-and-hove-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,exeter-city,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,merthyr-town,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,norwich-city,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,queens-park-rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,swindon-town,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,southend-united,watford,1,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,aberdare-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,brighton-and-hove-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,bristol-rovers,8,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,merthyr-town,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,millwall-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,plymouth-argyle,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,portsmouth,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,reading,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,swindon-town,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swansea-town,watford,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,aberdare-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,bristol-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,new-brompton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,merthyr-town,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,newport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,northampton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,norwich-city,6,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,plymouth-argyle,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,queens-park-rangers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,reading,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,southampton,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,southend-united,6,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,swindon-town,watford,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,aberdare-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,merthyr-town,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,norwich-city,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,portsmouth,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,queens-park-rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,reading,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,southend-united,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
-,watford,swindon-town,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-09-03,aberdare-athletic,brentford,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,brighton-and-hove-albion,bristol-rovers,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,charlton-athletic,exeter-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,new-brompton,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,merthyr-town,millwall-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,newport-county,northampton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,norwich-city,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,portsmouth,queens-park-rangers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,reading,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,southend-united,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-03,swindon-town,watford,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,newport-county,swansea-town,2,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,northampton-town,southend-united,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,norwich-city,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,plymouth-argyle,charlton-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,portsmouth,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,queens-park-rangers,aberdare-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,reading,brighton-and-hove-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,southampton,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,swindon-town,new-brompton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-05,watford,luton-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,newport-county,swindon-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,northampton-town,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,norwich-city,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,plymouth-argyle,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,portsmouth,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,queens-park-rangers,brighton-and-hove-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,reading,aberdare-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,southampton,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,southend-united,charlton-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-06,swansea-town,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,newport-county,watford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,northampton-town,swindon-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,norwich-city,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,plymouth-argyle,new-brompton,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,portsmouth,charlton-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,queens-park-rangers,exeter-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,reading,brentford,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,southampton,aberdare-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,southend-united,brighton-and-hove-albion,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-07,swansea-town,bristol-rovers,8,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,norwich-city,millwall-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,plymouth-argyle,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,portsmouth,exeter-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,queens-park-rangers,charlton-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,reading,bristol-rovers,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,southampton,brighton-and-hove-albion,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,southend-united,aberdare-athletic,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,swansea-town,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,swindon-town,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-08,watford,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,portsmouth,merthyr-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,queens-park-rangers,millwall-athletic,6,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,reading,new-brompton,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,southampton,luton-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,southend-united,brentford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,swansea-town,aberdare-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,swindon-town,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-09,watford,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,aberdare-athletic,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,brentford,bristol-rovers,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,charlton-athletic,new-brompton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,exeter-city,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,merthyr-town,newport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,millwall-athletic,northampton-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,norwich-city,portsmouth,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,plymouth-argyle,queens-park-rangers,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,reading,southend-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,southampton,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-10,watford,swindon-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,portsmouth,millwall-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,queens-park-rangers,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,reading,luton-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,southampton,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,southend-united,bristol-rovers,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,swansea-town,brighton-and-hove-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,swindon-town,aberdare-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-12,watford,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,portsmouth,swindon-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,queens-park-rangers,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,reading,merthyr-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,southampton,millwall-athletic,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,southend-united,exeter-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-13,swansea-town,charlton-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,portsmouth,watford,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,queens-park-rangers,swindon-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,reading,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,southampton,merthyr-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,southend-united,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-14,swansea-town,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,reading,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,southampton,northampton-town,8,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,southend-united,norwich-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,swansea-town,plymouth-argyle,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,swindon-town,brentford,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-15,watford,aberdare-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,reading,northampton-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,southampton,newport-county,5,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,southend-united,plymouth-argyle,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,swansea-town,norwich-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,swindon-town,bristol-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-16,watford,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,aberdare-athletic,bristol-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,brentford,brighton-and-hove-albion,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,charlton-athletic,luton-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,exeter-city,new-brompton,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,merthyr-town,northampton-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,millwall-athletic,newport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,norwich-city,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,plymouth-argyle,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,reading,swansea-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-17,southampton,southend-united,5,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,reading,norwich-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,southampton,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,southend-united,newport-county,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,swansea-town,northampton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,swindon-town,charlton-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-19,watford,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,reading,plymouth-argyle,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,southampton,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,southend-united,northampton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,swansea-town,newport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,swindon-town,exeter-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-20,watford,charlton-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-21,reading,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-21,southampton,queens-park-rangers,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-21,swindon-town,merthyr-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-21,watford,millwall-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-22,reading,queens-park-rangers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-22,southampton,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-22,swindon-town,millwall-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-22,watford,merthyr-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-23,southend-united,portsmouth,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-23,swansea-town,queens-park-rangers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-23,swindon-town,newport-county,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-23,watford,northampton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,aberdare-athletic,charlton-athletic,3,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,brentford,exeter-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,brighton-and-hove-albion,new-brompton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,bristol-rovers,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,merthyr-town,norwich-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,millwall-athletic,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,newport-county,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,northampton-town,queens-park-rangers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,reading,swindon-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,southampton,watford,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-24,swansea-town,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-26,southend-united,queens-park-rangers,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-26,swansea-town,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-26,swindon-town,northampton-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-26,watford,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-27,swindon-town,norwich-city,6,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-27,watford,plymouth-argyle,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-28,swindon-town,plymouth-argyle,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-28,watford,norwich-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-29,swindon-town,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-29,watford,queens-park-rangers,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-30,swindon-town,queens-park-rangers,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-09-30,watford,portsmouth,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,aberdare-athletic,exeter-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,brentford,charlton-athletic,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,brighton-and-hove-albion,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,bristol-rovers,new-brompton,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,merthyr-town,plymouth-argyle,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,millwall-athletic,norwich-city,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,newport-county,queens-park-rangers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,northampton-town,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,reading,watford,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-01,southampton,swindon-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,aberdare-athletic,new-brompton,6,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,brentford,luton-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,brighton-and-hove-albion,charlton-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,bristol-rovers,exeter-city,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,merthyr-town,portsmouth,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,millwall-athletic,queens-park-rangers,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,newport-county,norwich-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,northampton-town,plymouth-argyle,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,southampton,reading,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,southend-united,swindon-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-08,swansea-town,watford,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,aberdare-athletic,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,brentford,new-brompton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,brighton-and-hove-albion,exeter-city,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,bristol-rovers,charlton-athletic,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,merthyr-town,queens-park-rangers,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,millwall-athletic,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,newport-county,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,northampton-town,norwich-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,southend-united,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-15,swansea-town,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,aberdare-athletic,merthyr-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,brentford,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,brighton-and-hove-albion,newport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,bristol-rovers,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,charlton-athletic,norwich-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,exeter-city,plymouth-argyle,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,new-brompton,portsmouth,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,luton-town,queens-park-rangers,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,southend-united,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-22,swansea-town,reading,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,aberdare-athletic,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,brentford,merthyr-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,brighton-and-hove-albion,northampton-town,7,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,bristol-rovers,newport-county,3,4,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,charlton-athletic,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,exeter-city,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,new-brompton,queens-park-rangers,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,luton-town,portsmouth,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,southend-united,watford,1,4,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-10-29,swansea-town,swindon-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,aberdare-athletic,newport-county,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,brentford,northampton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,brighton-and-hove-albion,merthyr-town,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,bristol-rovers,millwall-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,charlton-athletic,portsmouth,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,exeter-city,queens-park-rangers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,new-brompton,norwich-city,5,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,luton-town,plymouth-argyle,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,swindon-town,reading,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-05,watford,southampton,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,aberdare-athletic,northampton-town,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,brentford,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,brighton-and-hove-albion,millwall-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,bristol-rovers,merthyr-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,charlton-athletic,queens-park-rangers,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,exeter-city,portsmouth,1,4,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,new-brompton,plymouth-argyle,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,luton-town,norwich-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,swindon-town,southampton,2,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-12,watford,reading,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,aberdare-athletic,norwich-city,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,brentford,plymouth-argyle,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,brighton-and-hove-albion,portsmouth,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,bristol-rovers,queens-park-rangers,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,charlton-athletic,merthyr-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,exeter-city,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,new-brompton,newport-county,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,luton-town,northampton-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,swindon-town,southend-united,6,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-19,watford,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,aberdare-athletic,plymouth-argyle,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,brentford,norwich-city,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,brighton-and-hove-albion,queens-park-rangers,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,bristol-rovers,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,charlton-athletic,millwall-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,exeter-city,merthyr-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,new-brompton,northampton-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,luton-town,newport-county,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,swindon-town,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-11-26,watford,southend-united,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,aberdare-athletic,portsmouth,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,brentford,queens-park-rangers,5,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,brighton-and-hove-albion,norwich-city,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,bristol-rovers,plymouth-argyle,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,charlton-athletic,newport-county,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,exeter-city,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,new-brompton,merthyr-town,5,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-03,luton-town,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,aberdare-athletic,queens-park-rangers,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,brentford,portsmouth,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,brighton-and-hove-albion,plymouth-argyle,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,bristol-rovers,norwich-city,4,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,charlton-athletic,northampton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,exeter-city,newport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,new-brompton,millwall-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-10,luton-town,merthyr-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,aberdare-athletic,reading,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,brentford,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,brighton-and-hove-albion,southend-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,bristol-rovers,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,charlton-athletic,swindon-town,4,5,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,exeter-city,watford,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,luton-town,new-brompton,7,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,millwall-athletic,merthyr-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,northampton-town,newport-county,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,plymouth-argyle,norwich-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-17,queens-park-rangers,portsmouth,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,aberdare-athletic,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,brentford,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,brighton-and-hove-albion,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,bristol-rovers,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,charlton-athletic,watford,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,exeter-city,swindon-town,1,4,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,merthyr-town,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,millwall-athletic,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,norwich-city,newport-county,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-24,plymouth-argyle,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,aberdare-athletic,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,brentford,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,brighton-and-hove-albion,reading,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,bristol-rovers,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,exeter-city,charlton-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,new-brompton,swindon-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,luton-town,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,newport-county,merthyr-town,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,northampton-town,millwall-athletic,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,portsmouth,norwich-city,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1921-12-31,queens-park-rangers,plymouth-argyle,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,aberdare-athletic,swansea-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,brentford,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,brighton-and-hove-albion,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,bristol-rovers,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,new-brompton,charlton-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,luton-town,exeter-city,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,merthyr-town,swindon-town,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,millwall-athletic,watford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,norwich-city,northampton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-07,plymouth-argyle,newport-county,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,aberdare-athletic,swindon-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,brentford,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,bristol-rovers,brighton-and-hove-albion,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,charlton-athletic,reading,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,exeter-city,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,new-brompton,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,luton-town,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,newport-county,millwall-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,northampton-town,merthyr-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,portsmouth,plymouth-argyle,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-14,queens-park-rangers,norwich-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,aberdare-athletic,watford,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,brentford,swindon-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,charlton-athletic,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,exeter-city,bristol-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,new-brompton,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,luton-town,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,merthyr-town,southend-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,millwall-athletic,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,portsmouth,newport-county,4,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-21,queens-park-rangers,northampton-town,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,brentford,aberdare-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,brighton-and-hove-albion,swindon-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,bristol-rovers,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,charlton-athletic,southampton,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,exeter-city,reading,1,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,new-brompton,swansea-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,luton-town,southend-united,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,norwich-city,merthyr-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,plymouth-argyle,millwall-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,portsmouth,northampton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-01-28,queens-park-rangers,newport-county,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,brighton-and-hove-albion,aberdare-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,bristol-rovers,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,charlton-athletic,southend-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,exeter-city,swansea-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,new-brompton,southampton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,luton-town,reading,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,merthyr-town,watford,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-04,millwall-athletic,swindon-town,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,brighton-and-hove-albion,brentford,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,bristol-rovers,aberdare-athletic,5,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,charlton-athletic,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,exeter-city,southend-united,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,new-brompton,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,luton-town,swindon-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,merthyr-town,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-11,millwall-athletic,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,brighton-and-hove-albion,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,bristol-rovers,swindon-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,charlton-athletic,aberdare-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,exeter-city,brentford,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,merthyr-town,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,millwall-athletic,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,newport-county,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,northampton-town,southampton,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,norwich-city,southend-united,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-18,plymouth-argyle,swansea-town,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,charlton-athletic,brentford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,exeter-city,aberdare-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,new-brompton,brighton-and-hove-albion,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,luton-town,bristol-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,merthyr-town,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,millwall-athletic,reading,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,newport-county,southend-united,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,northampton-town,swansea-town,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,norwich-city,swindon-town,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-02-25,plymouth-argyle,watford,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,charlton-athletic,bristol-rovers,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,exeter-city,brighton-and-hove-albion,0,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,new-brompton,aberdare-athletic,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,luton-town,brentford,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,merthyr-town,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,millwall-athletic,southend-united,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,newport-county,southampton,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,northampton-town,reading,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,norwich-city,watford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-04,plymouth-argyle,swindon-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,new-brompton,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,luton-town,aberdare-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,merthyr-town,brighton-and-hove-albion,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,millwall-athletic,bristol-rovers,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,newport-county,charlton-athletic,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,northampton-town,exeter-city,2,3,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,norwich-city,reading,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,plymouth-argyle,southampton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,portsmouth,southend-united,6,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-11,queens-park-rangers,swansea-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,new-brompton,bristol-rovers,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,luton-town,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,merthyr-town,aberdare-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,millwall-athletic,brentford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,newport-county,exeter-city,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,northampton-town,charlton-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,norwich-city,southampton,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,plymouth-argyle,reading,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,portsmouth,swansea-town,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-18,queens-park-rangers,southend-united,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,new-brompton,exeter-city,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,luton-town,charlton-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,merthyr-town,brentford,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,millwall-athletic,aberdare-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,newport-county,brighton-and-hove-albion,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,northampton-town,bristol-rovers,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,norwich-city,swansea-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,plymouth-argyle,southend-united,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,portsmouth,reading,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-03-25,queens-park-rangers,southampton,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,merthyr-town,bristol-rovers,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,millwall-athletic,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,newport-county,aberdare-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,northampton-town,brentford,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,norwich-city,charlton-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,plymouth-argyle,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,portsmouth,new-brompton,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-01,queens-park-rangers,luton-town,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,merthyr-town,charlton-athletic,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,millwall-athletic,exeter-city,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,newport-county,brentford,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,northampton-town,aberdare-athletic,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,norwich-city,brighton-and-hove-albion,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,plymouth-argyle,bristol-rovers,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,portsmouth,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-08,queens-park-rangers,new-brompton,1,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,merthyr-town,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,millwall-athletic,charlton-athletic,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,newport-county,bristol-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,northampton-town,brighton-and-hove-albion,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,norwich-city,aberdare-athletic,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,plymouth-argyle,brentford,4,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,portsmouth,southampton,0,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,queens-park-rangers,reading,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,southend-united,new-brompton,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-15,swansea-town,luton-town,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,newport-county,new-brompton,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,northampton-town,luton-town,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,norwich-city,brentford,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,plymouth-argyle,aberdare-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,portsmouth,brighton-and-hove-albion,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,queens-park-rangers,bristol-rovers,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,reading,charlton-athletic,1,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,southampton,exeter-city,2,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,southend-united,merthyr-town,2,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-22,swansea-town,millwall-athletic,3,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,newport-county,luton-town,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,northampton-town,new-brompton,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,norwich-city,bristol-rovers,0,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,plymouth-argyle,brighton-and-hove-albion,3,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,portsmouth,aberdare-athletic,2,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,queens-park-rangers,brentford,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,reading,exeter-city,0,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,southampton,charlton-athletic,6,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,southend-united,millwall-athletic,1,1,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
+1922-04-29,swansea-town,merthyr-town,3,2,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-25)"
