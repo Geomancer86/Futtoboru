@@ -920,6 +920,18 @@ public final class ScreenshotTour extends Futtoboru {
         if (button == null) {
             return false;
         }
+        // QOL2 after-tour: a button below the fold (the preview's follow row) is scrolled into view first; a touch at
+        // its clipped place hit nothing and the watch stops failed
+        for (com.badlogic.gdx.scenes.scene2d.Actor a = button.getParent(); a != null; a = a.getParent()) {
+            if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) {
+                com.badlogic.gdx.scenes.scene2d.ui.ScrollPane pane = (com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) a;
+                Vector2 in = button.localToActorCoordinates(pane.getActor(), new Vector2());
+                pane.scrollTo(in.x, in.y, button.getWidth(), button.getHeight());
+                pane.updateVisualScroll();
+                pane.invalidate();
+                pane.validate();
+            }
+        }
         Vector2 at = button.localToStageCoordinates(new Vector2(button.getWidth() / 2f, button.getHeight() / 2f));
         stage.stageToScreenCoordinates(at);
         stage.touchDown((int) at.x, (int) at.y, 0, 0);
