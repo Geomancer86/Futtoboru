@@ -22,6 +22,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
+| W-10b (WS ready 5 Dec): hazards — fraud reader (auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | BOOK3PRO | `b3/W-10b` | 2026-12-05 |
+| GEN-WAR (WS ready 5 Dec, D65): generated squads for wartime 1915-19 history and 1938-39 | BOOK3PRO | `b3/GEN-WAR` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | SEASON-DEC gameplay + QoL season: plan to 15 Dec (WS) / 23 Dec (B3), PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | Research track (D42/D61): research PM folds R-lanes into `research`; holding (free sources exhausted for the shipped packs) | WORKSTATION | `research` | 2026-12-01 |
@@ -35,9 +37,7 @@ Plan of record stays [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (o
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | RAT-E9 | Division level in ratings from evidence: input or pool split (1898-99 hand review, finding B) | Sonnet | after the 1892-93 pilot review (D62 Q3); `design/RATINGS_FROM_EVIDENCE.md` §9 |
-| W-10b | Hazards: fraud reader (needs an auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | Sonnet | `design/WORLD_SETTINGS.md` §5; W-10 merge notes |
 | PACK-89 | Scotland 1890-91 pack: the ~19 staged non-founder Scottish clubs (Queen's Park, Hibernian...) without a league | Opus | design choice: league-less clubs in the start world (shifts goldens) |
-| GEN-WAR | Generated squads for wartime 1915-19 history and 1938-39 (squad entries missing) | Sonnet | D65 rule; research list in its R-786 report |
 | Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
