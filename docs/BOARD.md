@@ -32,7 +32,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-| REF-02: real match officials 1888+ as history (R-789: 136 officials, kinds match_official + official_season), shown on season history and Person pages; played matches keep the REF-01 pool | WORKSTATION | `ws/REF-02` | 2026-12-05 |
 | PACK-98: season-1898-99 start pack (build_start_pack.py) to L2, follow-on 1894-98 as history, New Game offers 1898-99 | WORKSTATION | `ws/PACK-98` | 2026-12-05 |
 | GEN-GROUNDS: generated ground fill by rule for the last 1894-98 gaps (Burton W, Rotherham T, Walsall) | WORKSTATION | `ws/GEN-GROUNDS` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
