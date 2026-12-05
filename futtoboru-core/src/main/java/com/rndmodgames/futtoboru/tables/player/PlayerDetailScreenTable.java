@@ -294,6 +294,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(new WrapLabel(currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
                 : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey()))).left();
         infoTable.row();
+        addRatingBasisRow(infoTable);
 
         // G-01: his place on his club's team sheet
         com.rndmodgames.futtoboru.data.Club sheetClub = squadOf(currentPlayer);
@@ -546,6 +547,24 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(known ? new WrapLabel(LanguageModLoader.getValue(
                 com.rndmodgames.futtoboru.engine.discipline.Temperament.wordKey(currentPlayer)))
                 : Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        infoTable.row();
+    }
+
+    /** RAT-E8 (D46): where his rating comes from, and how sure the club is (another club's man: only the public facts). */
+    private void addRatingBasisRow(VisTable infoTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        boolean own = save == null || com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer);
+        RatingBasisLine.Line line = RatingBasisLine.of(currentPlayer.getRatingBasis(), own);
+        if (line == null) {
+            return;
+        }
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_rating_basis"))).left().width(UiTheme.size("col.label"));
+        if (line.stars() == null) {
+            infoTable.add(new WrapLabel(line.text())).left();
+        } else {
+            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(line.text(), line.stars(),
+                    null, false)).left();
+        }
         infoTable.row();
     }
 

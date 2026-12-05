@@ -355,7 +355,10 @@ public class GameData {
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
-                "str!");
+                "str!", "evidence", "obj:squad_evidence");
+        // RAT-E8: the counted facts behind an R, shown on the man's page as its "why" line
+        spec("squad_evidence", "leagueApps", "int", "leagueGoals", "int", "cupApps", "int", "caps", "int", "captain", "bool",
+                "honours", "strs");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
         // FUT-03 IQ-03: a sourced football sense value (most are placeholders per D30 until research gives evidence)
@@ -806,7 +809,8 @@ public class GameData {
             }
             out.put(person, new SquadRating(hasTier ? Integer.valueOf(tier.asInt()) : null,
                     hasR ? Double.valueOf(r.asDouble()) : null,
-                    c != null && c.isNumber() ? Double.valueOf(c.asDouble()) : null, roles));
+                    c != null && c.isNumber() ? Double.valueOf(c.asDouble()) : null, roles,
+                    evidenceOf(e.getValue().get("evidence"))));
         }
         return out;
     }
@@ -819,7 +823,12 @@ public class GameData {
      * @param handTier the hand tier, or null
      * @param r        the evidence percentile, or null
      */
-    public record SquadRating(Integer handTier, Double r, Double confidence, List<String> roles) {
+    public record SquadRating(Integer handTier, Double r, Double confidence, List<String> roles, Evidence evidence) {
+        /** RAT-E4: an entry without counted facts */
+        public SquadRating(Integer handTier, Double r, Double confidence, List<String> roles) {
+            this(handTier, r, confidence, roles, null);
+        }
+
         /** RAT-01: a hand entry */
         public SquadRating(int tier, List<String> roles) {
             this(tier, null, null, roles);
@@ -835,6 +844,23 @@ public class GameData {
             return handTier != null ? handTier
                     : com.rndmodgames.futtoboru.system.generators.RatingProfile.tierOf(r == null ? 0 : r);
         }
+    }
+
+    /** RAT-E8: the counted facts behind an R (null = not recorded; the page omits zeros) */
+    public record Evidence(Integer leagueApps, Integer leagueGoals, Integer cupApps, Integer caps, boolean captain) {
+    }
+
+    private static Evidence evidenceOf(JsonValue v) {
+        if (v == null || !v.isObject()) {
+            return null;
+        }
+        return new Evidence(intOf(v, "leagueApps"), intOf(v, "leagueGoals"), intOf(v, "cupApps"), intOf(v, "caps"),
+                v.getBoolean("captain", false));
+    }
+
+    private static Integer intOf(JsonValue v, String name) {
+        JsonValue x = v.get(name);
+        return x != null && x.isNumber() ? Integer.valueOf(x.asInt()) : null;
     }
 
     /** E-01: a squad's sourced dribbling values by canonical person id (most players have none: derived). */

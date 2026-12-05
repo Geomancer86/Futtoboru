@@ -955,6 +955,18 @@ public class DatabaseLoader {
         return out;
     }
 
+    /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
+    public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
+        if (!rating.continuous()) {
+            return com.rndmodgames.futtoboru.data.RatingBasis.hand();
+        }
+        GameData.Evidence ev = rating.evidence();
+        return new com.rndmodgames.futtoboru.data.RatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.Kind.EVIDENCE,
+                rating.r(), rating.confidence(), ev == null ? null : ev.leagueApps(),
+                ev == null ? null : ev.leagueGoals(), ev == null ? null : ev.cupApps(), ev == null ? null : ev.caps(),
+                ev != null && ev.captain());
+    }
+
     /**
      * GD-PACK2: false when the man's moves involve {@code club} but he is registered for the other club on {@code day}
      * (no moves, or a squad of a third club: true).
@@ -1101,6 +1113,7 @@ public class DatabaseLoader {
                 }
                 if (rating != null) {
                     ratedMen.put(player, personId);
+                    player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
                 }
                 if (rating == null && evidencePack) {
                     priorMen.put(player, personId); // RAT-E5: the c = 0 prior, once positions are filled
@@ -1147,6 +1160,7 @@ public class DatabaseLoader {
                     Player p = e.getKey();
                     double r = com.rndmodgames.futtoboru.system.generators.RatingProfile.priorR(
                             lineR.get(p.getPosition()), amateur);
+                    p.setRatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.prior(r));
                     DataRecord personRecord = data.get(GameData.PERSON, e.getValue());
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.applyContinuous(p, p.getPosition(), r,
                             com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
