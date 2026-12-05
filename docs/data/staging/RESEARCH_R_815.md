@@ -14,3 +14,10 @@ Dates of most Paraguayan and Peruvian rows; all Bolivian results; Peruvian/Boliv
 
 ## Next
 Chile Challenge Cup 1896 as a cup edition (needs the asifuch.cl / memoriachilena sources); Peru 1913 and Paraguay 1907 (second seasons); La Paz 1915.
+
+## Fold (R-815, 2026-12-05)
+- `incoming/R-815/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

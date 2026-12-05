@@ -98,14 +98,16 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 
 
 LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "uruguayan-primera-division": "_uruguay",
-                 "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio"}
+                 "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
+                 "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "la-paz-football-association-championship": "_bolivia"}
 
 
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     """(competition, file suffix) per League of a season: from the season.json editions, else the fallback dict."""
     comps = {e.get("competition") for e in (sj or {}).get("editions") or [] if isinstance(e, dict)}
     latam = [(c, x) for c, x in LATAM_LEAGUES.items() if c in comps]
-    if latam:
+    if latam and len(season) == 4:  # calendar-year seasons only: a split season (England, Mexico 1902-03) gates England
         # PACKS_ROADMAP item 3 (Argentina 1893, D43) and the LATAM first seasons (producer 5 Dec): calendar-year
         # seasons, one League per country, files results_<YYYY>_<country>.csv
         return latam
