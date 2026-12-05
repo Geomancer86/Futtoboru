@@ -23,7 +23,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 
 **Producer 5 Dec: performance is not a goal** (slow New Game/Continue is fine): no speed or memory-trim lanes; fix only real freezes.
 
-**Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 (id block 80,000-89,999, research note 5 Dec) promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
+**Season 3 pack "Over the Border" 1890-91 (after 9 Dec, levers allowed):** PACK-90 (id block 810,000-819,999 reserved by ID-SPACE; `tools/data/validate.free_block()` hands out pack blocks) promote staging to `season-1890-91` + FA Cup qualifying research; SCOT-PRO "Scotch professors" lever (AI too); VOTE-91 June 1891 penalty vote scene; CARRY-90 carry-on career; RULE-90 G3 readers to 100%. Scotland and Ireland AI-run (D58 rails), follow-on only on 23 Dec.
 
 Older leftovers:
 | Card | What | Model | Needs / source |
