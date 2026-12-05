@@ -76,6 +76,16 @@ public class CandidatesScreenTable extends VisTable {
         this.currentClub = club;
     }
 
+    /** QOL2-U8: the width of the detail panel at the right, and of each list column (all fixed, so UiFit may shrink them) */
+    static final float PANEL_W = 330f;
+    /** marker, name, age, position, trainer, committee, tipped by, action */
+    private static final float[] COL_W = { 40f, 110f, 30f, 70f, 160f, 70f, 60f, 84f };
+
+    /** QOL2-U8: the "?" help block is open */
+    private boolean helpOpen;
+    /** QOL2-U8: the full report of the man in the panel is open */
+    private boolean reportOpen;
+
     public void updateDynamicComponents() {
         this.clear();
         SaveGame save = game.getSession().getGame();
@@ -96,17 +106,34 @@ public class CandidatesScreenTable extends VisTable {
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
 
-        VisLabel hint = new WrapLabel(text("candidates_hint"));
-        hint.setWrap(true);
-        hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).row();
-        VisLabel pickHint = new WrapLabel(text("candidates_pick_hint"));
-        pickHint.setWrap(true);
-        pickHint.setColor(UiTheme.color("text.muted"));
-        this.add(pickHint).left().width(UiTheme.size("text.wrap")).row();
-        // QOL-CANDIDATES-HELP: what this is, our pick and the next step (filled once the rows are built)
-        VisTable help = new VisTable(true);
-        this.add(help).left().padBottom(UiTheme.space("sm")).row();
+        // QOL2-U8: one line of intro and a "?" that opens the rest
+        VisTable intro = new VisTable(true);
+        VisLabel line = new WrapLabel(text("u8_intro"));
+        line.setColor(UiTheme.color("text.muted"));
+        intro.add(line).left();
+        VisTextButton help = new VisTextButton(text("u8_help_toggle"));
+        help.setName("u8-help");
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(help, "u8_help_tip");
+        help.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                helpOpen = !helpOpen;
+                updateDynamicComponents();
+            }
+        });
+        intro.add(help).left();
+        this.add(intro).left().row();
+        if (helpOpen) {
+            for (String key : new String[] { "candidates_hint", "candidates_pick_hint", "candidates_help_what" }) {
+                VisLabel more = new WrapLabel(text(key));
+                more.setWrap(true);
+                more.setColor(UiTheme.color("text.muted"));
+                this.add(more).left().width(UiTheme.size("text.wrap")).row();
+            }
+        }
+        // the next step: our pick and what to do (filled once the rows are built)
+        VisTable coach = new VisTable(true);
+        this.add(coach).left().padBottom(UiTheme.space("sm")).row();
 
         VisTable top = new VisTable(true);
         top.add(new WrapLabel(text("candidates_region"))).left();
@@ -140,9 +167,7 @@ public class CandidatesScreenTable extends VisTable {
         shortlist.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (game.getGameEngine() != null && game.getGameEngine().getMainMenuManager() != null) {
-                    game.getGameEngine().getMainMenuManager().setActiveMainScreen(GameScreenId.SHORTLIST);
-                }
+                openShortlist();
             }
         });
         top.add(shortlist).left().padLeft(UiTheme.space("lg"));
@@ -161,40 +186,56 @@ public class CandidatesScreenTable extends VisTable {
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
 
-        VisTable content = new VisTable(true);
-        Candidate open = null;
-        for (Candidate c : men) {
-            if (c.getPlayer() != null && selected != null && selected.equals(c.getPlayer().getId())) {
-                open = c;
+        LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
+        List<Row> shown = buildRows(save, men, today);
+        coach.add(CandidateHelp.coach(verdictRows)).left();
+
+        // the man in the panel: the one clicked, else our pick, else the first of the list
+        Row open = null;
+        for (Row r : shown) {
+            if (selected != null && selected.equals(r.c().getPlayer().getId())) {
+                open = r;
             }
         }
-        if (open != null && open.getPlayer().getPerson() != null) {
-            Person person = open.getPlayer().getPerson();
-            content.add(PerceptionCard.card(game.getSession(), person.getName() + " " + person.getLastname(),
-                    open.getPlayer(), Perception.report(save, open.getPlayer(), open, game.random()),
-                    this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
+        if (open == null && !shown.isEmpty()) {
+            Row pick = CandidateHelp.pick(shown);
+            open = pick != null ? pick : shown.get(0);
         }
-        for (Candidate c : men) {
-            if (c.getPlayer() != null && comparing != null && comparing.equals(c.getPlayer().getId())) {
-                VisTable cmp = CompareCard.card(game, save, currentClub, c.getPlayer(), () -> {
-                    comparing = null;
-                    updateDynamicComponents();
-                });
-                if (cmp != null) {
-                    content.add(cmp).left().padBottom(UiTheme.space("lg")).row();
-                }
+        VisTable list = new VisTable(true);
+        if (open != null && comparing != null && comparing.equals(open.c().getPlayer().getId())) {
+            // PT-C04b: the Compare card of the man in the panel, above the list (it is wider than the panel)
+            VisTable cmp = CompareCard.card(game, save, currentClub, open.c().getPlayer(), () -> {
+                comparing = null;
+                updateDynamicComponents();
+            });
+            if (cmp != null) {
+                list.add(cmp).left().padBottom(UiTheme.space("lg")).row();
             }
         }
-        buildRows(save, men);
-        help.add(CandidateHelp.panel(verdictRows)).left();
-        content.add(rows).left().top();
-        UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
-        VisScrollPane scroll = UiScroll.vertical(content);
+        list.add(rows).left().top();
+        UiFit.fit(list); // QOL2-U2: the columns shrink to the viewport, never outside it
+        VisScrollPane scroll = UiScroll.vertical(list);
         UiFit.open(scroll);
-        this.add(scroll).grow().row();
+        VisTable body = new VisTable(true);
+        body.add(scroll).grow().top();
+        if (open != null) {
+            VisTable panel = detail(save, open, today);
+            panel.setName("cand-panel");
+            VisScrollPane side = UiScroll.vertical(panel);
+            UiFit.open(side);
+            body.add(side).width(PANEL_W).growY().top();
+        }
+        UiFit.fit(body);
+        this.add(body).grow().row();
         scroll.invalidateHierarchy(); // PT-E05: the content was refilled, the pane measures it again
         scroll.layout();
         this.align(Align.top);
+    }
+
+    private void openShortlist() {
+        if (game.getGameEngine() != null && game.getGameEngine().getMainMenuManager() != null) {
+            game.getGameEngine().getMainMenuManager().setActiveMainScreen(GameScreenId.SHORTLIST);
+        }
     }
 
     /** One man of the list with the staff's verdict. */
@@ -205,8 +246,37 @@ public class CandidatesScreenTable extends VisTable {
     /** QOL-CANDIDATES-HELP: the verdicts of the last build, for the help block */
     private List<Row> verdictRows = new ArrayList<>();
 
-    private void buildRows(SaveGame save, List<Candidate> men) {
+    /** QOL2-U8: a label on one line, cut with "..." when the column is narrower than its text */
+    private static VisLabel oneLine(String text) {
+        VisLabel l = new WrapLabel(text);
+        l.setEllipsis(true);
+        return l;
+    }
+
+    /** QOL2-U8: a click on a (non-button) cell of a row opens that man in the panel */
+    private void clickToOpen(Actor cell, Player p) {
+        cell.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
+        cell.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                if (p.getId() != null && !p.getId().equals(selected)) {
+                    reportOpen = false;
+                    comparing = null;
+                }
+                selected = p.getId();
+                updateDynamicComponents();
+            }
+        });
+    }
+
+    private <T extends Actor> void put(T cell, int col) {
+        rows.add(cell).left().top().width(COL_W[col]);
+    }
+
+    /** @return the men in the order shown; the rows (one line each) are in {@link #rows} */
+    private List<Row> buildRows(SaveGame save, List<Candidate> men, LocalDateTime today) {
         rows.clear();
+        rows.setName("cand-rows");
         verdictRows = new ArrayList<>();
         String[] headers = { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                 "candidates_col_position", "candidates_col_trainer", "candidates_col_committee",
@@ -217,14 +287,16 @@ public class CandidatesScreenTable extends VisTable {
         for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
             // PT-C04s: a click on a heading sorts by it, a second click reverses
-            rows.add(controls.heading(headers[h], sorts[h], this::updateDynamicComponents)).left();
+            VisLabel head = controls.heading(headers[h], sorts[h], this::updateDynamicComponents);
+            head.setEllipsis(true);
+            put(head, h);
         }
         rows.row();
+        List<Row> list = new ArrayList<>();
         if (men.isEmpty()) {
             rows.add(new WrapLabel(text("candidates_empty"))).colspan(headers.length).left();
-            return;
+            return list;
         }
-        LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
         List<CandidateListData.Item<Row>> items = new ArrayList<>();
         verdictRows = verdicts(game, currentClub, save, men, today);
         Row pick = CandidateHelp.pick(verdictRows);
@@ -235,131 +307,73 @@ public class CandidatesScreenTable extends VisTable {
                     r.v().trainer().level(), r.v().score(), r.v().committee().wage().ordinal(),
                     r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured()));
         }
-        List<Row> list = new ArrayList<>();
         for (CandidateListData.Item<Row> i : CandidateListData.apply(items, controls.column(),
                 controls.descending(), controls.filter())) {
             list.add(i.ref());
         }
         if (list.isEmpty() && controls.filtering()) {
             rows.add(new WrapLabel(text("candidates_filter_none"))).colspan(headers.length).left();
-            return;
+            return list;
         }
+        Long open = selected;
         for (Row r : list) {
             Candidate c = r.c();
             Player p = c.getPlayer();
             Person person = p.getPerson();
             CandidateOpinions.Verdict v = r.v();
-            VisTable rec = new VisTable();
-            if (v.recommended()) {
-                VisLabel mark = new WrapLabel(text("candidates_recommended"));
-                mark.setColor(UiTheme.color("state.positive"));
-                rec.add(mark).left().row();
-            }
-            if (r == pick) {
-                VisLabel best = new WrapLabel(text("candidates_best"));
-                best.setColor(UiTheme.color("accent"));
-                rec.add(best).left();
-            }
-            rows.add(rec).left().top().minWidth(UiTheme.size("col.label"));
-            // name, with where he comes from and plays on a dim line under it
-            VisTable who = new VisTable();
-            // QOL-PLAYERLINK: the name opens his detail page; a small "Report" button opens the inline report
-            VisLabel name = PlayerLink.to(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
-                    p, person.getName() + " " + person.getLastname());
-            if (p.getId() != null && p.getId().equals(selected)) {
+            // the marker: our pick, or recommended
+            VisLabel mark = oneLine(r == pick ? "*" : v.recommended() ? "+" : "");
+            mark.setColor(UiTheme.color(r == pick ? "accent" : "state.positive"));
+            clickToOpen(mark, p);
+            put(mark, 0);
+            VisLabel name = oneLine(person.getName() + " " + person.getLastname());
+            if (open != null && open.equals(p.getId())) {
                 name.setColor(UiTheme.color("accent"));
             }
-            VisTextButton report = new VisTextButton(text("candidates_report"));
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(report, "tip_ux_candidates_report");
-            report.addListener(new ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, Actor actor) {
-                    selected = p.getId() != null && p.getId().equals(selected) ? null : p.getId();
-                    updateDynamicComponents();
-                }
-            });
-            VisTable nameLine = new VisTable();
-            nameLine.add(name).left().padRight(UiTheme.space("sm"));
-            nameLine.add(report).left();
-            who.add(nameLine).left().row();
-            String plays = c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
-            VisLabel where = new WrapLabel(origin(c, person) + " - " + plays);
-            where.setWrap(true);
-            where.setColor(UiTheme.color("text.secondary"));
-            who.add(where).left().width(UiTheme.size("col.wide")).row();
-            // REC-READ: why he is in the list and the next step (Add, then watch, try, offer from the Shortlist)
-            boolean onList = r.entry() != null && r.entry().isListed();
-            RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, onList, today));
-            VisLabel step = new WrapLabel(RecruitmentSteps.line(
-                    RecruitmentSteps.whyCandidateKey(v.recommended(), r.favoured(), v.tipped()), next));
-            step.setWrap(true);
-            step.setName("rec-read-step");
-            step.setColor(UiTheme.color("text.secondary"));
-            who.add(step).left().width(UiTheme.size("col.wide")).row();
-            rows.add(who).left().top().minWidth(UiTheme.size("col.wide"));
-            rows.add(new WrapLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-"))
-                    .left().top();
-            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
-                    .left().top();
-            // PT-C04: what the trainer thinks (level, how sure, period words)
-            // PT1-04: his level in strong type, then how sure and his words, then the word and stars per area (as
-            // precise as the trainer's own view), then each judge
+            name.setName("cand-row");
+            clickToOpen(name, p);
+            put(name, 1);
+            VisLabel age = oneLine(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-");
+            clickToOpen(age, p);
+            put(age, 2);
+            VisLabel pos = oneLine(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown"));
+            clickToOpen(pos, p);
+            put(pos, 3);
+            // PT-C04: the trainer's word and its stars (D46: as sure as his own view)
             VisTable trainer = new VisTable();
             if (v.trainer().seen()) {
-                boolean keeperMan = p.getPosition() == Position.GOALKEEPER;
-                // D46: the level in strong type with its stars, as sure as the trainer's own view
-                VisTable level = new VisTable();
-                level.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left()
-                        .padRight(UiTheme.space("xs"));
-                level.add(PerceptionCard.stars(CandidateSourcesText.levelStars(
-                        CandidateOpinions.trainerRanges(r.report()), keeperMan))).left();
-                trainer.add(level).left().row();
-                VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
-                detail.setWrap(true);
-                trainer.add(detail).left().width(UiTheme.size("col.candidate.trainer")).row();
                 boolean keeper = p.getPosition() == Position.GOALKEEPER;
-                trainer.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
-                        .padTop(UiTheme.space("xxs")).row();
+                VisLabel word = oneLine(CandidateSourcesText.trainerLevel(v.trainer()));
+                word.setColor(UiTheme.color("text.primary"));
+                trainer.add(word).left().growX().padRight(UiTheme.space("xs"));
+                trainer.add(PerceptionCard.stars(CandidateSourcesText.levelStars(
+                        CandidateOpinions.trainerRanges(r.report()), keeper))).left();
             } else {
-                VisLabel unseen = new WrapLabel(CandidateSourcesText.trainerLevel(v.trainer()));
+                VisLabel unseen = oneLine(CandidateSourcesText.trainerLevel(v.trainer()));
                 unseen.setColor(UiTheme.color("text.muted"));
-                trainer.add(unseen).left().row();
+                trainer.add(unseen).left().growX();
             }
-            // D46: each judge's words, his stars under them (as sure as his own view)
-            for (CandidateOpinions.Judge j : r.judges()) {
-                VisLabel said = new WrapLabel(CandidateSourcesText.judgeLine(j));
-                said.setWrap(true);
-                trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).padTop(UiTheme.space("xxs")).row();
-                trainer.add(PerceptionCard.stars(CandidateSourcesText.judgeStars(j))).left().row();
-            }
-            String doubt = CandidateSourcesText.disagreeLine(r.judges());
-            if (!doubt.isEmpty()) {
-                VisLabel said = new WrapLabel(doubt);
-                said.setWrap(true);
-                trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).row();
-            }
-            rows.add(trainer).left().top().width(UiTheme.size("col.candidate.trainer"));
-            // what the committee favours
-            VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
-                    + (r.favoured() ? "\n" + text("opinion_favours") : ""));
-            committee.setWrap(true);
-            if (v.committee().wage() == CandidateOpinions.Wage.OVER) {
-                committee.setColor(UiTheme.color("state.warning"));
-            }
-            // TEST-01: narrower committee column and the actions stacked (the row ran 50 px past a 1280x720 window)
-            rows.add(committee).left().top().width(UiTheme.size("col.label"));
+            clickToOpen(trainer, p);
+            put(trainer, 4);
+            // what the committee makes of him, in one word
+            VisLabel committee = oneLine(r.favoured() ? text("u8_favoured") : committeeWord(v.committee()));
+            committee.setColor(UiTheme.color(v.committee().wage() == CandidateOpinions.Wage.OVER ? "state.warning"
+                    : r.favoured() ? "state.positive" : "text.secondary"));
+            clickToOpen(committee, p);
+            put(committee, 5);
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
-            VisLabel tip = new WrapLabel(v.tipped() ? CandidateSourcesText.suggestedBy(entry)
+            VisLabel tip = oneLine(v.tipped() && entry != null ? CandidateSourcesText.suggestedBy(entry)
                     : text("candidates_no_tip"));
-            tip.setWrap(true);
-            rows.add(tip).left().top().width(UiTheme.size("col.long"));
-            // R-05: on the shortlist, or Add; PT-C04b: Compare
-            VisTable actions = new VisTable(true);
+            tip.setColor(UiTheme.color("text.secondary"));
+            clickToOpen(tip, p);
+            put(tip, 6);
+            // R-05: on the shortlist, or the one primary action, Add
             if (entry != null && entry.isListed()) {
-                VisLabel listed = new WrapLabel(text("candidates_listed"));
+                VisLabel listed = oneLine(text("u8_on_list"));
                 listed.setColor(UiTheme.color("text.secondary"));
-                actions.add(listed).left();
+                clickToOpen(listed, p);
+                put(listed, 7);
             } else {
                 VisTextButton add = new VisTextButton(text("candidates_add"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(add, "tip_ux_candidates_add");
@@ -370,18 +384,142 @@ public class CandidatesScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
-                actions.add(add).left();
+                rows.add(add).left().top().width(COL_W[7]);
             }
-            actions.row();
-            actions.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left();
-            actions.row();
-            actions.add(CompareCard.button(() -> {
-                comparing = p.getId() != null && p.getId().equals(comparing) ? null : p.getId();
-                updateDynamicComponents();
-            })).left();
-            UiFit.pinRight(rows.add(actions).top());
             rows.row();
         }
+        return list;
+    }
+
+    /** by {@code CandidateOpinions.Wage} ordinal: AMATEUR, WITHIN, OVER */
+    private static final String[] WAGE_WORDS = { "u8_wage_amateur", "u8_wage_within", "u8_wage_over" };
+
+    /** QOL2-U8: the committee's view of his wage in one word (Amateur, Within, Over) */
+    static String committeeWord(CandidateOpinions.Favour f) {
+        return text(WAGE_WORDS[f.wage().ordinal()]);
+    }
+
+    /** QOL2-U8: the right panel: the full views of one man and the secondary actions */
+    private VisTable detail(SaveGame save, Row r, LocalDateTime today) {
+        Candidate c = r.c();
+        Player p = c.getPlayer();
+        Person person = p.getPerson();
+        CandidateOpinions.Verdict v = r.v();
+        float inner = PANEL_W - 2 * UiTheme.space("sm") - 20f;
+        VisTable t = Cards.card();
+        // who he is
+        VisLabel head = PlayerLink.to(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
+                p, person.getName() + " " + person.getLastname());
+        head.setColor(UiTheme.color("accent"));
+        t.add(head).left().width(inner).row();
+        String plays = c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
+        VisLabel where = new WrapLabel(origin(c, person) + " - " + plays);
+        where.setWrap(true);
+        where.setColor(UiTheme.color("text.secondary"));
+        t.add(where).left().width(inner).row();
+        // REC-READ: why he is in the list and the next step
+        boolean onList = r.entry() != null && r.entry().isListed();
+        RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, onList, today));
+        VisLabel step = new WrapLabel(RecruitmentSteps.line(
+                RecruitmentSteps.whyCandidateKey(v.recommended(), r.favoured(), v.tipped()), next));
+        step.setWrap(true);
+        step.setName("rec-read-step");
+        step.setColor(UiTheme.color("text.secondary"));
+        t.add(step).left().width(inner).padTop(UiTheme.space("xs")).row();
+        // the trainer
+        t.add(panelHead("candidates_col_trainer")).left().padTop(UiTheme.space("sm")).row();
+        boolean keeper = p.getPosition() == Position.GOALKEEPER;
+        if (v.trainer().seen()) {
+            VisTable level = new VisTable();
+            level.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left()
+                    .padRight(UiTheme.space("xs"));
+            level.add(PerceptionCard.stars(CandidateSourcesText.levelStars(
+                    CandidateOpinions.trainerRanges(r.report()), keeper))).left();
+            t.add(level).left().row();
+            VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
+            detail.setWrap(true);
+            t.add(detail).left().width(inner).row();
+            t.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
+                    .padTop(UiTheme.space("xxs")).row();
+        } else {
+            VisLabel unseen = new WrapLabel(CandidateSourcesText.trainerLevel(v.trainer()));
+            unseen.setColor(UiTheme.color("text.muted"));
+            t.add(unseen).left().row();
+        }
+        // the secretary's hearsay: each judge's words, his stars under them
+        if (!r.judges().isEmpty()) {
+            t.add(panelHead("u8_col_secretary")).left().padTop(UiTheme.space("sm")).row();
+        }
+        for (CandidateOpinions.Judge j : r.judges()) {
+            VisLabel said = new WrapLabel(CandidateSourcesText.judgeLine(j));
+            said.setWrap(true);
+            t.add(said).left().width(inner).padTop(UiTheme.space("xxs")).row();
+            t.add(PerceptionCard.stars(CandidateSourcesText.judgeStars(j))).left().row();
+        }
+        String doubt = CandidateSourcesText.disagreeLine(r.judges());
+        if (!doubt.isEmpty()) {
+            VisLabel said = new WrapLabel(doubt);
+            said.setWrap(true);
+            t.add(said).left().width(inner).row();
+        }
+        // the committee
+        t.add(panelHead("candidates_col_committee")).left().padTop(UiTheme.space("sm")).row();
+        VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
+                + (r.favoured() ? "\n" + text("opinion_favours") : ""));
+        committee.setWrap(true);
+        if (v.committee().wage() == CandidateOpinions.Wage.OVER) {
+            committee.setColor(UiTheme.color("state.warning"));
+        }
+        t.add(committee).left().width(inner).row();
+        // who tipped him
+        if (v.tipped() && r.entry() != null) {
+            t.add(panelHead("candidates_col_tip")).left().padTop(UiTheme.space("sm")).row();
+            VisLabel tip = new WrapLabel(CandidateSourcesText.suggestedBy(r.entry()));
+            tip.setWrap(true);
+            t.add(tip).left().width(inner).row();
+        }
+        // the secondary actions: Report, Offer (once he is listed), Compare, trial
+        VisTable actions = new VisTable(true);
+        VisTextButton report = new VisTextButton(text("candidates_report"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(report, "tip_ux_candidates_report");
+        report.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                selected = p.getId();
+                reportOpen = !reportOpen;
+                updateDynamicComponents();
+            }
+        });
+        actions.add(report).left();
+        if (onList) {
+            VisTextButton offer = new VisTextButton(text("signing_offer"));
+            offer.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    openShortlist();
+                }
+            });
+            actions.add(offer).left();
+        }
+        actions.add(CompareCard.button(() -> {
+            selected = p.getId();
+            comparing = p.getId().equals(comparing) ? null : p.getId();
+            updateDynamicComponents();
+        })).left();
+        t.add(actions).left().padTop(UiTheme.space("sm")).row();
+        t.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left()
+                .padTop(UiTheme.space("xs")).row();
+        if (reportOpen) {
+            t.add(PerceptionCard.card(game.getSession(), person.getName() + " " + person.getLastname(), p,
+                    r.report(), this::updateDynamicComponents)).left().padTop(UiTheme.space("sm")).row();
+        }
+        return t;
+    }
+
+    private static VisLabel panelHead(String key) {
+        VisLabel l = new WrapLabel(text(key));
+        l.setColor(UiTheme.color("text.heading"));
+        return l;
     }
 
     /** PT-C04: the trainer's and committee's view of every man, and the recommended picks. */
@@ -439,7 +577,8 @@ public class CandidatesScreenTable extends VisTable {
     /** "Ireland, came over aged 6 (Mill hand)": birth country, arrival, backstory. */
     static String origin(Candidate c, Person person) {
         String country = person.getCountry() != null ? person.getCountry().getCommonName() : "-";
-        String born = c.getArrivedAge() != null
+        // QOL2-U8: an age of 0 (or less) is "not known", not "came over aged 0"
+        String born = c.getArrivedAge() != null && c.getArrivedAge() > 0
                 ? LanguageModLoader.format("candidates_came_over", country, c.getArrivedAge())
                 : country;
         if (c.getOrigin() == null) {
