@@ -1046,6 +1046,37 @@
     ]
   },
   {
+    "id": "league-1905-second-division-twenty",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1905-06-01",
+    "effective": "1905-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 20
+      }
+    ],
+    "message": {
+      "key": "era.league-1905-second-division-twenty"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "PACK-92b. The Second Division has 20 members from 1905-06 (the season page final table); the day of the enlargement is a month placeholder. Needed by the staged-season size check now that core has league.secondDivisionClubs. PACK-05 moves it to core for the 1905-06 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
+  },
+  {
     "id": "ifab-1907-offside-own-half",
     "kind": "rule",
     "authority": "ifab",

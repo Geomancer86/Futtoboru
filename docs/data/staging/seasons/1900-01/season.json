@@ -105,7 +105,17 @@
         "royal-arsenal",
         "blackburn-rovers",
         "tottenham-hotspur",
-        "preston-north-end"
+        "preston-north-end",
+        "walsall",
+        "darwen",
+        "crewe-alexandra",
+        "glossop-north-end",
+        "bristol-city",
+        "grimsby-town",
+        "burslem-port-vale",
+        "luton-town",
+        "portsmouth",
+        "west-ham-united"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
@@ -126,7 +136,7 @@
         ],
         "notes": "Qualifying rounds: preliminary round Sat 1900-09-22 and five qualifying rounds (6 Oct, 20 Oct, 3 Nov, 17 Nov, 8 Dec), then a new intermediate round on 5 Jan 1901 (replays 9 and 14 Jan) before round 1 proper. Proper rounds: intermediate round Sat 1901-01-05, R1 proper Sat 1901-02-09 (replay 02-13), R2 02-23 (replay 02-27), R3 03-23 (replays 03-27), SF 04-06 (Tottenham v West Bromwich Albion moved to 04-08; Sheffield United v Aston Villa drew and replayed 04-11), F 04-20 (replay 04-27 at Burnden Park, Bolton)."
       },
-      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17). PACK-05: walsall, darwen, crewe-alexandra, glossop-north-end, bristol-city, grimsby-town, burslem-port-vale, luton-town, portsmouth, west-ham-united added to the participants: they play in the proper rounds of the results (docs/data/facup_1900-01.csv)."
     }
   ],
   "calendar": {

@@ -106,7 +106,16 @@
         "northampton-town",
         "sheffield-united",
         "glossop-north-end",
-        "nottingham-forest"
+        "nottingham-forest",
+        "chesterfield-town",
+        "new-brompton",
+        "newton-heath",
+        "bishop-auckland",
+        "millwall-athletic",
+        "leicester-fosse",
+        "luton-town",
+        "darwen",
+        "small-heath"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup"
@@ -127,7 +136,7 @@
         ],
         "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1901-09-21, qualifying rounds 5 Oct, 19 Oct, 2 Nov, 16 Nov, 30 Nov (five), intermediate round Sat 1901-12-14 (replays 18 Dec), R1 proper Sat 1902-01-25 (replays 29 Jan, 3 Feb; Blackburn v Derby played 1 Feb), R2 02-08 (one tie 02-12), R3 (quarter-finals) 02-22 (replays 02-27), SF 03-15 (Sheffield United v Derby County drew at The Hawthorns, replayed at Molineux 03-20, second replay at the City Ground 03-27), F 04-19 (replay 04-26)."
       },
-      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17). PACK-05: chesterfield-town, new-brompton, newton-heath, bishop-auckland, millwall-athletic, leicester-fosse, luton-town, darwen, small-heath added to the participants: they play in the proper rounds of the results (docs/data/facup_1901-02.csv)."
     }
   ],
   "calendar": {
