@@ -30,6 +30,7 @@ import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.ui.Window;
+import com.kotcrab.vis.ui.widget.VisDialog;
 import com.badlogic.gdx.scenes.scene2d.ui.Window.WindowStyle;
 import com.badlogic.gdx.utils.Align;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
@@ -778,6 +779,16 @@ public final class ShellSkin implements Disposable {
         dialog.pad(panel.getTopHeight() + headingFont.getLineHeight() + 6, panel.getLeftWidth(), panel.getBottomHeight(),
                 panel.getRightWidth());
         shell(dialog);
+        if (dialog instanceof VisDialog) {
+            // QOL2-U9: the question's first answer is its main one (Quit, Save first, Delete...): the primary look,
+            // and air between the text and the buttons
+            TextButton first = firstButton((VisDialog) dialog);
+            if (first != null && (first.getStyle() == buttonStyle || first.getStyle() == buttonFocusStyle)) {
+                primary(first);
+            }
+            ((VisDialog) dialog).getButtonsTable().padTop(10).padBottom(4);
+            ((VisDialog) dialog).getContentTable().pad(4, 6, 4, 6);
+        }
         dialog.pack();
         Stage stage = dialog.getStage();
         if (stage != null) {
@@ -918,6 +929,16 @@ public final class ShellSkin implements Disposable {
     /** a hairline in the border colour; give its cell {@link #hairline} as height (or width) */
     public Image divider() {
         return new Image(dividerDrawable, Scaling.stretch);
+    }
+
+    /** QOL2-U9: the first text button of a dialog's button row (its main answer), or null */
+    public static TextButton firstButton(VisDialog dialog) {
+        for (Actor actor : dialog.getButtonsTable().getChildren()) {
+            if (actor instanceof TextButton) {
+                return (TextButton) actor;
+            }
+        }
+        return null;
     }
 
     /** a destructive action (Delete...): the text and the rim in the danger colour */

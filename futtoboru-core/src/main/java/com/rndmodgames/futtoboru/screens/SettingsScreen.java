@@ -825,7 +825,7 @@ public class SettingsScreen implements Screen {
             dot.setVisible(false);
         }
         pane.add(dot).width(UiTheme.size("settings.dot"));
-        pane.add(new WrapLabel(label, skin.textStyle)).width(UiTheme.size("settings.label.w"));
+        pane.add(new WrapLabel(label, skin.textStyle)).width(UiTheme.size("settings.label.w")).padRight(UiTheme.space("sm")); // QOL2-U9
         pane.add(control).expandX();
         pane.row();
         if (help != null) {
