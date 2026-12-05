@@ -1,0 +1,131 @@
+{
+  "id": "1892-93",
+  "name": "1892-93 Season",
+  "description": "START-1892 test fixture: the staged 1892-93 season as a start season (the two League divisions; the FA Cup edition left out), never shipped.",
+  "start": "1892-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1892-93",
+      "competition": "football-league",
+      "name": "1892-93 Football League First Division",
+      "participants": [
+        "sunderland",
+        "preston-north-end",
+        "everton",
+        "aston-villa",
+        "bolton-wanderers",
+        "burnley",
+        "stoke",
+        "west-bromwich-albion",
+        "blackburn-rovers",
+        "nottingham-forest",
+        "wolverhampton-wanderers",
+        "sheffield-wednesday",
+        "derby-county",
+        "notts-county",
+        "accrington",
+        "newton-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1892-93.html"
+      ],
+      "notes": "16 members from the reference final table (docs/data/league_table_1892-93_first.csv): the 14 of 1891-92 minus Darwen (failed re-election) plus Sheffield Wednesday, Nottingham Forest and Newton Heath (elected at the May 1892 meeting); the vote decides who sits in a running career (SEASON_PACKS design choice 3). Era `league.topDivisionClubs` 16 comes from the staged event league-1892-first-division-sixteen (core from 16 Dec)."
+    },
+    {
+      "id": "football-league-second-1892-93",
+      "competition": "football-league-second",
+      "name": "1892-93 Football League Second Division",
+      "participants": [
+        "small-heath",
+        "sheffield-united",
+        "darwen",
+        "grimsby-town",
+        "ardwick",
+        "burton-swifts",
+        "northwich-victoria",
+        "bootle",
+        "lincoln-city",
+        "crewe-alexandra",
+        "burslem-port-vale",
+        "walsall"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+      ],
+      "notes": "12 members from the reference final table (docs/data/league_table_1892-93_second.csv); how each got in: docs/data/staging/proposed/league_1892-93_reference.json. `football-league-second` is a new competition (LG-1892a, core from 16 Dec)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-03",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "notes": "The first League Saturday of both divisions was 1892-09-03 (results_1892-93_first.csv and _second.csv)."
+      },
+      "closes": {
+        "onOrBefore": "04-15",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "notes": "The last League Saturday was 1893-04-15; the very last matches were played on Easter Monday 1893-04-17 (both divisions)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1892-93.html",
+        "https://www.stevesfootballstats.uk/football_league_division_two_1892-93.html"
+      ],
+      "notes": "SJ-91 (Q-4 A): rules read off the real fixture dates in results_1892-93_first.csv (58 match days) and _second.csv (44): both divisions share one Saturday calendar. First Division days off a Saturday: monday 14, thursday 8, tuesday 4, wednesday 1, friday 1; Second Division: monday 9, wednesday, tuesday, friday 1 each. The only December holiday dated is Boxing Day (Monday 1892-12-26); Christmas Day 1892 was a Sunday with no match, so 12-25 stays barred. `midweek` stays the 1888-89 Wednesday (placeholder). The April 1893 test matches (22 and 27 April, after the last League day) are reference only (docs/data/staging/proposed/league_1892-93_reference.json), see history.json. The Second Division plays 22 rounds, the First 30."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+          "notes": "The preliminary round was Saturday 1892-10-01 (Wikipedia 1892-93 FA Cup)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+          "notes": "The final was on Saturday 1893-03-25 at Fallowfield Stadium, Manchester (facup_1892-93.csv)."
+        },
+        "properFrom": "01-21",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup",
+          "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+        ],
+        "notes": "SJ-91 (Q-4 A): preliminary round Sat 1892-10-01, qualifying rounds 10-15, 10-29, 11-19, 12-10; proper rounds in the real file: R1 1893-01-21 (void ties and replays 01-28 to 02-02), R2 02-04, R3 02-18, SF 03-04 (replays 03-16 and 03-20), F 03-25. Rounds run two weeks apart. The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "SJ-91: the 1892-93 calendar rules from the real dates."
+  }
+}

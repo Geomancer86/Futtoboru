@@ -152,7 +152,7 @@ class SeasonTwoScreensTest extends SaveScreenHarness {
         at("summer");
         for (GameScreenId id : new GameScreenId[] { GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.RETAINED_LIST,
                 GameScreenId.REGISTRATIONS, GameScreenId.FINANCES, GameScreenId.MAIN_SQUAD, GameScreenId.AUTHORITY,
-                GameScreenId.COMPETITIONS, GameScreenId.HISTORY, GameScreenId.SCHEDULE, GameScreenId.CALENDAR }) {
+                GameScreenId.COMPETITIONS, GameScreenId.HISTORY, GameScreenId.SCHEDULE }) { // QOL2-U4: CALENDAR opens the merged Fixtures (SCHEDULE)
             show(id, "summer " + id, false);
         }
         for (Message m : new ArrayList<>(game.getAllMessages())) {
@@ -170,7 +170,7 @@ class SeasonTwoScreensTest extends SaveScreenHarness {
     @Test
     void theFirstWeeksOfSeasonTwoAreInOrder() {
         at("autumn");
-        for (GameScreenId id : new GameScreenId[] { GameScreenId.HOME, GameScreenId.SCHEDULE, GameScreenId.CALENDAR,
+        for (GameScreenId id : new GameScreenId[] { GameScreenId.HOME, GameScreenId.SCHEDULE, // QOL2-U4: no separate CALENDAR screen
                 GameScreenId.COMPETITIONS, GameScreenId.LEAGUE_DETAIL, GameScreenId.MAIN_SQUAD, GameScreenId.FINANCES,
                 GameScreenId.INBOX, GameScreenId.RETAINED_LIST, GameScreenId.REGISTRATIONS, GameScreenId.AUTHORITY,
                 GameScreenId.COMMITTEE, GameScreenId.CLUB_INFO }) {

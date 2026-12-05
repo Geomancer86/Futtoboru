@@ -66,10 +66,16 @@ public class ScriptsManager {
      * modern defaults otherwise.
      */
     static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate) {
+        return rulesFor(startDate, "football-league");
+    }
+
+    /** START-1892: {@link #rulesFor(java.time.LocalDateTime)} for a league competition's data id (era scope). */
+    static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
         if (startDate != null && startDate.getYear() < MODERN_POINTS_YEAR) {
-            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + startDate.getYear() + ")");
+            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
+                    + startDate.getYear() + ")");
             return com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
-                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), "football-league"));
+                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), scope));
         }
         Log.info(Log.ENGINE_SCRIPTS, "Assigned DEFAULT competition rules to league");
         return com.rndmodgames.futtoboru.data.CompetitionRules.createDefaultRules();
@@ -277,7 +283,15 @@ public class ScriptsManager {
         // For historical leagues (1888), use historical rules (2-1-0, goal average)
         // For modern leagues, use modern rules (3-1-0, goal difference)
         java.time.LocalDateTime startDate = currentGame.getGameStartDate();
-        com.rndmodgames.futtoboru.data.CompetitionRules rules = rulesFor(startDate);
+        // START-1892: scoped to the league's own competition (the Second Division in an 1892-93 start)
+        Long competitionId = (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_COMPETITION);
+        String scope = "football-league";
+        for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
+            if (competitionId != null && competitionId.equals(c.getId()) && c.getDataId() != null) {
+                scope = c.getDataId();
+            }
+        }
+        com.rndmodgames.futtoboru.data.CompetitionRules rules = rulesFor(startDate, scope);
         league.setRules(rules);
         Log.info(Log.ENGINE_SCRIPTS, "Assigned competition rules to league (points: " + rules.getPointsForWin() + 
                           "-" + rules.getPointsForDraw() + "-" + rules.getPointsForLoss() + ")");
