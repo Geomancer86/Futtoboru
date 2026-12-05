@@ -22638,6 +22638,5824 @@
     "https://en.wikipedia.org/wiki/Thomas_McKenzie_(footballer) (career statistics: Sunderland 1905-06 First Division: 8 apps 1 gl, FA Cup 0; career League total 93/41 and FA Cup 8/3 agree)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-crawshaw-1898",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6267,
+   "confidence": 0.8,
+   "R": 0.586,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.36,
+    "longShots": 14.86,
+    "heading": 14.86,
+    "acceleration": 14.36,
+    "positioning": 13.86
+   },
+   "otherCentre": 11.36,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5857,
+    "O": 0.6538
+   },
+   "evidence": [
+    "R-702:dick-crawshaw-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "eli-fletcher-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.65,
+   "confidence": 0.8,
+   "R": 0.59,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.9,
+    "marking": 14.9,
+    "positioning": 15.4,
+    "strength": 14.9,
+    "heading": 14.9
+   },
+   "otherCentre": 11.4,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.8333
+   },
+   "evidence": [
+    "R-702:eli-fletcher-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "herbert-tyler-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8108,
+   "confidence": 0.8,
+   "R": 0.7186,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.19,
+    "stamina": 16.19,
+    "tackling": 16.19,
+    "teamwork": 16.19,
+    "endurance": 16.19
+   },
+   "otherCentre": 12.69,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:herbert-tyler-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "horace-barnes-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.8847,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.85,
+    "longShots": 17.85,
+    "heading": 17.85,
+    "acceleration": 17.85,
+    "positioning": 17.85
+   },
+   "otherCentre": 14.35,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer",
+    "tireless-runner"
+   ],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9643,
+    "O": 0.9231
+   },
+   "evidence": [
+    "R-702:horace-barnes-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-allen-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.04,
+   "confidence": 0.16,
+   "R": 0.362,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.62,
+    "longShots": 12.62,
+    "heading": 12.62,
+    "acceleration": 12.62,
+    "positioning": 12.62
+   },
+   "otherCentre": 9.12,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0571,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:jack-allen-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-brennan-1892",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4054,
+   "confidence": 0.8,
+   "R": 0.3943,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.94,
+    "stamina": 12.94,
+    "tackling": 12.94,
+    "teamwork": 12.94,
+    "endurance": 12.94
+   },
+   "otherCentre": 9.44,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5556,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:jack-brennan-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-goodchild-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7143,
+   "confidence": 0.8,
+   "R": 0.6414,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.41,
+    "areaControl": 15.41,
+    "handToHand": 15.41,
+    "areaPositioning": 15.41,
+    "concentration": 15.41
+   },
+   "otherCentre": 11.91,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7143,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:jim-goodchild-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joby-godfrey-1894",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3067,
+   "confidence": 0.72,
+   "R": 0.3393,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.39,
+    "longShots": 12.39,
+    "heading": 12.39,
+    "acceleration": 12.39,
+    "positioning": 12.39
+   },
+   "otherCentre": 8.89,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.2714,
+    "O": 0.3692
+   },
+   "evidence": [
+    "R-702:joby-godfrey-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-dorsett-1888",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.16,
+   "confidence": 0.64,
+   "R": 0.2548,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.55,
+    "longShots": 11.55,
+    "heading": 11.55,
+    "acceleration": 10.55,
+    "positioning": 12.05
+   },
+   "otherCentre": 8.05,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.2429,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:joe-dorsett-1888:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "max-woosnam-1892",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1333,
+   "confidence": 0.8,
+   "R": 0.1767,
+   "tier": 1,
+   "keyCentres": {
+    "passing": 10.77,
+    "stamina": 10.77,
+    "tackling": 10.77,
+    "teamwork": 10.77,
+    "endurance": 10.77
+   },
+   "otherCentre": 7.27,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2143,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:max-woosnam-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-cookson-1896",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.35,
+   "confidence": 0.8,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 12.5,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3889,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:sam-cookson-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sammy-sharp-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2432,
+   "confidence": 0.48,
+   "R": 0.2988,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.99,
+    "stamina": 11.99,
+    "tackling": 11.99,
+    "teamwork": 11.99,
+    "endurance": 11.99
+   },
+   "otherCentre": 8.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.25,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:sammy-sharp-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-broad-1887",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2667,
+   "confidence": 0.8,
+   "R": 0.298,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.98,
+    "longShots": 11.98,
+    "heading": 11.98,
+    "acceleration": 9.98,
+    "positioning": 12.98
+   },
+   "otherCentre": 8.48,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5714,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:tommy-broad-1887:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-browell-1865",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9733,
+   "confidence": 0.8,
+   "R": 0.8633,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.63,
+    "longShots": 17.63,
+    "heading": 17.63,
+    "acceleration": 17.63,
+    "positioning": 17.63
+   },
+   "otherCentre": 14.13,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7429,
+    "O": 0.9692
+   },
+   "evidence": [
+    "R-702:tommy-browell-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-johnson-1901",
+   "season": "1919-20",
+   "club": "ardwick",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.68,
+   "confidence": 0.8,
+   "R": 0.6287,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 13.79,
+    "longShots": 15.29,
+    "heading": 15.29,
+    "acceleration": 13.79,
+    "positioning": 13.79
+   },
+   "otherCentre": 11.79,
+   "draw": 2,
+   "roles": [],
+   "age": 18,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2857,
+    "O": 0.8769
+   },
+   "evidence": [
+    "R-702:tommy-johnson-1901:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Manchester_City_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-dorrell-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": null,
+   "pool": "unplaced",
+   "P": 1.0,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 1.0
+   },
+   "evidence": [
+    "R-702:arthur-dorrell-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-kirton-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9267,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.5,
+    "positioning": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8125
+   },
+   "evidence": [
+    "R-702:billy-kirton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-walker-1865-2",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9267,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.0,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 12.0,
+    "positioning": 11.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8125
+   },
+   "evidence": [
+    "R-702:billy-walker-1865-2:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-wallace-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9267,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 10.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 10.5,
+    "positioning": 13.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8125
+   },
+   "evidence": [
+    "R-702:charlie-wallace-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "clem-stephenson-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9267,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.5,
+    "longShots": 12.5,
+    "heading": 12.5,
+    "acceleration": 11.5,
+    "positioning": 13.0
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8125
+   },
+   "evidence": [
+    "R-702:clem-stephenson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-barson-1891",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.95,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.875
+   },
+   "evidence": [
+    "R-702:frank-barson-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-moss-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.95,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.5,
+    "stamina": 12.5,
+    "tackling": 12.5,
+    "teamwork": 12.5,
+    "endurance": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.875
+   },
+   "evidence": [
+    "R-702:frank-moss-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-smart-1865",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.825,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 12.5,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8333
+   },
+   "evidence": [
+    "R-702:tommy-smart-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-weston-1890",
+   "season": "1919-20",
+   "club": "aston-villa",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.825,
+   "confidence": 0.0,
+   "R": 0.35,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.5,
+    "marking": 12.5,
+    "positioning": 13.0,
+    "strength": 12.5,
+    "heading": 12.5
+   },
+   "otherCentre": 9.0,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.8333
+   },
+   "evidence": [
+    "R-702:tommy-weston-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-amos-1893",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8,
+   "confidence": 0.8,
+   "R": 0.7317,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.32,
+    "stamina": 16.32,
+    "tackling": 16.32,
+    "teamwork": 16.32,
+    "endurance": 16.32
+   },
+   "otherCentre": 12.82,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7857,
+    "O": 0.625
+   },
+   "evidence": [
+    "R-702:alf-amos-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alfred-thompson-brentford-1891",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7067,
+   "confidence": 0.8,
+   "R": 0.658,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.58,
+    "longShots": 15.58,
+    "heading": 15.58,
+    "acceleration": 15.58,
+    "positioning": 15.58
+   },
+   "otherCentre": 12.08,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7714,
+    "O": 0.6538
+   },
+   "evidence": [
+    "R-702:alfred-thompson-brentford-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bertie-rosier-1893",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5946,
+   "confidence": 0.8,
+   "R": 0.5457,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.46,
+    "stamina": 14.46,
+    "tackling": 14.46,
+    "teamwork": 14.46,
+    "endurance": 14.46
+   },
+   "otherCentre": 10.96,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7222,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:bertie-rosier-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-morley-brentford-1890",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7333,
+   "confidence": 0.8,
+   "R": 0.6793,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.79,
+    "longShots": 15.79,
+    "heading": 15.79,
+    "acceleration": 14.79,
+    "positioning": 16.29
+   },
+   "otherCentre": 12.29,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8857,
+    "O": 0.6077
+   },
+   "evidence": [
+    "R-702:fred-morley-brentford-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-taylor-1884",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4667,
+   "confidence": 0.8,
+   "R": 0.465,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.65,
+    "stamina": 10.65,
+    "tackling": 13.65,
+    "teamwork": 14.65,
+    "endurance": 10.65
+   },
+   "otherCentre": 10.15,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3571,
+    "O": 0.8214
+   },
+   "evidence": [
+    "R-702:fred-taylor-1884:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-webster-brentford-1887",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2,
+   "confidence": 0.8,
+   "R": 0.2527,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 9.53,
+    "longShots": 11.53,
+    "heading": 11.53,
+    "acceleration": 9.53,
+    "positioning": 12.53
+   },
+   "otherCentre": 8.03,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3714,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:fred-webster-brentford-1887:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-cartmell-1890",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5333,
+   "confidence": 0.8,
+   "R": 0.5193,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.19,
+    "longShots": 14.19,
+    "heading": 14.19,
+    "acceleration": 13.19,
+    "positioning": 14.69
+   },
+   "otherCentre": 10.69,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9857,
+    "O": 0.2769
+   },
+   "evidence": [
+    "R-702:jack-cartmell-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-durston-1893",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5,
+   "confidence": 0.8,
+   "R": 0.47,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.7,
+    "areaControl": 13.7,
+    "handToHand": 13.7,
+    "areaPositioning": 13.7,
+    "concentration": 13.7
+   },
+   "otherCentre": 10.2,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:jack-durston-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-hodson-1880",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7297,
+   "confidence": 0.8,
+   "R": 0.6538,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.54,
+    "stamina": 12.54,
+    "tackling": 15.54,
+    "teamwork": 16.54,
+    "endurance": 12.54
+   },
+   "otherCentre": 12.04,
+   "draw": 2,
+   "roles": [],
+   "age": 39,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8889,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:jimmy-hodson-1880:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "reginald-boyne-1891",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8933,
+   "confidence": 0.8,
+   "R": 0.8073,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.07,
+    "longShots": 17.07,
+    "heading": 17.07,
+    "acceleration": 17.07,
+    "positioning": 17.07
+   },
+   "otherCentre": 13.57,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7571,
+    "O": 0.8308
+   },
+   "evidence": [
+    "R-702:reginald-boyne-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-morris-1886",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7333,
+   "confidence": 0.8,
+   "R": 0.6783,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.78,
+    "stamina": 13.78,
+    "tackling": 15.78,
+    "teamwork": 16.78,
+    "endurance": 13.78
+   },
+   "otherCentre": 12.28,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9643,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:sam-morris-1886:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-price-queens-park-rangers-1883",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.5714,
+   "confidence": 0.8,
+   "R": 0.5271,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.27,
+    "areaControl": 14.27,
+    "handToHand": 14.27,
+    "areaPositioning": 14.27,
+    "concentration": 15.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5714,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:ted-price-queens-park-rangers-1883:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-mcgovern-1888",
+   "season": "1919-20",
+   "club": "brentford",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4333,
+   "confidence": 0.8,
+   "R": 0.4383,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.38,
+    "stamina": 12.38,
+    "tackling": 13.38,
+    "teamwork": 13.88,
+    "endurance": 12.38
+   },
+   "otherCentre": 9.88,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6429,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:tom-mcgovern-1888:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Brentford_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "aaron-lockett-1892",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.56,
+   "confidence": 0.72,
+   "R": 0.5149,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.15,
+    "longShots": 14.15,
+    "heading": 14.15,
+    "acceleration": 14.15,
+    "positioning": 14.15
+   },
+   "otherCentre": 10.65,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3286,
+    "O": 0.7
+   },
+   "evidence": [
+    "R-702:aaron-lockett-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-broadhouse-1897",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1333,
+   "confidence": 0.48,
+   "R": 0.2714,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.71,
+    "longShots": 11.71,
+    "heading": 11.71,
+    "acceleration": 11.71,
+    "positioning": 11.71
+   },
+   "otherCentre": 8.21,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:albert-broadhouse-1897:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alfred-bourne-1898",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.8571,
+   "confidence": 0.8,
+   "R": 0.7557,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 16.56,
+    "areaControl": 16.56,
+    "handToHand": 16.56,
+    "areaPositioning": 16.56,
+    "concentration": 15.56
+   },
+   "otherCentre": 13.06,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8571,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:alfred-bourne-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "andie-newton-1896",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1667,
+   "confidence": 0.8,
+   "R": 0.2087,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.09,
+    "stamina": 11.09,
+    "tackling": 11.09,
+    "teamwork": 11.09,
+    "endurance": 11.09
+   },
+   "otherCentre": 7.59,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.25,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:andie-newton-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-mcgarry-1898",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6333,
+   "confidence": 0.8,
+   "R": 0.582,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.82,
+    "stamina": 14.32,
+    "tackling": 14.82,
+    "teamwork": 13.82,
+    "endurance": 14.32
+   },
+   "otherCentre": 11.32,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8214,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:arthur-mcgarry-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-briscoe-1896",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4533,
+   "confidence": 0.8,
+   "R": 0.4424,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.42,
+    "longShots": 13.42,
+    "heading": 13.42,
+    "acceleration": 13.42,
+    "positioning": 13.42
+   },
+   "otherCentre": 9.92,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4857,
+    "O": 0.4923
+   },
+   "evidence": [
+    "R-702:billy-briscoe-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-fitchford-1896",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4133,
+   "confidence": 0.8,
+   "R": 0.4104,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.1,
+    "longShots": 13.1,
+    "heading": 13.1,
+    "acceleration": 13.1,
+    "positioning": 13.1
+   },
+   "otherCentre": 9.6,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6357,
+    "O": 0.3538
+   },
+   "evidence": [
+    "R-702:billy-fitchford-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-blood-1894",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.9867,
+   "confidence": 0.8,
+   "R": 0.8691,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.69,
+    "longShots": 17.69,
+    "heading": 17.69,
+    "acceleration": 17.69,
+    "positioning": 17.69
+   },
+   "otherCentre": 14.19,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8429,
+    "O": 0.9846
+   },
+   "evidence": [
+    "R-702:bobby-blood-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "edgar-bentley-1892",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.1,
+   "confidence": 0.16,
+   "R": 0.31,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 12.1,
+    "marking": 12.1,
+    "positioning": 12.1,
+    "strength": 12.1,
+    "heading": 12.1
+   },
+   "otherCentre": 8.6,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1111,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:edgar-bentley-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernest-perry-1891",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7667,
+   "confidence": 0.8,
+   "R": 0.6887,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.89,
+    "stamina": 15.89,
+    "tackling": 15.89,
+    "teamwork": 15.89,
+    "endurance": 15.89
+   },
+   "otherCentre": 12.39,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6786,
+    "O": 0.75
+   },
+   "evidence": [
+    "R-702:ernest-perry-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-shelton-1894",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0667,
+   "confidence": 0.16,
+   "R": 0.3457,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.46,
+    "longShots": 12.46,
+    "heading": 12.46,
+    "acceleration": 12.46,
+    "positioning": 12.46
+   },
+   "otherCentre": 8.96,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0857,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:george-shelton-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-wainwright-1899",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.12,
+   "confidence": 0.32,
+   "R": 0.3096,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.6,
+    "longShots": 12.1,
+    "heading": 12.1,
+    "acceleration": 11.6,
+    "positioning": 11.1
+   },
+   "otherCentre": 8.6,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1714,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:harry-wainwright-1899:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-wootton-1895",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.28,
+   "confidence": 0.8,
+   "R": 0.3038,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.04,
+    "longShots": 12.04,
+    "heading": 12.04,
+    "acceleration": 12.04,
+    "positioning": 12.04
+   },
+   "otherCentre": 8.54,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6357,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:james-wootton-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-brough-1865",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6667,
+   "confidence": 0.8,
+   "R": 0.6087,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.09,
+    "stamina": 13.09,
+    "tackling": 15.09,
+    "teamwork": 16.09,
+    "endurance": 13.09
+   },
+   "otherCentre": 11.59,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4286,
+    "O": 0.9286
+   },
+   "evidence": [
+    "R-702:joe-brough-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jonathan-hammond-1891",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.1429,
+   "confidence": 0.16,
+   "R": 0.3169,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.17,
+    "areaControl": 12.17,
+    "handToHand": 12.17,
+    "areaPositioning": 12.17,
+    "concentration": 12.17
+   },
+   "otherCentre": 8.67,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.1429,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:jonathan-hammond-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "peter-pursell-burslem-port-vale-1894",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.9,
+   "confidence": 0.8,
+   "R": 0.79,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 16.9,
+    "marking": 16.9,
+    "positioning": 16.9,
+    "strength": 16.9,
+    "heading": 16.9
+   },
+   "otherCentre": 13.4,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8889,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:peter-pursell-burslem-port-vale-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-holford-1878",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.4,
+   "confidence": 0.8,
+   "R": 0.3953,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.95,
+    "stamina": 9.95,
+    "tackling": 12.95,
+    "teamwork": 13.95,
+    "endurance": 9.95
+   },
+   "otherCentre": 9.45,
+   "draw": 2,
+   "roles": [],
+   "age": 41,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6071,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:tom-holford-1878:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-lyons-1885",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.75,
+   "confidence": 0.8,
+   "R": 0.67,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.7,
+    "marking": 15.7,
+    "positioning": 16.7,
+    "strength": 15.7,
+    "heading": 15.7
+   },
+   "otherCentre": 12.2,
+   "draw": 2,
+   "roles": [],
+   "age": 34,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7778,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:tom-lyons-1885:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-aitken-1894",
+   "season": "1919-20",
+   "club": "burslem-port-vale",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6,
+   "confidence": 0.8,
+   "R": 0.5598,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.6,
+    "longShots": 14.6,
+    "heading": 14.6,
+    "acceleration": 14.6,
+    "positioning": 14.6
+   },
+   "otherCentre": 11.1,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9,
+    "O": 0.4462
+   },
+   "evidence": [
+    "R-702:william-aitken-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Port_Vale_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-watson-1865-2",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5333,
+   "confidence": 0.9,
+   "R": 0.4983,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.98,
+    "stamina": 13.98,
+    "tackling": 13.98,
+    "teamwork": 13.98,
+    "endurance": 13.98
+   },
+   "otherCentre": 10.48,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 25,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.2679,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:billy-watson-1865-2:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-slade-1891",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2,
+   "confidence": 0.9,
+   "R": 0.1983,
+   "tier": 1,
+   "keyCentres": {
+    "passing": 10.98,
+    "stamina": 10.98,
+    "tackling": 10.98,
+    "teamwork": 10.98,
+    "endurance": 10.98
+   },
+   "otherCentre": 7.48,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.2857,
+    "O": 0.2679,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:charlie-slade-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ernie-islip-1892",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1467,
+   "confidence": 0.36,
+   "R": 0.3643,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.64,
+    "longShots": 12.64,
+    "heading": 12.64,
+    "acceleration": 12.64,
+    "positioning": 12.64
+   },
+   "otherCentre": 9.14,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1429,
+    "O": 0.1231,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:ernie-islip-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-mann-1891",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.76,
+   "confidence": 0.9,
+   "R": 0.7327,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.33,
+    "longShots": 16.33,
+    "heading": 16.33,
+    "acceleration": 16.33,
+    "positioning": 16.33
+   },
+   "otherCentre": 12.83,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9643,
+    "O": 0.8154,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:frank-mann-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-bullock-1865",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.45,
+   "confidence": 0.9,
+   "R": 0.44,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.4,
+    "marking": 13.4,
+    "positioning": 14.4,
+    "strength": 13.4,
+    "heading": 13.4
+   },
+   "otherCentre": 9.9,
+   "draw": 2,
+   "roles": [
+    "captain-leader"
+   ],
+   "age": 33,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.3889,
+    "H": 0.1667
+   },
+   "evidence": [
+    "R-702:fred-bullock-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-richardson-1865",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4667,
+   "confidence": 0.9,
+   "R": 0.4687,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.69,
+    "longShots": 13.69,
+    "heading": 13.69,
+    "acceleration": 13.69,
+    "positioning": 13.69
+   },
+   "otherCentre": 10.19,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8714,
+    "O": 0.3846,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:george-richardson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-swann-1893",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8,
+   "confidence": 0.9,
+   "R": 0.7687,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.69,
+    "longShots": 16.69,
+    "heading": 16.69,
+    "acceleration": 16.69,
+    "positioning": 16.69
+   },
+   "otherCentre": 13.19,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8143,
+    "O": 0.9385,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:jack-swann-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-wood-1893",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.55,
+   "confidence": 0.9,
+   "R": 0.53,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.3,
+    "marking": 14.3,
+    "positioning": 14.3,
+    "strength": 14.3,
+    "heading": 14.3
+   },
+   "otherCentre": 10.8,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.8333,
+    "O": 0.3889,
+    "H": 0.1667
+   },
+   "evidence": [
+    "R-702:james-wood-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jim-baker-1891",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7027,
+   "confidence": 0.8,
+   "R": 0.6322,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.32,
+    "stamina": 15.32,
+    "tackling": 15.32,
+    "teamwork": 15.32,
+    "endurance": 15.32
+   },
+   "otherCentre": 11.82,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5278,
+    "O": 0.8519
+   },
+   "evidence": [
+    "R-702:jim-baker-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ralph-shields-1892",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.52,
+   "confidence": 0.8,
+   "R": 0.5133,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.13,
+    "longShots": 14.13,
+    "heading": 14.13,
+    "acceleration": 14.13,
+    "positioning": 14.13
+   },
+   "otherCentre": 10.63,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4429,
+    "O": 0.5769
+   },
+   "evidence": [
+    "R-702:ralph-shields-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-taylor-1893",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.24,
+   "confidence": 0.0,
+   "R": 0.4867,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.87,
+    "longShots": 13.87,
+    "heading": 13.87,
+    "acceleration": 13.87,
+    "positioning": 13.87
+   },
+   "otherCentre": 10.37,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 2.0,
+   "subscores": {
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:sam-taylor-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ted-davis-1865",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.3571,
+   "confidence": 0.48,
+   "R": 0.3534,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.53,
+    "areaControl": 12.53,
+    "handToHand": 12.53,
+    "areaPositioning": 12.53,
+    "concentration": 12.53
+   },
+   "otherCentre": 9.03,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.3571,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:ted-davis-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-wilson-1896",
+   "season": "1919-20",
+   "club": "huddersfield-town",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2667,
+   "confidence": 0.9,
+   "R": 0.2583,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.58,
+    "stamina": 11.58,
+    "tackling": 11.58,
+    "teamwork": 11.58,
+    "endurance": 11.58
+   },
+   "otherCentre": 8.08,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.4643,
+    "O": 0.2679,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:tom-wilson-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
+    "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-pearson-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.973,
+   "confidence": 0.8,
+   "R": 0.8635,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.64,
+    "stamina": 17.64,
+    "tackling": 17.64,
+    "teamwork": 17.64,
+    "endurance": 17.64
+   },
+   "otherCentre": 14.14,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8611,
+    "O": 0.8148
+   },
+   "evidence": [
+    "R-702:albert-pearson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dick-forshaw-1895",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7838,
+   "confidence": 0.8,
+   "R": 0.7122,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.12,
+    "stamina": 16.12,
+    "tackling": 16.12,
+    "teamwork": 16.12,
+    "endurance": 16.12
+   },
+   "otherCentre": 12.62,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5833,
+    "O": 0.963
+   },
+   "evidence": [
+    "R-702:dick-forshaw-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "donald-mckinlay-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.95,
+   "confidence": 0.8,
+   "R": 0.83,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.3,
+    "marking": 17.3,
+    "positioning": 17.3,
+    "strength": 17.3,
+    "heading": 17.3
+   },
+   "otherCentre": 13.8,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9444,
+    "O": 0.9444
+   },
+   "evidence": [
+    "R-702:donald-mckinlay-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "ephraim-longworth-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4595,
+   "confidence": 0.8,
+   "R": 0.4527,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.53,
+    "stamina": 12.53,
+    "tackling": 13.53,
+    "teamwork": 14.03,
+    "endurance": 12.53
+   },
+   "otherCentre": 10.03,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6667,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:ephraim-longworth-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-pagnam-1891",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6216,
+   "confidence": 0.64,
+   "R": 0.5511,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.51,
+    "stamina": 14.51,
+    "tackling": 14.51,
+    "teamwork": 14.51,
+    "endurance": 14.51
+   },
+   "otherCentre": 11.01,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.3333,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:fred-pagnam-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harold-wadsworth-1898",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3108,
+   "confidence": 0.64,
+   "R": 0.3522,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.52,
+    "stamina": 12.02,
+    "tackling": 12.52,
+    "teamwork": 11.52,
+    "endurance": 12.02
+   },
+   "otherCentre": 9.02,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:harold-wadsworth-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-chambers-1896",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8133,
+   "confidence": 0.8,
+   "R": 0.7771,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.77,
+    "longShots": 16.77,
+    "heading": 16.77,
+    "acceleration": 16.77,
+    "positioning": 16.77
+   },
+   "otherCentre": 13.27,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8,
+    "O": 0.7846
+   },
+   "evidence": [
+    "R-702:harry-chambers-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-lewis-1896",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6933,
+   "confidence": 0.8,
+   "R": 0.6811,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.81,
+    "longShots": 15.81,
+    "heading": 15.81,
+    "acceleration": 15.81,
+    "positioning": 15.81
+   },
+   "otherCentre": 12.31,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6571,
+    "O": 0.6769
+   },
+   "evidence": [
+    "R-702:harry-lewis-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-lowe-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2162,
+   "confidence": 0.4,
+   "R": 0.3419,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.42,
+    "stamina": 10.42,
+    "tackling": 12.42,
+    "teamwork": 13.42,
+    "endurance": 10.42
+   },
+   "otherCentre": 8.92,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.1944,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:harry-lowe-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jackie-sheldon-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9189,
+   "confidence": 0.8,
+   "R": 0.8203,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.2,
+    "stamina": 15.2,
+    "tackling": 17.2,
+    "teamwork": 18.2,
+    "endurance": 15.2
+   },
+   "otherCentre": 13.7,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9167,
+    "O": 0.5926
+   },
+   "evidence": [
+    "R-702:jackie-sheldon-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-miller-liverpool-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3108,
+   "confidence": 0.64,
+   "R": 0.3522,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.52,
+    "stamina": 12.52,
+    "tackling": 12.52,
+    "teamwork": 12.52,
+    "endurance": 12.52
+   },
+   "otherCentre": 9.02,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:john-miller-liverpool-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sam-speakman-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1622,
+   "confidence": 0.32,
+   "R": 0.3414,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.41,
+    "stamina": 9.41,
+    "tackling": 12.41,
+    "teamwork": 13.41,
+    "endurance": 9.41
+   },
+   "otherCentre": 8.91,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1667,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:sam-speakman-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-bromilow-1894",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5,
+   "confidence": 0.8,
+   "R": 0.47,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.7,
+    "stamina": 13.7,
+    "tackling": 13.7,
+    "teamwork": 13.7,
+    "endurance": 13.7
+   },
+   "otherCentre": 10.2,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3929,
+    "O": 0.7857
+   },
+   "evidence": [
+    "R-702:tom-bromilow-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-miller-liverpool-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.84,
+   "confidence": 0.8,
+   "R": 0.7984,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.98,
+    "longShots": 16.98,
+    "heading": 16.98,
+    "acceleration": 16.98,
+    "positioning": 16.98
+   },
+   "otherCentre": 13.48,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6,
+    "O": 0.9077
+   },
+   "evidence": [
+    "R-702:tom-miller-liverpool-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-lucas-1895",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3784,
+   "confidence": 0.8,
+   "R": 0.3878,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.88,
+    "stamina": 12.88,
+    "tackling": 12.88,
+    "teamwork": 12.88,
+    "endurance": 12.88
+   },
+   "otherCentre": 9.38,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4722,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:tommy-lucas-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-wadsworth-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6486,
+   "confidence": 0.8,
+   "R": 0.6041,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.04,
+    "stamina": 15.04,
+    "tackling": 15.04,
+    "teamwork": 15.04,
+    "endurance": 15.04
+   },
+   "otherCentre": 11.54,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8333,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:walter-wadsworth-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-jenkinson-1865",
+   "season": "1919-20",
+   "club": "liverpool",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.3514,
+   "confidence": 0.8,
+   "R": 0.3662,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.66,
+    "stamina": 12.66,
+    "tackling": 12.66,
+    "teamwork": 12.66,
+    "endurance": 12.66
+   },
+   "otherCentre": 9.16,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:william-jenkinson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "abel-lee-new-brompton-1884",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8333,
+   "confidence": 0.8,
+   "R": 0.7433,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.43,
+    "stamina": 13.43,
+    "tackling": 16.43,
+    "teamwork": 17.43,
+    "endurance": 13.43
+   },
+   "otherCentre": 12.93,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.75,
+    "O": 0.6964
+   },
+   "evidence": [
+    "R-702:abel-lee-new-brompton-1884:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-redpath-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3333,
+   "confidence": 0.8,
+   "R": 0.3181,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.18,
+    "longShots": 12.18,
+    "heading": 12.18,
+    "acceleration": 12.18,
+    "positioning": 12.18
+   },
+   "otherCentre": 8.68,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4571,
+    "O": 0.3231
+   },
+   "evidence": [
+    "R-702:alex-redpath-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alex-steel-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3333,
+   "confidence": 0.8,
+   "R": 0.3433,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.43,
+    "stamina": 12.43,
+    "tackling": 12.43,
+    "teamwork": 12.43,
+    "endurance": 12.43
+   },
+   "otherCentre": 8.93,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5357,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:alex-steel-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-bluer-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0333,
+   "confidence": 0.24,
+   "R": 0.2993,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.99,
+    "stamina": 11.99,
+    "tackling": 11.99,
+    "teamwork": 11.99,
+    "endurance": 11.99
+   },
+   "otherCentre": 8.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.0536,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:alf-bluer-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-wood-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.88,
+   "confidence": 0.8,
+   "R": 0.7555,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.55,
+    "longShots": 16.55,
+    "heading": 16.55,
+    "acceleration": 16.55,
+    "positioning": 16.55
+   },
+   "otherCentre": 13.05,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9143,
+    "O": 0.7385
+   },
+   "evidence": [
+    "R-702:arthur-wood-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-nash-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2533,
+   "confidence": 0.8,
+   "R": 0.2541,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.54,
+    "longShots": 11.54,
+    "heading": 11.54,
+    "acceleration": 11.54,
+    "positioning": 11.54
+   },
+   "otherCentre": 8.04,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:bert-nash-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-cartwright-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.4,
+   "confidence": 0.8,
+   "R": 0.4167,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.17,
+    "marking": 13.17,
+    "positioning": 13.17,
+    "strength": 13.17,
+    "heading": 13.17
+   },
+   "otherCentre": 9.67,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4444,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:bill-cartwright-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-bower-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2857,
+   "confidence": 0.4,
+   "R": 0.3243,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.24,
+    "areaControl": 12.24,
+    "handToHand": 12.24,
+    "areaPositioning": 12.24,
+    "concentration": 12.24
+   },
+   "otherCentre": 8.74,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.4,
+   "subscores": {
+    "A": 0.2857,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:billy-bower-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-beale-1884",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.4286,
+   "confidence": 0.8,
+   "R": 0.4129,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 13.13,
+    "areaControl": 13.13,
+    "handToHand": 13.13,
+    "areaPositioning": 13.13,
+    "concentration": 14.13
+   },
+   "otherCentre": 9.63,
+   "draw": 2,
+   "roles": [],
+   "age": 35,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4286,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:bobby-beale-1884:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bobby-steel-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5067,
+   "confidence": 0.8,
+   "R": 0.4568,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.57,
+    "longShots": 13.57,
+    "heading": 13.57,
+    "acceleration": 13.57,
+    "positioning": 13.57
+   },
+   "otherCentre": 10.07,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6143,
+    "O": 0.4769
+   },
+   "evidence": [
+    "R-702:bobby-steel-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "cornelius-john-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.36,
+   "confidence": 0.56,
+   "R": 0.3149,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.15,
+    "longShots": 12.15,
+    "heading": 12.15,
+    "acceleration": 12.15,
+    "positioning": 12.15
+   },
+   "otherCentre": 8.65,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.16,
+   "subscores": {
+    "A": 0.2571,
+    "O": 0.4615
+   },
+   "evidence": [
+    "R-702:cornelius-john-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-chalmers-new-brompton-1891",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3467,
+   "confidence": 0.8,
+   "R": 0.3288,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.29,
+    "longShots": 12.29,
+    "heading": 12.29,
+    "acceleration": 12.29,
+    "positioning": 12.29
+   },
+   "otherCentre": 8.79,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4714,
+    "O": 0.3231
+   },
+   "evidence": [
+    "R-702:david-chalmers-new-brompton-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "donald-mccormick-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3867,
+   "confidence": 0.32,
+   "R": 0.2988,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.99,
+    "longShots": 11.99,
+    "heading": 11.99,
+    "acceleration": 11.99,
+    "positioning": 11.99
+   },
+   "otherCentre": 8.49,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1571,
+    "O": 0.6077
+   },
+   "evidence": [
+    "R-702:donald-mccormick-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-dawson-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0533,
+   "confidence": 0.16,
+   "R": 0.2248,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.25,
+    "longShots": 11.25,
+    "heading": 11.25,
+    "acceleration": 11.25,
+    "positioning": 11.25
+   },
+   "otherCentre": 7.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0714,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:harry-dawson-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-lee-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5733,
+   "confidence": 0.8,
+   "R": 0.5101,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.1,
+    "longShots": 14.1,
+    "heading": 14.1,
+    "acceleration": 14.1,
+    "positioning": 14.1
+   },
+   "otherCentre": 10.6,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6714,
+    "O": 0.5077
+   },
+   "evidence": [
+    "R-702:harry-lee-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-branfield-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.6429,
+   "confidence": 0.8,
+   "R": 0.5843,
+   "tier": 3,
+   "keyCentres": {
+    "shotStopping": 14.84,
+    "areaControl": 14.84,
+    "handToHand": 14.84,
+    "areaPositioning": 14.84,
+    "concentration": 14.84
+   },
+   "otherCentre": 11.34,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6429,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:jack-branfield-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-mahon-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.8667,
+   "confidence": 0.8,
+   "R": 0.77,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.7,
+    "stamina": 16.7,
+    "tackling": 16.7,
+    "teamwork": 16.7,
+    "endurance": 16.7
+   },
+   "otherCentre": 13.2,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8929,
+    "O": 0.5714
+   },
+   "evidence": [
+    "R-702:jack-mahon-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-kennedy-new-brompton-1883",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.1,
+   "confidence": 0.72,
+   "R": 0.1793,
+   "tier": 1,
+   "keyCentres": {
+    "passing": 10.79,
+    "stamina": 7.79,
+    "tackling": 10.79,
+    "teamwork": 11.79,
+    "endurance": 7.79
+   },
+   "otherCentre": 7.29,
+   "draw": 2,
+   "roles": [],
+   "age": 36,
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.1429,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:jimmy-kennedy-new-brompton-1883:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-joyce-new-brompton-1877",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0357,
+   "confidence": 0.16,
+   "R": 0.2997,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.0,
+    "areaControl": 12.0,
+    "handToHand": 12.0,
+    "areaPositioning": 12.0,
+    "concentration": 13.0
+   },
+   "otherCentre": 8.5,
+   "draw": 2,
+   "roles": [],
+   "age": 42,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0357,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:john-joyce-new-brompton-1877:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-neil-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1867,
+   "confidence": 0.72,
+   "R": 0.2065,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.06,
+    "longShots": 11.06,
+    "heading": 11.06,
+    "acceleration": 11.06,
+    "positioning": 11.06
+   },
+   "otherCentre": 7.56,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.92,
+   "subscores": {
+    "A": 0.3,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:john-neil-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joseph-griffiths-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3,
+   "confidence": 0.24,
+   "R": 0.3633,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.63,
+    "stamina": 12.63,
+    "tackling": 12.63,
+    "teamwork": 12.63,
+    "endurance": 12.63
+   },
+   "otherCentre": 9.13,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.0536,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:joseph-griffiths-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "len-ramsell-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2267,
+   "confidence": 0.8,
+   "R": 0.2328,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.33,
+    "longShots": 11.33,
+    "heading": 11.33,
+    "acceleration": 11.33,
+    "positioning": 11.33
+   },
+   "otherCentre": 7.83,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:len-ramsell-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "robert-buchanan-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.5,
+   "confidence": 0.8,
+   "R": 0.4967,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 13.97,
+    "marking": 13.97,
+    "positioning": 13.97,
+    "strength": 13.97,
+    "heading": 13.97
+   },
+   "otherCentre": 10.47,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:robert-buchanan-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "syd-gore-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0133,
+   "confidence": 0.08,
+   "R": 0.2379,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.38,
+    "longShots": 11.38,
+    "heading": 11.38,
+    "acceleration": 11.38,
+    "positioning": 11.38
+   },
+   "otherCentre": 7.88,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0286,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:syd-gore-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-leslie-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "full-back",
+   "pool": "back",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.8967,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.97,
+    "marking": 17.97,
+    "positioning": 17.97,
+    "strength": 17.97,
+    "heading": 17.97
+   },
+   "otherCentre": 14.47,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:tom-leslie-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "trevett-read-new-brompton-1865",
+   "season": "1919-20",
+   "club": "new-brompton",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.0357,
+   "confidence": 0.16,
+   "R": 0.2997,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.0,
+    "areaControl": 12.0,
+    "handToHand": 12.0,
+    "areaPositioning": 12.0,
+    "concentration": 12.0
+   },
+   "otherCentre": 8.5,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0357,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:trevett-read-new-brompton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Gillingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-chester-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.5267,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.27,
+    "stamina": 14.27,
+    "tackling": 14.27,
+    "teamwork": 14.27,
+    "endurance": 14.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:albert-chester-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-whyman-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4865,
+   "confidence": 0.63,
+   "R": 0.5129,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.13,
+    "stamina": 14.13,
+    "tackling": 14.13,
+    "teamwork": 14.13,
+    "endurance": 14.13
+   },
+   "otherCentre": 10.63,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.05,
+   "subscores": {
+    "A": 0.3889,
+    "O": 0.7778
+   },
+   "evidence": [
+    "R-702:alf-whyman-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-mitchell-1885",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8378,
+   "confidence": 0.8,
+   "R": 0.7818,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.82,
+    "stamina": 14.82,
+    "tackling": 16.82,
+    "teamwork": 17.82,
+    "endurance": 14.82
+   },
+   "otherCentre": 13.32,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7778,
+    "O": 0.7037
+   },
+   "evidence": [
+    "R-702:archie-mitchell-1885:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-thompson-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.3733,
+   "confidence": 0.7,
+   "R": 0.4263,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.26,
+    "longShots": 13.26,
+    "heading": 13.26,
+    "acceleration": 13.26,
+    "positioning": 13.26
+   },
+   "otherCentre": 9.76,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.4214
+   },
+   "evidence": [
+    "R-702:billy-thompson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "chris-ramsay-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.527,
+   "confidence": 0.7,
+   "R": 0.5363,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.36,
+    "stamina": 14.36,
+    "tackling": 14.36,
+    "teamwork": 14.36,
+    "endurance": 14.36
+   },
+   "otherCentre": 10.86,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.4167,
+    "O": 0.7407
+   },
+   "evidence": [
+    "R-702:chris-ramsay-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-donald-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6133,
+   "confidence": 0.8,
+   "R": 0.6007,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.01,
+    "longShots": 15.01,
+    "heading": 15.01,
+    "acceleration": 15.01,
+    "positioning": 15.01
+   },
+   "otherCentre": 11.51,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9357,
+    "O": 0.4308
+   },
+   "evidence": [
+    "R-702:david-donald-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-berry-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.2143,
+   "confidence": 0.24,
+   "R": 0.3174,
+   "tier": 2,
+   "keyCentres": {
+    "shotStopping": 12.17,
+    "areaControl": 12.17,
+    "handToHand": 12.17,
+    "areaPositioning": 12.17,
+    "concentration": 12.17
+   },
+   "otherCentre": 8.67,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.2143
+   },
+   "evidence": [
+    "R-702:fred-berry-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-blackman-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.4324,
+   "confidence": 0.7,
+   "R": 0.47,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.7,
+    "stamina": 13.7,
+    "tackling": 13.7,
+    "teamwork": 13.7,
+    "endurance": 13.7
+   },
+   "otherCentre": 10.2,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.5
+   },
+   "evidence": [
+    "R-702:fred-blackman-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "fred-watts-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.5267,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.27,
+    "stamina": 14.27,
+    "tackling": 14.27,
+    "teamwork": 14.27,
+    "endurance": 14.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:fred-watts-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-fox-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.2703,
+   "confidence": 0.48,
+   "R": 0.4198,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.2,
+    "stamina": 13.2,
+    "tackling": 13.2,
+    "teamwork": 13.2,
+    "endurance": 13.2
+   },
+   "otherCentre": 9.7,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.2778
+   },
+   "evidence": [
+    "R-702:george-fox-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-wodehouse-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.5267,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.27,
+    "stamina": 14.27,
+    "tackling": 14.27,
+    "teamwork": 14.27,
+    "endurance": 14.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:george-wodehouse-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-pidgeon-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1733,
+   "confidence": 0.36,
+   "R": 0.4144,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.14,
+    "longShots": 13.14,
+    "heading": 13.14,
+    "acceleration": 13.14,
+    "positioning": 13.14
+   },
+   "otherCentre": 9.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.1857
+   },
+   "evidence": [
+    "R-702:harry-pidgeon-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-pullen-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.6757,
+   "confidence": 0.6,
+   "R": 0.6285,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.29,
+    "stamina": 15.29,
+    "tackling": 15.29,
+    "teamwork": 15.29,
+    "endurance": 15.29
+   },
+   "otherCentre": 11.79,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.1,
+   "subscores": {
+    "A": 0.6389
+   },
+   "evidence": [
+    "R-702:harry-pullen-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "isaac-haggan-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.0405,
+   "confidence": 0.06,
+   "R": 0.5267,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.27,
+    "stamina": 14.27,
+    "tackling": 14.27,
+    "teamwork": 14.27,
+    "endurance": 14.27
+   },
+   "otherCentre": 10.77,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0556
+   },
+   "evidence": [
+    "R-702:isaac-haggan-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-broster-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8919,
+   "confidence": 0.8,
+   "R": 0.8251,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.25,
+    "stamina": 17.25,
+    "tackling": 17.25,
+    "teamwork": 17.25,
+    "endurance": 17.25
+   },
+   "otherCentre": 13.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8056,
+    "O": 0.6667
+   },
+   "evidence": [
+    "R-702:jack-broster-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-smith-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.96,
+   "confidence": 0.8,
+   "R": 0.878,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 17.78,
+    "longShots": 17.78,
+    "heading": 17.78,
+    "acceleration": 17.78,
+    "positioning": 17.78
+   },
+   "otherCentre": 14.28,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.7538
+   },
+   "evidence": [
+    "R-702:jack-smith-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-birch-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8533,
+   "confidence": 0.8,
+   "R": 0.7927,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.93,
+    "longShots": 16.93,
+    "heading": 16.93,
+    "acceleration": 16.93,
+    "positioning": 16.93
+   },
+   "otherCentre": 13.43,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9357,
+    "O": 0.7231
+   },
+   "evidence": [
+    "R-702:jimmy-birch-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jimmy-miller-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.08,
+   "confidence": 0.18,
+   "R": 0.4654,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.65,
+    "longShots": 13.65,
+    "heading": 13.65,
+    "acceleration": 13.65,
+    "positioning": 13.65
+   },
+   "otherCentre": 10.15,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.73,
+   "subscores": {
+    "A": 0.1143
+   },
+   "evidence": [
+    "R-702:jimmy-miller-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-merrick-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.7857,
+   "confidence": 0.7,
+   "R": 0.655,
+   "tier": 4,
+   "keyCentres": {
+    "shotStopping": 15.55,
+    "areaControl": 15.55,
+    "handToHand": 15.55,
+    "areaPositioning": 15.55,
+    "concentration": 15.55
+   },
+   "otherCentre": 12.05,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.7857
+   },
+   "evidence": [
+    "R-702:joe-merrick-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-wingrove-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.8649,
+   "confidence": 0.7,
+   "R": 0.7727,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.73,
+    "stamina": 16.73,
+    "tackling": 16.73,
+    "teamwork": 16.73,
+    "endurance": 16.73
+   },
+   "otherCentre": 13.23,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.95,
+   "subscores": {
+    "A": 0.75
+   },
+   "evidence": [
+    "R-702:joe-wingrove-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "john-baldock-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.9459,
+   "confidence": 0.8,
+   "R": 0.8683,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.68,
+    "stamina": 17.68,
+    "tackling": 17.68,
+    "teamwork": 17.68,
+    "endurance": 17.68
+   },
+   "otherCentre": 14.18,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9444,
+    "O": 0.6296
+   },
+   "evidence": [
+    "R-702:john-baldock-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joseph-wilde-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1892,
+   "confidence": 0.36,
+   "R": 0.4251,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.25,
+    "stamina": 13.25,
+    "tackling": 13.25,
+    "teamwork": 13.25,
+    "endurance": 13.25
+   },
+   "otherCentre": 9.75,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.46,
+   "subscores": {
+    "A": 0.2222
+   },
+   "evidence": [
+    "R-702:joseph-wilde-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-cain-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2133,
+   "confidence": 0.42,
+   "R": 0.4086,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.09,
+    "longShots": 13.09,
+    "heading": 13.09,
+    "acceleration": 13.09,
+    "positioning": 13.09
+   },
+   "otherCentre": 9.59,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.37,
+   "subscores": {
+    "A": 0.2143
+   },
+   "evidence": [
+    "R-702:tommy-cain-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "walter-lowe-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0,
+   "confidence": 0.06,
+   "R": 0.517,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.17,
+    "longShots": 14.17,
+    "heading": 14.17,
+    "acceleration": 14.17,
+    "positioning": 14.17
+   },
+   "otherCentre": 10.67,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.91,
+   "subscores": {
+    "A": 0.0071
+   },
+   "evidence": [
+    "R-702:walter-lowe-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-sutch-queens-park-rangers-1865",
+   "season": "1919-20",
+   "club": "queens-park-rangers",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.64,
+   "confidence": 0.07,
+   "R": 0.5563,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.56,
+    "longShots": 14.56,
+    "heading": 14.56,
+    "acceleration": 14.56,
+    "positioning": 14.56
+   },
+   "otherCentre": 11.06,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.9,
+   "subscores": {
+    "A": 0.0071,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:william-sutch-queens-park-rangers-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Queens_Park_Rangers_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "albert-gardner-1865",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0,
+   "confidence": 0.08,
+   "R": 0.4549,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.55,
+    "stamina": 13.55,
+    "tackling": 13.55,
+    "teamwork": 13.55,
+    "endurance": 13.55
+   },
+   "otherCentre": 10.05,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:albert-gardner-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alec-mcclure-1892",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.2333,
+   "confidence": 0.8,
+   "R": 0.2856,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.86,
+    "stamina": 11.86,
+    "tackling": 11.86,
+    "teamwork": 11.86,
+    "endurance": 11.86
+   },
+   "otherCentre": 8.36,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3214,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:alec-mcclure-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alf-wilson-1890",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.025,
+   "confidence": 0.16,
+   "R": 0.214,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.14,
+    "marking": 11.14,
+    "positioning": 11.14,
+    "strength": 11.14,
+    "heading": 11.14
+   },
+   "otherCentre": 7.64,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0278,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:alf-wilson-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "archie-roe-1893",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1,
+   "confidence": 0.24,
+   "R": 0.3939,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.94,
+    "longShots": 12.94,
+    "heading": 12.94,
+    "acceleration": 12.94,
+    "positioning": 12.94
+   },
+   "otherCentre": 9.44,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1143,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:archie-roe-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bert-millard-1898",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8267,
+   "confidence": 0.8,
+   "R": 0.7587,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.09,
+    "longShots": 16.59,
+    "heading": 16.59,
+    "acceleration": 16.09,
+    "positioning": 15.59
+   },
+   "otherCentre": 13.09,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7,
+    "O": 0.8462
+   },
+   "evidence": [
+    "R-702:bert-millard-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-morgan-1891",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5867,
+   "confidence": 0.8,
+   "R": 0.5667,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.67,
+    "longShots": 14.67,
+    "heading": 14.67,
+    "acceleration": 14.67,
+    "positioning": 14.67
+   },
+   "otherCentre": 11.17,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6857,
+    "O": 0.5538
+   },
+   "evidence": [
+    "R-702:billy-morgan-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dan-tremelling-small-heath-1897",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.87,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.7,
+    "areaControl": 17.7,
+    "handToHand": 17.7,
+    "areaPositioning": 17.7,
+    "concentration": 16.7
+   },
+   "otherCentre": 14.2,
+   "draw": 2,
+   "roles": [],
+   "age": 21,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 1.0,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:dan-tremelling-small-heath-1897:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "frank-womack-1865",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.7,
+   "confidence": 0.8,
+   "R": 0.61,
+   "tier": 4,
+   "keyCentres": {
+    "tackling": 15.1,
+    "marking": 15.1,
+    "positioning": 15.6,
+    "strength": 15.1,
+    "heading": 15.1
+   },
+   "otherCentre": 11.6,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7222,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:frank-womack-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-davies-1900",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4,
+   "confidence": 0.8,
+   "R": 0.4173,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 12.67,
+    "longShots": 13.17,
+    "heading": 13.17,
+    "acceleration": 12.67,
+    "positioning": 12.17
+   },
+   "otherCentre": 9.67,
+   "draw": 2,
+   "roles": [],
+   "age": 19,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5143,
+    "O": 0.4077
+   },
+   "evidence": [
+    "R-702:george-davies-1900:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-elkes-1894",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7733,
+   "confidence": 0.8,
+   "R": 0.716,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.16,
+    "longShots": 16.16,
+    "heading": 16.16,
+    "acceleration": 16.16,
+    "positioning": 16.16
+   },
+   "otherCentre": 12.66,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5357,
+    "O": 0.8769
+   },
+   "evidence": [
+    "R-702:jack-elkes-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-watson-1892",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.025,
+   "confidence": 0.16,
+   "R": 0.214,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.14,
+    "marking": 11.14,
+    "positioning": 11.14,
+    "strength": 11.14,
+    "heading": 11.14
+   },
+   "otherCentre": 7.64,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0278,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:jack-watson-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jackie-whitehouse-1897",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6667,
+   "confidence": 0.8,
+   "R": 0.6307,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.31,
+    "longShots": 15.31,
+    "heading": 15.31,
+    "acceleration": 15.31,
+    "positioning": 15.31
+   },
+   "otherCentre": 11.81,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8571,
+    "O": 0.5231
+   },
+   "evidence": [
+    "R-702:jackie-whitehouse-1897:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-short-1896",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.8667,
+   "confidence": 0.8,
+   "R": 0.7907,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 16.91,
+    "longShots": 16.91,
+    "heading": 16.91,
+    "acceleration": 16.91,
+    "positioning": 16.91
+   },
+   "otherCentre": 13.41,
+   "draw": 2,
+   "roles": [
+    "prolific-scorer"
+   ],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5357,
+    "O": 0.9538
+   },
+   "evidence": [
+    "R-702:james-short-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-roulson-1891",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.7,
+   "confidence": 0.8,
+   "R": 0.6589,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 15.59,
+    "stamina": 15.59,
+    "tackling": 15.59,
+    "teamwork": 15.59,
+    "endurance": 15.59
+   },
+   "otherCentre": 12.09,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8571,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:joe-roulson-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "laurie-burkinshaw-1893",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.5467,
+   "confidence": 0.8,
+   "R": 0.5347,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 14.35,
+    "longShots": 14.35,
+    "heading": 14.35,
+    "acceleration": 14.35,
+    "positioning": 14.35
+   },
+   "otherCentre": 10.85,
+   "draw": 2,
+   "roles": [],
+   "age": 25,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7857,
+    "O": 0.4077
+   },
+   "evidence": [
+    "R-702:laurie-burkinshaw-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "percy-barton-1865",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 1.0,
+   "confidence": 0.8,
+   "R": 0.8989,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.99,
+    "stamina": 17.99,
+    "tackling": 17.99,
+    "teamwork": 17.99,
+    "endurance": 17.99
+   },
+   "otherCentre": 14.49,
+   "draw": 2,
+   "roles": [
+    "tireless-runner"
+   ],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9286,
+    "O": 0.8571
+   },
+   "evidence": [
+    "R-702:percy-barton-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "richard-gibson-1865",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4267,
+   "confidence": 0.8,
+   "R": 0.4387,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.39,
+    "longShots": 13.39,
+    "heading": 13.39,
+    "acceleration": 13.39,
+    "positioning": 13.39
+   },
+   "otherCentre": 9.89,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3143,
+    "O": 0.5385
+   },
+   "evidence": [
+    "R-702:richard-gibson-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-evans-1896",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.0667,
+   "confidence": 0.48,
+   "R": 0.2891,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.89,
+    "stamina": 11.89,
+    "tackling": 11.89,
+    "teamwork": 11.89,
+    "endurance": 11.89
+   },
+   "otherCentre": 8.39,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.28,
+   "subscores": {
+    "A": 0.1071,
+    "O": 0.2679
+   },
+   "evidence": [
+    "R-702:tom-evans-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-white-1896",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.2,
+   "confidence": 0.8,
+   "R": 0.21,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.1,
+    "marking": 11.1,
+    "positioning": 11.1,
+    "strength": 11.1,
+    "heading": 11.1
+   },
+   "otherCentre": 7.6,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2222,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:tom-white-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "william-ball-1865",
+   "season": "1919-20",
+   "club": "small-heath",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.3,
+   "confidence": 0.8,
+   "R": 0.29,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.9,
+    "marking": 11.9,
+    "positioning": 12.9,
+    "strength": 11.9,
+    "heading": 11.9
+   },
+   "otherCentre": 8.4,
+   "draw": 2,
+   "roles": [],
+   "age": 33,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3333,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:william-ball-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Birmingham_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "alec-milne-1889",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.527,
+   "confidence": 0.8,
+   "R": 0.4916,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 13.92,
+    "stamina": 12.92,
+    "tackling": 13.92,
+    "teamwork": 14.42,
+    "endurance": 12.92
+   },
+   "otherCentre": 10.42,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6944,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:alec-milne-1889:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "arthur-watkin-1895",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.4933,
+   "confidence": 0.8,
+   "R": 0.4743,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.74,
+    "longShots": 13.74,
+    "heading": 13.74,
+    "acceleration": 13.74,
+    "positioning": 13.74
+   },
+   "otherCentre": 10.24,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3429,
+    "O": 0.6308
+   },
+   "evidence": [
+    "R-702:arthur-watkin-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bill-charnley-1895",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.0267,
+   "confidence": 0.16,
+   "R": 0.3387,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.39,
+    "longShots": 12.39,
+    "heading": 12.39,
+    "acceleration": 12.39,
+    "positioning": 12.39
+   },
+   "otherCentre": 8.89,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 1.76,
+   "subscores": {
+    "A": 0.0429,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:bill-charnley-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-tempest-1893",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.44,
+   "confidence": 0.8,
+   "R": 0.4316,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.32,
+    "longShots": 13.32,
+    "heading": 13.32,
+    "acceleration": 13.32,
+    "positioning": 13.32
+   },
+   "otherCentre": 9.82,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.8286,
+    "O": 0.2615
+   },
+   "evidence": [
+    "R-702:billy-tempest-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "billy-twemlow-1892",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.6,
+   "confidence": 0.8,
+   "R": 0.55,
+   "tier": 3,
+   "keyCentres": {
+    "tackling": 14.5,
+    "marking": 14.5,
+    "positioning": 14.5,
+    "strength": 14.5,
+    "heading": 14.5
+   },
+   "otherCentre": 11.0,
+   "draw": 2,
+   "roles": [],
+   "age": 27,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5556,
+    "O": 0.8889
+   },
+   "evidence": [
+    "R-702:billy-twemlow-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "bob-whittingham-stoke-1889",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7467,
+   "confidence": 0.8,
+   "R": 0.677,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.77,
+    "longShots": 15.77,
+    "heading": 15.77,
+    "acceleration": 14.77,
+    "positioning": 16.27
+   },
+   "otherCentre": 12.27,
+   "draw": 2,
+   "roles": [],
+   "age": 30,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5571,
+    "O": 0.8
+   },
+   "evidence": [
+    "R-702:bob-whittingham-stoke-1889:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "charlie-parker-1891",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.9,
+   "confidence": 0.8,
+   "R": 0.8117,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.12,
+    "stamina": 17.12,
+    "tackling": 17.12,
+    "teamwork": 17.12,
+    "endurance": 17.12
+   },
+   "otherCentre": 13.62,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7143,
+    "O": 0.8929
+   },
+   "evidence": [
+    "R-702:charlie-parker-1891:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-boxley-1890",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.6533,
+   "confidence": 0.64,
+   "R": 0.5615,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.61,
+    "longShots": 14.61,
+    "heading": 14.61,
+    "acceleration": 13.61,
+    "positioning": 15.11
+   },
+   "otherCentre": 11.11,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 1.04,
+   "subscores": {
+    "A": 0.2286,
+    "O": 0.8769
+   },
+   "evidence": [
+    "R-702:david-boxley-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "david-brown-1887",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.7867,
+   "confidence": 0.8,
+   "R": 0.709,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 15.09,
+    "longShots": 16.09,
+    "heading": 16.09,
+    "acceleration": 15.09,
+    "positioning": 16.59
+   },
+   "otherCentre": 12.59,
+   "draw": 2,
+   "roles": [],
+   "age": 31,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7286,
+    "O": 0.7692
+   },
+   "evidence": [
+    "R-702:david-brown-1887:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "dickie-smith-1890",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.6,
+   "confidence": 0.8,
+   "R": 0.5717,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.72,
+    "stamina": 13.72,
+    "tackling": 14.72,
+    "teamwork": 15.22,
+    "endurance": 13.72
+   },
+   "otherCentre": 11.22,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5714,
+    "O": 0.625
+   },
+   "evidence": [
+    "R-702:dickie-smith-1890:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-clarke-1894",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.5667,
+   "confidence": 0.8,
+   "R": 0.545,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.45,
+    "stamina": 14.45,
+    "tackling": 14.45,
+    "teamwork": 14.45,
+    "endurance": 14.45
+   },
+   "otherCentre": 10.95,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.5,
+    "O": 0.6964
+   },
+   "evidence": [
+    "R-702:george-clarke-1894:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-jarvis-1889",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.72,
+   "confidence": 0.8,
+   "R": 0.6556,
+   "tier": 4,
+   "keyCentres": {
+    "speed": 14.56,
+    "longShots": 15.56,
+    "heading": 15.56,
+    "acceleration": 14.56,
+    "positioning": 16.06
+   },
+   "otherCentre": 12.06,
+   "draw": 2,
+   "roles": [],
+   "age": 29,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.7143,
+    "O": 0.7
+   },
+   "evidence": [
+    "R-702:george-jarvis-1889:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "george-smart-1865",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1351,
+   "confidence": 0.32,
+   "R": 0.2812,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 11.81,
+    "stamina": 11.81,
+    "tackling": 11.81,
+    "teamwork": 11.81,
+    "endurance": 11.81
+   },
+   "otherCentre": 8.31,
+   "draw": 2,
+   "roles": [],
+   "age": "unknown",
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1389,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:george-smart-1865:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "harry-wootton-1896",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.1081,
+   "confidence": 0.08,
+   "R": 0.3306,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.31,
+    "stamina": 12.31,
+    "tackling": 12.31,
+    "teamwork": 12.31,
+    "endurance": 12.31
+   },
+   "otherCentre": 8.81,
+   "draw": 2,
+   "roles": [],
+   "age": 23,
+   "starsSpread": 1.88,
+   "subscores": {
+    "A": 0.0556,
+    "O": 0.2778
+   },
+   "evidence": [
+    "R-702:harry-wootton-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "jack-maddock-1896",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.25,
+   "confidence": 0.8,
+   "R": 0.27,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.7,
+    "marking": 11.7,
+    "positioning": 11.7,
+    "strength": 11.7,
+    "heading": 11.7
+   },
+   "otherCentre": 8.2,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.2778,
+    "O": 1.0
+   },
+   "evidence": [
+    "R-702:jack-maddock-1896:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "james-martin-1898",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.2933,
+   "confidence": 0.8,
+   "R": 0.3143,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.64,
+    "longShots": 12.14,
+    "heading": 12.14,
+    "acceleration": 11.64,
+    "positioning": 11.14
+   },
+   "otherCentre": 8.64,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3857,
+    "O": 0.2923
+   },
+   "evidence": [
+    "R-702:james-martin-1898:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "joe-jones-1887",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "half-back",
+   "pool": "half",
+   "P": 0.3667,
+   "confidence": 0.8,
+   "R": 0.385,
+   "tier": 2,
+   "keyCentres": {
+    "passing": 12.85,
+    "stamina": 10.85,
+    "tackling": 12.85,
+    "teamwork": 13.85,
+    "endurance": 10.85
+   },
+   "otherCentre": 9.35,
+   "draw": 2,
+   "roles": [],
+   "age": 32,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.1786,
+    "O": 0.9643
+   },
+   "evidence": [
+    "R-702:joe-jones-1887:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "louis-page-stoke-1899",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.32,
+   "confidence": 0.8,
+   "R": 0.3356,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 11.86,
+    "longShots": 12.36,
+    "heading": 12.36,
+    "acceleration": 11.86,
+    "positioning": 11.36
+   },
+   "otherCentre": 8.86,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.3571,
+    "O": 0.3231
+   },
+   "evidence": [
+    "R-702:louis-page-stoke-1899:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "matthew-burton-1897",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.1,
+   "confidence": 0.24,
+   "R": 0.3266,
+   "tier": 2,
+   "keyCentres": {
+    "speed": 12.27,
+    "longShots": 12.27,
+    "heading": 12.27,
+    "acceleration": 12.27,
+    "positioning": 12.27
+   },
+   "otherCentre": 8.77,
+   "draw": 2,
+   "roles": [],
+   "age": 22,
+   "starsSpread": 1.64,
+   "subscores": {
+    "A": 0.1143,
+    "O": 0.1231
+   },
+   "evidence": [
+    "R-702:matthew-burton-1897:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "percy-brooke-1893",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "full-back",
+   "pool": "back",
+   "P": 0.15,
+   "confidence": 0.32,
+   "R": 0.286,
+   "tier": 2,
+   "keyCentres": {
+    "tackling": 11.86,
+    "marking": 11.86,
+    "positioning": 11.86,
+    "strength": 11.86,
+    "heading": 11.86
+   },
+   "otherCentre": 8.36,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 1.52,
+   "subscores": {
+    "A": 0.1667,
+    "O": 0.3889
+   },
+   "evidence": [
+    "R-702:percy-brooke-1893:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tom-kay-1892",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": 0.9286,
+   "confidence": 0.8,
+   "R": 0.8129,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.13,
+    "areaControl": 17.13,
+    "handToHand": 17.13,
+    "areaPositioning": 17.13,
+    "concentration": 17.13
+   },
+   "otherCentre": 13.63,
+   "draw": 2,
+   "roles": [],
+   "age": 26,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.9286,
+    "O": 0.5
+   },
+   "evidence": [
+    "R-702:tom-kay-1892:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "wilf-phillips-1895",
+   "season": "1919-20",
+   "club": "stoke",
+   "position": "forward",
+   "pool": "forward",
+   "P": 0.48,
+   "confidence": 0.8,
+   "R": 0.4636,
+   "tier": 3,
+   "keyCentres": {
+    "speed": 13.64,
+    "longShots": 13.64,
+    "heading": 13.64,
+    "acceleration": 13.64,
+    "positioning": 13.64
+   },
+   "otherCentre": 10.14,
+   "draw": 2,
+   "roles": [],
+   "age": 24,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.4214,
+    "O": 0.5769
+   },
+   "evidence": [
+    "R-702:wilf-phillips-1895:1919-20",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Stoke_F.C._season (squad statistics table)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "sid-bowser-1891",
+   "season": "1919-20",
+   "club": "west-bromwich-albion",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.7568,
+   "confidence": 0.9,
+   "R": 0.7161,
+   "tier": 4,
+   "keyCentres": {
+    "passing": 16.16,
+    "stamina": 16.16,
+    "tackling": 16.16,
+    "teamwork": 16.16,
+    "endurance": 16.16
+   },
+   "otherCentre": 12.66,
+   "draw": 2,
+   "roles": [],
+   "age": 28,
+   "starsSpread": 0.65,
+   "subscores": {
+    "A": 0.9722,
+    "O": 0.8889,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:sid-bowser-1891:1919-20",
+    "https://en.wikipedia.org/wiki/Sid_Bowser (career statistics table)",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League (champions)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
+  },
+  {
+   "person": "tommy-magee-1899",
+   "season": "1919-20",
+   "club": "west-bromwich-albion",
+   "position": null,
+   "pool": "unplaced",
+   "P": 0.5676,
+   "confidence": 0.8,
+   "R": 0.5241,
+   "tier": 3,
+   "keyCentres": {
+    "passing": 14.24,
+    "stamina": 13.74,
+    "tackling": 14.24,
+    "teamwork": 13.24,
+    "endurance": 13.74
+   },
+   "otherCentre": 10.74,
+   "draw": 2,
+   "roles": [],
+   "age": 20,
+   "starsSpread": 0.8,
+   "subscores": {
+    "A": 0.6111,
+    "O": 0.9259,
+    "H": 0.25
+   },
+   "evidence": [
+    "R-702:tommy-magee-1899:1919-20",
+    "https://en.wikipedia.org/wiki/Tommy_Magee (text)",
+    "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League (champions)"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5"
   }
  ]
 }

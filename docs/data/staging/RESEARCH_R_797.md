@@ -18,3 +18,9 @@ Printed men with no staged exact name are skipped (short/long forms: Samuel Hard
 
 ## Not done
 No Wikipedia season page for the 40 clubs above; lfchistory not needed (Liverpool table read). Caps: no page printing 1919-20 international line-ups was read. Club-statistics sites for the other clubs not tried. No site was dead.
+
+## Fold (R-797, 2026-12-05)
+- `incoming/R-797/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-797.json`: 182 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-797.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

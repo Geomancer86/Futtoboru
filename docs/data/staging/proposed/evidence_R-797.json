@@ -1120,9 +1120,9 @@
     "person": "sam-taylor-1893",
     "season": "1919-20",
     "club": "huddersfield-town",
-    "leagueApps": 42,
-    "leagueGoals": 35,
-    "cupApps": 6,
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
     "caps": null,
     "honours": [
       {
@@ -1133,7 +1133,7 @@
       }
     ],
     "captain": false,
-    "notes": "Season page prints \"Sammy Taylor\", the final line-up \"Sam Taylor\" (staged name Sam Taylor, one man at the club, top scorer of the Second Division).",
+    "notes": "Season page prints \"Sammy Taylor\", the final line-up \"Sam Taylor\" (staged name Sam Taylor, one man at the club, top scorer of the Second Division). PM 2026-12-05: apps/goals removed (printed as \"Sammy Taylor\"; no one page prints both forms); final honour kept (exact name).",
     "source": [
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_Huddersfield_Town_A.F.C._season (squad statistics table)",
       "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
@@ -2828,29 +2828,6 @@
     ]
   },
   {
-    "person": "arthur-grimsdell-1894",
-    "season": "1919-20",
-    "club": "tottenham-hotspur",
-    "leagueApps": null,
-    "leagueGoals": null,
-    "cupApps": null,
-    "caps": null,
-    "honours": [
-      {
-        "kind": "champion",
-        "year": 1920,
-        "competition": "Second Division",
-        "club": "tottenham-hotspur"
-      }
-    ],
-    "captain": false,
-    "notes": "Article honours section lists Football League Second Division 1919-20; text says he led the team to win it; apps not printed.",
-    "source": [
-      "https://en.wikipedia.org/wiki/Arthur_Grimsdell (honours)",
-      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League (Second Division winners)"
-    ]
-  },
-  {
     "person": "fred-morris-1893",
     "season": "1919-20",
     "club": "west-bromwich-albion",
@@ -2858,16 +2835,9 @@
     "leagueGoals": 37,
     "cupApps": null,
     "caps": null,
-    "honours": [
-      {
-        "kind": "champion",
-        "year": 1920,
-        "competition": "Football League",
-        "club": "west-bromwich-albion"
-      }
-    ],
+    "honours": null,
     "captain": false,
-    "notes": "Top scorer of the 1919-20 First Division with 37 goals (league page and article text); apps not printed.",
+    "notes": "Top scorer of the 1919-20 First Division with 37 goals (league page and article text); apps not printed. PM 2026-12-05: champion honour removed (honours only for men with printed League apps); goals kept.",
     "source": [
       "https://en.wikipedia.org/wiki/Fred_Morris_(footballer%2C_born_1893) (text)",
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League (top scorer, champions)"
