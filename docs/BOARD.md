@@ -23,8 +23,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
-| START-89: producer 4 Dec (D-2 B for 1889-90): New Game offers 1889-90 as a start season (own pack folder from staging, thin squads topped up with generated men, 1888-89 as history) | WORKSTATION | `ws/START-89` | 2026-12-04 |
 | CARRY-89: producer 4 Dec: New Game > 1889-90 > "Carry on my 1888-89 career": the player's club, men, honours and played 1888-89 from a season-1 save, the rest of the world from the 1889-90 data | WORKSTATION | `ws/CARRY-89` | 2026-12-04 |
+| MEANS-01: playtest 5 Dec D31 dead end: short-of-men signings to the band minimum, means from own admission/gates/stature, "ask the committee for more for wages" lever (player + AI) | WORKSTATION | `ws/MEANS-01` | 2026-12-05 |
+| START-89b: 1889-90 start: League clubs to 16 men, start balances to reach September, seeded free list | WORKSTATION | `ws/START-89b` | 2026-12-05 |
+| CARRY-89b: wire "Carry on my 1888-89 career" into New Game > 1889-90 | WORKSTATION | `ws/CARRY-89b` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | START-1892 (D60 P7, D61 Q-7): second New Career start — data-driven start-season list, world builder for a later season, proven on a test pack; 1892-93 appears once the 16 Dec core push adds its pack | BOOK3PRO | `b3/START-1892` | 2026-12-04 |
 | RULE-EFF1: D61 F6 era rules with effects, batch 1 (1888-1894 laws: referee free kick without appeal, decision final, linesmen, goal-kick goal, penalty-area markings, dangerous play, pushing, keeper second touch); refresh `coded` flags by real readers | WORKSTATION | `ws/RULE-EFF1` | 2026-12-04 |
