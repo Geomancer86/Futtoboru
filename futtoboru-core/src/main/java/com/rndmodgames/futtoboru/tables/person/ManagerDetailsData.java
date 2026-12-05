@@ -37,6 +37,66 @@ public final class ManagerDetailsData {
         return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(reputation, REPUTATION_CUTS);
     }
 
+    /** CAREER-02 (placeholder D30): the doubt, in attribute points, of the man himself hearing his name; others hear less */
+    public static final double SELF_SPREAD = 1.0;
+    public static final double OTHER_SPREAD = 2.0;
+
+    /**
+     * CAREER-02 (D46): a name as stars by hearsay: the spread follows the observer, who hears of it from others and
+     * is never sure of the exact standing ({@code spread} 0 = exact).
+     */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating reputationStars(int reputation,
+            double spread) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.around(reputation, REPUTATION_CUTS, spread);
+    }
+
+    /** CAREER-02: the last {@code max} lines of why his name moved, newest first */
+    public static List<com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry> fameWhy(Person person, int max) {
+        List<com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry> all =
+                com.rndmodgames.futtoboru.engine.jobs.FameLog.entries(person);
+        List<com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry> out = new ArrayList<>();
+        for (int i = all.size() - 1; i >= 0 && out.size() < max; i--) {
+            out.add(all.get(i));
+        }
+        return out;
+    }
+
+    private static String fameWhyWord(String reason) {
+        String key;
+        switch (reason) {
+            case "finish_met" -> key = "fame_why_finish_met";
+            case "finish_missed" -> key = "fame_why_finish_missed";
+            case "title" -> key = "fame_why_title";
+            case "cup_met" -> key = "fame_why_cup_met";
+            case "cup_missed" -> key = "fame_why_cup_missed";
+            case "books_met" -> key = "fame_why_books_met";
+            case "books_missed" -> key = "fame_why_books_missed";
+            case "steady" -> key = "fame_why_steady";
+            case "dismissed" -> key = "fame_why_dismissed";
+            case "reelected" -> key = "fame_why_reelected";
+            case "idle" -> key = "fame_why_idle";
+            case "history" -> key = "fame_why_history";
+            default -> {
+                return null;
+            }
+        }
+        return com.rndmodgames.localization.LanguageModLoader.getValue(key);
+    }
+
+    /** CAREER-02: one why line in words (never a number): "1889-90: your name stood higher: a place at or above..." */
+    public static String fameWhyLine(com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e) {
+        StringBuilder reasons = new StringBuilder();
+        for (String r : e.reasons()) {
+            String word = fameWhyWord(r);
+            if (word != null) {
+                reasons.append(reasons.length() == 0 ? "" : "; ").append(word);
+            }
+        }
+        String key = e.change() > 0 ? "fame_why_line_up" : e.change() < 0 ? "fame_why_line_down" : "fame_why_line_same";
+        return com.rndmodgames.localization.LanguageModLoader.format(key,
+                com.rndmodgames.futtoboru.data.Season.label(e.year()), reasons.toString());
+    }
+
     /** @return the committee's confidence as exact stars: the secretary hears it from them in so many words */
     public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating confidenceStars(int confidence) {
         return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(confidence, CONFIDENCE_CUTS);

@@ -129,6 +129,28 @@ class ClubOfficeScreensLayoutTest extends ScreenHarness {
     }
 
     @Test
+    void personalDetailsShowTheWhyLinesOfHisNameAndFit() {
+        Person me = save.getOwner();
+        com.rndmodgames.futtoboru.engine.jobs.FameLog.add(me, 1888, 6, java.util.List.of("finish_met", "title"));
+        com.rndmodgames.futtoboru.engine.jobs.FameLog.add(me, 1889, -3, java.util.List.of("books_missed"));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                PersonDetailsScreenTable screen = new PersonDetailsScreenTable(application);
+                screen.updateDynamicPersonComponents(me);
+                place(stage, size, screen);
+                String where = where("personal details why", size);
+                assertFits(stage, screen, where);
+                String shown = text(screen);
+                assertTrue(shown.contains(LanguageModLoader.getValue("fame_why_title")), where + ": the title line");
+                assertTrue(shown.contains(LanguageModLoader.getValue("fame_why_books_missed")), where + ": the books line");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
     void personalDetailsOfAManWithoutAClubSayWhyAndOfNobodyOpenEmpty() {
         Stage stage = stage();
         try {

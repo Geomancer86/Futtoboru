@@ -78,9 +78,14 @@ public final class SaveCodec {
      * 4: players have {@code footballIq}, FUT-03 IQ-02;
      * 5: no new field, it marks a save written after the ECS engine became the default (E06-FLIP, D53 C-6), so only a
      * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED;
-     * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01).
+     * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01;
+     * 7: persons have an optional {@code fameLog}, and an older career's secretary has his standing rebuilt from the
+     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02).
      */
-    public static final int SAVE_VERSION = 6;
+    public static final int SAVE_VERSION = 7;
+
+    /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
+    public static final int FAME_BACKFILL_BEFORE = 7;
 
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
@@ -459,6 +464,10 @@ public final class SaveCodec {
                 // knowledgeCounted and make the next save differ (the load must be idempotent)
                 if (parsed.fileVersion < KNOWLEDGE_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
+                }
+                // CAREER-02: a career from before the fame log is not stuck at 50
+                if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
                 }
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
