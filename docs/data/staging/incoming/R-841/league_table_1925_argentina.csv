@@ -1,0 +1,24 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1925,1,club-atletico-huracan,21,18,2,1,51,12,38,"champions (play-off v Nueva Chicago, 22 Aug 1926, awarded)",SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,2,nueva-chicago,21,18,2,1,46,10,38,level on points with Huracan; lost the play-off,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,3,club-el-porvenir,21,14,4,3,31,15,32,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,4,club-atletico-temperley,20,13,4,3,35,14,30,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,5,chacarita-juniors,21,12,4,5,42,18,28,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,6,argentino-de-banfield,21,9,5,7,31,23,23,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,7,palermo-buenos-aires,21,10,3,8,29,26,23,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,8,sportivo-villa-urquiza,22,8,6,8,22,24,22,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,9,club-progresista,22,6,10,6,23,27,22,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,10,sportivo-barracas,21,8,5,8,22,26,21,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,11,sportsman-buenos-aires,21,5,8,8,17,21,18,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,12,sportivo-dock-sud,21,4,10,7,14,24,18,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,13,club-atletico-del-plata,20,7,4,9,19,31,18,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,14,sportivo-del-norte,21,6,5,10,18,30,17,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,15,all-boys,21,5,6,10,16,19,16,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,16,boca-alumni,21,5,6,10,13,27,16,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,17,platense-ii-buenos-aires,20,4,7,9,17,25,15,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,18,argentino-de-quilmes,20,4,7,9,18,30,15,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,19,porteno-athletic-club,21,3,8,10,24,44,14,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,20,boca-juniors,7,6,1,0,16,3,13,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,21,club-san-fernando,22,4,5,13,19,30,13,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,22,argentinos-juniors,22,3,7,12,13,24,13,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925,23,club-atletico-alvear,20,2,1,17,8,41,5,,SRC:https://www.rsssf.org/tablesa/arg25.html
