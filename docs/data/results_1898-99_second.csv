@@ -275,30 +275,30 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1899-04-22,royal-arsenal,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.WoolwichArsenal.html
 1899-04-29,leicester-fosse,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.LeicesterFosse.html
 1899-04-29,loughborough,new-brighton-tower,6,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.Loughborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.NewBrightonTower.html
-,barnsley,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-10-01,barnsley,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-12-31,barnsley,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
-,barnsley,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,barnsley,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-10-15,barnsley,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-29,barnsley,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-01-14,barnsley,small-heath,7,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
-,blackpool,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-11-19,blackpool,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-09-24,blackpool,burslem-port-vale,0,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
-,blackpool,grimsby-town,3,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackpool,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-10-22,blackpool,grimsby-town,3,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-15,blackpool,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-03-08,blackpool,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 1898-09-03,burslem-port-vale,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1899-01-21,burslem-port-vale,blackpool,6,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1898-10-01,burslem-port-vale,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1899-02-18,burslem-port-vale,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
 1899-01-07,burslem-port-vale,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
-,grimsby-town,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,grimsby-town,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-12-10,grimsby-town,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-29,grimsby-town,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-02-21,grimsby-town,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season
-,grimsby-town,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,grimsby-town,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,lincoln-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,lincoln-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,lincoln-city,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,lincoln-city,grimsby-town,1,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-11-19,grimsby-town,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-08,grimsby-town,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-25,lincoln-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-12,lincoln-city,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-22,lincoln-city,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-28,lincoln-city,grimsby-town,1,6,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-03-31,lincoln-city,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 1898-09-17,small-heath,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season
 1898-12-26,small-heath,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season

@@ -1,0 +1,42 @@
+{
+  "id": "season-1898-99",
+  "name": "Season 1898-99 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1894-95",
+    "1895-96",
+    "1896-97",
+    "1897-98",
+    "1898-99"
+  ],
+  "startSeasons": [
+    "1898-99"
+  ],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1894-95/history.json",
+    "seasons/1894-95/results.json",
+    "seasons/1894-95/season.json",
+    "seasons/1895-96/history.json",
+    "seasons/1895-96/results.json",
+    "seasons/1895-96/season.json",
+    "seasons/1896-97/history.json",
+    "seasons/1896-97/results.json",
+    "seasons/1896-97/season.json",
+    "seasons/1897-98/history.json",
+    "seasons/1897-98/results.json",
+    "seasons/1897-98/season.json",
+    "seasons/1898-99/contracts.json",
+    "seasons/1898-99/economy.json",
+    "seasons/1898-99/history.json",
+    "seasons/1898-99/results.json",
+    "seasons/1898-99/season.json",
+    "seasons/1898-99/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

@@ -612,6 +612,37 @@
     "notes": "VOICE-ERA (D30 placeholder): no source dates when clubs began passing word through the captain at stoppages; the secretary-manager and trainer on the touchline grew through the 1890s. Value 1 = orders through the captain at any dead ball (VoiceParams.benchOrders)."
   },
   {
+    "id": "league-1894-second-division-sixteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-05-01",
+    "effective": "1894-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 16
+      }
+    ],
+    "message": {
+      "key": "era.league-1894-second-division-sixteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "PACK-92b. The Second Division of 1894-95 has 16 members (Bury, Burton Wanderers and Leicester Fosse elected; see league-1894-agm-elections). Announced day is the month placeholder of that event. The 1892 size (12, baseline) and the 1893 size (15) are in core. PACK-98 moves it to core for the 1898-99 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
+  },
+  {
     "id": "ifab-1895-referee-full-control",
     "kind": "rule",
     "authority": "ifab",
@@ -734,6 +765,62 @@
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
+  },
+  {
+    "id": "ifab-1898-intentional-handling-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1898-06-01",
+    "effective": "1898-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.handballIntentOnly",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1898-intentional-handling-pushing"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/",
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "Only intentional handball is punished (a penalty only inside the penalty area); pushing or any action likely to cause injury is always forbidden (proposals by the FA). PACK-98: coded as rules.handballIntentOnly (the ECS judges an outfielder's instinctive handball on weaker evidence from this date, LawsParams.instinctiveHandballEvidence, placeholder D30); pushing and dangerous play were already offences (rules.penaltyForPushing 1893, rules.dangerousPlay 1892). Core ifab-1898-added-time covers the added-time clause. PACK-98 moves it to core.",
+    "coded": true
+  },
+  {
+    "id": "league-1898-second-division-eighteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1898-06-01",
+    "effective": "1898-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 18
+      }
+    ],
+    "message": {
+      "key": "era.league-1898-second-division-eighteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+    ],
+    "notes": "PACK-92b. Both divisions grew from sixteen to eighteen clubs at the 1898 annual meeting (see league-1898-eighteen-clubs-blackburn-newcastle-elected, announced 1 June, certainty year). PACK-98 moves it to core for the 1898-99 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
   },
   {
     "id": "press-1900-shin-pads-common",

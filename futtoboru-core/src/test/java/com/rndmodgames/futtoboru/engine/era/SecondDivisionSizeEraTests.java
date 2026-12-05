@@ -50,6 +50,9 @@ class SecondDivisionSizeEraTests {
                 .map(y -> chairs(era, LocalDate.of(y, 9, 2))).collect(Collectors.toList()));
         assertTrue(era.at(LocalDate.of(1893, 9, 2), null, LEAGUE).appliedEvents()
                 .contains("league-1893-second-division-fifteen"));
+        // PACK-98: 16 from 1894, 18 from 1898 (both core events)
+        assertEquals(List.of(16, 16, 16, 16, 18), List.of(1894, 1895, 1896, 1897, 1898).stream()
+                .map(y -> chairs(era, LocalDate.of(y, 9, 2))).collect(Collectors.toList()));
     }
 
     @Test

@@ -162,7 +162,7 @@ class StartSeason1892Tests extends BaseTest {
 
     @Test
     void newGameOffersEveryStartSeason() {
-        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94"), s1892.startable());
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", "1898-99"), s1892.startable()); // PACK-98
     }
 
     @Test

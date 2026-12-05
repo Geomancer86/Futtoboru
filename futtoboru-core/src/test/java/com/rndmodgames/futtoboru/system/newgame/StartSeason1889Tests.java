@@ -125,7 +125,7 @@ class StartSeason1889Tests extends BaseTest {
         for (String id : DatabaseLoader.getInstance().getGameData().startableSeasons()) {
             ids.add(id);
         }
-        assertEquals(List.of("1888-89", SEASON, "1892-93", "1893-94"), ids); // PACK-92
+        assertEquals(List.of("1888-89", SEASON, "1892-93", "1893-94", "1898-99"), ids); // PACK-92, PACK-98
     }
 
     @Test

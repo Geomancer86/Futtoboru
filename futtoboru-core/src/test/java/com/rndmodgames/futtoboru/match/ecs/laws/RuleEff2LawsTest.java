@@ -49,6 +49,20 @@ class RuleEff2LawsTest {
         }
     }
 
+    /** PACK-98: IFAB 1898, only intentional handling is an offence (core ifab-1898-intentional-handling-pushing). */
+    @Test
+    void intentionalHandlingOnlyFromSeptember1898() {
+        assertFalse(on(1898, 8, 31).handballIntentOnly());
+        assertTrue(on(1898, 9, 1).handballIntentOnly());
+        for (int y = 1888; y <= 1905; y++) {
+            RulesProfile shipped = RulesProfile.fromEra(ERA.at(LocalDate.of(y, 10, 1)), y);
+            assertEquals(y >= 1898, shipped.handballIntentOnly(), "intentional handling " + y);
+            assertEquals(RulesProfile.forSeason(y).handballIntentOnly(), shipped.handballIntentOnly(), "table " + y);
+        }
+        double evidence = new LawsParams().instinctiveHandballEvidence;
+        assertTrue(evidence > 0 && evidence < 1, "a reflex is weaker evidence than a clear handball");
+    }
+
     // ---- 1903: the advantage ---------------------------------------------------------------------------------------
 
     /** A charge from behind on the away man while his side has the ball in the home half (home defends west). */

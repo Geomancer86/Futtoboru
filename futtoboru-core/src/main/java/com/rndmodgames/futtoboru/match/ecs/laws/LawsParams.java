@@ -120,6 +120,12 @@ public final class LawsParams {
     public double addedTimeShare = 0.1;
     /** RULE-EFF2 (placeholder D30): the most time the referee adds to one half, seconds. */
     public double addedTimeMaxSeconds = 240;
+    /**
+     * PACK-98 (placeholder D30): from IFAB 1898 ({@link RulesProfile#handballIntentOnly}) the evidence an outfielder's
+     * instinctive handball carries [0..1, 1 = clear]: only intentional handling is an offence, and a reflex is seldom
+     * plainly on purpose, so fewer are taken up and upheld.
+     */
+    public double instinctiveHandballEvidence = 0.4;
 
     // ---- sendings-off (D19-4: very rare) ---------------------------------------------------------------------------
 
@@ -177,7 +183,8 @@ public final class LawsParams {
                 && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
                 && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0 && p(refereeOwnCallShare)
                 && p(refereeDangerShare) && p(refereeDiscretionShare) && dangerousImpulseNs >= 0
-                && p(advantageShare) && p(addedTimeShare) && addedTimeMaxSeconds >= 0, "appeals");
+                && p(advantageShare) && p(addedTimeShare) && addedTimeMaxSeconds >= 0
+                && p(instinctiveHandballEvidence), "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
         req(p(penaltyAwardShare), "penalty award share");
         return this;

@@ -99,7 +99,9 @@
         "nottingham-forest",
         "newcastle-united",
         "burnley",
-        "liverpool"
+        "liverpool",
+        "barnsley",
+        "fairfield-droylsden"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
@@ -120,7 +122,7 @@
         ],
         "notes": "Qualifying rounds: 5 = a preliminary round (6 Oct 1894) and four qualifying rounds (13 Oct, 3 Nov, 24 Nov, 15 Dec 1894). Round 1 proper has 32 clubs (16 ties) on 2 Feb 1895, then R2, R3, SF, F."
       },
-      "notes": "Participants are the 32 clubs of round 1 proper printed on the Wikipedia 1894-95 FA Cup page, except that Fairfield and Barnsley St Peter's have no staged club record yet (they are listed in this note, not in `participants`: 30 of 32). `chesterfield-town` is the staged club for the page's `Chesterfield` (the present Chesterfield FC was formed in 1919): the identification is the lane's, not printed."
+      "notes": "Participants are the 32 clubs of round 1 proper printed on the Wikipedia 1894-95 FA Cup page. PACK-98: Fairfield (`fairfield-droylsden`) and Barnsley St Peter's (`barnsley`) now have staged club records and are listed (32 of 32; both came through the qualifying rounds, docs/data/facup_1894-95.csv). `chesterfield-town` is the staged club for the page's `Chesterfield` (the present Chesterfield FC was formed in 1919): the identification is the lane's, not printed."
     }
   ],
   "calendar": {
