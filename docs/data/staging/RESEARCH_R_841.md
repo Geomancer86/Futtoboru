@@ -8,3 +8,8 @@ Sources: RSSSF arg25.html, arg26.html (Ciullini), read through the summarising f
 - 1926 Amateurs: 26 clubs, 329 rows (325 counted matches incl. awards = the table's 650 appearances; 4 suspended-then-continued rows not counted). Table equals rows for 24 clubs; Tigre (GA) and Talleres RE (GF) differ by one goal of a match decided on points. Sportivo Almagro = hispano-argentino (as R-832/R-838), Talleres RE = talleres-remedios-de-escalada (the id the 1927/1929 squads use).
 - NOT DONE (time): 1927, 1928, 1929, 1930 (one league each, argentine-primera-division; RSSSF arg27.html .. arg30.html).
 - Exceptions in table_exceptions_R-841.json (3). seasons/1925 and 1926 season.json hold all existing editions plus the Argentine ones.
+
+## Fold (R-841, 2026-12-05)
+- `incoming/R-841/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

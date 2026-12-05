@@ -1617,3 +1617,4 @@
 - 2026-12-05 · DONE · CARRY-90 · merged (1889-90 save + running 1888 career roll into season-1890-91; fix: Irish founders without data men engaged from the founding day; founding/rollover tests + 9 guards green on the merged tree; slow SavedGameInto1890Test ~6.5 min on Jenkins). Season 3 G1-G4 for 1890-91 done; levers SCOT-PRO/VOTE-91 after 9 Dec.
 
 - 2026-12-05 · DONE · FIX-CLUBREF · merged (loaded saves were fine; stale lookups came from round-trip checks playing the live game after decoding a copy (FIX-SOAK175 Linfield = harness artifact) and from a failed in-game Load: SaveCodec.rebind restores the running game; ClubRefIdentityTests slow guard)
+- 2026-12-05 · MERGE (research) · R-842 (SP cross-check), R-843 (Chile + Paraguay 1916-30), R-841 (Argentina 1925 AAF, 1926); MERGE-ARG3 content (develop + regenerated argentina.csv 1893-1924, tests green) is on research; develop push blocked by the permission classifier -> asked the producer. CLAIM R-844..R-846.

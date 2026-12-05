@@ -11,7 +11,8 @@
     "uruguay",
     "brazil",
     "chile",
-    "paraguay"
+    "paraguay",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -114,6 +115,31 @@
           "https://www.rsssf.org/tablesp/parahist.html"
         ],
         "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1926, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg26.html",
+          "notes": "First matches printed 1926-04-04 (Amateurs; the AAF Copa Campeonato opens 1926-04-18). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg26.html",
+          "notes": "Last match printed within the calendar year 1926-12-26 (some AAF and Amateurs awards fall on 9, 16 and 23 January 1927). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg26.html"
+        ],
+        "notes": "Matches mostly on Sundays, with a few Wednesday dates printed (8 December); no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1926, every month in the start year (inverted)."
     }
@@ -237,6 +263,72 @@
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
       ],
       "notes": "Champion only (no CSV): Copa Republica Brigada Central (runner-up Gimnastico); Copa Chile Santiago (no runner-up printed)."
+    },
+    {
+      "id": "argentine-primera-division-1926",
+      "competition": "argentine-primera-division",
+      "name": "1926 Argentine Primera Division (AAF Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "argentinos-juniors",
+        "club-atletico-huracan",
+        "sportivo-balcarce",
+        "palermo-buenos-aires",
+        "argentino-de-banfield",
+        "chacarita-juniors",
+        "argentino-de-quilmes",
+        "club-san-fernando",
+        "sportsman-buenos-aires",
+        "boca-alumni",
+        "club-atletico-alvear",
+        "retiro-universal-buenos-aires",
+        "sportivo-dock-sud",
+        "sportivo-villa-urquiza",
+        "club-atletico-del-plata",
+        "club-progresista",
+        "porteno-athletic-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg26.html"
+      ],
+      "notes": "The Asociacion Argentina de Football Copa Campeonato 1926 (RSSSF arg26.html): 18 clubs, 17 matches each, Boca Juniors champions with 32 points. Matches of All Boys, Colegiales, El Porvenir, Nueva Chicago, Sportivo Barracas and Temperley (who lost affiliation and changed association) are printed [annulled] and are rows without goals (the printed score is in the note); the table counts none of them. General San Martin has 2 points deducted (printed). New club: sportivo-balcarce. Awards (withdrawals) are rows without goals; matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "argentine-aam-primera-division-1926",
+      "competition": "argentine-aam-primera-division",
+      "name": "1926 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "platense",
+        "racing-club-avellaneda",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-lanus",
+        "sportivo-palermo-buenos-aires",
+        "velez-sarsfield",
+        "quilmes-cricket-club",
+        "hispano-argentino",
+        "river-plate-buenos-aires",
+        "club-atletico-defensores-de-belgrano",
+        "club-atletico-tigre",
+        "talleres-remedios-de-escalada",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "barracas-central",
+        "estudiantil-porteno",
+        "sportivo-buenos-aires",
+        "excursionistas-buenos-aires",
+        "banfield-athletic-club",
+        "club-atletico-san-isidro",
+        "club-atletico-liberal-argentino",
+        "estudiantes-buenos-aires",
+        "argentino-del-sud",
+        "club-atletico-atlanta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg26.html"
+      ],
+      "notes": "The Asociacion Amateurs Argentina de Football Primera Division 1926 (RSSSF arg26.html): 26 clubs, 25 matches each, Independiente champions with 46 points. Sportivo Almagro is mapped to hispano-argentino (as R-832/R-838), Talleres RE to talleres-remedios-de-escalada. Awards (withdrawals) are rows without goals; matches suspended and continued are a row without goals plus the later row; two matches suspended and decided on points are rows without goals (the printed table counts their one goal). Points 2 a win, 1 a draw."
     }
   ]
 }

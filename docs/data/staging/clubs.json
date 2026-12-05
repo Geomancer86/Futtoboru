@@ -84005,5 +84005,25 @@
       "https://www.rsssf.org/tablesc/chilevalparaiso.html"
     ],
     "notes": "R-843: Liga de Valparaiso champions 1927 (RSSSF: CD Valparaiso Ferroviarios). Nothing else read; not merged with any club of a similar name."
+  },
+  {
+    "id": "sportivo-balcarce",
+    "name": "Sportivo Balcarce",
+    "fullName": "Sportivo Balcarce",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg26.html"
+    ],
+    "notes": "R-841: AAF Copa Campeonato 1926 (4th, 23 points) per RSSSF \"Sportivo Balcarce\". Town, founding and full name not researched; not identified with any other club."
+  },
+  {
+    "id": "retiro-universal-buenos-aires",
+    "name": "Retiro (later Universal)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg25.html",
+      "https://www.rsssf.org/tablesa/arg26.html"
+    ],
+    "notes": "PM 2026-12-05: the AAF club RSSSF prints as \"Platense\", which \"became Retiro, then Universal\" (arg25/arg26). Possibly the same club as platense-ii-buenos-aires (\"Platense II\", 1924), but no page prints that link, so it is kept apart."
   }
 ]

@@ -143,6 +143,40 @@
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
       ],
       "notes": "Champion only (no CSV): Copa Republica Brigada Central (runner-up Gimnastico); Copa Chile Union Deportiva Espanola (runner-up Internado)."
+    },
+    {
+      "id": "argentine-primera-division-1925",
+      "competition": "argentine-primera-division",
+      "name": "1925 Argentine Primera Division (AAF Copa Campeonato)",
+      "participants": [
+        "club-atletico-huracan",
+        "nueva-chicago",
+        "club-el-porvenir",
+        "club-atletico-temperley",
+        "chacarita-juniors",
+        "argentino-de-banfield",
+        "palermo-buenos-aires",
+        "sportivo-villa-urquiza",
+        "club-progresista",
+        "sportivo-barracas",
+        "sportsman-buenos-aires",
+        "sportivo-dock-sud",
+        "club-atletico-del-plata",
+        "sportivo-del-norte",
+        "all-boys",
+        "boca-alumni",
+        "retiro-universal-buenos-aires",
+        "argentino-de-quilmes",
+        "porteno-athletic-club",
+        "boca-juniors",
+        "club-san-fernando",
+        "argentinos-juniors",
+        "club-atletico-alvear"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg25.html"
+      ],
+      "notes": "The Asociacion Argentina de Football Copa Campeonato 1925 (RSSSF arg25.html): 23 clubs, uneven match counts (Boca Juniors 7 matches only, away on its European tour; three fixtures never played and 18 not disputed), Huracan and Nueva Chicago level on 38 points, play-off on 22 August 1926 abandoned at 83 minutes with 1-1 on the field when Nueva Chicago left it, awarded to Huracan (results_1925_argentina_playoff.csv, a row without goals). Renames printed on the page: Villa Urquiza became General San Martin (sportivo-villa-urquiza), Sportivo del Norte became Colegiales (sportivo-del-norte), Platense became Retiro, later Universal (retiro-universal-buenos-aires, the 1924 'Platense II'). Awards (withdrawals) and matches suspended and decided on points are rows without goals; matches suspended and continued or played again are a row without goals plus the later row; matches annulled stay as rows without goals. One suspended match (Sportivo Barracas v Boca Alumni, 'indefinite') is a row without goals because the printed table does not count it. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [

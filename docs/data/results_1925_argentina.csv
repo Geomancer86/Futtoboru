@@ -1,7 +1,7 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-04-05,club-atletico-alvear,club-atletico-del-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Del Plata
 1925-04-05,club-atletico-temperley,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-04-05,nueva-chicago,platense-ii-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-04-05,nueva-chicago,retiro-universal-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-05,palermo-buenos-aires,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-05,sportivo-dock-sud,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-05,argentinos-juniors,porteno-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Porteño
@@ -11,7 +11,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-04-05,club-el-porvenir,club-progresista,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-05,sportivo-del-norte,all-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Deutscher Fussball Verein
 1925-04-12,argentino-de-banfield,club-atletico-huracan,1,4,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-04-12,platense-ii-buenos-aires,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Porteño
+1925-04-12,retiro-universal-buenos-aires,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Porteño
 1925-04-12,argentino-de-quilmes,sportsman-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-12,club-progresista,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-12,club-atletico-del-plata,sportivo-villa-urquiza,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -32,7 +32,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-04-26,sportivo-dock-sud,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-26,porteno-athletic-club,club-atletico-temperley,2,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-04-26,club-progresista,club-atletico-del-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-04-26,sportsman-buenos-aires,platense-ii-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Argentino del Sud
+1925-04-26,sportsman-buenos-aires,retiro-universal-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Argentino del Sud
 1925-04-26,chacarita-juniors,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-26,club-san-fernando,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-04-26,argentinos-juniors,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Sportivo Barracas
@@ -52,18 +52,18 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-05-17,palermo-buenos-aires,sportivo-del-norte,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-17,all-boys,sportsman-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-17,sportivo-dock-sud,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-05-17,platense-ii-buenos-aires,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-05-17,retiro-universal-buenos-aires,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,club-progresista,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-05-21,sportsman-buenos-aires,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Huracán
 1925-05-21,chacarita-juniors,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,sportivo-del-norte,club-atletico-temperley,1,4,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-05-21,club-el-porvenir,platense-ii-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-05-21,club-el-porvenir,retiro-universal-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,palermo-buenos-aires,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,all-boys,club-atletico-alvear,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,argentino-de-banfield,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,sportivo-villa-urquiza,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-21,club-san-fernando,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-05-31,platense-ii-buenos-aires,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Huracán
+1925-05-31,retiro-universal-buenos-aires,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Huracán
 1925-05-31,nueva-chicago,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-05-31,porteno-athletic-club,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-05-31,club-atletico-del-plata,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -81,13 +81,13 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-06-07,sportivo-barracas,boca-alumni,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;suspended, not counted in the printed table (RSSSF): no goals here (Suspended at 65 (printed 0-0); indefinite)"
 1925-06-07,porteno-athletic-club,argentino-de-quilmes,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-06-07,sportivo-dock-sud,sportivo-villa-urquiza,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-06-07,sportivo-del-norte,platense-ii-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-06-07,sportivo-del-norte,retiro-universal-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-07,sportsman-buenos-aires,club-atletico-del-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Del Plata
 1926-01-03,club-el-porvenir,chacarita-juniors,1,5,,"SRC:https://www.rsssf.org/tablesa/arg25.html;continuation of the match El Porvenir v Chacarita Juniors, suspended at 39 on 7 June 1925 (RSSSF)"
 1925-06-14,all-boys,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-14,club-atletico-del-plata,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-14,nueva-chicago,sportivo-barracas,4,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-06-14,platense-ii-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-06-14,retiro-universal-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-14,club-atletico-alvear,sportsman-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-14,club-progresista,sportivo-dock-sud,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-06-14,argentinos-juniors,sportivo-del-norte,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -98,7 +98,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-06-21,porteno-athletic-club,club-atletico-huracan,0,6,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-06-21,club-atletico-del-plata,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-21,sportivo-barracas,club-atletico-temperley,0,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-06-21,chacarita-juniors,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-06-21,chacarita-juniors,retiro-universal-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-21,sportivo-del-norte,sportsman-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-21,sportivo-villa-urquiza,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-21,argentinos-juniors,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Palermo
@@ -115,7 +115,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-06-28,sportivo-villa-urquiza,palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-28,argentinos-juniors,argentino-de-banfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Colegiales
 1925-06-28,sportsman-buenos-aires,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Sportivo Dock Sud
-1925-06-28,platense-ii-buenos-aires,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-06-28,retiro-universal-buenos-aires,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-06-28,porteno-athletic-club,boca-alumni,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-07-05,porteno-athletic-club,sportivo-villa-urquiza,2,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-07-05,sportivo-dock-sud,chacarita-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -140,14 +140,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-08-09,club-progresista,boca-alumni,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-09,sportsman-buenos-aires,chacarita-juniors,0,5,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Chacarita Juniors
 1925-08-09,club-san-fernando,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-08-09,platense-ii-buenos-aires,club-atletico-temperley,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-atletico-temperley (lp-wp as printed), no score (RSSSF);printed note: Universal withdrew"
+1925-08-09,retiro-universal-buenos-aires,club-atletico-temperley,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-atletico-temperley (lp-wp as printed), no score (RSSSF);printed note: Universal withdrew"
 1925-08-23,palermo-buenos-aires,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,nueva-chicago,sportsman-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,chacarita-juniors,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,boca-alumni,sportivo-del-norte,3,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at El Porvenir
 1925-08-23,club-atletico-temperley,club-san-fernando,3,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,sportivo-barracas,club-atletico-del-plata,6,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-08-23,platense-ii-buenos-aires,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-08-23,retiro-universal-buenos-aires,club-progresista,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,argentinos-juniors,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-23,sportivo-villa-urquiza,club-atletico-alvear,4,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-30,club-atletico-huracan,club-atletico-alvear,3,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -155,7 +155,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-08-30,palermo-buenos-aires,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
 1925-08-30,club-atletico-temperley,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-30,all-boys,club-atletico-del-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-08-30,platense-ii-buenos-aires,argentino-de-banfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-08-30,retiro-universal-buenos-aires,argentino-de-banfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-30,sportivo-villa-urquiza,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-30,argentinos-juniors,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-08-30,club-progresista,sportsman-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -180,7 +180,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-09-20,club-atletico-temperley,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-09-20,club-el-porvenir,porteno-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-09-20,club-progresista,club-san-fernando,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-09-20,platense-ii-buenos-aires,sportivo-villa-urquiza,1,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-09-20,retiro-universal-buenos-aires,sportivo-villa-urquiza,1,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-09-20,club-atletico-alvear,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-09-20,sportsman-buenos-aires,palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Chacarita Juniors
 1925-09-20,boca-alumni,argentino-de-quilmes,2,2,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Boca Juniors
@@ -193,15 +193,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-10-11,boca-juniors,boca-alumni,3,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,nueva-chicago,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,club-el-porvenir,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;suspended and decided on points: awarded to club-el-porvenir (as printed), no score (RSSSF);printed note: Suspended at 35; El Porvenir won points"
-1925-10-11,porteno-athletic-club,platense-ii-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-10-11,porteno-athletic-club,retiro-universal-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,argentino-de-quilmes,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,all-boys,sportivo-villa-urquiza,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,club-atletico-alvear,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,argentino-de-banfield,sportsman-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-11,palermo-buenos-aires,club-progresista,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-18,boca-alumni,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-10-18,sportivo-barracas,platense-ii-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-10-25,platense-ii-buenos-aires,club-atletico-del-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-10-18,sportivo-barracas,retiro-universal-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-10-25,retiro-universal-buenos-aires,club-atletico-del-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-25,club-san-fernando,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-25,porteno-athletic-club,sportivo-del-norte,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-10-25,sportivo-barracas,palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
@@ -222,20 +222,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1925-11-08,all-boys,sportivo-dock-sud,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to sportivo-dock-sud (lp-wp as printed), no score (RSSSF)"
 1925-11-11,sportivo-dock-sud,club-atletico-huracan,0,5,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Sportivo Barracas
 1925-11-11,boca-juniors,club-progresista,3,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
-1925-11-15,all-boys,platense-ii-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
+1925-11-15,all-boys,retiro-universal-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-11-15,chacarita-juniors,club-atletico-alvear,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-11-15,club-atletico-del-plata,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-11-15,palermo-buenos-aires,porteno-athletic-club,6,2,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1925-11-15,argentino-de-quilmes,nueva-chicago,0,2,,"SRC:https://www.rsssf.org/tablesa/arg25.html;continuation of the match Argentino de Quilmes v Nueva Chicago, suspended on 21 June 1925 (RSSSF)"
 1925-11-15,boca-alumni,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at Huracán
-1925-12-27,club-atletico-alvear,platense-ii-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-atletico-alvear (wp-lp as printed), no score (RSSSF)"
+1925-12-27,club-atletico-alvear,retiro-universal-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-atletico-alvear (wp-lp as printed), no score (RSSSF)"
 1925-12-27,argentino-de-banfield,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to argentino-de-banfield (wp-lp as printed), no score (RSSSF)"
 1925-12-27,boca-alumni,club-el-porvenir,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-el-porvenir (lp-wp as printed), no score (RSSSF)"
 1926-01-03,nueva-chicago,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg25.html;printed note: at General San Martín
 1926-01-03,all-boys,club-el-porvenir,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;continuation of the match All Boys v El Porvenir, suspended at 55 on 12 April 1925 (RSSSF);awarded to club-el-porvenir (lp-wp as printed), no score"
 1926-01-10,sportivo-dock-sud,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg25.html
 1926-01-10,sportivo-villa-urquiza,argentinos-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to sportivo-villa-urquiza (wp-lp as printed), no score (RSSSF);printed note: Argentinos Juniors withdrew"
-1926-01-10,argentinos-juniors,platense-ii-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to platense-ii-buenos-aires (lp-wp as printed), no score (RSSSF);printed note: Argentinos Juniors withdrew"
+1926-01-10,argentinos-juniors,retiro-universal-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to retiro-universal-buenos-aires (lp-wp as printed), no score (RSSSF);printed note: Argentinos Juniors withdrew"
 1926-01-10,argentinos-juniors,club-el-porvenir,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to club-el-porvenir (lp-wp as printed), no score (RSSSF)"
 1926-01-10,sportivo-barracas,all-boys,,,,"SRC:https://www.rsssf.org/tablesa/arg25.html;awarded to sportivo-barracas (wp-lp as printed), no score (RSSSF)"
 1926-06-29,sportivo-del-norte,nueva-chicago,2,3,,"SRC:https://www.rsssf.org/tablesa/arg25.html;continuation of the match Colegiales v Nueva Chicago, suspended at 73 on 20 September 1925 (RSSSF)"
