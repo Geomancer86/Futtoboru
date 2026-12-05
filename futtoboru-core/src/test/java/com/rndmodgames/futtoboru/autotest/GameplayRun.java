@@ -480,6 +480,8 @@ public final class GameplayRun {
         String text = SaveCodec.encode(g, "round trip", LocalDateTime.of(2000, 1, 1, 0, 0));
         String live = GameFingerprint.of(g).toString();
         LoadResult back = SaveCodec.decode(text);
+        // FIX-CLUBREF: the decode bound the database to the copy; the bot plays on with the live game
+        SaveCodec.rebind(g);
         check(back.isLoaded(), "the round trip does not load: " + back);
         String loaded = GameFingerprint.of(back.getGame()).toString();
         if (!live.equals(loaded)) {

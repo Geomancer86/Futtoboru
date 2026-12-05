@@ -317,6 +317,7 @@ class EcsFourSeasonSoakTests extends BaseTest {
             eventLogCount = logs[0];
             eventLogBytes = logs[1];
             LoadResult back = SaveCodec.decode(text);
+            SaveCodec.rebind(game); // FIX-CLUBREF: the live game plays on, so it gets the database lookups back
             if (!back.isLoaded()) {
                 saveProblem = "does not load: " + back;
             } else if (!GameFingerprint.of(game).toString().equals(GameFingerprint.of(back.getGame()).toString())) {
