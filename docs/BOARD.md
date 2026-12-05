@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| CARRY-90 (Season 3 G4): an 1889-90 career (and a running 1888 one) rolls into the season-1890-91 pack without a hiccup | WORKSTATION | `ws/CARRY-90` | 2026-12-05 |
 | FIX-CLUBREF (D31 sweep after FIX-SOAK175): database-side club/person lookups handing stale objects into a loaded save; root fix + identity guard | WORKSTATION | `ws/FIX-CLUBREF` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 

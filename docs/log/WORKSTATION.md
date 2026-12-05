@@ -1601,3 +1601,5 @@
 
 - 2026-12-05 · DONE · FIX-SOAK175 · merged 3d94bb96 (Windows Soak #175 red: Irish League founding took Linfield from the database while the save held its own object -> table on a 0-point copy, save/load mismatch; founders via save.getClubById first). FIX-ECSGOLD (other WS session) fixed DEV #471 (PASS-WHY stats T3 re-pin).
 - 2026-12-05 · CLAIM · FIX-CLUBREF · sweep for the stale-object bug class after load
+
+- 2026-12-05 · DONE · CARRY-90 · merged (1889-90 save + running 1888 career roll into season-1890-91; fix: Irish founders without data men engaged from the founding day; founding/rollover tests + 9 guards green on the merged tree; slow SavedGameInto1890Test ~6.5 min on Jenkins). Season 3 G1-G4 for 1890-91 done; levers SCOT-PRO/VOTE-91 after 9 Dec.
