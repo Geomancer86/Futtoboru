@@ -392,7 +392,17 @@ the penalty kick: every foul in the zone became a kick (1.24 a match, +0.7 goals
 The real fall in goals (4.63 → 3.90 by 1892-93, no law behind it) is `AiParams.coverTightenPerSeasonM` 0.27 m a season
 from 1890-91, floor 4 m (placeholder; ~0.7 goals a game per metre of cover). 1888-89 and 1889-90 are bit for bit as
 before. Goals 1889-90 / 1890-91 / 1891-92 / 1892-93: before 4.45 / 4.51 / 4.59 / 4.48, after 4.45 / 4.40 / 4.09 / 3.78,
-real 4.63 / 4.20 / 4.27 / 3.90. Open: wins by 5+ low (6-10 % v 11.5 %), penalties convert ~35 %, no sendings-off.
+real 4.63 / 4.20 / 4.27 / 3.90. Open: no sendings-off.
+
+**CAL-25 (ecs-0.50, placeholders D30).** Wins by 5+ and penalty conversion. A side three or more goals down loses heart:
+its men's input noise x (1 + `ActionParams.heartGain` 0.4 per goal of deficit from the third, at most 3 steps). The
+keeper facing a penalty kick holds his ground and dives only when the shot is `AiParams.penaltyKeeperDiveLeadS` 0.25 s
+from him (he had read it like any shot and run across with it), and the kick's input noise is x
+`ActionParams.penaltyNoiseScale` 0.7. `LawsParams.refereeDiscretionShare` 0.11 to 0.105 keeps 1891-92 home wins in band.
+CAL-E harness (4 seeds; 1888-89, 1889-90, 1890-91, 1891-92, 1892-93): wins by 5+ before 7.8 / 8.1 / 8.2 / 8.1 / 7.1 %
+(pool 7.8 %), after 11.7 / 12.3 / 11.1 / 10.4 / 11.0 % (pool 11.3 %, real 11.5 %); goals 4.41 / 4.39 / 4.28 / 4.05 /
+3.92 (before 4.44 / 4.47 / 4.27 / 4.03 / 3.91); H/D/A within every band (1891-92 56.8 / 18.6 / 24.6); penalties scored
+40 % before, 71-73 % after (0.18-0.19 kicks a match). Unit tests: `PenaltyConversionTest`, `LostHeartTest`.
 
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =

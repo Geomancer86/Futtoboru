@@ -68,6 +68,8 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * hashed on the ball), the captain's relay of phases, appeals heard by the officials, the crowd's noise field
  * (hashed on the crowd), home-umpire lean under pressure, the 1888 bench; all five matches move (dry m1 now 3-2,
  * gale 2-1, unwatched dry 2-2). No tuning.
+ * Re-pinned by CAL-25 (ecs-0.50): a side three or more down loses heart (input noise up); the gale (now 3-4) and the
+ * unwatched rain match move, play-dry/rain and unwatched dry never see a three-goal deficit and keep theirs.
  * Re-pinned by TAC-CAL (CAL pass after Tactics Core TAC-08/TAC-11, ecs-0.43): dry roll drag 1.475 to 2.1 and dribble
  * space 4.7 to 4.5 m in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults
  * and keep theirs.
@@ -98,7 +100,7 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_RAIN = 0x0c4fe801bf2196daL;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
     static final long GOLDEN_UNWATCHED_DRY = 0x89578d6e1eb8862bL;
-    static final long GOLDEN_UNWATCHED_RAIN = 0xcb180349d91cc1eeL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0xae652358ee651072L; // CAL-25 (ecs-0.50)
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
@@ -133,7 +135,7 @@ class EcsPlayGoldenTest {
      * ECS-WIND (ecs-0.19): a gale down the ground, the home captain winning the toss and taking it at his back first.
      * DRY and RAIN above are still days with the engine's own coin, so ECS-WIND left them as they were.
      */
-    static final long GOLDEN_PLAY_GALE = 0x6090c3d2591dca89L;
+    static final long GOLDEN_PLAY_GALE = 0xce64bc2cd9701321L; // CAL-25 (ecs-0.50)
 
     @Test
     void aGaleIsDeterministicAndPinnedByAGoldenHash() {
