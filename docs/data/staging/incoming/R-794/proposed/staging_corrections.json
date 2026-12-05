@@ -1,0 +1,255 @@
+[
+  {
+    "kind": "person",
+    "id": "tommy-hynds-1865",
+    "field": "born",
+    "old": "1880",
+    "new": "1880-11-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hynds"
+    ],
+    "notes": "R-794: Wikipedia lead prints the full date; agrees with the staged 1880 (refinement)"
+  },
+  {
+    "kind": "person",
+    "id": "harry-hadley-1877",
+    "field": "born",
+    "old": "1877",
+    "new": "1877-10-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hadley"
+    ],
+    "notes": "R-794: Wikipedia lead prints the full date; agrees with the staged 1877 (refinement)"
+  },
+  {
+    "kind": "person",
+    "id": "patrick-lavery-1865",
+    "field": "born",
+    "old": "1884",
+    "new": "1884-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_Lavery"
+    ],
+    "notes": "R-794: Wikipedia lead prints the full date; agrees with the staged 1884 (refinement)"
+  },
+  {
+    "kind": "person",
+    "id": "fred-taylor-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1884",
+    "new": "1884-01-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Taylor_(footballer,_born_1884)"
+    ],
+    "notes": "R-794: Wikipedia lead prints the full date; agrees with the staged 1884 (refinement)"
+  },
+  {
+    "kind": "person",
+    "id": "herbie-danson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-06-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbie_Danson"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Preston North End 1905-1912 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "herbie-danson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbie_Danson"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "willie-banks-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-11-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Banks_(footballer)"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Manchester City 1905-1907 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "willie-banks-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Banks_(footballer)"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "francis-o-hara-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-08-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_O%27Hara"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Chelsea 1905-1906 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "francis-o-hara-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_O%27Hara"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "jacky-robertson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-02-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tait_Robertson"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Chelsea 1905-1906 (article titled John Tait Robertson; redirects from Jacky Robertson) covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "jacky-robertson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tait_Robertson"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-raisbeck-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-04-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Raisbeck"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Hull City 1904-1907 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-raisbeck-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Raisbeck"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "bill-martin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-04-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Martin_(footballer)"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Hull City 1905-1906 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "bill-martin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Martin_(footballer)"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "peter-howe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-10-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Howe_(footballer)"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Hull City 1904-1907 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "peter-howe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Howe_(footballer)"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "davy-gordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davy_Gordon"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Hull City 1905-1914 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "davy-gordon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davy_Gordon"
+    ],
+    "notes": "R-794: birth now sourced, placeholder -> unverified"
+  },
+  {
+    "kind": "person",
+    "id": "fred-parnell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-09-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Parnell"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Leeds City 1905-1908 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "harry-singleton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-09-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Singleton"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Leeds City 1905-1907 covers 1905-06; staged name ties"
+  },
+  {
+    "kind": "person",
+    "id": "jack-lavery-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-03-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lavery"
+    ],
+    "notes": "R-794: own article prints the full birth date; career Leeds City 1905-1908 covers 1905-06; staged name ties"
+  }
+]
