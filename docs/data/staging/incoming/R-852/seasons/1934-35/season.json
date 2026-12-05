@@ -1,0 +1,317 @@
+{
+  "id": "1934-35",
+  "name": "1934-35 Season",
+  "description": "Staged pack for the 1934-35 season: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22); Leicester City and Tottenham Hotspur relegated from the First, Brentford and Bolton Wanderers promoted from the Second, Oldham Athletic and Notts County relegated from the Second, Doncaster Rovers and Charlton Athletic promoted from the Third Divisions (start state stays 1888-89). Arsenal won the First Division; Sheffield Wednesday won the FA Cup (4-2 against West Bromwich Albion).",
+  "start": "1934-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League",
+    "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex35.html"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1934-35",
+      "competition": "football-league",
+      "name": "1934-35 Football League First Division",
+      "participants": [
+        "royal-arsenal",
+        "sunderland",
+        "sheffield-wednesday",
+        "ardwick",
+        "grimsby-town",
+        "derby-county",
+        "liverpool",
+        "everton",
+        "west-bromwich-albion",
+        "stoke",
+        "preston-north-end",
+        "chelsea",
+        "aston-villa",
+        "portsmouth",
+        "blackburn-rovers",
+        "huddersfield-town",
+        "wolverhampton-wanderers",
+        "leeds-united",
+        "small-heath",
+        "middlesbrough",
+        "leicester-fosse",
+        "tottenham-hotspur"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1934-35_first.csv; results in docs/data/results_1934-35_first.csv, 120 of 462 rows dated from club season pages that print them, the rest undated; 1677 goals in the grid). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Stoke City `stoke`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1934-35",
+      "competition": "football-league-second",
+      "name": "1934-35 Football League Second Division",
+      "participants": [
+        "brentford",
+        "bolton-wanderers",
+        "west-ham-united",
+        "blackpool",
+        "newton-heath",
+        "newcastle-united",
+        "fulham",
+        "plymouth-argyle",
+        "nottingham-forest",
+        "bury",
+        "sheffield-united",
+        "burnley",
+        "hull-city",
+        "norwich-city",
+        "bradford-park-avenue",
+        "barnsley",
+        "swansea-town",
+        "burslem-port-vale",
+        "southampton",
+        "bradford-city",
+        "oldham-athletic",
+        "notts-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1934-35_second.csv; results in docs/data/results_1934-35_second.csv, 42 of 462 rows dated from club season pages that print them, the rest undated; 1502 goals in the grid). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Stoke City `stoke`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1934-35",
+      "competition": "football-league-third-north",
+      "name": "1934-35 Football League Third Division North",
+      "participants": [
+        "doncaster-rovers",
+        "halifax-town",
+        "chester",
+        "lincoln-city",
+        "darlington",
+        "tranmere-rovers",
+        "stockport-county",
+        "mansfield-town",
+        "rotherham-united",
+        "chesterfield-fc",
+        "wrexham",
+        "hartlepools-united",
+        "crewe-alexandra",
+        "walsall",
+        "york-city",
+        "new-brighton",
+        "barrow",
+        "accrington-stanley",
+        "south-shields",
+        "rochdale",
+        "southport-central",
+        "carlisle-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1934-35_third_north.csv; results in docs/data/results_1934-35_third_north.csv, 0 of 462 rows dated from club season pages that print them, the rest undated; 1593 goals in the grid). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Stoke City `stoke`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1934-35",
+      "competition": "football-league-third-south",
+      "name": "1934-35 Football League Third Division South",
+      "participants": [
+        "charlton-athletic",
+        "reading",
+        "coventry-city",
+        "luton-town",
+        "crystal-palace",
+        "watford",
+        "northampton-town",
+        "bristol-rovers",
+        "brighton-and-hove-albion",
+        "torquay-united",
+        "exeter-city",
+        "millwall-athletic",
+        "queens-park-rangers",
+        "clapton-orient",
+        "bristol-city",
+        "swindon-town",
+        "afc-bournemouth",
+        "aldershot",
+        "cardiff-city",
+        "new-brompton",
+        "southend-united",
+        "newport-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1934-35_third_south.csv; results in docs/data/results_1934-35_third_south.csv, 0 of 462 rows dated from club season pages that print them, the rest undated; 1534 goals in the grid). Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Stoke City `stoke`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Gateshead (the club that moved from South Shields in 1930 and was renamed, per the staged record) `south-shields`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1934-35",
+      "competition": "fa-cup",
+      "name": "1934-35 FA Cup",
+      "participants": [
+        "aldershot",
+        "ardwick",
+        "aston-villa",
+        "barnsley",
+        "bath-city",
+        "blackburn-rovers",
+        "blackpool",
+        "bolton-wanderers",
+        "bradford-city",
+        "bradford-park-avenue",
+        "brentford",
+        "brighton-and-hove-albion",
+        "bristol-city",
+        "bristol-rovers",
+        "burnley",
+        "burslem-port-vale",
+        "bury",
+        "chelsea",
+        "chester",
+        "chesterfield-fc",
+        "coventry-city",
+        "derby-county",
+        "everton",
+        "fulham",
+        "grimsby-town",
+        "huddersfield-town",
+        "hull-city",
+        "leeds-united",
+        "leicester-fosse",
+        "liverpool",
+        "luton-town",
+        "mansfield-town",
+        "middlesbrough",
+        "millwall-athletic",
+        "newcastle-united",
+        "newton-heath",
+        "northampton-town",
+        "norwich-city",
+        "nottingham-forest",
+        "notts-county",
+        "oldham-athletic",
+        "plymouth-argyle",
+        "portsmouth",
+        "preston-north-end",
+        "reading",
+        "royal-arsenal",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "small-heath",
+        "southampton",
+        "southend-united",
+        "stockport-county",
+        "stoke",
+        "sunderland",
+        "swansea-town",
+        "swindon-town",
+        "tottenham-hotspur",
+        "walsall",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "wigan-athletic",
+        "wolverhampton-wanderers",
+        "yeovil-town",
+        "york-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 47,
+          "confidence": "medium",
+          "notes": "The 64 clubs of round 3 proper were 17 winners of round 2 and 47 entering there (First and Second Division clubs and the Third Division byes the page does not name). Round 1 proper had 68 clubs (34 ties as the page prints them). The exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 28 November 1931 (68 clubs, 34 ties; the Burton Town v Wigan Borough tie was a walkover as printed), R2 12 December (17 ties), R3 9 January 1932 (64 clubs), R4 23 January, R5 13 February, R6 (quarter-finals) 27 February (the calendar table prints 27 March, the round page 27 February), SF 12 March, F 23 April 1932. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3 Oct, 17 Oct, 31 Oct and 13 Nov 1931."
+      },
+      "notes": "Dates and rounds as printed in docs/data/facup_1934-35.csv (141 rows); round 1 proper Sat 24 November 1934, final Sat 27 April 1935. Participants listed are the 64 clubs of round 3 proper."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1934-35",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1934-35 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "club-america-mexico-city",
+        "asturias-mexico-city",
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "club-mexico-city-1910"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex35.html"
+      ],
+      "notes": "R-852: Six clubs, three rounds (15 matches each), 25 Nov 1934-30 Jun 1935 (seven weeks off for the Central American Games, 24 Mar-3 Apr, with Necaxa as the national team's base). Necaxa champions. 45 rows, all scored; the table checks the rows for all 6 clubs. Club Mexico (printed Mexico FC) dissolved before the next season. The Copa Mexico 1934-35 was not held; the Copa Alcalde Zamora (Atlante 4-0 Necaxa, Nov 1934) is a cup, not staged. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-25",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Sat 25 August 1934 and the last on Sat 4 May 1935."
+      },
+      "closes": {
+        "onOrBefore": "05-04",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League",
+        "notes": "The same club season pages show the last matches on Sat 4 May 1935."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+      ],
+      "notes": "R-585: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+          "notes": "Extra preliminary round Saturday 1 September 1934 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-19",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-27",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup",
+          "notes": "Sheffield Wednesday 4-2 West Bromwich Albion, Wembley, Sat 27 April 1935, attendance 93,204 as printed; Palethorpe 2', Hooper 70', Rimmer 85' and 89' (Wednesday), Boyes 21', Sandford 75' (West Brom); referee Bert Fogg. Semi-finals 16 March 1935: Sheffield Wednesday 3-0 Burnley (Villa Park); West Bromwich Albion 1-1 Bolton Wanderers (Elland Road), replay 2-0 on 20 March (Victoria Ground, Stoke)."
+        },
+        "properFrom": "11-24",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+        ],
+        "notes": "R-585: Round 1 proper Sat 24 November 1934 (68 clubs, 34 ties), R2 8 December (17 ties), R3 12 January 1935 (64 clubs), R4 26 January, R5 16 February, R6 (quarter-finals) 2 March, SF 16 March, F 27 April 1935. Qualifying: extra preliminary 1 Sep, preliminary 15 Sep, qualifying 1-4 on 29 Sep, 13 Oct, 27 Oct and 10 Nov 1934. Gaps between rounds follow the printed calendar, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-585: dates from the Wikipedia League and FA Cup pages and the club season pages read."
+  }
+}
