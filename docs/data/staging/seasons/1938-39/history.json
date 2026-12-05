@@ -1,0 +1,210 @@
+[
+  {
+    "id": "history-league-table-1938-39-first",
+    "kind": "other",
+    "date": "1939",
+    "clubs": [
+      "everton",
+      "wolverhampton-wanderers",
+      "charlton-athletic",
+      "middlesbrough",
+      "royal-arsenal",
+      "derby-county",
+      "stoke",
+      "bolton-wanderers",
+      "preston-north-end",
+      "grimsby-town",
+      "liverpool",
+      "aston-villa",
+      "leeds-united",
+      "newton-heath",
+      "blackpool",
+      "sunderland",
+      "portsmouth",
+      "brentford",
+      "huddersfield-town",
+      "chelsea",
+      "small-heath",
+      "leicester-fosse"
+    ],
+    "summary": "Final 1938-39 First Division table (position, club, points): 1 everton 59; 2 wolverhampton-wanderers 55; 3 charlton-athletic 50; 4 middlesbrough 49; 5 royal-arsenal 47; 6 derby-county 46; 7 stoke 46; 8 bolton-wanderers 45; 9 preston-north-end 44; 10 grimsby-town 43; 11 liverpool 42; 12 aston-villa 41; 13 leeds-united 41; 14 newton-heath 38; 15 blackpool 38; 16 sunderland 38; 17 portsmouth 37; 18 brentford 36; 19 huddersfield-town 35; 20 chelsea 33; 21 small-heath 32; 22 leicester-fosse 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1938-39_first.csv."
+  },
+  {
+    "id": "history-league-table-1938-39-second",
+    "kind": "other",
+    "date": "1939",
+    "clubs": [
+      "blackburn-rovers",
+      "sheffield-united",
+      "sheffield-wednesday",
+      "coventry-city",
+      "ardwick",
+      "chesterfield-fc",
+      "luton-town",
+      "tottenham-hotspur",
+      "newcastle-united",
+      "west-bromwich-albion",
+      "west-ham-united",
+      "fulham",
+      "millwall-athletic",
+      "burnley",
+      "plymouth-argyle",
+      "bury",
+      "bradford-park-avenue",
+      "southampton",
+      "swansea-town",
+      "nottingham-forest",
+      "norwich-city",
+      "tranmere-rovers"
+    ],
+    "summary": "Final 1938-39 Second Division table (position, club, points): 1 blackburn-rovers 55; 2 sheffield-united 54; 3 sheffield-wednesday 53; 4 coventry-city 50; 5 ardwick 49; 6 chesterfield-fc 49; 7 luton-town 49; 8 tottenham-hotspur 47; 9 newcastle-united 46; 10 west-bromwich-albion 45; 11 west-ham-united 44; 12 fulham 44; 13 millwall-athletic 42; 14 burnley 39; 15 plymouth-argyle 38; 16 bury 37; 17 bradford-park-avenue 35; 18 southampton 35; 19 swansea-town 34; 20 nottingham-forest 31; 21 norwich-city 31; 22 tranmere-rovers 17.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1938-39_second.csv."
+  },
+  {
+    "id": "history-league-table-1938-39-third-north",
+    "kind": "other",
+    "date": "1939",
+    "clubs": [
+      "barnsley",
+      "doncaster-rovers",
+      "bradford-city",
+      "southport-central",
+      "oldham-athletic",
+      "chester",
+      "hull-city",
+      "crewe-alexandra",
+      "stockport-county",
+      "south-shields",
+      "rotherham-united",
+      "halifax-town",
+      "barrow",
+      "wrexham",
+      "rochdale",
+      "new-brighton",
+      "lincoln-city",
+      "darlington",
+      "carlisle-united",
+      "york-city",
+      "hartlepools-united",
+      "accrington-stanley"
+    ],
+    "summary": "Final 1938-39 Third Division North table (position, club, points): 1 barnsley 67; 2 doncaster-rovers 56; 3 bradford-city 52; 4 southport-central 50; 5 oldham-athletic 49; 6 chester 49; 7 hull-city 46; 8 crewe-alexandra 44; 9 stockport-county 43; 10 south-shields 42; 11 rotherham-united 42; 12 halifax-town 42; 13 barrow 41; 14 wrexham 41; 15 rochdale 39; 16 new-brighton 39; 17 lincoln-city 33; 18 darlington 33; 19 carlisle-united 33; 20 york-city 32; 21 hartlepools-united 31; 22 accrington-stanley 20.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1938-39_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1938-39-third-south",
+    "kind": "other",
+    "date": "1939",
+    "clubs": [
+      "newport-county",
+      "crystal-palace",
+      "brighton-and-hove-albion",
+      "watford",
+      "reading",
+      "queens-park-rangers",
+      "ipswich-town",
+      "bristol-city",
+      "swindon-town",
+      "aldershot",
+      "notts-county",
+      "southend-united",
+      "cardiff-city",
+      "exeter-city",
+      "afc-bournemouth",
+      "mansfield-town",
+      "northampton-town",
+      "burslem-port-vale",
+      "torquay-united",
+      "clapton-orient",
+      "walsall",
+      "bristol-rovers"
+    ],
+    "summary": "Final 1938-39 Third Division South table (position, club, points): 1 newport-county 55; 2 crystal-palace 52; 3 brighton-and-hove-albion 49; 4 watford 46; 5 reading 46; 6 queens-park-rangers 44; 7 ipswich-town 44; 8 bristol-city 44; 9 swindon-town 44; 10 aldershot 44; 11 notts-county 43; 12 southend-united 41; 13 cardiff-city 41; 14 exeter-city 40; 15 afc-bournemouth 39; 16 mansfield-town 39; 17 northampton-town 38; 18 burslem-port-vale 37; 19 torquay-united 37; 20 clapton-orient 35; 21 walsall 33; 22 bristol-rovers 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1938-39_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1938-39",
+    "kind": "other",
+    "date": "1939-04-29",
+    "clubs": [
+      "portsmouth",
+      "wolverhampton-wanderers"
+    ],
+    "summary": "1938-39 FA Cup final: Portsmouth 4-1 Wolverhampton Wanderers, Empire Stadium, Wembley, London, Sat 29 April 1939, attendance 99,370 as printed; Bert Barlow 29', John Anderson 43' and Cliff Parker 46' and 71' for Portsmouth, Dicky Dorsett 54' for Wolves; referee T. Thompson (Lemington, Newcastle upon Tyne). Semi-finals Sat 25 March 1939: Wolverhampton Wanderers 5-0 Grimsby Town at Old Trafford, Manchester; Portsmouth 2-1 Huddersfield Town at Highbury, London. Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1938-39.csv (dates as printed on the page; second replays use the replay code and are told apart by the date). Semi-final crowds are not printed on the page."
+  },
+  {
+    "id": "history-promotion-relegation-1939",
+    "kind": "other",
+    "date": "1939",
+    "clubs": [
+      "small-heath",
+      "leicester-fosse",
+      "blackburn-rovers",
+      "sheffield-united",
+      "norwich-city",
+      "tranmere-rovers",
+      "barnsley",
+      "newport-county"
+    ],
+    "summary": "End of 1938-39 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Birmingham, Leicester City); Second Division champions Blackburn Rovers and second Sheffield United promoted, 21st Norwich City relegated to the Third Division South and 22nd Tranmere Rovers to the Third Division North; Third Division North champions Barnsley and Third Division South champions Newport County promoted; the bottom two of each Third Division marked as re-elected.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only). The 1939-40 season was abandoned after three matches (event press-1939-0903-football-league-abandoned) so these moves did not take effect in a played season."
+  },
+  {
+    "id": "history-agm-1939-third-north",
+    "kind": "re-election",
+    "date": "1939",
+    "clubs": [
+      "hartlepools-united",
+      "accrington-stanley"
+    ],
+    "summary": "1939 re-election, Third Division North: Hartlepool United (21st, third election), Accrington Stanley (22nd, fifth election) (City Ground list), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The list spells Hartlepool United."
+  },
+  {
+    "id": "history-agm-1939-third-south",
+    "kind": "re-election",
+    "date": "1939",
+    "clubs": [
+      "walsall",
+      "bristol-rovers"
+    ],
+    "summary": "1939 re-election, Third Division South: Walsall (21st, fourth election), Bristol Rovers (22nd, first election) (City Ground list), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The list spells Hartlepool United."
+  }
+]

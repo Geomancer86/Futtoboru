@@ -1,42 +1,5 @@
 [
   {
-    "club": "heart-of-midlothian",
-    "ground": "tynecastle-park",
-    "players": [
-      "james-fraser-1868",
-      "jimmy-adams-1864",
-      "james-cairns-1865",
-      "matthew-mcqueen-1865",
-      "richard-carruthers-1865",
-      "johnny-hill-1860",
-      "tommy-jenkinson-1865",
-      "tom-breckenridge-1865",
-      "john-mcleod-1866",
-      "james-reid-1865",
-      "willie-gibson-1865",
-      "isaac-begbie-1868",
-      "john-mcpherson-1863",
-      "jimmy-wood-1865",
-      "rab-henderson-1865",
-      "peter-wright-1865",
-      "james-renwick-1865",
-      "hugh-mackay-1865",
-      "john-sneddon-1865-2",
-      "davie-baird-1869",
-      "george-fairweather-1865",
-      "george-scott-1865",
-      "ady-tait-1865",
-      "willie-taylor-1869",
-      "walter-bell-1865",
-      "james-fimister-1865",
-      "james-beaumont-1865",
-      "john-stirling-1865",
-      "george-whyte-1865",
-      "bob-bryce-1865"
-    ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188808111.html, https://londonhearts.com/scores/games/188809151.html, https://londonhearts.com/scores/games/188809271.html, https://londonhearts.com/scores/games/188809272.html, https://londonhearts.com/scores/games/188809291.html, https://londonhearts.com/scores/games/188811031.html, https://londonhearts.com/scores/games/188811101.html, https://londonhearts.com/scores/games/188811171.html, https://londonhearts.com/scores/games/188811241.html, https://londonhearts.com/scores/games/188812291.html, https://londonhearts.com/scores/games/188812311.html, https://londonhearts.com/scores/games/188901011.html, https://londonhearts.com/scores/games/188901021.html, https://londonhearts.com/scores/games/188901121.html, https://londonhearts.com/scores/games/188902091.html, https://londonhearts.com/scores/games/188903021.html, https://londonhearts.com/scores/games/188903161.html, https://londonhearts.com/scores/games/188903231.html, https://londonhearts.com/scores/games/188904131.html, https://londonhearts.com/scores/games/188904251.html, https://londonhearts.com/scores/games/188905041.html, https://londonhearts.com/scores/games/188905111.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188808181.html, https://londonhearts.com/scores/games/188808251.html, https://londonhearts.com/scores/games/188809011.html, https://londonhearts.com/scores/games/188809081.html, https://londonhearts.com/scores/games/188809221.html, https://londonhearts.com/scores/games/188810061.html, https://londonhearts.com/scores/games/188810131.html, https://londonhearts.com/scores/games/188810201.html, https://londonhearts.com/scores/games/188810271.html, https://londonhearts.com/scores/games/188812081.html, https://londonhearts.com/scores/games/188812151.html, https://londonhearts.com/scores/games/188901051.html, https://londonhearts.com/scores/games/188901191.html, https://londonhearts.com/scores/games/188902021.html, https://londonhearts.com/scores/games/188902161.html, https://londonhearts.com/scores/games/188902231.html, https://londonhearts.com/scores/games/188903091.html, https://londonhearts.com/scores/games/188903301.html, https://londonhearts.com/scores/games/188904061.html, https://londonhearts.com/scores/games/188904191.html, https://londonhearts.com/scores/games/188904201.html, https://londonhearts.com/scores/games/188904271.html, https://londonhearts.com/scores/games/188905091.html, https://londonhearts.com/scores/games/188905231.html"
-  },
-  {
     "club": "st-bernards",
     "players": [
       "william-mcintosh-1865",
@@ -56,33 +19,6 @@
       "john-forbes-1865"
     ],
     "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809271.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809081.html, https://londonhearts.com/scores/games/188810061.html, https://londonhearts.com/scores/games/188903301.html"
-  },
-  {
-    "club": "renton",
-    "ground": "tontine-park",
-    "players": [
-      "andrew-hannah-1864"
-    ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809272.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): andrew-hannah-1864. Sources: https://en.wikipedia.org/wiki/Andrew_Hannah ; https://www.wikidata.org/wiki/Q1788713"
-  },
-  {
-    "club": "st-mirren",
-    "ground": "west-march",
-    "players": [
-      "james-cameron-1865",
-      "tom-brandon-1867",
-      "alexander-mcbain-1865",
-      "john-paterson-1865",
-      "edward-mcbain-1865",
-      "james-brandon-1865",
-      "james-morton-1865",
-      "thomas-johnstone-1865",
-      "andrew-campbell-brown-1865",
-      "robert-brandon-1865",
-      "thomas-brandon-1869",
-      "james-dunlop-1865"
-    ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809291.html, https://londonhearts.com/scores/games/188811101.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): thomas-brandon-1869; james-dunlop-1865. Sources: https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867) ; https://www.wikidata.org/wiki/Q7787837 ; https://en.wikipedia.org/wiki/James_Dunlop_(footballer) ; https://www.wikidata.org/wiki/Q16062285"
   },
   {
     "club": "hibernian",
@@ -166,7 +102,7 @@
       "arthur-walters-1864",
       "fred-dewhurst-1863",
       "harry-daft-1866",
-      "harry-hammond-1865",
+      "harry-hammond-1868",
       "tinsley-lindley-1865",
       "charles-wreford-brown-1866"
     ],
@@ -182,7 +118,7 @@
   {
     "club": "oxford-university",
     "players": [
-      "harry-hammond-1865",
+      "harry-hammond-1868",
       "charles-wreford-brown-1866"
     ],
     "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
@@ -268,7 +204,7 @@
   {
     "club": "lancing-old-boys",
     "players": [
-      "harry-hammond-1865"
+      "harry-hammond-1868"
     ],
     "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
   },
@@ -326,46 +262,14 @@
     "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1888-89 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/188809221.html"
   },
   {
-    "club": "third-lanark",
-    "players": [
-      "robert-downie-1867",
-      "andrew-thomson-1865",
-      "john-rae-1862",
-      "alex-lochhead-1863",
-      "john-auld-1862",
-      "robert-mcfarlane-1865",
-      "john-marshall-1865-2",
-      "john-oswald-1865",
-      "jimmy-oswald-1868",
-      "william-johnstone-1864",
-      "jimmy-hannah-1868"
-    ],
-    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1889_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
-  },
-  {
-    "club": "celtic",
-    "players": [
-      "john-kelly-1865-2",
-      "paddy-gallacher-1865",
-      "michael-mckeown-1865",
-      "willie-maley-1868",
-      "james-kelly-1865",
-      "james-mclaren-1865",
-      "neil-mccallum-1868",
-      "michael-dunbar-1865",
-      "willie-groves-1865",
-      "john-coleman-1865",
-      "tom-maley-1865"
-    ],
-    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1889_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
-  },
-  {
     "club": "burslem-port-vale",
     "players": [
-      "jack-shields-1865"
+      "jack-shields-1865",
+      "billy-reynolds-port-vale-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
-    "ground": "athletic-ground-cobridge"
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Billy Reynolds (span 1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
   },
   {
     "club": "doncaster-rovers",

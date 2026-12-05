@@ -1,0 +1,212 @@
+[
+  {
+    "id": "history-league-table-1929-30-first",
+    "kind": "other",
+    "date": "1930",
+    "clubs": [
+      "sheffield-wednesday",
+      "derby-county",
+      "ardwick",
+      "aston-villa",
+      "leeds-united",
+      "blackburn-rovers",
+      "west-ham-united",
+      "leicester-fosse",
+      "sunderland",
+      "huddersfield-town",
+      "small-heath",
+      "liverpool",
+      "portsmouth",
+      "royal-arsenal",
+      "bolton-wanderers",
+      "middlesbrough",
+      "newton-heath",
+      "grimsby-town",
+      "newcastle-united",
+      "sheffield-united",
+      "burnley",
+      "everton"
+    ],
+    "summary": "Final 1929-30 First Division table (position, club, points): 1 sheffield-wednesday 60; 2 derby-county 50; 3 ardwick 47; 4 aston-villa 47; 5 leeds-united 46; 6 blackburn-rovers 45; 7 west-ham-united 43; 8 leicester-fosse 43; 9 sunderland 43; 10 huddersfield-town 43; 11 small-heath 41; 12 liverpool 41; 13 portsmouth 40; 14 royal-arsenal 39; 15 bolton-wanderers 39; 16 middlesbrough 38; 17 newton-heath 38; 18 grimsby-town 37; 19 newcastle-united 37; 20 sheffield-united 36; 21 burnley 36; 22 everton 35.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1929-30_first.csv."
+  },
+  {
+    "id": "history-league-table-1929-30-second",
+    "kind": "other",
+    "date": "1930",
+    "clubs": [
+      "blackpool",
+      "chelsea",
+      "oldham-athletic",
+      "bradford-park-avenue",
+      "bury",
+      "west-bromwich-albion",
+      "southampton",
+      "cardiff-city",
+      "wolverhampton-wanderers",
+      "nottingham-forest",
+      "stoke",
+      "tottenham-hotspur",
+      "charlton-athletic",
+      "millwall-athletic",
+      "swansea-town",
+      "preston-north-end",
+      "barnsley",
+      "bradford-city",
+      "reading",
+      "bristol-city",
+      "hull-city",
+      "notts-county"
+    ],
+    "summary": "Final 1929-30 Second Division table (position, club, points): 1 blackpool 58; 2 chelsea 55; 3 oldham-athletic 53; 4 bradford-park-avenue 50; 5 bury 49; 6 west-bromwich-albion 47; 7 southampton 45; 8 cardiff-city 44; 9 wolverhampton-wanderers 41; 10 nottingham-forest 41; 11 stoke 40; 12 tottenham-hotspur 39; 13 charlton-athletic 39; 14 millwall-athletic 39; 15 swansea-town 37; 16 preston-north-end 37; 17 barnsley 36; 18 bradford-city 36; 19 reading 35; 20 bristol-city 35; 21 hull-city 35; 22 notts-county 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1929-30_second.csv."
+  },
+  {
+    "id": "history-league-table-1929-30-third-north",
+    "kind": "other",
+    "date": "1930",
+    "clubs": [
+      "burslem-port-vale",
+      "stockport-county",
+      "darlington",
+      "chesterfield-fc",
+      "lincoln-city",
+      "york-city",
+      "south-shields",
+      "hartlepools-united",
+      "southport-central",
+      "rochdale",
+      "crewe-alexandra",
+      "tranmere-rovers",
+      "new-brighton",
+      "doncaster-rovers",
+      "carlisle-united",
+      "accrington-stanley",
+      "wrexham",
+      "wigan-borough",
+      "nelson",
+      "rotherham-united",
+      "halifax-town",
+      "barrow"
+    ],
+    "summary": "Final 1929-30 Third Division North table (position, club, points): 1 burslem-port-vale 67; 2 stockport-county 63; 3 darlington 50; 4 chesterfield-fc 50; 5 lincoln-city 48; 6 york-city 46; 7 south-shields 46; 8 hartlepools-united 45; 9 southport-central 43; 10 rochdale 43; 11 crewe-alexandra 42; 12 tranmere-rovers 41; 13 new-brighton 40; 14 doncaster-rovers 39; 15 carlisle-united 39; 16 accrington-stanley 37; 17 wrexham 34; 18 wigan-borough 33; 19 nelson 33; 20 rotherham-united 30; 21 halifax-town 28; 22 barrow 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1929-30_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1929-30-third-south",
+    "kind": "other",
+    "date": "1930",
+    "clubs": [
+      "plymouth-argyle",
+      "brentford",
+      "queens-park-rangers",
+      "norwich-city",
+      "brighton-and-hove-albion",
+      "coventry-city",
+      "fulham",
+      "newport-county",
+      "crystal-palace",
+      "afc-bournemouth",
+      "southend-united",
+      "clapton-orient",
+      "luton-town",
+      "swindon-town",
+      "watford",
+      "exeter-city",
+      "walsall",
+      "northampton-town",
+      "torquay-united",
+      "bristol-rovers",
+      "new-brompton",
+      "merthyr-town"
+    ],
+    "summary": "Final 1929-30 Third Division South table (position, club, points): 1 plymouth-argyle 68; 2 brentford 61; 3 queens-park-rangers 51; 4 norwich-city 50; 5 brighton-and-hove-albion 50; 6 coventry-city 47; 7 fulham 47; 8 newport-county 46; 9 crystal-palace 46; 10 afc-bournemouth 43; 11 southend-united 43; 12 clapton-orient 41; 13 luton-town 40; 14 swindon-town 38; 15 watford 38; 16 exeter-city 35; 17 walsall 34; 18 northampton-town 34; 19 torquay-united 31; 20 bristol-rovers 30; 21 new-brompton 30; 22 merthyr-town 21.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1929-30_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1929-30",
+    "kind": "other",
+    "date": "1930-04-26",
+    "clubs": [
+      "royal-arsenal",
+      "huddersfield-town"
+    ],
+    "summary": "1929-30 FA Cup final: Arsenal 2-0 Huddersfield Town, Wembley Stadium, London, Sat 26 April 1930, attendance 92,488 as printed; Alex James 17' and Jack Lambert 83'; referee T. Crew. Semi-finals Sat 22 March 1930: Huddersfield Town 2-1 Sheffield Wednesday at Old Trafford, Manchester; Arsenal 2-2 Hull City at Elland Road, Leeds, replay Arsenal 1-0 Hull City on 26 March 1930 at Villa Park, Birmingham. Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1929-30.csv (replay dates as printed on the page; Doncaster Rovers v Stoke City in round 3 was played on 16 January 1930)."
+  },
+  {
+    "id": "history-promotion-relegation-1930",
+    "kind": "other",
+    "date": "1930",
+    "clubs": [
+      "burnley",
+      "everton",
+      "blackpool",
+      "chelsea",
+      "hull-city",
+      "notts-county",
+      "burslem-port-vale",
+      "plymouth-argyle"
+    ],
+    "summary": "End of 1929-30 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Burnley, Everton); Second Division champions Blackpool and second Chelsea promoted, 21st Hull City relegated to the Third Division North and 22nd Notts County to the Third Division South; Third Division North champions Port Vale and Third Division South champions Plymouth Argyle promoted; Merthyr Town (22nd in the South) marked as failing re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1930-third-north",
+    "kind": "re-election",
+    "date": "1930",
+    "clubs": [
+      "halifax-town",
+      "barrow"
+    ],
+    "summary": "1930 re-election, Third Division North, bottom two of 1929-30 (City Ground list): Halifax Town (21st, second election) and Barrow (22nd, fourth election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" with qualifiers None while its table marks the bottom two re-elected; the City Ground list marks both Pass (kept)."
+  },
+  {
+    "id": "history-agm-1930-third-south",
+    "kind": "re-election",
+    "date": "1930",
+    "clubs": [
+      "new-brompton",
+      "merthyr-town",
+      "thames-afc"
+    ],
+    "summary": "1930 re-election, Third Division South, bottom two of 1929-30 (City Ground list): Gillingham (21st, third election) Pass; Merthyr Town (22nd, third election) Fail, replaced with Thames. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League",
+      "https://en.wikipedia.org/wiki/Thames_A.F.C."
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day; the staged era event `league-1930-new-member-thames` covers the election of Thames."
+  }
+]

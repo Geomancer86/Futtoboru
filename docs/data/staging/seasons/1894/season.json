@@ -1,0 +1,62 @@
+{
+  "id": "1894",
+  "name": "1894 Season",
+  "description": "Staged pack for the 1894 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1894-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1894.html",
+    "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1894",
+      "competition": "argentine-primera-division",
+      "name": "1894 Argentine Association Football League",
+      "participants": [
+        "lomas-athletic",
+        "rosario-athletic-club",
+        "flores-athletic",
+        "lobos-athletic-club",
+        "st-andrews-athletic-ar",
+        "retiro-athletic-club",
+        "buenos-aires-and-rosario-railway"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1894.html",
+        "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Seven clubs as printed by RSSSF (Railway withdrew; its matches are void or annulled), six in the en Wikipedia table (en: Lomas, Rosario A.C., Flores, Lobos, St. Andrew's, Retiro A.C.; Railway 'left the tournament soon after it started'). Format not stated by either page; each of the six clubs shows 10 matches played (en: 30 matches, 112 goals). Points rule not stated; 2 a win and 1 a draw is implied by the printed tables, not stated. Dates 15 April (Lobos 3-0 Retiro) to 9 September (Retiro 0-5 Rosario Athletic) per RSSSF and en Wikipedia. Rosario Athletic and Retiro Athletic debut; English High School did not take part (dissolved, en Wikipedia). No cup edition printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1894.html",
+          "notes": "First match printed 15 April 1894 (RSSSF and en Wikipedia: Lobos 3-0 Retiro Athletic). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1894.html",
+          "notes": "Last match printed 9 September 1894 (RSSSF and en Wikipedia: Retiro Athletic 0-5 Rosario Athletic). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1894.html",
+          "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1894, every month in the start year (inverted)."
+    }
+  ]
+}

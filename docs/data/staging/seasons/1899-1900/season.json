@@ -1,0 +1,194 @@
+{
+  "id": "1899-1900",
+  "name": "1899-1900 Season",
+  "description": "Staged pack for the 1899-1900 season: First Division and Second Division of 18 clubs each, automatic promotion and relegation of two (start state stays 1888-89).",
+  "start": "1899-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1899-1900",
+      "competition": "football-league",
+      "name": "1899-1900 Football League First Division",
+      "participants": [
+        "aston-villa",
+        "sheffield-united",
+        "sunderland",
+        "wolverhampton-wanderers",
+        "newcastle-united",
+        "derby-county",
+        "ardwick",
+        "nottingham-forest",
+        "stoke",
+        "liverpool",
+        "everton",
+        "bury",
+        "west-bromwich-albion",
+        "blackburn-rovers",
+        "notts-county",
+        "preston-north-end",
+        "burnley",
+        "glossop-north-end"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately by R-501). Manchester City is `ardwick` and The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1899-1900",
+      "competition": "football-league-second",
+      "name": "1899-1900 Football League Second Division",
+      "participants": [
+        "sheffield-wednesday",
+        "bolton-wanderers",
+        "small-heath",
+        "newton-heath",
+        "leicester-fosse",
+        "grimsby-town",
+        "chesterfield-town",
+        "royal-arsenal",
+        "lincoln-city",
+        "new-brighton-tower",
+        "burslem-port-vale",
+        "walsall",
+        "gainsborough-trinity",
+        "middlesbrough",
+        "burton-swifts",
+        "barnsley",
+        "luton-town",
+        "loughborough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Woolwich Arsenal is `royal-arsenal`; Glossop is `glossop-north-end`; Chesterfield Town `chesterfield-town`. Entry: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1899-1900",
+      "competition": "fa-cup",
+      "name": "1899-1900 FA Cup",
+      "participants": [
+        "jarrow",
+        "millwall-athletic",
+        "bristol-city",
+        "stalybridge-rovers",
+        "burnley",
+        "bury",
+        "preston-north-end",
+        "tottenham-hotspur",
+        "southampton",
+        "everton",
+        "stoke",
+        "liverpool",
+        "walsall",
+        "west-bromwich-albion",
+        "notts-county",
+        "chorley",
+        "nottingham-forest",
+        "grimsby-town",
+        "sheffield-wednesday",
+        "bolton-wanderers",
+        "derby-county",
+        "sunderland",
+        "sheffield-united",
+        "leicester-fosse",
+        "newcastle-united",
+        "reading",
+        "ardwick",
+        "aston-villa",
+        "queens-park-rangers",
+        "wolverhampton-wanderers",
+        "portsmouth",
+        "blackburn-rovers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1899-1900 FA Cup): 17 of the 18 First Division clubs had byes to round 1 proper (the page does not name them; Glossop, the eighteenth, is not among the 32), as did The Wednesday and Bolton Wanderers from the Second Division and Southampton, Bristol City and Tottenham Hotspur of the Southern League: 17 + 2 + 3 = 22 exempt of the 32. The previous-run round is not sourced: `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: preliminary round Sat 1899-09-16 and five qualifying rounds (30 Sep, 14 Oct, 28 Oct, 18 Nov, 9 Dec). Proper rounds: R1 proper Sat 1900-01-27, R2 02-10, R3 02-24, SF 03-24 (the semi-final text says 24 April, which conflicts with the calendar), F 04-21."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+        "notes": "Placeholder opening rule carried from 1897-98. First matches: not printed; the League page's first listed result is dated 4 September 1899 (a Monday)."
+      },
+      "closes": {
+        "onOrBefore": "04-28",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+        "notes": "Last day: Sat 1900-04-28 (the staged era event press-1900-burnley-glossop-relegated-wednesday-bolton-promoted carries this date; the page itself prints no closing day). The closing day of the whole League is not sourced."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+      ],
+      "notes": "R-502: both divisions on one Saturday calendar; `midweek` stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1897-98). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup",
+          "notes": "The preliminary round was Saturday 16 September 1899 (Wikipedia 1899-1900 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-21",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup",
+          "notes": "The final was Saturday 1900-04-21 at Crystal Palace (Bury 4-0 Southampton, 68,985) (Wikipedia)."
+        },
+        "properFrom": "01-27",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup"
+        ],
+        "notes": "R-502: R1 proper Sat 1900-01-27, R2 02-10, R3 02-24, SF 03-24 (the semi-final text says 24 April, which conflicts with the calendar), F 04-21. Rounds run two weeks apart from R1 (placeholder rhythm); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-502: calendar rules of 1899-1900 from the dates on the Wikipedia pages read."
+  }
+}

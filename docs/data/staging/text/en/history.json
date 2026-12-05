@@ -600,10 +600,10 @@
       ]
     },
     "luton-town": {
-      "hook": "The hatters' town club, the first fully professional side in the south of England.",
+      "hook": "The first fully professional club of southern England, playing at Dallow Lane.",
       "history": [
-        "Luton Town were formed on 11 April 1885 when Luton Wanderers and local players combined in a town club, and they played at Dallow Lane, the old Excelsior ground. Payments to some players began in 1890.",
-        "In 1891 Luton became the first club in southern England to be fully professional. They did not join a league until the Southern League began in 1894-95."
+        "Luton Town began paying certain players in 1890 and the next year became the first club in southern England to be fully professional. Their first ground was Dallow Lane, the former ground of Luton Excelsior.",
+        "A non-League qualifier for the 1893-94 FA Cup proper, they were founder members of the Southern League in 1894-95 and joined the Football League in 1897."
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Luton_Town_F.C."
@@ -672,15 +672,13 @@
       ]
     },
     "newcastle-east-end": {
-      "hook": "A cricket club's team that turned professional in 1889 and became Newcastle United in 1892.",
+      "hook": "The professionals of Tyneside who took over St James' Park and, in December 1892, became Newcastle United.",
       "history": [
-        "East End began in November 1881 as the football section of Stanley Cricket Club and took its name in October 1882. They played at Byker, then at Chillingham Road in Heaton from 1884.",
-        "In 1889 they became Newcastle's first professional club and in March 1890 a limited company with 1,000 pounds capital. They finished fourth, sixth and fourth in the Northern League.",
-        "In 1892 they took over St James' Park and some West End players, asked for a League place and got one vote. They became Newcastle United in December 1892."
+        "Newcastle East End turned professional in 1889 and took over the lease of St James' Park in May 1892 after Newcastle West End was dissolved. Invited into the Football League's Second Division, they declined, saying gate money would not cover the travelling, and stayed in the Northern League.",
+        "The name Newcastle United was decided on 9 December 1892 and accepted by the FA on 22 December. Refused entry to the First Division again in 1893, they joined the Second Division that summer."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+        "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
       ]
     },
     "stockton": {
@@ -716,14 +714,13 @@
       ]
     },
     "middlesbrough-ironopolis": {
-      "hook": "A professional breakaway of 1889 that won the Northern League three times and lasted one League season.",
+      "hook": "The professional upstarts of Teesside who won three Northern League titles and then climbed into the Football League.",
       "history": [
-        "Members of the amateur Middlesbrough club formed Ironopolis in 1889 because they wanted a professional team in the town; it played on a former rugby pitch on Linthorpe Road, the Paradise Ground, next to Ayresome Park, in cardinal-and-green and later cherry-and-white. It won the Northern League in 1890-91, 1891-92 and 1892-93 and reached the FA Cup quarter-finals in 1892-93.",
-        "Invited to replace Accrington in the Second Division in 1893, it finished 11th with 20 points. Gate money did not cover wages and long away trips, the club lost its ground, played its last match on 30 April 1894 and disbanded in May."
+        "Middlesbrough Ironopolis played in the Northern League from 1890 to 1893 and won three titles in a row. They turned professional in 1889; Middlesbrough FC followed within the week.",
+        "They played at the Paradise Ground, a former rugby pitch on Linthorpe Road, and reached an FA Cup quarter-final, losing to Preston North End after a replay. In 1893-94 they finished 11th of 15 in the Second Division, lost the Paradise Ground at the end of the season and, in 1894, served their professionals notice as the club was wound up."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+        "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
       ]
     },
     "south-bank": {
@@ -31108,6 +31105,27 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Freemantle_F.C.",
         "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+      ]
+    },
+    "northwich-victoria": {
+      "hook": "The Cheshire club that turned professional for the League's second division and went back to the amateur game after two seasons.",
+      "history": [
+        "Northwich Victoria were founded in 1874 and played at the Drill Field in the middle of the town. In 1892 they joined the Football League's Second Division and turned professional; on 19 November 1892 they beat Liverpool 2-1 in the third qualifying round of the FA Cup, the first side to knock Liverpool out of the competition.",
+        "They finished 7th in 1892-93 and bottom the year after, when they beat Newcastle United 5-3 at the Drill Field. The board did not seek re-election and the club returned to strictly amateur football in The Combination."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+      ]
+    },
+    "bishop-auckland": {
+      "hook": "The County Durham amateurs who rejoined the Northern League in 1893 and settled at Kingsway.",
+      "history": [
+        "Bishop Auckland won their first silverware, the Durham Challenge Cup, in 1892, and from that year played at Kingsway, a ground shared with the town's cricket club. They played no league football in 1891-93.",
+        "They rejoined the Northern League in 1893 under the new name and finished fifth of eight in 1893-94. The club is remembered as one of the most successful amateur sides."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+        "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
       ]
     }
   },

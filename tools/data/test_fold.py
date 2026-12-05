@@ -56,6 +56,27 @@ def test_new_identical_and_differing_records(staging):
     assert len(res.conflicts) == 1 and "diff-man-1860" in res.conflicts[0]
 
 
+def test_fold_refuses_a_person_dropped_by_an_applied_merge(staging):
+    """R-747 (2026-12-04): a re-minted id of a merged man came back as a new 1865 placeholder and orphaned his corrections."""
+    put(staging, "people.json", [person("bob-crompton-1879")])
+    put(staging, "proposed/dedupe.json", [{"keep": "bob-crompton-1879", "drop": "bob-crompton-1865",
+                                           "confidence": "certain", "applied": True}])
+    put(staging, "incoming/x/people.json", [person("bob-crompton-1865", born="1865", confidence="placeholder")])
+    res = fi.fold(staging, "x")
+    assert res.errors and "bob-crompton-1865" in res.errors[0] and "bob-crompton-1879" in res.errors[0]
+    put(staging, "incoming/y/people.json", [person("other-man-1865")])
+    assert not fi.fold(staging, "y").errors
+
+
+def test_fold_strips_applied_from_incoming_corrections(staging):
+    """R-508 / R-744 rows arrived with "applied": true and `corrections` skipped them."""
+    row = {"kind": "person", "id": "a-1865", "field": "born", "old": "1865", "new": "1870-02-03",
+           "sources": ["https://example.org/a"], "applied": True}
+    put(staging, "incoming/x/proposed/staging_corrections.json", [row])
+    out = fi.fold(staging, "x").outputs["proposed/staging_corrections.json"]
+    assert out[0]["new"] == "1870-02-03" and "applied" not in out[0]
+
+
 def test_squads_union_players_and_append_clubs(staging):
     put(staging, "seasons/1891-92/squads.json", [{"club": "a", "players": ["p1", "p2"]}])
     put(staging, "incoming/x/seasons/1891-92/squads.json",
@@ -181,3 +202,39 @@ def test_squad_moves_are_unioned_on_fold():
     assert merged["moves"] == inc["moves"]
     assert merged["players"] == ["a", "b"]
     assert not differs
+
+
+def test_person_season_sidecar_rows_keep_one_row_per_man():
+    """R-702 fold (2026-12-04): evidence/position rows (person, club, season) without an id were keyed by club, so the fold
+    collapsed a squad into one row. Each man-season is its own record; economy bands (standing) keep their old key."""
+    k = fi.staging.key_of
+    a = {"person": "jack-a", "club": "stoke", "season": "1892-93", "leagueApps": 20}
+    b = {"person": "joe-b", "club": "stoke", "season": "1892-93", "leagueApps": 18}
+    c = {"person": "jack-a", "club": "stoke", "season": "1893-94", "leagueApps": 22}
+    assert len({k(a), k(b), k(c)}) == 3
+    unnamed = [{"person": None, "club": "stoke", "season": "1893-94", "nameAsPrinted": n} for n in ("Alf Underwood", "Jack Proctor")]
+    assert k(unnamed[0]) != k(unnamed[1])
+    assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"
+
+
+def test_economy_item_rows_keep_one_row_per_item():
+    """R-732 fold (2026-12-04): two Everton 1892-93 economy rows (wage offer, bonus limit) were keyed by club alone and
+    one was lost. Each (season, club, item, printed) is its own row."""
+    k = fi.staging.key_of
+    a = {"season": "1892-93", "club": "everton", "item": "wage-offer", "printed": "£2 per week"}
+    b = {"season": "1892-93", "club": "everton", "item": "bonus-limit", "printed": "£10"}
+    c = {"season": "1893-94", "club": "everton", "item": "wage-offer", "printed": "£2 per week"}
+    assert len({k(a), k(b), k(c)}) == 3
+    assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"
+
+
+def test_field_value_rows_keep_one_row_per_fact():
+    """R-734 fold (2026-12-04): bodies rows {id, field, value, printed} were keyed by id alone, 21 rows became 3."""
+    k = fi.staging.key_of
+    a = {"id": "ifab", "field": "seats", "value": 2, "printed": "two representatives (1892)"}
+    b = {"id": "ifab", "field": "majorityRule", "value": "3/4", "printed": "three-fourths"}
+    c = {"id": "ifab", "field": "seats", "value": 2, "printed": "two representatives (1906)"}
+    assert len({k(a), k(b), k(c)}) == 3
+    assert k({"id": "everton", "name": "Everton"}) == "everton"  # plain records keep their id key
+    corr = {"kind": "person", "id": "x", "field": "born", "old": "1865", "new": "1870"}
+    assert k(corr)[0] == "person"  # corrections keep their own key

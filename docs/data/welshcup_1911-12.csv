@@ -1,0 +1,67 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP0,,llanelli,mond-nickel-works,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0,,high-cross-stars,swansea-united,,,,,https://www.rsssf.org/tablesw/wal1912.html;printed o/w (walkover); Swansea United advance
+RP0,,barry-district,pontypridd,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0,,aberdare-athletic,rhymney,3,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0r,,llanelli,mond-nickel-works,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP0r,,barry-district,pontypridd,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,llandudno-amateurs,bangor,5,2,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,llandudno-junction-temperance,colwyn-bay-fc,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,llanberis,carnarvon-united,1,1,,,https://www.rsssf.org/tablesw/wal1912.html;id llanberis-united -> llanberis: Wikipedia Llanberis F.C.: 'known as Llanberis United from the early 1900s until 1920' (R-550)
+RP1,,holyhead-swifts,pwllheli,11,0,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,tanyfron-united,eclusham-white-star,2,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: Eclusham qualified for next round
+RP1,,llanfyllin,summerhill,2,1,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: Llanfyllin dismissed due to ineligible player
+RP1,,chirk,druids,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: Druids dismissed due to ineligible player
+RP1,,ruabon,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,aberdare-athletic,pontypridd,2,2,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,swansea-united,llanelli,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: also reported 0-1
+RP1,,risca-district,cardiff-corinthians,1,1,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1,,tredegar,mardy,0,6,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1r,,llanberis,carnarvon-united,2,6,,,https://www.rsssf.org/tablesw/wal1912.html;id llanberis-united -> llanberis: Wikipedia Llanberis F.C.: 'known as Llanberis United from the early 1900s until 1920' (R-550)
+RP1r,,aberdare-athletic,pontypridd,1,2,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: replay ordered after Aberdare protest
+RP1r,,risca-district,cardiff-corinthians,0,1,,,https://www.rsssf.org/tablesw/wal1912.html
+RP1r2,,aberdare-athletic,pontypridd,0,1,,Merthyr,https://www.rsssf.org/tablesw/wal1912.html
+R1,,holyhead-swifts,carnarvon-united,2,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,llandudno-junction-temperance,llandudno-amateurs,1,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,bagillt-united,buckley-engineers,1,5,,,"https://www.rsssf.org/tablesw/wal1912.html;printed note: replay ordered, but Ragillt withdrew;home printed ""Ragillt United"", read as Bagillt United"
+R1,,mold-town,denbigh,5,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,eclusham-white-star,chirk,2,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,summerhill,rhos,2,2,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,chester,rhyl-1900,9,0,,,"https://www.rsssf.org/tablesw/wal1912.html;Rhyl lose here yet a Rhyl plays Round 3 (printed Rhyl 2-0 Johnstown): printed inconsistency kept, not resolved"
+R1,,saltney,northern-nomads,3,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,aberystwyth-town,7th-royal-welsh-fusiliers-newtown,5,3,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,mardy,llanelli,2,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R1,,cardiff-corinthians,pontypridd,2,4,,,https://www.rsssf.org/tablesw/wal1912.html
+R1r,,llandudno-amateurs,llandudno-junction-temperance,4,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R1r,,summerhill,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,holyhead-swifts,llandudno-amateurs,2,2,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,mold-town,buckley-engineers,1,2,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,rhos,eclusham-white-star,3,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,whitchurch,wellington-st-georges,,,,,https://www.rsssf.org/tablesw/wal1912.html;printed w/o (walkover); Whitchurch advance
+R2,,saltney,chester,1,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,llanidloes,aberystwyth-town,0,3,,,https://www.rsssf.org/tablesw/wal1912.html
+R2,,llandrindod-wells-fc,builth,1,3,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: also reported 1-2
+R2,,pontypridd,mardy,3,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R2r,,holyhead-swifts,llandudno-amateurs,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R2r,,saltney,chester,1,4,,,https://www.rsssf.org/tablesw/wal1912.html
+R2r2,,holyhead-swifts,llandudno-amateurs,1,2,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,llandudno-amateurs,whitchurch,1,0,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,johnstown,rhyl-1900,0,2,,,"https://www.rsssf.org/tablesw/wal1912.html;a Rhyl wins here but no Rhyl is in the quarter-finals (Rhos is, Rhos did not play Round 3): printed inconsistency kept"
+R3,,oswestry-united,chester,1,3,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,wrexham,merthyr-town,3,2,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,treharris,cardiff-city,0,1,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,buckley-engineers,aberystwyth-town,,,,,"https://www.rsssf.org/tablesw/wal1912.html;printed abd (abandoned, no score kept);printed note: abandoned at 6-0; replay ordered"
+R3,,builth,ton-pentre,0,4,,,https://www.rsssf.org/tablesw/wal1912.html
+R3,,pontypridd,connahs-quay-shotton,8,0,,,https://www.rsssf.org/tablesw/wal1912.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+R3r,,buckley-engineers,aberystwyth-town,5,0,,,https://www.rsssf.org/tablesw/wal1912.html
+QF,,rhos,chester,2,0,,,"https://www.rsssf.org/tablesw/wal1912.html;Chester lose here yet play the semi-final (printed Cardiff City 1-1 Chester) and Rhos are not in it: printed inconsistency kept, not resolved"
+QF,,buckley-engineers,ton-pentre,2,0,,,https://www.rsssf.org/tablesw/wal1912.html;printed note: replay ordered
+QF,,llandudno-amateurs,pontypridd,0,2,,,https://www.rsssf.org/tablesw/wal1912.html
+QF,,wrexham,cardiff-city,1,2,,,https://www.rsssf.org/tablesw/wal1912.html
+QFr,,buckley-engineers,ton-pentre,0,8,,,https://www.rsssf.org/tablesw/wal1912.html
+SF,,cardiff-city,chester,1,1,,Cardiff,https://www.rsssf.org/tablesw/wal1912.html
+SF,,pontypridd,ton-pentre,0,0,,,https://www.rsssf.org/tablesw/wal1912.html
+SFr,,cardiff-city,chester,2,1,,Wrexham,https://www.rsssf.org/tablesw/wal1912.html
+SFr,,pontypridd,ton-pentre,3,1,,Tonypandy,https://www.rsssf.org/tablesw/wal1912.html
+F,1912-04-08,cardiff-city,pontypridd,0,0,14000,"Ninian Park, Cardiff",https://www.rsssf.org/tablesw/wal1912.html
+Fr,1912-04-18,cardiff-city,pontypridd,3,0,7000,"Ynys Field, Aberdare",https://www.rsssf.org/tablesw/wal1912.html

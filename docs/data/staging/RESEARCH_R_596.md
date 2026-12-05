@@ -1,0 +1,286 @@
+# R-596: PACK E squads 1926-27 and 1927-28 (88 League clubs each)
+
+Branch ws/R-R-596, 2026-12-04. Method of R-580/R-582. Participants from staged `seasons/<s>/season.json`. Fetch tool only.
+
+## Sources
+- bounder.friardale.co.uk Results/1926.htm and 1927.htm: Chelsea in Division Two, 1926-27 and 1927-28; Chelsea XIs and the XIs of every opponent (league and cup, incl. Accrington, Luton, Cardiff).
+- lfchistory.net/games 3676-3695, 3697 (1926-27) and 3718-3738 (1927-28): Liverpool and one opposition XI per First Division opponent (not read: Cardiff 1926-27, Burnley 1927-28).
+- wrexhamafcarchive.co.uk matchdetails 5512-5562 (1926-27) and 5564-5599 (1927-28): Wrexham and Third Division North opponents (one fixture per opponent; Halifax 1926-27 not found; Wigan, New Brighton, Walsall, Lincoln, Bradford City 1927-28 not read); 5562 Welsh Cup replay gave Aberdare Athletic.
+- mufcinfo.com/manupag/season/1926-1927 and 1927-1928: Manchester United appearance tables (full names as printed; quoted nicknames dropped).
+- Wikidata SPARQL (query.wikidata.org, fetch tool): full `p:P54/ps:P54` statements with P580 and P582 both present, one birth value, enwiki article. 1926-27 needs start year <= 1926 and end year >= 1927, 1927-28 start <= 1927 and end >= 1928 (never extended). Clubs by label: Brentford, Bristol Rovers, Charlton, Coventry, Crystal Palace, Brighton, Exeter, Gillingham, Merthyr, Millwall, Newport, Northampton, Norwich, Plymouth, QPR, Southend, Swindon, Watford, Luton, Torquay, Bristol City, Walsall, Lincoln, Darlington, Bradford City, Burnley, Halifax, New Brighton, Wigan Borough. Men with two Wikidata births (Frank Hoddinott, Matthew Hopper, Charlie Petrie, Stan Hillier, James McCrae, Arthur Bancroft, Sandy Cochrane), implausible births (Syd Reid 2000, Bob Smith 1923) and Thomas Howarth (born 1879) left out. The Darlington/Bradford City/Lincoln/Burnley query was cut at 100000 characters after Jock Archibald: later Darlington, Bradford City rows not read.
+- Dead/not used: none hit. No Wikipedia lists or season pages were read in this batch (time).
+
+## Rules applied
+As R-580/R-582: nickname forenames (Jock, Dai, Sandy, Geordie, Lacky, Paddy, Wattie, Tot, Skilly, Spud, Warney, Tim, Tober, Patsy, Cud, Dixie, Potter...), initials and single words left out; reuse only when exactly one staged man of that exact name is in the club's squads (real birth fitting 15-45); several staged men of one name, or another forename form of the same surname and initial: listed, not added. New men get `first-last-club-1865` (placeholder) or `first-last-birthyear` (Wikidata). Dougall (lfchistory) vs Dougal (friardale) at Burnley: spelling variants not merged, the lfchistory form left out.
+
+## Counts
+671 new men in people.json. All clubs started at 0 in the staged squads except royal-arsenal 1926-27 (11), blackburn-rovers 1927-28 (11), cardiff-city and huddersfield-town (24-26, unchanged).
+
+Still short (under 11) in 1926-27: afc-bournemouth 0, exeter-city 2, halifax-town 2, norwich-city 2, coventry-city 3, northampton-town 3, queens-park-rangers 4, newport-county 5, charlton-athletic 6, merthyr-town 6, southend-united 6, swindon-town 6, brighton-and-hove-albion 7, sunderland 7, and 19 clubs at 9-10 (blackburn, bury, hull, millwall, new-brompton, sheffield-united, stoke, west-ham, aberdare, ashington, derby, everton, leeds, leicester, notts-county, sheffield-wednesday, small-heath, stockport, tranmere).
+Still short in 1927-28: afc-bournemouth 0, norwich-city 2, new-brighton 3, walsall 3, merthyr-town 4, northampton-town 4, brighton 5, charlton 6, coventry 6, exeter 6, torquay 6, luton 7, new-brompton 7, newport 7, swindon 7, watford 7, qpr 8, and 20 clubs at 9-10.
+Many 9-10 clubs lose men to the "several staged men of one name" rule (listed below), not to missing sources.
+
+## Gaps and next
+- Third Division South and Bournemouth have no line-up source (Wikidata only, sparse): next, Wikipedia 'List of <club> players' and season pages for them, the remaining Wrexham ids (5600+, Welsh Cup) and lfchistory FA Cup ties; the cut-off Wikidata rows for Darlington/Bradford City.
+- Alex Fergus (Burnley, lfchistory 1926-27) is also a Wikidata Coventry man 1926-28 (Coventry placement not added); Alf Horne (Ardwick, friardale 1927-28) is also a Wikidata Southend man 1927-28 (Southend placement left out).
+
+## Listed, not merged
+- chelsea: John Priestley ~ several staged ['john-priestley-1865', 'john-priestley-chelsea-1865']: not added
+- chelsea: Harry Wilding ~ several staged ['harry-wilding-1865', 'harry-wilding-chelsea-1865']: not added
+- chelsea: Fred Barrett ~ several staged ['fred-barrett-chelsea-1865', 'fred-barrett-1865']: not added
+- middlesbrough: Billy Birrell ~ several staged ['billy-birrell-middlesbrough-1865', 'billy-birrell-1865']: not added
+- middlesbrough: 'Jock Smith' left out (nickname/initial)
+- wolverhampton-wanderers: Albert Kay ~ several staged ['albert-kay-1895', 'albert-kay-wolverhampton-wanderers-1895']: not added
+- notts-county: George Streets ~ several staged ['george-streets-notts-county-1865', 'george-streets-1865']: not added
+- notts-county: 'Paddy Mills' left out (nickname/initial)
+- southampton: Mike Keeping ~ staged michael-keeping-1902 at this club (short/long form or other first name): not added
+- southampton: Bill Henderson ~ several staged ['bill-henderson-1865', 'bill-henderson-southampton-1865']: not added
+- fulham: 'Jock McNab' left out (nickname/initial)
+- preston-north-end: Tommy Hamilton ~ staged tom-hamilton-1865 at this club (short/long form or other first name): not added
+- preston-north-end: Tommy Roberts ~ several staged ['tommy-roberts-1865', 'tommy-roberts-preston-north-end-1865']: not added
+- preston-north-end: 'Wattie Jackson' left out (nickname/initial)
+- south-shields: 'Sandy Trotter' left out (nickname/initial)
+- portsmouth: David Watson ~ several staged ['david-watson-1865-2', 'david-watson-portsmouth-1865']: not added
+- oldham-athletic: Harry Grundy ~ several staged ['harry-grundy-oldham-athletic-1865', 'harry-grundy-1865']: not added
+- grimsby-town: 'Jock Archibald' left out (nickname/initial)
+- reading: 'Dai Gethin Evans' left out (nickname/initial)
+- swansea-town: 'Lacky McPherson' left out (nickname/initial)
+- swansea-town: Harry Deacon ~ several staged ['harry-deacon-1900', 'harry-deacon-sheffield-wednesday-1900']: not added
+- swansea-town: Len Thompson ~ staged leonard-thompson-swansea-town-1901 at this club (short/long form or other first name): not added
+- swansea-town: 'Dai Nicholas' left out (nickname/initial)
+- nottingham-forest: Jackie Belton ~ several staged ['jackie-belton-1865', 'jackie-belton-nottingham-forest-1865']: not added
+- ardwick: Phil McCloy ~ staged philip-mccloy-1896 at this club (short/long form or other first name): not added
+- darlington: 'Sandy Cochrane' left out (nickname/initial)
+- hull-city: 'Geordie Maddison' left out (nickname/initial)
+- hull-city: 'Jock McGee' left out (nickname/initial)
+- clapton-orient: Jack Galbraith ~ several staged ['jack-galbraith-1898', 'jack-galbraith-clapton-orient-1865', 'jack-galbraith-clapton-orient-1898']: not added
+- luton-town: Joe Till ~ staged joseph-till-1895 at this club (short/long form or other first name): not added
+- luton-town: Jimmy Thompson ~ staged james-thompson-1898 at this club (short/long form or other first name): not added
+- luton-town: Sydney Reid ~ staged syd-reid-luton-town-1865 at this club (short/long form or other first name): not added
+- cardiff-city: Tommy Watson ~ staged tom-watson-1902 at this club (short/long form or other first name): not added
+- chelsea: Harry Wilding ~ several staged ['harry-wilding-1865', 'harry-wilding-chelsea-1865']: not added
+- chelsea: John Priestley ~ several staged ['john-priestley-1865', 'john-priestley-chelsea-1865']: not added
+- reading: 'Dai Gethin Evans' left out (nickname/initial)
+- notts-county: 'Paddy Mills' left out (nickname/initial)
+- fulham: 'Jock McNab' left out (nickname/initial)
+- clapton-orient: Jack Galbraith ~ several staged ['jack-galbraith-1898', 'jack-galbraith-clapton-orient-1865', 'jack-galbraith-clapton-orient-1898']: not added
+- bristol-city: Ernest Glenn ~ staged ernie-glenn-1902 at this club (short/long form or other first name): not added
+- bristol-city: John Paul ~ staged johnny-paul-1904 at this club (short/long form or other first name): not added
+- bristol-city: Alexander Torrance ~ staged alex-torrance-1901 at this club (short/long form or other first name): not added
+- stoke: Bob McGrory ~ several staged ['bob-mcgrory-1891', 'bob-mcgrory-stoke-1865', 'bob-mcgrory-stoke-1891']: not added
+- stoke: Harry Davies ~ several staged ['harry-davies-1904', 'harry-davies-stoke-1904', 'harry-davies-stoke-1865']: not added
+- southampton: Mike Keeping ~ staged michael-keeping-1902 at this club (short/long form or other first name): not added
+- southampton: Bill Henderson ~ several staged ['bill-henderson-1865', 'bill-henderson-southampton-1865']: not added
+- southampton: Jim Bullock ~ staged jimmy-bullock-1902 at this club (short/long form or other first name): not added
+- hull-city: 'Geordie Maddison' left out (nickname/initial)
+- hull-city: 'Jock Gibson' left out (nickname/initial)
+- preston-north-end: Tommy Hamilton ~ staged tom-hamilton-1865 at this club (short/long form or other first name): not added
+- swansea-town: Harry Deacon ~ several staged ['harry-deacon-1900', 'harry-deacon-sheffield-wednesday-1900']: not added
+- swansea-town: 'Lacky McPherson' left out (nickname/initial)
+- swansea-town: 'Dai Nicholas' left out (nickname/initial)
+- ardwick: Phil McCloy ~ staged philip-mccloy-1896 at this club (short/long form or other first name): not added
+- ardwick: Sammy Sharp ~ several staged ['sammy-sharp-1865', 'sammy-sharp-ardwick-1865']: not added
+- nottingham-forest: Jackie Belton ~ several staged ['jackie-belton-1865', 'jackie-belton-nottingham-forest-1865']: not added
+- leeds-united: Jimmy Allan ~ staged john-allan-leeds-united-1865 at this club (short/long form or other first name): not added
+- leeds-united: Tommy Jennings ~ staged thomas-jennings-leeds-united-1865 at this club (short/long form or other first name): not added
+- wolverhampton-wanderers: Albert Kay ~ several staged ['albert-kay-1895', 'albert-kay-wolverhampton-wanderers-1895']: not added
+- barnsley: 'Dai Jones' left out (nickname/initial)
+- oldham-athletic: Harry Grundy ~ several staged ['harry-grundy-oldham-athletic-1865', 'harry-grundy-1865']: not added
+- liverpool: Elisha Scott ~ several staged ['elisha-scott-1865', 'elisha-scott-liverpool-1865']: not added
+- liverpool: 'Jock McNab' left out (nickname/initial)
+- newton-heath: John Silcock ~ staged jack-silcock-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Clarrie Hilditch ~ several staged ['clarrie-hilditch-newton-heath-1865', 'clarrie-hilditch-1865']: not added
+- liverpool: Elisha Scott ~ several staged ['elisha-scott-1865', 'elisha-scott-liverpool-1865']: not added
+- aston-villa: Cyril Spiers ~ several staged ['cyril-spiers-aston-villa-1865', 'cyril-spiers-1865']: not added
+- aston-villa: Thomas Smart ~ staged tommy-smart-1865 at this club (short/long form or other first name): not added
+- aston-villa: 'Jock Johnstone' left out (nickname/initial)
+- derby-county: 'Spud Murphy' left out (nickname/initial)
+- sheffield-united: Dave Mercer ~ staged david-mercer-1893 at this club (short/long form or other first name): not added
+- sheffield-united: Thomas Boyle ~ staged tommy-boyle-1901 at this club (short/long form or other first name): not added
+- royal-arsenal: Charlie Buchan ~ staged charlie-buchan-1891 at this club (short/long form or other first name): not added
+- royal-arsenal: Sid Hoar ~ staged syd-hoar-1895 at this club (short/long form or other first name): not added
+- everton: 'Jock McDonald' left out (nickname/initial)
+- leeds-united: Joe Potts ~ staged jimmy-potts-leeds-united-1865 at this club (short/long form or other first name): not added
+- sheffield-wednesday: Fred Kean ~ several staged ['fred-kean-sheffield-wednesday-1865', 'fred-kean-sheffield-wednesday-1898', 'fred-kean-1898']: not added
+- leicester-fosse: Johnny Duncan ~ several staged ['johnny-duncan-leicester-fosse-1896', 'johnny-duncan-leicester-fosse-1865', 'johnny-duncan-1896']: not added
+- blackburn-rovers: Jack Hutton ~ staged jock-hutton-1898 at this club (short/long form or other first name): not added
+- blackburn-rovers: 'Jock MacKay' left out (nickname/initial)
+- huddersfield-town: Tommy Wilson ~ staged tom-wilson-1865-2 at this club (short/long form or other first name): not added
+- huddersfield-town: Billy Watson ~ several staged ['billy-watson-huddersfield-town-1865', 'billy-watson-1865-2']: not added
+- huddersfield-town: Willie Devlin ~ staged william-devlin-1899 at this club (short/long form or other first name): not added
+- sunderland: 'Warney Cresswell' left out (nickname/initial)
+- sunderland: Ernie England ~ several staged ['ernie-england-1865', 'ernie-england-sunderland-1865']: not added
+- sunderland: Charlie Parker ~ several staged ['charlie-parker-1865', 'charlie-parker-sunderland-1865']: not added
+- sunderland: Billy Ellis ~ several staged ['billy-ellis-sunderland-1865', 'billy-ellis-1865']: not added
+- bury: Tom Bradshaw ~ several staged ['tom-bradshaw-bury-1904', 'tom-bradshaw-bury-1865', 'tom-bradshaw-1904']: not added
+- bury: Norman Bullock ~ several staged ['norman-bullock-1900', 'norman-bullock-bury-1900']: not added
+- small-heath: Joe Smith ~ staged joseph-smith-1865 at this club (short/long form or other first name): not added
+- west-ham-united: Syd Bishop ~ staged sid-bishop-1865 at this club (short/long form or other first name): not added
+- west-ham-united: Jimmy Collins ~ staged james-collins-1983 at this club (short/long form or other first name): not added
+- liverpool: Elisha Scott ~ several staged ['elisha-scott-1865', 'elisha-scott-liverpool-1865']: not added
+- sheffield-united: Dave Mercer ~ staged david-mercer-1893 at this club (short/long form or other first name): not added
+- bury: Tom Bradshaw ~ several staged ['tom-bradshaw-bury-1904', 'tom-bradshaw-bury-1865', 'tom-bradshaw-1904']: not added
+- bury: Norman Bullock ~ several staged ['norman-bullock-1900', 'norman-bullock-bury-1900']: not added
+- west-ham-united: Jimmy Collins ~ staged james-collins-1983 at this club (short/long form or other first name): not added
+- portsmouth: Alex Mackie ~ staged alec-mackie-1903 at this club (short/long form or other first name): not added
+- portsmouth: David Watson ~ several staged ['david-watson-1865-2', 'david-watson-portsmouth-1865']: not added
+- bolton-wanderers: Ted Vizard ~ several staged ['ted-vizard-1865', 'ted-vizard-bolton-wanderers-1865']: not added
+- blackburn-rovers: 'Jock Crawford' left out (nickname/initial)
+- cardiff-city: Hugh Ferguson ~ staged hughie-ferguson-1898 at this club (short/long form or other first name): not added
+- sheffield-wednesday: Fred Kean ~ several staged ['fred-kean-sheffield-wednesday-1865', 'fred-kean-sheffield-wednesday-1898', 'fred-kean-1898']: not added
+- middlesbrough: 'Jock Smith' left out (nickname/initial)
+- middlesbrough: Jim McClelland ~ staged jimmy-mcclelland-middlesbrough-1865 at this club (short/long form or other first name): not added
+- huddersfield-town: Tommy Wilson ~ staged tom-wilson-1865-2 at this club (short/long form or other first name): not added
+- newcastle-united: Charles Spencer ~ staged charlie-spencer-1899 at this club (short/long form or other first name): not added
+- small-heath: Joe Smith ~ staged joseph-smith-1865 at this club (short/long form or other first name): not added
+- tottenham-hotspur: 'Jock Richardson' left out (nickname/initial)
+- newton-heath: Lance Richardson ~ staged lancelot-richardson-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Ted Partridge ~ several staged ['ted-partridge-newton-heath-1865', 'ted-partridge-1865']: not added
+- royal-arsenal: Sid Hoar ~ staged syd-hoar-1895 at this club (short/long form or other first name): not added
+- royal-arsenal: Harold Peel ~ staged harry-peel-1900 at this club (short/long form or other first name): not added
+- wrexham: Alf Jones ~ staged alfred-jones-1900 at this club (short/long form or other first name): not added
+- chesterfield-fc: Jackie Fisher ~ staged john-fisher-1897 at this club (short/long form or other first name): not added
+- rotherham-united: Bernard Chambers ~ staged bob-chambers-1899 at this club (short/long form or other first name): not added
+- ashington: Jimmy Price ~ staged james-price-1896 at this club (short/long form or other first name): not added
+- new-brighton: Jimmy Jones ~ several staged ['jimmy-jones-new-brighton-1889', 'jimmy-jones-1889']: not added
+- walsall: Lew Bedford ~ staged lewis-bedford-1899 at this club (short/long form or other first name): not added
+- rochdale: David Parkes ~ several staged ['david-parkes-1892', 'david-parkes-rochdale-1892']: not added
+- rochdale: Harry Martin ~ staged henry-martin-1891 at this club (short/long form or other first name): not added
+- doncaster-rovers: Harry Keetley ~ staged harold-keetley-1903 at this club (short/long form or other first name): not added
+- doncaster-rovers: 'Jock Morgan' left out (nickname/initial)
+- stoke: Bob McGrory ~ several staged ['bob-mcgrory-1891', 'bob-mcgrory-stoke-1865', 'bob-mcgrory-stoke-1891']: not added
+- stoke: Harry Davies ~ several staged ['harry-davies-1904', 'harry-davies-stoke-1904', 'harry-davies-stoke-1865']: not added
+- stockport-county: Roly James ~ staged roland-james-1897 at this club (short/long form or other first name): not added
+- southport-central: Ted Glover ~ staged teddy-glover-1902 at this club (short/long form or other first name): not added
+- tranmere-rovers: Vince Matthews ~ staged vincent-matthews-1896 at this club (short/long form or other first name): not added
+- durham-city: John Gallagher ~ staged jim-gallagher-durham-city-1865 at this club (short/long form or other first name): not added
+- accrington-stanley: John Jepson ~ staged jimmy-jepson-1899 at this club (short/long form or other first name): not added
+- wrexham: Alf Jones ~ staged alfred-jones-1900 at this club (short/long form or other first name): not added
+- crewe-alexandra: Harold Morris ~ staged harry-morris-crewe-alexandra-1865 at this club (short/long form or other first name): not added
+- stockport-county: Roly James ~ staged roland-james-1897 at this club (short/long form or other first name): not added
+- rochdale: David Parkes ~ several staged ['david-parkes-1892', 'david-parkes-rochdale-1892']: not added
+- ashington: Jimmy Price ~ staged james-price-1896 at this club (short/long form or other first name): not added
+- bradford-park-avenue: John Smith ~ staged jimmy-smith-1889 at this club (short/long form or other first name): not added
+- newton-heath: Clatworthy Rennox ~ staged charlie-rennox-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: James Hanson ~ staged jim-hanson-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Thomas Jones ~ staged tom-jones-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Clarence Hilditch ~ staged clarrie-hilditch-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: John Grimwood ~ staged jack-grimwood-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Thomas Smith ~ staged tom-smith-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Albert Smith ~ staged alan-smith-1980 at this club (short/long form or other first name): not added
+- newton-heath: Thomas Jones ~ staged tom-jones-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: James Hanson ~ staged jim-hanson-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: Clarence Hilditch ~ staged clarrie-hilditch-newton-heath-1865 at this club (short/long form or other first name): not added
+- newton-heath: James Bain ~ staged jimmy-bain-1899 at this club (short/long form or other first name): not added
+- millwall-athletic: Richard Hill ~ several staged ['richard-hill-millwall-athletic-1893', 'richard-hill-1893']: not added
+- millwall-athletic: Jack Fort ~ several staged ['jack-fort-millwall-athletic-1888', 'jack-fort-1888']: not added
+- millwall-athletic: Richard Hill ~ several staged ['richard-hill-millwall-athletic-1893', 'richard-hill-1893']: not added
+- millwall-athletic: Jack Fort ~ several staged ['jack-fort-millwall-athletic-1888', 'jack-fort-1888']: not added
+- queens-park-rangers: James Lofthouse ~ staged jimmy-lofthouse-queens-park-rangers-1865 at this club (short/long form or other first name): not added
+- queens-park-rangers: Jonah Wilcox ~ staged joe-wilcox-queens-park-rangers-1865 at this club (short/long form or other first name): not added
+- queens-park-rangers: Harold Salt ~ staged harry-salt-queens-park-rangers-1865 at this club (short/long form or other first name): not added
+- walsall: Archibald Rawlings ~ staged archie-rawlings-walsall-1865 at this club (short/long form or other first name): not added
+- lincoln-city: Harry Armitage ~ staged harold-armitage-lincoln-city-1865 at this club (short/long form or other first name): not added
+- bradford-city: Thomas Gascoigne ~ staged tom-gascoigne-bradford-city-1865 at this club (short/long form or other first name): not added
+- bradford-city: Jim McLaren ~ staged jimmy-mclaren-bradford-city-1865 at this club (short/long form or other first name): not added
+- bradford-city: Michael Gilhooley ~ staged mike-gilhooley-bradford-city-1865 at this club (short/long form or other first name): not added
+- new-brighton: Jimmy Jones ~ several staged ['jimmy-jones-new-brighton-1889', 'jimmy-jones-1889']: not added
+- new-brighton: David Lyner ~ staged davy-lyner-new-brighton-1865 at this club (short/long form or other first name): not added
+- bradford-city: John Poole ~ staged jack-poole-bradford-city-1865 at this club (short/long form or other first name): not added
+- bradford-city: John Poole ~ staged jack-poole-bradford-city-1865 at this club (short/long form or other first name): not added
+- burnley: Stephen Spargo ~ staged steve-spargo-burnley-1865 at this club (short/long form or other first name): not added
+- burnley: Stephen Spargo ~ staged steve-spargo-burnley-1865 at this club (short/long form or other first name): not added
+- halifax-town: Ernie Dixon ~ several staged ['ernie-dixon-halifax-town-1901', 'ernie-dixon-1901']: not added
+- halifax-town: Ernie Dixon ~ several staged ['ernie-dixon-halifax-town-1901', 'ernie-dixon-1901']: not added
+
+## Fold (R-596, 2026-12-04)
+- `incoming/R-596/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 592 new, 0 identical, 79 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 84 new, 0 identical, 3 differing, 2 squads unioned
+- `seasons/1927-28/squads.json`: 84 new, 0 identical, 3 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `sam-millington-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mathieson-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-pease-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-wilson-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-prior-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-irving-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-jackson-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-russell-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mick-ridley-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-davies-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-potts-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `russell-wainscoat-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-read-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-cooper-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alec-talbot-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-beresford-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-murray-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mclaren-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-findlay-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `len-barry-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ted-critchley-everton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-done-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billie-rogers-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-morrison-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-bradford-walsall-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-wilson-wigan-borough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-pringle-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-owen-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wynne-crompton-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-errington-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-newton-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-jobson-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernest-helliwell-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-parkin-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-ramsden-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roy-bethell-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-fletcher-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-stoddart-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-dinsdale-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-hodge-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alexander-stevenson-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-lawson-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `syd-homer-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-white-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-turner-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-sly-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sammy-meston-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-pipe-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-phoenix-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-sykes-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `percy-varco-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-burns-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-roberts-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-grozier-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-cann-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-mackay-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-bland-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-loasby-1911` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-morris-1897` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-fraser-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-gillespie-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-sheppard-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-davis-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-warner-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `henry-kingham-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charles-fraser-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-worthy-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `aubrey-scriven-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `archie-heslop-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-caine-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-mantle-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-weston-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-brown-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alex-forrest-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `francis-wallace-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernie-coleman-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-dougall-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `walter-pollard-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-brooks-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1926-27/squads.json: `cardiff-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1926-27/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1926-27/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1927-28/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1927-28/squads.json: `cardiff-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1927-28/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)

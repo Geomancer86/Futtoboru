@@ -1,0 +1,23 @@
+[
+  {
+    "record": "core people tom-forrester-1865",
+    "field": "born",
+    "current": "1865",
+    "proposed": "1864-06",
+    "detail": "R-725: Wikipedia \"Tom Forrester\" (lead \"Thomas Forrester (June 1864 - ?)\", cites Matthews, Encyclopaedia of Stoke City) prints Ardwick 1892-94 (joined 5 Oct 1892, 10 league apps); month precision only; ages 15-45 in every season the id appears",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Forrester"
+    ]
+  },
+  {
+    "record": "core people bob-kelso-1863",
+    "field": "born",
+    "current": "1863",
+    "proposed": "1865-10-02",
+    "detail": "R-725: London Hearts Scotland player page (Robert Robinson Kelso) prints 2-Oct-1865 and Wikipedia \"Bob Kelso (footballer)\" prints 2 October 1865 (Renton, Preston NE, Everton); staged bob-kelso-1865 already holds 1865-10-02; core 1863 is the year of an Everton 1888-89 season page; ages 15-45 in every season the id appears",
+    "sources": [
+      "https://londonhearts.com/Scotland/players/robertrobinsonkelso.html",
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ]
+  }
+]

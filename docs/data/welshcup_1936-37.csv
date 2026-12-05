@@ -1,0 +1,87 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,pwllheli,portmadoc,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,blaenau-ffestiniog,bethesda-penrhyn-quarry,10,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,llandudno-fc,holyhead,6,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,courtaulds-holywell,leeswood,3,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,flint,buckley-town,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,coedpoeth,bala,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,llay-united,cross-street-gwersyllt,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,llay-welfare,crosville-wrexham,4,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,caergwrle,gwersyllt,4,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,druids,llanerch-celts,1,6,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,newtown,welshpool,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,penrhiwceiber,caerphilly-united,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,blaina-town,pontymister-united,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,haverfordwest-athletic,milford-united,1,2,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Milford Haven', read as milford-united by progression"
+R1,,machynlleth,llanidloes,1,5,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,caersws,aberystwyth-town,2,6,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,tywyn,aberdovey,2,4,,,https://www.rsssf.org/tablesw/wal1937.html
+R1,,rhayader,llandrindod-wells-fc,,,,,https://www.rsssf.org/tablesw/wal1937.html;printed w/o (walkover)
+R1r,,flint,buckley-town,0,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R1r,,llay-united,cross-street-gwersyllt,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1r,,newtown,welshpool,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R1r,,penrhiwceiber,caerphilly-united,2,1,,,https://www.rsssf.org/tablesw/wal1937.html;page inconsistency kept: penrhiwceiber win this tie but appear in no later printed round;page inconsistency kept: caerphilly-united lose this tie but play a later printed round
+R1r2,,llay-united,cross-street-gwersyllt,1,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,pwllheli,aberdovey,3,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,buckley-town,courtaulds-holywell,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,llandudno-fc,blaenau-ffestiniog,2,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,llay-welfare,llay-united,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,caergwrle,llanerch-celts,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,vron-united,coedpoeth,1,4,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,aberystwyth-town,rhayader,4,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,newtown,llanidloes,0,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,ebbw-vale,blaina-town,3,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R2,,milford-united,caerphilly-united,0,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R2r,,pwllheli,aberdovey,4,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R2r,,buckley-town,courtaulds-holywell,3,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R2r,,ebbw-vale,blaina-town,3,3,,,https://www.rsssf.org/tablesw/wal1937.html;page note: Ebbw Vale withdrew before second replay;advance=blaina-town
+R2r,,milford-united,caerphilly-united,6,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R2r2,,buckley-town,courtaulds-holywell,4,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,bangor,pwllheli,7,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,llay-welfare,coedpoeth,3,2,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Llay Weldare', read as llay-welfare by progression"
+R3,,buckley-town,llandudno-fc,3,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,caergwrle,colwyn-bay-fc,2,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,wellington-town,oswestry-town,2,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,kidderminster-harriers,northwich-victoria,,,,,https://www.rsssf.org/tablesw/wal1937.html;printed w/o (walkover)
+R3,,hereford-united,worcester-city,4,0,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,aberystwyth-town,llanidloes,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,aberdare-town,aberaman-athletic,3,4,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,lovells-athletic,blaina-town,6,4,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,cardiff-corinthians,barry-town,0,5,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Caerdiff Corinthians', read as cardiff-corinthians by progression"
+R3,,llanelli,milford-united,4,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,caerau-athletic,gelli-colliery,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R3,,troedyrhiw,gwynfi-colliery,2,3,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R3,,caerphilly-town,porth-town,3,0,,,https://www.rsssf.org/tablesw/wal1937.html;page note: to be replayed after Porth protest
+R3r,,aberystwyth-town,llanidloes,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R3r,,caerau-athletic,gelli-colliery,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R3r,,caerphilly-town,porth-town,1,4,,,https://www.rsssf.org/tablesw/wal1937.html;page: played at Porth
+R3r2,,caerau-athletic,gelli-colliery,4,5,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,kidderminster-harriers,colwyn-bay-fc,6,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,oswestry-town,bangor,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,buckley-town,aberystwyth-town,1,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,llay-welfare,hereford-united,4,3,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,aberaman-athletic,llanelli,7,2,,,https://www.rsssf.org/tablesw/wal1937.html;page inconsistency kept: llanelli lose this tie but play a later printed round
+R4,,porth-town,lovells-athletic,2,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R4,,gelli-colliery,gwynfi-colliery,1,2,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Gwynfi Collierfy', read as gwynfi-colliery by progression"
+R4r,,oswestry-town,bangor,1,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R4r,,buckley-town,aberystwyth-town,1,6,,,https://www.rsssf.org/tablesw/wal1937.html
+R4r,,porth-town,lovells-athletic,3,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R5,,kidderminster-harriers,aberystwyth-town,15,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R5,,aberaman-athletic,llanelli,3,4,,,https://www.rsssf.org/tablesw/wal1937.html;page inconsistency kept: llanelli win this tie but appear in no later printed round
+R5,,gwynfi-colliery,bangor,3,7,,,"https://www.rsssf.org/tablesw/wal1937.html;printed 'Gwyn Colliery', read as gwynfi-colliery by progression"
+R6,,llay-welfare,crewe-alexandra,2,9,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,shrewsbury-town,kidderminster-harriers,1,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,chester,southport-fc,4,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,porth-town,newport-county,0,5,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,bristol-city,swansea-town,1,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,barry-town,cardiff-city,3,1,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,wrexham,rhyl-1900,1,2,,,https://www.rsssf.org/tablesw/wal1937.html
+R6,,new-brighton,bangor,3,2,,,https://www.rsssf.org/tablesw/wal1937.html
+QF,,newport-county,swansea-town,2,0,,,https://www.rsssf.org/tablesw/wal1937.html
+QF,,crewe-alexandra,chester,2,1,,,https://www.rsssf.org/tablesw/wal1937.html
+QF,,barry-town,kidderminster-harriers,2,0,,,https://www.rsssf.org/tablesw/wal1937.html
+QF,,rhyl-1900,new-brighton,3,0,,,https://www.rsssf.org/tablesw/wal1937.html
+SF,,rhyl-1900,newport-county,3,2,,,https://www.rsssf.org/tablesw/wal1937.html;page: at Shrewsbury
+SF,,crewe-alexandra,barry-town,2,1,,,https://www.rsssf.org/tablesw/wal1937.html;page: at Cardiff
+F,1937-04-29,crewe-alexandra,rhyl-1900,1,1,,"Sealand Road, Chester",https://www.rsssf.org/tablesw/wal1937.html;page prints no attendance
+Fr,1937-05-05,crewe-alexandra,rhyl-1900,3,1,,"Sealand Road, Chester",https://www.rsssf.org/tablesw/wal1937.html;page prints no attendance

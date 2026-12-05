@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1905-06,1,bristol-city,38,30,6,2,83,28,66,champions; promoted,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,2,newton-heath,38,28,6,4,90,28,62,promoted,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,3,chelsea,38,22,9,7,90,37,53,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,4,west-bromwich-albion,38,22,8,8,79,36,52,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,5,hull-city,38,19,6,13,67,54,44,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,6,leeds-city,38,17,9,12,59,47,43,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,7,leicester-fosse,38,15,12,11,53,48,42,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,8,grimsby-town,38,15,10,13,46,46,40,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,9,burnley,38,15,8,15,42,53,38,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,10,stockport-county,38,13,9,16,44,56,35,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,11,bradford-city,38,13,8,17,46,60,34,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,12,barnsley,38,12,9,17,60,62,33,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,13,lincoln-city,38,12,6,20,69,72,30,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,14,blackpool,38,10,9,19,37,62,29,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,15,gainsborough-trinity,38,12,4,22,44,57,28,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,16,glossop-north-end,38,10,8,20,49,71,28,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,17,burslem-port-vale,38,12,4,22,49,82,28,,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,18,chesterfield-town,38,10,8,20,40,72,28,re-elected,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,19,burton-united,38,10,6,22,34,67,26,re-elected,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League
+1905-06,20,clapton-orient,38,7,7,24,35,78,21,re-elected,SRC:https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League

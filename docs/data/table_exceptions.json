@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "takeover",
+    "season": "1919-20",
+    "competition": "football-league-second",
+    "from": "leeds-city",
+    "into": "burslem-port-vale",
+    "clubs": [
+      "leeds-city",
+      "burslem-port-vale"
+    ],
+    "reason": "Leeds City was expelled in October 1919 after 8 matches; Port Vale took over its fixtures. The printed table row is Port Vale (Leeds City), 42 games: the results of both ids are combined for that row.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921-22",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "chesterfield-fc",
+      "crewe-alexandra"
+    ],
+    "reason": "The printed grid cell CRE v CHF 1-3 gives Chesterfield one more goal for and Crewe one more against than the printed table rows (Chesterfield gf 48, Crewe ga 56); both read raw twice, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1922-23",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "millwall-athletic",
+      "queens-park-rangers"
+    ],
+    "reason": "The printed grid cells MIL v QPR 2-3 and QPR v MIL 2-3 give Millwall GF 47 GA 43 and QPR 57/51 against the printed 45/40 and 54/49 and one draw less each; both read raw twice, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1924-25",
+    "competition": "football-league-second",
+    "clubs": [
+      "fulham",
+      "crystal-palace"
+    ],
+    "reason": "The printed grid cells CRY v FUL 3-1 and FUL v CRY 3-1 give Fulham 14-10-18 40:58 against the printed 15-10-17 41:56 and Crystal Palace 13-10-19 40:54 against 12-10-20 38:54; both read raw twice, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1926-27",
+    "competition": "football-league-second",
+    "clubs": [
+      "south-shields",
+      "nottingham-forest"
+    ],
+    "reason": "The printed grid cell SSH v NOT 1-0 gives South Shields 12-10-20 71:95 and Nottingham Forest 18-13-11 79:55 against the printed table rows 11-11-20 71:96 and 18-14-10 80:55; the cell was read raw five times (also by section), kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1926-27",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "chesterfield-fc",
+      "new-brighton"
+    ],
+    "reason": "The printed grid cell CHF v NWB 3-4 gives Chesterfield 20-5-17 92:71 and New Brighton 19-10-13 82:67 against the printed table rows 21-5-16 92:68 and 18-10-14 79:67; the cell was read raw three times (also by section), kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928-29",
+    "competition": "football-league-second",
+    "clubs": [
+      "preston-north-end",
+      "oldham-athletic"
+    ],
+    "reason": "The printed grid gives the Second Division 1,575 goals against the printed table and infobox 1,576: Preston North End GF 77 and Oldham Athletic GA 74 against the printed 78 and 75 (PNE v OLD 3-2 and OLD v PNE 2-0 read raw twice); both read raw, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928-29",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "south-shields",
+      "rochdale"
+    ],
+    "reason": "The printed grid gives the Third North 1,695 goals against the printed table and infobox 1,696: South Shields GA 73 and Rochdale GF 78 against the printed 74 and 79 (SSH v ROC 5-1 and ROC v SSH 1-2 read raw twice); kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1928-29",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "fulham",
+      "watford"
+    ],
+    "reason": "The printed grid gives the Third South 1,611 goals against the printed table and infobox 1,614: Fulham GF 98 and Watford GA 71 against the printed 101 and 74 (FUL v WAT 2-3 and WAT v FUL 2-3 read raw twice; no single cell fixes both rows, the cell is not found); kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929-30",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "hartlepools-united",
+      "burslem-port-vale"
+    ],
+    "reason": "The printed grid cell HAR v PTV 2-0 gives Hartlepools United GF 80 and Port Vale GA 36 against the printed 81 and 37 (one goal short, win unchanged); read raw twice, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929-30",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "new-brighton",
+      "carlisle-united"
+    ],
+    "reason": "The printed grid cell NWB v CRL 2-1 gives New Brighton GF 68 and Carlisle United GA 100 against the printed 69 and 101 (one goal short, result unchanged); read raw twice, kept as printed. The division total 1,681 is the printed table and infobox figure; the grid sums to 1,679.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929-30",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "torquay-united",
+      "newport-county"
+    ],
+    "reason": "The printed grid cell TOR v NWC 2-0 gives Torquay United 11-10-21 GA 92 and Newport County 18-9-15 GF 86 against the printed 10-11-21 GA 94 and 18-10-14 GF 88 (the table implies 2-2); read raw twice, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929-30",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "fulham",
+      "crystal-palace"
+    ],
+    "reason": "The printed grid cell FUL v CRY 1-1 gives Fulham 18-12-12 GA 82 and Crystal Palace 16-13-13 GF 80 against the printed 18-11-13 GA 83 and 17-12-13 GF 81 (the table implies 1-2); read raw twice, kept as printed. The division total 1,632 is the printed table and infobox figure; the grid sums to 1,629.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1930-31",
+    "competition": "football-league-third-north",
+    "clubs": [
+      "tranmere-rovers",
+      "new-brighton"
+    ],
+    "reason": "The printed grid cell TRA v NWB 3-3 gives Tranmere Rovers 23-7-12 111:75 and New Brighton 13-8-21 50:76 against the printed table rows 24-6-12 111:74 and 13-7-22 49:76 (a 3-2 would reproduce them); the cell was read raw four times (bulk grid, row read, the match_TRA_NWB parameter quoted twice), always 3-3, kept as printed. The division total is 1,715 goals in the grid against the printed infobox 1,714.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937-38",
+    "competition": "football-league-second",
+    "clubs": [
+      "tottenham-hotspur",
+      "blackburn-rovers"
+    ],
+    "reason": "The printed grid gives Tottenham Hotspur GF 75 and Blackburn Rovers GA 79 against the printed table rows GF 76 and GA 80 (W-D-L agree); the grid total is 1,345 goals against the printed table total 1,346. The cell BLB v TOT 2-0 (the only Tottenham-Blackburn cell that could carry the missing goal, a 2-1 would reproduce both rows) was read raw three times, always 2-0, kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937-38",
+    "competition": "football-league-third-south",
+    "clubs": [
+      "clapton-orient",
+      "afc-bournemouth"
+    ],
+    "reason": "The printed grid gives Clapton Orient GF 41 and Bournemouth & Boscombe Athletic GA 56 against the printed table rows GF 42 and GA 57 (W-D-L agree); the grid total is 1,263 goals against the printed table total 1,264. The cell CLA v B&BA 3-0 (a 4-0 would reproduce both rows) was read raw three times, always 3-0, kept as printed. The grid cell MIL v CLA was read raw twice as 3-0 (a first bulk read gave 3-1) and 3-0 is used.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ]
+  }
+]

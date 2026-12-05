@@ -49,7 +49,7 @@ def season_staging(tmp_path, with_club=True, dupes=False):
 def test_copies_the_season_and_its_records_and_never_touches_core(tmp_path):
     before = core_digest()
     out = tmp_path / "out"
-    res = pseason.promote_season("1889-90", season_staging(tmp_path), validate.DEFAULT_ROOT, out)
+    res = pseason.promote_season("1889-90", season_staging(tmp_path), validate.DEFAULT_ROOT, out, generate=False)
     assert res.blockers == []
     assert res.added["club"] == ["tiny-town"] and res.added["person"] == ["tiny-man-1865"]
     assert res.numbered == 3  # club, person, season
@@ -57,7 +57,7 @@ def test_copies_the_season_and_its_records_and_never_touches_core(tmp_path):
     manifest = json.loads((out / "core" / "pack.json").read_text(encoding="utf-8"))
     assert "1889-90" in manifest["seasons"] and "seasons/1889-90/squads.json" in manifest["files"]
     ids = json.loads((out / "core" / "ids.json").read_text(encoding="utf-8"))["ids"]
-    assert "tiny-man-1865" in ids["person"] and "tiny-town" in ids["club"]
+    assert "tiny-man-u" in ids["person"] and "tiny-town" in ids["club"]
     assert core_digest() == before
 
 
@@ -106,3 +106,118 @@ def test_chained_seasons_build_on_one_copy_in_order(tmp_path, capsys):
     assert manifest["seasons"][-2:] == ["1889-90", "1890-91"]
     # the second season finds tiny-town already in the copy: nothing is added twice
     assert text.split("PACK dry run")[2].count("0 club") == 1
+
+
+def test_placeholder_person_ids_get_non_dated_ids_and_a_mapping_file(tmp_path):
+    stg = season_staging(tmp_path)
+    twin = dict(PERSON, id="tiny-man-1865-2")
+    born = dict(PERSON, id="big-lad-1865", firstName="Big", lastName="Lad", born="1866-11-26")
+    put(stg, "people.json", [PERSON, twin, born])
+    put(stg, "seasons/1889-90/squads.json",
+        [{"club": "tiny-town", "players": ["tiny-man-1865", "tiny-man-1865-2", "big-lad-1865"]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out, generate=False)
+    assert res.renamed == {"tiny-man-1865": "tiny-man-u", "tiny-man-1865-2": "tiny-man-u2",
+                           "big-lad-1865": "big-lad-1866"}
+    assert json.loads((out / "person_id_map.json").read_text(encoding="utf-8")) == dict(sorted(res.renamed.items()))
+    squads = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))
+    assert squads[0]["players"] == ["tiny-man-u", "tiny-man-u2", "big-lad-1866"]
+    ids = {p["id"] for p in json.loads((out / "core" / "people.json").read_text(encoding="utf-8"))}
+    assert {"tiny-man-u", "tiny-man-u2", "big-lad-1866"} <= ids and "tiny-man-1865" not in ids
+    text = json.loads((out / "core" / "text" / "en" / "history.json").read_text(encoding="utf-8"))
+    assert "tiny-man-u" in text["person"]
+    # staging itself is untouched
+    assert "tiny-man-1865" in {p["id"] for p in json.loads((stg / "people.json").read_text(encoding="utf-8"))}
+
+
+def test_mapping_survives_a_chained_season(tmp_path):
+    stg = season_staging(tmp_path)
+    nxt = stg / "seasons" / "1890-91"
+    nxt.mkdir(parents=True)
+    for f in ("season.json", "squads.json"):
+        text = (stg / "seasons" / "1889-90" / f).read_text(encoding="utf-8").replace("1889-90", "1890-91").replace("1889-04", "1890-04")
+        (nxt / f).write_text(text, encoding="utf-8")
+    out = tmp_path / "chain"
+    pseason.run("1889-90,1890-91", stg, validate.DEFAULT_ROOT, out, generate=False)
+    squads = json.loads((out / "core" / "seasons" / "1890-91" / "squads.json").read_text(encoding="utf-8"))
+    assert squads[0]["players"] == ["tiny-man-u"]
+
+
+def test_staged_era_event_and_start_season_apply_to_the_copy_only(tmp_path):
+    stg = season_staging(tmp_path)
+    put(stg, "era/promotion_events.json", [{
+        "id": "league-1889-test-second", "kind": "authority", "authority": "football-league", "announced": "1889-05-01",
+        "effective": "1889-09-01", "dateCertainty": "month",
+        "effects": [{"param": "league.secondDivisionClubs", "op": "set", "value": 12}],
+        "message": {"key": "era.league-1889-test-second"}, "confidence": "unverified", "sources": ["https://example.org/e"]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out, generate=False)
+    assert res.era_events == ["league-1889-test-second"]
+    events = json.loads((out / "core" / "era" / "events.json").read_text(encoding="utf-8"))
+    assert any(e["id"] == "league-1889-test-second" for e in events)
+    base = json.loads((out / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
+    assert base["parameters"]["league"]["secondDivisionClubs"] == 0
+    assert "1893-94" in pseason.START_SEASONS
+    real = json.loads((validate.DEFAULT_ROOT / "core" / "era" / "events.json").read_text(encoding="utf-8"))
+    assert not any(e["id"] == "league-1889-test-second" for e in real)
+
+
+def test_generated_fill_labels_births_ratings_and_tops_up_to_11_never_overwriting_sourced(tmp_path):
+    stg = season_staging(tmp_path)
+    exact = dict(PERSON, id="exact-lad-1865", firstName="Exact", lastName="Lad", born="1866-11-26", confidence="unverified")
+    put(stg, "people.json", [PERSON, exact])
+    put(stg, "seasons/1889-90/squads.json",
+        [{"club": "tiny-town", "players": ["tiny-man-1865", "exact-lad-1865"], "ratings": {
+            "exact-lad-1865": {"tier": 4, "roles": [], "source": "https://example.org/r"}}}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.blockers == [] and res.errors == []
+    people = {p["id"]: p for p in json.loads((out / "core" / "people.json").read_text(encoding="utf-8"))}
+    sq = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert people["exact-lad-1866"]["born"] == "1866-11-26" and not people["exact-lad-1866"].get("generated")
+    assert sq["ratings"]["exact-lad-1866"]["tier"] == 4  # the sourced rating stays
+    tiny = people["tiny-man-u"]
+    assert tiny["generated"] is True and len(tiny["born"]) == 10
+    assert len(sq["players"]) == 11 and res.generated["men"] == 9
+    assert all(pid in sq["ratings"] for pid in sq["players"])
+    # deterministic
+    again = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "out2")
+    assert json.loads((tmp_path / "out2" / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8")) == [sq]
+    assert again.generated == res.generated
+
+
+def test_generated_positions_fill_the_2_3_5_and_keep_sourced_ones(tmp_path):
+    stg = season_staging(tmp_path)
+    put(stg, "seasons/1889-90/squads.json", [{"club": "tiny-town", "players": ["tiny-man-1865"], "positions": {
+        "tiny-man-1865": {"position": "half-back", "source": "wp-player"}}}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.errors == [] and res.generated["positions"] == 10
+    sq = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))[0]
+    pos = sq["positions"]
+    assert pos["tiny-man-u"] == {"position": "half-back", "source": "wp-player"}  # sourced kept
+    kinds = [v["position"] for v in pos.values()]
+    assert len(pos) == 11 and kinds.count("goalkeeper") == 1 and kinds.count("full-back") == 2
+    assert all(v["source"] == "placeholder" for k, v in pos.items() if k != "tiny-man-u")
+
+
+def test_generated_ground_capacity_from_record_never_overwrites_sourced(tmp_path):
+    stg = season_staging(tmp_path)
+    grounds = [{"id": "tiny-park", "name": "Tiny Park", "sources": ["https://example.org/g"]},
+               {"id": "sure-park", "name": "Sure Park", "capacity": 7000, "sources": ["https://example.org/g"]}]
+    put(stg, "grounds.json", grounds)
+    put(stg, "clubs.json", [CLUB, dict(CLUB, id="sure-town", name="Sure Town")])
+    put(stg, "seasons/1889-90/squads.json", [{"club": "tiny-town", "ground": "tiny-park", "players": ["tiny-man-1865"]},
+                                              {"club": "sure-town", "ground": "sure-park", "players": []}])
+    put(stg, "proposed/ground_history_R-1.json", [{"ground": "tiny-park", "season": "1889-90", "capacity": None,
+                                                    "recordGate": [{"crowd": 9000, "date": "1888"}]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.errors == [] and res.generated["capacities"] == 1
+    gs = {g["id"]: g for g in json.loads((out / "core" / "grounds.json").read_text(encoding="utf-8"))}
+    step = gs["tiny-park"]["capacityHistory"][0]
+    assert step["from"] == 1889 and 9000 <= step["capacity"] <= 11500 and step["confidence"] == "placeholder"
+    assert step["notes"].startswith("generated") and "record" in step["notes"]
+    assert gs["sure-park"]["capacity"] == 7000 and "capacityHistory" not in gs["sure-park"]  # sourced kept
+    pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "out2")  # deterministic
+    assert (tmp_path / "out2" / "core" / "grounds.json").read_bytes() == (out / "core" / "grounds.json").read_bytes()

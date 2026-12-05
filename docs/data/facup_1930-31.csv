@@ -1,0 +1,140 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1930-11-29,chesterfield-fc,notts-county,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,nelson,workington,4,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,rochdale,doncaster-rovers,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,walsall,afc-bournemouth,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,folkestone,sittingbourne,5,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,new-brompton,guildford-city,7,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,crewe-alexandra,jarrow-fc,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,lincoln-city,barrow,8,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,luton-town,clapton-orient,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-04,clapton-orient,luton-town,2,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,gainsborough-trinity,scunthorpe-united,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,scarborough,rhyl,6,0,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Rhyl_F.C. (R-584: printed Rhyl Athletic, linked to Rhyl F.C. (limited company 1928 as Rhyl Athletic, back to Rhyl 1936))"
+R1,1930-11-29,wrexham,wigan-borough,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,ilford,brentford,1,6,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,tranmere-rovers,south-shields,4,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-03,south-shields,tranmere-rovers,3,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,wellington-town,wombwell,0,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-04,wombwell,wellington-town,0,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,queens-park-rangers,thames-afc,5,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,fulham,wimbledon-old-centrals,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-03,wimbledon-old-centrals,fulham,0,6,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,accrington-stanley,lancaster-town,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,bristol-rovers,merthyr-town,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,northampton-town,coventry-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,norwich-city,swindon-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,northfleet,exeter-city,0,3,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
+R1,1930-11-29,carlisle-united,new-brighton,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,tunbridge-wells-rangers,kingstonian,3,0,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
+R1,1930-11-29,crystal-palace,taunton-town,6,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,southend-united,torquay-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,hartlepools-united,stockport-county,2,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,halifax-town,mansfield-town,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-03,mansfield-town,halifax-town,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,southport-central,darlington,4,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,dulwich-hamlet,newport-county,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1R,1930-12-04,newport-county,dulwich-hamlet,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,walthamstow-avenue,watford,1,5,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,york-city,gresley-rovers,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,newark-town,rotherham-united,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R1,1930-11-29,aldershot,peterborough-and-fletton-united,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,nelson,york-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2R,1930-12-18,york-city,nelson,3,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,watford,luton-town,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,walsall,newport-county,4,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,new-brompton,aldershot,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,crewe-alexandra,queens-park-rangers,2,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,gainsborough-trinity,southport-central,0,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,scarborough,lincoln-city,6,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,doncaster-rovers,notts-county,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,wellington-town,wrexham,2,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,fulham,halifax-town,4,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,accrington-stanley,torquay-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,brentford,norwich-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,bristol-rovers,stockport-county,4,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,carlisle-united,tunbridge-wells-rangers,4,2,,,"SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup repoint:https://en.wikipedia.org/wiki/Tunbridge_Wells_F.C. (R-584: printed Tunbridge Wells Rangers, linked to Tunbridge Wells F.C.; same article as the Southern League side of 1906-08)"
+R2,1930-12-13,crystal-palace,newark-town,6,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,exeter-city,coventry-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2R,1930-12-18,coventry-city,exeter-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R2,1930-12-13,south-shields,folkestone,3,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,burnley,ardwick,3,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,bury,torquay-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,torquay-united,bury,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,liverpool,small-heath,0,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,leicester-fosse,brighton-and-hove-albion,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,notts-county,swansea-town,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,blackburn-rovers,walsall,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-15,walsall,blackburn-rovers,0,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,bolton-wanderers,carlisle-united,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,wolverhampton-wanderers,wrexham,9,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-14,middlesbrough,bradford-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-19,bradford-city,middlesbrough,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,west-bromwich-albion,charlton-athletic,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,charlton-athletic,west-bromwich-albion,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-19,west-bromwich-albion,charlton-athletic,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,sunderland,southampton,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,scarborough,grimsby-town,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,sheffield-united,york-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,york-city,sheffield-united,0,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,newcastle-united,nottingham-forest,4,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,tottenham-hotspur,preston-north-end,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,fulham,portsmouth,0,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,barnsley,bristol-city,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,brentford,cardiff-city,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,cardiff-city,brentford,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,bristol-rovers,queens-park-rangers,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,west-ham-united,chelsea,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,plymouth-argyle,everton,0,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,hull-city,blackpool,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,oldham-athletic,watford,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,crystal-palace,reading,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,reading,crystal-palace,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-19,crystal-palace,reading,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,exeter-city,derby-county,3,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,royal-arsenal,aston-villa,2,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,aston-villa,royal-arsenal,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,southport-central,millwall-athletic,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,leeds-united,huddersfield-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,corinthians,burslem-port-vale,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,stoke,newton-heath,3,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-14,newton-heath,stoke,0,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3R,1931-01-19,stoke,newton-heath,2,4,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,aldershot,bradford-park-avenue,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R3,1931-01-10,south-shields,sheffield-wednesday,2,6,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,small-heath,burslem-port-vale,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,bury,exeter-city,1,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,watford,brighton-and-hove-albion,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,blackburn-rovers,bristol-rovers,5,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,bolton-wanderers,sunderland,1,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4R,1931-01-28,sunderland,bolton-wanderers,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,grimsby-town,newton-heath,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,west-bromwich-albion,tottenham-hotspur,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,sheffield-united,notts-county,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,barnsley,sheffield-wednesday,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,brentford,portsmouth,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,bradford-city,wolverhampton-wanderers,0,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4R,1931-01-28,wolverhampton-wanderers,bradford-city,4,2,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,crystal-palace,everton,0,6,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,chelsea,royal-arsenal,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,bradford-park-avenue,burnley,2,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,southport-central,blackpool,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R4,1931-01-24,leeds-united,newcastle-united,4,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,small-heath,watford,3,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,sunderland,sheffield-united,2,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,everton,grimsby-town,5,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,barnsley,wolverhampton-wanderers,1,3,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,portsmouth,west-bromwich-albion,0,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,chelsea,blackburn-rovers,3,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,exeter-city,leeds-united,3,1,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R5,1931-02-14,southport-central,bradford-park-avenue,1,0,,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6,1931-02-28,small-heath,chelsea,2,2,55298,"St Andrew's, Birmingham",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6,1931-02-28,west-bromwich-albion,wolverhampton-wanderers,1,1,53385,"The Hawthorns, West Bromwich",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6,1931-02-28,sunderland,exeter-city,1,1,51842,"Roker Park, Sunderland",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6,1931-02-28,everton,southport-central,9,1,45647,"Goodison Park, Liverpool",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6R,1931-03-04,chelsea,small-heath,0,3,74365,"Stamford Bridge, London",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6R,1931-03-04,wolverhampton-wanderers,west-bromwich-albion,1,2,46860,"Molineux, Wolverhampton",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+R6R,1931-03-04,exeter-city,sunderland,2,4,21015,"St James Park, Exeter",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+SF,1931-03-14,small-heath,sunderland,2,0,43570,"Elland Road, Leeds",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+SF,1931-03-14,west-bromwich-albion,everton,1,0,75000,"Old Trafford, Manchester",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup
+F,1931-04-25,west-bromwich-albion,small-heath,2,1,92406,"Wembley Stadium, London",SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup

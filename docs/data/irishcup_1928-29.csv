@@ -1,0 +1,19 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,bangor-ni,cliftonville,2,3,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,belfast-celtic,linfield-swifts,5,2,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,broadway-united,ards,2,0,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,coleraine,distillery,2,0,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,glentoran,ballymena,3,3,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,linfield,larne,3,2,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,newry-town,glenavon,0,5,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1,,portadown,queens-island,1,1,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1r,,ballymena,glentoran,2,1,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+R1r,,queens-island,portadown,1,6,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+QF,,ballymena,broadway-united,4,1,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+QF,,coleraine,portadown,3,0,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+QF,,glenavon,belfast-celtic,3,3,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+QF,,linfield,cliftonville,6,2,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+QFr,,belfast-celtic,glenavon,7,1,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+SF,,ballymena,coleraine,3,0,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+SF,,belfast-celtic,linfield,3,0,,,https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup
+F,1929-03-30,ballymena,belfast-celtic,2,1,,"Solitude, Belfast","https://en.wikipedia.org/wiki/1928%E2%80%9329_Irish_Cup; page: Shiels 40, McCambridge 47 for Ballymena; Mahood 70 for Belfast Celtic; referee W. McLean; crowd not printed"

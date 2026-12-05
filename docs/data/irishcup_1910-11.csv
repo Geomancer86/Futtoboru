@@ -1,0 +1,16 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,distillery,st-columbs-hall-celtic,1,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1,,cliftonville,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1,,st-jamess-gate,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1,,bohemians,glentoran,,,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup;walkover advanced: Bohemians; Glentoran had won 1-0 at Bohemians but were expelled after Bohemians protested an ineligible player (page note)
+R1r,,st-columbs-hall-celtic,distillery,1,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1r,,shelbourne,st-jamess-gate,3,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1r2,,distillery,st-columbs-hall-celtic,1,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R1r3,,st-columbs-hall-celtic,distillery,3,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+R2,,st-columbs-hall-celtic,linfield,,,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup;walkover advanced: Derry Celtic; Linfield won 3-2 at Derry Celtic but a replay was ordered after a pitch protest and Linfield refused to replay and withdrew (page note)
+SF,,bohemians,cliftonville,2,2,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+SF,,shelbourne,st-columbs-hall-celtic,3,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+SFr,,bohemians,cliftonville,2,2,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+SFr2,,bohemians,cliftonville,2,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup
+F,1911-03-25,shelbourne,bohemians,0,0,16000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup;attendance 16,000 from the staged final event; page prints no scorers"
+Fr,1911-04-15,shelbourne,bohemians,2,1,,,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup;replay; the page lists Moran (pen) and Devlin for Shelbourne, R. Hooper for Bohemians (scorers not copied); venue and attendance of the replay not copied (the staged event says the venue is not listed, the fetch summary said Dalymount Park)"

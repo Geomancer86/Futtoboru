@@ -1,0 +1,295 @@
+{
+  "id": "1921-22",
+  "name": "1921-22 Season",
+  "description": "Staged pack for the 1921-22 season: First Division (22 clubs), Second Division (22), Third Division North (20) and Third Division South (22), two clubs relegated from the First, two promoted from the Second and the Third champions promoted, re-election of the bottom two of each Third Division (start state stays 1888-89).",
+  "start": "1921-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+    "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1921-22",
+      "competition": "football-league",
+      "name": "1921-22 Football League First Division",
+      "participants": [
+        "liverpool",
+        "tottenham-hotspur",
+        "burnley",
+        "cardiff-city",
+        "aston-villa",
+        "bolton-wanderers",
+        "newcastle-united",
+        "middlesbrough",
+        "chelsea",
+        "ardwick",
+        "sheffield-united",
+        "sunderland",
+        "west-bromwich-albion",
+        "huddersfield-town",
+        "blackburn-rovers",
+        "preston-north-end",
+        "royal-arsenal",
+        "small-heath",
+        "oldham-athletic",
+        "everton",
+        "bradford-city",
+        "newton-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1921-22_first.csv; results in docs/data/results_1921-22_first.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1921-22",
+      "competition": "football-league-second",
+      "name": "1921-22 Football League Second Division",
+      "participants": [
+        "nottingham-forest",
+        "stoke",
+        "barnsley",
+        "west-ham-united",
+        "hull-city",
+        "south-shields",
+        "fulham",
+        "leeds-united",
+        "leicester-fosse",
+        "sheffield-wednesday",
+        "bury",
+        "derby-county",
+        "notts-county",
+        "crystal-palace",
+        "clapton-orient",
+        "rotherham-county",
+        "wolverhampton-wanderers",
+        "burslem-port-vale",
+        "blackpool",
+        "coventry-city",
+        "bradford-park-avenue",
+        "bristol-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1921-22_second.csv; results in docs/data/results_1921-22_second.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1921-22",
+      "competition": "football-league-third-north",
+      "name": "1921-22 Football League Third Division North",
+      "participants": [
+        "stockport-county",
+        "darlington",
+        "grimsby-town",
+        "hartlepools-united",
+        "accrington-stanley",
+        "crewe-alexandra",
+        "stalybridge-celtic",
+        "walsall",
+        "southport-central",
+        "ashington",
+        "durham-city",
+        "wrexham",
+        "chesterfield-fc",
+        "lincoln-city",
+        "barrow",
+        "nelson",
+        "wigan-borough",
+        "tranmere-rovers",
+        "halifax-town",
+        "rochdale"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1921-22_third_north.csv; results in docs/data/results_1921-22_third_north.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1921-22",
+      "competition": "football-league-third-south",
+      "name": "1921-22 Football League Third Division South",
+      "participants": [
+        "southampton",
+        "plymouth-argyle",
+        "portsmouth",
+        "luton-town",
+        "queens-park-rangers",
+        "swindon-town",
+        "watford",
+        "aberdare-athletic",
+        "brentford",
+        "swansea-town",
+        "merthyr-town",
+        "millwall-athletic",
+        "reading",
+        "bristol-rovers",
+        "norwich-city",
+        "charlton-athletic",
+        "northampton-town",
+        "new-brompton",
+        "brighton-and-hove-albion",
+        "newport-county",
+        "exeter-city",
+        "southend-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1921-22_third_south.csv; results in docs/data/results_1921-22_third_south.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1921-22",
+      "competition": "fa-cup",
+      "name": "1921-22 FA Cup",
+      "participants": [
+        "blackpool",
+        "watford",
+        "bristol-city",
+        "nottingham-forest",
+        "burnley",
+        "huddersfield-town",
+        "preston-north-end",
+        "wolverhampton-wanderers",
+        "southampton",
+        "south-shields",
+        "walsall",
+        "bradford-city",
+        "new-brompton",
+        "oldham-athletic",
+        "leicester-fosse",
+        "clapton-orient",
+        "blackburn-rovers",
+        "southport-central",
+        "aston-villa",
+        "derby-county",
+        "bolton-wanderers",
+        "bury",
+        "grimsby-town",
+        "notts-county",
+        "sunderland",
+        "liverpool",
+        "everton",
+        "crystal-palace",
+        "swindon-town",
+        "leeds-united",
+        "newcastle-united",
+        "newport-county",
+        "worksop-town",
+        "southend-united",
+        "ardwick",
+        "darlington",
+        "barnsley",
+        "norwich-city",
+        "brentford",
+        "tottenham-hotspur",
+        "northampton-town",
+        "reading",
+        "portsmouth",
+        "luton-town",
+        "brighton-and-hove-albion",
+        "sheffield-united",
+        "newton-heath",
+        "cardiff-city",
+        "plymouth-argyle",
+        "fulham",
+        "millwall-athletic",
+        "ashington",
+        "hull-city",
+        "middlesbrough",
+        "chelsea",
+        "west-bromwich-albion",
+        "bradford-park-avenue",
+        "sheffield-wednesday",
+        "burslem-port-vale",
+        "stoke",
+        "swansea-town",
+        "west-ham-united",
+        "royal-arsenal",
+        "queens-park-rangers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 8,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia: the 12 qualifiers and 41 of the 44 First and Second Division clubs joined in round 1, the rest being Third Division sides). Exempt count 52 = 64 minus the 12 qualifiers; the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
+        ],
+        "notes": "1921-22: two preliminary rounds (Sat 10 and 24 September 1921) and six qualifying rounds (8 and 22 Oct, 5, 19 Nov, 3 and 17 Dec 1921). Round 1 proper Sat 7 January 1922: 41 of the 44 First and Second Division clubs and the 12 qualifiers (11 League sides and Worksop Town) joined by exempt Third Division sides to make 64 (the page prints no total of entrants; Birmingham's entry was rejected for missing paperwork; Coventry City and Rotherham County from the Second Division entered in the fifth qualifying round; Aberdare Athletic and Charlton Athletic in the extra preliminary round). Replays Wed 11 and 12 January (a second replay Swansea Town v West Ham United 16 January); R2 Sat 28 Jan (replays 1 Feb, a second replay 6 Feb), R3 Sat 18 Feb (replays 22 Feb), R4 Sat 4 March (replays 8 March), SF Sat 25 March, F Sat 29 April 1922."
+      }
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+        "notes": "Placeholder opening rule (first Saturday of September). The league results of this lane are undated and the Wikipedia page prints no first or last day."
+      },
+      "closes": {
+        "onOrBefore": "04-29",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+        "notes": "Last day not printed in the sources read (the FA Cup final day is 04-29); placeholder."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+      ],
+      "notes": "R-565: four divisions on one calendar; no match dates read for the League, so the rule is a placeholder carried from 1911-12 (midweek stays the 1888-89 Wednesday)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup",
+          "notes": "Extra preliminary round Saturday 10 September 1921 (Wikipedia calendar); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-29",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup",
+          "notes": "1921-22 FA Cup final: Huddersfield Town 1-0 Preston North End, Stamford Bridge, London, Sat 29 April 1922 (53,000); Billy Smith 67 minutes (penalty); referee J. W. D. Fowler. Semi-finals Sat 25 March 1922: Preston North End 2-1 Tottenham Hotspur at Hillsborough, Sheffield; Huddersfield Town 3-1 Notts County at Turf Moor, Burnley."
+        },
+        "properFrom": "01-07",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
+        ],
+        "notes": "R-565: 1921-22: two preliminary rounds (Sat 10 and 24 September 1921) and six qualifying rounds (8 and 22 Oct, 5, 19 Nov, 3 and 17 Dec 1921). Round 1 proper Sat 7 January 1922: 41 of the 44 First and Second Division clubs and the 12 qualifiers (11 League sides and Worksop Town) joined by exempt Third Division sides to make 64 (the page prints no total of entrants; Birmingham's entry was rejected for missing paperwork; Coventry City and Rotherham County from the Second Division entered in the fifth qualifying round; Aberdare Athletic and Charlton Athletic in the extra preliminary round). Replays Wed 11 and 12 January (a second replay Swansea Town v West Ham United 16 January); R2 Sat 28 Jan (replays 1 Feb, a second replay 6 Feb), R3 Sat 18 Feb (replays 22 Feb), R4 Sat 4 March (replays 8 March), SF Sat 25 March, F Sat 29 April 1922."
+      }
+    ],
+    "notes": "R-538: calendar rules of 1911-12 from the dates on the Wikipedia pages read."
+  }
+}

@@ -1,0 +1,68 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP6,,llandrindod-wells-fc,rhayader,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6,,pontlottyn,risca-town,6,2,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6,,aberystwyth-town,aberystwyth-university-college,6,0,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6,,machynlleth,llanidloes,8,4,,,https://www.rsssf.org/tablesw/wal1927.html;page note '?!; Llanidloes progressed';advance=llanidloes
+RP6,,barmouth,portmadoc,5,3,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6,,llanfyllin,newtown,4,4,,,https://www.rsssf.org/tablesw/wal1927.html;Llanfyllin withdrew before replay (page note);advance=newtown
+RP6,,llanfairfechan,llandudno-junction,2,6,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6,,bala-royal-british-legion,gwersyllt,4,1,,,https://www.rsssf.org/tablesw/wal1927.html
+RP6r,,llandrindod-wells-fc,rhayader,1,5,,,https://www.rsssf.org/tablesw/wal1927.html
+R1,,cardiff-corinthians,llanbradach,1,5,,,https://www.rsssf.org/tablesw/wal1927.html;page inconsistency kept: cardiff-corinthians lose this tie but play a later printed round
+R1,,llandudno-junction,penmaenmawr,2,1,,,https://www.rsssf.org/tablesw/wal1927.html;page inconsistency kept: llandudno-junction win this tie but appear in no later printed round
+R1,,rhayader,llanidloes,0,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R1,,barmouth,bala-royal-british-legion,4,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R1,,newtown,aberystwyth-town,5,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R1,,new-tredegar,pontlottyn,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R1r,,new-tredegar,pontlottyn,4,1,,,https://www.rsssf.org/tablesw/wal1927.html;page inconsistency kept: new-tredegar win this tie but appear in no later printed round;page inconsistency kept: pontlottyn lose this tie but play a later printed round
+R3,,oswestry-town,connahs-quay,3,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,llanidloes,llandudno-fc,3,5,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,denbigh-town,rhos,2,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,buckley-united,holyhead,8,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,welshpool,newtown,9,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,colwyn-bay-fc,bridgend,5,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,lovells-athletic,llanbradach,6,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,penrhiwceiber,pembroke-dock,2,4,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,mid-rhondda,barry,2,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,cardiff-corinthians,pontlottyn,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,barmouth,druids,2,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,flint-town,oak-alyn-rovers,0,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,conway,holywell,2,4,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,acrefair,chirk,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,carnarvon-athletic,bangor,2,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R3,,mold-town,buckley-united,7,0,,,https://www.rsssf.org/tablesw/wal1927.html;page inconsistency kept: buckley-united lose this tie but play a later printed round
+R3r,,oswestry-town,connahs-quay,0,5,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,denbigh-town,rhos,2,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,mid-rhondda,barry,1,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,cardiff-corinthians,pontlottyn,3,4,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,barmouth,druids,1,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,flint-town,oak-alyn-rovers,1,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R3r,,acrefair,chirk,1,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,flint-town,buckley-united,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,mold-town,chirk,0,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,welshpool,colwyn-bay-fc,4,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,holywell,denbigh-town,3,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,llandudno-fc,druids,8,1,,,https://www.rsssf.org/tablesw/wal1927.html;page inconsistency kept: llandudno-fc win this tie but appear in no later printed round
+R4,,connahs-quay,carnarvon-athletic,2,5,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,pembroke-dock,lovells-athletic,1,9,,,https://www.rsssf.org/tablesw/wal1927.html
+R4,,pontlottyn,barry,2,6,,,https://www.rsssf.org/tablesw/wal1927.html
+R4r,,flint-town,buckley-united,0,3,,,https://www.rsssf.org/tablesw/wal1927.html;page note: to be replayed after Flint protest
+R4r,,mold-town,chirk,2,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R4r2,,flint-town,buckley-united,0,2,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,barry,merthyr-town,4,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,aberdare-1889,swansea-town,3,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,lovells-athletic,newport-county,1,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,cardiff-city,ebbw-vale,0,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,holywell,buckley-united,4,0,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,carnarvon-athletic,welshpool,6,1,,,https://www.rsssf.org/tablesw/wal1927.html
+R5,,mold-town,rhyl-1900,1,3,,,https://www.rsssf.org/tablesw/wal1927.html
+R5r,,cardiff-city,ebbw-vale,6,0,,,https://www.rsssf.org/tablesw/wal1927.html
+QF,,cardiff-city,barry,2,0,,,https://www.rsssf.org/tablesw/wal1927.html
+QF,,aberdare-1889,wrexham,3,3,,,https://www.rsssf.org/tablesw/wal1927.html
+QF,,rhyl-1900,carnarvon-athletic,1,1,,,https://www.rsssf.org/tablesw/wal1927.html
+QF,,holywell,lovells-athletic,2,0,,,https://www.rsssf.org/tablesw/wal1927.html
+QFr,,aberdare-1889,wrexham,1,2,,,https://www.rsssf.org/tablesw/wal1927.html
+QFr,,rhyl-1900,carnarvon-athletic,3,2,,,https://www.rsssf.org/tablesw/wal1927.html
+SF,,cardiff-city,wrexham,2,1,,,https://www.rsssf.org/tablesw/wal1927.html
+SF,,rhyl-1900,holywell,5,1,,,https://www.rsssf.org/tablesw/wal1927.html
+F,1927-05-05,cardiff-city,rhyl-1900,2,0,9690,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1927.html

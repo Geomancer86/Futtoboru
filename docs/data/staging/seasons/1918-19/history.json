@@ -1,0 +1,361 @@
+[
+  {
+    "id": "history-wartime-table-1918-19-lancashire-principal",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "everton",
+      "stoke",
+      "liverpool",
+      "bolton-wanderers",
+      "ardwick",
+      "southport-central",
+      "preston-north-end",
+      "stockport-county",
+      "newton-heath",
+      "rochdale",
+      "blackpool",
+      "burslem-port-vale",
+      "burnley",
+      "bury",
+      "oldham-athletic",
+      "blackburn-rovers"
+    ],
+    "summary": "Football League Lancashire Section, Principal Tournament 1918-19, final table as printed (position, club, played, points): 1 everton 30 56; 2 stoke 30 43; 3 liverpool 30 42; 4 bolton-wanderers 30 36; 5 ardwick 30 33; 6 southport-central 30 33; 7 preston-north-end 30 30; 8 stockport-county 30 29; 9 newton-heath 30 27; 10 rochdale 30 27; 11 blackpool 30 25; 12 burslem-port-vale 30 24; 13 burnley 30 23; 14 bury 30 20; 15 oldham-athletic 30 18; 16 blackburn-rovers 30 14. First everton.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-principal",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "nottingham-forest",
+      "small-heath",
+      "notts-county",
+      "leeds-city",
+      "bradford-park-avenue",
+      "huddersfield-town",
+      "hull-city",
+      "sheffield-united",
+      "coventry-city",
+      "leicester-fosse",
+      "sheffield-wednesday",
+      "lincoln-city",
+      "bradford-city",
+      "barnsley",
+      "grimsby-town",
+      "rotherham-county"
+    ],
+    "summary": "Football League Midland Section, Principal Tournament 1918-19, final table as printed (position, club, played, points): 1 nottingham-forest 30 42; 2 small-heath 30 41; 3 notts-county 30 41; 4 leeds-city 30 38; 5 bradford-park-avenue 30 37; 6 huddersfield-town 30 34; 7 hull-city 30 31; 8 sheffield-united 30 30; 9 coventry-city 30 30; 10 leicester-fosse 30 29; 11 sheffield-wednesday 30 28; 12 lincoln-city 30 24; 13 bradford-city 30 22; 14 barnsley 30 21; 15 grimsby-town 30 20; 16 rotherham-county 30 12. First nottingham-forest.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-london-principal",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "brentford",
+      "royal-arsenal",
+      "west-ham-united",
+      "fulham",
+      "queens-park-rangers",
+      "chelsea",
+      "crystal-palace",
+      "tottenham-hotspur",
+      "millwall-athletic",
+      "clapton-orient"
+    ],
+    "summary": "London Combination, Principal Tournament 1918-19, final table as printed (position, club, played, points): 1 brentford 36 49; 2 royal-arsenal 36 45; 3 west-ham-united 36 41; 4 fulham 36 40; 5 queens-park-rangers 36 39; 6 chelsea 36 37; 7 crystal-palace 36 34; 8 tottenham-hotspur 36 34; 9 millwall-athletic 36 29; 10 clapton-orient 36 12. First brentford.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-victory",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "west-bromwich-albion",
+      "derby-county",
+      "wolverhampton-wanderers",
+      "aston-villa"
+    ],
+    "summary": "Midland Victory League 1918-19, final table as printed (position, club, played, points): 1 west-bromwich-albion 6 7; 2 derby-county 6 7; 3 wolverhampton-wanderers 6 7; 4 aston-villa 6 3. First west-bromwich-albion.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-northern-victory",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "middlesbrough",
+      "sunderland",
+      "south-shields",
+      "scotswood",
+      "newcastle-united",
+      "darlington-forge",
+      "hartlepools-united",
+      "durham-city"
+    ],
+    "summary": "Northern Victory League 1918-19, final table as printed (position, club, played, points): 1 middlesbrough 14 21; 2 sunderland 14 18; 3 south-shields 14 15; 4 scotswood 14 14; 5 newcastle-united 14 14; 6 darlington-forge 14 12; 7 hartlepools-united 14 11; 8 durham-city 14 7. First middlesbrough.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-lancashire-subsidiary-a",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "blackpool",
+      "burnley",
+      "preston-north-end",
+      "blackburn-rovers"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group A 1918-19, final table as printed (position, club, played, points): 1 blackpool 6 8; 2 burnley 6 7; 3 preston-north-end 6 7; 4 blackburn-rovers 6 2. First blackpool.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-lancashire-subsidiary-b",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "oldham-athletic",
+      "bolton-wanderers",
+      "rochdale",
+      "bury"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group B 1918-19, final table as printed (position, club, played, points): 1 oldham-athletic 6 10; 2 bolton-wanderers 6 10; 3 rochdale 6 2; 4 bury 6 2. First oldham-athletic.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-lancashire-subsidiary-c",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "ardwick",
+      "stoke",
+      "newton-heath",
+      "burslem-port-vale"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group C 1918-19, final table as printed (position, club, played, points): 1 ardwick 6 11; 2 stoke 6 6; 3 newton-heath 6 4; 4 burslem-port-vale 6 3. First ardwick.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-lancashire-subsidiary-d",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "liverpool",
+      "stockport-county",
+      "southport-central",
+      "everton"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group D 1918-19, final table as printed (position, club, played, points): 1 liverpool 6 10; 2 stockport-county 6 7; 3 southport-central 6 4; 4 everton 6 3. First liverpool.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-subsidiary-a",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "sheffield-united",
+      "sheffield-wednesday",
+      "barnsley",
+      "rotherham-county"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group A 1918-19, final table as printed (position, club, played, points): 1 sheffield-united 6 11; 2 sheffield-wednesday 6 7; 3 barnsley 6 3; 4 rotherham-county 6 3. First sheffield-united.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-subsidiary-b",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "small-heath",
+      "leicester-fosse",
+      "notts-county",
+      "nottingham-forest"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group B 1918-19, final table as printed (position, club, played, points): 1 small-heath 6 10; 2 leicester-fosse 6 6; 3 notts-county 6 4; 4 nottingham-forest 6 4. First small-heath.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-subsidiary-c",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "bradford-park-avenue",
+      "huddersfield-town",
+      "leeds-city",
+      "bradford-city"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group C 1918-19, final table as printed (position, club, played, points): 1 bradford-park-avenue 6 8; 2 huddersfield-town 6 7; 3 leeds-city 6 6; 4 bradford-city 6 3. First bradford-park-avenue.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-midland-subsidiary-d",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "hull-city",
+      "coventry-city",
+      "grimsby-town",
+      "lincoln-city"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group D 1918-19, final table as printed (position, club, played, points): 1 hull-city 6 8; 2 coventry-city 6 8; 3 grimsby-town 6 5; 4 lincoln-city 6 3. First hull-city.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1918-19-scottish-league",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "celtic",
+      "rangers",
+      "greenock-morton",
+      "partick-thistle",
+      "motherwell",
+      "ayr-united",
+      "heart-of-midlothian",
+      "kilmarnock",
+      "queens-park",
+      "st-mirren",
+      "clydebank",
+      "third-lanark",
+      "airdrieonians",
+      "hamilton-academical",
+      "dumbarton",
+      "clyde",
+      "falkirk",
+      "hibernian"
+    ],
+    "summary": "Scottish League Division One 1918-19, final table as printed (position, club, played, points): 1 celtic 34 58; 2 rangers 34 57; 3 greenock-morton 34 47; 4 partick-thistle 34 41; 5 motherwell 34 38; 6 ayr-united 34 38; 7 heart-of-midlothian 34 37; 8 kilmarnock 34 35; 9 queens-park 34 35; 10 st-mirren 34 32; 11 clydebank 34 32; 12 third-lanark 34 31; 13 airdrieonians 34 29; 14 hamilton-academical 34 27; 15 dumbarton 34 22; 16 clyde 34 20; 17 falkirk 34 20; 18 hibernian 34 13. First celtic.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day. Played and points computed from W D L (the page prints neither)."
+  },
+  {
+    "id": "history-wartime-table-1918-19-belfast-district",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "belfast-celtic",
+      "linfield",
+      "glentoran",
+      "distillery",
+      "belfast-united",
+      "cliftonville"
+    ],
+    "summary": "Belfast and District League 1918-19, final table as printed (position, club, played, points): 1 belfast-celtic 10 15; 2 linfield 10 15; 3 glentoran 10 11; 4 distillery 10 8; 5 belfast-united 10 6; 6 cliftonville 10 5. First belfast-celtic.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1918-19.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-championship-final-1918-19",
+    "kind": "other",
+    "date": "1919",
+    "clubs": [
+      "nottingham-forest",
+      "everton"
+    ],
+    "summary": "Championship Final 1918-19 between the Midland Section champions Nottingham Forest and the Lancashire Section champions Everton, printed by RSSSF as \"Nottingham Forest 0-0 1-0 Everton\" (two legs; grounds not printed): Forest won 1-0 on aggregate.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "Reference only (D17). No dates, venues or crowds printed. Year only."
+  },
+  {
+    "id": "history-1919-01-13-league-expansion-discussion",
+    "kind": "other",
+    "date": "1919-01-13",
+    "clubs": [],
+    "summary": "Wikipedia (1919-20 Football League): \"Discussion of how the expansion should be handled began on 13 January 1919\" - the first printed date of the Football League's post-war planning (the League later voted at its meeting of 10 March 1919, staged as league-1919-03-10-expansion-to-22).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). One sentence read through a summarising fetch; the page prints no armistice-related decision or the League's plan for 1918-19, and no football body decision dated between 11 November 1918 and 13 January 1919 was found on a free page (Wikipedia 1917-18 and 1918-19 in English football print no dates)."
+  },
+  {
+    "id": "history-1919-victory-internationals-spring",
+    "kind": "other",
+    "date": "1919-03-22",
+    "clubs": [],
+    "summary": "Victory Internationals of spring 1919 (unofficial, Wikipedia): 22 March Scotland 2-1 Ireland at Ibrox Park; 19 April Ireland 0-0 Scotland at Windsor Park, Belfast; 26 April England 2-2 Scotland at Goodison Park; 3 May Scotland 3-4 England at Hampden Park. (The October 1919 Wales matches belong to 1919-20.)",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victory_Internationals"
+    ],
+    "notes": "Reference only (D17). The page lists no England v Ireland match in 1919. Each match is also staged as a dated era event."
+  },
+  {
+    "id": "history-1919-04-16-belfast-district-playoff",
+    "kind": "other",
+    "date": "1919-04-16",
+    "clubs": [
+      "belfast-celtic",
+      "linfield"
+    ],
+    "summary": "Belfast and District League 1918-19: Belfast Celtic and Linfield finished level on 15 points; Belfast Celtic won the championship play-off 1-0 on 16 April 1919 (scorer printed as McKinney; attendance 14,000).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
+    ],
+    "notes": "Reference only (D17). The page prints no venue for the play-off in the lines read."
+  }
+]

@@ -7,11 +7,11 @@ R2,,north-end,royal-inniskilling-fusiliers,,,,,https://en.wikipedia.org/wiki/189
 R2,,glentoran,distillery,0,4,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 R2,,linfield,north-staffordshire-regiment,5,3,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 R2,,cliftonville,belfast-celtic,7,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
-R2,,sherwood-foresters,hibernians-dublin,8,0,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R2,,sherwood-foresters-belfast,hibernians-1895,8,0,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 R3,,north-end,st-columbs-hall-celtic,2,2,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 R3,,cliftonville,linfield,2,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
-R3,,bohemians,sherwood-foresters,0,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+R3,,bohemians,sherwood-foresters-belfast,0,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 R3r,,st-columbs-hall-celtic,north-end,4,3,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
 SF,,cliftonville,distillery,2,1,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
-SF,,sherwood-foresters,st-columbs-hall-celtic,3,2,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
-F,1897-03-20,cliftonville,sherwood-foresters,3,1,5000,"Grosvenor Park, Belfast",https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+SF,,sherwood-foresters-belfast,st-columbs-hall-celtic,3,2,,,https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup
+F,1897-03-20,cliftonville,sherwood-foresters-belfast,3,1,5000,"Grosvenor Park, Belfast",https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup

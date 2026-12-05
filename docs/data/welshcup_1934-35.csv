@@ -1,0 +1,79 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,blaenau-ffestiniog,portmadoc,2,2,,,https://www.rsssf.org/tablesw/wal1935.html;page note: Blaenau dismissed;advance=portmadoc
+R1,,bethesda-victoria,llanfairfechan,,,,,https://www.rsssf.org/tablesw/wal1935.html;printed o/w (walkover)
+R1,,llandudno-fc,flint,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,abergele,llanddulas,2,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,gwersyllt,caergwrle,2,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,brymbo-green,mold-alexandra,3,2,,,https://www.rsssf.org/tablesw/wal1935.html;page note: awarded to Mold after protest on an ineligible player;advance=mold-alexandra
+R1,,johnstown,druids,2,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,stryd-isa,cross-street-gwersyllt,1,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,llay-welfare,llanerch-celts,2,5,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,aberystwyth-town,welshpool,3,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,tywyn,aberystwyth-university-college,6,2,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Aberystwyth Unversity College', read as aberystwyth-university-college by progression"
+R1,,aberdovey,bala,3,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,caersws,llanidloes,3,4,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,newtown,machynlleth,5,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,rhayader,builth-wells,5,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,llandrindod-wells-fc,knighton,0,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R1,,blaina-town,milford-haven,2,6,,,https://www.rsssf.org/tablesw/wal1935.html
+R1r,,llandudno-fc,flint,2,8,,,https://www.rsssf.org/tablesw/wal1935.html
+R1r,,abergele,llanddulas,1,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,portmadoc,llanfairfechan,4,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,abergele,flint,1,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,holt,caergwrle,5,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,cross-street-gwersyllt,druids,3,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,llanerch-celts,crosville-wrexham,11,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,aberdovey,aberystwyth-town,4,7,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,dolgellau,tywyn,0,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,newtown,rhayader,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R2,,llanidloes,knighton,1,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R2r,,cross-street-gwersyllt,druids,3,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R2r,,dolgellau,tywyn,1,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R2r,,newtown,rhayader,1,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R2r2,,cross-street-gwersyllt,druids,6,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R3,,portmadoc,flint,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R3,,mold-alexandra,holt,4,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R3,,llanerch-celts,cross-street-gwersyllt,6,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R3,,tywyn,aberystwyth-town,0,4,,,https://www.rsssf.org/tablesw/wal1935.html
+R3,,llanidloes,rhayader,2,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R3r,,portmadoc,flint,1,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,aberdare-town,aberaman-athletic,0,0,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Aberdare', read as aberdare-town by progression"
+R4,,barry-town,cardiff-corinthians,6,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,ebbw-vale,lovells-athletic,0,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,llanelli,milford-haven,2,5,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,penrhiwceiber,troedyrhiw,2,2,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R4,,shrewsbury-town,kidderminster-harriers,2,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,rhyl-1900,mold-alexandra,1,1,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Rhyl Athletic', read as rhyl-1900 by progression"
+R4,,llanerch-celts,oswestry-town,2,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R4,,flint,colwyn-bay-fc,,,,,https://www.rsssf.org/tablesw/wal1935.html;printed w/o (walkover)
+R4,,llanidloes,aberystwyth-town,5,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R4r,,aberdare-town,aberaman-athletic,3,1,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Aberdare', read as aberdare-town by progression"
+R4r,,penrhiwceiber,troedyrhiw,0,6,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R4r,,rhyl-1900,mold-alexandra,2,1,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Rhyl Athletic', read as rhyl-1900 by progression"
+R4r,,llanerch-celts,oswestry-town,1,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R5,,troedyrhiw,aberdare-town,4,0,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R5,,milford-haven,porth,4,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R5,,llanidloes,shrewsbury-town,1,3,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Shresbury Town', read as shrewsbury-town by progression"
+R5,,flint,rhyl-1900,0,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R5r,,flint,rhyl-1900,2,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,lovells-athletic,barry-town,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,cardiff-city,newport-county,3,2,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,troedyrhiw,shrewsbury-town,3,5,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R6,,milford-haven,swansea-town,1,4,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,chester,bangor,5,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,new-brighton,southport-fc,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,flint,tranmere-rovers,0,5,,,https://www.rsssf.org/tablesw/wal1935.html
+R6,,llanerch-celts,wrexham,2,3,,,https://www.rsssf.org/tablesw/wal1935.html
+R6r,,lovells-athletic,barry-town,3,0,,,https://www.rsssf.org/tablesw/wal1935.html
+R6r,,new-brighton,southport-fc,4,1,,,https://www.rsssf.org/tablesw/wal1935.html
+QF,,new-brighton,shrewsbury-town,0,0,,,https://www.rsssf.org/tablesw/wal1935.html
+QF,,tranmere-rovers,lovells-athletic,1,1,,,https://www.rsssf.org/tablesw/wal1935.html
+QF,,swansea-town,wrexham,6,0,,,"https://www.rsssf.org/tablesw/wal1935.html;printed 'Sweansea Town', read as swansea-town by progression"
+QF,,cardiff-city,chester,2,2,,,https://www.rsssf.org/tablesw/wal1935.html
+QFr,,new-brighton,shrewsbury-town,4,4,,,https://www.rsssf.org/tablesw/wal1935.html
+QFr,,tranmere-rovers,lovells-athletic,6,5,,,https://www.rsssf.org/tablesw/wal1935.html
+QFr,,cardiff-city,chester,0,3,,,https://www.rsssf.org/tablesw/wal1935.html
+QFr2,,new-brighton,shrewsbury-town,0,2,,,https://www.rsssf.org/tablesw/wal1935.html
+SF,,swansea-town,chester,0,5,,,https://www.rsssf.org/tablesw/wal1935.html
+SF,,shrewsbury-town,tranmere-rovers,0,3,,,https://www.rsssf.org/tablesw/wal1935.html
+F,1935-05-04,chester,tranmere-rovers,0,1,10000,"Sealand Road, Chester",https://www.rsssf.org/tablesw/wal1935.html

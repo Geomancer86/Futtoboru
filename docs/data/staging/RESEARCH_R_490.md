@@ -1,19 +1,23 @@
-# R-490 (1888-93 FACTS): Irish and Welsh cup placeholder clubs, third pass
+# R-490 (1888-93 FACTS): Irish and Welsh cup placeholder clubs
 
-Branch `ws/R-490`. Sources read through the fetch tool: English Wikipedia (Derry Olympic F.C., Limavady F.C., Cardiff Corinthians F.C., Ellesmere Rangers F.C., Overton Recreation F.C.), RSSF Wales 1889/90. Web search only for discovery. Belfast Athletic F.C. and Whiteabbey F.C. Wikipedia pages: 404. No site refused. Source ceiling reached after about 20 minutes: no Irish FA, Irish League or Welsh football history site turned up that names these clubs.
+Branch `ws/R-R-490`. Sources: English Wikipedia articles through the fetch tool (page summaries, unverified), Wikipedia search API for discovery. A web search summary was used only to find pages. 4 rows in `proposed/staging_corrections.json` (`old` copied by script, `applied` false).
 
-## Result (`proposed/staging_corrections.json`, 1 row, `old` by script, `applied` false)
-- `crewe-alexandra-hornets`: RSSF prints they were the reserve side of Crewe Alexandra (notes only; the link to `crewe-alexandra` stays an unsure pair, no merge).
+## Found
+- `carnarvon-athletic`: Carnarvon Athletic F.C. article names Caernarfon, formed 1876, the 1890-91 Welsh Cup first-round loss to Rhyl, disestablished 1893 - notes + founded 1876.
+- `royal-welsh-warehouse-newtown`: Royal Welsh Warehouse F.C. article names Newtown, formed 1880, first Welsh Cup entry 1888-89 (lost 1-0 to Oswestry), dissolved 1914 - notes + founded 1880.
+No nameHistory rows: neither page prints a name change.
 
 ## Not found (records unchanged)
-- Irish: `ivy`, `rosemount`, `omagh-wanderers`, `clooney-park` (Derry Olympic page says only that Derry Olympic "scratched to Clooney Park" in 1892-93; no town, founded or ground printed), `distillery-rovers`, `belfast-athletics`, `kilrea`, `montalto`, `whiteabbey`, `rock`. Limavady F.C. page names none of Kilrea, Omagh Wanderers, Ivy.
-- Welsh/English: `portmadoc` (RSSF prints only the ties), `overton` (Overton Recreation is a 1998 club, different), `ellesmere-volunteers` (Ellesmere Rangers 1969, different), `cardiff` (Cardiff Corinthians 1897/98, no Welsh Cup rows, not linked), `wrexham-victoria` (RSSF 1889/90 prints nothing), `denbigh`, `st-asaph`, `gresford`, `east-lancashire-regiment`.
+- Pages fetched that do not link: `corwen` (Corwen F.C. formed 1877, Corwen, but the page names no 1888-91 entry); `st-asaph` (St Asaph City page: St Asaph FC before 1885, St Asaph Athletic 1885, no Welsh Cup 1888-91; not linked); `ruabon` (Ruabon F.C. dissolved 1879, a different club); `saltney` (page's earliest Saltney club 1908); `strabane` (club founded 1961), `banbridge` (Banbridge Town 1947), `queens-college` (QUB AFC 1910): different clubs; `limavady-reserves` (Limavady F.C. 1884 page has no reserve side).
+- Wikipedia 404 for `overton`, `gresford`, `denbigh`, `llangollen-rovers`, `bangor-athletic`, `rhayader`, `aberdare-1889`, `cardiff`, `sion-mills`, `newry-wanderers`, `portrush`. welshsoccerarchive.co.uk (home, Combination index) lists only 1906-10 Combination membership for Denbigh and Wrexham Victoria, nothing for 1888-93.
+- No page found at all: `ivy`, `rosemount`, `omagh-wanderers`, `clooney-park`, `clooney-park-rovers`, `distillery-rovers`, `belfast-athletics`, `kilrea`, `montalto`, `whiteabbey`, `portmadoc` (Porthmadog F.C. prints 1872/1884 founding but not the spelling or an 1880s Welsh Cup entry), `gresford`, `overton`, `denbigh`, `wrexham-victoria`, and the remaining Irish placeholders.
+- Lead not staged: St Columb's Court F.C. (Derry, formed 1886, Irish Cup semi-finalist three times, no years printed). The Reserves/Swifts/Wanderers records are other sides, not linked.
+Sites tried: en.wikipedia.org (about 25 titles plus the search API), welshsoccerarchive.co.uk, wfda.co.uk (a blog, not the archive). No dead site was used.
 
 ## Next
-1. Irish Cup placeholders need printed Irish FA history or 1890s Ulster football newspapers; no free page found, stop retrying Wikipedia.
-2. Welsh Football Data Archive (not reached by search) could be tried by direct URL if a lane knows it.
+Irish placeholders need the Irish FA or Irish League histories in print; no free page found. Welsh clubs: a free Welsh Cup club-history page, if one exists.
 
 ## Fold (R-490, 2026-12-04)
 - `incoming/R-490/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
-- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
 - No conflicts.

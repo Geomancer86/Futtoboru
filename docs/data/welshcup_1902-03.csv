@@ -1,0 +1,32 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdare-athletic,aberaman-athletic,,,,,https://www.rsssf.org/tablesw/wal1903.html;printed o/w (walkover); Aberaman advance
+R1,,barry-united-athletic,caerphilly,7,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R1,,rogerstone,porth,2,2,,,https://www.rsssf.org/tablesw/wal1903.html
+R1r,,rogerstone,porth,1,3,,,https://www.rsssf.org/tablesw/wal1903.html
+R2,,rhyl-athletic,rhyl-united,0,14,,,https://www.rsssf.org/tablesw/wal1903.html
+R2,,towyn,aberystwyth-united,2,3,,,https://www.rsssf.org/tablesw/wal1903.html
+R2,,knighton,llandrindod-wells-fc,1,1,,,https://www.rsssf.org/tablesw/wal1903.html
+R2,,aberaman-athletic,treharris,6,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R2,,porth,barry-united-athletic,2,3,,,https://www.rsssf.org/tablesw/wal1903.html;Barry disqualified for using an ineligible player
+R2r,,knighton,llandrindod-wells-fc,1,1,,,https://www.rsssf.org/tablesw/wal1903.html
+R2r2,,knighton,llandrindod-wells-fc,0,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R2r3,,knighton,llandrindod-wells-fc,5,2,,,https://www.rsssf.org/tablesw/wal1903.html;RSSSF prints this score yet Llandrindod Wells play Round 3 (Knighton do not): inconsistency kept
+R3,,wrexham,chester,2,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,welshpool,royal-welsh-warehouse-newtown,2,4,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,bangor,portmadoc,3,3,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,wellington-town,llandrindod-wells-fc,10,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,druids,chirk,2,2,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,oswestry-united,aberystwyth-town,1,1,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,carnarvon-ironopolis,rhyl-united,2,3,,,https://www.rsssf.org/tablesw/wal1903.html
+R3,,aberaman-athletic,porth,2,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R3r,,bangor,portmadoc,4,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R3r,,druids,chirk,1,1,,,https://www.rsssf.org/tablesw/wal1903.html
+R3r,,oswestry-united,aberystwyth-town,2,0,,,https://www.rsssf.org/tablesw/wal1903.html
+R3r2,,druids,chirk,3,0,,,https://www.rsssf.org/tablesw/wal1903.html
+QF,,wrexham,royal-welsh-warehouse-newtown,9,0,,,https://www.rsssf.org/tablesw/wal1903.html
+QF,,rhyl-united,druids,1,4,,,https://www.rsssf.org/tablesw/wal1903.html
+QF,,oswestry-united,wellington-town,0,1,,,https://www.rsssf.org/tablesw/wal1903.html
+QF,,aberaman-athletic,bangor,4,1,,,https://www.rsssf.org/tablesw/wal1903.html
+SF,,druids,aberaman-athletic,2,3,Shrewsbury,,https://www.rsssf.org/tablesw/wal1903.html
+SF,,wellington-town,wrexham,0,4,Oswestry United,,https://www.rsssf.org/tablesw/wal1903.html
+F,1903-04-13,wrexham,aberaman-athletic,8,0,5500,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1903.html

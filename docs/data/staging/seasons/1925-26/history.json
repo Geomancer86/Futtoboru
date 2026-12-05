@@ -1,0 +1,227 @@
+[
+  {
+    "id": "history-league-table-1925-26-first",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [
+      "huddersfield-town",
+      "royal-arsenal",
+      "sunderland",
+      "bury",
+      "sheffield-united",
+      "aston-villa",
+      "liverpool",
+      "bolton-wanderers",
+      "newton-heath",
+      "newcastle-united",
+      "everton",
+      "blackburn-rovers",
+      "west-bromwich-albion",
+      "small-heath",
+      "tottenham-hotspur",
+      "cardiff-city",
+      "leicester-fosse",
+      "west-ham-united",
+      "leeds-united",
+      "burnley",
+      "ardwick",
+      "notts-county"
+    ],
+    "summary": "Final 1925-26 First Division table (position, club, points): 1 huddersfield-town 57; 2 royal-arsenal 52; 3 sunderland 48; 4 bury 47; 5 sheffield-united 46; 6 aston-villa 44; 7 liverpool 44; 8 bolton-wanderers 44; 9 newton-heath 44; 10 newcastle-united 42; 11 everton 42; 12 blackburn-rovers 41; 13 west-bromwich-albion 40; 14 small-heath 40; 15 tottenham-hotspur 39; 16 cardiff-city 39; 17 leicester-fosse 38; 18 west-ham-united 37; 19 leeds-united 36; 20 burnley 36; 21 ardwick 35; 22 notts-county 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1925-26_first.csv."
+  },
+  {
+    "id": "history-league-table-1925-26-second",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [
+      "sheffield-wednesday",
+      "derby-county",
+      "chelsea",
+      "wolverhampton-wanderers",
+      "swansea-town",
+      "blackpool",
+      "oldham-athletic",
+      "burslem-port-vale",
+      "south-shields",
+      "middlesbrough",
+      "portsmouth",
+      "preston-north-end",
+      "hull-city",
+      "southampton",
+      "darlington",
+      "bradford-city",
+      "nottingham-forest",
+      "barnsley",
+      "fulham",
+      "clapton-orient",
+      "stoke",
+      "stockport-county"
+    ],
+    "summary": "Final 1925-26 Second Division table (position, club, points): 1 sheffield-wednesday 60; 2 derby-county 57; 3 chelsea 52; 4 wolverhampton-wanderers 49; 5 swansea-town 49; 6 blackpool 45; 7 oldham-athletic 44; 8 burslem-port-vale 44; 9 south-shields 44; 10 middlesbrough 44; 11 portsmouth 44; 12 preston-north-end 43; 13 hull-city 41; 14 southampton 38; 15 darlington 38; 16 bradford-city 36; 17 nottingham-forest 36; 18 barnsley 36; 19 fulham 34; 20 clapton-orient 33; 21 stoke 32; 22 stockport-county 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1925-26_second.csv."
+  },
+  {
+    "id": "history-league-table-1925-26-third-north",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [
+      "grimsby-town",
+      "bradford-park-avenue",
+      "rochdale",
+      "chesterfield-fc",
+      "halifax-town",
+      "hartlepools-united",
+      "tranmere-rovers",
+      "nelson",
+      "ashington",
+      "doncaster-rovers",
+      "crewe-alexandra",
+      "new-brighton",
+      "durham-city",
+      "rotherham-united",
+      "lincoln-city",
+      "coventry-city",
+      "wigan-borough",
+      "accrington-stanley",
+      "wrexham",
+      "southport-central",
+      "walsall",
+      "barrow"
+    ],
+    "summary": "Final 1925-26 Third Division North table (position, club, points): 1 grimsby-town 61; 2 bradford-park-avenue 60; 3 rochdale 59; 4 chesterfield-fc 55; 5 halifax-town 45; 6 hartlepools-united 44; 7 tranmere-rovers 44; 8 nelson 43; 9 ashington 43; 10 doncaster-rovers 43; 11 crewe-alexandra 43; 12 new-brighton 42; 13 durham-city 42; 14 rotherham-united 41; 15 lincoln-city 39; 16 coventry-city 38; 17 wigan-borough 37; 18 accrington-stanley 37; 19 wrexham 32; 20 southport-central 32; 21 walsall 26; 22 barrow 18.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1925-26_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1925-26-third-south",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [
+      "reading",
+      "plymouth-argyle",
+      "millwall-athletic",
+      "bristol-city",
+      "brighton-and-hove-albion",
+      "swindon-town",
+      "luton-town",
+      "afc-bournemouth",
+      "aberdare-athletic",
+      "new-brompton",
+      "southend-united",
+      "northampton-town",
+      "crystal-palace",
+      "merthyr-town",
+      "watford",
+      "norwich-city",
+      "newport-county",
+      "brentford",
+      "bristol-rovers",
+      "exeter-city",
+      "charlton-athletic",
+      "queens-park-rangers"
+    ],
+    "summary": "Final 1925-26 Third Division South table (position, club, points): 1 reading 57; 2 plymouth-argyle 56; 3 millwall-athletic 53; 4 bristol-city 51; 5 brighton-and-hove-albion 47; 6 swindon-town 46; 7 luton-town 43; 8 afc-bournemouth 43; 9 aberdare-athletic 42; 10 new-brompton 42; 11 southend-united 42; 12 northampton-town 41; 13 crystal-palace 41; 14 merthyr-town 39; 15 watford 39; 16 norwich-city 39; 17 newport-county 38; 18 brentford 38; 19 bristol-rovers 36; 20 exeter-city 35; 21 charlton-athletic 35; 22 queens-park-rangers 21.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1925-26_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1925-26",
+    "kind": "other",
+    "date": "1926-04-24",
+    "clubs": [
+      "bolton-wanderers",
+      "ardwick"
+    ],
+    "summary": "1925-26 FA Cup final: Bolton Wanderers 1-0 Manchester City, Wembley Stadium, London, Sat 24 April 1926, attendance 91,447 as printed; David Jack 76'; referee I. Baker. Semi-finals Sat 27 March 1926: Manchester City 3-0 Manchester United at Bramall Lane, Sheffield; Bolton Wanderers 3-0 Swansea Town at White Hart Lane, London. This was the first season of the modern round numbering (76 clubs in round 1 proper).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1925-26.csv (the Bolton v Nottingham Forest quarter-final took two replays, 10 and 15 March 1926)."
+  },
+  {
+    "id": "history-promotion-relegation-1926",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [
+      "ardwick",
+      "notts-county",
+      "sheffield-wednesday",
+      "derby-county",
+      "stoke",
+      "stockport-county",
+      "grimsby-town",
+      "reading",
+      "coventry-city",
+      "walsall",
+      "barrow",
+      "charlton-athletic",
+      "queens-park-rangers"
+    ],
+    "summary": "End of 1925-26 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Manchester City, Notts County); Second Division champions The Wednesday and second Derby County promoted, 21st and 22nd Stoke and Stockport County relegated to the Third Division North; Third Division North champions Grimsby Town and Third Division South champions Reading promoted; Coventry City (16th in the North) marked as transferred to the Third Division South; bottom two of the North (Walsall, Barrow) and of the South (Charlton Athletic, Queens Park Rangers) marked re-elected.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1926-third-north",
+    "kind": "re-election",
+    "date": "1926",
+    "clubs": [
+      "walsall",
+      "barrow"
+    ],
+    "summary": "1926 re-election, Third Division North, bottom two of 1925-26 (City Ground list): Walsall (21st, second election) and Barrow (22nd, second election), Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  },
+  {
+    "id": "history-agm-1926-third-south",
+    "kind": "re-election",
+    "date": "1926",
+    "clubs": [
+      "charlton-athletic",
+      "queens-park-rangers"
+    ],
+    "summary": "1926 re-election, Third Division South, bottom two of 1925-26 (City Ground list): Charlton Athletic (21st, first election) and Queens Park Rangers (22nd, second election), Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  },
+  {
+    "id": "history-offside-two-effect-1925-26",
+    "kind": "other",
+    "date": "1926",
+    "clubs": [],
+    "summary": "1925-26, the first season with the two-defender offside law (core event `ifab-1925-offside-two`): the Wikipedia League page prints that goals in the First Division rose from 1,192 (1924-25) to 1,703 (1925-26). Goals per division printed for 1925-26: First 1,703, Second 1,487, Third North 1,628, Third South 1,555 (462 matches each, 3.69, 3.22, 3.52 and 3.37 a game).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "Reference only (D17). Only the First Division 1924-25 total is printed in prose; the other 1925-26 totals are the page's division infobox numbers and equal the sums of docs/data/results_1925-26_*.csv. The law itself is already core (`ifab-1925-offside-two`, 1 June 1925; staged notes 8 June 1925): not duplicated."
+  }
+]

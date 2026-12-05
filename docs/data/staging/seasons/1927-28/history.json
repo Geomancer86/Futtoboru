@@ -1,0 +1,216 @@
+[
+  {
+    "id": "history-league-table-1927-28-first",
+    "kind": "other",
+    "date": "1928",
+    "clubs": [
+      "everton",
+      "huddersfield-town",
+      "leicester-fosse",
+      "derby-county",
+      "bury",
+      "cardiff-city",
+      "bolton-wanderers",
+      "aston-villa",
+      "newcastle-united",
+      "royal-arsenal",
+      "small-heath",
+      "blackburn-rovers",
+      "sheffield-united",
+      "sheffield-wednesday",
+      "sunderland",
+      "liverpool",
+      "west-ham-united",
+      "newton-heath",
+      "burnley",
+      "portsmouth",
+      "tottenham-hotspur",
+      "middlesbrough"
+    ],
+    "summary": "Final 1927-28 First Division table (position, club, points): 1 everton 53; 2 huddersfield-town 51; 3 leicester-fosse 48; 4 derby-county 44; 5 bury 44; 6 cardiff-city 44; 7 bolton-wanderers 43; 8 aston-villa 43; 9 newcastle-united 43; 10 royal-arsenal 41; 11 small-heath 41; 12 blackburn-rovers 41; 13 sheffield-united 40; 14 sheffield-wednesday 39; 15 sunderland 39; 16 liverpool 39; 17 west-ham-united 39; 18 newton-heath 39; 19 burnley 39; 20 portsmouth 39; 21 tottenham-hotspur 38; 22 middlesbrough 37.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1927-28_first.csv."
+  },
+  {
+    "id": "history-league-table-1927-28-second",
+    "kind": "other",
+    "date": "1928",
+    "clubs": [
+      "ardwick",
+      "leeds-united",
+      "chelsea",
+      "preston-north-end",
+      "stoke",
+      "swansea-town",
+      "oldham-athletic",
+      "west-bromwich-albion",
+      "burslem-port-vale",
+      "nottingham-forest",
+      "grimsby-town",
+      "bristol-city",
+      "barnsley",
+      "hull-city",
+      "notts-county",
+      "wolverhampton-wanderers",
+      "southampton",
+      "reading",
+      "blackpool",
+      "clapton-orient",
+      "fulham",
+      "south-shields"
+    ],
+    "summary": "Final 1927-28 Second Division table (position, club, points): 1 ardwick 59; 2 leeds-united 57; 3 chelsea 54; 4 preston-north-end 53; 5 stoke 52; 6 swansea-town 48; 7 oldham-athletic 46; 8 west-bromwich-albion 46; 9 burslem-port-vale 44; 10 nottingham-forest 40; 11 grimsby-town 40; 12 bristol-city 39; 13 barnsley 39; 14 hull-city 39; 15 notts-county 38; 16 wolverhampton-wanderers 36; 17 southampton 35; 18 reading 35; 19 blackpool 34; 20 clapton-orient 34; 21 fulham 33; 22 south-shields 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1927-28_second.csv."
+  },
+  {
+    "id": "history-league-table-1927-28-third-north",
+    "kind": "other",
+    "date": "1928",
+    "clubs": [
+      "bradford-park-avenue",
+      "lincoln-city",
+      "stockport-county",
+      "doncaster-rovers",
+      "tranmere-rovers",
+      "bradford-city",
+      "darlington",
+      "southport-central",
+      "accrington-stanley",
+      "new-brighton",
+      "wrexham",
+      "halifax-town",
+      "rochdale",
+      "rotherham-united",
+      "hartlepools-united",
+      "chesterfield-fc",
+      "crewe-alexandra",
+      "ashington",
+      "barrow",
+      "wigan-borough",
+      "durham-city",
+      "nelson"
+    ],
+    "summary": "Final 1927-28 Third Division North table (position, club, points): 1 bradford-park-avenue 63; 2 lincoln-city 55; 3 stockport-county 54; 4 doncaster-rovers 53; 5 tranmere-rovers 53; 6 bradford-city 48; 7 darlington 47; 8 southport-central 45; 9 accrington-stanley 44; 10 new-brighton 42; 11 wrexham 42; 12 halifax-town 41; 13 rochdale 41; 14 rotherham-united 39; 15 hartlepools-united 38; 16 chesterfield-fc 36; 17 crewe-alexandra 34; 18 ashington 33; 19 barrow 31; 20 wigan-borough 30; 21 durham-city 29; 22 nelson 26.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1927-28_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1927-28-third-south",
+    "kind": "other",
+    "date": "1928",
+    "clubs": [
+      "millwall-athletic",
+      "northampton-town",
+      "plymouth-argyle",
+      "brighton-and-hove-albion",
+      "crystal-palace",
+      "swindon-town",
+      "southend-united",
+      "exeter-city",
+      "newport-county",
+      "queens-park-rangers",
+      "charlton-athletic",
+      "brentford",
+      "luton-town",
+      "afc-bournemouth",
+      "watford",
+      "new-brompton",
+      "norwich-city",
+      "walsall",
+      "bristol-rovers",
+      "coventry-city",
+      "merthyr-town",
+      "torquay-united"
+    ],
+    "summary": "Final 1927-28 Third Division South table (position, club, points): 1 millwall-athletic 65; 2 northampton-town 55; 3 plymouth-argyle 53; 4 brighton-and-hove-albion 48; 5 crystal-palace 48; 6 swindon-town 47; 7 southend-united 46; 8 exeter-city 46; 9 newport-county 45; 10 queens-park-rangers 43; 11 charlton-athletic 43; 12 brentford 40; 13 luton-town 39; 14 afc-bournemouth 38; 15 watford 38; 16 new-brompton 37; 17 norwich-city 36; 18 walsall 33; 19 bristol-rovers 32; 20 coventry-city 31; 21 merthyr-town 31; 22 torquay-united 30.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1927-28_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1927-28",
+    "kind": "other",
+    "date": "1928-04-21",
+    "clubs": [
+      "blackburn-rovers",
+      "huddersfield-town"
+    ],
+    "summary": "1927-28 FA Cup final: Blackburn Rovers 3-1 Huddersfield Town, Wembley Stadium, London, Sat 21 April 1928, attendance 92,041 as printed; Roscamp 1' and 82', McLean 22' for Blackburn, Jackson 55' for Huddersfield; referee T. G. Bryan. Semi-finals: Blackburn Rovers 1-0 Arsenal (24 March 1928, Filbert Street, Leicester); Huddersfield Town 2-2 Sheffield United (24 March, Old Trafford), 0-0 (26 March, Goodison Park), 1-0 (second replay, 2 April, Maine Road, Manchester).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1927-28.csv (round 1 proper is the 34 ties the page prints; Barrow and Torquay United do not appear)."
+  },
+  {
+    "id": "history-promotion-relegation-1928",
+    "kind": "other",
+    "date": "1928",
+    "clubs": [
+      "tottenham-hotspur",
+      "middlesbrough",
+      "ardwick",
+      "leeds-united",
+      "fulham",
+      "south-shields",
+      "bradford-park-avenue",
+      "durham-city",
+      "nelson",
+      "millwall-athletic",
+      "merthyr-town",
+      "torquay-united"
+    ],
+    "summary": "End of 1927-28 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Tottenham Hotspur, Middlesbrough); Second Division champions Manchester City and second Leeds United promoted, 21st Fulham relegated to the Third Division South and 22nd South Shields to the Third Division North; Third Division North champions Bradford Park Avenue promoted, Durham City (21st) failed re-election and Nelson (22nd) re-elected; Third Division South champions Millwall promoted, Merthyr Town (21st) and Torquay United (22nd) re-elected.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1928-third-north",
+    "kind": "re-election",
+    "date": "1928",
+    "clubs": [
+      "durham-city",
+      "nelson",
+      "carlisle-united"
+    ],
+    "summary": "1928 re-election, Third Division North, bottom two of 1927-28 (City Ground list): Durham City (21st, second election) Fail, replaced by Carlisle United; Nelson (22nd, first election) Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1928-third-south",
+    "kind": "re-election",
+    "date": "1928",
+    "clubs": [
+      "merthyr-town",
+      "torquay-united"
+    ],
+    "summary": "1928 re-election, Third Division South, bottom two of 1927-28 (City Ground list): Merthyr Town (21st, second election) and Torquay United (22nd, first election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]

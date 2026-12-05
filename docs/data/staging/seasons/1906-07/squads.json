@@ -35,9 +35,12 @@
       "george-chapman-1865",
       "william-henderson-1865-4",
       "isaac-tomlinson-1865",
-      "james-dargue-1865-2"
+      "james-dargue-1865-2",
+      "alex-malcolm-1865-heart-of-midlothian",
+      "john-fleming-1865-heart-of-midlothian",
+      "hugh-watt-1865-heart-of-midlothian"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1906-07 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1906-07.html); not every match page was read, so not a full-season squad. R-88: men printed in 14 further londonhearts.com match page(s) of 1906-07 (190609221, 190609291, 190611031, 190612151, 190612221, 190701011, 190701121, 190701261, 190702161, 190703231, 190703301, 190704131, 190704201, 190705251); appended to the existing squad, not a full-season list."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1906-07 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1906-07.html); not every match page was read, so not a full-season squad. R-88: men printed in 14 further londonhearts.com match page(s) of 1906-07 (190609221, 190609291, 190611031, 190612151, 190612221, 190701011, 190701121, 190701261, 190702161, 190703231, 190703301, 190704131, 190704201, 190705251); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190701191.html, https://www.londonhearts.com/scores/games/190703021.html, https://www.londonhearts.com/scores/games/190703161.html, https://www.londonhearts.com/scores/games/190704061.html, https://www.londonhearts.com/scores/games/190704241.html, https://www.londonhearts.com/scores/games/190705011.html"
   },
   {
     "club": "aberdeen",
@@ -56,9 +59,26 @@
       "william-lennie-1865-2",
       "robert-macfarlane-1865-3",
       "james-mcdonald-1865-2",
-      "david-mckinlay-1865"
+      "david-mckinlay-1865",
+      "william-brebner-1865",
+      "stewart-davidson-1865",
+      "john-ford-1865-aberdeen",
+      "jim-haxton-1865-aberdeen",
+      "wilf-low-1865-aberdeen",
+      "john-mcdonald-1865-aberdeen",
+      "willie-mcwhinnie-1865-aberdeen",
+      "cody-mutch-1865-aberdeen",
+      "jack-newlands-1865-aberdeen",
+      "charles-ohagan-1881",
+      "gowie-robertson-1865-aberdeen",
+      "james-robertson-1865-4",
+      "robert-simpson-1865",
+      "john-urquhart-1865-aberdeen",
+      "alf-ward-1865-aberdeen",
+      "sam-willox-1865-aberdeen",
+      "george-wilson-1865-3"
     ],
-    "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190608151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190611031); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190608151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190611031); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Aberdeen_F.C._season"
   },
   {
     "club": "clyde",
@@ -74,9 +94,13 @@
       "james-mclaine-1865",
       "william-greer-1865",
       "david-cowie-1865-2",
-      "herbert-murray-1865"
+      "herbert-murray-1865",
+      "alex-watson-1865",
+      "thomas-mcateer-1865",
+      "william-mitchell-1865-clyde",
+      "james-walker-1865-clyde"
     ],
-    "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/190608181.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/190608181.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190705041.html"
   },
   {
     "club": "falkirk",
@@ -89,15 +113,16 @@
       "john-anderson-1865-3",
       "harry-collins-1865",
       "john-simpson-1865",
-      "john-kay-mctavish-1865",
+      "john-mctavish-1885",
       "alex-logan-1865-2",
       "william-mcaulay-1865-3",
       "george-campbell-1865-2",
       "daniel-gordon-1865",
       "william-m-raisbeck-1865",
-      "william-davidson-1865-5"
+      "william-davidson-1865-5",
+      "clyde-skene-1865-falkirk"
     ],
-    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/190608201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190609291); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/190608201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190609291); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190705011.html"
   },
   {
     "club": "st-mirren",
@@ -118,9 +143,29 @@
       "robert-young-1865-2",
       "andrew-wilson-1879",
       "james-wilson-1865-2",
-      "james-cunningham-1865"
+      "james-cunningham-1865",
+      "richard-cahill-1865-st-mirren",
+      "thomas-carr-1865-st-mirren",
+      "harry-clements-1865",
+      "william-craw-1865-st-mirren",
+      "william-crossan-1865-st-mirren",
+      "william-eadie-1865-st-mirren",
+      "robert-ferguson-1865-st-mirren",
+      "james-gault-1865-st-mirren",
+      "james-simpson-grant-1865",
+      "john-gray-1865-7",
+      "gladstone-hamilton-1865-st-mirren",
+      "matt-lochhead-1865-st-mirren",
+      "andrew-mcalpine-1865-st-mirren",
+      "archie-mcculloch-1865-st-mirren",
+      "james-milliken-1865",
+      "thomas-milne-1865",
+      "thomas-paton-1865-2",
+      "james-prentice-1865-st-mirren",
+      "david-white-1865",
+      "david-wylie-1865-st-mirren"
     ],
-    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190608251.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190612221); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190608251.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190612221); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/05/01/1906-07/"
   },
   {
     "club": "third-lanark",
@@ -150,7 +195,7 @@
       "james-hogg-1865",
       "james-main-1865",
       "john-grieve-1865",
-      "john-maconnachie-1865",
+      "john-maconnachie-1885",
       "robert-lawrie-1865",
       "george-sneddon-1865",
       "george-dalrymple-1865",
@@ -160,12 +205,12 @@
       "james-harrower-1865-2",
       "thomas-findlay-1865-2",
       "michael-fitzpatrick-1865",
-      "james-morton-1865-2",
+      "james-morton-1885",
       "william-mcneil-1865",
       "john-gordon-1865",
       "william-mcaulay-1865-4",
       "john-chalmers-1865-2",
-      "duncan-ritchie-1865-2"
+      "duncan-ritchie-1865"
     ],
     "notes": "R-83: men printed in the Hibernian line-up on https://www.londonhearts.com/scores/games/190609031.html (one sampled match; not a full-season squad). R-88: men printed in 3 further londonhearts.com match page(s) of 1906-07 (190609221, 190701011, 190705251); appended to the existing squad, not a full-season list."
   },
@@ -182,9 +227,23 @@
       "alex-fairweather-1865",
       "william-james-cox-1865",
       "alex-macfarlane-1865",
-      "john-fraser-1865-4"
+      "john-fraser-1865-4",
+      "robert-crumley-1865",
+      "bert-dainty-1865-dundee",
+      "davie-glen-1865-dundee",
+      "jimmy-jeffray-dundee-1865",
+      "bert-lee-1865-dundee",
+      "sandy-macfarlane-1865",
+      "thomas-mcdermott-1865",
+      "stephen-mcdonald-1865-dundee",
+      "alex-mitchell-1865-dundee",
+      "allan-nimmo-1865",
+      "albert-oswald-1865-dundee",
+      "jim-ramsay-1865-dundee",
+      "james-reid-1865-dundee",
+      "john-russell-1865-dundee"
     ],
-    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190609081.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190609081.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Dundee_F.C._season"
   },
   {
     "club": "celtic",
@@ -196,16 +255,20 @@
       "james-young-1865-3",
       "william-loney-1865",
       "james-hay-1865",
-      "bobby-templeton-1865-2",
+      "bobby-templeton-1880",
       "jimmy-mcmenemy-1865",
       "jimmy-quinn-1865",
       "peter-somers-1865",
       "david-hamilton-1865-2",
       "davie-adams-1865",
       "william-orr-1865",
-      "alex-bennett-1865"
+      "alex-bennett-1865",
+      "davey-adams-celtic-1865",
+      "robert-craig-1865-celtic",
+      "edward-garry-1865",
+      "james-bauchop-1865-celtic"
     ],
-    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190609151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704201); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190609151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704201); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1907_Scottish_Cup_final, https://www.londonhearts.com/scores/games/190705111.html"
   },
   {
     "club": "st-bernards",
@@ -232,7 +295,7 @@
       "robert-campbell-1865-3",
       "jimmy-jackson-1865-2",
       "colin-mainds-1865-2",
-      "david-taylor-1865-2",
+      "david-taylor-1884",
       "james-galt-1865",
       "willie-kivlichan-1865",
       "john-mcfie-1865",
@@ -242,9 +305,24 @@
       "john-may-1878",
       "james-stark-1865",
       "john-mcdonald-1865",
-      "george-livingstone-1865"
+      "george-livingstone-1865",
+      "josiah-gray-1865",
+      "johnny-rankine-1865",
+      "finlay-speedie-1865-rangers",
+      "jimmy-speirs-1865-rangers",
+      "alex-smith-rangers-1865",
+      "robert-mccoll-rangers-1865",
+      "james-hamilton-1869",
+      "thomas-ruddiman-1865-rangers",
+      "albert-cunningham-1865-rangers",
+      "james-menzies-1865-rangers",
+      "john-dickie-1865-rangers",
+      "george-law-1885",
+      "john-macdonald-1865-rangers",
+      "william-mcfarlane-1865-rangers",
+      "jimmy-gordon-1865"
     ],
-    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190609241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704131); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190609241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704131); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Rangers_F.C._season"
   },
   {
     "club": "leith-athletic",
@@ -277,9 +355,16 @@
       "david-wilson-1865-5",
       "john-atkinson-1865",
       "hugh-morgan-1865-3",
-      "william-thomson-1865-8"
+      "william-thomson-1865-8",
+      "walter-davy-1865-hamilton-academical",
+      "john-davie-1865",
+      "archie-garrett-1865",
+      "robert-pritchard-1865-hamilton-academical",
+      "fred-longmire-1865-hamilton-academical",
+      "thomas-mcgraw-1865",
+      "james-findlay-1865-hamilton-academical"
     ],
-    "notes": "R-83: men printed in the Hamilton Academical line-up on https://www.londonhearts.com/scores/games/190610131.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Hamilton Academical line-up on https://www.londonhearts.com/scores/games/190610131.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190705061.html"
   },
   {
     "club": "airdrieonians",
@@ -312,7 +397,7 @@
       "william-blackadder-1865",
       "william-key-1865",
       "arthur-murray-1865",
-      "john-dick-1865",
+      "john-dick-1877",
       "james-vallance-1865",
       "andrew-templeton-1865",
       "andrew-armour-1865",
@@ -321,9 +406,14 @@
       "andrew-richmond-1865",
       "john-riley-1865",
       "john-maclean-1865",
-      "harold-mcdonald-paul-1865"
+      "harold-paul-1886",
+      "andrew-mcnair-1865",
+      "robert-young-1865",
+      "willie-mcandrew-1865",
+      "richard-finlay-1865-queens-park",
+      "evelyn-crawford-1865"
     ],
-    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190610271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190703301); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190610271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190703301); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190704241.html"
   },
   {
     "club": "port-glasgow-athletic",
@@ -338,9 +428,14 @@
       "samuel-allan-1865",
       "samuel-cameron-1865",
       "robert-loudon-steel-1865",
-      "john-edgar-1865-3"
+      "john-edgar-1865-3",
+      "david-thomson-1865-2",
+      "george-ross-1865-3",
+      "willie-bulloch-1865-2",
+      "john-alexander-mckechnie-brown-1865-port-glasgow-athletic",
+      "samuel-gray-1865"
     ],
-    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190611101.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Port Glasgow Athletic line-up on https://www.londonhearts.com/scores/games/190611101.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190701191.html"
   },
   {
     "club": "kilmarnock",
@@ -355,16 +450,17 @@
       "robert-crawford-barton-1865",
       "james-walker-mcnab-wishart-1865",
       "john-skillen-1865",
-      "david-howie-1865",
+      "david-howie-1886",
       "andrew-brown-1865",
       "robert-mackie-young-1865",
       "archibald-crichton-1865",
       "james-maxwell-1865-5",
       "andrew-livingston-1865",
       "thomas-drain-1865-2",
-      "hugh-morton-1865"
+      "hugh-morton-1865",
+      "james-neill-1865-kilmarnock"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190611171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190702161); appended to the existing squad, not a full-season list."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190611171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190702161); appended to the existing squad, not a full-season list. R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190703161.html"
   },
   {
     "club": "partick-thistle",
@@ -379,9 +475,14 @@
       "sam-kennedy-1865",
       "allan-leitch-1865",
       "alex-mcgregor-1865",
-      "james-wilkie-1865-2"
+      "james-wilkie-1865-2",
+      "lee-massey-1865",
+      "archibald-mckenzie-1865-2",
+      "david-melville-1865",
+      "harry-wilson-1865",
+      "james-sommen-1865"
     ],
-    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190611241.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190611241.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190704271.html"
   },
   {
     "club": "greenock-morton",
@@ -396,9 +497,11 @@
       "alexander-mccubbin-1865",
       "alex-galbraith-1865-3",
       "james-dart-1865",
-      "william-lindsay-1865"
+      "william-lindsay-1865",
+      "matt-houston-1865-2",
+      "robert-currie-1865-greenock-morton"
     ],
-    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190612011.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/190612011.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190703021.html"
   },
   {
     "club": "motherwell",
@@ -413,9 +516,11 @@
       "george-nicol-1865",
       "john-millar-1865-2",
       "andrew-donaldson-1865",
-      "george-robertson-1865-2"
+      "george-robertson-1865-2",
+      "james-rattray-1865",
+      "willie-reid-1865"
     ],
-    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190612081.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190612081.html (one sampled match; not a full-season squad). R-560: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://www.londonhearts.com/scores/games/190704061.html"
   },
   {
     "club": "raith-rovers",
@@ -440,7 +545,7 @@
       "bob-blanthorne-1865",
       "james-bradley-1865",
       "john-carlin-1865",
-      "tom-chorlton-1865",
+      "tom-chorlton-1882",
       "jack-cox-1865",
       "ned-doig-1866",
       "billy-dunlop-1865-2",
@@ -454,7 +559,7 @@
       "jack-lipsham-1865",
       "john-mckenna-1865",
       "billy-mcpherson-1865",
-      "jack-parkinson-1865-2",
+      "jack-parkinson-1883",
       "maurice-parry-1865",
       "alex-raisbeck-1865",
       "sam-raybould-1865",
@@ -491,33 +596,41 @@
       "charlie-sagar-1865",
       "alf-schofield-1865-2",
       "sandy-turnbull-1865-2",
-      "george-wall-1865",
+      "george-wall-1885",
       "joe-williams-1865",
       "dick-wombwell-1865",
-      "william-yates-1865"
+      "william-yates-1865",
+      "charlie-roberts-newton-heath-1865",
+      "henry-williams-newton-heath-1865"
     ],
-    "notes": "R-86: Wikipedia season page squad table (Manchester United, staged as newton-heath as in R-82); manager Ernest Mangnall, captain Charlie Roberts. The page flags Dick Wombwell's figures as inconsistent. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_United_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page squad table (Manchester United, staged as newton-heath as in R-82); manager Ernest Mangnall, captain Charlie Roberts. The page flags Dick Wombwell's figures as inconsistent. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_United_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4302, https://www.lfchistory.net/games/4316",
     "ground": "bank-street-clayton"
   },
   {
     "club": "aston-villa",
     "players": [
-      "chris-buckley-1865",
+      "chris-buckley-1886",
       "robert-evans-1865",
       "frederick-chapple-1865",
       "alec-logan-1865",
       "george-tranter-1865",
       "joe-bache-1880",
-      "harry-hampton-1865",
+      "harry-hampton-1885",
       "joe-walters-1865",
       "jimmy-cantrell-1865",
       "albert-hall-1865",
       "billy-garraty-1865",
-      "charlie-millington-1865-2",
+      "charlie-millington-1884",
       "billy-matthews-1865",
-      "samuel-greenhalgh-1865"
+      "samuel-greenhalgh-1865",
+      "billy-george-1865",
+      "walter-corbett-1880",
+      "freddie-miles-1865",
+      "alex-leake-1871",
+      "rowland-codling-1865",
+      "james-logan-1865"
     ],
-    "notes": "R-86: Partial: the Wikipedia season page has no squad table; only the men named in its text and match results (five debutants and others), no appearance counts. Manager George Ramsay. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Aston_Villa_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Partial: the Wikipedia season page has no squad table; only the men named in its text and match results (five debutants and others), no appearance counts. Manager George Ramsay. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Aston_Villa_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4297, https://www.lfchistory.net/games/4315",
     "ground": "villa-park"
   },
   {
@@ -525,7 +638,7 @@
     "players": [
       "frank-davies-1865",
       "william-hall-1865-2",
-      "walter-smith-1865",
+      "walter-smith-1884",
       "horace-blew-1878",
       "james-buchan-1865",
       "george-dorsett-1865",
@@ -533,10 +646,10 @@
       "davie-ross-1865-2",
       "george-stewart-1865-2",
       "albert-fisher-1865",
-      "irvine-thornley-1865",
+      "irvine-thornley-1883",
       "william-baldwin-1865",
       "willie-banks-1865",
-      "james-blair-1865",
+      "james-blair-1883",
       "john-christie-1865-2",
       "james-conlin-1881",
       "bill-eadie-1865",
@@ -550,9 +663,14 @@
       "frank-norgrove-1865",
       "bruce-rankin-1865",
       "alex-steele-1865",
-      "jimmy-wilkinson-1865"
+      "jimmy-wilkinson-1865",
+      "alec-steel-1865",
+      "willy-banks-ardwick-1865",
+      "billy-jones-ardwick-1865",
+      "jimmy-conlin-1865",
+      "john-wilkinson-ardwick-1865"
     ],
-    "notes": "R-86: Wikipedia season page squad table (Manchester City, staged as ardwick as in R-82); manager Harry Newbould. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_City_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page squad table (Manchester City, staged as ardwick as in R-82); manager Harry Newbould. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_City_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4293, https://www.lfchistory.net/games/4310",
     "ground": "hyde-road"
   },
   {
@@ -573,19 +691,21 @@
       "george-anderson-1865-6",
       "edmund-eyre-1865",
       "percy-gooch-1865",
-      "benny-green-1865",
+      "benny-green-1883",
       "roly-harper-1865",
       "aaron-jones-1865",
-      "billy-jones-1865",
+      "billy-jones-1881",
       "conyers-kirby-1865",
       "bill-mccafferty-1865",
       "arthur-morris-1865",
       "arthur-mounteney-1865",
       "jack-smith-1865-3",
       "george-southall-1865",
-      "charlie-tickle-1865"
+      "charlie-tickle-1865",
+      "rowland-harper-small-heath-1865",
+      "bill-jones-small-heath-1865"
     ],
-    "notes": "R-86: Wikipedia season page (Birmingham, staged as small-heath); no countries shown; played at Coventry Road (Muntz Street) until 22 December 1906, then St Andrew's from 26 December (ground set to the first); secretary-manager Alf Jones. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Birmingham_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page (Birmingham, staged as small-heath); no countries shown; played at Coventry Road (Muntz Street) until 22 December 1906, then St Andrew's from 26 December (ground set to the first); secretary-manager Alf Jones. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Birmingham_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4288, https://www.lfchistory.net/games/4307",
     "ground": "muntz-street"
   },
   {
@@ -605,10 +725,10 @@
       "albert-sturgess-1882",
       "john-whitehouse-1865",
       "arthur-arrowsmith-1865",
-      "charlie-axcell-1865",
+      "charlie-axcell-1880",
       "amos-baddeley-1865",
       "freddie-brown-1865",
-      "adrian-capes-1865-2",
+      "adrian-capes-1873",
       "jackie-chalmers-1865",
       "billy-davies-1865-2",
       "ross-fielding-1865",
@@ -634,7 +754,7 @@
       "george-browell-1865",
       "harry-davies-1865-2",
       "davy-gordon-1865",
-      "ellis-hall-1865",
+      "ellis-hall-1889",
       "george-hedley-1865-2",
       "frank-martin-1865",
       "jack-mcquillan-1865",
@@ -652,19 +772,22 @@
       "harry-simmon-1865",
       "jacky-smith-1865",
       "joe-smith-1889-2",
-      "gordon-wright-1884"
+      "gordon-wright-1884",
+      "david-gordon-hull-city-1865",
+      "jackie-smith-1865",
+      "william-dagnall-1865"
     ],
-    "notes": "R-86: Wikipedia season page squad list (no appearances); manager Ambrose Langley, captain Gordon Wright. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Hull_City_A.F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page squad list (no appearances); manager Ambrose Langley, captain Gordon Wright. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Hull_City_A.F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "anlaby-road-hull"
   },
   {
     "club": "burslem-port-vale",
     "players": [
       "arthur-box-1865",
-      "howard-matthews-1865",
+      "howard-matthews-1885",
       "philip-sampher-1865",
       "ernest-chappell-1865",
-      "william-cope-1865-2",
+      "william-cope-1884",
       "hughie-dunn-1865",
       "james-hamilton-1865-4",
       "sam-baddeley-1865",
@@ -674,7 +797,7 @@
       "walter-rogers-1865",
       "billy-beats-1865",
       "joe-brough-1865",
-      "robert-carter-1865",
+      "robert-carter-1880",
       "tom-coxon-1865-2",
       "william-dodds-1865",
       "bert-eardley-1865",
@@ -682,9 +805,11 @@
       "harry-mountford-1865",
       "john-paddock-1865",
       "george-price-1865",
-      "hugh-walley-1865"
+      "hugh-walley-1865",
+      "hugh-dunn-burslem-port-vale-1865",
+      "bob-carter-burslem-port-vale-1865"
     ],
-    "notes": "R-86: Wikipedia season page appearance table (first 100,000 characters read); manager Sam Bennion, captain Billy Beats; the club resigned from the League at the end of the season. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Port_Vale_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page appearance table (first 100,000 characters read); manager Sam Bennion, captain Billy Beats; the club resigned from the League at the end of the season. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Port_Vale_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "athletic-ground-cobridge"
   },
   {
@@ -708,15 +833,21 @@
       "jimmy-connor-1865",
       "sam-johnson-1865",
       "hugh-rimmer-1865",
-      "bob-birkett-1865",
+      "bob-birket-1865",
       "t-bate-1865",
       "alf-pearson-1865",
       "bert-wake-1865",
       "j-collier-1865",
       "w-lowe-1865",
-      "bert-crossthwaite-1865"
+      "bert-crossthwaite-1887",
+      "andrew-swann-blackpool-1865",
+      "tom-clarke-1865",
+      "john-gow-1865",
+      "joseph-connor-1865",
+      "ernie-francis-1865",
+      "james-lavery-1865"
     ],
-    "notes": "R-86: Wikipedia season page league appearance list (no countries, positions or manager). Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Blackpool_F.C._season. No entry copied from another season.",
+    "notes": "R-86: Wikipedia season page league appearance list (no countries, positions or manager). Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Blackpool_F.C._season. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "bloomfield-road"
   },
   {
@@ -735,9 +866,12 @@
       "harold-hardman-1882",
       "tom-booth-1874",
       "joe-donnachie-1882",
-      "jack-crelley-1865"
+      "jack-crelley-1865",
+      "william-balmer-1865",
+      "harry-makepeace-everton-1865",
+      "george-wilson-everton-1865"
     ],
-    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907) plus list-page men whose span covers 1906-07 (first year <= 1906, last >= 1907): Booth (1900-07), Donnachie (1906-08), Crelley (1898-1907). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Everton_F.C._players. No entry copied from another season.",
+    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907) plus list-page men whose span covers 1906-07 (first year <= 1906, last >= 1907): Booth (1900-07), Donnachie (1906-08), Crelley (1898-1907). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Everton_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4289, https://www.lfchistory.net/games/4314",
     "ground": "goodison-park"
   },
   {
@@ -750,16 +884,20 @@
       "tommy-crawshaw-1865",
       "bill-bartlett-1865",
       "harry-chapman-1865",
-      "frank-bradshaw-1865",
+      "frank-bradshaw-1884",
       "andrew-wilson-1879",
       "tadger-stewart-1865",
       "george-simpson-1865",
       "harry-davis-1873",
       "bill-hemmingfield-1865",
       "john-napier-malloch-1865",
-      "herod-ruddlesdin-1876"
+      "herod-ruddlesdin-1876",
+      "william-bartlett-sheffield-wednesday-1865",
+      "vivien-simpson-1865",
+      "ollie-tummon-1865",
+      "walter-holbem-sheffield-wednesday-1865"
     ],
-    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907, winners) plus list-page man Harry Davis (1900-07). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
+    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907, winners) plus list-page man Harry Davis (1900-07). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4291, https://www.lfchistory.net/games/4309",
     "ground": "owlerton-hillsborough"
   },
   {
@@ -775,11 +913,17 @@
       "james-howie-1865",
       "bert-gosnell-1880",
       "jimmy-lawrence-1865",
-      "andrew-mccombie-1876",
+      "andy-mccombie-sunderland-1865",
       "william-mccracken-1883",
-      "tony-whitson-1865"
+      "tony-whitson-1865",
+      "jimmy-lawrence-1865-2",
+      "alec-gardner-newcastle-united-1865",
+      "jimmy-howie-newcastle-united-1865",
+      "harry-brown-newcastle-united-1865",
+      "finlay-speedie-1865",
+      "william-kelsey-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Newcastle United players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Newcastle United players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4296, https://www.lfchistory.net/games/4313",
     "ground": "st-james-park-newcastle"
   },
   {
@@ -788,48 +932,73 @@
       "james-farquhar-1865",
       "william-hogg-1879",
       "james-watson-1865",
-      "jimmy-gemmell-1865-2",
-      "dusty-rhodes-1865",
+      "jimmy-gemmell-1880",
+      "dusty-rhodes-1882",
       "george-arthur-bridgett-1882",
       "george-holley-1885",
-      "tommy-tait-1865"
+      "tommy-tait-1865",
+      "bob-ward-1865",
+      "ernie-rhodes-1888",
+      "joe-mcghie-sunderland-1865",
+      "john-shaw-sunderland-1865",
+      "matthew-hall-sunderland-1865",
+      "george-bridgett-sunderland-1865",
+      "arthur-hurdman-1865",
+      "angus-mcintosh-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Sunderland A.F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Sunderland A.F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4287, https://www.lfchistory.net/games/4306",
     "ground": "roker-park"
   },
   {
     "club": "sheffield-united",
     "players": [
-      "bob-benson-1865",
+      "bob-benson-1883",
       "arthur-brown-1865",
       "raby-howell-1865",
       "harry-johnson-1876",
       "john-lang-1865",
-      "joe-lievesley-1865",
+      "joe-lievesley-1883",
       "bert-lipsham-1865",
       "ernest-needham-1873",
-      "bernard-wilkinson-1878"
+      "bernard-wilkinson-1878",
+      "james-mcguire-1865",
+      "johnny-lang-sheffield-united-1865",
+      "edgar-bluff-1865",
+      "billy-bromage-1865",
+      "fred-croot-1865",
+      "charles-johnson-sheffield-united-1865",
+      "billy-wilkinson-sheffield-united-1865",
+      "george-thompson-1884",
+      "alonzo-drake-1884"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Sheffield United F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
+    "notes": "R-86: men from the Wikipedia \"List of Sheffield United F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4301, https://www.lfchistory.net/games/4321",
     "ground": "bramall-lane"
   },
   {
     "club": "royal-arsenal",
     "players": [
-      "john-dick-1865",
+      "john-dick-1877",
       "archie-cross-1865",
-      "james-ashcroft-1878",
+      "jimmy-ashcroft-1878",
       "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
-      "archie-gray-1865",
+      "archie-gray-1878",
       "david-neave-1865",
       "charlie-satterthwaite-1865-2",
       "andy-ducat-1886",
-      "james-sharp-1865-3",
-      "hugh-mcdonald-1865-2"
+      "jimmy-sharp-royal-arsenal-1865",
+      "hugh-mcdonald-1865-2",
+      "james-bigden-royal-arsenal-1865",
+      "jim-bellamy-1881",
+      "peter-kyle-royal-arsenal-1865",
+      "charles-satterthwaite-royal-arsenal-1865",
+      "tommy-hynds-royal-arsenal-1865",
+      "billy-garbutt-royal-arsenal-1865",
+      "bertie-freeman-royal-arsenal-1865",
+      "james-ferguson-royal-arsenal-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Arsenal F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Arsenal F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4290, https://www.lfchistory.net/games/4308",
     "ground": "manor-ground-plumstead"
   },
   {
@@ -839,27 +1008,42 @@
       "arnie-whittaker-1865",
       "willie-mciver-1865",
       "adam-bowman-1865",
-      "billy-bradshaw-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
       "bob-evans-1865",
       "sam-wolstenholme-1865",
       "arthur-cowell-1886",
       "bill-davies-1865",
       "kelly-houlker-1872",
       "walter-aitkenhead-1887",
-      "eddie-latheron-1887"
+      "eddie-latheron-1887",
+      "walter-whittaker-1878",
+      "jimmy-robertson-blackburn-rovers-1865",
+      "arthur-dawson-1882",
+      "ernest-bracegirdle-1865",
+      "john-martin-1865",
+      "miles-chadwick-blackburn-rovers-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Blackburn Rovers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Blackburn Rovers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4285, https://www.lfchistory.net/games/4305",
     "ground": "ewood-park"
   },
   {
     "club": "bolton-wanderers",
     "players": [
-      "wattie-white-1865",
+      "walter-white-1882",
       "sam-marsh-1865",
       "bert-baverstock-1865",
-      "marshall-mcewan-1865-2"
+      "marshall-mcewan-1865-2",
+      "dai-davies-1865",
+      "jack-stanley-1865",
+      "bob-clifford-bolton-wanderers-1865",
+      "john-boyd-bolton-wanderers-1865",
+      "david-stokes-1865",
+      "wattie-white-bolton-wanderers-1865",
+      "jackie-owen-1865",
+      "john-edmondson-bolton-wanderers-1865",
+      "albert-shepherd-1885"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Bolton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Bolton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4303, https://www.lfchistory.net/games/4304",
     "ground": "burnden-park"
   },
   {
@@ -870,9 +1054,21 @@
       "herbie-danson-1865",
       "percy-smith-1865",
       "james-wilson-1865-3",
-      "joe-mccall-1886"
+      "joe-mccall-1886",
+      "herbert-taylor-1865",
+      "william-butler-preston-north-end-1865",
+      "tommy-rodway-preston-north-end-1865",
+      "harry-stringfellow-preston-north-end-1865",
+      "thomas-john-hunter-preston-north-end-1865",
+      "billy-lyon-preston-north-end-1865",
+      "jimmy-mclean-preston-north-end-1865",
+      "charles-dawson-1865",
+      "jack-bell-1868",
+      "arthur-lockett-1865",
+      "martin-becton-1865",
+      "george-barlow-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Preston North End F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Preston North End F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4295, https://www.lfchistory.net/games/4312",
     "ground": "deepdale"
   },
   {
@@ -885,11 +1081,15 @@
       "billy-green-1865",
       "doug-macfarlane-1865",
       "hugh-moffat-1865",
-      "albert-smith-1865",
+      "albert-smith-1887",
       "dick-smith-1865-2",
-      "tommy-morrison-1865"
+      "tommy-morrison-1865",
+      "john-cretney-1865",
+      "rupert-cawthorne-1879",
+      "joseph-kenyon-1865",
+      "jim-parker-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Burnley F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Burnley F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "turf-moor"
   },
   {
@@ -904,9 +1104,17 @@
       "tom-kay-1865",
       "billy-humphreys-1865",
       "jimmy-raeside-1865",
-      "billy-hibbert-1884"
+      "billy-hibbert-1884",
+      "gilbert-chorlton-1865",
+      "andrew-davidson-1878",
+      "john-shackleton-1865",
+      "amos-kilbourne-bury-1865",
+      "fred-bevan-bury-1865",
+      "bert-hodgkinson-1884",
+      "fred-mearns-bury-1865",
+      "herbert-bradley-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Bury F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Bury F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4286, https://www.lfchistory.net/games/4292",
     "ground": "gigg-lane"
   },
   {
@@ -918,9 +1126,17 @@
       "billy-shearman-1865",
       "enoch-west-1865",
       "jack-armstrong-1865",
-      "bill-hooper-1865"
+      "bill-hooper-1865",
+      "walter-dudley-nottingham-forest-1865",
+      "george-maltby-1865",
+      "teddy-hughes-1865",
+      "george-needham-1865",
+      "harry-hadley-1865",
+      "george-wolfe-nottingham-forest-1865",
+      "tom-marrison-1865",
+      "arthur-green-nottingham-forest-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Nottingham Forest F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Nottingham Forest F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "city-ground-nottingham"
   },
   {
@@ -929,9 +1145,20 @@
       "percy-humphreys-1880",
       "albert-iremonger-1865",
       "teddy-emberton-1865",
-      "arthur-clamp-1865"
+      "arthur-clamp-1865",
+      "albert-jones-1883",
+      "harry-mainman-notts-county-1865",
+      "arthur-griffiths-notts-county-1865",
+      "jerry-dean-notts-county-1865",
+      "albert-green-notts-county-1865",
+      "ben-craythorne-notts-county-1865",
+      "tommy-waterall-1884",
+      "herbert-morley-1865",
+      "walter-tarplin-notts-county-1865",
+      "aaron-jones-notts-county-1865",
+      "ellis-gee-notts-county-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Notts County F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Notts County F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4300, https://www.lfchistory.net/games/4320",
     "ground": "trent-bridge"
   },
   {
@@ -942,18 +1169,41 @@
       "alf-common-1880",
       "steve-bloomer-1874",
       "billy-barker-1865",
-      "sammy-cail-1865"
+      "sammy-cail-1865",
+      "fred-priest-1875",
+      "alex-campbell-1865",
+      "andrew-aitken-middlesbrough-1865",
+      "jim-harkins-1865",
+      "billy-brawn-1878",
+      "freddie-wilcox-1865",
+      "bill-roberts-middlesbrough-1865",
+      "john-brown-middlesbrough-1865",
+      "jim-tildesley-1865",
+      "jim-thackeray-middlesbrough-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Middlesbrough F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Middlesbrough F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4294, https://www.lfchistory.net/games/4319",
     "ground": "ayresome-park"
   },
   {
     "club": "west-bromwich-albion",
     "players": [
       "jesse-pennington-1883",
-      "sammy-timmins-1865-2"
+      "sammy-timmins-1865-2",
+      "jim-stringer-west-bromwich-albion-1865",
+      "dick-betteley-1880",
+      "arthur-randle-west-bromwich-albion-1865",
+      "ted-pheasant-1877",
+      "jack-manners-west-bromwich-albion-1865",
+      "bruce-rankin-west-bromwich-albion-1865",
+      "fred-buck-1865-2",
+      "fred-shinton-1883",
+      "adam-haywood-west-bromwich-albion-1875",
+      "edward-perkins-west-bromwich-albion-1865",
+      "tommy-broad-1887",
+      "eli-bradley-west-bromwich-albion-1865",
+      "tommy-dilly-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of West Bromwich Albion F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of West Bromwich Albion F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "the-hawthorns"
   },
   {
@@ -964,9 +1214,19 @@
       "tommy-lunn-1865",
       "billy-wooldridge-1865",
       "alf-bishop-1865",
-      "george-hedley-1865"
+      "george-hedley-1865",
+      "albert-bishop-1865",
+      "sam-corfield-1865",
+      "arthur-lloyd-wolverhampton-wanderers-1865",
+      "walter-williams-wolverhampton-wanderers-1865",
+      "arthur-hawkins-1865",
+      "jack-roberts-1865",
+      "jack-pedley-1865",
+      "sam-ward-1865",
+      "tom-raybould-1865",
+      "john-gorman-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Wolverhampton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Wolverhampton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "molineux"
   },
   {
@@ -983,18 +1243,36 @@
       "frank-hilton-1865",
       "william-maxwell-1865-2",
       "reuben-marr-1865",
-      "fred-staniforth-1865"
+      "fred-staniforth-1865",
+      "william-demmery-1865",
+      "jack-wedlock-1865",
+      "george-smith-bristol-city-1865",
+      "sammy-gilligan-bristol-city-1865",
+      "fred-connelly-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Bristol City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Bristol City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4299, https://www.lfchistory.net/games/4318",
     "ground": "ashton-gate"
   },
   {
     "club": "grimsby-town",
     "players": [
       "harry-fletcher-1865",
-      "fred-bisby-1865"
+      "fred-bisby-1865",
+      "samuel-cartledge-grimsby-town-1865",
+      "jack-butler-1877",
+      "bert-morley-1882",
+      "james-mcgregor-grimsby-town-1865",
+      "charles-milnes-grimsby-town-1865",
+      "martin-higgins-grimsby-town-1865",
+      "tom-rodger-1865",
+      "james-burnett-grimsby-town-1865",
+      "tommy-hakin-1882",
+      "dickie-morris-grimsby-town-1865",
+      "harvey-carmichael-1865",
+      "tom-morris-grimsby-town-1865",
+      "james-cook-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Grimsby Town F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Grimsby Town F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "blundell-park"
   },
   {
@@ -1008,21 +1286,36 @@
       "billy-simpson-1865",
       "bertie-foster-1865",
       "george-nisbet-1865",
-      "james-saunders-1865"
+      "james-saunders-1865",
+      "george-buist-lincoln-city-1865",
+      "george-kennedy-1882",
+      "billy-mcleod-notts-county-1865",
+      "martin-kelly-1865",
+      "norman-fairgray-1865",
+      "peter-machin-1883",
+      "harry-barrick-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Lincoln City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Lincoln City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "sincil-bank"
   },
   {
     "club": "leicester-fosse",
     "players": [
       "bob-pollock-1865",
-      "james-blessington-1865-2",
+      "james-blessington-1865",
       "billy-bannister-1865",
       "jimmy-durrant-1865",
-      "teddy-king-1865"
+      "teddy-king-1865",
+      "albert-talbot-lewis-leicester-fosse-1865",
+      "harry-ashby-leicester-fosse-1875",
+      "joe-blackett-leicester-fosse-1865",
+      "billy-leech-1875",
+      "herbert-moody-1880",
+      "harry-wilcox-1878",
+      "bob-turner-1865",
+      "frank-middleton-1865"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Leicester City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Leicester City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players. No entry copied from another season. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm",
     "ground": "filbert-street"
   },
   {
@@ -1037,10 +1330,19 @@
       "ben-hall-1865",
       "john-davis-1865",
       "john-nicholas-1879",
-      "james-bagshaw-1865",
-      "alf-bentley-1865"
+      "james-bagshaw-1885",
+      "alf-bentley-1865",
+      "charlie-morris-derby-county-1865",
+      "alf-wood-derby-county-1865",
+      "jack-davis-derby-county-1865",
+      "jimmy-long-1865",
+      "james-ransford-1865",
+      "john-wood-derby-county-1865",
+      "william-moore-derby-county-1865",
+      "freddie-wheatcroft-1865",
+      "sammy-lamb-derby-county-1865"
     ],
-    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.lfchistory.net/games/4298, https://www.lfchistory.net/games/4317 PM (R-539 fold): 'Jack Nicholas' on the lfchistory page was matched by name to jack-nicholas-1910 (b. 1910) - removed; not merged with john-nicholas-1879 without a page tying the forms."
   },
   {
     "club": "bradford-city",
@@ -1057,9 +1359,15 @@
       "fred-farren-1865",
       "george-handley-1865",
       "harry-hanger-1865",
-      "sam-higginson-1865"
+      "sam-higginson-1865",
+      "william-foulke-1874",
+      "gerald-kirk-1865",
+      "frank-newton-1883",
+      "james-garton-1865",
+      "micky-wise-1865",
+      "proctor-hall-1882"
     ],
-    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
   },
   {
     "club": "chelsea",
@@ -1070,9 +1378,27 @@
       "jimmy-windridge-1882",
       "ted-birnie-1865",
       "george-hilsdon-1885",
-      "billy-bridgeman-1865"
+      "billy-bridgeman-1865",
+      "micky-byrne-1865",
+      "joseph-walton-1865",
+      "george-key-1865",
+      "george-henderson-1880",
+      "martin-moran-1865",
+      "tommy-mcdermott-1865",
+      "david-copeland-1865",
+      "jack-kirwan-1878",
+      "bob-whiting-1865",
+      "john-robertson-chelsea-1865",
+      "james-windridge-1865",
+      "charles-donaghy-1865-2",
+      "ron-brebner-1865",
+      "peter-proudfoot-1882",
+      "robert-bush-1865",
+      "jimmy-frost-1865",
+      "david-mccartney-chelsea-1865",
+      "ben-whitehouse-1865"
     ],
-    "notes": "R-90: men a Wikipedia 'List of Chelsea players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+    "notes": "R-90: men a Wikipedia 'List of Chelsea players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
   },
   {
     "club": "freiburger-fc",
@@ -1167,5 +1493,153 @@
       "andre-francois-1886"
     ],
     "notes": "R-100: partial entry (capped men only): the men of the France XI that beat Belgium 2-1 at Uccle on 21 April 1907 (the page prints RC Paris for Sergent, Allemane and Puget, RC France is the same club) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "joe-frail-1869",
+      "bob-mcewan-glossop-north-end-1865",
+      "harry-robotham-1865",
+      "george-mcdiarmid-glossop-north-end-1865",
+      "david-mair-glossop-north-end-1865",
+      "danny-mckie-1865",
+      "sam-napier-1865",
+      "john-mcmillan-glossop-north-end-1865",
+      "william-ross-glossop-north-end-1874",
+      "bill-tustin-1865",
+      "ralph-goodwin-1865",
+      "tom-kelly-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "burton-united",
+    "players": [
+      "jonathan-starbuck-burton-united-1865",
+      "robert-wood-burton-united-1865",
+      "edward-kirkland-burton-united-1865",
+      "walter-robinson-burton-united-1865",
+      "fred-stanley-burton-united-1865",
+      "alfred-nelmes-1865",
+      "william-bradshaw-burton-united-1882",
+      "fergus-hunt-burton-united-1865",
+      "jack-emmerson-1865",
+      "charlie-freeman-1865",
+      "joe-warren-1865",
+      "bernard-vann-1865",
+      "william-robinson-burton-united-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "leeds-city",
+    "players": [
+      "david-murray-1865-2",
+      "andy-clark-1865",
+      "fred-walker-1878",
+      "jimmy-kennedy-1883",
+      "gershom-parnell-1865",
+      "bob-watson-1865",
+      "george-page-1865",
+      "garnet-johnson-1865",
+      "jimmy-freeborough-1865",
+      "james-henderson-leeds-city-1865",
+      "stan-cubberley-1865",
+      "billy-mcleod-leeds-city-1865",
+      "tommy-wilson-leeds-city-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "james-hay-1865-2",
+      "george-stacey-1881",
+      "william-silto-barnsley-1865",
+      "arnold-oxspring-barnsley-1865",
+      "jack-hall-1885",
+      "john-owen-1883",
+      "magnus-donnell-1865",
+      "jackie-mordue-1886",
+      "elijah-round-barnsley-1865",
+      "george-reeves-barnsley-1865",
+      "joe-brooks-barnsley-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "tom-cope-1865",
+      "emerson-marples-chesterfield-town-1865",
+      "george-baker-chesterfield-town-1865",
+      "billy-banner-chesterfield-town-1865",
+      "walter-arnold-1865",
+      "bert-allen-1865",
+      "alfred-gilberthorpe-chesterfield-town-1865",
+      "jimmy-logan-1865",
+      "herbert-munday-chesterfield-town-1865",
+      "billy-willows-1865",
+      "john-stenson-1865",
+      "george-milnes-chesterfield-town-1865",
+      "jimmy-wheatley-1865",
+      "arthur-taylor-chesterfield-town-1865",
+      "tommy-tomlinson-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "clapton-orient",
+    "players": [
+      "billy-bower-1887",
+      "tommy-stewart-1865",
+      "george-gates-1883",
+      "isaac-evenson-1865",
+      "dave-buchanan-1865",
+      "david-dougal-clapton-orient-1865",
+      "anthony-leonard-1865",
+      "william-martin-1865",
+      "hubert-lappin-1865",
+      "frank-thacker-clapton-orient-1865",
+      "frank-oliver-1882"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "james-bagshaw-1874",
+      "thomas-prescott-gainsborough-trinity-1865",
+      "arthur-betts-1886",
+      "john-dixon-gainsborough-trinity-1865",
+      "albert-farrow-1865",
+      "george-northey-gainsborough-trinity-1865",
+      "john-birkbeck-1865",
+      "billy-ingham-1865",
+      "ezra-holmes-gainsborough-trinity-1865",
+      "frank-foxall-1865",
+      "bill-cartwright-1865",
+      "charles-brawn-1865",
+      "joe-kitchen-gainsborough-trinity-1865",
+      "alfred-preston-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "james-heywood-stockport-county-1865",
+      "arthur-waters-stockport-county-1865",
+      "sam-dodd-1865",
+      "ernest-cresser-stockport-county-1865",
+      "tommy-white-1865",
+      "james-pass-stockport-county-1865",
+      "frederick-crump-stockport-county-1865",
+      "chris-porter-1865",
+      "william-lees-1865",
+      "thomas-butterworth-stockport-county-1865",
+      "harold-mitchell-1865"
+    ],
+    "notes": "R-539: men a fetched page places at this club in 1906-07 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season pages, Wikidata full P54 statements, player articles); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1906.htm"
   }
 ]

@@ -1,0 +1,79 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R2,,llanrwst,holywell-arcadians,1,5,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Llanwrst', read as llanrwst by progression"
+R2,,rhyl-corinthians,caernarvon,2,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,bethesda-victoria,holyhead-town,6,1,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Bethesa Victoria', read as bethesda-victoria by progression"
+R2,,llanfairfechan,llandudno-fc,4,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,mancot,sandycroft,2,0,,,"https://www.rsssf.org/tablesw/wal1933.html;page: not finished, result stood"
+R2,,druids,llanerch-celts,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,buckley,burntwood-united,,,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Burntwood', read as burntwood-united by progression;printed o/w (walkover)"
+R2,,mold-alexandra,flint,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,llay-welfare,bradley-victoria,7,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,llay-st-m,gwersyllt-town,1,4,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Gwersyllt Towen', read as gwersyllt-town by progression"
+R2,,welshpool,vron-united,1,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,cross-street-gwersyllt,northern-nomads,3,4,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,rhayader,builth-wells,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,aberystwyth-town,aberdovey,1,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,newtown,caersws,6,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R2,,dolgellau,tywyn,1,7,,,https://www.rsssf.org/tablesw/wal1933.html
+R2r,,druids,llanerch-celts,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R2r,,mold-alexandra,flint,1,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R2r,,welshpool,vron-united,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R2r,,rhayader,builth-wells,0,6,,,https://www.rsssf.org/tablesw/wal1933.html
+R2r,,aberystwyth-town,aberdovey,5,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,blaina-town,milford-haven,1,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,llanfairfechan,bangor-uc,2,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,rhyl-corinthians,holywell-arcadians,5,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,portmadoc,bethesda-victoria,6,7,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,mancot,llanerch-celts,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,flint,burntwood-united,3,0,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Burntwood', read as burntwood-united by progression"
+R3,,vron-united,northern-nomads,0,6,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,llay-welfare,gwersyllt-town,0,7,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,tywyn,aberystwyth-university-college,6,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,aberystwyth-town,newtown,3,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R3,,builth-wells,hereford-united,1,6,,,https://www.rsssf.org/tablesw/wal1933.html
+R3r,,blaina-town,milford-haven,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R3r,,mancot,llanerch-celts,2,6,,,https://www.rsssf.org/tablesw/wal1933.html;page: played at Rhos
+R4,,llanelli,milford-haven,,,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Llamelly', read as llanelli by progression;printed w/o (walkover)"
+R4,,ebbw-vale,merthyr-town,0,2,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Ebbs Vale', read as ebbw-vale by progression"
+R4,,barry,aberaman-athletic,2,2,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Aberaman Athlectic', read as aberaman-athletic by progression"
+R4,,cardiff-corinthians,troedyrhiw,0,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,flint,bethesda-victoria,4,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,llanfairfechan,bangor,1,5,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,colwyn-bay-fc,rhyl-corinthians,5,1,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Rghl Corinthians', read as rhyl-corinthians by progression"
+R4,,llanidloes,shrewsbury-town,0,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,llanerch-celts,northern-nomads,1,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,oswestry-town,gwersyllt-town,2,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,tywyn,machynlleth,2,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R4,,hereford-united,aberystwyth-town,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R4r,,barry,aberaman-athletic,4,0,,,"https://www.rsssf.org/tablesw/wal1933.html;printed 'Aberaman Athlectic', read as aberaman-athletic by progression"
+R5,,colwyn-bay-fc,flint,6,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,bangor,llanerch-celts,12,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,shrewsbury-town,machynlleth,2,1,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,oswestry-town,aberystwyth-town,5,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,merthyr-town,troedyrhiw,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,lovells-athletic,llanelli,2,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R5,,barry,penrhiwceiber,5,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R5r,,merthyr-town,troedyrhiw,2,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R6,,barry,llanelli,0,6,,,https://www.rsssf.org/tablesw/wal1933.html
+R6,,oswestry-town,colwyn-bay-fc,2,4,,,https://www.rsssf.org/tablesw/wal1933.html;page inconsistency kept: colwyn-bay-fc win this tie but appear in no later printed round;page inconsistency kept: oswestry-town lose this tie but play a later printed round
+R6,,bangor,shrewsbury-town,3,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R6r,,bangor,shrewsbury-town,1,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,bangor,new-brighton,2,0,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,rhyl-1900,southport-fc,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,merthyr-town,llanelli,2,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,oswestry-town,wrexham,2,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,bristol-rovers,swansea-town,2,3,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,crewe-alexandra,chester,3,5,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,cardiff-city,tranmere-rovers,4,2,,,https://www.rsssf.org/tablesw/wal1933.html
+R7,,bristol-city,newport-county,3,4,,,https://www.rsssf.org/tablesw/wal1933.html
+R7r,,oswestry-town,wrexham,1,4,,,https://www.rsssf.org/tablesw/wal1933.html
+QF,,bangor,wrexham,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+QF,,llanelli,chester,4,0,,,https://www.rsssf.org/tablesw/wal1933.html;page inconsistency kept: llanelli win this tie but appear in no later printed round;page inconsistency kept: chester lose this tie but play a later printed round
+QF,,swansea-town,cardiff-city,1,1,,,https://www.rsssf.org/tablesw/wal1933.html
+QF,,newport-county,southport-fc,0,0,,,https://www.rsssf.org/tablesw/wal1933.html
+QFr,,swansea-town,cardiff-city,1,2,,,https://www.rsssf.org/tablesw/wal1933.html
+QFr,,newport-county,southport-fc,0,4,,,https://www.rsssf.org/tablesw/wal1933.html
+SF,,wrexham,southport-fc,1,1,,,https://www.rsssf.org/tablesw/wal1933.html
+SF,,chester,cardiff-city,2,1,,,https://www.rsssf.org/tablesw/wal1933.html
+SFr,,wrexham,southport-fc,3,1,,,https://www.rsssf.org/tablesw/wal1933.html;page: at Chester
+F,1933-05-03,chester,wrexham,2,0,15000,"Sealand Road, Chester",https://www.rsssf.org/tablesw/wal1933.html

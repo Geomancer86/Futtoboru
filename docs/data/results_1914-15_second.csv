@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1914-09-01,clapton-orient,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-09-01,royal-arsenal,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-02,leeds-city,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-02,leicester-fosse,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-02,nottingham-forest,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-09-05,fulham,clapton-orient,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-09-05,glossop-north-end,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-05,leicester-fosse,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-05,nottingham-forest,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-09-05,stockport-county,leeds-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-05,wolverhampton-wanderers,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-09-07,wolverhampton-wanderers,clapton-orient,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-09-08,glossop-north-end,royal-arsenal,0,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-09,fulham,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-12,derby-county,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-09-12,grimsby-town,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-12,huddersfield-town,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-09-12,leeds-city,hull-city,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-12,lincoln-city,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-12,royal-arsenal,fulham,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-09-19,fulham,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-09-19,glossop-north-end,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-19,leeds-city,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-19,leicester-fosse,huddersfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-19,nottingham-forest,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-09-19,stockport-county,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-09-19,wolverhampton-wanderers,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-09-21,huddersfield-town,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-26,bristol-city,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-09-26,bury,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-09-26,clapton-orient,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-09-26,grimsby-town,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-09-26,lincoln-city,fulham,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-09-26,royal-arsenal,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-09-26,small-heath,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-10-01,nottingham-forest,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-03,fulham,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-10-03,glossop-north-end,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-10-03,leeds-city,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-10-03,leicester-fosse,bury,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-10-03,nottingham-forest,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-03,wolverhampton-wanderers,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-10-10,blackpool,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-10,bristol-city,glossop-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-10-10,derby-county,leeds-city,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-10-10,grimsby-town,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-10-10,huddersfield-town,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-10-10,preston-north-end,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-10-10,royal-arsenal,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-10-17,fulham,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-10-17,glossop-north-end,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-10-17,leeds-city,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-10-17,leicester-fosse,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-17,royal-arsenal,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-10-17,wolverhampton-wanderers,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-10-24,blackpool,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-10-24,bristol-city,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-10-24,bury,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-10-24,derby-county,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-10-24,nottingham-forest,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-24,preston-north-end,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-10-24,small-heath,leeds-city,6,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-10-31,barnsley,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-10-31,fulham,bury,6,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-10-31,glossop-north-end,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-10-31,leeds-city,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-10-31,royal-arsenal,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-10-31,wolverhampton-wanderers,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-11-07,huddersfield-town,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-11-07,leicester-fosse,glossop-north-end,3,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-11-07,nottingham-forest,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-11-07,preston-north-end,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-11-07,small-heath,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-11-14,fulham,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-11-14,glossop-north-end,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-11-14,leeds-city,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-11-14,royal-arsenal,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-11-14,wolverhampton-wanderers,leicester-fosse,7,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-11-18,nottingham-forest,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-11-21,barnsley,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-11-21,blackpool,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-11-21,bury,leeds-city,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-11-21,huddersfield-town,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-11-21,leicester-fosse,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-11-21,nottingham-forest,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-11-28,fulham,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-11-28,hull-city,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-11-28,leeds-city,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-11-28,royal-arsenal,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-11-28,stockport-county,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-11-28,wolverhampton-wanderers,glossop-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-05,blackpool,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-05,bury,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-12-05,glossop-north-end,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-12-05,leicester-fosse,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-12-05,nottingham-forest,leeds-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-12-12,clapton-orient,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-12-12,fulham,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-12,leeds-city,leicester-fosse,7,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-12-12,royal-arsenal,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1914-12-12,stockport-county,glossop-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1914-12-19,barnsley,leeds-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-12-19,blackpool,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-12-19,wolverhampton-wanderers,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-25,glossop-north-end,leeds-city,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-12-25,hull-city,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-25,leicester-fosse,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-12-25,nottingham-forest,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-12-26,derby-county,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1914-12-26,fulham,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1914-12-26,leeds-city,glossop-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1914-12-26,royal-arsenal,leicester-fosse,6,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-12-26,wolverhampton-wanderers,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1914-12-28,leicester-fosse,derby-county,0,6,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1914-12-28,small-heath,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-01-01,barnsley,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-01-02,clapton-orient,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-01-02,derby-county,glossop-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-01-02,grimsby-town,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-01-02,leeds-city,stockport-county,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-01-02,royal-arsenal,wolverhampton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-01-02,small-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-01-16,fulham,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-01-16,glossop-north-end,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-01-16,hull-city,leeds-city,2,6,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-01-16,leicester-fosse,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-01-16,nottingham-forest,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-01-16,wolverhampton-wanderers,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-01-23,blackpool,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-01-23,bristol-city,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-01-23,derby-county,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-01-23,lincoln-city,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-01-23,royal-arsenal,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-01-23,small-heath,glossop-north-end,11,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-01-30,glossop-north-end,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-01-30,leicester-fosse,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-02-03,leeds-city,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-02-04,nottingham-forest,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-02-06,bury,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-02-06,grimsby-town,wolverhampton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-02-06,huddersfield-town,glossop-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-02-06,preston-north-end,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-02-06,royal-arsenal,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-02-13,clapton-orient,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-02-13,fulham,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-02-13,glossop-north-end,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-02-13,leeds-city,derby-county,3,5,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-02-13,leicester-fosse,preston-north-end,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-02-13,nottingham-forest,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-02-13,wolverhampton-wanderers,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-02-20,blackpool,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-02-20,bristol-city,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-02-20,bury,glossop-north-end,5,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-02-20,huddersfield-town,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-02-20,lincoln-city,leeds-city,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-02-20,nottingham-forest,leicester-fosse,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-02-27,barnsley,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-02-27,fulham,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-02-27,glossop-north-end,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-02-27,leeds-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-02-27,leicester-fosse,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-02-27,royal-arsenal,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-02-27,wolverhampton-wanderers,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-03-01,small-heath,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-03-06,bury,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-03-06,grimsby-town,leeds-city,2,5,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-03-06,leicester-fosse,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-03-06,lincoln-city,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-03-06,nottingham-forest,glossop-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-03-06,preston-north-end,wolverhampton-wanderers,5,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-03-13,fulham,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-03-13,glossop-north-end,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-03-13,leeds-city,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-03-13,royal-arsenal,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-03-13,wolverhampton-wanderers,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-03-16,glossop-north-end,hull-city,0,5,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-03-20,barnsley,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-03-20,bristol-city,leeds-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-03-20,grimsby-town,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-03-20,leicester-fosse,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-03-20,nottingham-forest,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-03-25,leicester-fosse,bristol-city,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-03-27,fulham,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-03-27,glossop-north-end,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-03-27,leeds-city,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-03-27,royal-arsenal,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-03-27,stockport-county,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-03-27,wolverhampton-wanderers,barnsley,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-03-29,fulham,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-02,glossop-north-end,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-04-02,hull-city,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-04-02,lincoln-city,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-02,stockport-county,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-03,barnsley,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-03,bristol-city,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-04-03,glossop-north-end,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-03,leicester-fosse,stockport-county,5,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-03,nottingham-forest,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-04-03,preston-north-end,leeds-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-04-05,clapton-orient,glossop-north-end,5,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-04-05,derby-county,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-05,hull-city,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-05,lincoln-city,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-04-05,royal-arsenal,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-04-05,wolverhampton-wanderers,leeds-city,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-06,fulham,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-06,leeds-city,wolverhampton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-10,fulham,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-04-10,hull-city,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-10,leeds-city,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-04-10,royal-arsenal,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-04-10,wolverhampton-wanderers,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-17,glossop-north-end,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-04-17,leicester-fosse,leeds-city,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-17,nottingham-forest,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-04-17,preston-north-end,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html
+1915-04-17,wolverhampton-wanderers,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-19,wolverhampton-wanderers,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+1915-04-24,clapton-orient,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeicesterFosse.html
+1915-04-24,fulham,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Fulham.html
+1915-04-24,hull-city,glossop-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Glossop.html
+1915-04-24,leeds-city,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.LeedsCity.html
+1915-04-24,royal-arsenal,nottingham-forest,7,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Arsenal.html https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.NottinghamForest.html
+1915-04-24,stockport-county,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1914-15/ClubResults/1914-15.Wolves.html
+,barnsley,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,barnsley,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,bury,3,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,clapton-orient,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,blackpool,stockport-county,4,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,grimsby-town,7,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,hull-city,5,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bristol-city,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,bury,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,barnsley,4,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,hull-city,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,clapton-orient,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,barnsley,7,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,clapton-orient,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League SRC:https://footballandthefirstworldwar.org/derby-county-results-191415/ SRC:https://footballandthefirstworldwar.org/grimsby-town-results-1914-15/ NOTE R-551: 1-1 on Sat 27 Mar 1915 as printed on both club results pages (date not staged in the date column)
+,derby-county,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,derby-county,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,barnsley,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,bristol-city,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,grimsby-town,stockport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,bristol-city,5,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,huddersfield-town,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,clapton-orient,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,lincoln-city,6,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,hull-city,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,bury,2,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,hull-city,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,lincoln-city,stockport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,barnsley,5,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,blackpool,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,bristol-city,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,hull-city,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,preston-north-end,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,small-heath,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
+,stockport-county,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League

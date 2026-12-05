@@ -1,0 +1,231 @@
+{
+  "id": "1907-08",
+  "name": "1907-08 Season",
+  "description": "Staged pack for the 1907-08 season: First Division and Second Division of 20 clubs each, automatic promotion and relegation of two, re-election of the bottom three of the Second Division (start state stays 1888-89).",
+  "start": "1907-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+    "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1907-08",
+      "competition": "football-league",
+      "name": "1907-08 Football League First Division",
+      "participants": [
+        "newton-heath",
+        "aston-villa",
+        "ardwick",
+        "newcastle-united",
+        "sheffield-wednesday",
+        "middlesbrough",
+        "bury",
+        "liverpool",
+        "nottingham-forest",
+        "bristol-city",
+        "everton",
+        "preston-north-end",
+        "chelsea",
+        "blackburn-rovers",
+        "royal-arsenal",
+        "sunderland",
+        "sheffield-united",
+        "notts-county",
+        "bolton-wanderers",
+        "small-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1907-08_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1907-08",
+      "competition": "football-league-second",
+      "name": "1907-08 Football League Second Division",
+      "participants": [
+        "bradford-city",
+        "leicester-fosse",
+        "oldham-athletic",
+        "fulham",
+        "west-bromwich-albion",
+        "derby-county",
+        "burnley",
+        "hull-city",
+        "wolverhampton-wanderers",
+        "stoke",
+        "gainsborough-trinity",
+        "leeds-city",
+        "stockport-county",
+        "clapton-orient",
+        "blackpool",
+        "barnsley",
+        "glossop-north-end",
+        "grimsby-town",
+        "chesterfield-town",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1907-08_second.csv, checked against the 380 results). Glossop is `glossop-north-end`, Chesterfield Town `chesterfield-town`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1907-08",
+      "competition": "fa-cup",
+      "name": "1907-08 FA Cup",
+      "participants": [
+        "chesterfield-town",
+        "stockton",
+        "bristol-city",
+        "grimsby-town",
+        "burnley",
+        "southampton",
+        "bury",
+        "millwall-athletic",
+        "liverpool",
+        "derby-county",
+        "stoke",
+        "lincoln-city",
+        "notts-county",
+        "middlesbrough",
+        "aston-villa",
+        "stockport-county",
+        "bolton-wanderers",
+        "woking",
+        "west-bromwich-albion",
+        "small-heath",
+        "luton-town",
+        "fulham",
+        "gainsborough-trinity",
+        "watford",
+        "everton",
+        "tottenham-hotspur",
+        "swindon-town",
+        "sheffield-united",
+        "leicester-fosse",
+        "blackburn-rovers",
+        "royal-arsenal",
+        "hull-city",
+        "newcastle-united",
+        "nottingham-forest",
+        "new-brompton",
+        "sunderland",
+        "queens-park-rangers",
+        "reading",
+        "northampton-town",
+        "bristol-rovers",
+        "glossop-north-end",
+        "ardwick",
+        "coventry-city",
+        "crystal-palace",
+        "west-ham-united",
+        "rotherham-town",
+        "brighton-and-hove-albion",
+        "preston-north-end",
+        "newton-heath",
+        "blackpool",
+        "norwich-city",
+        "sheffield-wednesday",
+        "plymouth-argyle",
+        "barnsley",
+        "bradford-city",
+        "wolverhampton-wanderers",
+        "carlisle-united",
+        "brentford",
+        "oldham-athletic",
+        "leeds-city",
+        "chelsea",
+        "worksop-town",
+        "hastings-and-st-leonards",
+        "portsmouth"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs: 36 League clubs, 12 qualifiers from the fifth qualifying round and 16 exempt Southern League clubs. Exempt count 52 = 36 + 16 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+        ],
+        "notes": "1907-08: preliminary round Sat 1907-09-21, qualifying rounds 5 Oct, 19 Oct, 2 Nov, 23 Nov and 7 Dec (five; the fifth had 23 clubs, 12 qualified, Worksop Town had a bye). Round 1 proper Sat 1908-01-11: 36 League clubs, the 12 qualifiers (Glossop, Chesterfield and Oldham Athletic entered at the fifth qualifying round, with Woking, Rotherham Town, Carlisle United, Stockton, Coventry City, Hastings & St Leonards United, Northampton Town, New Brompton and Worksop Town) and 16 exempt Southern League clubs. Replays 15, 16 and 20 January; R2 02-01 (replays 5 and 10 Feb), R3 02-22 (replay 02-26), R4 03-07 (replay 03-11), SF 03-28, F 04-25."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1907-08.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+        "notes": "Placeholder opening rule carried from 1904-05. Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Mon 02 September 1907 and Wed 29 April 1908; the season opening and closing days are not printed on the pages read."
+      },
+      "closes": {
+        "onOrBefore": "04-29",
+        "weekday": "wednesday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+        "notes": "Last day: not printed; the date is the latest dated league match found (placeholder). Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Mon 02 September 1907 and Wed 29 April 1908; the season opening and closing days are not printed on the pages read."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+      ],
+      "notes": "R-535: both divisions on one calendar; midweek stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1904-05; real fixtures included 25 and 26 December matches, a reference fact only, D17). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup",
+          "notes": "Preliminary round played Saturday 1907-09-21 (Wikipedia 1907-08 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup",
+          "notes": "1907-08 FA Cup final: Wolverhampton Wanderers 3-1 Newcastle United, Crystal Palace Park, Sat 25 April 1908 (74,967; referee T. P. Campbell; Kenneth Hunt, George Hedley and Billy Harrison for Wolves, James Howie for Newcastle). Wolves were a Second Division club; a record thirteen First Division clubs lost to lower-division opponents. Semi-finals Sat 28 March 1908 (Newcastle United 6-0 Fulham at Anfield; Wolverhampton Wanderers 2-0 Southampton at Stamford Bridge)."
+        },
+        "properFrom": "01-11",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+        ],
+        "notes": "R-535: 1907-08: preliminary round Sat 1907-09-21, qualifying rounds 5 Oct, 19 Oct, 2 Nov, 23 Nov and 7 Dec (five; the fifth had 23 clubs, 12 qualified, Worksop Town had a bye). Round 1 proper Sat 1908-01-11: 36 League clubs, the 12 qualifiers (Glossop, Chesterfield and Oldham Athletic entered at the fifth qualifying round, with Woking, Rotherham Town, Carlisle United, Stockton, Coventry City, Hastings & St Leonards United, Northampton Town, New Brompton and Worksop Town) and 16 exempt Southern League clubs. Replays 15, 16 and 20 January; R2 02-01 (replays 5 and 10 Feb), R3 02-22 (replay 02-26), R4 03-07 (replay 03-11), SF 03-28, F 04-25. Rounds run two weeks apart (kept as a placeholder; printed gaps were three weeks after round 1); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-504: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
+  }
+}

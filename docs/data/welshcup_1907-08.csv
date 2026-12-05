@@ -1,0 +1,38 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,nantwich-town,rhyl-1900,2,0,,,https://www.rsssf.org/tablesw/wal1908.html
+R1,,chirk,wrexham-victoria,9,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R1,,brymbo-victoria,buckley-engineers,2,1,,,"https://www.rsssf.org/tablesw/wal1908.html;printed note: annulled, undersized pitch"
+R1,,aberystwyth-town,welshpool,8,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R1,,cardiff-corinthians,ton-pentre,,,,,https://www.rsssf.org/tablesw/wal1908.html;printed o/w (walkover); Ton Pentre advance
+R1,,llanbradach,barry-district,2,0,,,https://www.rsssf.org/tablesw/wal1908.html;printed note: Llanbradach disqualified for using ineligible player
+R1,,aberdare-athletic,merthyr-vale,1,2,,,https://www.rsssf.org/tablesw/wal1908.html
+R1,,cardiff-riverside,cwm-parc,3,12,,,https://www.rsssf.org/tablesw/wal1908.html
+R1r,,brymbo-victoria,buckley-engineers,0,3,,,https://www.rsssf.org/tablesw/wal1908.html
+R2,,nantwich-town,connahs-quay-shotton,1,3,,,https://www.rsssf.org/tablesw/wal1908.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+R2,,chirk,buckley-engineers,2,1,,,https://www.rsssf.org/tablesw/wal1908.html;printed note: also reported 1-0
+R2,,aberystwyth-town,newtown-north-end,7,0,,,https://www.rsssf.org/tablesw/wal1908.html
+R2,,llanidloes-united,llandrindod-wells-fc,,,,,https://www.rsssf.org/tablesw/wal1908.html;printed w/o (walkover); Llanidloes United advance
+R2,,wellington-town,wellington-st-georges,2,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R2,,barry-district,ton-pentre,1,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R2,,merthyr-vale,cwm-parc,5,3,,,https://www.rsssf.org/tablesw/wal1908.html
+R2r,,barry-district,ton-pentre,0,7,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,tranmere-rovers,chester,1,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,druids,whitchurch,1,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,aberystwyth-town,llanidloes-united,4,0,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,wellington-town,connahs-quay-shotton,2,3,,,https://www.rsssf.org/tablesw/wal1908.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+R3,,wrexham,bangor,5,0,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,chirk,oswestry-united,0,3,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,treharris,merthyr-vale,5,0,,,https://www.rsssf.org/tablesw/wal1908.html
+R3,,milford-haven-united,ton-pentre,0,1,,,https://www.rsssf.org/tablesw/wal1908.html
+R3r,,tranmere-rovers,chester,1,2,,,https://www.rsssf.org/tablesw/wal1908.html
+R3r,,druids,whitchurch,1,1,,,https://www.rsssf.org/tablesw/wal1908.html;printed note: both clubs refused to play extra time
+R3r2,,druids,whitchurch,3,1,,,https://www.rsssf.org/tablesw/wal1908.html
+QF,,oswestry-united,wrexham,2,2,,,https://www.rsssf.org/tablesw/wal1908.html
+QF,,aberystwyth-town,ton-pentre,2,1,,,https://www.rsssf.org/tablesw/wal1908.html
+QF,,treharris,connahs-quay-shotton,0,2,,,https://www.rsssf.org/tablesw/wal1908.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+QF,,druids,chester,1,6,,,https://www.rsssf.org/tablesw/wal1908.html
+QFr,,oswestry-united,wrexham,2,0,,,https://www.rsssf.org/tablesw/wal1908.html
+SF,,chester,aberystwyth-town,4,2,,Welshpool,https://www.rsssf.org/tablesw/wal1908.html
+SF,,connahs-quay-shotton,oswestry-united,2,2,,Wrexham,https://www.rsssf.org/tablesw/wal1908.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+SFr,,connahs-quay-shotton,oswestry-united,3,1,,Wrexham,https://www.rsssf.org/tablesw/wal1908.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+F,1908-04-20,chester,connahs-quay-shotton,3,1,8000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1908.html;attendance from the staged final event (List of Welsh Cup finals); RSSSF prints none;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)

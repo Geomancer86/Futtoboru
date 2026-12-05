@@ -1,0 +1,295 @@
+{
+  "id": "1922-23",
+  "name": "1922-23 Season",
+  "description": "Staged pack for the 1922-23 season: First Division (22 clubs), Second Division (22), Third Division North (20) and Third Division South (22), two clubs relegated from the First, two promoted from the Second and the Third champions promoted, re-election of the bottom two of each Third Division (start state stays 1888-89).",
+  "start": "1922-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+    "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1922-23",
+      "competition": "football-league",
+      "name": "1922-23 Football League First Division",
+      "participants": [
+        "liverpool",
+        "sunderland",
+        "huddersfield-town",
+        "newcastle-united",
+        "everton",
+        "aston-villa",
+        "west-bromwich-albion",
+        "ardwick",
+        "cardiff-city",
+        "sheffield-united",
+        "royal-arsenal",
+        "tottenham-hotspur",
+        "bolton-wanderers",
+        "blackburn-rovers",
+        "burnley",
+        "preston-north-end",
+        "small-heath",
+        "middlesbrough",
+        "chelsea",
+        "nottingham-forest",
+        "stoke",
+        "oldham-athletic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1922-23_first.csv; results in docs/data/results_1922-23_first.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1922-23",
+      "competition": "football-league-second",
+      "name": "1922-23 Football League Second Division",
+      "participants": [
+        "notts-county",
+        "west-ham-united",
+        "leicester-fosse",
+        "newton-heath",
+        "blackpool",
+        "bury",
+        "leeds-united",
+        "sheffield-wednesday",
+        "barnsley",
+        "fulham",
+        "southampton",
+        "hull-city",
+        "south-shields",
+        "derby-county",
+        "bradford-city",
+        "crystal-palace",
+        "burslem-port-vale",
+        "coventry-city",
+        "clapton-orient",
+        "stockport-county",
+        "rotherham-county",
+        "wolverhampton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1922-23_second.csv; results in docs/data/results_1922-23_second.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1922-23",
+      "competition": "football-league-third-north",
+      "name": "1922-23 Football League Third Division North",
+      "participants": [
+        "nelson",
+        "bradford-park-avenue",
+        "walsall",
+        "chesterfield-fc",
+        "wigan-borough",
+        "crewe-alexandra",
+        "halifax-town",
+        "accrington-stanley",
+        "darlington",
+        "wrexham",
+        "stalybridge-celtic",
+        "rochdale",
+        "lincoln-city",
+        "grimsby-town",
+        "hartlepools-united",
+        "tranmere-rovers",
+        "southport-central",
+        "barrow",
+        "ashington",
+        "durham-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1922-23_third_north.csv; results in docs/data/results_1922-23_third_north.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1922-23",
+      "competition": "football-league-third-south",
+      "name": "1922-23 Football League Third Division South",
+      "participants": [
+        "bristol-city",
+        "plymouth-argyle",
+        "swansea-town",
+        "brighton-and-hove-albion",
+        "luton-town",
+        "millwall-athletic",
+        "portsmouth",
+        "northampton-town",
+        "swindon-town",
+        "watford",
+        "queens-park-rangers",
+        "charlton-athletic",
+        "bristol-rovers",
+        "brentford",
+        "southend-united",
+        "new-brompton",
+        "merthyr-town",
+        "norwich-city",
+        "reading",
+        "exeter-city",
+        "aberdare-athletic",
+        "newport-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1922-23_third_south.csv; results in docs/data/results_1922-23_third_south.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Gillingham `new-brompton`, Millwall `millwall-athletic`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1922-23",
+      "competition": "fa-cup",
+      "name": "1922-23 FA Cup",
+      "participants": [
+        "bristol-city",
+        "wrexham",
+        "bury",
+        "luton-town",
+        "liverpool",
+        "royal-arsenal",
+        "south-shields",
+        "halifax-town",
+        "leicester-fosse",
+        "fulham",
+        "nottingham-forest",
+        "sheffield-united",
+        "aston-villa",
+        "blackburn-rovers",
+        "sheffield-wednesday",
+        "new-brighton",
+        "west-bromwich-albion",
+        "stalybridge-celtic",
+        "sunderland",
+        "burnley",
+        "derby-county",
+        "blackpool",
+        "everton",
+        "bradford-park-avenue",
+        "swindon-town",
+        "barnsley",
+        "newcastle-united",
+        "southampton",
+        "tottenham-hotspur",
+        "worksop-town",
+        "ardwick",
+        "charlton-athletic",
+        "queens-park-rangers",
+        "crystal-palace",
+        "portsmouth",
+        "leeds-united",
+        "brighton-and-hove-albion",
+        "corinthians",
+        "norwich-city",
+        "bolton-wanderers",
+        "plymouth-argyle",
+        "notts-county",
+        "bradford-city",
+        "newton-heath",
+        "hull-city",
+        "west-ham-united",
+        "clapton-orient",
+        "millwall-athletic",
+        "oldham-athletic",
+        "middlesbrough",
+        "chelsea",
+        "rotherham-county",
+        "huddersfield-town",
+        "small-heath",
+        "blyth-spartans",
+        "stoke",
+        "cardiff-city",
+        "watford",
+        "merthyr-town",
+        "wolverhampton-wanderers",
+        "aberdare-athletic",
+        "preston-north-end",
+        "wigan-borough",
+        "bath-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 8,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs (Wikipedia: the 12 qualifiers and 41 of the 44 First and Second Division clubs joined in round 1, the rest being Third Division sides). Exempt count 52 = 64 minus the 12 qualifiers; the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup"
+        ],
+        "notes": "1922-23: two preliminary rounds (Sat 9 and 23 September 1922) and six qualifying rounds (7 and 21 Oct, 4 and 18 Nov, 2 and 16 Dec 1922). Round 1 proper Sat 13 January 1923: 41 of the 44 First and Second Division clubs joined the 12 lower-league clubs from the qualifying rounds, with nine Third Division South sides and one Third Division North side to bring the number to 64 (the page prints these counts). Replays Wed 17 January (also 15, 18, 22 and 23 January: Nottingham Forest v Sheffield United needed three replays); R2 Sat 3 Feb (replays 7-8 Feb), R3 Sat 24 Feb (replays 28 Feb), R4 Sat 10 March (replays 14 and 19 March: Southampton v West Ham United needed two), SF Sat 24 March, F Sat 28 April 1923 (the first final at Wembley)."
+      }
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+        "notes": "Placeholder opening rule (first Saturday of September). The league results of this lane are undated and the Wikipedia page prints no first or last day."
+      },
+      "closes": {
+        "onOrBefore": "04-29",
+        "weekday": "saturday",
+        "confidence": "placeholder",
+        "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+        "notes": "Last day not printed in the sources read (the FA Cup final day is 04-28); placeholder."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+      ],
+      "notes": "R-565: four divisions on one calendar; no match dates read for the League, so the rule is a placeholder carried from 1911-12 (midweek stays the 1888-89 Wednesday)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup",
+          "notes": "Extra preliminary round Saturday 9 September 1922 (Wikipedia calendar); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-28",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup",
+          "notes": "1922-23 FA Cup final: Bolton Wanderers 2-0 West Ham United, Wembley Stadium, London, Sat 28 April 1923 (126,047 official); Jack 2 minutes, Jack Smith 53 minutes; referee D. H. Asson. Semi-finals Sat 24 March 1923: Bolton Wanderers 1-0 Sheffield United at Old Trafford, Manchester; West Ham United 5-2 Derby County at Stamford Bridge, London."
+        },
+        "properFrom": "01-13",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup"
+        ],
+        "notes": "R-565: 1922-23: two preliminary rounds (Sat 9 and 23 September 1922) and six qualifying rounds (7 and 21 Oct, 4 and 18 Nov, 2 and 16 Dec 1922). Round 1 proper Sat 13 January 1923: 41 of the 44 First and Second Division clubs joined the 12 lower-league clubs from the qualifying rounds, with nine Third Division South sides and one Third Division North side to bring the number to 64 (the page prints these counts). Replays Wed 17 January (also 15, 18, 22 and 23 January: Nottingham Forest v Sheffield United needed three replays); R2 Sat 3 Feb (replays 7-8 Feb), R3 Sat 24 Feb (replays 28 Feb), R4 Sat 10 March (replays 14 and 19 March: Southampton v West Ham United needed two), SF Sat 24 March, F Sat 28 April 1923 (the first final at Wembley)."
+      }
+    ],
+    "notes": "R-538: calendar rules of 1911-12 from the dates on the Wikipedia pages read."
+  }
+}

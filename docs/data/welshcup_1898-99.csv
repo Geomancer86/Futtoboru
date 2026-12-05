@@ -1,0 +1,33 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,portmadoc,bangor,2,5,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,holywell,carnarvon-ironopolis,0,3,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,rhyl-united,llandudno-swifts,3,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,chirk,rhos-eagle-wanderers,7,0,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,oswestry-united,llanidloes,13,0,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,newport,aberystwyth-town,1,0,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,ironbridge,knighton,6,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,wem,welshpool,3,1,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,barry-dock,builth,4,1,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,blaina-town,aberdare-athletic,1,7,,,https://www.rsssf.org/tablesw/wal1899.html
+R1,,rogerstone,rhayader,,,,,https://www.rsssf.org/tablesw/wal1899.html;printed w/o (walkover); Rogerstone advance
+R2,,bangor,carnarvon-ironopolis,3,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R2,,rhyl-united,flint,2,0,,,https://www.rsssf.org/tablesw/wal1899.html
+R2,,mold-town,chirk,0,5,,,https://www.rsssf.org/tablesw/wal1899.html
+R2,,caergwrle-wanderers,buckley-victoria,1,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R2,,oswestry-united,ironbridge,6,1,,,https://www.rsssf.org/tablesw/wal1899.html
+R2,,newport,wem,,,,,https://www.rsssf.org/tablesw/wal1899.html;printed w/o (walkover); Newport advance
+R2,,brecon,rogerstone,,,,,https://www.rsssf.org/tablesw/wal1899.html;printed o/w (walkover); Rogerstone advance
+R2,,barry-dock,aberdare-athletic,3,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R3,,bangor,rhyl-united,1,1,,,https://www.rsssf.org/tablesw/wal1899.html;Rhyl disqualified for using an ineligible player
+R3,,buckley-victoria,chirk,1,2,,,https://www.rsssf.org/tablesw/wal1899.html
+R3,,newport,oswestry-united,1,4,,,https://www.rsssf.org/tablesw/wal1899.html
+R3,,rogerstone,barry-dock,2,1,,,https://www.rsssf.org/tablesw/wal1899.html;Rogerstone withdrew after protest
+QF,,newtown,wellington-town-1892,,,,,https://www.rsssf.org/tablesw/wal1899.html;printed w/o (walkover); Newtown advance
+QF,,oswestry-united,chirk,2,2,,,https://www.rsssf.org/tablesw/wal1899.html
+QF,,wrexham,barry-dock,7,1,,,https://www.rsssf.org/tablesw/wal1899.html
+QF,,druids,bangor,5,2,,,https://www.rsssf.org/tablesw/wal1899.html
+QFr,,oswestry-united,chirk,1,2,,,https://www.rsssf.org/tablesw/wal1899.html;after extra time
+SF,,wrexham,chirk,1,0,"Wynnstay Park, Ruabon",,https://www.rsssf.org/tablesw/wal1899.html
+SF,,druids,newtown,4,0,Oswestry United,,https://www.rsssf.org/tablesw/wal1899.html
+F,1899-04-11,wrexham,druids,2,2,4000,Chirk,https://www.rsssf.org/tablesw/wal1899.html
+Fr,1899-04-15,wrexham,druids,0,1,3500,Chirk,https://www.rsssf.org/tablesw/wal1899.html

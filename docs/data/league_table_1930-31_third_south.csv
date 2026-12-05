@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1930-31,1,notts-county,42,24,11,7,97,46,59,champions; promoted,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,2,crystal-palace,42,22,7,13,107,71,51,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,3,brentford,42,22,6,14,90,64,50,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,4,brighton-and-hove-albion,42,17,15,10,68,53,49,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,5,southend-united,42,22,5,15,76,60,49,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,6,northampton-town,42,18,12,12,77,59,48,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,7,luton-town,42,19,8,15,76,51,46,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,8,queens-park-rangers,42,20,3,19,82,75,43,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,9,fulham,42,18,7,17,77,75,43,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,10,afc-bournemouth,42,15,13,14,72,73,43,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,11,torquay-united,42,17,9,16,80,84,43,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,12,swindon-town,42,18,6,18,89,94,42,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,13,exeter-city,42,17,8,17,84,90,42,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,14,coventry-city,42,16,9,17,75,65,41,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,15,bristol-rovers,42,16,8,18,75,92,40,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,16,new-brompton,42,14,10,18,61,76,38,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,17,walsall,42,14,9,19,78,95,37,transferred to Third Division North,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,18,watford,42,14,7,21,72,75,35,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,19,clapton-orient,42,14,7,21,63,91,35,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,20,thames-afc,42,13,8,21,54,93,34,,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,21,newport-county,42,11,6,25,69,111,28,failed re-election; demoted,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League
+1930-31,22,norwich-city,42,10,8,24,47,76,28,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League

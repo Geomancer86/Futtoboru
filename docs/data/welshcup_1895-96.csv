@@ -1,36 +1,36 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R1,1895-10-19,flint,westminster-rovers,0,1,,Flint,https://www.rsssf.org/tablesw/wal1896.html;Division 1
-R1,1895-10-19,llandudno-swifts,bangor,2,3,,Llandudno,https://www.rsssf.org/tablesw/wal1896.html;Division 1; aet
-R1,1895-10-19,mold-red-stars,carnarvon-ironopolis,1,3,,Mold,https://www.rsssf.org/tablesw/wal1896.html;Division 1
-R1,1895-10-12,market-drayton,wellington-town-1892,1,1,,Market Drayton,https://www.rsssf.org/tablesw/wal1896.html;Division 2; replayed
-R1,1895-10-19,rhos,wellington-st-georges,0,3,,Rhosllanerchrugog,https://www.rsssf.org/tablesw/wal1896.html;Division 2
-R1,1895-10-19,ironbridge,druids,2,1,,Ironbridge,https://www.rsssf.org/tablesw/wal1896.html;Division 2; Ironbridge disqualified for using unregistered players; Druids advanced
-R1,1895-10-19,wrockwardine-wood,rhostyllen-victoria,2,0,,Wrockwardine,https://www.rsssf.org/tablesw/wal1896.html;Division 2
-R1r,1895-10-19,wellington-town-1892,market-drayton,3,1,,Wellington,https://www.rsssf.org/tablesw/wal1896.html;Division 2
-R1,1895-10-19,oswestry-united,llanidloes,3,0,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html;Division 3
-R1,1895-10-19,aberdare-1889,cardiff,,,,Aberdare,https://www.rsssf.org/tablesw/wal1896.html;Division 4; walkover Cardiff scratched
-R1,1895-10-19,builth,rhayader,1,2,,Builth,https://www.rsssf.org/tablesw/wal1896.html;Division 4
-R1,1895-10-19,rogerstone-1895,hereford,0,4,,Rogerstone,https://www.rsssf.org/tablesw/wal1896.html;Division 4
-R2,1895-11-16,westminster-rovers,carnarvon-ironopolis,,,,Wrexham,https://www.rsssf.org/tablesw/wal1896.html;Division 1; walkover Carnarvon scratched
-R2,1895-11-16,druids,wrockwardine-wood,7,1,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1896.html;Division 2; also reported 7-0
-R2,1895-11-16,wellington-st-georges,wellington-town-1892,6,2,,Wellington,https://www.rsssf.org/tablesw/wal1896.html;Division 2; Town protested but no replay appears to have taken place
-R2,1895-11-16,oswestry-united,portmadoc,,,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html;Division 3; walkover Portmadoc scratched
-R2,1895-11-16,whitchurch-1892,aberystwyth-town,3,4,,Whitchurch,https://www.rsssf.org/tablesw/wal1896.html;Division 3
-R2,1895-11-16,hereford,rhayader,,,,Hereford,https://www.rsssf.org/tablesw/wal1896.html;Division 4; walkover Rhayader scratched
-R3,1895-12-07,bangor,westminster-rovers,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1896.html;Division 1; replayed
-R3,1895-12-07,druids,wellington-st-georges,2,2,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1896.html;Division 2; replayed
-R3,1895-12-07,oswestry-united,aberystwyth-town,3,4,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html;Division 3
-R3,1895-12-07,aberdare-1889,hereford,2,4,,"Ynys Ground, Aberdare",https://www.rsssf.org/tablesw/wal1896.html;Division 4
-R3r,1895-12-14,westminster-rovers,bangor,1,3,,"Salisbury Park, Wrexham",https://www.rsssf.org/tablesw/wal1896.html;Division 1
-R3r,1895-12-14,wellington-st-georges,druids,3,0,,"St George's Ground, Wellington",https://www.rsssf.org/tablesw/wal1896.html;Division 2; annulled
-R3r2,1896-01-01,druids,wellington-st-georges,0,1,,Shrewsbury,https://www.rsssf.org/tablesw/wal1896.html
-R4,1896-01-11,bangor,wellington-st-georges,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1896.html;replayed
+R1,1895-10-19,flint,westminster-rovers,0,1,,Flint,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-19,llandudno-swifts,bangor,2,3,,Llandudno,https://www.rsssf.org/tablesw/wal1896.html;after extra time
+R1,1895-10-19,mold-red-stars,carnarvon-ironopolis,1,3,,Mold,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-12,market-drayton,wellington-town-1892,1,1,,Market Drayton,https://www.rsssf.org/tablesw/wal1896.html
+R1r,1895-10-19,wellington-town-1892,market-drayton,3,1,,Wellington,https://www.rsssf.org/tablesw/wal1896.html;replay
+R1,1895-10-19,rhos,wellington-st-georges,0,3,,Rhosllanerchrugog,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-19,ironbridge,druids,2,1,,Ironbridge,https://www.rsssf.org/tablesw/wal1896.html;Ironbridge disqualified for using unregistered players; Druids advanced
+R1,1895-10-19,wrockwardine-wood,rhostyllen-victoria,2,0,,Wrockwardine,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-19,oswestry-united,llanidloes,3,0,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-19,aberdare-1889,cardiff,,,,Aberdare,https://www.rsssf.org/tablesw/wal1896.html;walkover Cardiff scratched
+R1,1895-10-19,builth,rhayader,1,2,,Builth,https://www.rsssf.org/tablesw/wal1896.html
+R1,1895-10-19,rogerstone,hereford,0,4,,Rogerstone,https://www.rsssf.org/tablesw/wal1896.html
+R2,1895-11-16,westminster-rovers,carnarvon-ironopolis,,,,Wrexham,https://www.rsssf.org/tablesw/wal1896.html;walkover Carnarvon scratched
+R2,1895-11-16,druids,wrockwardine-wood,7,1,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1896.html;also reported as 7-0
+R2,1895-11-16,wellington-st-georges,wellington-town-1892,6,2,,Wellington,"https://www.rsssf.org/tablesw/wal1896.html;Town protested, no replay appears to have been played"
+R2,1895-11-16,oswestry-united,portmadoc,,,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html;walkover Portmadoc scratched
+R2,1895-11-16,whitchurch-1892,aberystwyth-town,3,4,,Whitchurch,https://www.rsssf.org/tablesw/wal1896.html
+R2,1895-11-16,hereford,rhayader,,,,Hereford,https://www.rsssf.org/tablesw/wal1896.html;walkover Rhayader scratched
+R3,1895-12-07,bangor,westminster-rovers,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1896.html
+R3r,1895-12-14,westminster-rovers,bangor,1,3,,"Salisbury Park, Wrexham",https://www.rsssf.org/tablesw/wal1896.html;replay
+R3,1895-12-07,druids,wellington-st-georges,2,2,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1896.html
+R3r,1895-12-14,wellington-st-georges,druids,3,0,,"St George's Ground, Wellington",https://www.rsssf.org/tablesw/wal1896.html;replay; annulled
+R3r2,1896-01-01,druids,wellington-st-georges,0,1,,Shrewsbury,https://www.rsssf.org/tablesw/wal1896.html;second replay
+R3,1895-12-07,oswestry-united,aberystwyth-town,3,4,,Oswestry,https://www.rsssf.org/tablesw/wal1896.html
+R3,1895-12-07,aberdare-1889,hereford,2,4,,"Ynys Ground, Aberdare",https://www.rsssf.org/tablesw/wal1896.html
+R4,1896-01-11,bangor,wellington-st-georges,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1896.html
 R4,1896-01-11,brymbo-institute,aberystwyth-town,2,3,,Brymbo,https://www.rsssf.org/tablesw/wal1896.html
-R4,1896-01-11,hereford,newtown,0,0,,Hereford,https://www.rsssf.org/tablesw/wal1896.html;replayed
-R4,1896-01-11,wrexham,chirk,4,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html;printed Racecourse Gound
-R4r,1896-01-18,newtown,hereford,3,1,,"The Cunnings, Newtown",https://www.rsssf.org/tablesw/wal1896.html
-R4r,1896-01-18,wellington-st-georges,bangor,0,4,,Wellington,https://www.rsssf.org/tablesw/wal1896.html
-SF,1896-02-08,newtown,bangor,1,1,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html;replayed
+R4,1896-01-11,hereford,newtown,0,0,,Hereford,https://www.rsssf.org/tablesw/wal1896.html
+R4,1896-01-11,wrexham,chirk,4,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html
+R4r,1896-01-18,newtown,hereford,3,1,,"The Cunnings, Newtown",https://www.rsssf.org/tablesw/wal1896.html;replay
+R4r,1896-01-18,wellington-st-georges,bangor,0,4,,Wellington,https://www.rsssf.org/tablesw/wal1896.html;replay
+SF,1896-02-08,newtown,bangor,1,1,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html
+SFr,1896-02-22,bangor,newtown,3,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html;replay
 SF,1896-03-14,wrexham,aberystwyth-town,1,0,,Welshpool,https://www.rsssf.org/tablesw/wal1896.html
-SFr,1896-02-22,bangor,newtown,3,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1896.html
-F,1896-04-06,bangor,wrexham,3,1,,Llandudno,https://www.rsssf.org/tablesw/wal1896.html;Easter Monday
+F,1896-04-06,bangor,wrexham,3,1,7000,"Council Field, Llandudno",https://www.rsssf.org/tablesw/wal1896.html;Easter Monday; crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals

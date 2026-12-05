@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931-32,1,lincoln-city,40,26,5,9,106,47,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,2,south-shields,40,25,7,8,94,48,57,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,3,chester,40,21,8,11,78,60,50,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,4,tranmere-rovers,40,19,11,10,107,58,49,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,5,barrow,40,24,1,15,86,59,49,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,6,crewe-alexandra,40,21,6,13,95,66,48,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,7,southport-central,40,18,10,12,58,53,46,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,8,hull-city,40,20,5,15,82,53,45,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,9,york-city,40,18,7,15,76,81,43,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,10,wrexham,40,18,7,15,64,69,43,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,11,darlington,40,17,4,19,66,69,38,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,12,stockport-county,40,13,11,16,55,53,37,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,13,hartlepools-united,40,16,5,19,78,100,37,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,14,accrington-stanley,40,15,6,19,75,80,36,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,15,doncaster-rovers,40,16,4,20,59,80,36,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,16,walsall,40,16,3,21,57,85,35,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,17,halifax-town,40,13,8,19,61,87,34,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,18,carlisle-united,40,11,11,18,64,79,33,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,19,rotherham-united,40,14,4,22,63,72,32,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,20,new-brighton,40,8,8,24,38,76,24,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,21,rochdale,40,4,3,33,48,135,11,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,22,wigan-borough,0,0,0,0,0,0,0,resigned; record expunged,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League

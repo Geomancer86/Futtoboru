@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1910-11,1,west-bromwich-albion,38,22,9,7,67,41,53,champions; promoted,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,2,bolton-wanderers,38,21,9,8,69,40,51,promoted,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,3,chelsea,38,20,9,9,71,35,49,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,4,clapton-orient,38,19,7,12,44,35,45,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,5,hull-city,38,14,16,8,55,39,44,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,6,derby-county,38,17,8,13,73,52,42,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,7,blackpool,38,16,10,12,49,38,42,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,8,burnley,38,13,15,10,45,45,41,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,9,wolverhampton-wanderers,38,15,8,15,51,52,38,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,10,fulham,38,15,7,16,52,48,37,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,11,leeds-city,38,15,7,16,58,56,37,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,12,bradford-park-avenue,38,14,9,15,53,55,37,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,13,huddersfield-town,38,13,8,17,57,58,34,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,14,glossop-north-end,38,13,8,17,48,62,34,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,15,leicester-fosse,38,14,5,19,52,62,33,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,16,small-heath,38,12,8,18,42,64,32,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,17,stockport-county,38,11,8,19,47,79,30,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,18,gainsborough-trinity,38,9,11,18,37,55,29,,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,19,barnsley,38,7,14,17,52,62,28,re-elected,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League
+1910-11,20,lincoln-city,38,7,10,21,28,72,24,failed re-election,SRC:https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League

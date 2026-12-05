@@ -1,0 +1,37 @@
+# R-570 research (PACK D): Scottish League and Cup 1922-23 to 1924-25, Welsh Cup 1919-20 to 1924-25
+
+Branch `ws/R-R-570`, 2026-12-04. Files in `docs/data/`: `scottish_results_<s>.csv` (Division One 1922-23, 1923-24, 1924-25: 380 rows each), `scottish_results_1923-24_third.csv` (Division Three, 240 rows), `scottishcup_<s>.csv` (76, 83, 78 rows), `welshcup_<s>.csv` 1919-20 to 1924-25 (72, 118, 123, 101, 115, 77 rows). Staged: `clubs.json` (128 printed-name placeholders: 9 Scottish, 119 Welsh/border), `era/events.json` (3 Scottish table events), `proposed/staging_corrections.json` (25 rows). Tests `test_r570_*` in `tools/data/test_pack_ready.py`.
+
+## Scottish League (Wikipedia season pages, summarising fetch tool over `action=raw`; cells and table rows read as template lines)
+- Division One grids rebuilt in code against the printed tables. 1922-23 and 1923-24: all 20 rows reproduce (P38; GF = GA 937 and 1,070). 1924-25: 15 rows reproduce; the printed rows of St Mirren, Dundee, Heart of Midlothian, St Johnstone and Queen's Park differ from the page's own grid by one result each (the 20 cells between those five clubs were re-read in a second fetch of the raw lines and match the grid; printed GF = GA 1,178 and the grid also balances). Grid kept, gaps listed in the test.
+- Division Two: no results grid on any of the three pages (table only), so no `_second.csv`; tables checked in code (20 clubs, 38 games each, W = L; GF = GA 1,049 and 1,132). 1923-24 prints GF 1,066 and GA 1,064 (re-read in the raw wikitext, same values; kept as printed).
+- Division Three: 1923-24 has a grid (16 clubs, 240 matches; reproduces all 16 rows). 1924-25: table only; Dumbarton Harp resigned after 17 matches and their record was expunged (no row), Dykehead v Brechin City was not played (29 games each). Both seasons are in the table events.
+- Division Two 1922-23 markup (read through the fetch summary): points adjustments of -2 for St Johnstone, Cowdenbeath and St Bernard's (the table event gives W/D/L/goals and Pts before the adjustment, and says so); the relegation marker sits on East Stirlingshire (19th) while the text says Arbroath finished bottom.
+- Dates were not added to the grids (the R-568 Celtic/Rangers date pages were not read this batch); `date` blank.
+- Ids: staged ids (`clydebank` = the 1914 club, `dundee-united` for Dundee Hibernian from 1923, `mid-annandale`, `brechin-city`).
+
+## Scottish Cup (RSSSF scotcuphistfull.html, summarising fetch tool at offset 225000)
+- Method of R-568: round header dates are never a tie's date; own "(date)" columns are used; semi-final, replay and final dates, venues and crowds from the Wikipedia season pages (1923, 1924, 1925 pages agree with the RSSSF headers and with the staged final events), with the source column saying so.
+- 1922-23 final: RSSSF prints "11 march 1923"; Wikipedia and the staged final event print 31 March 1923 (Hampden Park, 82,000). The 31 March date is used and the row notes the RSSSF header. A re-fetch of the RSSSF header confirmed "11 march".
+- 1923-24 quarter-final: RSSSF prints Hibernian v Partick Thistle (2-2, 1-1 aet, 2-1 at Celtic Park); the staged final event's note says "Hibernian beat Kilmarnock 2-2, 1-1, 2-1": a correction row appends the RSSSF reading (Kilmarnock lost to Ayr United in round 2).
+- 1924-25: two first-round rows carry a "(*)" mark the page does not explain; kept in the row note. "(19 mrt)" on one 1923-24 second quarter-final replay is read as 19 March (RSSSF uses Dutch month abbreviations here).
+- All ties are decided and every winner is in the next round (32+16+8+4+2+1 ties); the 1919-22 breaks of R-568 do not occur.
+
+## Welsh Cup (RSSSF wal1920 to wal1925 = seasons 1919-20 to 1924-25)
+- Method of R-547. Round codes: `RP0` special/extra preliminary, `RP1`, `RP2`, `RP3` preliminary rounds, `RQ1`/`RQ2`/`RQ3`/`RQ5`/`RQ6` qualifying rounds (1923-24, 1924-25; the 1924-25 page prints only the 3rd, 5th and 6th qualifying rounds, the others and "4th qualifying" and "Round 1" are marked "not used"), `RX` extra round, `R1` to `R6`, `QF`, `SF`, `F`, `r`/`r2`/`r3` replays. Byes have no row. Walkovers: blank score, note "printed w/o / o/w (walkover)". Abandoned ties with no kept result: blank score. Page notes deciding a tie ("disqualified", "won protest", "withdrew", "retired", "?!") are quoted on the row with `advance=<id>`.
+- Final dates (RSSSF): 21 Apr 1920; 16 Apr and replay 28 Apr 1921; 4 May 1922; 3 May 1923; 30 Apr and replay 1 May 1924; 29 Apr 1925. Corrections dating the six staged final events by the deciding match (`old` copied by script). The 1923-24 draw's crowd is 4,000 on RSSSF, 4,500 in the staged note (noted).
+- Checked in code: winner of every tie appears in the next printed round (any later round after a "byes" line) and the loser does not; breaks kept as printed and noted on rows: 1919-20 Builth Wells (replay win) absent from round 2 where Llandrindod Wells play; 1921-22 Montgomery, Buckley United; 1922-23 Holyhead (replay win) absent while Rhyl continue, Bangor v Denbigh drawn twice with no further match; 1923-24 Oakdale (replay win over Rhymney, who play the next round), Colwyn Bay Swifts, Swansea Amateurs v Llanbradach (replay printed Swansea 3-1, Llanbradach play round 1).
+- Typos or short names read as the club by progression (note on the row): 1920-21 Wellington Town (for Wellington St George), Powell's (Powell's Athletic), Barmouth Comrades (Barmouth), Holyhead Railway Institute (Holyhead); 1921-22 Porth Athletic (Porth), Bangor (Bangor Athletic); 1923-24 Builth (Builth Wells), Aberystwyth (Aberystwyth Town); 1924-25 Rhayader Central Wales (Rhayader), Buckley (Buckley Athletic), Llandudno (Llandudno FC). Spelling slips mapped without a note: Exclusham/Esclusham (Eclusham White Star), Abertriwr, Shrewsbuty, Rhymncy, Rhwiderin, Conwyy, Barry Twon, Bridsgend/Beridgend, New Tradegar, Corseinon (Gorseinon), Penmenmawr, Mlford, Llanwrst, Cmwparc, Hirwaen, Ystayfera, Whitechurch, Mid Rondda/Mid Rhonda, Dolgelly/Dolgelley (Dolgellau).
+- Ids: R-547 precedents (`rhyl-1900`, `aberdare-athletic` for printed Aberdare, `llanelli` for Llanelly, `eclusham-white-star`, `llandudno-fc`, `llanidloes` for Llanidloes Town); `cwm-parc` and `llandrindod-wells-fc` linked by exact name; not tied (kept separate): Barry v Barry Town, Bridgend v Bridgend Town, Bangor Railway/Institute v Bangor Town, Colwyn Bay (staged `colwyn-bay-fc` says Colwyn Bay United from 1907) v printed Colwyn Bay, Aberaman v Aberaman Athletic, Wellington St George (staged `wellington-st-georges` is St George's near Oakengates), Oswestry Town. 118 slugs had no record: printed-name placeholders (country from the printed town only for Oswestry, Oakengates, Dawley: England).
+
+## Next
+1. Scottish League 1925-26 onward (Division One grids; Division Three grid 1924-25 not printed); Division One dates from the Celtic and Rangers season pages.
+2. Welsh Cup 1925-26 onward; Southern League Welsh Section 1920-21 tables.
+3. Club pages for the Welsh placeholders (Tylorstown, Cwmparc, Pengam, Aber Valley, Merthyr YMCA, Penrhyn Quarry, Llanfairfechan).
+
+## Fold (R-570, 2026-12-04)
+- `incoming/R-570/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 128 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

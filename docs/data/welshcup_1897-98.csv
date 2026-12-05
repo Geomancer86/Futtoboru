@@ -1,34 +1,34 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R1,,rhyl-amateurs,holywell,,,,,"https://www.rsssf.org/tablesw/wal1898.html;Division 1; printed o/w, walkover; Holywell plays round 2 (page contradiction); Rhyl Town had a bye"
-R1,,carnarvon-ironopolis,portmadoc,8,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1
-R1,,bangor,llandudno-swifts,1,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1
-R1,,mold,caergwrle-wanderers,2,5,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2; Flint had a bye
-R1,,druids,buckley-town,3,1,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2
-R1,,brymbo-institute,chirk,0,3,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2
-R1,,market-drayton,wrockwardine-wood,2,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 3; Wem had a bye
-R1,,wellington-town-1892,ironbridge,3,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 3
-R1,,newport,welshpool-united,5,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 3
-R1,,swansea-association,aberdare-1889,6,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 4; awarded to Aberdare after protest but Swansea Association win printed 6-0 and Aberdare play round 2; Towyn Rovers and Builth had byes
-R1,,aberystwyth-town,llanidloes,7,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 4
-R2,,holywell,carnarvon-ironopolis,3,3,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1
-R2,,rhyl-town,bangor,4,1,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1
-R2r,,holywell,carnarvon-ironopolis,0,3,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1
-R2,,flint,caergwrle-wanderers,2,1,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2
-R2,,chirk,druids,0,1,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2
-R2,,wellington-town-1892,market-drayton,,,,,"https://www.rsssf.org/tablesw/wal1898.html;Division 3; walkover, Wellington Town first named"
-R2,,wem,newport,2,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 3
-R2,,builth,towyn-rovers,6,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 4
-R2,,aberdare-1889,aberystwyth-town,1,3,,,https://www.rsssf.org/tablesw/wal1898.html;Division 4
-R3,,carnarvon-ironopolis,rhyl-town,3,1,,,https://www.rsssf.org/tablesw/wal1898.html;Division 1; Rhyl Town plays the quarter-final (page contradiction)
-R3,,druids,flint,6,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 2
-R3,,wem,wellington-town-1892,1,5,,,https://www.rsssf.org/tablesw/wal1898.html;Division 3
-R3,,aberystwyth-town,builth,7,0,,,https://www.rsssf.org/tablesw/wal1898.html;Division 4
-R4,,oswestry-united,newtown,2,1,,,"https://www.rsssf.org/tablesw/wal1898.html;quarter-final; Newtown progressed per the page, result probably a misprint for 1-2"
-R4,,wrexham,rhyl-town,2,1,,,https://www.rsssf.org/tablesw/wal1898.html;quarter-final
-R4,,knighton,druids,0,2,,,https://www.rsssf.org/tablesw/wal1898.html;quarter-final
-R4,,aberystwyth-town,wellington-town-1892,1,2,,,https://www.rsssf.org/tablesw/wal1898.html;quarter-final
+R1,,rhyl-amateurs,holywell,,,,,https://www.rsssf.org/tablesw/wal1898.html;printed 'o/w' (walkover); Holywell play the second round
+R1,,carnarvon-ironopolis,portmadoc,8,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,bangor,llandudno-swifts,1,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,mold,caergwrle-wanderers,2,5,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,druids,buckley-town,3,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,brymbo-institute,chirk,0,3,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,market-drayton,wrockwardine-wood,2,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,wellington-town-1892,ironbridge,3,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,newport,welshpool-united,5,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R1,,swansea-association,aberdare-1889,6,0,,,https://www.rsssf.org/tablesw/wal1898.html;awarded to Aberdare after protest
+R1,,aberystwyth-town,llanidloes,7,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,holywell,carnarvon-ironopolis,3,3,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,rhyl-town,bangor,4,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,flint,caergwrle-wanderers,2,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,chirk,druids,0,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,wellington-town-1892,market-drayton,,,,,https://www.rsssf.org/tablesw/wal1898.html;walkover
+R2,,wem,newport,2,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,builth,towyn-rovers,6,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R2,,aberdare-1889,aberystwyth-town,1,3,,,https://www.rsssf.org/tablesw/wal1898.html
+R2r,,holywell,carnarvon-ironopolis,0,3,,,https://www.rsssf.org/tablesw/wal1898.html;replay
+R3,,carnarvon-ironopolis,rhyl-town,3,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R3,,druids,flint,6,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R3,,wem,wellington-town-1892,1,5,,,https://www.rsssf.org/tablesw/wal1898.html
+R3,,aberystwyth-town,builth,7,0,,,https://www.rsssf.org/tablesw/wal1898.html
+R4,,oswestry-united,newtown,2,1,,,https://www.rsssf.org/tablesw/wal1898.html;Newtown progressed; the result is probably a misprint for 1-2 (printed note)
+R4,,wrexham,rhyl-town,2,1,,,https://www.rsssf.org/tablesw/wal1898.html
+R4,,knighton,druids,0,2,,,https://www.rsssf.org/tablesw/wal1898.html
+R4,,aberystwyth-town,wellington-town-1892,1,2,,,https://www.rsssf.org/tablesw/wal1898.html
 SF,,wellington-town-1892,druids,0,0,,Oswestry,https://www.rsssf.org/tablesw/wal1898.html
-SFr,,wellington-town-1892,druids,0,1,,Oswestry,https://www.rsssf.org/tablesw/wal1898.html
 SF,,wrexham,newtown,2,1,,Welshpool,https://www.rsssf.org/tablesw/wal1898.html
-F,1898-04-10,wrexham,druids,1,1,,Oswestry,https://www.rsssf.org/tablesw/wal1898.html
-Fr,1898-04-30,wrexham,druids,1,2,,Oswestry,https://www.rsssf.org/tablesw/wal1898.html
+SFr,,wellington-town-1892,druids,0,1,,Oswestry,https://www.rsssf.org/tablesw/wal1898.html;replay
+F,1898-04-10,wrexham,druids,1,1,4500,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1898.html;crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals
+Fr,1898-04-30,wrexham,druids,1,2,1500,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1898.html;replay; crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals

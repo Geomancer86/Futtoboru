@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,welshpool,aberystwyth-town,2,2,,,https://www.rsssf.org/tablesw/wal1905.html
+R1,,ebbw-vale,treharris,1,0,,,https://www.rsssf.org/tablesw/wal1905.html
+R1,,rogerstone,hafod,3,2,,,https://www.rsssf.org/tablesw/wal1905.html
+R1r,,welshpool,aberystwyth-town,0,2,,,https://www.rsssf.org/tablesw/wal1905.html
+R2,,newtown,aberystwyth-town,,,,,https://www.rsssf.org/tablesw/wal1905.html;printed o/w (walkover); Aberystwyth Town advance
+R2,,ebbw-vale,rogerstone,2,2,,,https://www.rsssf.org/tablesw/wal1905.html
+R2r,,rogerstone,ebbw-vale,,,,,"https://www.rsssf.org/tablesw/wal1905.html;printed ""bt"" (beat), no score; Rogerstone won"
+R3,,rhyl-1900,colwyn-bay-fc,3,1,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,llandudno-fc,bangor,2,4,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,wrexham,chester,2,0,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,druids,broughton-united,4,0,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,wellington-town,aberystwyth-town,4,1,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,chirk,oswestry-united,1,3,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,knighton,llandrindod-wells-fc,1,0,,,https://www.rsssf.org/tablesw/wal1905.html
+R3,,aberdare-athletic,rogerstone,2,0,,,https://www.rsssf.org/tablesw/wal1905.html
+QF,,rhyl-1900,bangor,1,0,,,https://www.rsssf.org/tablesw/wal1905.html
+QF,,druids,oswestry-united,0,2,,,https://www.rsssf.org/tablesw/wal1905.html
+QF,,wrexham,wellington-town,3,0,,,https://www.rsssf.org/tablesw/wal1905.html
+QF,,aberdare-athletic,knighton,8,0,,,https://www.rsssf.org/tablesw/wal1905.html
+SF,,rhyl-1900,aberdare-athletic,1,3,Oswestry United,,https://www.rsssf.org/tablesw/wal1905.html
+SF,,wrexham,oswestry-united,1,0,Chirk,,https://www.rsssf.org/tablesw/wal1905.html
+F,1905-04-24,wrexham,aberdare-athletic,3,0,6191,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1905.html

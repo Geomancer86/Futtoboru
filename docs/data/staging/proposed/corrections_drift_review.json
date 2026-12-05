@@ -1,0 +1,1111 @@
+{
+  "_comment": "PM 2026-12-04: corrections marked applied=true whose value is NOT in people.json and that no later row reverses. Restoring all 107 made 12 squad ages implausible (-115, 81...), so the people values were reset on purpose for at least some (likely split same-name ids: -2/-3/-5). Not restored. Review each: restore only where the man at that id is the man the correction source names; else mark the row superseded.",
+  "rows": [
+    {
+      "id": "james-weir-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "james-weir-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1865-01-10",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "harry-marshall-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1872-11-24",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+        "https://www.wikidata.org/wiki/Q16901171"
+      ],
+      "correction_notes": "R-34: Henry James Hall Marshall, St Bernard's 1891-92 (the London Hearts page of 16 May 1892 and 1891-92 pages). Same man as harry-marshall-1865 (Hearts 1892). R-97 Wikidata: Harry Marshall (Q16901171"
+    },
+    {
+      "id": "harry-marshall-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+        "https://www.wikidata.org/wiki/Q16901171"
+      ],
+      "correction_notes": "R-34: birth from his Wikipedia page R-97 Wikidata: Harry Marshall (Q16901171), club celtic"
+    },
+    {
+      "id": "geordie-anderson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1870-04-16",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geordie_Anderson"
+      ],
+      "correction_notes": "George Horsley Anderson, born Edinburgh (Scottish); Leith Athletic 1889-92, Blackburn 1892-96."
+    },
+    {
+      "id": "george-alexander-bowman-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1872-06-27",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+      ],
+      "correction_notes": "Born Montrose; Montrose, Third Lanark, Scotland."
+    },
+    {
+      "id": "george-alexander-bowman-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "james-cleland-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1869-10-07",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+      ],
+      "correction_notes": "Third Lanark category member; page gives birth only (the St Bernard's james-cleland-1865-2 is not shown to be him)."
+    },
+    {
+      "id": "alex-king-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1871-07-27",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+      ],
+      "correction_notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)')."
+    },
+    {
+      "id": "alex-king-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+      ],
+      "correction_notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)')."
+    },
+    {
+      "id": "richard-boyle-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1869-09-24",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      ],
+      "correction_notes": "R-44 (Wikipedia player category + extract): Wikipedia Dickie Boyle (Richard Boyle), Scottish; Everton 1890s."
+    },
+    {
+      "id": "richard-boyle-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      ],
+      "correction_notes": "Country as stated on the Wikipedia page."
+    },
+    {
+      "id": "jeremiah-reynolds-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1867-04-15",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
+      ],
+      "correction_notes": "R-44 (Wikipedia player category + extract): Jeremiah Reynolds, Celtic category."
+    },
+    {
+      "id": "robert-houston-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1877-01-09",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Houston"
+      ],
+      "correction_notes": "R-59: matched to the Wikipedia page by surname, first name and the Hearts player category / extract (Bob_Houston), never by name alone."
+    },
+    {
+      "id": "robert-houston-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Houston"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "thomas-henry-atherton-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1879-01-08",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_Atherton"
+      ],
+      "correction_notes": "R-59: matched to the Wikipedia page by surname, first name and the Partick Thistle player category / extract (Tommy_Atherton), never by name alone."
+    },
+    {
+      "id": "thomas-henry-atherton-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_Atherton"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "thomas-henry-atherton-1865-2",
+      "field": "country",
+      "current": "scotland",
+      "correction_new": "england",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_Atherton"
+      ],
+      "correction_notes": "R-59: the page gives the nationality."
+    },
+    {
+      "id": "willie-wardrope-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1874-09-09",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Willie_Wardrope"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Middlesbrough, Newcastle United); intro extract only, birthplace in the note where stated."
+    },
+    {
+      "id": "alex-raisbeck-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-12-26",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_Raisbeck",
+        "https://www.wikidata.org/wiki/Q436725"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Hibernian, Stoke end of 1897-98, Liverpool 1898-1909); intro extract only, birthplace in the note where stated. R-97 Wikidat"
+    },
+    {
+      "id": "alex-raisbeck-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_Raisbeck",
+        "https://www.wikidata.org/wiki/Q436725"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Hibernian, Stoke end of 1897-98, Liverpool 1898-1909); intro extract only, birthplace in the note where stated. R-97 Wikidat"
+    },
+    {
+      "id": "bob-birkett-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1874-11-17",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Birket",
+        "https://www.wikidata.org/wiki/Q4931837"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: Wikipedia p"
+    },
+    {
+      "id": "bob-birkett-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Birket",
+        "https://www.wikidata.org/wiki/Q4931837",
+        "https://query.wikidata.org/"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Liverpool (no appearances), Blackpool 1896-1906); intro extract only, birthplace in the note where stated. R-90: sourced bir"
+    },
+    {
+      "id": "tom-robertson-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Robertson_(footballer,_born_1877)",
+        "https://en.wikipedia.org/wiki/Tommy_Robertson"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Stoke, Liverpool, Southampton); intro extract only, birthplace in the note where stated. R-90: sourced birth (Wikipedia/Wiki"
+    },
+    {
+      "id": "fred-priest-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1875-07-24",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fred_Priest"
+      ],
+      "correction_notes": "R-71: Wikipedia player-category page match by surname, first name and club (Sheffield United; 1899 and 1902 FA Cup winner); intro extract only, birthplace in the note where stated."
+    },
+    {
+      "id": "steve-smith-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1874-01-14",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; born Abbots Bromley, Staffordshire"
+    },
+    {
+      "id": "joe-bache-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-02-08",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Bache",
+        "https://www.wikidata.org/wiki/Q2314274"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only"
+    },
+    {
+      "id": "joe-bache-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Bache",
+        "https://www.wikidata.org/wiki/Q2314274",
+        "https://www.lfchistory.net/games/4158",
+        "https://www.lfchistory.net/games/4101",
+        "https://www.lfchistory.net/games/4191",
+        "https://www.lfchistory.net/games/4207",
+        "https://www.lfchistory.net/games/4248",
+        "https://www.lfchistory.net/games/4260"
+      ],
+      "correction_notes": "R-81: sourced birth R-517: printed with his full name at aston-villa in 1902-03 on the cited lfchistory.net game page R-520: printed with his full name at aston-villa in 1900-01; aston-villa in 1903-0"
+    },
+    {
+      "id": "billy-brawn-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-08-01",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Billy_Brawn",
+        "https://www.wikidata.org/wiki/Q4912265"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q49122"
+    },
+    {
+      "id": "john-joyce-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1877-06-26",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Joyce_(footballer)",
+        "https://www.wikidata.org/wiki/Q6242302"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; Southampton category; extract names no clubs R-553: birth from Wikidata full P54 stat"
+    },
+    {
+      "id": "alf-common-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-05-25",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alf_Common",
+        "https://www.wikidata.org/wiki/Q2463992"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; Sunderland, Middlesbrough on extract; Sheffield United category R-553: birth fro"
+    },
+    {
+      "id": "willie-foulke-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1874-04-12",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only"
+    },
+    {
+      "id": "jack-darroch-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1871-01-28",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Johnny_Darroch"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only; Wednesday category; the same page is in the Bury category (see dedupe, probab"
+    },
+    {
+      "id": "tommy-davidson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1873-04-30",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
+        "https://www.wikidata.org/wiki/Q20807304"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only R-521: Wikidata P54 statement lists bury (exact name Tommy Davidson); birth as printed on Wik"
+    },
+    {
+      "id": "tommy-davidson-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+      ],
+      "correction_notes": "R-81: nationality stated on the page"
+    },
+    {
+      "id": "johnny-may-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-04-15",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+      ],
+      "correction_notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; Abercorn, Derby, Rangers, Morton; staged England"
+    },
+    {
+      "id": "johnny-may-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+      ],
+      "correction_notes": "R-81: nationality stated on the page"
+    },
+    {
+      "id": "john-mctavish-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1885-06-07",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+      ],
+      "correction_notes": "R-85: Birth 1885-06-07 per https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885) (John Kay McTavish, Falkirk)."
+    },
+    {
+      "id": "john-mctavish-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [],
+      "correction_notes": "R-85: sourced birth"
+    },
+    {
+      "id": "jimmy-low-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1894-03-09",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)"
+      ],
+      "correction_notes": "R-88: Birth 1894-03-09 per https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)."
+    },
+    {
+      "id": "jimmy-low-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [],
+      "correction_notes": "R-88: sourced birth"
+    },
+    {
+      "id": "john-anderson-1865-4",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1881",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+      ],
+      "correction_notes": "R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk)."
+    },
+    {
+      "id": "robert-templeton-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-03-29",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+      ],
+      "correction_notes": "R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham)."
+    },
+    {
+      "id": "robert-templeton-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [],
+      "correction_notes": "R-88: sourced birth"
+    },
+    {
+      "id": "alec-craig-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886-04-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+      ],
+      "correction_notes": "R-88: Birth 1886-04-02 per https://en.wikipedia.org/wiki/Alex_Craig_(footballer) (born Ireland per the page; page names Rangers, Greenock Morton)."
+    },
+    {
+      "id": "alec-craig-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [],
+      "correction_notes": "R-88: sourced birth"
+    },
+    {
+      "id": "bert-morley-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1882-10-01",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bert_Morley"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (grimsby-town); birth from the linked Wikidata item (precision kept: day); birthplace Sheffield."
+    },
+    {
+      "id": "bob-crompton-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1879-09-26",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Crompton",
+        "https://www.wikidata.org/wiki/Q676318"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (blackburn-rovers); birth from the linked Wikidata item (precision kept: day); birthplace Blackburn. R-521: Wikidata P54 statement lists blac"
+    },
+    {
+      "id": "charlie-roberts-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1883-04-06",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charlie_Roberts_(footballer)",
+        "https://www.wikidata.org/wiki/Q2916117"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (newton-heath); birth from the linked Wikidata item (precision kept: day); birthplace Darlington. R-553: birth from Wikidata full P54 stateme"
+    },
+    {
+      "id": "fred-blackburn-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-07-20",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fred_Blackburn_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (blackburn-rovers); birth from the linked Wikidata item (precision kept: day); birthplace Blackburn."
+    },
+    {
+      "id": "george-thompson-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Thompson_(footballer,_born_1884)",
+        "https://www.wikidata.org/wiki/Q5545180"
+      ],
+      "correction_notes": "R-90: sourced birth (Wikipedia/Wikidata), see the born row. R-713: birth now sourced (Wikidata), placeholder -> unverified"
+    },
+    {
+      "id": "jack-hall-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1883-07-03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1883)",
+        "https://www.wikidata.org/wiki/Q10407953"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (stoke); birth from the linked Wikidata item (precision kept: day); birthplace Hucknall. R-553: birth from Wikidata full P54 statement (club "
+    },
+    {
+      "id": "jack-sharp-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-02-15",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Sharp"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (everton); birth from the linked Wikidata item (precision kept: day); birthplace Hereford."
+    },
+    {
+      "id": "jack-sharp-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Sharp"
+      ],
+      "correction_notes": "R-90: sourced birth (Wikipedia/Wikidata), see the born row."
+    },
+    {
+      "id": "jimmy-ashcroft-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-09-12",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jimmy_Ashcroft",
+        "https://www.wikidata.org/wiki/Q1380045"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (royal-arsenal); birth from the linked Wikidata item (precision kept: day); birthplace Liverpool. R-553: birth from Wikidata full P54 stateme"
+    },
+    {
+      "id": "jimmy-watson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1877-10-04",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)",
+        "https://www.wikidata.org/wiki/Q6201523"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (sunderland); birth from the linked Wikidata item (precision kept: day); birthplace Motherwell. R-553: birth from Wikidata full P54 statement"
+    },
+    {
+      "id": "jimmy-sharp-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-10-11",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jimmy_Sharp",
+        "https://www.wikidata.org/wiki/Q10408230"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (royal-arsenal); birth from the linked Wikidata item (precision kept: day); birthplace Alyth. R-553: birth from Wikidata full P54 statement ("
+    },
+    {
+      "id": "lot-jones-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1882-06-28",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lot_Jones"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (ardwick); birth from the linked Wikidata item (precision kept: day); birthplace Chirk."
+    },
+    {
+      "id": "tim-coleman-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1881-10-26",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tim_Coleman",
+        "https://www.wikidata.org/wiki/Q681023"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (royal-arsenal); birth from the linked Wikidata item (precision kept: day); birthplace Kettering. R-553: birth from Wikidata full P54 stateme"
+    },
+    {
+      "id": "andy-davidson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-02-24",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (middlesbrough); birth from the linked Wikidata item (precision kept: day); birthplace Auchinleck."
+    },
+    {
+      "id": "jimmy-bradley-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1881-05-05",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Bradley_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (liverpool); birth from the linked Wikidata item (precision kept: day); birthplace Goldenhill."
+    },
+    {
+      "id": "jimmy-blair-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1883-08-08",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Blair_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (ardwick); birth from the linked Wikidata item (precision kept: day); birthplace Dumfries."
+    },
+    {
+      "id": "jimmy-blair-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Blair_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia page; born Dumfries; Wikidata sport-country/birthplace."
+    },
+    {
+      "id": "billy-maxwell-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1876-09-21",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia player page matched by exact name and club (bristol-city); birth from the linked Wikidata item (precision kept: day); birthplace Arbroath."
+    },
+    {
+      "id": "billy-maxwell-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+      ],
+      "correction_notes": "R-90: Wikipedia page; born Arbroath; Wikidata sport-country/birthplace."
+    },
+    {
+      "id": "billy-leech-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1875-07-15",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Billy_Leech",
+        "https://www.wikidata.org/wiki/Q4912890"
+      ],
+      "correction_notes": "R-97 Wikidata: Billy Leech (Q4912890), club burslem-port-vale R-553: birth from Wikidata full P54 statement (club Leicester City F.C.) of item Q4912890; Wikidata label equals the staged name."
+    },
+    {
+      "id": "john-fraser-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1876-11-10",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+      ],
+      "correction_notes": "R-97 Wikidata: John Fraser (Q6234045), club st-mirren"
+    },
+    {
+      "id": "charles-sagar-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-03-28",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charlie_Sagar"
+      ],
+      "correction_notes": "R-97 Wikidata: Charlie Sagar (Q1811696), club bury"
+    },
+    {
+      "id": "hugh-wilson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1869-03-18",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hughie_Wilson"
+      ],
+      "correction_notes": "R-97 Wikidata: Hughie Wilson (Q4470054), club third-lanark"
+    },
+    {
+      "id": "alex-hall-1865-2",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-12-03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_Hall_(footballer,_born_1880)"
+      ],
+      "correction_notes": "R-97 Wikidata: Alexander Hall (Q522801), club st-bernards"
+    },
+    {
+      "id": "alex-hall-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_Hall_(footballer,_born_1880)"
+      ],
+      "correction_notes": "R-97 Wikidata: Alexander Hall (Q522801), club st-bernards"
+    },
+    {
+      "id": "jimmy-turnbull-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1884-05-23",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jimmy_Turnbull"
+      ],
+      "correction_notes": "R-97 Wikidata: Jimmy Turnbull (Q3436786), club newton-heath"
+    },
+    {
+      "id": "jimmy-turnbull-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jimmy_Turnbull"
+      ],
+      "correction_notes": "birthplace in scotland per Wikidata"
+    },
+    {
+      "id": "joe-smith-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886-06-17",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Smith_(footballer,_born_1886)"
+      ],
+      "correction_notes": "R-97 Wikidata: Joe Smith (Q6212405), club hull-city"
+    },
+    {
+      "id": "danny-steel-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1884-05-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Danny_Steel",
+        "https://www.wikidata.org/wiki/Q5220850"
+      ],
+      "correction_notes": "R-97 Wikidata: Danny Steel (Q5220850), club tottenham-hotspur R-557: birth from Wikidata full P54 statement (club Leyton Orient F.C.) of item Q5220850; Wikidata label equals the staged name; age plaus"
+    },
+    {
+      "id": "danny-steel-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Danny_Steel"
+      ],
+      "correction_notes": "birthplace in scotland per Wikidata"
+    },
+    {
+      "id": "fred-pentland-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1883-07-29",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fred_Pentland",
+        "https://www.wikidata.org/wiki/Q2476354"
+      ],
+      "correction_notes": "R-97 Wikidata: Fred Pentland (Q2476354), club queens-park-rangers R-553: birth from Wikidata full P54 statement (club Middlesbrough F.C.) of item Q2476354; Wikidata label equals the staged name."
+    },
+    {
+      "id": "george-waddell-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1888-11-29",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Waddell_(footballer)"
+      ],
+      "correction_notes": "R-97 Wikidata: George Waddell (Q5545788), club rangers"
+    },
+    {
+      "id": "george-waddell-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Waddell_(footballer)"
+      ],
+      "correction_notes": "R-97 Wikidata: George Waddell (Q5545788), club rangers"
+    },
+    {
+      "id": "john-hunter-1865-5",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1878-04-06",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+      ],
+      "correction_notes": "R-97 Wikidata: John Hunter (Q3181793), club clyde"
+    },
+    {
+      "id": "john-hunter-1865-5",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+      ],
+      "correction_notes": "R-97 Wikidata: John Hunter (Q3181793), club clyde"
+    },
+    {
+      "id": "frank-thompson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1885-10-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Thompson_(footballer)",
+        "https://www.wikidata.org/wiki/Q5489944"
+      ],
+      "correction_notes": "R-97 Wikidata: Frank Thompson (Q5489944), club bradford-city R-553: birth from Wikidata full P54 statement (club Bradford City A.F.C.) of item Q5489944; Wikidata label equals the staged name."
+    },
+    {
+      "id": "frank-thompson-1865",
+      "field": "country",
+      "current": "england",
+      "correction_new": "ireland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Thompson_(footballer)"
+      ],
+      "correction_notes": "birthplace in ireland per Wikidata"
+    },
+    {
+      "id": "andrew-aitken-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1877-04-27",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andy_Aitken_(footballer,_born_1877)"
+      ],
+      "correction_notes": "R-97 Wikidata: Andy Aitken (Q4760346), club dundee"
+    },
+    {
+      "id": "george-reid-1865-3",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1882-01-30",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geordie_Reid"
+      ],
+      "correction_notes": "R-97 Wikidata: Geordie Reid (Q20877246), club clyde"
+    },
+    {
+      "id": "george-reid-1865-3",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geordie_Reid"
+      ],
+      "correction_notes": "R-97 Wikidata: Geordie Reid (Q20877246), club clyde"
+    },
+    {
+      "id": "charlie-thomson-1865-2",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1878)",
+        "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1910)"
+      ],
+      "correction_notes": "R-97 Wikidata: Charles Bellany Thomson (Q5075522), club sunderland R-126: birth now sourced."
+    },
+    {
+      "id": "charlie-thomson-1865-2",
+      "field": "country",
+      "current": "england",
+      "correction_new": "scotland",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1878)",
+        "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1910)"
+      ],
+      "correction_notes": "birthplace in scotland per Wikidata R-126: nationality from the same page."
+    },
+    {
+      "id": "stan-fazackerley-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1891-10-03",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7597627",
+        "https://en.wikipedia.org/wiki/Stan_Fazackerley"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "stan-fazackerley-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7597627",
+        "https://en.wikipedia.org/wiki/Stan_Fazackerley"
+      ],
+      "correction_notes": ""
+    },
+    {
+      "id": "james-mcconnell-1865",
+      "field": "born",
+      "current": "1865-01-01",
+      "correction_new": "2004-09-13",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_McConnell_(footballer,_born_2004)",
+        "https://query.wikidata.org/sparql"
+      ],
+      "correction_notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-09-13 (day precision)."
+    },
+    {
+      "id": "james-mcconnell-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_McConnell_(footballer,_born_2004)",
+        "https://query.wikidata.org/sparql"
+      ],
+      "correction_notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+    },
+    {
+      "id": "james-wright-1865",
+      "field": "born",
+      "current": "1865-01-01",
+      "correction_new": "2004-12-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Wright_(footballer)",
+        "https://query.wikidata.org/sparql"
+      ],
+      "correction_notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-12-02 (day precision)."
+    },
+    {
+      "id": "james-wright-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Wright_(footballer)",
+        "https://query.wikidata.org/sparql"
+      ],
+      "correction_notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+    },
+    {
+      "id": "james-wright-1865",
+      "field": "country",
+      "current": "ireland",
+      "correction_new": "england",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Wright_(footballer)",
+        "https://query.wikidata.org/sparql"
+      ],
+      "correction_notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+    },
+    {
+      "id": "joe-dorrington-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season",
+        "https://www.lfchistory.net/games/4222"
+      ],
+      "correction_notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page"
+    },
+    {
+      "id": "edward-threlfall-1865",
+      "field": "confidence",
+      "current": "placeholder",
+      "correction_new": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Blackpool_F.C._season",
+        "https://www.lfchistory.net/games/4235"
+      ],
+      "correction_notes": "R-508: printed with his full name at blackpool in 1900-01 on the cited page R-517: printed with his full name at blackpool in 1904-05 on the cited lfchistory.net game page"
+    },
+    {
+      "id": "harry-linacre-nottingham-forest-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1880-06-20",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Linacre",
+        "https://www.wikidata.org/wiki/Q10484465"
+      ],
+      "correction_notes": "R-521: Wikidata P54 statement lists nottingham-forest (exact name Harry Linacre); birth as printed on Wikidata/Wikipedia. R-553: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) of"
+    },
+    {
+      "id": "danny-shea-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1887-11-06",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5220817"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) of item Q5220817; Wikidata label equals the staged name. R-713: Wikidata P54 statement blackburn-rovers 1913-1920 (full state"
+    },
+    {
+      "id": "peter-quinn-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1892-12-03",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7176494"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Blackpool F.C.) of item Q7176494; Wikidata label equals the staged name."
+    },
+    {
+      "id": "ted-vizard-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1889-06-07",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q869503"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) of item Q869503; Wikidata label equals the staged name. R-713: Wikidata P54 statement bolton-wanderers 1910-1931 (full statem"
+    },
+    {
+      "id": "max-woosnam-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1892-09-06",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1894347"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Chelsea F.C.) of item Q1894347; Wikidata label equals the staged name. R-713: Wikidata P54 statement ardwick 1919-1925 (full statement, exact label "
+    },
+    {
+      "id": "harry-leonard-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886-07-01",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5670563"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Derby County F.C.) of item Q5670563; Wikidata label equals the staged name."
+    },
+    {
+      "id": "tommy-mayson-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886-12-08",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7819663"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Grimsby Town F.C.) of item Q7819663; Wikidata label equals the staged name. R-713: Wikidata P54 statement everton 1919-1920 (full statement, exact l"
+    },
+    {
+      "id": "john-mcdonald-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q6247639"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Liverpool F.C.) of item Q6247639; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01)."
+    },
+    {
+      "id": "billy-halligan-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1886-02-18",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q10493196"
+      ],
+      "correction_notes": "R-553: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) of item Q10493196; Wikidata label equals the staged name. R-713: Wikidata P54 statement preston-north-end 1919-1920 (f"
+    },
+    {
+      "id": "billy-hibbert-1865",
+      "field": "born",
+      "current": "1865",
+      "correction_new": "1884-09-21",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q10418209"
+      ],
+      "correction_notes": "R-557: birth from Wikidata full P54 statement (club Newcastle United F.C.) of item Q10418209; Wikidata label equals the staged name; age plausible (15-45) in every squad season of the id."
+    }
+  ]
+}

@@ -161,7 +161,6 @@
       "harry-devey-1864",
       "john-baird-1865",
       "lewis-campbell-1864",
-      "dennis-hodgetts-1865",
       "w-harper-1872"
     ],
     "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
@@ -237,7 +236,7 @@
       "alexander-barbour-1862",
       "james-mcnee-1865",
       "harry-gardiner-1865",
-      "jimmy-munro-1865",
+      "jimmy-munro-1870",
       "handel-bentley-1865",
       "david-mcfetteridge-1865",
       "john-somerville-1865",
@@ -266,7 +265,7 @@
       "david-wykes-1867",
       "charles-booth-1865",
       "jim-burleigh-1869",
-      "george-swift-1865",
+      "george-swift-1870",
       "billy-heath-1865-2",
       "charles-baker-1870",
       "will-devey-1866",
@@ -308,7 +307,7 @@
       "harry-walkerdine-1870",
       "jack-hendry-1865",
       "andrew-mcgregor-1865",
-      "archie-osborne-1868",
+      "archie-osborne-1869",
       "charlie-bramley-1865"
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Abrahams (1891-1892). Items: https://www.wikidata.org/wiki/Q6128345 R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Harry Walkerdine (1889-1893); Jack Hendry (1890-1896); Andrew McGregor (1890-1893); Archie Osborne (1890-1894); Charlie Bramley (1891-1898). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Andrew_McGregor, https://en.wikipedia.org/wiki/Archie_Osborne, https://en.wikipedia.org/wiki/Charlie_Bramley, https://en.wikipedia.org/wiki/Harry_Walkerdine, https://en.wikipedia.org/wiki/Jack_Hendry_(footballer,_born_1867)."
@@ -367,7 +366,7 @@
     "ground": "racecourse-ground",
     "players": [
       "jack-robinson-1870",
-      "john-cox-1867",
+      "john-cox-1870",
       "archie-goodall-1865",
       "john-goodall-1863",
       "steve-bloomer-1874",
@@ -512,7 +511,7 @@
     "ground": "north-road",
     "players": [
       "john-clements-1864",
-      "bob-donaldson-1865",
+      "bob-donaldson-1868",
       "alf-edge-1865",
       "arthur-henrys-1865",
       "billy-hood-1873",
@@ -592,7 +591,7 @@
       "william-douglas-1865",
       "john-milne-1865",
       "david-robson-1865",
-      "david-weir-1865",
+      "davie-weir-1863",
       "danny-whittle-1865",
       "alec-boggie-1865",
       "joe-baker-1865",
@@ -991,7 +990,7 @@
   {
     "club": "bootle",
     "players": [
-      "smart-arridge-1865",
+      "smart-arridge-1872",
       "william-hughes-1865",
       "andrew-watson-1856"
     ],
@@ -1031,13 +1030,12 @@
       "michael-whitham-1867",
       "fred-davies-1865",
       "samuel-dobson-1865",
-      "harry-lilley-1868",
       "will-lilley-1865",
       "ned-stringer-1865",
       "sandy-wallace-1865",
       "bob-cain-1866",
       "billy-hendry-1865",
-      "harry-hammond-1865",
+      "harry-hammond-1868",
       "charlie-howlett-1865",
       "john-drummond-1865"
     ],
@@ -1045,7 +1043,7 @@
     "ground": "bramall-lane",
     "moves": [
       {
-        "person": "harry-hammond-1865",
+        "person": "harry-hammond-1868",
         "from": "everton",
         "to": "sheffield-united",
         "date": "1891",
@@ -1075,7 +1073,7 @@
       "john-mcvicker-1868",
       "george-perrins-1873",
       "joe-wilson-1865",
-      "jimmy-whitehouse-1865-2"
+      "james-whitehouse-1865"
     ],
     "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. McVicker 1891 (then Accrington); Harrison 1891-92 per his infobox (also given as 1886-); Perrins until 1892. Club finished bottom, lost two points for two ineligible players at Walsall. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/John_McVicker, https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer), https://en.wikipedia.org/wiki/George_Perrins ALL-00: Joe Wilson, Birmingham St George's 1891-92 (https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1861)); Jimmy Whitehouse 1890-92 (Wikidata Q6201561)."
   },
@@ -1237,7 +1235,7 @@
       "andrew-baird-1866",
       "william-lambie-1873",
       "james-hamilton-1869",
-      "bob-smellie-1865",
+      "robert-smellie-1867",
       "john-gillespie-1865-2",
       "tom-robertson-1865-3",
       "david-stewart-1865",
@@ -1315,10 +1313,13 @@
   {
     "club": "burslem-port-vale",
     "players": [
-      "john-nash-1865"
+      "john-nash-1865",
+      "frank-mcginnes-port-vale-1865",
+      "billy-reynolds-port-vale-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
-    "ground": "athletic-ground-cobridge"
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Frank McGinnes (1889-92), Billy Reynolds (1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
   },
   {
     "club": "doncaster-rovers",

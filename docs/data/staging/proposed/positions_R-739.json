@@ -1,0 +1,173 @@
+{
+  "_comment": "R-739: position from the man's own en.wikipedia article (infobox), only where the article holds the staged club with a year RANGE covering the season, the name ties, and the birth agrees (or staged is the 1865 placeholder, noted). Raw wikitext read through the fetch tool. FB/RB/LB -> full-back, HB/wing half/centre half -> half-back, inside forward -> forward. Confidence low (career-long). Spot-check before promotion.",
+  "rows": [
+    {
+      "person": "jack-yates-1861",
+      "nameAsPrinted": "Jack Yates",
+      "club": "burnley",
+      "season": "1892-93",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Jack_Yates_(footballer,_born_1861)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Burnley 1888-1893"
+    },
+    {
+      "person": "george-kinsey-1866",
+      "nameAsPrinted": "George Kinsey",
+      "club": "wolverhampton-wanderers",
+      "season": "1892-93",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/George_Kinsey",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Wolverhampton Wanderers 1891-1893"
+    },
+    {
+      "person": "jack-robinson-1870",
+      "nameAsPrinted": "Jack Robinson",
+      "club": "derby-county",
+      "season": "1892-93",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Derby County 1891-1897"
+    },
+    {
+      "person": "jack-robinson-1870",
+      "nameAsPrinted": "Jack Robinson",
+      "club": "derby-county",
+      "season": "1893-94",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Derby County 1891-1897"
+    },
+    {
+      "person": "john-b-kirkham-1869",
+      "nameAsPrinted": "John B. Kirkham",
+      "club": "accrington",
+      "season": "1892-93",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/John_B._Kirkham",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Accrington 1888-1893"
+    },
+    {
+      "person": "jonty-entwistle-1868",
+      "nameAsPrinted": "Jonty Entwistle",
+      "club": "darwen",
+      "season": "1892-93",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Jonty_Entwistle",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Darwen 1890-1894; birth Q3 1868"
+    },
+    {
+      "person": "jonty-entwistle-1868",
+      "nameAsPrinted": "Jonty Entwistle",
+      "club": "darwen",
+      "season": "1893-94",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Jonty_Entwistle",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Darwen 1890-1894; birth Q3 1868"
+    },
+    {
+      "person": "robert-crone-1870",
+      "nameAsPrinted": "Robert Crone",
+      "club": "west-bromwich-albion",
+      "season": "1892-93",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Crone",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: West Bromwich Albion 1891-1894"
+    },
+    {
+      "person": "robert-crone-1870",
+      "nameAsPrinted": "Robert Crone",
+      "club": "west-bromwich-albion",
+      "season": "1893-94",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Crone",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: West Bromwich Albion 1891-1894"
+    },
+    {
+      "person": "jimmy-munro-1870",
+      "nameAsPrinted": "Jimmy Munro",
+      "club": "burton-swifts",
+      "season": "1893-94",
+      "position": "forward",
+      "printedAs": "Inside Forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Burton Swifts 1893-1895"
+    },
+    {
+      "person": "walter-hobson-rotherham-town-1865",
+      "nameAsPrinted": "Walter Hobson",
+      "club": "rotherham-town",
+      "season": "1893-94",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Walter_Hobson",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Rotherham Town 1893-1895; article has no birth date, staged 1865 is the placeholder"
+    },
+    {
+      "person": "david-howat-1865",
+      "nameAsPrinted": "David Howat",
+      "club": "royal-arsenal",
+      "season": "1893-94",
+      "position": "half-back",
+      "printedAs": "Halfback",
+      "source": "https://en.wikipedia.org/wiki/David_Howat",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Arsenal 1889-1896 (Royal/Woolwich Arsenal)"
+    },
+    {
+      "person": "thomas-farnall-1865",
+      "nameAsPrinted": "Thomas Farnall",
+      "club": "small-heath",
+      "season": "1893-94",
+      "position": "half-back",
+      "printedAs": "Wing half",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Farnall",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Small Heath 1893-1897"
+    },
+    {
+      "person": "ezekiel-johnston-1871",
+      "nameAsPrinted": "Ezekiel Johnston",
+      "club": "burnley",
+      "season": "1893-94",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Ezekiel_Johnston",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox); article club years cover the season: Burnley 1893-1895; birth year 1871"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,derry-hibernians,bright-stars,,,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup;walkover advanced: Derry Hibernians (bold in source)
+R1,,distillery,cliftonville,0,1,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R1,,freebooters,dundalk,10,0,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R1,,glentoran,belfast-celtic,0,3,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R1,,richmond-rovers,dublin-university,,,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup;walkover advanced: Richmond Rovers (bold in source)
+R1,,st-columbs-court,st-columbs-hall-celtic,1,8,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R1,,tritonville,bohemians,2,5,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R2,,bohemians,linfield,1,4,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R2,,cliftonville,derry-hibernians,4,1,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R2,,st-columbs-hall-celtic,shelbourne,,,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup;walkover advanced: Derry Celtic (bold in source)
+R2,,freebooters,richmond-rovers,3,1,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+R2,,north-end,belfast-celtic,,,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup;walkover advanced: Celtic (bold in source)
+QF,,cliftonville,belfast-celtic,2,0,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup;replay ordered after a protest
+QFr,,cliftonville,belfast-celtic,4,2,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+SF,,cliftonville,st-columbs-hall-celtic,3,1,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+SF,,freebooters,linfield,2,1,,,https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
+F,1901-04-13,cliftonville,freebooters,1,0,5500,"Grosvenor Park, Belfast",https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup
