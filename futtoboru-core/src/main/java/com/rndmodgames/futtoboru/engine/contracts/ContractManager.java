@@ -860,6 +860,39 @@ public class ContractManager {
     }
 
     /**
+     * FOUND-DIV3: a club that joins a league founded during the game without men in the data (a founder of a later
+     * pack) signs them by the rule every club short of men follows at the rollover ({@link #fillSquads}): while it
+     * has fewer than its band's minimum or cannot field a 2-3-5, the best free agent of the line it lacks, else a
+     * local man, engaged for {@code season}. The player's club alike (it has no men to propose from). Seeded by
+     * season, club and man.
+     *
+     * @return how many men were signed
+     */
+    public static int fillFoundingClub(SaveGame g, Club club, int season, LocalDate day, RandomSource root) {
+        if (g == null || club == null || root == null) {
+            return 0;
+        }
+        ContractBand band = bandOf(g, club, season);
+        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+        java.util.Map<Player, Club> none = new IdentityHashMap<>();
+        ClubJudges judges = ClubJudges.of(g, club, root);
+        int signed = 0;
+        int locals = 0;
+        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
+            Position.Line line = shortLine(club.getPlayers());
+            Player p = bestFreeAgent(g, line, club, none, judges);
+            if (p != null) {
+                removeSame(g.getFreeAgents(), p);
+            } else {
+                p = localMan(g, club, season, locals++, day, root);
+            }
+            sign(g, club, p, band, season, start, root);
+            signed++;
+        }
+        return signed;
+    }
+
+    /**
      * BUG-12: the men the committee would sign for the player's club, picked as it picks for any club but not signed:
      * they stay in the free-agent pool, held by {@link SaveGame#getProposedSignings()} until the player answers.
      */
@@ -1092,7 +1125,12 @@ public class ContractManager {
 
     /** A local man answering the club's advertisement: generated, 18-29, of the club's country, no position yet */
     private Player localMan(SaveGame g, Club club, int season, int n, LocalDate day) {
-        RandomSource rng = random().fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
+        return localMan(g, club, season, n, day, random());
+    }
+
+    /** The same local man from the game's root random source (FOUND-DIV3: static, for a founding club). */
+    private static Player localMan(SaveGame g, Club club, int season, int n, LocalDate day, RandomSource root) {
+        RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {

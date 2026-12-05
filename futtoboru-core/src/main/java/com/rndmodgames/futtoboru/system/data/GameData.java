@@ -285,7 +285,9 @@ public class GameData {
                 "reElectionUntil", "int", "annualMeetingAfterDays", "int", "annualMeetingConfidence",
                 "enum:confidence", "level", "int", "country", "ref:country", "authority", "str",
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
-                "founded", "datetime", "founders", "refs:club");
+                "founded", "datetime", "founders", "refs:club",
+                // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
+                "replaces", "ref:competition");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",
@@ -794,7 +796,8 @@ public class GameData {
             participants.addAll(e.refs("participants"));
         }
         for (DataRecord c : all(COMPETITION)) {
-            if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)) {
+            if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
+                    && !playsCountry(season, c.ref("country"))) { // FOUND-DIV3: see playsCountry
                 for (String club : c.refs("founders")) {
                     if (!participants.contains(club)) {
                         out.add(club);
@@ -803,6 +806,25 @@ public class GameData {
             }
         }
         return out;
+    }
+
+    /**
+     * FOUND-DIV3: true when the season has an edition of a competition of {@code country}. A league founded later in a
+     * country the season already plays (England's Third Division of 1920) keeps its founders in the start world as
+     * that country's clubs outside the League; only a league of a country not yet played (the Scottish League of
+     * 1890 in an 1888-89 start) brings its founders in on its day.
+     */
+    public boolean playsCountry(DataRecord season, String country) {
+        if (season == null || country == null) {
+            return false;
+        }
+        for (DataRecord e : season.children()) {
+            DataRecord c = get(COMPETITION, e.ref("competition"));
+            if (c != null && country.equals(c.ref("country"))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return the record of a kind with this data id (following aliases, ignoring case), or null */

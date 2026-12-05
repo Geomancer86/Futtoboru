@@ -96,6 +96,12 @@ public class AuthorityManager {
         return testMatches.blocks(league) || thirdDivision.blocks(league);
     }
 
+    /** FOUND-DIV3: a league founded this summer will take clubs from this one: its next season waits for it. */
+    private boolean foundingDue(League league) {
+        return com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.holdsNextSeason(currentGame,
+                DatabaseLoader.getInstance(), league, currentGame != null ? currentGame.getGameDate() : null);
+    }
+
     /** LG-1892f: the test matches between the divisions (era league.testMatchPairs, default none). */
     private final com.rndmodgames.futtoboru.engine.season.TestMatches testMatches;
 
@@ -2336,7 +2342,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 // G-08: never while a season is still being played (the 1889-90 season was generated on 1 January
                 // 1889 with the old clubs) or while its re-election waits for the annual meeting
                 if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)
-                        || movesPending(league)) { // LG-1892f, FIX-DIV3
+                        || movesPending(league) || foundingDue(league)) { // LG-1892f, FIX-DIV3, FOUND-DIV3
                     continue;
                 }
                 if (needsNextSeasonGeneration(league, currentDate)) {
@@ -2367,6 +2373,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (currentDate == null) return;
         
         if (!league.isLapsed() && !reElection.isPending(league) && !movesPending(league) // LG-1892f, FIX-DIV3
+                && !foundingDue(league) // FOUND-DIV3
                 && needsNextSeasonGeneration(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);

@@ -109,6 +109,9 @@ public final class AllianceFounding {
         if (f != null && (LeagueFounding.FOUNDED.equals(f.getState()) || f.getYear() >= today.getYear())) {
             return; // founded, or this close season's attempt lapsed: next spring
         }
+        if (SecondDivision.of(save) != null) {
+            return; // FOUND-DIV3 (D31): the Alliance's clubs became the Second Division in 1892; no Alliance after it
+        }
         LocalDate opens = opensOn(today);
         if (opens != null && !today.isBefore(opens)) {
             open(now);

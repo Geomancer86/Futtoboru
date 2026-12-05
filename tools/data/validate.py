@@ -170,7 +170,8 @@ ERA_GROUPS = ("rules", "ball", "kit", "league")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
 
 # field spec: name -> (type, required). Types: str, int, num, bool, date, datetime, strs, nums, attrs,
-# monthday (MM-DD), monthdays, ref:<kind>, refs:<kind>, enum:<name>, enums:<name> (a list), list:<record spec
+# monthday (MM-DD), monthdays, ref:<kind>, refs:<kind>, refs?:<kind> (an id in no loaded pack is a warning:
+# FOUND-DIV3, a founder only a later pack holds, in a core-only tree), enum:<name>, enums:<name> (a list), list:<record spec
 # name>, map:<record spec name> (an object: id -> record), obj:<record spec name> (one nested object),
 # shares:<kind> (an object: id of that kind -> a share 0..1)
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
@@ -265,7 +266,9 @@ SPECS = {
                     # MC-01 (D58): the country and the authority (authorities.json id) that run it
                     "country": ("ref:country", False), "authority": ("str", False),
                     # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
-                    "founded": ("datetime", False), "founders": ("refs:club", False)},
+                    "founded": ("datetime", False), "founders": ("refs?:club", False),
+                    # FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
+                    "replaces": ("ref:competition", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -999,11 +1002,12 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
         v in ENUMS[typ[5:]] or bad(f"one of {sorted(ENUMS[typ[5:]])}")
     elif typ.startswith("ref:"):
         isinstance(v, str) and refs.append((typ[4:], v, where)) or (not isinstance(v, str) and bad("an id"))
-    elif typ.startswith("refs:"):
+    elif typ.startswith("refs:") or typ.startswith("refs?:"):
         if not (isinstance(v, list) and all(isinstance(x, str) for x in v)):
             return bad("a list of ids")
+        kind = typ[5:] if typ.startswith("refs:") else typ[6:] + "?"  # FOUND-DIV3: "club?" = soft (a warning)
         for i, x in enumerate(v):
-            refs.append((typ[5:], x, f"{where}[{i}]"))
+            refs.append((kind, x, f"{where}[{i}]"))
         for x, n in Counter(v).items():
             if n > 1:
                 rep.error(where, f"`{x}` listed {n} times")
@@ -3415,8 +3419,10 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
             if resolve(kind, new, aliases, ids) is None:
                 rep.error("aliases.json", f"{kind} alias `{old}` -> `{new}`: target does not exist")
     for kind, rid, where in refs:
+        soft = kind.endswith("?")  # FOUND-DIV3: refs?: a founder only a later pack holds (core-only tree)
+        kind = kind.rstrip("?")
         if resolve(kind, rid, aliases, ids) is None:
-            rep.error(where, f"unknown {kind} `{rid}`")
+            (rep.warn if soft else rep.error)(where, f"unknown {kind} `{rid}`" + (" (in no loaded pack)" if soft else ""))
     check_rivals(s)
     check_translations(s)
 
