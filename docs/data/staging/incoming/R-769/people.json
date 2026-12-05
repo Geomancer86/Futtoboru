@@ -1,0 +1,530 @@
+[
+ {
+  "id": "john-miller-bolton-wanderers-1865",
+  "firstName": "John",
+  "lastName": "Miller",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4504"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for bolton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "robert-tannahill-bolton-wanderers-1865",
+  "firstName": "Robert",
+  "lastName": "Tannahill",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4504"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for bolton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-andrews-bolton-wanderers-1865",
+  "firstName": "William",
+  "lastName": "Andrews",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4504"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for bolton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "charlie-henderson-bolton-wanderers-1865",
+  "firstName": "Charlie",
+  "lastName": "Henderson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4504"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for bolton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "joshua-hassall-1865",
+  "firstName": "Joshua",
+  "lastName": "Hassall",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4495"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for wolverhampton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "charlie-reynolds-1865",
+  "firstName": "Charlie",
+  "lastName": "Reynolds",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4495"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for wolverhampton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alf-griffin-1865",
+  "firstName": "Alf",
+  "lastName": "Griffin",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4495"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for wolverhampton-wanderers, 1894-95). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-bell-grimsby-town-1865",
+  "firstName": "John",
+  "lastName": "Bell",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4518"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for grimsby-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "tom-pratt-grimsby-town-1865",
+  "firstName": "Tom",
+  "lastName": "Pratt",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4518"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for grimsby-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "bob-gray-1865",
+  "firstName": "Bob",
+  "lastName": "Gray",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4518"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for grimsby-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "felix-davis-1865",
+  "firstName": "Felix",
+  "lastName": "Davis",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4537"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for grimsby-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "norman-brettle-1865",
+  "firstName": "Norman",
+  "lastName": "Brettle",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4529"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-wanderers, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "henry-briggs-1865",
+  "firstName": "Henry",
+  "lastName": "Briggs",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4538"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for darwen, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "alan-maxwell-darwen-1865",
+  "firstName": "Alan",
+  "lastName": "Maxwell",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4538"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for darwen, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "bob-crone-1865",
+  "firstName": "Bob",
+  "lastName": "Crone",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4524"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-swifts, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "charlie-willett-1865",
+  "firstName": "Charlie",
+  "lastName": "Willett",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4524"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-swifts, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "jock-sorley-burton-swifts-1865",
+  "firstName": "Jock",
+  "lastName": "Sorley",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4536"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-swifts, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-porteous-1865",
+  "firstName": "Thomas",
+  "lastName": "Porteous",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4527"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "dave-porteous-1865",
+  "firstName": "Dave",
+  "lastName": "Porteous",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4527"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-bryant-1865",
+  "firstName": "William",
+  "lastName": "Bryant",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4527"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "johnny-mccormick-1865",
+  "firstName": "Johnny",
+  "lastName": "McCormick",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4527"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "fred-widdowson-1865",
+  "firstName": "Fred",
+  "lastName": "Widdowson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4535"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-mathieson-rotherham-town-1865",
+  "firstName": "William",
+  "lastName": "Mathieson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4535"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-simpson-1865",
+  "firstName": "Harry",
+  "lastName": "Simpson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4543"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "solomon-riley-1865",
+  "firstName": "Solomon",
+  "lastName": "Riley",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4543"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "emmanuel-burgoyne-1865",
+  "firstName": "Emmanuel",
+  "lastName": "Burgoyne",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4543"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-robson-crewe-alexandra-1865",
+  "firstName": "William",
+  "lastName": "Robson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4543"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-tuxford-1865",
+  "firstName": "William",
+  "lastName": "Tuxford",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4523"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "george-batho-1865",
+  "firstName": "George",
+  "lastName": "Batho",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4523"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-burke-1865",
+  "firstName": "John",
+  "lastName": "Burke",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4521"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for lincoln-city, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "fred-shearman-1865",
+  "firstName": "Fred",
+  "lastName": "Shearman",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4521"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for lincoln-city, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "jimmy-frettingham-1865",
+  "firstName": "Jimmy",
+  "lastName": "Frettingham",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4521"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for lincoln-city, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "jack-horton-1865",
+  "firstName": "Jack",
+  "lastName": "Horton",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4859"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for west-bromwich-albion, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "james-wyllie-burton-swifts-1865",
+  "firstName": "James",
+  "lastName": "Wyllie",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4837"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-swifts, 1896-97). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "peter-rae-burton-swifts-1865",
+  "firstName": "Peter",
+  "lastName": "Rae",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.lfchistory.net/games/4837"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for burton-swifts, 1896-97). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-mccartney-luton-town-1865",
+  "firstName": "John",
+  "lastName": "McCartney",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/blackpool-vs-luton-town-fc-30-apr-1898"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1897-98). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-gallacher-1865",
+  "firstName": "William",
+  "lastName": "Gallacher",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/blackpool-vs-luton-town-fc-30-apr-1898"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1897-98). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "jimmy-coupar-1865",
+  "firstName": "Jimmy",
+  "lastName": "Coupar",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/blackpool-vs-luton-town-fc-30-apr-1898"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1897-98). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-farr-1865",
+  "firstName": "Harry",
+  "lastName": "Farr",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-dow-luton-town-1865",
+  "firstName": "John",
+  "lastName": "Dow",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "edwin-birch-1865",
+  "firstName": "Edwin",
+  "lastName": "Birch",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-ralley-1865",
+  "firstName": "William",
+  "lastName": "Ralley",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "john-brock-1865",
+  "firstName": "John",
+  "lastName": "Brock",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "bill-ford-1865",
+  "firstName": "Bill",
+  "lastName": "Ford",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://hattersheritage.co.uk/matches/luton-town-fc-vs-lincoln-city-22-apr-1899"
+  ],
+  "notes": "R-769: name as printed in the line-up on the source page (playing for luton-town, 1898-99). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+ }
+]
