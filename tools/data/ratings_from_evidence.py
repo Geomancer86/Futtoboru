@@ -10,12 +10,14 @@ from __future__ import annotations
 
 import argparse
 import json
+import csv
 import math
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 STAGING = REPO / "docs" / "data" / "staging"
+DATA = REPO / "docs" / "data"
 CORE_ROOT = REPO / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 OUT_NAME = "ratings_RAT-E1.json"
 
@@ -38,6 +40,11 @@ ROLE_KEYWORDS = {"hard-tackling": "tough-tackler", "hard tackling": "tough-tackl
 EVIDENCE_FIELDS = ("leagueApps", "leagueGoals", "cupApps", "caps", "honours")
 DRAW = 2  # seeded +-2 around each centre, drawn in the game from the man's own fork
 RESERVE_STEP, PRIOR_FLOOR, PRIOR_FLAT, FULL_CONF_APPS = 0.15, 0.15, 0.35, 10
+# RAT-E9 (D62 section 9 finding B): division level. PLACEHOLDER weights (D30), unresearched; the pilot review picks the mode.
+DIVISION_MODES = ("off", "input", "pool")
+DIV_NAMES = {"first": 1, "second": 2, "third": 3}
+DIV_S_STEP = 0.10  # input mode: S loses this per division below the top one
+DIV_PRIOR_STEP = 0.10  # input mode: the thin-man prior loses this per division below the top one
 HONOUR_VALUE = {"cup-winner": .5, "cup-finalist": .3, "champion": .2, "trial": .2}
 
 
@@ -120,8 +127,29 @@ def _subscores(row: dict, games: dict) -> dict:
     return {"A": a, "O": o, "C": c, "H": h}
 
 
-def build_season(season: str, evidence: list[dict], positions: dict, people: dict) -> list[dict]:
-    """Proposed rating rows for one season; `evidence` holds only that season's rows."""
+def division_map(season: str, data: Path = DATA) -> dict:
+    """club -> division rank (1 = First Division ...) from docs/data/league_table_<season>_<first|second|third>.csv.
+    Empty when the season has no per-division tables. Level only: finish is never read (D17, D62 Q7)."""
+    out: dict = {}
+    for name, rank in DIV_NAMES.items():
+        f = Path(data) / f"league_table_{season}_{name}.csv"
+        if f.exists():
+            with f.open(encoding="utf-8", newline="") as fh:
+                for row in csv.DictReader(fh):
+                    out[row["club_id"]] = rank
+    return out
+
+
+def build_season(season: str, evidence: list[dict], positions: dict, people: dict,
+                 divisions: dict | None = None, division_mode: str = "off") -> list[dict]:
+    """Proposed rating rows for one season; `evidence` holds only that season's rows.
+    division_mode (RAT-E9): off = today's output byte for byte; input = S and the prior lose a placeholder step per division
+    below the top (a club with no known division counts as top); pool = every percentile is taken inside (pool, division)."""
+    if division_mode not in DIVISION_MODES:
+        raise ValueError(f"division_mode must be one of {DIVISION_MODES}")
+    divisions = divisions or {}
+    use_div = division_mode != "off" and bool(divisions)
+    div_of = (lambda club: divisions.get(club, 1)) if use_div else (lambda club: 1)
     rows = sorted(evidence, key=lambda r: (r["club"], r["person"]))
     games = _club_games(rows)
     items = []
@@ -131,12 +159,15 @@ def build_season(season: str, evidence: list[dict], positions: dict, people: dic
         sub = _subscores(r, games)
         if all(v is None for v in sub.values()):
             continue  # nothing usable: no proposal, the man stays as he is
-        items.append({"row": r, "pos": pos, "pool": pool or "unplaced", "w": pool or UNPLACED, "sub": sub})
+        pn = pool or "unplaced"
+        d = div_of(r["club"])
+        items.append({"row": r, "pos": pos, "pool": pn, "w": pool or UNPLACED, "sub": sub, "div": d,
+                      "grp": (pn, d) if division_mode == "pool" and use_div else pn})
     for it in items:
         it["pct"] = {}
         for k in "AOCH":
             if it["sub"][k] is not None:
-                vals = [i["sub"][k] for i in items if i["pool"] == it["pool"] and i["sub"][k] is not None]
+                vals = [i["sub"][k] for i in items if i["grp"] == it["grp"] and i["sub"][k] is not None]
                 it["pct"][k] = percentile(it["sub"][k], vals)
         wts = dict(zip("AOCH", WEIGHTS[it["w"]]))
         used = {k: wts[k] for k in it["pct"] if wts[k] > 0}
@@ -144,15 +175,19 @@ def build_season(season: str, evidence: list[dict], positions: dict, people: dic
         it["S"] = sum(it["pct"][k] * w for k, w in used.items()) / tot if tot else None
         if it["S"] is not None and it["row"].get("captain"):
             it["S"] += 0.05
+        if it["S"] is not None and division_mode == "input" and use_div:
+            it["S"] -= DIV_S_STEP * (it["div"] - 1)
     items = [i for i in items if i["S"] is not None]
     for it in items:
-        it["P"] = percentile(it["S"], [i["S"] for i in items if i["pool"] == it["pool"]])
+        it["P"] = percentile(it["S"], [i["S"] for i in items if i["grp"] == it["grp"]])
         it["c"] = confidence(it["row"])
     prior = {}
     for it in items:
         same = [i["P"] for i in items if i["row"]["club"] == it["row"]["club"] and i["pool"] == it["pool"] and i["c"] >= 0.5]
-        prior[(it["row"]["club"], it["pool"])] = (max(PRIOR_FLOOR, sum(same) / len(same) - RESERVE_STEP)
-                                                  if len(same) >= 3 else PRIOR_FLAT)
+        p0 = max(PRIOR_FLOOR, sum(same) / len(same) - RESERVE_STEP) if len(same) >= 3 else PRIOR_FLAT
+        if division_mode == "input" and use_div:
+            p0 = max(PRIOR_FLOOR, p0 - DIV_PRIOR_STEP * (it["div"] - 1))
+        prior[(it["row"]["club"], it["pool"])] = p0
     rates = {k: sorted((i["sub"]["O"] for i in items if i["pool"] == k and i["sub"]["O"] is not None), reverse=True)
              for k in {i["pool"] for i in items}}
     out = []
@@ -179,7 +214,7 @@ def build_season(season: str, evidence: list[dict], positions: dict, people: dic
         for kw, role in ROLE_KEYWORDS.items():
             if kw in note and role not in roles:
                 roles.append(role)
-        out.append({
+        row_out = {
             "person": r["person"], "season": season, "club": r["club"], "position": it["pos"], "pool": it["pool"],
             "P": round(it["P"], 4), "confidence": it["c"], "R": round(rr, 4), "tier": tier_of(rr),
             "keyCentres": centres, "otherCentre": round(min(23.0, max(3.0, key_c - 3.5)), 2), "draw": DRAW,
@@ -188,7 +223,11 @@ def build_season(season: str, evidence: list[dict], positions: dict, people: dic
             "subscores": {k: round(v, 4) for k, v in it["pct"].items()},
             "evidence": [f"R-702:{r['person']}:{season}"] + list(r.get("source") or []),
             "method": "RATINGS_FROM_EVIDENCE 3.1-3.5",
-        })
+        }
+        if division_mode != "off":
+            row_out["division"] = it["div"] if use_div else None
+            row_out["divisionMode"] = division_mode
+        out.append(row_out)
     return out
 
 
@@ -212,7 +251,8 @@ def merged_evidence(prop: Path) -> list[dict]:
     return list(out.values())
 
 
-def run(seasons: list[str] | None, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
+def run(seasons: list[str] | None, staging: Path = STAGING, core_root: Path = CORE_ROOT,
+        division_mode: str = "off", data: Path = DATA) -> dict:
     prop = staging / "proposed"
     evidence = merged_evidence(prop)
     # every positions_*.json sidecar (R-701 1892-94, R-790 1898-99, ...); the first file in name order wins per man and season
@@ -228,7 +268,8 @@ def run(seasons: list[str] | None, staging: Path = STAGING, core_root: Path = CO
             pos = p.get("position") or p.get("positionClass")
             if p.get("season") == s and p.get("person") and pool_of(pos):
                 positions.setdefault(p["person"], pos)
-        result[s] = build_season(s, by_season[s], positions, people)
+        result[s] = build_season(s, by_season[s], positions, people,
+                                 division_map(s, data) if division_mode != "off" else None, division_mode)
     return result
 
 
@@ -243,7 +284,14 @@ def gaps(season: str, rated: list[dict], staging: Path = STAGING) -> dict:
     return per_club
 
 
-def write_all(result: dict, staging: Path = STAGING) -> None:
+def write_all(result: dict, staging: Path = STAGING, division_mode: str = "off") -> None:
+    if division_mode != "off":  # RAT-E9 trial output: a side file, the RAT-E1 proposal and report stay as they are
+        path = staging / "proposed" / f"ratings_RAT-E9_{division_mode}.json"
+        rows = sorted((r for rs in result.values() for r in rs), key=lambda r: (r["season"], r["club"], r["person"]))
+        doc = {"_comment": f"RAT-E9 trial: ratings_from_evidence --division-mode {division_mode}. Not the proposal "
+                           "(ratings_RAT-E1.json); weights are placeholders (D30).", "rows": rows}
+        path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        return
     path = staging / "proposed" / OUT_NAME
     keep = [r for r in _rows(_load(path, [])) if r.get("season") not in result]
     rows = sorted(keep + [r for rs in result.values() for r in rs], key=lambda r: (r["season"], r["club"], r["person"]))
@@ -278,14 +326,17 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true", help="print counts, write nothing")
     ap.add_argument("--staging", type=Path, default=STAGING)
     ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
+    ap.add_argument("--data", type=Path, default=DATA, help="docs/data (league tables, for the division level)")
+    ap.add_argument("--division-mode", choices=DIVISION_MODES, default="off",
+                    help="RAT-E9: off (default, today's output), input (division term), pool (percentiles per division)")
     a = ap.parse_args(argv)
     if not a.all and not a.season:
         ap.error("give a season or --all")
-    result = run(None if a.all else [a.season], a.staging, a.core_root)
+    result = run(None if a.all else [a.season], a.staging, a.core_root, a.division_mode, a.data)
     for s, rs in result.items():
         print(f"{s}: {len(rs)} men rated, {sum(1 for r in rs if r['confidence'] >= 0.5)} with c >= 0.5")
     if not a.dry_run:
-        write_all(result, a.staging)
+        write_all(result, a.staging, a.division_mode)
     return 0
 
 
