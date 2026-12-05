@@ -71,5 +71,26 @@
       "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
     ],
     "notes": "R-460: printed year only (no month or day on the page)."
+  },
+  {
+    "id": "history-irish-league-table-1890-91",
+    "kind": "other",
+    "date": "1891-04-30",
+    "clubs": [
+      "linfield",
+      "ulster",
+      "distillery",
+      "cliftonville",
+      "glentoran",
+      "oldpark",
+      "clarence",
+      "milford"
+    ],
+    "summary": "Final 1890-91 Irish League table (position, club, points): 1 linfield 25; 2 ulster 21; 3 distillery 19; 4 cliftonville 17; 5 glentoran 13; 6 oldpark 10; 7 clarence 7; 8 milford 0. Champions: Linfield. Milford resigned on 20 January 1891 with five games to play (awarded to their opponents).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "PACK-90, reference only (D17): the first Irish League season. Full P/W/D/L/GF/GA in docs/data/irish_table_1890-91.csv (R-813), 49 played results in docs/data/irish_results_1890-91.csv."
   }
 ]

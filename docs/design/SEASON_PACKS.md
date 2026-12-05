@@ -111,6 +111,13 @@ staged League events core lacks (`league-1892-first-division-sixteen` in `season
 promotion moves it to core; a rebuild then drops it), and a staged man that `proposed/dedupe.json` merged into a loaded
 man takes his id. `--results-only` adds real results to a built pack (`season-1889-90`). `pack_ready`/`pack_gate` count
 every loaded pack as core.
+**PACK-90 (D61 L1, "Over the Border"):** `season-1890-91` (reserved block 810 000) is the first follow-on pack:
+`--season 1890-91 --follow-on`, listed in `index.txt` after `season-1889-90`. No `startSeasons`, no generated start
+state; the calendar, wage bands, economy, cup format, squads (newcomers), editions, history and real results of 1890-91.
+Records later packs held move into it with their numbers, and `season-1892-93` handed the 1890-91 history season over
+(it carries 1891-92 only). The Irish League is a founded AI league (`irish-league`: 14 March 1890, eight founders,
+Ireland's `countryCalendars` in the 1890-91 season), as the Scottish League; its real table is in the 1890-91
+`history.json`. Rebuild after a later pack changes: restore the later packs, then run the build again.
 - **A (rec): 1888-89 only.** `startSeasons: ["1888-89"]`. Later packs need only rules, the newcomer listing, clubs and
   reference; thin squads (1889-90 has 5 empty) cost nothing in play. LOAD-02 stays small (start state = 1888-89).
   `WorldOptions.nonDefaultSeason` is never true; one save fixture line; the playtest script stays one path.

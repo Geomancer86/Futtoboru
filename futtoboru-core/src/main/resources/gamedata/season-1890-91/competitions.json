@@ -1,0 +1,25 @@
+[
+  {
+    "id": "irish-league",
+    "name": "Irish League",
+    "longName": "The Irish Football League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "R-813: first season 1890-91, eight clubs (Linfield, Ulster, Distillery, Cliftonville, Glentoran, Oldpark, Clarence, Milford), 14 games each, two points a win (Wikipedia). PACK-90: founded 14 March 1890 at the Belfast Estate Office of Lord Dufferin (era event press-1890-irish-league-founded); the eight founders enter the world that day and play their own seasons on Ireland's calendar (season 1890-91 countryCalendars), AI only, as the Scottish League does (SCO-1890, D58): the player never sits in it. No `authority`: the League was run by its clubs' own committee, not the IFA (no authority record yet). Milford's resignation (20 Jan 1891) and Clarence's withdrawal are not modelled; the real table is reference in the 1890-91 history.json.",
+    "country": "ireland",
+    "level": 1,
+    "founded": "1890-03-14T00:00:00",
+    "founders": [
+      "clarence",
+      "cliftonville",
+      "distillery",
+      "glentoran",
+      "linfield",
+      "milford",
+      "oldpark",
+      "ulster"
+    ]
+  }
+]

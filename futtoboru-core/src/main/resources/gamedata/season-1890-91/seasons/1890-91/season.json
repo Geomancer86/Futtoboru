@@ -1,0 +1,214 @@
+{
+  "id": "1890-91",
+  "name": "1890-91 Season",
+  "description": "The 1890-91 season, a follow-on season (PACK-90, D61 L1): a career that reaches it plays it by its rules (calendar, wage bands, money, cup format); its squads bring the men first recorded that season, its editions and real results are reference (D17).",
+  "start": "1890-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+  ],
+  "countries": [
+    "england",
+    "ireland"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1890-91",
+      "competition": "football-league",
+      "name": "1890-91 Football League",
+      "participants": [
+        "everton",
+        "preston-north-end",
+        "notts-county",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "blackburn-rovers",
+        "sunderland",
+        "burnley",
+        "aston-villa",
+        "accrington",
+        "derby-county",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+      ],
+      "notes": "Members from the reference final table (docs/data/league_table_1889-91.csv); the vote at the annual meeting decides who sits in a running career (SEASON_PACKS design choice 3)."
+    },
+    {
+      "id": "fa-cup-1890-91",
+      "competition": "fa-cup",
+      "name": "1890-91 FA Cup",
+      "participants": [
+        "chester",
+        "lincoln-city",
+        "clapton",
+        "nottingham-forest",
+        "darwen",
+        "burnley",
+        "crewe-alexandra",
+        "stoke",
+        "preston-north-end",
+        "aston-villa",
+        "casuals",
+        "sheffield-wednesday",
+        "halliwell",
+        "accrington",
+        "bolton-wanderers",
+        "long-eaton-rangers",
+        "wolverhampton-wanderers",
+        "west-bromwich-albion",
+        "old-westminsters",
+        "sunderland",
+        "everton",
+        "birmingham-st-georges",
+        "sunderland-albion",
+        "sheffield-united",
+        "notts-county",
+        "royal-arsenal",
+        "derby-county",
+        "middlesbrough-ironopolis",
+        "blackburn-rovers",
+        "kidderminster",
+        "crusaders",
+        "93rd-highland-regiment"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "R-813, sourced (Wikipedia 1890-91 FA Cup): the 32 clubs of round 1 were 10 qualifiers + 22 exempt = the 12 League clubs, Stoke (admitted although voted out of the League at the AGM) and nine clubs with byes (Clapton, Nottingham Forest, Darwen, Crewe Alexandra, Casuals, The Wednesday, Old Westminsters, Birmingham St George's, Royal Arsenal). The page prints no byes below round 1 proper. Which previous-run round earned an exemption is not sourced: `round` stays a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+        ],
+        "notes": "R-813, sourced (Wikipedia 1890-91 FA Cup qualifying rounds, facup_1890-91.csv Q0-Q4): a preliminary round (1 tie, Q0 in the CSV) then four qualifying rounds: Q1 58 ties + 1 replay, Q2 40 + 1 replay, Q3 20, Q4 10 + 2 replays; ten winners reached round 1 proper (Chester, Halliwell, Middlesbrough Ironopolis, Sunderland Albion, Sheffield United, Long Eaton Rangers, Lincoln City, Kidderminster, Crusaders, 93rd Highland Regiment). The page prints no total entry. `qualifyingRounds` 4 counts the four numbered rounds. Round 1 proper has 32 clubs (16 ties), then R2 (16), R3 (quarter-finals), SF, F."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1890-91.csv (reference, D17)."
+    },
+    {
+      "id": "irish-league-1890-91",
+      "competition": "irish-league",
+      "name": "1890-91 Irish League",
+      "participants": [
+        "linfield",
+        "ulster",
+        "distillery",
+        "cliftonville",
+        "glentoran",
+        "oldpark",
+        "clarence",
+        "milford"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+      ],
+      "notes": "R-813: the first Irish League season, 8 clubs, 14 games each. Printed table in docs/data/irish_table_1890-91.csv; 49 played results in docs/data/irish_results_1890-91.csv (R-473). Seven fixtures are printed as goalless awards (Milford resigned 20 Jan 1891 with five games to play; Clarence v Milford, Distillery v Milford, Oldpark v Clarence home wins; Milford v Clarence, Cliftonville, Oldpark and Glentoran v Ulster away wins) and are not result rows. The grid reproduces the printed table except Ulster GA (39 printed, 37 grid), Distillery GF (46, 45), Glentoran GF (39, 38): kept as printed."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-06",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "notes": "The first League Saturday was 1890-09-06 (docs/data/results_1890-91.csv; earliest dated match 1890-09-06)."
+      },
+      "closes": {
+        "onOrBefore": "04-18",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "notes": "The last League Saturday was 1891-04-18; the last dated match 1891-04-18 (results_1890-91.csv)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "https://stevesfootballstats.uk/football_league_1890-91.html"
+      ],
+      "notes": "SJ-89 (producer Q-4 A): rules read off the real fixture dates in results_1890-91.csv (39 distinct match days). The game builds its own fixtures (D17). Real match days off a Saturday: monday 7, thursday 4, friday 4, tuesday 2, wednesday 1, a mix of Mondays, Thursdays and holiday dates, so `midweek` stays the 1888-89 Wednesday (placeholder). Christmas Day stays a no-match day (the real list had 0 match on it)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-04",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "notes": "Placeholder: facup_1890-91.csv has no qualifying rounds; the first Saturday of October as in 1889 (the qualifying competition ran four rounds, not sourced)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-21",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1891_FA_Cup_final",
+          "notes": "The final was on Saturday 1891-03-21 (facup_1890-91.csv)."
+        },
+        "properFrom": "01-17",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+        ],
+        "notes": "SJ-89 (Q-4 A): proper rounds in the real file: R1 1891-01-17, R2 1891-01-31, R3 1891-02-14, SF 1891-02-28, SFR 1891-03-11, F 1891-03-21. `properFrom` is the real round-1 Saturday; rounds run two weeks apart (the real gaps were 14 to 21 days). The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "SJ-89: the 1890-91 calendar rules from the real dates."
+  },
+  "countryCalendars": [
+    {
+      "country": "ireland",
+      "seasonTurns": "06-01",
+      "rollover": "06-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "09-06",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+          "notes": "The first Irish League Saturday was 6 Sep 1890 (era event press-1890-irish-league-founded)."
+        },
+        "closes": {
+          "onOrBefore": "04-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+          "notes": "The first season ended on 30 April 1891 (a Thursday); the last Saturday on or before it closes the League. docs/data/irish_results_1890-91.csv prints no dates."
+        },
+        "midweek": "wednesday",
+        "founding": "03-14",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+        ],
+        "notes": "PACK-90 (D58 rails, as SCO-1890): Ireland's own calendar. The season turns (and the Irish League rolls over) on 1 June, as Scotland's (placeholder, D30); `midweek` Wednesday is a placeholder."
+      },
+      "cups": [],
+      "notes": "PACK-90: no Irish cup is played in the game yet (docs/data/irishcup_*.csv are reference), so no cup dates block League Saturdays."
+    }
+  ]
+}
