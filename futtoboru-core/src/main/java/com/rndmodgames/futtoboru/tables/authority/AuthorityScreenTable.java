@@ -140,6 +140,9 @@ public class AuthorityScreenTable extends VisTable {
             content.add(book).growX().padLeft(pad()).row();
         }
 
+        section(text("rules_title")); // W-12: every rule, when and how (all settings)
+        content.add(new RulesOfGamePanel(currentGame)).growX().padLeft(pad()).row();
+
         section(text("authority_circulars"));
         content.add(circulars(era, today)).growX().padLeft(pad()).row();
 
