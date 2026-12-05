@@ -98,7 +98,7 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 
 
 LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
-                 "argentine-aam-primera-division": "_argentina-aam",
+                 "argentine-aam-primera-division": "_argentina-aam", "uruguayan-fuf-primera-division": "_uruguay-fuf",
 "uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
                  "campeonato-paulista-apea": "_sao-paulo-apea", "campeonato-carioca-afrj": "_rio-afrj", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
@@ -173,8 +173,9 @@ def _void_row(r: dict) -> bool:
     if (r.get("home_goals") or "").strip():
         return False
     s = (r.get("source") or "").lower()
-    if "replay" in s.split(";", 2)[1] if s.count(";") >= 1 else False:
-        return False  # a replay is a match even when its score is not printed (its note may cite the annulled original)
+    lead = s.split(";", 2)[1].strip() if s.count(";") >= 1 else ""
+    if lead.startswith(("replay", "continuation")):
+        return False  # a replay / continuation is a match even when its score is not printed (its note cites the original)
     if "annulled" in s or "void" in s:  # an annulment (even of an award) removes the match from the table
         return True
     if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp")):

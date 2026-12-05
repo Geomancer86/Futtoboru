@@ -7,3 +7,8 @@ Sources: RSSSF arg22.html and arg23.html (Ciullini, from La Nacion and La Prensa
 - 1923 Amateurs: 21 clubs, 212 rows (22 printed rounds + one forfeit round). Table equals rows for all 21 clubs (awards count as win/loss without goals). New club: argentino-del-sud. Estudiantes (C) mapped to estudiantes-c-buenos-aires (label of 1920); not merged with estudiantes-buenos-aires. Exception lists the clubs with rows without goals.
 - 1923 AAF Copa Campeonato: 23 clubs, 327 rows. Table equals rows for 22 clubs; Boca Alumni (and Palermo) differ by one award: the table counts Palermo wp-lp Boca Alumni as a 1-1 draw for Boca Alumni. New club: argentino-de-banfield. Play-offs 1924 (Boca Juniors v Huracan, 4 matches) not staged.
 - NOT DONE (time): 1924 and 1925, both leagues.
+
+## Fold (R-835, 2026-12-05)
+- `incoming/R-835/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

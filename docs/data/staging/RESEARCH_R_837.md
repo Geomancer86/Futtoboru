@@ -17,3 +17,10 @@ Sources read: RSSSF tablesu/uruhist.html (tables 1921-1924, FUF tables 1923-1924
 
 ## Not found / next
 Any printed match list for the other clubs (Nacional database, press scans); es Wikipedia FUF page; a second source for the FUF tables; the rest of the RSSSF page (characters 100000+); 1926 unification details.
+
+## Fold (R-837, 2026-12-05)
+- `incoming/R-837/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

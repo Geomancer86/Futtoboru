@@ -8,7 +8,8 @@
   ],
   "countries": [
     "ecuador",
-    "argentina"
+    "argentina",
+    "uruguay"
   ],
   "editions": [
     {
@@ -51,6 +52,63 @@
         "https://www.rsssf.org/tablesa/arg22.html"
       ],
       "notes": "The AAF Copa Campeonato 1922 (RSSSF arg22.html): 17 clubs, 16 matches each (one bye a round); Huracan champions with 28 points. Matches run to 14 January 1923. Two awards for withdrawals (Sportivo Barracas, Progresista) and one forfeit (Sportivo Barracas) are rows without goals; the two suspended matches decided on points are rows without goals. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "uruguayan-primera-division-1922",
+      "competition": "uruguayan-primera-division",
+      "name": "1922 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "montevideo-wanderers-uruguay",
+        "rampla-juniors-montevideo",
+        "curcc",
+        "lito-montevideo",
+        "belgrano-montevideo",
+        "liverpool-montevideo",
+        "universal-montevideo",
+        "central-football-club-montevideo",
+        "uruguay-onward-montevideo",
+        "charley-montevideo",
+        "dublin-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1922",
+        "https://1891.uy/campeonatos/1/1922/partidos"
+      ],
+      "notes": "Twelve clubs, 22 rounds; Nacional champions (RSSSF). Penarol and Central were expelled after the 16th round (RSSSF note; es Wikipedia: disaffiliated after the season, footnote: after the 16th round) but both show 22 matches in the table, so the 6 matches each missed count as losses without a printed score. Rows staged: the 16 Penarol rows (1891.uy), 12-3-1, 36-7. Bella Vista and Fenix were promoted for 1923 (RSSSF)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1922",
+      "competition": "argentine-aam-primera-division",
+      "name": "1922 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "racing-club-avellaneda",
+        "gimnasia-y-esgrima-la-plata",
+        "platense",
+        "velez-sarsfield",
+        "banfield-athletic-club",
+        "club-atletico-tigre",
+        "club-atletico-atlanta",
+        "club-atletico-san-isidro",
+        "ferro-carril-oeste",
+        "estudiantil-porteno",
+        "hispano-argentino",
+        "club-atletico-defensores-de-belgrano",
+        "barracas-central",
+        "sportivo-buenos-aires",
+        "club-atletico-lanus",
+        "estudiantes-buenos-aires",
+        "palermo-buenos-aires",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg22.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1922 (RSSSF arg22.html): 21 clubs, 40 matches each over 57 printed rounds; Independiente champions with 65 points. Matches run to 13 October 1923. Withdrawals (Quilmes, Defensores de Belgrano, Palermo) are awards without a score; three suspended matches decided on points are rows without goals; suspended matches continued or played again are a row without goals plus the later played row; a suspended match printed not continued keeps its printed score. Points 2 a win, 1 a draw. The Palermo of this league is mapped to palermo-buenos-aires (the Palermo of the 1920 AAF, disaffiliated); not decided. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
     }
   ],
   "countryCalendars": [
@@ -103,6 +161,33 @@
         "notes": "Matches mostly on Sundays, with some midweek dates printed; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1922, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1922/partidos",
+          "notes": "First printed match 1922-04-16 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1922/partidos",
+          "notes": "Last printed match within the year 1922-11-05. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1922/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1922"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ]
 }
