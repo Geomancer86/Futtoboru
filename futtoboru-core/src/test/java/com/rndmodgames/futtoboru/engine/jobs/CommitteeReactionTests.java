@@ -228,6 +228,12 @@ class CommitteeReactionTests extends JobGameTestBase {
         derby.getCommittee().setConfidence(75);
         com.rndmodgames.futtoboru.data.Person man = new com.rndmodgames.futtoboru.data.Person();
         man.setReputation(80);
+        // FIX-RED460: the club starts its first day within the means its votes read (stature seeded, wages refitted)
+        java.time.LocalDate today = game.getGameDate().toLocalDate();
+        java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, derby,
+                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today), today);
+        java.math.BigDecimal bill = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(derby, false);
+        assertTrue(bill.compareTo(means) <= 0, "Derby's first-day bill " + bill + " within its means " + means);
         assertTrue(CommitteeReaction.aiCounters(game, derby, man, SMALL), "trusted: it matches and he stays");
         derby.getCommittee().setConfidence(45);
         assertFalse(CommitteeReaction.aiCounters(game, derby, man, SMALL), "a grumbling committee does not");

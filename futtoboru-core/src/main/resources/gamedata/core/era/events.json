@@ -1355,6 +1355,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
     ],
+    "coded": true,
     "notes": "PACK-92b. Both divisions grew to 22 clubs for 1919-20 (the season page final table); the day is a month placeholder. Needed by the staged-season size check."
   },
   {

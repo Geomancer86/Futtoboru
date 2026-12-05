@@ -51,6 +51,8 @@ public class DataRecord {
         final int index;
         final String where;
         boolean dropped;
+        /** FOUND-DIV3 {@code refs?:}: an id no loaded pack holds is a warning and left out, not an error */
+        boolean soft;
 
         Ref(String field, String kind, String id, int index, String where) {
             this.field = field;

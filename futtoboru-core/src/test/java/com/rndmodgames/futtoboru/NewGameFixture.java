@@ -95,6 +95,8 @@ public final class NewGameFixture {
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(game);
         // NewCareerBuilder step 12b1a (D60 P6): every club's stature, as the real new game (and every load) has it
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(game, DatabaseLoader.getInstance().getGameData());
+        // FIX-RED460: as NewCareerBuilder, every club's wages refitted to the means its stature gives
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(game);
         return game;
     }
 
