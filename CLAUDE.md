@@ -15,8 +15,9 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    watch screen, calibration (CAL-01 to the E-20 bands) and instant-result changes are allowed, aiming at E-06 (ECS as default,
    flipped by the producer on 3 Dec, D53: ECS is the default; Classic stays a pickable mode). Sitting bugs still come first (D31); new gameplay
    numbers are `placeholder` (D30).
-4. **Historical content (D42):** research for the 1.0 seasons (1888-89 to 1891-92) goes to the staging pack `docs/data/staging/`,
-   checked with `python tools/data/validate_staging.py`; never edit `gamedata/core` for it before 15 Dec.
+4. **Historical content (D42, D68):** research lands in the staging pack `docs/data/staging/` (`python tools/data/validate_staging.py`).
+   **D68 (producer 2026-12-05): promotion into `gamedata/core` and season pack folders is allowed now**, no date gate: promote
+   what passes its gate, run validate.py + pytest tools/data, and re-pin any golden it moves (D31).
 5. **D46 (producer 2026-12-02):** words + 1-5 stars (spread follows the observer, `PerceptionStars`) are the rating form for
    everything the game judges. No human testing until the playtest on Fri 4 Dec: every lane adds unit tests plus a headless
    layout/flow test for each screen it touches.
