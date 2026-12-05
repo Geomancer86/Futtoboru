@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
 import com.rndmodgames.futtoboru.engine.grounds.LimitedCompanies;
@@ -415,9 +416,9 @@ public final class AnnualMeeting {
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(LanguageModLoader.format("agm_letter_title", Season.label(r.getSeasonYear())));
         String text = LanguageModLoader.format("agm_letter_text", club.getName(), GameFormat.mediumDate(now.toLocalDate()));
-        if (r.getCompanyMotion() != null) { // GRD-03c: the minutes record the motion
-            text += " " + LanguageModLoader.format(AnnualMeetingRecord.MOTION_CARRIED.equals(r.getCompanyMotion())
-                    ? "agm_company_carried" : "agm_company_lost", r.getCompanySupport() != null ? r.getCompanySupport() : 0);
+        String motion = companyMotionText(r, r.getHeld() != null ? r.getHeld() : now);
+        if (motion != null) { // GRD-03c: the minutes record the motion
+            text += " " + motion;
         }
         m.setPlainTextMessage(text);
         m.setActionData(club.getId());
@@ -425,6 +426,23 @@ public final class AnnualMeeting {
         m.setIsRead(false);
         m.setIsDeleted(false);
         messages.deliverMessage(m);
+    }
+
+    /**
+     * GRD-03c: the minutes' line on the limited-company motion, or null when none was voted. RULE-91: once the League
+     * recognises only a club majority's vote at a duly-constituted meeting ({@link EraRules#clubMajorityRule}, February
+     * 1892), the line says the League will hold the club to the members' vote.
+     */
+    public static String companyMotionText(AnnualMeetingRecord r, LocalDateTime now) {
+        if (r == null || r.getCompanyMotion() == null) {
+            return null;
+        }
+        String text = LanguageModLoader.format(AnnualMeetingRecord.MOTION_CARRIED.equals(r.getCompanyMotion())
+                ? "agm_company_carried" : "agm_company_lost", r.getCompanySupport() != null ? r.getCompanySupport() : 0);
+        if (now != null && EraRules.clubMajorityRule(now.toLocalDate())) {
+            text += " " + LanguageModLoader.format("agm_company_majority_rule");
+        }
+        return text;
     }
 
     /** The player's latest meeting, settled or not (the scene shows it), or null before the first one. */

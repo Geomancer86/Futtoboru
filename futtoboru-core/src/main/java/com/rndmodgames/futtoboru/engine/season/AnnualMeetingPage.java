@@ -49,6 +49,8 @@ public final class AnnualMeetingPage {
     /** GRD-03c: the limited-company motion of this meeting (carried or lost) and the support; null when none. */
     public final String companyMotion;
     public final Integer companySupport;
+    /** RULE-91: the minutes' whole line on the motion (with the League's majority rule once it holds), or null. */
+    private final String companyText;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
     public final Integer nextTarget;
     /** The committee offers new terms. */
@@ -92,6 +94,7 @@ public final class AnnualMeetingPage {
                 : 0;
         this.companyMotion = r.getCompanyMotion();
         this.companySupport = r.getCompanySupport();
+        this.companyText = AnnualMeeting.companyMotionText(r, r.getHeld());
         this.nextTarget = club != null ? CommitteeManager.nextTargetPosition(game, club, r.getPlace()) : null;
         this.termsOffered = r.isReengaged();
         this.settled = r.isDecided();
@@ -167,11 +170,7 @@ public final class AnnualMeetingPage {
 
     /** GRD-03c: the minutes' line on the company motion, or null when there was none. */
     public String companyLine() {
-        if (companyMotion == null) {
-            return null;
-        }
-        return com.rndmodgames.localization.LanguageModLoader.format(AnnualMeetingRecord.MOTION_CARRIED.equals(companyMotion)
-                ? "agm_company_carried" : "agm_company_lost", companySupport != null ? companySupport : 0);
+        return companyText;
     }
 
     public String leaveKey() {

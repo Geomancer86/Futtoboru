@@ -29,6 +29,7 @@ era.delegate
 era.penaltyVote
 era.minutes
 era.announce
+era.levy
 injuries.recover
 injuries.influenza
 internationals.callups

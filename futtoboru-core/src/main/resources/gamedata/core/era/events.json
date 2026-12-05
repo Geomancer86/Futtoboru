@@ -354,6 +354,69 @@
     ]
   },
   {
+    "id": "press-1891-league-meeting-nets-levy-blackburn-fine",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-19",
+    "effective": "1891-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.memberLevyPence",
+        "op": "set",
+        "value": 1260
+      }
+    ],
+    "message": {
+      "key": "era.press-1891-league-meeting-nets-levy-blackburn-fine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "pressure": "solvency",
+    "coded": true,
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "notes": "Football League meeting reported 19 Sep 1891 (Liverpool Football Echo, Liverpool Mercury): Blackburn Rovers fined two guineas for playing Southworth and Barton without proper registration; nets to be used in all League matches from 1 November ('Brodie's nets'); each club levied five guineas towards League expenses. Separately the Mercury of 19 Sep says Southworth was not eligible for Blackburn's match at Everton and the League gave permission to play him as Everton raised no objection. RULE-91 (D68 promotion): league.memberLevyPence 1260 (five guineas = 105s) is charged once to every Football League club on the day it is set (EraRules.leagueLevyDuePence, era LeagueLevy). The nets order is core league-1891-goal-nets (not duplicated); the Blackburn fine needs no rule of its own: an unregistered man cannot play in the game (Registrations, Availability)."
+  },
+  {
+    "id": "press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-02-26",
+    "effective": "1892-02-26",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.clubMajorityRule",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/february1892.html"
+    ],
+    "notes": "Football League meeting at Manchester reported 27 Feb 1892: resolved 'That the League only recognise the action of a majority of the members of any club at a duly-constituted meeting' (the Everton dispute), and Everton's Accrington fixture moved from 30 April to 19 March because of the landlord's notice to quit. Unverified. RULE-91 (D68 promotion): league.clubMajorityRule; a club's annual meeting that votes a limited-company motion records that the League recognises only the vote of the members' majority at a duly-constituted meeting (EraRules.clubMajorityRule, AnnualMeeting). The Accrington fixture move is Everton's own and not coded."
+  },
+  {
     "id": "league-1892-second-division",
     "kind": "authority",
     "authority": "football-league",

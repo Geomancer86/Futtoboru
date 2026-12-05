@@ -135,6 +135,43 @@ public final class EraRules {
                 && !r.getBoolean("rules.penaltyKick");
     }
 
+    /** RULE-91: the levy the League last called from each member club, in pence (five guineas, September 1891). */
+    public static final String LEAGUE_MEMBER_LEVY = "league.memberLevyPence";
+
+    /**
+     * RULE-91: the levy every Football League club pays on {@code date}: {@code league.memberLevyPence} on the day it
+     * takes a new value above 0 (the League meeting of 19 September 1891 levied five guineas a club towards its
+     * expenses), else 0, so a levy is charged once and never again on the days after.
+     */
+    public static int leagueLevyDuePence(LocalDate date) {
+        if (date == null) {
+            return 0;
+        }
+        EraProfile.Resolved today = at(date);
+        int levy = today.has(LEAGUE_MEMBER_LEVY) ? today.getInt(LEAGUE_MEMBER_LEVY) : 0;
+        if (levy <= 0) {
+            return 0;
+        }
+        EraProfile.Resolved before = at(date.minusDays(1));
+        int was = before.has(LEAGUE_MEMBER_LEVY) ? before.getInt(LEAGUE_MEMBER_LEVY) : 0;
+        return levy != was ? levy : 0;
+    }
+
+    /** RULE-91: the League recognises only the vote of a club's members' majority (Manchester meeting, February 1892). */
+    public static final String CLUB_MAJORITY_RULE = "league.clubMajorityRule";
+
+    /**
+     * RULE-91: true when the League recognises only the action of a majority of a club's members at a duly-constituted
+     * meeting on {@code date} (resolved at Manchester in February 1892 over the Everton dispute); false before.
+     */
+    public static boolean clubMajorityRule(LocalDate date) {
+        if (date == null) {
+            return false;
+        }
+        EraProfile.Resolved r = at(date);
+        return r.has(CLUB_MAJORITY_RULE) && r.getBoolean(CLUB_MAJORITY_RULE);
+    }
+
     /**
      * FROST-01: the multiplier on the frozen-ground chance on {@code date} ({@code weather.frostShare}); 1 (off) when
      * the era data sets none, so seeded results do not move outside the 1890-91 hard winter.
