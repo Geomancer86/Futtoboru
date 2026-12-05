@@ -4,10 +4,10 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1893-94"
+    "1894-95"
   ],
   "startSeasons": [
-    "1893-94"
+    "1894-95"
   ],
   "files": [
     "clubs.json",
@@ -16,6 +16,6 @@
     "ids.json",
     "people.json",
     "seasons/1888-89/squads.json",
-    "seasons/1893-94/season.json"
+    "seasons/1894-95/season.json"
   ]
 }

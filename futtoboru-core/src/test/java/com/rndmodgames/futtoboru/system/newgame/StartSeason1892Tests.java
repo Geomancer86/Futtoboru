@@ -96,11 +96,13 @@ class StartSeason1892Tests extends BaseTest {
 
         Map<String, Integer> sizes = new LinkedHashMap<>();
         Map<String, Integer> shortSquads = new LinkedHashMap<>();
+        java.util.Set<Long> members = new java.util.HashSet<>();
         for (Competition c : game.getAllLeagues()) {
             for (CompetitionEdition e : c.getEditions()) {
                 if (e.getDataId() != null && e.getDataId().endsWith(seasonId)
                         && e.getDataId().startsWith("football-league")) {
                     sizes.put(e.getDataId(), e.getParticipantClubsIds().size());
+                    members.addAll(e.getParticipantClubsIds());
                     for (Long id : e.getParticipantClubsIds()) {
                         Club club = game.getClubById(id);
                         if (club == null || club.getPlayers().size() < 11) {
@@ -126,7 +128,7 @@ class StartSeason1892Tests extends BaseTest {
             } else {
                 engine.continueGame();
             }
-            first = firstLeagueMatch(game);
+            first = firstLeagueMatch(game, members);
         }
 
         String previous = (Integer.parseInt(seasonId.substring(0, 4)) - 1) + "-" + seasonId.substring(2, 4);
@@ -141,12 +143,14 @@ class StartSeason1892Tests extends BaseTest {
                 champions == null ? null : champions.winner, champions == null ? null : champions.source);
     }
 
-    private static LocalDateTime firstLeagueMatch(SaveGame game) {
+    /** the first Football League match (either division; the Scottish League opens earlier) */
+    private static LocalDateTime firstLeagueMatch(SaveGame game, java.util.Set<Long> members) {
         LocalDateTime first = null;
         for (Club c : game.getAllClubs()) {
             for (List<Match> list : List.of(c.getScheduledMatches(), c.getPlayedMatches())) {
                 for (Match m : list) {
                     if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
+                            && members.contains(m.getHomeClubId())
                             && (first == null || m.getMatchDateTime().isBefore(first))) {
                         first = m.getMatchDateTime();
                     }
