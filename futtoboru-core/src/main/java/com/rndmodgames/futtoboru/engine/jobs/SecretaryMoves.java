@@ -130,7 +130,8 @@ public final class SecretaryMoves {
                     || Committee.hasDismissed(club, man.getId())) {
                 continue;
             }
-            int weight = weighed(game, man, other); // BUG-10's minimum asks what the committee weighs him at
+            // BUG-10's minimum asks what the committee weighs him at; CAREER-11: a club abroad adds his fit in its language
+            int weight = weighed(game, man, other) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, man);
             if (weight <= pickWeight || (min != null && weight < min)) {
                 continue;
             }

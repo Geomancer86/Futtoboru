@@ -296,7 +296,7 @@ public class MatchSimulator {
         boolean neutralTie = NeutralVenues.isNeutral(match);
         com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
                 InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
-                match.getMatchDateTime());
+                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub)); // CAREER-11
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)

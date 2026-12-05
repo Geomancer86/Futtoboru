@@ -384,8 +384,10 @@ public final class CraftLearning {
         if (club != null && game.getOwner() != null) {
             matches(game, club, today);
         }
+        CareerLanguages.monthly(game, today); // CAREER-11: living abroad teaches the language
         if (today.getDayOfWeek() == DayOfWeek.MONDAY) {
             weekly(game, today);
+            CareerLanguages.weekly(game, today); // CAREER-11: evening classes
         }
     }
 

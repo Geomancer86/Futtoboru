@@ -156,8 +156,10 @@ public final class CommitteeManager {
                     }
                 }
             }
-            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day)
-            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)));
+            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day);
+            // CAREER-11: a man without the club's language starts with a first-season handicap
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)
+                    - (man != null ? com.rndmodgames.futtoboru.engine.career.CareerLanguages.firstSeasonHandicap(club, man) : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }
@@ -220,7 +222,7 @@ public final class CommitteeManager {
      *
      * @return his id, or null (nobody to judge: the day after a dismissal)
      */
-    static Long judgedId(SaveGame game, Club club) {
+    public static Long judgedId(SaveGame game, Club club) {
         Person owner = game.getOwner();
         if (owner != null && owner.getId() != null && club == game.getCurrentClub()) {
             return owner.getId();

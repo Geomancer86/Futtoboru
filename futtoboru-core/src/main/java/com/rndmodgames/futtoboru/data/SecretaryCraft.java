@@ -42,7 +42,37 @@ public class SecretaryCraft implements Serializable {
     /** the last why lines ({@code engine.inbox.WhyLine} specs), newest last */
     private List<String> why = new ArrayList<>();
 
+    /** CAREER-11: the language he takes evening classes in (null: none); optional in saves */
+    private String classesLanguage;
+    /** CAREER-11: language id to the months of credit toward the next level; optional in saves */
+    private Map<String, Double> languageCredit = new TreeMap<>();
+    /** CAREER-11: how fast he learns languages (null: 1; a "born linguist" pick sets 2) */
+    private Double languageRate;
+
     public SecretaryCraft() {
+    }
+
+    public String getClassesLanguage() {
+        return classesLanguage;
+    }
+
+    public void setClassesLanguage(String classesLanguage) {
+        this.classesLanguage = classesLanguage;
+    }
+
+    public Map<String, Double> getLanguageCredit() {
+        if (languageCredit == null) {
+            languageCredit = new TreeMap<>();
+        }
+        return languageCredit;
+    }
+
+    public double getLanguageRate() {
+        return languageRate != null ? languageRate : 1.0;
+    }
+
+    public void setLanguageRate(Double languageRate) {
+        this.languageRate = languageRate;
     }
 
     public int getNegotiating() {
