@@ -784,3 +784,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-833 | Uruguay 1916-1920 tables (+ full results where printed) | merged (research) | Uruguay 1916-1920 tables (RSSSF); 1916 full results (es Wikipedia 9x9 grid = its table; 56 undated); 1917-20 Penarol-only rows (_curcc); 3 new clubs; exceptions where RSSSF and es Wikipedia differ |
 | R-834 | Mexico Liga Mexicana amateur 1903-04..1919-20 (tables + results where printed) | running | `ws/R-R-834` 2026-12-05 |
 | R-835 | Argentina 1922 AAm + 1923-1925 (AAF + AAm) results + tables | running | `ws/R-R-835` 2026-12-05 |
+| R-836 | Rio + Sao Paulo 1921-1925 (incl. Rio LMDT/AMEA split 1924-25) | running | `ws/R-R-836` 2026-12-05 |
