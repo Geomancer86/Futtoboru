@@ -24,12 +24,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | RAT-E2b (D62, B3 next #4): validate_staging.py evidence rules — leagueApps <= club games, caps monotonic, null never 0 (on research) | BOOK3PRO | `b3/RAT-E2b` | 2026-12-05 |
-| GBH-02 (B3 next #5, D64): governing bodies schema v2 at load (kind, country, authority, parents, dated members, powers, offices, dissolved, founding, majority) + validate.py; old bodies.json loads unchanged; no core rows before 15 Dec | BOOK3PRO | `b3/GBH-02` | 2026-12-05 |
+| GBH-02: DONE by WORKSTATION (ws/GBH-0203 merged c2d582c8d with GBH-03, 5 Dec). **B3: please drop b3/GBH-02** and take GBH-05 (Authorities page tree) instead; D68 lifted the 15 Dec core gate | BOOK3PRO | `b3/GBH-02` (drop) | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 6 | GBH-04 | Bodies.owner(power, country, date); events get optional `power`; meetings pick the owner; identity test 1888-1939 | Opus | after GBH-02 |
-| 7 | GBH-05 | Authorities page tree (parents, members, powers by date, next meeting) + layout test | Sonnet | after GBH-02 |
+| 6 | GBH-04 | TAKEN by WORKSTATION (ws/GBH-04 running) | - | - |
+| 7 | GBH-05 | Authorities page tree (parents, members, powers by date, next meeting) + layout test | Sonnet | GBH-02 merged: ready now (B3) |
 | 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | 10 | CAREER-09 | AI secretaries retire by age; player retirement letter at 65+ | Sonnet | SECRETARY_CAREER |
