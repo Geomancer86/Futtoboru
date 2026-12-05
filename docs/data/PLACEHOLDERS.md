@@ -115,7 +115,7 @@ In the game's words: a guess 4685 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1218 marked lines in 378 files.
+1219 marked lines in 378 files.
 
 | File | Lines |
 |---|---|
@@ -133,7 +133,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/recruitment/Offer.java` | 18 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/SecretaryCraft.java` | 22 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/TestMatchTie.java` | 28 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/AuthorityManager.java` | 2554 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/AuthorityManager.java` | 2561 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CareerLanguages.java` | 29 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftEffects.java` | 11, 23, 25 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftLearning.java` | 71, 88 |
@@ -262,7 +262,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/AnnualMeeting.java` | 65, 67, 72, 447 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/FoundingRule.java` | 29, 30, 32 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/GroundPlaces.java` | 7 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 144 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 162 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionCanvass.java` | 21, 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionManager.java` | 79, 81, 83, 85, 98, 100, 306, 977, 987 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10 |
@@ -396,10 +396,10 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchWatchView.java` | 91, 362 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderAdvice.java` | 14 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 172, 204, 328, 378, 476, 507, 937, 2072, 2076, 2077, 2091, 2096, 2132, 2375, 2812, 2959, 2961, 2962, 2994, 2995 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 172, 204, 330, 380, 478, 509, 959, 2099, 2103, 2104, 2118, 2123, 2159, 2402, 2839, 2991, 2993, 2994, 3026, 3027 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 142, 149 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 24 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 418, 816, 1193, 1232, 1246, 1249, 1337 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 418, 817, 1172, 1296, 1335, 1349, 1352, 1440 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/GameOptions.java` | 291 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/PositionAssigner.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/RatingProfile.java` | 72, 157, 213, 215 |
@@ -432,10 +432,10 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/autotest/PlayerBot.java` | 99 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/autotest/TrainingBalanceProbe.java` | 33 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/autotest/VicesInvariantsTests.java` | 39 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/data/PlaceTests.java` | 31, 33, 165, 167 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/data/PlaceTests.java` | 31, 33, 172, 174 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/career/CraftLearningTests.java` | 183 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/contracts/AdviceWordsTests.java` | 51 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/contracts/AiRetainedListTests.java` | 225 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/contracts/AiRetainedListTests.java` | 232 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/contracts/RetainedAdviceTests.java` | 277 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/cup/CharityDataTests.java` | 63 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/cup/CupEntryTests.java` | 162, 176 |
