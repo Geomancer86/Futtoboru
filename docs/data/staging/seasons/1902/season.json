@@ -7,7 +7,8 @@
     "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
   ],
   "countries": [
-    "brazil"
+    "brazil",
+    "argentina"
   ],
   "editions": [
     {
@@ -25,6 +26,23 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
       ],
       "notes": "Five clubs, all in their first league season (pt Wikipedia: SPAC, Paulistano, Mackenzie, Germania, Internacional). Single round-robin: eight matches each, 3 May to 25 October 1902 (pt Wikipedia, 20 matches). SPAC and Paulistano finished level on 12 points; SPAC won the title play-off 2-1 on 26 October. The printed championship table excludes the play-off; the results CSV keeps it as a 21st row with a note. Points 2 a win, 1 a draw as implied by the printed table (the rule is not stated on the page). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1902",
+      "competition": "argentine-primera-division",
+      "name": "1902 Argentine Association Football League",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "barracas-athletic-club",
+        "quilmes-cricket-club",
+        "belgrano-athletic-club",
+        "lomas-athletic"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1902.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1902_(Argentina)"
+      ],
+      "notes": "Five clubs (RSSSF, es Wikipedia): Barracas Athletic is the only newly admitted club. Double round-robin, eight matches each, 20 rows, 11 May to 21 September (RSSSF). Five results are awarded without a score (RSSSF prints wp-lp/lp-wp for each; 25 May Lomas lost to Alumni; 20 Jul Alumni v Quilmes, 27 Jul Quilmes v Belgrano, 30 Aug Alumni v Lomas, 21 Sep Lomas v Quilmes: first-named won in the last four) and the printed table adds up with them (see table_exceptions_R-818.json). Alumni won the title on 15 August (RSSSF). es Wikipedia prints only the table (same figures). It is the last season run by the Argentine Association Football League (renamed Argentine Football Association in 1903, es Wikipedia). Points 2 a win, 1 a draw (implied). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
     }
   ],
   "countryCalendars": [
@@ -48,6 +66,32 @@
         },
         "sources": [
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1902, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1902.html",
+          "notes": "First match printed 11 May 1902 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1902.html",
+          "notes": "Last match printed 21 September 1902 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1902.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1902_(Argentina)"
         ],
         "notes": "No midweek day or no-match day is printed."
       },

@@ -36,7 +36,7 @@ def test_the_shipped_pack_is_a_start_season_with_elevens_and_grounds():
     people = json.loads((PACK / "people.json").read_text(encoding="utf-8"))
     assert any(p.get("generated") for p in people), "short squads are topped up with generated men (D65)"
     ids = json.loads((PACK / "ids.json").read_text(encoding="utf-8"))
-    assert ids["range"] == [800000, 899999], "the top block: mods made against core keep 100 000 up"
+    assert ids["range"] == [800000, 809999], "its pack-band block (ID-SPACE: cut from 800 000-899 999, no number moved)"
 
 
 def test_a_dedupe_merge_into_a_loaded_man_keeps_the_loaded_id(tmp_path):
@@ -76,7 +76,8 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
         on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
         assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
     m92 = json.loads((validate.DEFAULT_ROOT / "season-1892-93" / "pack.json").read_text(encoding="utf-8"))
-    assert m92["seasons"] == ["1890-91", "1891-92", "1892-93"], "the seasons before it come as history"
+    # PACK-90: 1890-91 is its own follow-on pack now (season-1890-91, loaded first); 1891-92 still rides as history
+    assert m92["seasons"] == ["1891-92", "1892-93"], "the seasons before it come as history"
     assert "seasons/1892-93/results.json" in m92["files"], "a 1893-94 start shows 1892-93 as history"
 
 
@@ -264,19 +265,63 @@ def test_a_generated_ground_is_labelled_and_counted_as_generated():
 
 
 def test_a_start_pack_takes_a_free_block_never_the_mods_one():
-    """PACK-AR93: 100 000 blocks from 800 000 down while one is free (never 100 000-199 999, the mods' block), then
-    10 000 blocks from 90 000 down in the country area cut from core's old range."""
-    core = (1, 49_999)
-    english = [(k * 100_000, k * 100_000 + 99_999) for k in range(2, 9)]
-    assert bsp.number_block([core]) == (800_000, 100_000)
-    assert bsp.number_block([core] + english[1:]) == (200_000, 100_000)
-    assert bsp.number_block([core] + english) == (90_000, 10_000)
-    assert bsp.number_block([core] + english + [(90_000, 99_999)]) == (80_000, 10_000)
-    shipped = {}
+    """ID-SPACE: blocks of 10 000 in the pack band, the 800 000 slab first and its lowest block first; a reserved block
+    (season-1890-91 = PACK-90) only for its pack; never the mod band 100 000-199 999."""
+    core = (1, 89_999)
+    english = [(k * 100_000, k * 100_000 + 9_999) for k in range(2, 9)]
+    shipped = [core, (90_000, 99_999)] + english
+    assert bsp.number_block([core]) == (800_000, 10_000)
+    assert bsp.number_block(shipped, "season-1890-91") == (810_000, 10_000), "PACK-90's reserved block"
+    assert bsp.number_block(shipped) == (820_000, 10_000), "another pack skips the reserved block"
+    full_top = shipped + [(k, k + 9_999) for k in range(810_000, 900_000, 10_000)]
+    assert bsp.number_block(full_top) == (710_000, 10_000), "then the 700 000 slab"
+    taken = {}
     for p in validate.DEFAULT_ROOT.iterdir():
         reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
         if reg:
-            shipped[p.name] = tuple(reg["range"])
-    # f7ddefd44 widened core to 1-89 999 (staging needs it); season-1893 keeps 90 000-99 999
-    assert shipped["season-1893"] == (90_000, 99_999) and shipped["core"] == (1, 89_999)
+            taken[p.name] = tuple(reg["range"])
+    assert taken["season-1893"] == (90_000, 99_999) and taken["core"] == core
+    shipped = taken
     assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"
+
+
+FOLLOW = validate.DEFAULT_ROOT / "season-1890-91"
+
+
+def test_the_1890_pack_is_a_follow_on_season_with_its_rules_and_the_irish_league():
+    manifest = json.loads((FOLLOW / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == [] and manifest["seasons"] == ["1890-91"], "PACK-90: L1 follow-on, no start"
+    order = (validate.DEFAULT_ROOT / "index.txt").read_text(encoding="utf-8").split()
+    assert order.index("season-1889-90") < order.index("season-1890-91") < order.index("season-1892-93")
+    rec = json.loads((FOLLOW / "seasons/1890-91/season.json").read_text(encoding="utf-8"))
+    assert rec.get("calendar") and rec["countryCalendars"][0]["country"] == "ireland"
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+    assert sizes == {"football-league": 12, "fa-cup": 32, "irish-league": 8}
+    irish = json.loads((FOLLOW / "competitions.json").read_text(encoding="utf-8"))[0]
+    assert irish["id"] == "irish-league" and irish["founded"].startswith("1890-03-14") and len(irish["founders"]) == 8
+    people = json.loads((FOLLOW / "people.json").read_text(encoding="utf-8"))
+    assert not any(p.get("generated") for p in people), "a follow-on season adds no generated men"
+    squads = json.loads((FOLLOW / "seasons/1890-91/squads.json").read_text(encoding="utf-8"))
+    assert not any("balance" in sq for sq in squads), "no start balances: a later season's start state is never read"
+    ids = json.loads((FOLLOW / "ids.json").read_text(encoding="utf-8"))
+    assert ids["range"] == [810000, 819999], "its reserved block (ID-SPACE)"
+    hist = json.loads((FOLLOW / "seasons/1890-91/history.json").read_text(encoding="utf-8"))
+    assert any(h["id"] == "history-irish-league-table-1890-91" for h in hist)
+
+
+def test_follow_squads_keep_loaded_edition_and_later_non_scottish_clubs():
+    squads = [{"club": c} for c in ("loaded", "cup", "later-eng", "later-sco", "nowhere")]
+    later = {"later-eng": {"country": "england"}, "later-sco": {"country": "scotland"}}
+    kept = bsp.follow_squads(squads, [{"participants": ["cup"]}], {"loaded"}, later, {})
+    assert [sq["club"] for sq in kept] == ["loaded", "cup", "later-eng"]
+
+
+def test_yield_to_drops_moved_records_and_text_from_later_packs(tmp_path):
+    (tmp_path / "index.txt").write_text("core\nfollow\nlater\n", encoding="utf-8")
+    for p in ("core", "follow", "later"):
+        (tmp_path / p).mkdir()
+    bsp._write(tmp_path / "later" / "clubs.json", [{"id": "a"}, {"id": "b"}])
+    bsp._write(tmp_path / "later" / "text" / "en" / "history.json", {"club": {"a": {"text": "x"}, "b": {"text": "y"}}})
+    assert bsp.yield_to(tmp_path, "follow", {"club": {"a"}}) == {"later": 1}
+    assert bsp._read(tmp_path / "later" / "clubs.json") == [{"id": "b"}]
+    assert bsp._read(tmp_path / "later" / "text" / "en" / "history.json") == {"club": {"b": {"text": "y"}}}

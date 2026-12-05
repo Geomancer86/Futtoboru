@@ -18,7 +18,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
- * PACK-89 (producer): the 59 records (11 clubs, 10 grounds, 38 men) moved from the season packs into core keep the
+ * PACK-89 (producer): the 72 records (11 clubs, 10 grounds, 51 men) moved from the season packs into core keep the
  * runtime number their pack registered (core ids.json {@code moved}; the pack's entry stays, append-only). A save
  * made before PACK-89 stored those numbers, so an 1889-90 career still resolves them to the same clubs, grounds and
  * men: with every pack loaded, core-only, and in the 1889-90 start world.
@@ -64,7 +64,7 @@ class MovedRecordsKeepNumbersTests extends BaseTest {
                 n++;
             }
         }
-        assertEquals(59, n, "11 clubs, 10 grounds and 38 men moved into core");
+        assertEquals(72, n, "11 clubs, 10 grounds and 51 men moved into core (13 men PACK-90 numbered in season-1890-91)");
     }
 
     @Test

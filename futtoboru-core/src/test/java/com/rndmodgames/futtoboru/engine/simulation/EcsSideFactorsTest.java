@@ -34,7 +34,8 @@ class EcsSideFactorsTest extends BaseTest {
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 10, 6, 15, 0);
 
     /** Score, snapshot and stats of the settled match below, played on develop before ENG-SIDE (ecs-0.43). */
-    static final String GOLDEN_SETTLED = "0-0|-1121301959|-29192174";
+    // PASS-WHY (stats T3: long balls counted apart) moved only the stats hash; score and engine snapshot unchanged
+    static final String GOLDEN_SETTLED = "0-0|-1121301959|-28625006";
 
     @Test
     void aSettledManIsReturnedAsHeIs() {

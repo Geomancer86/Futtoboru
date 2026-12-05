@@ -69,14 +69,14 @@ public final class ForeignLeagueCard {
 
         boolean over = ForeignLeagues.over(season, today);
         VisLabel state = over && season.champion() != null
-                ? new WrapLabel(LanguageModLoader.format("foreign_card_champions", ForeignLeagues.clubName(season.champion())))
+                ? new WrapLabel(LanguageModLoader.format("foreign_card_champions", ForeignLeagues.clubName(season.champion(), season.year())))
                 : CompetitionUi.dim(LanguageModLoader.getValue("foreign_card_not_over"));
         state.setName("foreignState");
         card.add(state).left().padTop(UiTheme.space("xs")).row();
 
         card.add(header()).left().padTop(UiTheme.space("xs")).row();
         for (Row r : ForeignLeagues.tableOn(season, today)) {
-            card.add(line(r)).left().row();
+            card.add(line(r, season.year())).left().row();
         }
 
         List<Result> played = ForeignLeagues.playedOn(season, today);
@@ -86,8 +86,8 @@ public final class ForeignLeagueCard {
             card.add(recent).left().padTop(UiTheme.space("sm")).row();
             for (int i = played.size() - 1; i >= 0 && i >= played.size() - RECENT; i--) {
                 Result r = played.get(i);
-                VisLabel l = new WrapLabel(r.date() + "  " + ForeignLeagues.clubName(r.home()) + " " + r.homeGoals() + "-"
-                        + r.awayGoals() + " " + ForeignLeagues.clubName(r.away())
+                VisLabel l = new WrapLabel(r.date() + "  " + ForeignLeagues.clubName(r.home(), season.year()) + " " + r.homeGoals() + "-"
+                        + r.awayGoals() + " " + ForeignLeagues.clubName(r.away(), season.year())
                         + (season.generated() ? " (" + LanguageModLoader.getValue("foreign_card_sim_tag") + ")" : ""));
                 l.setWrap(false);
                 card.add(l).left().row();
@@ -129,11 +129,11 @@ public final class ForeignLeagueCard {
         return header;
     }
 
-    private static VisTable line(Row r) {
+    private static VisTable line(Row r, int year) {
         VisTable line = new VisTable();
         line.add(new WrapLabel(String.valueOf(r.pos()), Align.right)).width(UiTheme.size("table.league.pos")).right()
                 .padRight(UiTheme.space("xs"));
-        VisLabel club = new WrapLabel(ForeignLeagues.clubName(r.club()));
+        VisLabel club = new WrapLabel(ForeignLeagues.clubName(r.club(), year));
         club.setEllipsis(true);
         line.add(club).width(UiTheme.size("table.league.club")).left();
         int[] stats = { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst() };

@@ -154,7 +154,15 @@ class SeasonPackLoadTests extends BaseTest {
             sb.append(s.getDataId()).append(' ').append(s.getId()).append(' ').append(s.getStartDate()).append('\n');
         }
         for (Club club : db.getClubs()) {
-            club(sb, club);
+            // PACK-90: the shipped season-1890-91 pack founds the Irish League (14 March 1890); its founders who enter
+            // later are built after every start object (no start id moves) and the fixture pack has no such league
+            if (db.entersLater(club.getDataId()) && club.getCountry() != null
+                    && "ireland".equals(club.getCountry().getDataId())) {
+                continue;
+            }
+            // PACK-90: a club that enters later (the Scottish founders, 30 April 1890) is engaged on its first season's
+            // wage bands, which the shipped season-1890-91 pack sets (the fixture has none): its wages are left out
+            club(sb, club, !db.entersLater(club.getDataId()));
         }
         for (Competition c : db.getCompetitions()) {
             for (CompetitionEdition e : c.getEditions()) {
@@ -167,6 +175,10 @@ class SeasonPackLoadTests extends BaseTest {
     }
 
     private static void club(StringBuilder sb, Club club) {
+        club(sb, club, true);
+    }
+
+    private static void club(StringBuilder sb, Club club, boolean wages) {
         sb.append(club.getDataId()).append('#').append(club.getId()).append(' ').append(club.getClubBalance())
                 .append(' ').append(club.getStadium() != null ? club.getStadium().getId() : null).append(':');
         for (Player p : club.getPlayers()) {
@@ -176,7 +188,7 @@ class SeasonPackLoadTests extends BaseTest {
         }
         for (PlayerContract c : club.getPlayerContracts()) {
             sb.append(c.getId()).append('/').append(c.getPlayerId()).append('/').append(c.getContractType())
-                    .append('/').append(c.getWeeklyWage()).append(';');
+                    .append('/').append(wages ? c.getWeeklyWage() : null).append(';');
         }
         sb.append('\n');
     }

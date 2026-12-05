@@ -1208,28 +1208,15 @@
       "francis-marindin-1838": 1761,
       "charles-clegg-1850": 1762,
       "charles-james-hughes-1853": 1763,
-      "alex-gibson-1865": 1784,
-      "adam-tait-1865": 1785,
-      "alex-mathieson-1865": 1786,
       "james-campbell-1869": 1787,
-      "archibald-ritchie-1868": 1788,
-      "john-mercer-1865": 1789,
-      "andrew-inch-1865": 1790,
-      "william-kadie-1865": 1791,
-      "john-hastings-1865": 1792,
-      "thomas-howden-1865": 1793,
       "alexander-keiller-1867": 1794,
       "thomas-simpson-1865": 1795,
       "adam-elliot-1865": 1796,
       "james-coates-1865": 1797,
-      "john-miller-1865": 1798,
-      "john-anderson-1865": 1799,
-      "john-gray-1865": 1800,
       "thomas-nelson-1865": 1801,
       "alexander-robertson-hall-1865": 1802,
       "william-dall-1865": 1803,
       "john-cameron-1865-2": 1804,
-      "james-hepburn-1865": 1805,
       "john-clelland-1863": 1806,
       "william-paul-1867": 1807,
       "jonah-parker-g778": 1808,
@@ -2142,9 +2129,29 @@
       }
     },
     "person": {
+      "adam-tait-1865": {
+        "number": 810007,
+        "from": "season-1890-91"
+      },
+      "alex-gibson-1865": {
+        "number": 810012,
+        "from": "season-1890-91"
+      },
+      "alex-mathieson-1865": {
+        "number": 810013,
+        "from": "season-1890-91"
+      },
       "alex-mcleod-1865": {
         "number": 800094,
         "from": "season-1889-90"
+      },
+      "andrew-inch-1865": {
+        "number": 810014,
+        "from": "season-1890-91"
+      },
+      "archibald-ritchie-1868": {
+        "number": 810015,
+        "from": "season-1890-91"
       },
       "charles-kelly-1865-2": {
         "number": 800132,
@@ -2194,6 +2201,10 @@
         "number": 700263,
         "from": "season-1892-93"
       },
+      "james-hepburn-1865": {
+        "number": 810046,
+        "from": "season-1890-91"
+      },
       "james-logan-1865": {
         "number": 800217,
         "from": "season-1889-90"
@@ -2210,9 +2221,21 @@
         "number": 800237,
         "from": "season-1889-90"
       },
+      "john-anderson-1865": {
+        "number": 810050,
+        "from": "season-1890-91"
+      },
       "john-dewar-1865": {
         "number": 800265,
         "from": "season-1889-90"
+      },
+      "john-gray-1865": {
+        "number": 810052,
+        "from": "season-1890-91"
+      },
+      "john-hastings-1865": {
+        "number": 810053,
+        "from": "season-1890-91"
       },
       "john-lappin-1865": {
         "number": 800271,
@@ -2221,6 +2244,14 @@
       "john-mccorkindale-1865": {
         "number": 700335,
         "from": "season-1892-93"
+      },
+      "john-mercer-1865": {
+        "number": 810054,
+        "from": "season-1890-91"
+      },
+      "john-miller-1865": {
+        "number": 810055,
+        "from": "season-1890-91"
       },
       "john-quigley-1865": {
         "number": 800278,
@@ -2262,6 +2293,10 @@
         "number": 700446,
         "from": "season-1892-93"
       },
+      "thomas-howden-1865": {
+        "number": 810070,
+        "from": "season-1890-91"
+      },
       "thomas-robertson-1863": {
         "number": 800328,
         "from": "season-1889-90"
@@ -2285,6 +2320,10 @@
       "william-gulliland-1871": {
         "number": 800350,
         "from": "season-1889-90"
+      },
+      "william-kadie-1865": {
+        "number": 810084,
+        "from": "season-1890-91"
       },
       "william-paul-1866": {
         "number": 800359,

@@ -12349,34 +12349,32 @@
     "id": "alex-gibson-1865",
     "firstName": "Alex",
     "lastName": "Gibson",
-    "born": "1866-11-12",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189008091.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "adam-tait-1865",
     "firstName": "Adam",
     "lastName": "Tait",
-    "born": "1868-12-22",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189011221.html",
       "https://londonhearts.com/scores/games/189012061.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "alex-mathieson-1865",
     "firstName": "Alex",
     "lastName": "Mathieson",
-    "born": "1870-11-23",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -12386,8 +12384,7 @@
       "https://londonhearts.com/scores/games/189108081.html",
       "https://londonhearts.com/scores/games/189204021.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "james-campbell-1869",
@@ -12421,7 +12418,7 @@
     "id": "archibald-ritchie-1868",
     "firstName": "Archibald",
     "lastName": "Ritchie",
-    "born": "1868-05-25",
+    "born": "1868-10",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -12433,14 +12430,13 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
       "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "Full name as sourced: Archibald Ritchie. Clubs named in the cap sources: East Stirlingshire. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Merged duplicate archibald-ritchie-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "Full name as sourced: Archibald Ritchie. Clubs named in the cap sources: East Stirlingshire. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Merged duplicate archibald-ritchie-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-mercer-1865",
     "firstName": "John",
     "lastName": "Mercer",
-    "born": "1863-11-22",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
@@ -12452,60 +12448,55 @@
       "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 19 Feb 1898 v Wales (The Oval (Council Field)) for Distillery; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Lisburn Distillery; 18 Feb 1899 v England (Roker Park). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (5): 22 Feb 1902 v Wales (Cardiff Arms Park, Cardiff) for Linfield; 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery; 12 Mar 1904 v England (Solitude, Belfast); 18 Mar 1905 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 19 Feb 1898 v Wales (The Oval (Council Field)) for Distillery; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Lisburn Distillery; 18 Feb 1899 v England (Roker Park). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (5): 22 Feb 1902 v Wales (Cardiff Arms Park, Cardiff) for Linfield; 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery; 12 Mar 1904 v England (Solitude, Belfast); 18 Mar 1905 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery."
   },
   {
     "id": "andrew-inch-1865",
     "firstName": "Andrew",
     "lastName": "Inch",
-    "born": "1864-05-17",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "william-kadie-1865",
     "firstName": "William",
     "lastName": "Kadie",
-    "born": "1867-10-13",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-hastings-1865",
     "firstName": "John",
     "lastName": "Hastings",
-    "born": "1863-09-21",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "thomas-howden-1865",
     "firstName": "Thomas",
     "lastName": "Howden",
-    "born": "1862-12-25",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "alexander-keiller-1867",
@@ -12570,40 +12561,37 @@
     "id": "john-miller-1865",
     "firstName": "John",
     "lastName": "Miller",
-    "born": "1865-07-08",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189101101.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-anderson-1865",
     "firstName": "John",
     "lastName": "Anderson",
-    "born": "1862-07-06",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189101101.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-gray-1865",
     "firstName": "John",
     "lastName": "Gray",
-    "born": "1868-03-11",
+    "born": "1865",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189101101.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "thomas-nelson-1865",
@@ -12661,7 +12649,7 @@
     "id": "james-hepburn-1865",
     "firstName": "James",
     "lastName": "Hepburn",
-    "born": "1864-04-04",
+    "born": "1865-01",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -12672,9 +12660,8 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
     ],
-    "notes": "Full name as sourced: James \"Jock\" Hepburn. Clubs named in the cap sources: Alloa Athletic. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "knownAs": "Jock Hepburn",
-    "generated": true
+    "notes": "Full name as sourced: James \"Jock\" Hepburn. Clubs named in the cap sources: Alloa Athletic. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error).",
+    "knownAs": "Jock Hepburn"
   },
   {
     "id": "john-clelland-1863",

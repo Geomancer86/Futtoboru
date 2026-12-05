@@ -1,0 +1,61 @@
+{
+  "id": "1904",
+  "name": "1904 Season",
+  "description": "Staged pack for the 1904 season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1904-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1904.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1904_(Argentina)"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1904",
+      "competition": "argentine-primera-division",
+      "name": "1904 Argentine Primera Division",
+      "participants": [
+        "belgrano-athletic-club",
+        "buenos-aires-english-high-school",
+        "lomas-athletic",
+        "barracas-athletic-club",
+        "estudiantes-buenos-aires",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1904.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1904_(Argentina)"
+      ],
+      "notes": "Six clubs (RSSSF, es Wikipedia): Estudiantes (Buenos Aires) is admitted, replacing Flores. Double round-robin, ten matches each, 30 rows, 9 May to 24 September (RSSSF); three results are awarded without a score (28 Aug Alumni v Quilmes and Lomas v Barracas, both marked n/p, and 24 Sep Barracas v Quilmes: first-named won). Belgrano Athletic won the title on 7 August and ended Alumni's run (es Wikipedia). RSSSF and es Wikipedia print the same table, and the rows equal it. Points 2 a win, 1 a draw (implied). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-09",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1904.html",
+          "notes": "First match printed 9 May 1904 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-24",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1904.html",
+          "notes": "Last match printed 24 September 1904 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1904.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1904_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1904, every month in the start year (inverted)."
+    }
+  ]
+}

@@ -1586,3 +1586,15 @@
 
 - 2026-12-05 · BLOCKED->DONE · FIX-RED469 · DEV #469 red (2): ReferenceResults seasons unsorted after the 1893 Argentina pack (History listed 1893 last; now sorted), TestMatchReportTests read the base bundle only (ARG-AI paper_abroad keys raw in the test; now BundleFragments.builtIn); fixed by WS PM inline, tests + 9 guards green
 - 2026-12-05 · DONE · PASS-WHY · merged (long balls counted apart, team + player pass columns ground-only with Long column, era why line; no engine change). Season 2.5 R1-R8 + S2-S4 all merged; S1 green streak next.
+- 2026-12-05 · MERGE (develop) · ARG-AI @ d2de5863 (Argentine league AI-only in other careers: real 1893-1900, simulated 1901+, Competitions card + paper Abroad) + research (R-806..R-815, GOLD-DATA 866->0) into develop; staged people unioned with GEN-WAR; FIX core id range 1-49,999 -> 1-89,999 (PACK-AR93 cut left staging no room; season-1893 keeps 90,000-99,999; a further start pack needs an id-space rule); guards + pack load tests green; Jenkins not reachable from here (off LAN).
+- 2026-12-05 · MERGE (research) · R-817 (first-season gaps at ceiling) + R-818 (Argentina 1901-05); gate skips abandoned rows; CLAIM ARG-AI-2 (builder for resources/foreign/argentina.csv so researched seasons replace simulated ones).
+
+- 2026-12-05 · NOTE · Jenkins freeze lifted (producer); ws/HOLD-merge-batch merged to develop (ID-SPACE, PLACEHOLDERS, FIX-ABROAD-WEEK; test conflict with ARG-AI-2 resolved: sim season 1906 + [from,to) window); guards + id/foreign/pack tests green, validate 0 errors
+
+- 2026-12-05 · CLAIM · PACK-90, RULE-90 · Season 3 non-lever cards (levers SCOT-PRO/VOTE-91 wait for 9 Dec; CARRY-90 after PACK-90)
+- 2026-12-05 · CLAIM+DONE · FIX-ECSGOLD (match-engine-council-review PM) · develop red EcsSideFactorsTest settled golden; bisect: PASS-WHY (stats T3) moved only the stats hash, score and engine snapshot unchanged; re-pinned with reason. Full fast tier 3671 green (2 ModPackLoad failures were a stale target/ fixture locally).
+- 2026-12-05 · CLAIM · S1 green streak (WS PM match-engine-council-review): 5 green DEV + 3 green Windows Soaks before v0.6.2 (15 Dec); red-fix lane at once on any red. v0.6.2 release-notes draft written (private), to finalise at tag time.
+
+- 2026-12-05 · DONE · PACK-90 · merged (gamedata/season-1890-91 follow-on, block 810k; Irish League AI founded 14 Mar 1890; pack L2 counting generated). **B3 PACK-89 note:** PACK-90 moved 1890-91 records out of season-1892-93 (history now 1891-92 only) via build_start_pack --follow-on; if PACK-89 conflicts, take develop's season packs + index.txt and re-run `python tools/data/build_start_pack.py --season 1890-91 --follow-on` (deterministic).
+- 2026-12-05 · DONE · RULE-90 · merged (McCrum penalty deferred, coded; G3 1890-91 100%; effective date 1890-09-01, announced 2 Jun 1890 kept in notes)
+- 2026-12-05 · CLAIM · CARRY-90

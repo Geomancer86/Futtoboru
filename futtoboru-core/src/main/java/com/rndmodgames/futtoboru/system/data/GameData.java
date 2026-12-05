@@ -1347,6 +1347,10 @@ public class GameData {
         }
         long first = range.child.asLong();
         long last = range.child.next.asLong();
+        String band = IdAllocator.bandProblem(pack, first, last);
+        if (band != null) {
+            return band;
+        }
         for (Map.Entry<String, Registry> r : registries.entrySet()) {
             if (first <= r.getValue().last && r.getValue().first <= last) {
                 return "ids.json range [" + first + ", " + last + "] overlaps pack `" + r.getKey() + "` ["
@@ -3095,6 +3099,10 @@ public class GameData {
                 && range.child.next.asLong() <= IdAllocator.REGISTRY_MAX) {
             reg.first = range.child.asLong();
             reg.last = range.child.next.asLong();
+            String band = IdAllocator.bandProblem(pack, reg.first, reg.last);
+            if (band != null) {
+                report.error(where, band);
+            }
         } else {
             report.error(where, "`range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX);
         }

@@ -1,17 +1,5 @@
 {
   "club": {
-    "ardwick": {
-      "hook": "Un equipo de iglesia de Gorton convertido en club de la Alliance, camino de la Segunda División.",
-      "history": [
-        "El Ardwick nació en 1880 como St. Mark's (West Gorton) y tomó el nombre de Ardwick en 1887, el año en que se mudó al nuevo campo de Hyde Road, inaugurado el 17 de septiembre de 1887.",
-        "Ingresó en la Football Alliance en 1891-92 y acabó séptimo de doce con 18 puntos. La Alliance se disolvió entonces y en 1892 el Ardwick entró en la nueva Segunda División de la Liga."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
-        "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-      ]
-    },
     "burton-swifts": {
       "hook": "El club de una ciudad cervecera de Staffordshire, quinto en la Alliance.",
       "history": [
@@ -21,28 +9,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-      ]
-    },
-    "casuals": {
-      "hook": "Un equipo de antiguos alumnos de los colegios públicos, amateur hasta el final.",
-      "history": [
-        "El Casuals se formó en 1883 en Londres con antiguos alumnos de Eton, Westminster y Charterhouse, y más tarde incorporó jugadores de todos los colegios públicos y universidades. Empezó en Wandsworth Common y se mudó a Wormwood Scrubs en 1890.",
-        "Para la FA Cup de 1890 se unió al Old Carthusians, que había ganado la Copa nueve años antes. En 1939 se fusionó con el Corinthian para formar el Corinthian-Casuals."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Casuals_F.C."
-      ]
-    },
-    "clarence": {
-      "hook": "Un club de jóvenes de iglesia que se retiró antes de 1891-92.",
-      "history": [
-        "El Clarence se formó en 1882 y tomó su nombre del Clarence Place Hall de la Church of Ireland Young Men's Society. Acabó séptimo en 1890-91.",
-        "Se retiró el 1 de septiembre de 1891 y fue liquidado en junio de 1892."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Clarence_F.C.",
-        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
       ]
     },
     "clyde": {
@@ -55,19 +21,6 @@
         "https://en.wikipedia.org/wiki/Clyde_F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
-      ]
-    },
-    "glentoran": {
-      "hook": "El club astillero del este de Belfast, en el Oval desde 1892.",
-      "history": [
-        "El Glentoran se fundó en 1882 por obreros del astillero Harland and Wolff y se constituyó en sociedad limitada en 1889, con inversión de Viscount Pirrie y G. W. Wolff. Pasó de Ormeau Park a Westbourne en 1886 y al Oval en 1892.",
-        "Miembro fundador de la Irish League en 1890, ganó su primer título en 1894 y la Copa de Viena en una gira europea en 1914. En noviembre de 1973 fue el primer club irlandés en unos cuartos de final de la Recopa, tras vencer 3-1 al Brann después de un 1-1.",
-        "Es uno de los tres clubes de la Irish League que nunca han descendido; en 1967 jugó en la United Soccer Association como los Detroit Cougars y en 2002-03 ganó la liga, la Copa de la Liga y el County Antrim Shield."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Glentoran_F.C.",
-        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
       ]
     },
     "luton-town": {
@@ -88,17 +41,6 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
-      ]
-    },
-    "middlesbrough-ironopolis": {
-      "hook": "Los advenedizos profesionales de Teesside que ganaron tres ligas del Norte seguidas y subieron a la Football League.",
-      "history": [
-        "El Middlesbrough Ironopolis jugó en la Northern League de 1890 a 1893 y ganó tres títulos seguidos. Se hizo profesional en 1889 y formó una plantilla de mayoría escocesa; el Middlesbrough FC lo imitó en una semana.",
-        "Jugaba en el Paradise Ground, un antiguo campo de rugby de Linthorpe Road, y llegó a cuartos de la FA Cup, donde cayó ante el Preston North End tras una repetición. En 1893-94 fue undécimo de 15 en la Segunda División, perdió el Paradise Ground al acabar la temporada y en 1894 notificó el despido a sus profesionales al liquidarse el club."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
         "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
       ]
     },

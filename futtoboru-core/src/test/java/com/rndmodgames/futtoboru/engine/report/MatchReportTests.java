@@ -8,8 +8,6 @@ import static org.junit.jupiter.api.Assertions.fail;
 
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -63,12 +61,11 @@ class MatchReportTests {
     @BeforeAll
     static void loadBundles() throws IOException {
         for (String name : BUNDLES) {
-            Properties p = new Properties();
             try (InputStream in = MatchReportTests.class.getResourceAsStream("/mods/language/" + name + ".properties")) {
                 assertNotNull(in, name);
-                p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
             }
-            bundles.put(name, p);
+            // RULE-90: base bundle plus the language's fragments (BUILD.md BUNDLE-FRAG), as the game reads it
+            bundles.put(name, com.rndmodgames.localization.BundleFragments.builtIn(name.substring("BaseBundle_".length())));
         }
     }
 

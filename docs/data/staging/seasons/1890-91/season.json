@@ -179,5 +179,36 @@
       }
     ],
     "notes": "SJ-89: the 1890-91 calendar rules from the real dates."
-  }
+  },
+  "countryCalendars": [
+    {
+      "country": "ireland",
+      "seasonTurns": "06-01",
+      "rollover": "06-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "09-06",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+          "notes": "The first Irish League Saturday was 6 Sep 1890 (era event press-1890-irish-league-founded)."
+        },
+        "closes": {
+          "onOrBefore": "04-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+          "notes": "The first season ended on 30 April 1891 (a Thursday); the last Saturday on or before it closes the League. docs/data/irish_results_1890-91.csv prints no dates."
+        },
+        "midweek": "wednesday",
+        "founding": "03-14",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+        ],
+        "notes": "PACK-90 (D58 rails, as SCO-1890): Ireland's own calendar. The season turns (and the Irish League rolls over) on 1 June, as Scotland's (placeholder, D30); `midweek` Wednesday is a placeholder."
+      },
+      "cups": [],
+      "notes": "PACK-90: no Irish cup is played in the game yet (docs/data/irishcup_*.csv are reference), so no cup dates block League Saturdays."
+    }
+  ]
 }
