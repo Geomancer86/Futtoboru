@@ -480,6 +480,12 @@ public final class CraftLearning {
         if (delegated && mineNow > 0) {
             why(secretary, WhyLine.of(m.wasByPolicy() ? "craft_why_policy" : "craft_why_hand", delegateName(m, delegate),
                     m.getTitle() != null ? m.getTitle() : "", WhyLine.word(shareWord(share))));
+            double normalShare = m.wasByPolicy() ? CraftRates.normal().policyShare() : CraftRates.normal().handShare();
+            if (share != normalShare) { // DIFF-02: say so when the level moved the share
+                why(secretary, WhyLine.of(share > normalShare ? "diff_why_learn_delegated_up"
+                        : "diff_why_learn_delegated_down",
+                        WhyLine.word(com.rndmodgames.futtoboru.system.newgame.DifficultyOptions.level(game).labelKey())));
+            }
         }
         if (kind.outcome() && (mineNow > 0 || theirsNow > 0)) {
             m.setCraftNote(AWAIT + mineNow + ":" + theirsNow);

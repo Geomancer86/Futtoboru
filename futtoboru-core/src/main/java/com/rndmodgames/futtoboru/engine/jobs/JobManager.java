@@ -283,6 +283,19 @@ public class JobManager {
     }
 
     /**
+     * DIFF-02: the standing a club asks of {@code person}: the player's own man is asked the level's {@code
+     * fame.threshold} more or less (Easy -5, Hard +5); every other man, AI secretaries included, the club's own minimum.
+     */
+    public static Integer minStandingFor(SaveGame game, Person person, Integer min) {
+        if (min == null || game == null || person == null || person != game.getOwner()) {
+            return min;
+        }
+        int shift = (int) Math.round(com.rndmodgames.futtoboru.system.newgame.DifficultyDial.value(game,
+                com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME, 0));
+        return Math.max(0, min + shift);
+    }
+
+    /**
      * Initialize job openings for all vacant positions (called when game starts)
      *
      * Creates job openings for all clubs that have vacant positions.
@@ -637,7 +650,7 @@ public class JobManager {
     private Integer calculateMatchPercentage(Person applicant, JobOpening jobOpening) {
         // v1.0: Simple calculation based on reputation
         Integer applicantRep = applicant.getReputation();
-        Integer minRep = jobOpening.getMinReputation();
+        Integer minRep = minStandingFor(currentGame, applicant, jobOpening.getMinReputation()); // DIFF-02
 
         if (minRep == null || minRep <= 0 || applicantRep >= minRep) {
             // No requirement, or meets it - 100% match
@@ -701,7 +714,8 @@ public class JobManager {
         // G-05: a committee does not take back a secretary it dismissed
         boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, applicant.getId());
         // BUG-10: a club wants a man of its standing
-        boolean shortOfStanding = lacksStanding(applicant, jobOpening.getMinReputation());
+        Integer askedStanding = minStandingFor(currentGame, applicant, jobOpening.getMinReputation());
+        boolean shortOfStanding = lacksStanding(applicant, askedStanding);
         // v1.0: Simple logic - make offer if match percentage >= 70%
         if (!dismissedHere && !shortOfStanding && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
@@ -715,13 +729,17 @@ public class JobManager {
             if (club != null && applicant == currentGame.getOwner()) {
                 // WHY-AUDIT: every turning-down of the player's letter says why
                 sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
-                        : shortOfStanding ? "job_refused_standing" : "job_refused_match");
+                        : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
             }
         }
     }
 
     /** BUG-10: the club's letter turning the player down for want of standing (the reason, in his inbox). */
     private void sendRefusal(Person applicant, Club club, String reasonKey) {
+        sendRefusal(applicant, club, reasonKey, minStanding(currentGame, club));
+    }
+
+    private void sendRefusal(Person applicant, Club club, String reasonKey, Integer asked) {
         Message message = new Message();
         message.setId(nextId());
         message.setRemitent(null);
@@ -730,8 +748,11 @@ public class JobManager {
         message.setPriority(MessagePriority.NORMAL);
         message.setMessageType(MSG_REFUSED_STANDING);
         message.setTitle(LanguageModLoader.format("job_refused_standing_title", club.getName()));
+        String why = "job_refused_standing".equals(reasonKey)
+                ? com.rndmodgames.futtoboru.system.newgame.DifficultyDial.why(currentGame,
+                        com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME) : ""; // DIFF-02
         message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
-                applicant.getReputation(), minStanding(currentGame, club)));
+                applicant.getReputation(), asked) + (why.isEmpty() ? "" : "\n\n" + why));
         message.setIsRead(false);
         message.setIsDeleted(false);
         if (currentGame.getAllMessages() == null) {

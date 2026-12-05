@@ -76,7 +76,7 @@ public final class Approaches {
             why = WHY_NAME;
             whyArg = club.getName();
         }
-        Integer min = JobManager.minStanding(game, club);
+        Integer min = JobManager.minStandingFor(game, owner, JobManager.minStanding(game, club)); // DIFF-02
         if (weight < pickWeight + APPROACH_MARGIN || JobManager.lacksStanding(owner, min)) {
             return null;
         }
