@@ -1632,3 +1632,5 @@
 - 2026-12-05 · MERGE (research) · R-848 (Uruguay 1931-35), R-849 (Rio + SP 1931-35), R-847 (Argentina 1929-30); gate: decided-on-points rows count; Argentina real 1893-1930 on research; develop merge waiting on the producer. CLAIM R-851, R-852.
 
 - 2026-12-05 · DONE · SCOT-PRO2 · merged (pointer letter + Candidates hint + paper lines; limit: quiet close-season weeks print no paper)
+
+- 2026-12-05 · DONE · PACK-91 · merged (season-1891-92 follow-on, block 820k; 3 D31 fixes: country calendar keying, foreign clubs out of Alliance, Irish calendars clear of FA Cup days; 7 G1/G2 gaps posted on BOARD for research) · CLAIM · CARRY-91
