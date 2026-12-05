@@ -602,6 +602,8 @@ public class GameData {
     private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
+    /** START-1892: the start season the player picked at New Career (null = the default, {@link #startSeason()}). */
+    private volatile String chosenStart;
     /** H-05: text entries read, waiting for their keys to be resolved. */
     private final List<PendingText> pendingTexts = new ArrayList<>();
     /** H-05: language -> kind (club, person) -> canonical id -> text. */
@@ -919,6 +921,15 @@ public class GameData {
      * reference; its squads and edition participants are never read by play (D17). Null when there is no season.
      */
     public String startSeason() {
+        String chosen = chosenStart;
+        if (chosen != null) {
+            return chosen;
+        }
+        return defaultStartSeason();
+    }
+
+    /** START-1892: {@link #startSeason()} without the player's pick: the first startable season. */
+    public String defaultStartSeason() {
         List<DataRecord> seasons = all(SEASON);
         for (String id : startSeasons) {
             for (DataRecord r : seasons) {
@@ -928,6 +939,62 @@ public class GameData {
             }
         }
         return seasons.isEmpty() ? null : seasons.get(0).id();
+    }
+
+    /**
+     * START-1892 (D60 P7, D61 Q-6): the seasons a New Career may start in: every declared start season
+     * ({@code pack.json} {@code startSeasons}, core first, then mods) that has a live {@code season.json}, in load
+     * order; else the default start season alone. A pack promoted into core with its season in {@code startSeasons}
+     * appears here with no code change.
+     */
+    public List<String> startableSeasons() {
+        List<String> out = new ArrayList<>();
+        for (String id : startSeasons) {
+            DataRecord r = get(SEASON, id);
+            if (r != null && !out.contains(r.id())) {
+                out.add(r.id());
+            }
+        }
+        String fallback = defaultStartSeason();
+        if (out.isEmpty() && fallback != null) {
+            out.add(fallback);
+        }
+        return out;
+    }
+
+    /**
+     * START-1892: the start season the next world is built for ({@link #startSeason()}); null or the default goes
+     * back to the default. A season that is not startable ({@link #startableSeasons()}) is refused.
+     *
+     * @return true when the pick was taken
+     */
+    public boolean chooseStartSeason(String seasonId) {
+        if (seasonId == null || seasonId.equalsIgnoreCase(String.valueOf(defaultStartSeason()))) {
+            chosenStart = null;
+            return true;
+        }
+        for (String id : startableSeasons()) {
+            if (id.equalsIgnoreCase(seasonId)) {
+                chosenStart = id;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * START-1892: the startable season whose start date falls in {@code year} (a save's {@code startSeason} world
+     * option), or null.
+     */
+    public String startableSeasonOfYear(int year) {
+        for (String id : startableSeasons()) {
+            DataRecord r = get(SEASON, id);
+            String start = r == null ? null : r.str("start");
+            if (start != null && start.startsWith(Integer.toString(year))) {
+                return id;
+            }
+        }
+        return null;
     }
 
     private static Map<String, JsonValue> squadTable(DataRecord squad, String field) {

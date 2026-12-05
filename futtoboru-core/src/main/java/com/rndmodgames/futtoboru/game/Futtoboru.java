@@ -343,6 +343,7 @@ public class Futtoboru extends Game {
      * game gets a fresh seed unless one is forced ({@link #reseedForNewGame()}).
      */
     public void prepareNewGame() {
+        DatabaseLoader.chooseStartSeason(null); // START-1892: New Career opens on the default start season
         prepareNewGame(null);
     }
 

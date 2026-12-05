@@ -260,11 +260,20 @@ public class ScriptsManager {
         // For modern leagues, use modern rules (3-1-0, goal difference)
         com.rndmodgames.futtoboru.data.CompetitionRules rules;
         java.time.LocalDateTime startDate = currentGame.getGameStartDate();
-        if (startDate != null && startDate.getYear() == 1888) {
-            // G-11: points and tie-break from the era profile (2-1-0, goal average in 1888-89)
+        if (startDate != null) {
+            // G-11: points and tie-break from the era profile (2-1-0, goal average in 1888-89); START-1892: for any
+            // start season (it was 1888 only), scoped to the league's own competition (the Second Division in 1892)
+            Long competitionId = (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_COMPETITION);
+            String scope = "football-league";
+            for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
+                if (competitionId != null && competitionId.equals(c.getId()) && c.getDataId() != null) {
+                    scope = c.getDataId();
+                }
+            }
             rules = com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
-                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), "football-league"));
-            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (1888-89)");
+                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), scope));
+            Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
+                    + startDate.getYear() + ")");
         } else {
             rules = com.rndmodgames.futtoboru.data.CompetitionRules.createDefaultRules();
             Log.info(Log.ENGINE_SCRIPTS, "Assigned DEFAULT competition rules to league");

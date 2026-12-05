@@ -1,0 +1,182 @@
+[
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "fullName": "Sunderland Association Football Club",
+    "founded": 1879,
+    "country": "england",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Sunderland and District Teachers A.F.C.",
+        "from": 1879,
+        "to": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "notes": "Founded October 1879 by schoolmaster James Allan; Wikipedia says evidence suggests the club was formally created on 25 September 1880. Elected to the Football League for 1890-91 in place of Stoke. Distinct from Sunderland Albion (core id sunderland-albion). The name change from the Teachers club is not dated by the source (dates here are the founding years only). | R-80: Newcastle Road (newcastle-road) to 1898, then Roker Park (roker-park), opened 10 September 1898 (first match a friendly v Liverpool, 1-0). Squads dated 1898-99 or later belong at roker-park. | Colours (R-456): red and white stripes from 1887-88 (all blue to 1884, red and white halves 1884 to 1887)"
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "fullName": "Newton Heath LYR Football Club",
+    "founded": 1878,
+    "country": "england",
+    "origin": "works",
+    "nameHistory": [
+      {
+        "name": "Newton Heath LYR",
+        "from": 1878,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      },
+      {
+        "name": "Manchester United",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here). R-75: renamed Manchester United on 24 April 1902 (see event press-1902-newton-heath-become-manchester-united); the staged club id stays newton-heath. Second Division 1901-02 15th (28 points), 1902-03 as Manchester United 5th (38 points). | R-80: North Road to 1893, Bank Street, Clayton 1893-1910 (bank-street-clayton), then Old Trafford (old-trafford) from the first match on 19 February 1910 (v Liverpool, 3-4); the Old Trafford stadium was financed by chairman John Henry Davies and designed by Archibald Leitch. | Colours (R-456), conflict: 1892 team photograph 'believed to show' red-and-white quartered jerseys and navy blue knickerbockers; green and gold jerseys 1894 to 1896 (green and gold the railway company colours 1880); white with blue cord in 1879. 1888-91 not stated"
+  },
+  {
+    "id": "sheffield-united",
+    "name": "Sheffield United",
+    "fullName": "Sheffield United Football Club",
+    "country": "england",
+    "founded": 1889,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "notes": "Founded 22 March 1889 at the Adelphi Hotel, Sheffield by Charles Clegg, as the football offshoot of Sheffield United Cricket Club; home Bramall Lane (core ground bramall-lane). Midland League 1890-91 (5th); Northern League 1891-92 (3rd, new club); Football League Second Division founder in 1892. Nickname The Cutlers 1889-1912, now The Blades. Football Alliance 1891 not confirmed by the pages read. | R-80: Home Bramall Lane (bramall-lane) throughout 1895-1914 (John Street stand 1896, Shoreham Street stand 1897, cycle track removed 1901, Bramall Lane End roofed 1911); the ground hosted England 1-2 Scotland on 4 April 1903 and the 1912 FA Cup final replay (Barnsley 1-0 West Bromwich Albion). | Colours (R-456): white shirts and blue shorts at first (undated); narrow red stripes 1890-91, all-white 1891-92 (red crest on white shirt), stripes returned 1892-93"
+  },
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "fullName": "Darwen Football Club",
+    "founded": 1870,
+    "country": "england",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Founded 1870 as a football and cricket club; an association football club from 1875. Lost the 1888 vote for the League's twelfth place to Accrington by one vote; Football Alliance member 1889-92; League 1891-99. | 1890-91 lane: Founded 1870, an association club from 1875; founder member of the Football Alliance in 1889; elected to the Football League in 1891 when it grew to fourteen clubs. Origin enum 'other' because the source gives none."
+  },
+  {
+    "id": "ardwick",
+    "name": "Ardwick",
+    "fullName": "Ardwick Association Football Club",
+    "founded": 1880,
+    "country": "england",
+    "origin": "church",
+    "nameHistory": [
+      {
+        "name": "St. Mark's (West Gorton)",
+        "from": 1880,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Ardwick Association Football Club",
+        "from": 1887,
+        "to": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Manchester City",
+        "from": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+      "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+    ],
+    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words). | R-80: Hyde Road (hyde-road) throughout 1892-1914: Chesters Brewery stands, 40,000 capacity by 1904, 1913 cup-tie record 41,709 (see the ground's notes). Squads of 1901-02 to 1902-03 with no ground belong at hyde-road. | Colours 1892-93 (R-456): 'evidence that the club has worn blue since 1892 or earlier' (sky blue home shirts adopted 1894 as Manchester City); 1884 reports of black jerseys with a white cross; scarlet and black as West Gorton (undated). 1888-91 not stated"
+  },
+  {
+    "id": "burton-swifts",
+    "name": "Burton Swifts",
+    "fullName": "Burton Swifts Football Club",
+    "founded": 1871,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C."
+    ],
+    "notes": "Founded 1871; founder member of the Combination in 1890, then in the Football Alliance (5th in 1891-92); founder member of the League's Second Division in 1892; merged with Burton Wanderers in 1901 to form Burton United. Origin not given by the source. R-75: 18th and last in 1900-01 (20 points); merged with Burton Wanderers in summer 1901 into Burton United (staged as burton-united), which took the Swifts' League place and Peel Croft ground."
+  },
+  {
+    "id": "northwich-victoria",
+    "name": "Northwich Victoria",
+    "fullName": "Northwich Victoria Football Club",
+    "country": "england",
+    "founded": 1874,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "Founded 1874, the Drill Field, Northwich. Requested membership of The Combination 1888-89 (not in the playing list). First Cheshire Senior Cup 1880; Welsh Cup runners-up 1882 and 1889. February 1890 amalgamated with Hartford and Davenham United. Football League Second Division founder 1892."
+  },
+  {
+    "id": "lincoln-city",
+    "name": "Lincoln City",
+    "fullName": "Lincoln City Football Club",
+    "founded": 1884,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Founded 1884 after Lincoln Rovers disbanded, as an amateur club; turned professional in 1891-92, the year they joined the Football Alliance (9th); founder member of the League's Second Division in 1892. Origin not given by the source."
+  },
+  {
+    "id": "burslem-port-vale",
+    "name": "Burslem Port Vale",
+    "fullName": "Burslem Port Vale Football Club",
+    "country": "england",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id."
+  }
+]

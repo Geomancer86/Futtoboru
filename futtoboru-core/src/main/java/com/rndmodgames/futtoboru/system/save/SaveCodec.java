@@ -429,6 +429,10 @@ public final class SaveCodec {
             if (seed != null && seed.isLong()) {
                 DatabaseLoader.setRandom(RandomSource.seeded(seed.asLong()).fork("database"));
             }
+            // START-1892: the world is rebuilt for the season the career started in (the default when it has none)
+            JsonValue world = root.has("game") ? root.get("game").get("world") : null;
+            DatabaseLoader.chooseStartSeasonOfYear(world != null && world.isObject()
+                    ? world.getString(com.rndmodgames.futtoboru.system.newgame.WorldOptions.START_SEASON, null) : null);
             DatabaseLoader.rebuild();
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {

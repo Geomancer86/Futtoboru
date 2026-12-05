@@ -159,7 +159,14 @@ public class NewCareerScreen implements Screen {
         seasons = builder.seasons();
         managers = builder.savedManagers();
         if (!seasons.isEmpty()) {
-            pickSeason(seasons.get(0).season());
+            Season built = seasons.get(0).season();
+            for (SeasonOption option : seasons) { // START-1892: the season the world is built for
+                if (builder.isBuiltFor(option.season())) {
+                    built = option.season();
+                    break;
+                }
+            }
+            pickSeason(built);
         }
         this.birthDate = new DateOfBirthSelectBox(GameFormat.locale(), careerStartYear());
         // the newest profile (the one just made), as the old season screen picked it
@@ -219,6 +226,27 @@ public class NewCareerScreen implements Screen {
 
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
+        if (season != null && !builder.isBuiltFor(season) && season.getDataId() != null) {
+            // START-1892: another start season: the world is built for it (same seed), the cards read again
+            Season built = builder.chooseSeason(season.getDataId());
+            if (built == null) {
+                return;
+            }
+            season = built;
+            seasons.clear();
+            seasons.addAll(builder.seasons());
+            Profession picked = choices.profession();
+            choices.profession(null);
+            for (Profession p : builder.professions()) {
+                if (picked != null && p.getDataId() != null && p.getDataId().equals(picked.getDataId())) {
+                    choices.profession(p);
+                }
+            }
+            if (choices.profession() == null && !builder.professions().isEmpty()) {
+                choices.profession(builder.professions().get(0));
+            }
+            choices.club(null);
+        }
         choices.season(season);
         countries = builder.countries(season);
         List<Country> selected = new ArrayList<>();
@@ -375,6 +403,7 @@ public class NewCareerScreen implements Screen {
                 refresh();
             });
             card.top().left();
+            card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
             VisTable head = new VisTable();
             head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
             Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
@@ -407,6 +436,15 @@ public class NewCareerScreen implements Screen {
                     why.setWrap(true);
                     card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
                 }
+            }
+            // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
+            int[] shape = builder.leagueShape(option.season());
+            if (shape[0] > 0) {
+                Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
+                        Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
+                league.setName("season-league");
+                league.setWrap(true);
+                card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
             }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {

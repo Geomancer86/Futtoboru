@@ -231,6 +231,37 @@ public class DatabaseLoader {
     }
 
     /**
+     * START-1892: the start season the next build makes the world for (null = the data's default, 1888-89 today).
+     * Only remembered here; {@link #rebuild()} (New Career, a save load) builds it. A season the data does not offer
+     * as a start is refused.
+     *
+     * @return true when the pick was taken (always for null, and when there is no data yet and null was asked)
+     */
+    public static synchronized boolean chooseStartSeason(String seasonId) {
+        DatabaseLoader db = holder();
+        if (db.gameData == null) {
+            return seasonId == null;
+        }
+        return db.gameData.chooseStartSeason(seasonId);
+    }
+
+    /**
+     * START-1892: a save's start year ({@code WorldOptions.START_SEASON}) picks the world the save is rebuilt on: the
+     * startable season starting that year, else the default one (an 1888 save, or a save from a pack no longer here).
+     */
+    public static synchronized void chooseStartSeasonOfYear(String year) {
+        DatabaseLoader db = holder();
+        if (db.gameData == null) {
+            return;
+        }
+        String season = null;
+        if (year != null && year.matches("\\d{4}")) {
+            season = db.gameData.startableSeasonOfYear(Integer.parseInt(year));
+        }
+        db.gameData.chooseStartSeason(season);
+    }
+
+    /**
      * Builds the whole database from {@code data}, drawing from {@code rng} (tests and tools that want a given seed).
      */
     public static synchronized void load(GameData data, RandomSource rng) {
@@ -800,7 +831,8 @@ public class DatabaseLoader {
                 contractBands.put(startYear, bands);
             }
             List<com.rndmodgames.futtoboru.data.ClubEconomy> economy = loadEconomies(data, r.id());
-            if (!economy.isEmpty() || r.id().equals(start)) {
+            // START-1892: a start season without its own economy keeps the latest earlier one (as wage bands do)
+            if (!economy.isEmpty() || (r.id().equals(start) && economies.floorEntry(startYear) == null)) {
                 economies.put(startYear, economy);
             }
             if (!r.id().equals(start)) {

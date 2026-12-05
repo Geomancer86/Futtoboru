@@ -95,15 +95,102 @@ public final class NewCareerBuilder {
     public record SavedManager(String file, Person person, long savedAt) {
     }
 
-    /** the seasons with data, in data order */
+    /**
+     * START-1892 (D60 P7): the seasons a career can start in, from the data ({@link GameData#startableSeasons()}, in
+     * data order). The one the database is built for is its real {@link Season}; another is a stand-in read from its
+     * {@code season.json} until it is picked ({@link #chooseSeason}), which builds the world for it.
+     */
     public List<SeasonOption> seasons() {
         List<SeasonOption> out = new ArrayList<>();
-        for (Season season : database().getSeasons()) {
+        DatabaseLoader db = database();
+        GameData data = db.getGameData();
+        List<Season> listed = new ArrayList<>();
+        if (data != null) {
+            for (String id : data.startableSeasons()) {
+                Season built = db.getSeasonByDataId(id);
+                Season season = built != null ? built : standIn(db, data.get(GameData.SEASON, id));
+                if (season != null) {
+                    listed.add(season);
+                }
+            }
+        }
+        if (listed.isEmpty()) {
+            listed.addAll(db.getSeasons());
+        }
+        for (Season season : listed) {
             out.add(new SeasonOption(season, season.getName(), season.getDescription(), season.getStartDate(),
                     season.getUrlSource(), season.getCountries() != null ? season.getCountries().size() : 0,
                     researchDepth(season)));
         }
         return out;
+    }
+
+    /** START-1892: a season card's stand-in for a start season the database is not built for (never played) */
+    private static Season standIn(DatabaseLoader db, DataRecord r) {
+        if (r == null || r.str("start") == null) {
+            return null;
+        }
+        Season season = new Season();
+        season.setDataId(r.id());
+        season.setName(r.str("name"));
+        season.setDescription(r.str("description"));
+        season.setUrlSource(r.first("sources"));
+        season.setStartDate(LocalDateTime.parse(r.str("start")));
+        season.setCountries(new ArrayList<>());
+        for (String countryId : r.refs("countries")) {
+            Country country = db.getCountryByDataId(countryId);
+            if (country != null) {
+                season.getCountries().add(country);
+            }
+        }
+        return season;
+    }
+
+    /**
+     * START-1892: the shape of a start season's League (the "why" line of its card): how many league editions it
+     * opens with and how many clubs play in them, from its {@code season.json}. {0, 0} when the data has none.
+     */
+    public int[] leagueShape(Season season) {
+        GameData data = database().getGameData();
+        DataRecord r = data == null || season == null || season.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        int divisions = 0;
+        int clubs = 0;
+        for (DataRecord e : r == null ? List.<DataRecord>of() : r.children()) {
+            DataRecord competition = data.get(GameData.COMPETITION, e.ref("competition"));
+            if (competition != null && Competition.COMPETITION_LEAGUE.equalsIgnoreCase(competition.str("type"))) {
+                divisions++;
+                clubs += e.refs("participants").size();
+            }
+        }
+        return new int[] { divisions, clubs };
+    }
+
+    /** START-1892: true when the database is built for this season (its start state is loaded) */
+    public boolean isBuiltFor(Season season) {
+        return season != null && season.getDataId() != null
+                && database().getSeasonByDataId(season.getDataId()) == season;
+    }
+
+    /**
+     * START-1892: builds the world for a start season the player picked (the same seed, so picking 1888-89 again
+     * gives the same 1888-89 world). The season of the rebuilt database is returned; null when the data does not
+     * offer it as a start.
+     */
+    public Season chooseSeason(String seasonId) {
+        DatabaseLoader db = database();
+        if (seasonId == null || db.getGameData() == null) {
+            return null;
+        }
+        Season built = db.getSeasonByDataId(seasonId);
+        if (built != null && seasonId.equals(db.getGameData().startSeason())) {
+            return built;
+        }
+        if (!DatabaseLoader.chooseStartSeason(seasonId)) {
+            return null;
+        }
+        app.prepareNewGame(app.getSeed());
+        return database().getSeasonByDataId(seasonId);
     }
 
     /** NG-WORLD (DIV-03): how well the season's data is researched, from the game data's confidence counts */
