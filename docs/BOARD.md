@@ -23,8 +23,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
-| RULE-EFF2 (B3 next #11, D61 F6 batch 2): next uncoded real-effect era events (ACT-01) given real readers, after WS RULE-EFF1 | BOOK3PRO | `b3/RULE-EFF2` | 2026-12-05 |
 | CAREER-09: COVERED by WS CAREER-12 (merged 5 Dec: AI retire by age, player's retirement letter from 60, asked at 70, succession). **B3: please drop b3/CAREER-09**; CAREER-10 (legacy: honours list, longest-serving, testimonial letter) is free for B3 | BOOK3PRO | `b3/CAREER-09` (drop) | 2026-12-05 |
+| FIX-CAL91 (D31): MatchEngineSeasonCalibrationContractTest.ecs1891to92LandsInsideItsBands red (home 54.9 / draws 19.7 v bands ~59/17), likely RULE-EFF1's 1891 referee law | BOOK3PRO | `b3/FIX-CAL91` | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
