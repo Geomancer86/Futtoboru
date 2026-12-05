@@ -40,7 +40,8 @@ public final class MatchStats {
     public enum Row {
         POSSESSION("stats_possession", 0), GOALS("stats_goals", 0), SHOTS("stats_shots", 0),
         ON_TARGET("stats_on_target", 0), PASSES("stats_passes", 0), PASSES_FOUND("stats_passes_found", 0),
-        PASS_PERCENT("stats_pass_percent", 0), CORNERS("stats_corners", 1872), FREE_KICKS("stats_free_kicks", 0),
+        PASS_PERCENT("stats_pass_percent", 0), LONG_BALLS("stats_long_balls", 0), LONG_FOUND("stats_long_found", 0),
+        CORNERS("stats_corners", 1872), FREE_KICKS("stats_free_kicks", 0),
         FOULS("stats_fouls", 0), FAIR_CHARGES("stats_fair_charges", 0), CHARGES("stats_charges", 0),
         TACKLES("stats_tackles", 0), OFFSIDES("stats_offsides", 0), SAVES("stats_saves", 0),
         INJURIES("stats_injuries", 0);
@@ -103,29 +104,38 @@ public final class MatchStats {
     private static final Row[] T2_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
             Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES, Row.PASSES,
             Row.PASSES_FOUND, Row.PASS_PERCENT, Row.FAIR_CHARGES, Row.TACKLES };
+    /**
+     * PASS-WHY: the rows of {@code T3:}: those of {@code T2:} then the long balls. In {@code T3:} the passes are those
+     * along the ground only; in {@code T2:} they held the long balls too (no long-ball rows). Never reorder.
+     */
+    private static final Row[] T3_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
+            Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES, Row.PASSES,
+            Row.PASSES_FOUND, Row.PASS_PERCENT, Row.FAIR_CHARGES, Row.TACKLES, Row.LONG_BALLS, Row.LONG_FOUND };
     private static final String T1 = "T1:";
     private static final String T2 = "T2:";
+    private static final String T3 = "T3:";
 
-    /** The saved form: {@code "T2:"} and the home then away values of every row of {@code T2:}, comma separated. */
+    /** The saved form: {@code "T3:"} and the home then away values of every row of {@code T3:}, comma separated. */
     public String encode() {
-        StringBuilder sb = new StringBuilder(T2);
+        StringBuilder sb = new StringBuilder(T3);
         for (int side = 0; side < 2; side++) {
-            for (Row r : T2_ROWS) {
-                sb.append(sb.length() > T2.length() ? "," : "").append(values[side][r.ordinal()]);
+            for (Row r : T3_ROWS) {
+                sb.append(sb.length() > T3.length() ? "," : "").append(values[side][r.ordinal()]);
             }
         }
         return sb.toString();
     }
 
     /**
-     * @return the stats of a saved form ({@code T2:}, or the older {@code T1:} whose missing rows stay unknown), null
-     *         when it is not one this version reads
+     * @return the stats of a saved form ({@code T3:}, or the older {@code T2:}/{@code T1:} whose missing rows stay
+     *         unknown), null when it is not one this version reads
      */
     public static MatchStats decode(String saved) {
         if (saved == null) {
             return null;
         }
-        Row[] order = saved.startsWith(T2) ? T2_ROWS : saved.startsWith(T1) ? T1_ROWS : null;
+        Row[] order = saved.startsWith(T3) ? T3_ROWS
+                : saved.startsWith(T2) ? T2_ROWS : saved.startsWith(T1) ? T1_ROWS : null;
         if (order == null) {
             return null;
         }
@@ -166,15 +176,33 @@ public final class MatchStats {
         return list == null ? 0 : list.size();
     }
 
-    /** MD-01i: the rows of {@code year} this match has no count of (shown with "the reporter kept no count") */
+    /**
+     * MD-01i: the rows of {@code year} this match has no count of (shown with "the reporter kept no count"). PASS-WHY:
+     * a match saved before the split ({@code T2:}) counted its long balls among the passes; its long-ball rows are
+     * left out, not listed as uncounted.
+     */
     public List<Row> unknownRows(int year) {
         List<Row> out = new ArrayList<>();
         for (Row r : rows(year)) {
+            if (foldedIntoPasses(r)) {
+                continue;
+            }
             if (value(r, true) == UNKNOWN || value(r, false) == UNKNOWN) {
                 out.add(r);
             }
         }
         return out;
+    }
+
+    /** PASS-WHY: true for a long-ball row of a match whose passes still hold its long balls (saved before the split). */
+    private boolean foldedIntoPasses(Row r) {
+        return (r == Row.LONG_BALLS || r == Row.LONG_FOUND) && value(r, true) == UNKNOWN
+                && value(Row.PASSES, true) != UNKNOWN;
+    }
+
+    /** @return true when the row has a count of both sides to show */
+    public boolean shown(Row r) {
+        return !foldedIntoPasses(r) && value(r, true) != UNKNOWN && value(r, false) != UNKNOWN;
     }
 
     /** An instant match: the goals, nothing else. */
@@ -194,7 +222,8 @@ public final class MatchStats {
         int[] goals = new int[2], shots = new int[2], saves = new int[2], fouls = new int[2], charges = new int[2],
                 offsides = new int[2], injuries = new int[2], free = new int[2];
         int[] corners = new int[2], freeKicks = new int[2], passes = new int[2], found = new int[2],
-                fair = new int[2], tackles = new int[2];
+                fair = new int[2], tackles = new int[2], longBalls = new int[2], longFound = new int[2];
+        boolean longKept = false; // PASS-WHY: a log written since the split marks its long balls
         long[] ballControl = null;
         java.util.Set<Integer> hurtRefs = new java.util.HashSet<>();
         boolean counted = false;
@@ -254,7 +283,11 @@ public final class MatchStats {
                     break;
                 case PASS:
                     counted = true;
-                    if (side >= 0) {
+                    if (side >= 0 && e.passLong()) {
+                        longKept = true;
+                        longBalls[side]++;
+                        longFound[side] += e.passFound() ? 1 : 0;
+                    } else if (side >= 0) {
                         passes[side]++;
                         found[side] += e.passFound() ? 1 : 0;
                     }
@@ -310,6 +343,8 @@ public final class MatchStats {
             s.set(Row.PASSES_FOUND, tally.passesFound[0], tally.passesFound[1]);
             s.set(Row.PASS_PERCENT, percent(tally.passesFound[0], tally.passes[0]),
                     percent(tally.passesFound[1], tally.passes[1]));
+            s.set(Row.LONG_BALLS, tally.longBalls[0], tally.longBalls[1]);
+            s.set(Row.LONG_FOUND, tally.longFound[0], tally.longFound[1]);
             s.set(Row.FAIR_CHARGES, tally.fairCharges[0], tally.fairCharges[1]);
             s.set(Row.TACKLES, tally.tackles[0], tally.tackles[1]);
             held = tally.possessionTicks;
@@ -319,6 +354,10 @@ public final class MatchStats {
             s.set(Row.PASSES, passes[0], passes[1]);
             s.set(Row.PASSES_FOUND, found[0], found[1]);
             s.set(Row.PASS_PERCENT, percent(found[0], passes[0]), percent(found[1], passes[1]));
+            if (longKept) {
+                s.set(Row.LONG_BALLS, longBalls[0], longBalls[1]);
+                s.set(Row.LONG_FOUND, longFound[0], longFound[1]);
+            }
             s.set(Row.FAIR_CHARGES, fair[0], fair[1]);
             s.set(Row.TACKLES, tackles[0], tackles[1]);
             if (ballControl != null) {
@@ -346,7 +385,8 @@ public final class MatchStats {
     /**
      * What a running match adds to its event log: ticks the ball was last played by each side (ball-control time),
      * corners and free kicks won, and (MD-02f) from the action and contact records: passes and the passes that found
-     * a man of the same side, fair charges and balls won off a dribbler. Call {@link #afterTick} after every tick
+     * a man of the same side (PASS-WHY: along the ground; long balls, lofted kicks and crosses, apart), fair charges
+     * and balls won off a dribbler. Call {@link #afterTick} after every tick
      * played. It only reads the world; it never changes a simulated bit. Since MD-02h the stored log counts the same
      * by the same rules ({@code StatsDetector}); the tally stays as the live count of a watched match and its check.
      */
@@ -360,6 +400,8 @@ public final class MatchStats {
         final int[] freeKicks = new int[2];
         final int[] passes = new int[2];
         final int[] passesFound = new int[2];
+        final int[] longBalls = new int[2];
+        final int[] longFound = new int[2];
         final int[] fairCharges = new int[2];
         final int[] tackles = new int[2];
         private final PossessionComponent possession;
@@ -372,6 +414,7 @@ public final class MatchStats {
         private int passTeam = -1;
         private int passer = -1;
         private long passTick;
+        private boolean passLong;
         /** The last dribbling touch: its side and tick, -1 = none. */
         private int dribbleTeam = -1;
         private long dribbleTick;
@@ -434,12 +477,12 @@ public final class MatchStats {
                 return;
             }
             if (passTeam >= 0 && r.actor == passer && r.tick - passTick <= REKICK_TICKS) {
-                passes[passTeam]--; // the ball never left his feet: his next action is what he did with it
+                (passLong ? longBalls : passes)[passTeam]--; // the ball never left his feet: his next action is what he did with it
                 passTeam = -1;
             }
             if (passTeam >= 0) {
                 if (r.actor != passer && r.team == passTeam) {
-                    passesFound[passTeam]++;
+                    (passLong ? longFound : passesFound)[passTeam]++;
                 }
                 passTeam = -1; // found a man, cut out by the other side, or played again by the passer himself
             }
@@ -448,7 +491,8 @@ public final class MatchStats {
                 tackles[r.team]++;
             }
             if (r.outcome == ActionRecord.KICKED && (r.intent == ActionIntent.PASS || r.intent == ActionIntent.CROSS)) {
-                passes[r.team]++;
+                passLong = StatsDetector.isLongBall(r);
+                (passLong ? longBalls : passes)[r.team]++;
                 passTeam = r.team;
                 passer = r.actor;
                 passTick = r.tick;

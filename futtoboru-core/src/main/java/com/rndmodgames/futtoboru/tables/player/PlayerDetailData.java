@@ -180,13 +180,15 @@ public final class PlayerDetailData {
                 : com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.values()) {
             if (c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.GOALS
                     || c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES_FOUND
+                    || c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.LONG_FOUND
                     || s.count(c) == 0) {
                 continue; // goals have their own line; passes found go with the passes
             }
             String part = text.apply(c.labelKey()) + " " + s.count(c);
-            if (c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES) {
-                part += " " + text.apply("player_season_count_found").replace("{0}",
-                        String.valueOf(s.count(com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES_FOUND)));
+            com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count found =
+                    com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.foundOf(c); // passes, long balls (PASS-WHY)
+            if (found != null) {
+                part += " " + text.apply("player_season_count_found").replace("{0}", String.valueOf(s.count(found)));
             }
             parts.add(part);
         }

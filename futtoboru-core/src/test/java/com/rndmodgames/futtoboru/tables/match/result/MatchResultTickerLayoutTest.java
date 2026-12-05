@@ -602,10 +602,13 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
-    /** MD-01i: an ECS match fills the panel from its stored stats ({@code T2:}): every row counted, no note. */
+    /**
+     * MD-01i: an ECS match fills the panel from its stored stats ({@code T3:}, PASS-WHY: long balls apart): every row
+     * counted, no note, and the why line under the passes.
+     */
     @Test
     void theFullTimePanelOfAnEcsMatchIsFilledFromItsStats() {
-        match.setStats("T2:55,2,9,5,4,3,2,1,2,3,0,120,80,67,6,4,45,1,6,3,2,2,3,2,1,3,1,100,60,60,5,3");
+        match.setStats("T3:55,2,9,5,4,3,2,1,2,3,0,120,80,67,6,4,90,25,45,1,6,3,2,2,3,2,1,3,1,100,60,60,5,3,80,20");
         assertFalse(MatchStats.of(match).goalsOnly());
         for (float[] size : SIZES) {
             Stage stage = stage();
@@ -615,6 +618,7 @@ class MatchResultTickerLayoutTest extends BaseTest {
                 Group panel = screen.findActor("result-full-time");
                 assertNotNull(panel, where);
                 assertNull(screen.findActor(MatchStatsTable.NO_COUNT), where + ": every row has its count");
+                assertNotNull(screen.findActor(MatchStatsTable.PASS_WHY), where + ": the pass why line");
                 String t = text(panel);
                 for (MatchStats.Row row : MatchStats.rows(1888)) {
                     assertTrue(t.contains(LanguageModLoader.getValue(row.labelKey())), where + ": " + row);

@@ -36,6 +36,8 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     public static final int CHARGE_FAIR = 1, CHARGE_FORBIDDEN = 2, BALL_WON = 3;
     /** MD-02h: PASS data bit: it found a team-mate. */
     public static final int PASS_FOUND = 1;
+    /** PASS-WHY: PASS data bit: a long ball (a lofted kick to a man, or a cross), not a pass along the ground. */
+    public static final int PASS_LONG = 2;
     /** EV-POST: SAVE data bit: a big save (a hard shot going in under the bar). */
     public static final int BIG_SAVE = 1 << 8;
     /** EV-POST: NEAR_MISS data bit: it went over the bar (else wide). */
@@ -168,6 +170,11 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** PASS: it found a team-mate. */
     public boolean passFound() {
         return type == MatchEventType.PASS && (data & PASS_FOUND) != 0;
+    }
+
+    /** PASS-WHY: PASS: a long ball (lofted kick or cross); false for a pass along the ground and in an older log. */
+    public boolean passLong() {
+        return type == MatchEventType.PASS && (data & PASS_LONG) != 0;
     }
 
     /** CHARGE: {@link #CHARGE_FAIR}, {@link #CHARGE_FORBIDDEN} or {@link #BALL_WON}; 0 for other events. */

@@ -13,7 +13,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * <ul>
  * <li>PASS: a kick with the PASS or CROSS intent, settled by the next ball action (found when that man is a team-mate,
  *     not the passer) or by a stoppage (not found); the passer meeting it again within {@link #REKICK_TICKS} means it
- *     never left him: no pass;</li>
+ *     never left him: no pass. PASS-WHY: a cross or a lofted pass carries {@link MatchEvent#PASS_LONG} (a long ball,
+ *     see {@link #isLongBall}); a clearance is no pass at all;</li>
  * <li>CHARGE: a shoulder put in at a man of the other side, fair or one the laws forbid (from behind, at a protected
  *     keeper); and a ball won: an opponent's touch within {@link #TACKLE_WINDOW_TICKS} of a dribbling touch;</li>
  * <li>CORNER and FREE_KICK as the laws award them; BALL_CONTROL: the ticks each side was last on the ball, at the
@@ -42,6 +43,7 @@ public final class StatsDetector {
     private int passTeam = -1;
     private int passer = -1;
     private long passTick;
+    private boolean passLong;
     private double passX, passY;
     /** The last dribbling touch: its side, man and tick, -1 = none. */
     private int dribbleTeam = -1;
@@ -90,6 +92,7 @@ public final class StatsDetector {
             passTeam = r.team;
             passer = r.actor;
             passTick = r.tick;
+            passLong = isLongBall(r);
             passX = r.beforeX;
             passY = r.beforeY;
         }
@@ -152,8 +155,16 @@ public final class StatsDetector {
 
     private void settlePass(long now, boolean found, int next) {
         log.add(now, MatchEventType.PASS, passTeam, ref(passer), next, passX, passY,
-                found ? MatchEvent.PASS_FOUND : 0);
+                (found ? MatchEvent.PASS_FOUND : 0) | (passLong ? MatchEvent.PASS_LONG : 0));
         passTeam = -1;
+    }
+
+    /**
+     * PASS-WHY: a counted kick is a long ball, not a pass along the ground, when it is a cross or a lofted pass (aimed
+     * to arrive above the ground). The live tally ({@code MatchStats.Tally}) splits by the same rule.
+     */
+    public static boolean isLongBall(ActionRecord r) {
+        return r.intent == ActionIntent.CROSS || r.intent == ActionIntent.PASS && r.targetZ > 0;
     }
 
     private int team(int index) {

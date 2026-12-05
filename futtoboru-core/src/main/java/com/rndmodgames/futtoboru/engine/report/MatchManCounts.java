@@ -33,8 +33,8 @@ public final class MatchManCounts {
     /** The bucket an event is counted under: what its kind of event tells apart (0 for a kind with none). */
     public static int bucketOf(MatchEvent e) {
         switch (e.type()) {
-            case PASS:
-                return e.passFound() ? 1 : 0;
+            case PASS: // PASS-WHY: +2 for a long ball (an older count has buckets 0 and 1 only: ground and long together)
+                return (e.passFound() ? 1 : 0) + (e.passLong() ? 2 : 0);
             case CHARGE:
                 return e.chargeKind();
             case FOUL:

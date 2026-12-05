@@ -97,8 +97,12 @@ class StatsDetectorTest {
         assertEquals(4, s.value(Row.PASSES, true));
         assertEquals(2, s.value(Row.PASSES_FOUND, true));
         assertEquals(50, s.value(Row.PASS_PERCENT, true));
-        assertEquals(1, s.value(Row.PASSES, false));
-        assertEquals(0, s.value(Row.PASSES_FOUND, false));
+        // PASS-WHY: the away cross is a long ball, marked in the log, not a pass along the ground
+        assertEquals(true, passes.get(2).passLong());
+        assertEquals(false, first.passLong());
+        assertEquals(0, s.value(Row.PASSES, false));
+        assertEquals(1, s.value(Row.LONG_BALLS, false));
+        assertEquals(0, s.value(Row.LONG_FOUND, false));
     }
 
     @Test

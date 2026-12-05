@@ -253,7 +253,11 @@ public class TacticLedgerView extends VisTable {
         for (int i = 0; i < keys.length; i++) {
             VisLabel v = new WrapLabel(values[i]);
             v.setName("ledgerCount" + i);
-            d.add(new WrapLabel(LanguageModLoader.getValue(keys[i]))).left().width(UiTheme.size("col.wide"));
+            VisLabel label = new WrapLabel(LanguageModLoader.getValue(keys[i]));
+            if (i == 2) {
+                UiTooltips.tip(label, "tip_ledger_passes_ground"); // PASS-WHY: ground passes only from 5 Dec
+            }
+            d.add(label).left().width(UiTheme.size("col.wide"));
             d.add(v).left();
             d.row();
         }

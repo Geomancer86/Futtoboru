@@ -36,7 +36,7 @@ final class MenCountTable {
 
     /** the counts given a column of their own; passes are one column "found/kicked" */
     private static final Count[] COLUMNS = { Count.SHOTS, Count.ON_TARGET, Count.GOALS, Count.SAVES, Count.FOULS,
-            Count.OFFSIDES, Count.TACKLES, Count.PASSES };
+            Count.OFFSIDES, Count.TACKLES, Count.PASSES, Count.LONG_BALLS };
 
     private MenCountTable() {
     }
@@ -116,14 +116,15 @@ final class MenCountTable {
 
     /** the text of a cell: a number, passes as "found/kicked" */
     static String cell(PlayerMatchStats men, boolean home, int slot, Count c) {
-        if (c == Count.PASSES) {
-            return men.count(home, slot, Count.PASSES_FOUND) + "/" + men.count(home, slot, Count.PASSES);
+        Count found = PlayerMatchStats.foundOf(c); // passes and (PASS-WHY) long balls as "found/kicked"
+        if (found != null) {
+            return men.count(home, slot, found) + "/" + men.count(home, slot, c);
         }
         return String.valueOf(men.count(home, slot, c));
     }
 
     private static float width(Count c) {
-        return c == Count.PASSES ? UiTheme.size("col.value") * 0.75f : UiTheme.size("col.short");
+        return PlayerMatchStats.foundOf(c) != null ? UiTheme.size("col.value") * 0.75f : UiTheme.size("col.short");
     }
 
     static String columnKey(Count c) {
@@ -135,6 +136,7 @@ final class MenCountTable {
         List<String> parts = new ArrayList<>();
         for (Count c : columns) {
             String label = c == Count.PASSES ? LanguageModLoader.getValue("men_legend_passes")
+                    : c == Count.LONG_BALLS ? LanguageModLoader.getValue("men_legend_long_balls")
                     : LanguageModLoader.getValue(c.labelKey());
             parts.add(LanguageModLoader.format("men_legend_part", LanguageModLoader.getValue(columnKey(c)), label));
         }
