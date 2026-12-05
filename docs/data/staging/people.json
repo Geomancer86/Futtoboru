@@ -585172,5 +585172,1289 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
     ],
     "notes": "R-810: full name as printed in the squad statistics table of the 1965-66 Birmingham City season page, placing him at small-heath in 1965-66; birth not given, placeholder 1865. Nationality printed England on the page."
+  },
+  {
+    "id": "alf-arrowsmith-1865",
+    "firstName": "Alf",
+    "lastName": "Arrowsmith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "phil-chisnall-1865",
+    "firstName": "Phil",
+    "lastName": "Chisnall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "bobby-graham-1865",
+    "firstName": "Bobby",
+    "lastName": "Graham",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "pat-dunne-1865",
+    "firstName": "Pat",
+    "lastName": "Dunne",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+  },
+  {
+    "id": "bobby-noble-1865",
+    "firstName": "Bobby",
+    "lastName": "Noble",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-fitzpatrick-newton-heath-1865",
+    "firstName": "John",
+    "lastName": "Fitzpatrick",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "willie-anderson-1865",
+    "firstName": "Willie",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-aston-1865",
+    "firstName": "John",
+    "lastName": "Aston",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "jimmy-ryan-1865",
+    "firstName": "Jimmy",
+    "lastName": "Ryan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "john-farmer-1865",
+    "firstName": "John",
+    "lastName": "Farmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "bobby-irvine-1865",
+    "firstName": "Bobby",
+    "lastName": "Irvine",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+  },
+  {
+    "id": "lawrie-leslie-1865",
+    "firstName": "Lawrie",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "bill-asprey-1865",
+    "firstName": "Bill",
+    "lastName": "Asprey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "bill-bentley-1865",
+    "firstName": "Bill",
+    "lastName": "Bentley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "george-kinnell-1865",
+    "firstName": "George",
+    "lastName": "Kinnell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "eric-skeels-1865",
+    "firstName": "Eric",
+    "lastName": "Skeels",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "gerry-bridgwood-1865",
+    "firstName": "Gerry",
+    "lastName": "Bridgwood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-flowers-1865",
+    "firstName": "John",
+    "lastName": "Flowers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "calvin-palmer-1865",
+    "firstName": "Calvin",
+    "lastName": "Palmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "alan-philpott-1865",
+    "firstName": "Alan",
+    "lastName": "Philpott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "maurice-setters-1865",
+    "firstName": "Maurice",
+    "lastName": "Setters",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-woodward-1865",
+    "firstName": "John",
+    "lastName": "Woodward",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "keith-bebbington-1865",
+    "firstName": "Keith",
+    "lastName": "Bebbington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "harry-burrows-1865",
+    "firstName": "Harry",
+    "lastName": "Burrows",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "gerry-jones-1865",
+    "firstName": "Gerry",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "jimmy-mcilroy-1865",
+    "firstName": "Jimmy",
+    "lastName": "McIlroy",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+  },
+  {
+    "id": "dennis-viollet-1865",
+    "firstName": "Dennis",
+    "lastName": "Viollet",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "fred-pickering-1865",
+    "firstName": "Fred",
+    "lastName": "Pickering",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-gabriel-1865",
+    "firstName": "Jimmy",
+    "lastName": "Gabriel",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sandy-brown-everton-1865",
+    "firstName": "Sandy",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-rankin-1865",
+    "firstName": "Andy",
+    "lastName": "Rankin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "geoff-barnett-1865",
+    "firstName": "Geoff",
+    "lastName": "Barnett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dennis-stevens-1865",
+    "firstName": "Dennis",
+    "lastName": "Stevens",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gerry-humphreys-1865",
+    "firstName": "Gerry",
+    "lastName": "Humphreys",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "stuart-shaw-1865",
+    "firstName": "Stuart",
+    "lastName": "Shaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "derek-smith-1865",
+    "firstName": "Derek",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gerry-glover-1865",
+    "firstName": "Gerry",
+    "lastName": "Glover",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-darcy-1865",
+    "firstName": "Frank",
+    "lastName": "Darcy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-heslop-1865",
+    "firstName": "George",
+    "lastName": "Heslop",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "http://www.evertonresults.com/196566summary.htm"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "roger-barron-1865",
+    "firstName": "Roger",
+    "lastName": "Barron",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "norman-coe-1865",
+    "firstName": "Norman",
+    "lastName": "Coe",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
+  },
+  {
+    "id": "bryan-harvey-1865",
+    "firstName": "Bryan",
+    "lastName": "Harvey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "vic-cockcroft-1865",
+    "firstName": "Vic",
+    "lastName": "Cockcroft",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "mike-everitt-1865",
+    "firstName": "Mike",
+    "lastName": "Everitt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "theo-foley-1865",
+    "firstName": "Theo",
+    "lastName": "Foley",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+  },
+  {
+    "id": "john-mackin-1865",
+    "firstName": "John",
+    "lastName": "Mackin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "terry-branston-1865",
+    "firstName": "Terry",
+    "lastName": "Branston",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "graham-carr-1865",
+    "firstName": "Graham",
+    "lastName": "Carr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-clarke-northampton-town-1865",
+    "firstName": "John",
+    "lastName": "Clarke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "joe-kiernan-1865",
+    "firstName": "Joe",
+    "lastName": "Kiernan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "john-kurila-1865",
+    "firstName": "John",
+    "lastName": "Kurila",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "john-linnell-1865",
+    "firstName": "John",
+    "lastName": "Linnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "billy-best-1865",
+    "firstName": "Billy",
+    "lastName": "Best",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "joe-broadfoot-1865",
+    "firstName": "Joe",
+    "lastName": "Broadfoot",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "barry-lines-1865",
+    "firstName": "Barry",
+    "lastName": "Lines",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "harry-walden-1865",
+    "firstName": "Harry",
+    "lastName": "Walden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "jim-hall-1865",
+    "firstName": "Jim",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "don-martin-1865",
+    "firstName": "Don",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "graham-moore-1865",
+    "firstName": "Graham",
+    "lastName": "Moore",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
+  },
+  {
+    "id": "bobby-brown-northampton-town-1865",
+    "firstName": "Bobby",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "george-hudson-1865",
+    "firstName": "George",
+    "lastName": "Hudson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "bobby-hunt-1865",
+    "firstName": "Bobby",
+    "lastName": "Hunt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "derek-leck-1865",
+    "firstName": "Derek",
+    "lastName": "Leck",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "brian-etheridge-1865",
+    "firstName": "Brian",
+    "lastName": "Etheridge",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "tommy-robson-northampton-town-1865",
+    "firstName": "Tommy",
+    "lastName": "Robson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "ronnie-walton-1865",
+    "firstName": "Ronnie",
+    "lastName": "Walton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "ken-leek-1865",
+    "firstName": "Ken",
+    "lastName": "Leek",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
+  },
+  {
+    "id": "charlie-livesey-1865",
+    "firstName": "Charlie",
+    "lastName": "Livesey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "dennis-burnett-1865",
+    "firstName": "Dennis",
+    "lastName": "Burnett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-charles-west-ham-united-1865",
+    "firstName": "John",
+    "lastName": "Charles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "martin-britt-1865",
+    "firstName": "Martin",
+    "lastName": "Britt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "dave-bickles-1865",
+    "firstName": "Dave",
+    "lastName": "Bickles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "jimmy-bloomfield-1865",
+    "firstName": "Jimmy",
+    "lastName": "Bloomfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "peter-bennett-1865",
+    "firstName": "Peter",
+    "lastName": "Bennett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "harry-redknapp-1865",
+    "firstName": "Harry",
+    "lastName": "Redknapp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "alan-dickie-1865",
+    "firstName": "Alan",
+    "lastName": "Dickie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "tony-scott-west-ham-united-1865",
+    "firstName": "Tony",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "eddie-presland-1865",
+    "firstName": "Eddie",
+    "lastName": "Presland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "trevor-dawkins-1865",
+    "firstName": "Trevor",
+    "lastName": "Dawkins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "tony-burns-1865",
+    "firstName": "Tony",
+    "lastName": "Burns",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "roy-pack-1865",
+    "firstName": "Roy",
+    "lastName": "Pack",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "don-howe-1865",
+    "firstName": "Don",
+    "lastName": "Howe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "jimmy-mcgill-1865",
+    "firstName": "Jimmy",
+    "lastName": "McGill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "tom-walley-1865",
+    "firstName": "Tom",
+    "lastName": "Walley",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
+  },
+  {
+    "id": "alan-skirton-1865",
+    "firstName": "Alan",
+    "lastName": "Skirton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "gordon-neilson-1865",
+    "firstName": "Gordon",
+    "lastName": "Neilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "tommy-baldwin-1865",
+    "firstName": "Tommy",
+    "lastName": "Baldwin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "joe-baker-royal-arsenal-1865",
+    "firstName": "Joe",
+    "lastName": "Baker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "colin-withers-1865",
+    "firstName": "Colin",
+    "lastName": "Withers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-gavan-1865",
+    "firstName": "John",
+    "lastName": "Gavan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "john-sleeuwenhoek-1865",
+    "firstName": "John",
+    "lastName": "Sleeuwenhoek",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "mick-wright-1865",
+    "firstName": "Mick",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "graham-parker-1865",
+    "firstName": "Graham",
+    "lastName": "Parker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "alan-deakin-1865",
+    "firstName": "Alan",
+    "lastName": "Deakin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "ray-bloomfield-1865",
+    "firstName": "Ray",
+    "lastName": "Bloomfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "mike-tindall-1865",
+    "firstName": "Mike",
+    "lastName": "Tindall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "bobby-park-1865",
+    "firstName": "Bobby",
+    "lastName": "Park",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "lew-chatterley-1865",
+    "firstName": "Lew",
+    "lastName": "Chatterley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "johnny-macleod-1865",
+    "firstName": "Johnny",
+    "lastName": "MacLeod",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "dave-pountney-1865",
+    "firstName": "Dave",
+    "lastName": "Pountney",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "tony-scott-aston-villa-1865",
+    "firstName": "Tony",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "willie-hamilton-1865",
+    "firstName": "Willie",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "jimmy-macewan-1865",
+    "firstName": "Jimmy",
+    "lastName": "MacEwan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "alan-baker-1865",
+    "firstName": "Alan",
+    "lastName": "Baker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "barry-stobart-1865",
+    "firstName": "Barry",
+    "lastName": "Stobart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+  },
+  {
+    "id": "phil-woosnam-1865",
+    "firstName": "Phil",
+    "lastName": "Woosnam",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
+  },
+  {
+    "id": "tony-hateley-1865",
+    "firstName": "Tony",
+    "lastName": "Hateley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
   }
 ]
