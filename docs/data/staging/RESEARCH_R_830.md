@@ -23,3 +23,8 @@ Walkover rows: no goals, the note names who got the award; the printed WO marker
 - 1916 Sao Paulo is the LPF's last season; 1917 onward is the APEA alone (pt Wikipedia 1917, 1918, 1919 say "organizado pela APEA"; 1920 assumed). `competitions.json` is untouched: the description of `campeonato-paulista-apea` still says 1913-1917.
 - New clubs (`clubs.json`): Alumni, Ruggerone, Italo, Paysandu (Sao Paulo), Carioca, Villa Isabel, Palmeiras (Rio), Mackenzie-Portuguesa (separate from Mackenzie College as no source links them). Americano (Rio) is the R-824 `sport-club-americano-rio`; Cattete and Mangueira existing.
 - Not entered: the printed Rio 1916 note on the 12 Nov Sao Cristovao-America "record also printed" (no extra row), 1916 LPF table rows for Germania and Internacional (no figures printed).
+
+## Fold (R-830, 2026-12-05)
+- `incoming/R-830/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
