@@ -136,6 +136,8 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
+    private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
     private ShellChoice difficultyChoice;
     private Label difficultyWhy;
@@ -669,6 +671,11 @@ public class NewCareerScreen implements Screen {
         worldModeWhy.setName("world-mode-why");
         worldModeWhy.setWrap(true);
         shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        ruleBook = new VisTable();
+        ruleBook.setName("rule-book");
+        ruleBook.top().left();
+        content.add(ruleBook).left().row();
+        fillRuleBook();
         // DIFF-01 (D67): the difficulty; Normal is the vision, Easy and Hard are named aids and burdens, all in words
         content.add(caption("difficulty")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         Difficulty[] levels = Difficulty.values();
@@ -877,10 +884,29 @@ public class NewCareerScreen implements Screen {
         return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
     }
 
+    /** W-11: the rule book is on the page while the world setting is Sandbox, gone otherwise */
+    private void fillRuleBook() {
+        if (ruleBook == null) {
+            return;
+        }
+        ruleBook.clear();
+        if (choices.worldMode() == WorldMode.SANDBOX) {
+            ruleBook.add(caption("sandbox_book")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
+                    .row();
+            ruleBook.add(new com.rndmodgames.futtoboru.tables.authority.RuleBookPanel(choices.sandboxPicks(), null,
+                    () -> {
+                        if (summary != null) {
+                            refresh();
+                        }
+                    })).left().row();
+        }
+    }
+
     private void showWorldMode() {
         if (worldModeChoice != null) {
             worldModeChoice.select(choices.worldMode().ordinal());
         }
+        fillRuleBook();
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
         }
@@ -1328,6 +1354,12 @@ public class NewCareerScreen implements Screen {
         // W-01: a world setting other than Historical is badged
         if (choices.worldMode().nonDefault()) {
             summaryRow("newcareer_sum_worldmode", text(choices.worldMode().labelKey()));
+            if (choices.worldMode() == WorldMode.SANDBOX) { // W-11
+                int changed = choices.sandboxPicks().changed(
+                        com.rndmodgames.futtoboru.engine.era.SandboxRules.rows()).size();
+                summaryRow("sandbox_book", changed == 0 ? text("sandbox_sum_none")
+                        : LanguageModLoader.format("sandbox_sum_changed", changed));
+            }
             Label badge = new WrapLabel(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
             badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();
