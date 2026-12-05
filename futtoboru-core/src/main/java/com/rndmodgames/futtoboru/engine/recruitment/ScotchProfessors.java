@@ -1,0 +1,426 @@
+package com.rndmodgames.futtoboru.engine.recruitment;
+
+import java.math.BigDecimal;
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.ScotchApproach;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * SCOT-PRO (producer, pulled forward past D57): the "Scotch professors". While the SFA bars men paid to play in England
+ * (the {@code sfa-professional-ban} rule of {@code recruitment/rules.json}, until May 1893 when Scotland legalised
+ * professionalism) an English club may send a man north to lure a Scot of a Scottish club south on professional terms.
+ * One choice for the secretary ({@link #approach}): it costs the expenses at once ({@link #EXPENSES_PENCE}) and offers
+ * the club's top weekly wage. On the day ({@link #ANSWER_MIN_DAYS}-{@link #ANSWER_MAX_DAYS} days later) the man
+ * decides by a seeded draw on {@code fork("scotpro:answer:<id>")}: he refuses for fear of the ban ({@link #FEAR}, more
+ * for a known man with caps to lose), or his club makes its under-the-counter counter-offer (a "job" found,
+ * {@link #JOB_PENCE}) that keeps him {@link #KEEP_IF_COUNTERED} of the time, or he comes: he signs professional forms
+ * and the SFA bars him (no Scottish club, no Scotland cap: {@link Player#isSfaBanned()}). The press has its say in the
+ * outcome letter.
+ * <p>
+ * D31: English AI clubs do the same on Mondays ({@link #AI_A_WEEK}, a man its means allow); Scottish AI clubs counter
+ * ({@link #AI_COUNTER}, always for a man they cannot spare). A human Scottish club gets a letter and chooses to find
+ * him a job or let it ride. All numbers are placeholders (D30).
+ */
+public final class ScotchProfessors {
+
+    public static final String MSG_OUTCOME = "SCOTPRO_OUTCOME";
+    public static final String MSG_NOTICE = "SCOTPRO_NOTICE";
+
+    // results of approach()
+    public static final String SENT = "sent";
+    public static final String CLOSED = "closed";
+    public static final String NOT_ENGLISH = "not_english";
+    public static final String NOT_SCOT = "not_scot";
+    public static final String BUSY = "busy";
+    public static final String NO_MONEY = "no_money";
+
+    static final String SCOTLAND = "scotland";
+    static final String ENGLAND = "england";
+
+    /** what sending a man north costs at once (fares, lodging, a drink or two): £3 (placeholder, D30) */
+    public static final int EXPENSES_PENCE = 720;
+    /** what a Scottish club's "job" for a man costs it (placeholder) */
+    public static final int JOB_PENCE = 480;
+    /** the least weekly wage offered: 30 shillings (placeholder) */
+    static final int MIN_OFFER_PENCE = 360;
+    static final int ANSWER_MIN_DAYS = 4;
+    static final int ANSWER_MAX_DAYS = 8;
+    /** he will not risk the ban this often; a known man (reputation {@link #KNOWN_REPUTATION}+) more */
+    static final double FEAR = 0.25;
+    static final double FEAR_KNOWN = 0.15;
+    static final int KNOWN_REPUTATION = 70;
+    /** a counter-offer keeps him this often */
+    static final double KEEP_IF_COUNTERED = 0.5;
+    /** a Scottish AI club counters this often */
+    static final double AI_COUNTER = 0.5;
+    /** an English AI club sends a man north on a Monday this often */
+    static final double AI_A_WEEK = 0.03;
+    /** the men an AI club looks at, and the men the screen lists */
+    static final int LOOKS_AT = 5;
+    public static final int LISTED = 6;
+    /** the approaches a club may have open at once */
+    static final int OPEN_PER_CLUB = 2;
+    /** hearsay: the spread either side of what is said of him, and how far what is said may be off (attribute points) */
+    static final float HEARSAY_SPREAD = 3f;
+    static final float HEARSAY_ERROR = 2f;
+    /** settled approaches between AI clubs are forgotten after this many days */
+    static final int PRUNE_DAYS = 60;
+
+    /** what the papers say when he comes south, and when his club keeps him */
+    static final String[] PRESS_SIGNED = { "scotpro_press_signed_1", "scotpro_press_signed_2", "scotpro_press_signed_3" };
+    static final String[] PRESS_KEPT = { "scotpro_press_kept_1", "scotpro_press_kept_2" };
+
+    private ScotchProfessors() {
+    }
+
+    // ------------------------------------------------------------------------------------------------ who, when
+
+    /** @return true while the SFA bars professionals and England allows them (1885 to May 1893) */
+    public static boolean season(LocalDate day) {
+        return day != null && Registrations.scottishBan(day) && Registrations.professionalsAllowed(day);
+    }
+
+    public static boolean isScottishClub(Club c) {
+        return c != null && c.getCountry() != null && SCOTLAND.equals(c.getCountry().getDataId());
+    }
+
+    public static boolean isEnglishClub(Club c) {
+        return c != null && c.getCountry() != null && ENGLAND.equals(c.getCountry().getDataId());
+    }
+
+    /** @return true when the lever is open to this club today: an English club in the season of the ban */
+    public static boolean openTo(Club club, LocalDate day) {
+        return isEnglishClub(club) && season(day);
+    }
+
+    /** One Scot the club could lure: his club and what the English club hears of him (attribute scale). */
+    public record Target(Player player, Club club, Perception.Range hearsay) {
+    }
+
+    /** @return the Scots of Scottish clubs the club could approach, best by hearsay first (ties by id) */
+    public static List<Target> targets(SaveGame game, Club club, RandomSource root) {
+        List<Target> out = new ArrayList<>();
+        if (game == null || club == null) {
+            return out;
+        }
+        for (Club scot : ContractManager.uniqueClubs(game)) {
+            if (!isScottishClub(scot) || scot.getPlayers() == null) {
+                continue;
+            }
+            for (Player p : scot.getPlayers()) {
+                if (p != null && p.getId() != null && !p.isSfaBanned() && openFor(game, p) == null) {
+                    out.add(new Target(p, scot, hearsay(club, p, root)));
+                }
+            }
+        }
+        out.sort(Comparator.comparingDouble((Target t) -> -t.hearsay().centre())
+                .thenComparing(t -> t.player().getId()));
+        return out;
+    }
+
+    /** What is said of him in England: his class as the papers have it, a little off, wide either side. */
+    public static Perception.Range hearsay(Club club, Player p, RandomSource root) {
+        float truth = 3f + 20f * (float) ContractTerms.ability(p);
+        float off = 0f;
+        if (root != null) {
+            off = (float) ((root.fork("scotpro:hearsay:" + CandidateSources.clubKey(club) + ":" + p.getId())
+                    .nextDouble() * 2 - 1) * HEARSAY_ERROR);
+        }
+        float c = truth + off;
+        return Perception.seen(c - HEARSAY_SPREAD, c + HEARSAY_SPREAD, c);
+    }
+
+    /** @return the weekly wage (pence) the club offers a Scot: its band's top, within the maximum wage, at least 30s */
+    public static int offerPence(SaveGame game, Club club, LocalDate day) {
+        ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
+        int pence = Math.max(MIN_OFFER_PENCE, Signings.pence(band.getSeasonWageMax()));
+        BigDecimal cap = Signings.wageCap(game, club, day);
+        if (cap != null && cap.signum() > 0) {
+            pence = Math.min(pence, Signings.pence(cap));
+        }
+        return pence;
+    }
+
+    /** @return the open approach to this man, or null */
+    public static ScotchApproach openFor(SaveGame game, Player p) {
+        for (ScotchApproach a : game.getScotchApproaches()) {
+            if (a.isOpen() && p.getId().equals(a.getPlayer())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    /** @return the club's approaches, open first, newest first */
+    public static List<ScotchApproach> of(SaveGame game, Club club) {
+        List<ScotchApproach> out = new ArrayList<>();
+        for (ScotchApproach a : game.getScotchApproaches()) {
+            if (club.getId() != null && (club.getId().equals(a.getClub()) || club.getId().equals(a.getScotClub()))) {
+                out.add(a);
+            }
+        }
+        out.sort(Comparator.comparing((ScotchApproach a) -> !a.isOpen())
+                .thenComparing(ScotchApproach::getMade, Comparator.nullsLast(Comparator.reverseOrder())));
+        return out;
+    }
+
+    static int openCount(SaveGame game, Club club) {
+        int n = 0;
+        for (ScotchApproach a : game.getScotchApproaches()) {
+            if (a.isOpen() && club.getId() != null && club.getId().equals(a.getClub())) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /**
+     * @return why the club cannot send a man north for him today (a result id, see {@link #whyNotKey}), or null when it
+     *         can
+     */
+    public static String whyNot(SaveGame game, Club club, Player p, Club scot, LocalDate day) {
+        if (!season(day)) {
+            return CLOSED;
+        }
+        if (!isEnglishClub(club)) {
+            return NOT_ENGLISH;
+        }
+        if (!isScottishClub(scot) || p == null || p.isSfaBanned() || !scot.getPlayers().contains(p)) {
+            return NOT_SCOT;
+        }
+        if (openFor(game, p) != null || openCount(game, club) >= OPEN_PER_CLUB) {
+            return BUSY;
+        }
+        if (!CandidateSources.canAfford(club, EXPENSES_PENCE)) {
+            return NO_MONEY;
+        }
+        return null;
+    }
+
+    /** @return the bundle key of a {@link #whyNot} result */
+    public static String whyNotKey(String result) {
+        switch (result) {
+            case CLOSED:
+                return "scotpro_why_not_closed";
+            case NOT_ENGLISH:
+                return "scotpro_why_not_not_english";
+            case BUSY:
+                return "scotpro_why_not_busy";
+            case NO_MONEY:
+                return "scotpro_why_not_no_money";
+            default:
+                return "scotpro_why_not_not_scot";
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ the choice
+
+    /**
+     * The club sends a man north for {@code p} of {@code scot}: the expenses are booked now, the man answers on the due
+     * day (drawn on {@code fork("scotpro:due:<id>")}).
+     *
+     * @return {@link #SENT} or a {@link #whyNot} result
+     */
+    public static String approach(SaveGame game, Club club, Player p, Club scot, LocalDateTime now,
+            RandomSource root) {
+        String why = whyNot(game, club, p, scot, now.toLocalDate());
+        if (why != null) {
+            return why;
+        }
+        make(game, club, p, scot, offerPence(game, club, now.toLocalDate()), now, root);
+        return SENT;
+    }
+
+    /** The approach itself (also the AI's). */
+    static ScotchApproach make(SaveGame game, Club club, Player p, Club scot, int offered, LocalDateTime now,
+            RandomSource root) {
+        Long id = game.getIdAllocator().nextId();
+        int days = ANSWER_MIN_DAYS;
+        if (root != null) {
+            days = root.fork("scotpro:due:" + id).nextInt(ANSWER_MIN_DAYS, ANSWER_MAX_DAYS + 1);
+        }
+        ScotchApproach a = new ScotchApproach(club.getId(), scot.getId(), p.getId(), offered, now,
+                now.toLocalDate().plusDays(days).atStartOfDay());
+        a.setId(id);
+        game.getScotchApproaches().add(a);
+        Shortlists.book(club, EXPENSES_PENCE, now);
+        if (Shortlists.isHuman(game, scot)) {
+            String name = CandidateSources.name(p.getPerson());
+            Message m = Signings.post(game, scot, now, MSG_NOTICE,
+                    LanguageModLoader.format("scotpro_notice_title", name, club.getName()),
+                    LanguageModLoader.format("scotpro_notice_body", name, club.getName(), Signings.money(offered),
+                            GameFormat.mediumDate(a.getDue().toLocalDate()), Signings.money(JOB_PENCE)));
+            a.setLetter(m.getId());
+        }
+        return a;
+    }
+
+    /** A human Scottish club's answer: find him a job (true, booked now) or let it ride (false). */
+    public static void counter(SaveGame game, ScotchApproach a, boolean findJob, LocalDateTime now) {
+        if (a == null || !a.isOpen() || a.getCounter() != null) {
+            return;
+        }
+        a.setCounter(findJob);
+        if (findJob) {
+            Shortlists.book(game.getClubById(a.getScotClub()), JOB_PENCE, now);
+        }
+    }
+
+    /** @return the approach of a letter, or null */
+    public static ScotchApproach ofLetter(SaveGame game, Long letter) {
+        for (ScotchApproach a : game.getScotchApproaches()) {
+            if (letter != null && letter.equals(a.getLetter())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the day
+
+    /** The day: approaches due are decided; on Mondays of the season English AI clubs send men north. */
+    static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
+        resolve(game, now, root);
+        LocalDate day = now.toLocalDate();
+        if (day.getDayOfWeek() == DayOfWeek.MONDAY && season(day)) {
+            aiApproaches(game, now, root);
+        }
+        game.getScotchApproaches().removeIf(a -> !a.isOpen() && a.getMade() != null
+                && a.getMade().toLocalDate().plusDays(PRUNE_DAYS).isBefore(day)
+                && !Shortlists.isHuman(game, game.getClubById(a.getClub()))
+                && !Shortlists.isHuman(game, game.getClubById(a.getScotClub())));
+    }
+
+    /** D31: an English AI club with room and means sends a man north for one of the best Scots it hears of. */
+    static void aiApproaches(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        int season = CandidatePools.poolSeason(game, day);
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || !isEnglishClub(club) || Shortlists.isHuman(game, club)
+                    || openCount(game, club) > 0) {
+                continue;
+            }
+            RandomSource rng = root.fork("scotpro:ai:" + CandidateSources.clubKey(club) + ":" + day);
+            if (rng.nextDouble() >= AI_A_WEEK) {
+                continue;
+            }
+            ContractBand band = ContractManager.bandOf(game, club, season);
+            if (club.getPlayers().size() >= band.getSquadSize() + Signings.AI_IMPROVE_ROOM) {
+                continue;
+            }
+            int offered = offerPence(game, club, day);
+            if (!Poaching.canPay(game, club, (offered + 11) / 12, day)
+                    || !CandidateSources.canAfford(club, EXPENSES_PENCE)) {
+                continue;
+            }
+            List<Target> men = targets(game, club, root);
+            if (men.isEmpty()) {
+                continue;
+            }
+            Target t = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
+            make(game, club, t.player(), t.club(), offered, now, root);
+        }
+    }
+
+    static void resolve(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate today = now.toLocalDate();
+        for (ScotchApproach a : new ArrayList<>(game.getScotchApproaches())) {
+            if (!a.isOpen() || a.getDue() == null || a.getDue().toLocalDate().isAfter(today)) {
+                continue;
+            }
+            Club club = game.getClubById(a.getClub());
+            Club scot = game.getClubById(a.getScotClub());
+            Player p = Registrations.findMan(game, a.getPlayer());
+            if (club == null || scot == null || p == null || !scot.getPlayers().contains(p)) {
+                a.setStatus(ScotchApproach.LAPSED);
+                continue;
+            }
+            decide(game, a, club, scot, p, now, root);
+        }
+    }
+
+    /** The man's answer on the day, and the letters. */
+    static void decide(SaveGame game, ScotchApproach a, Club club, Club scot, Player p, LocalDateTime now,
+            RandomSource root) {
+        RandomSource r = root.fork("scotpro:answer:" + a.getId());
+        double fear = r.nextDouble();
+        double counterDraw = r.nextDouble();
+        double keepDraw = r.nextDouble();
+        int pressLine = r.nextInt(3);
+        Integer rep = p.getPerson() != null ? p.getPerson().getReputation() : null;
+        double fearChance = FEAR + (rep != null && rep >= KNOWN_REPUTATION ? FEAR_KNOWN : 0);
+        boolean humanScot = Shortlists.isHuman(game, scot);
+        boolean countered = humanScot ? Boolean.TRUE.equals(a.getCounter())
+                : counterDraw < AI_COUNTER || !Poaching.canLose(scot, p);
+        String name = CandidateSources.name(p.getPerson());
+        String body;
+        if (fear < fearChance) {
+            a.setStatus(ScotchApproach.REFUSED);
+            body = LanguageModLoader.format("scotpro_refused_body", name, scot.getName());
+        } else if (countered && (keepDraw < KEEP_IF_COUNTERED || (!humanScot && !Poaching.canLose(scot, p)))) {
+            a.setStatus(ScotchApproach.KEPT);
+            if (!humanScot) {
+                Shortlists.book(scot, JOB_PENCE, now); // the "job" his club found him
+            }
+            body = LanguageModLoader.format("scotpro_kept_body", name, scot.getName())
+                    + " " + LanguageModLoader.getValue(PRESS_KEPT[pressLine % PRESS_KEPT.length]);
+        } else {
+            a.setStatus(ScotchApproach.SIGNED);
+            sign(game, a, club, scot, p, now);
+            body = LanguageModLoader.format("scotpro_signed_body", name, club.getName(), Signings.money(a.getOfferedPence()))
+                    + " " + LanguageModLoader.getValue(PRESS_SIGNED[pressLine % PRESS_SIGNED.length]);
+        }
+        String title = LanguageModLoader.format("scotpro_outcome_title", name);
+        if (Shortlists.isHuman(game, club)) {
+            Signings.post(game, club, now, MSG_OUTCOME, title, body);
+        }
+        if (humanScot) {
+            Signings.post(game, scot, now, MSG_OUTCOME, title, body);
+        }
+    }
+
+    /** He comes south: registered at once, engaged on the wage offered, barred by the SFA. */
+    static void sign(SaveGame game, ScotchApproach a, Club club, Club scot, Player p, LocalDateTime now) {
+        int season = CandidatePools.poolSeason(game, now.toLocalDate());
+        Registration reg = new Registration(p.getId(), club.getId(), season, now);
+        reg.setProfessional(true);
+        reg.setFromClub(scot.getId());
+        reg.setApproval(now);
+        reg.setStatus(Registration.APPROVED);
+        game.getRegistrations().add(reg);
+        Poaching.move(game, scot, club, p, reg, now);
+        PlayerContract c = club.getContractForPlayer(p.getId());
+        if (c != null) {
+            c.setWeeklyWage(Shortlists.pounds(a.getOfferedPence()));
+            c.setSummerWage(BigDecimal.ZERO);
+        }
+        p.setSfaBanned(true);
+    }
+
+    /** @return the man of an approach wherever he is now, or null */
+    public static Player man(SaveGame game, ScotchApproach a) {
+        return a != null ? Registrations.findMan(game, a.getPlayer()) : null;
+    }
+
+    /** @return true when a Scottish club may not engage him (SFA ban in force) */
+    public static boolean barred(Club club, Player p, LocalDate day) {
+        return p != null && p.isSfaBanned() && isScottishClub(club) && Registrations.scottishBan(day);
+    }
+}

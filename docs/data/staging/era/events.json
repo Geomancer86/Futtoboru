@@ -632,25 +632,6 @@
     "notes": "St Bernard's were expelled by the SFA in 1890 for concealed professionalism; Renton, who played them under the name 'Edinburgh Saints', were suspended on 30 September 1890 and expelled from the League (the Scottish Football League page says after five games; the season page says four). Part of the SFA professionalism debate that ended with professionalism legalised in 1893."
   },
   {
-    "id": "press-1893-sfa-professionalism-legalised",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1893-05-02",
-    "effective": "1893-08-01",
-    "dateCertainty": "day",
-    "effects": [],
-    "message": {
-      "key": "era.press-1893-sfa-professionalism-legalised",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/History_of_Scottish_football",
-      "https://electricscotland.com/history/sport/football/chapter27.htm"
-    ],
-    "notes": "The SFA legalised professionalism in 1893 (the History of Scottish football page says 560 players were registered as professionals; the exact date is not stated, the month-level 1 Jan 1893 is a placeholder) after Scottish clubs had left the FA Cup in 1887 out of hostility to professionalism and England legalised it in 1885. News only for 1890-92 seasons."
-  },
-  {
     "id": "press-1891-linfield-first-irish-league-title",
     "kind": "authority",
     "authority": "press",

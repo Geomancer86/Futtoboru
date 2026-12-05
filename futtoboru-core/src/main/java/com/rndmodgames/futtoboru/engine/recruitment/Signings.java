@@ -458,6 +458,9 @@ public final class Signings {
         boolean gentleman = gentleman(game, p);
         // CAREER-11: no tongue between the secretary and the man: his terms count less, unless help was taken
         double talks = com.rndmodgames.futtoboru.engine.career.CareerLanguages.talksFactor(game, club, p.getPerson(), o.getGoBetween());
+        if (ScotchProfessors.barred(club, p, day)) {
+            return new Answer(Offer.REFUSED, REASON_SFA_BAN, null); // SCOT-PRO: the SFA bars him from Scottish clubs
+        }
         if (!o.isPaid()) {
             ContractBand band = ContractManager.bandOf(game, club, season);
             double chance;
@@ -517,6 +520,7 @@ public final class Signings {
         Trials.daily(game, now); // SCT-02: a trial whose friendly was called off lapses
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
+        ScotchProfessors.daily(game, now, root); // SCOT-PRO: men sent north for a Scot before 1893
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
