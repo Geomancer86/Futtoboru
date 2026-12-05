@@ -72,7 +72,7 @@ In the game's words: a guess 1015 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1150 marked lines in 354 files.
+1158 marked lines in 355 files.
 
 | File | Lines |
 |---|---|
@@ -163,6 +163,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/Approaches.java` | 31, 33 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/ClubHearsay.java` | 27, 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java` | 41 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/CommitteeReaction.java` | 30, 41, 43, 45, 47, 49, 51, 53 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/JobManager.java` | 262 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryFame.java` | 16, 143 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryMoves.java` | 39, 43, 45, 47, 49 |
