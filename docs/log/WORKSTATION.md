@@ -1236,3 +1236,5 @@
 - 2026-12-04 · MERGE · CAREER-02 @ d69c64a5 + CAREER-03 @ ab3e3a91 · fame log + why lines, SAVE_VERSION 7 backfill; approaches + offer letters, AI poaching. Branches deleted.
 - 2026-12-04 · DECISION · D67 difficulty (all recommended), generated capacity + inherited/generated money at L1/L2, research to the next pack's start season
 - 2026-12-04 · CLAIM · GATE-GEN2 (D67)
+- 2026-12-04 · NOTE · CAREER-02/03 merge: local fast tier 3316, 1 fail (TacticSaveTests saveVersion 6 -> 7, fixed)
+- 2026-12-04 · CLAIM · DIFF-01, CAREER-06
