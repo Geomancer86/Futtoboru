@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | SCOT-PRO "Scotch professors" lever, player + AI (producer 5 Dec: build now, merge asap — **pulled forward past D57**) | WORKSTATION | `ws/SCOT-PRO` | 2026-12-05 |
-| VOTE-91 June 1891 penalty-vote scene (producer 5 Dec: **pulled forward past D57**, merge asap) | WORKSTATION | `ws/VOTE-91` | 2026-12-05 |
 | RULE-91 Season 4 rules gate G3 1891-92 to 100% | WORKSTATION | `ws/RULE-91` | 2026-12-05 |
 | PACK-91 Season 4 1891-92 follow-on pack (D61 L1, D68); next: RULE-91 (G3 100%), CARRY-91 | WORKSTATION | `ws/PACK-91` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |

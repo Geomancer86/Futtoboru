@@ -1609,3 +1609,5 @@
 - 2026-12-05 · CLAIM · SCOT-PRO, VOTE-91 (producer: levers now, merge asap, pulled forward past D57), S3-TAIL, PACK-91 (Season 4 1891-92 started; RULE-91 + CARRY-91 queued) · WS PM
 
 - 2026-12-05 · DONE · S3-TAIL · merged (border leagues paper test slow, SCO-1890 es keys, Season 3 release notes draft; nets item already core) · CLAIM · RULE-91
+
+- 2026-12-05 · DONE · VOTE-91 · merged (penalty vote scene, player + AI, Living History pass-early/pass/fail through era schedule; placeholders D30: 2 Mar letter, 1 Apr meeting, 0.55/0.85 lines)
