@@ -944,12 +944,16 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 // Check if cup needs initial draw: on or after the calendar's first draw day (P2-14)
                 if (needsCupDraw(edition)) {
                     LocalDate drawDay = cupCalendar(cup, edition, currentDate).cupFirstDraw();
-                    if (currentDate.toLocalDate().isBefore(drawDay)) {
+                    // FIX-CUPDRAW: the qualifying rounds are drawn when the cup opens and played in the autumn (they
+                    // were drawn with the first round proper in January: no tie at all from October to January)
+                    List<LocalDateTime> qualifying = currentDate.toLocalDate().isBefore(drawDay)
+                            ? earlyQualifyingDates(currentGame, cup, edition, currentDate.toLocalDate()) : null;
+                    if (qualifying == null && currentDate.toLocalDate().isBefore(drawDay)) {
                         Log.debug(Log.ENGINE_AUTHORITY, "AuthorityManager", cup.getName() + " is drawn on " + drawDay);
                         continue;
                     }
                     Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating cup draw for: " + cup.getName());
-                    generateCupDraw(cup, edition);
+                    generateCupDraw(cup, edition, qualifying);
                 } else {
                     Log.debug(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cup " + cup.getName() + " already has matches scheduled");
                 }
@@ -1197,12 +1201,139 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 && currentDate.toLocalDate().isBefore(previousRoundDay.plusDays(calendar.drawDaysAfterRound()))) {
             return; // drawn a few days after the round before (the Monday after a Saturday round)
         }
+        if (round == edition.getQualifyingRounds() + 1 && currentDate.toLocalDate().isBefore(calendar.cupFirstDraw())) {
+            return; // FIX-CUPDRAW: the qualifiers wait for the first round proper's draw day (January)
+        }
         drawRound(cup, edition, round, ties, clubs, lastRound);
+    }
+
+    /**
+     * FIX-CUPDRAW: the dates of the qualifying rounds of an edition drawn on {@code drawDay} (before the first round
+     * proper's draw): one early midweek cup date per round, two weeks apart, each the first one on which every club
+     * that is not exempt is free (else the first one). Null when the edition has no qualifying rounds or exempt clubs,
+     * its cup is not drawn round by round, or the rounds do not fit before the first draw: then the qualifying rounds
+     * are drawn with the first round proper, as before.
+     */
+    static List<LocalDateTime> earlyQualifyingDates(SaveGame game, Competition cup, CompetitionEdition edition,
+            LocalDate drawDay) {
+        if (edition == null || edition.getQualifyingRounds() <= 0 || edition.getExemptClubsIds().isEmpty()) {
+            return null;
+        }
+        SeasonCalendar calendar = cupCalendar(cup, edition, drawDay.atStartOfDay());
+        if (!calendar.isOpenDraw()) {
+            return null;
+        }
+        List<Long> others = new ArrayList<>();
+        for (Long id : edition.getParticipantClubsIds()) {
+            if (id != null && !edition.getExemptClubsIds().contains(id)) {
+                others.add(id);
+            }
+        }
+        List<LocalDate> candidates = calendar.qualifyingDateCandidates(drawDay);
+        List<LocalDateTime> dates = new ArrayList<>();
+        LocalDate notBefore = drawDay;
+        for (int round = 0; round < edition.getQualifyingRounds(); round++) {
+            LocalDate pick = null;
+            for (LocalDate d : candidates) {
+                if (d.isBefore(notBefore)) {
+                    continue;
+                }
+                if (pick == null) {
+                    pick = d; // the first that fits, if no date has every club free
+                }
+                boolean free = true;
+                for (Long id : others) {
+                    free &= SeasonCalendar.isFree(game, id, d);
+                }
+                if (free) {
+                    pick = d;
+                    break;
+                }
+            }
+            if (pick == null) {
+                return null;
+            }
+            dates.add(pick.atTime(SeasonCalendar.KICK_OFF));
+            notBefore = pick.plusDays(calendar.daysBetweenRounds());
+        }
+        return dates;
+    }
+
+    /**
+     * FIX-CUPDRAW: the day a cup edition's next draw is made, for the draw screen's "next draw" line: its first draw
+     * (the qualifying draw when the cup opens, else the calendar's first draw day), then each open-draw round a few
+     * days after the round before, the first round proper not before the calendar's first draw day. Null when every
+     * round is drawn.
+     */
+    public static LocalDate nextDrawDay(SaveGame game, Competition cup, CompetitionEdition edition, LocalDate today) {
+        if (edition == null || edition.getChampionsId() != null) {
+            return null;
+        }
+        SeasonCalendar calendar = cupCalendar(cup, edition, today.atStartOfDay());
+        LocalDate firstDraw = calendar.cupFirstDraw();
+        if (!edition.isOpenDraw()) {
+            if (com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(game, edition)) {
+                return null;
+            }
+            LocalDate opens = calendar.cupOpens();
+            if (today.isBefore(firstDraw) && edition.getQualifyingRounds() > 0
+                    && !edition.getExemptClubsIds().isEmpty() && calendar.isOpenDraw()) {
+                return today.isBefore(opens) ? opens : today;
+            }
+            return today.isAfter(firstDraw) ? today : firstDraw;
+        }
+        int round = edition.getDrawnRounds() + 1;
+        LocalDate previous = null;
+        boolean more = false;
+        List<Match> ties = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            for (List<Match> list : c == null ? List.<List<Match>>of()
+                    : java.util.Arrays.asList(c.getScheduledMatches(), c.getPlayedMatches())) {
+                for (Match m : list == null ? List.<Match>of() : list) {
+                    if (m != null && edition.getId() != null && edition.getId().equals(m.getCompetitionEditionId())
+                            && !ties.contains(m)) {
+                        ties.add(m);
+                    }
+                }
+            }
+        }
+        for (Match m : ties) {
+            if (m.getRound() == null || isReplay(m)) {
+                continue;
+            }
+            more |= m.getRound() == round;
+            if (m.getRound() == round - 1 && m.getMatchDateTime() != null) {
+                LocalDate d = m.getMatchDateTime().toLocalDate();
+                previous = previous == null || d.isAfter(previous) ? d : previous;
+            }
+        }
+        if (!more) {
+            return null;
+        }
+        LocalDate day = previous != null ? previous.plusDays(calendar.drawDaysAfterRound()) : today;
+        if (round == edition.getQualifyingRounds() + 1 && day.isBefore(firstDraw)) {
+            day = firstDraw;
+        }
+        return day.isBefore(today) ? today : day;
     }
 
     /** FIX-CUPBOT: an entry with one qualifying round and exempt clubs draws the first round proper at once */
     static boolean drawsProperWithQualifying(CompetitionEdition edition) {
         return edition != null && edition.getQualifyingRounds() == 1 && !edition.getExemptClubsIds().isEmpty();
+    }
+
+    /** FIX-CUPDRAW: true when the club has a tie in the bracket's first round */
+    private static boolean playsInRound1(List<Match> bracket, Club club) {
+        if (club == null || club.getId() == null) {
+            return false;
+        }
+        for (Match m : bracket) {
+            if (m != null && m.getRound() != null && m.getRound() == 1
+                    && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** The ties of a bracket's first round */
@@ -1279,9 +1410,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
 
     /**
-     * Generate cup draw and schedule matches
+     * Generate cup draw and schedule matches. FIX-CUPDRAW: with {@code qualifyingDates} (see
+     * {@link #earlyQualifyingDates}) only the qualifying rounds are drawn now, on those dates; the first round proper
+     * is drawn on the calendar's first draw day by the open draw. Null: every round from the calendar, as before.
      */
-    private void generateCupDraw(Competition cup, CompetitionEdition edition) {
+    private void generateCupDraw(Competition cup, CompetitionEdition edition, List<LocalDateTime> qualifyingDates) {
         if (edition.getParticipantClubsIds() == null || edition.getParticipantClubsIds().isEmpty()) {
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cannot generate cup draw: no participants");
             return;
@@ -1304,7 +1437,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             : bracketGenerator.generateEntryBracket(edition.getParticipantClubsIds(), edition.getExemptClubsIds(),
                 edition.getQualifyingRounds(),
                 com.rndmodgames.futtoboru.engine.cup.CupEntry.PROPER_CLUBS - edition.getExemptClubsIds().size(),
-                cup.getId(), edition.getId(), rounds -> cupRoundDates(cup.getDataId(), rounds, currentDate));
+                cup.getId(), edition.getId(), rounds -> {
+                    List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup.getDataId(), rounds, currentDate));
+                    for (int i = 0; qualifyingDates != null && i < qualifyingDates.size() && i < dates.size(); i++) {
+                        dates.set(i, qualifyingDates.get(i));
+                    }
+                    return dates;
+                });
 
         if (allMatches == null || allMatches.isEmpty()) {
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cup bracket generation produced no matches");
@@ -1322,7 +1461,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (cupCalendar(cup, edition, currentDate).isOpenDraw()) {
             // FIX-CUPBOT: a single qualifying round before the exempt clubs is drawn with the first round proper (the
             // qualifiers take their tie's place): drawn after it, the first round proper came the day before its date
-            edition.setDrawnRounds(drawsProperWithQualifying(edition) ? 2 : 1);
+            edition.setDrawnRounds(qualifyingDates == null && drawsProperWithQualifying(edition) ? 2 : 1);
             edition.getDrawPool().clear();
         }
         for (Match m : allMatches) {
@@ -1523,8 +1662,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // Continue stops on any mandatory draw, scheduled or not, so a letter scheduled for tomorrow left the
         // player on a "Draw" with nothing in the inbox to open (INV-01 dead end), saved only by the top bar's
         // early delivery.
-        Message mandatoryDrawMessage = messageManager.createCupDrawMessage(cup, edition, 1,
-                com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)));
+        // FIX-CUPDRAW: a qualifying draw opens the draw screen only for a club in it; an exempt club sees its draw
+        // when it enters (the first round proper, drawRound)
+        Message mandatoryDrawMessage = qualifyingDates == null || playsInRound1(allMatches, currentGame.getCurrentClub())
+                ? messageManager.createCupDrawMessage(cup, edition, 1,
+                        com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)))
+                : null;
         if (mandatoryDrawMessage != null) {
             messageManager.deliverMessage(mandatoryDrawMessage);
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Delivered mandatory cup draw message for: " + cup.getName());
