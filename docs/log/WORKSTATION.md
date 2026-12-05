@@ -1400,3 +1400,4 @@
 - 2026-12-05 · CLAIM (research) · R-776, R-777 grounds for the 1899-1905 follow-on seasons (next pack in chronological order).
 - 2026-12-05 · MERGE (research) · R-776 @ 1cabf3e1 + R-777 @ 19036eec · follow-on grounds L1 passed for every season 1899-1900..1904-05 (97.2-100%) (validate 0 errors); branches deleted (D49).
 - 2026-12-05 · CLAIM (research) · R-778..R-780 grounds for the 1906-15 follow-on seasons.
+- 2026-12-05 · MERGE (research) · R-778 @ 8617146c + R-779 @ 1795e952 + R-780 @ 16cc791a · follow-on grounds 100% for every season 1906-07..1914-15 (validate 0 errors); branches deleted (D49).
