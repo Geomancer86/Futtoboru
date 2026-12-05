@@ -106,6 +106,6 @@ def test_start_and_staged_seasons_are_built_and_inherit(tmp_path):
     assert "1990-91" not in s
     b = eb.build_all(staging, core)
     adm = _league(b, "1919-20", "economy")["provenance"]["leagueAdmissionPence"]
-    # inheritedFrom names the season the value was last sourced (the 1890 6d rule), carried through 1910-11
-    assert adm["status"] == "inherited" and adm["inheritedFrom"] == "1890-91" and adm["value"] == 6
+    # the 1890 6d League minimum stays in force (D65, GATE-GEN) through 1910-11 into 1919-20
+    assert adm["status"] == "rule-in-force" and adm["value"] == 6
     assert _league(b, "1925-26", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"

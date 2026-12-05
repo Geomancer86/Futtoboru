@@ -9,12 +9,12 @@
         "pence": 300
       },
       "leagueAdmissionPence": {
-        "status": "inherited",
+        "status": "rule-in-force",
         "value": 6,
         "printed": "6d (League minimum admission rule)",
         "pence": 6,
         "confidence": "unverified",
-        "inheritedFrom": "1890-91"
+        "source": "1890 annual meeting"
       },
       "cupAdmissionPence": {
         "status": "inherited",

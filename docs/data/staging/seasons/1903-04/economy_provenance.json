@@ -9,12 +9,12 @@
         "pence": 300
       },
       "leagueAdmissionPence": {
-        "status": "inherited",
+        "status": "rule-in-force",
         "value": 6,
         "printed": "6d",
         "pence": 6,
         "confidence": "unverified",
-        "inheritedFrom": "1898-99"
+        "source": "1890 annual meeting"
       },
       "cupAdmissionPence": {
         "status": "inherited",
