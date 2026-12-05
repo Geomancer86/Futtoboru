@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918,1,fluminense-football-club,18,13,3,2,52,17,29,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,2,botafogo-football-club,18,12,2,4,55,22,26,second place after the tie-break,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,3,sao-cristovao-rio,18,12,2,4,49,26,26,lost the tie-break for second place,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,4,clube-de-regatas-do-flamengo,18,9,3,6,55,43,21,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,5,america-football-club-rio,18,9,2,7,53,39,20,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,6,carioca-rio,18,8,0,10,31,50,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,7,bangu-athletic-club,18,7,1,10,40,66,15,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,8,andarahy-rio,18,4,5,9,35,39,13,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,8,villa-isabel-rio,18,5,3,10,35,58,13,,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
+1918,10,mangueira-rio,18,0,1,17,13,58,1,relegation qualifying test,SRC:http://www.rsssfbrasil.com/tablesr/rj1918.htm
