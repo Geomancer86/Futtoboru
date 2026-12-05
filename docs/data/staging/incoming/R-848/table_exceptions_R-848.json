@@ -1,0 +1,72 @@
+[
+  {
+    "season": "1932",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "rampla-juniors-montevideo",
+      "sud-america-montevideo"
+    ],
+    "reason": "The 135 staged rows (RSSSF uru32) give Rampla Juniors 14-8-5 and Sud America 6-7-14 (GF/GA equal the printed 66-32 and 28-47); the printed table has 14-7-6 and 7-6-14. Points follow the printed W/D/L. Both kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru32.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1932",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "defensor-montevideo",
+      "bella-vista-montevideo"
+    ],
+    "reason": "The rows give Defensor GF 50 and Bella Vista GA 34 against the printed 51 and 35 (W/D/L equal); the rows sum to 396 goals, the printed table and goals line to 397. Kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru32.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1933",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "defensor-montevideo",
+      "ca-river-plate-montevideo"
+    ],
+    "reason": "The 135 staged rows (RSSSF uru33) give Defensor 13-4-10, GF 51 (printed 12-5-10, GF 50) and River Plate 5-7-15, GF 18 (printed 6-6-15, GF 19); every other column and the 399-goal total equal the print. Kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru33.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1934",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "rampla-juniors-montevideo",
+      "montevideo-wanderers-uruguay"
+    ],
+    "reason": "The 134 staged rows (RSSSF uru34) give Rampla Juniors GF 43 (printed 42) and Wanderers 14-7-6, GF 46, GA 27 (printed 15-5-7, GF 47, GA 28). With Defensor 4-1 Sud America in round 19 (the printed line 'Defensor 4-1 Defensor' names no away club; the row is not staged and the club is not decided) Defensor and Sud America would equal their printed lines. Kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru34.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1934",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "defensor-montevideo",
+      "sud-america-montevideo"
+    ],
+    "reason": "Round 19 of RSSSF uru34 prints 'Defensor 4-1 Defensor': the row is not staged, so the 134 staged rows give Defensor 10-3-13 (GF 37, GA 43) and Sud America 6-7-13; the printed table has 11-3-13 and 6-7-14 with 27 matches each. Opponent not decided.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://www.rsssf.org/tablesu/uru34.html"
+    ],
+    "kind": "conflict"
+  }
+]
