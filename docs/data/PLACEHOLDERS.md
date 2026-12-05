@@ -458,7 +458,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/match/watch/ClipPlaybackTest.java` | 136, 137 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/match/watch/OfficialsFeedTest.java` | 96 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/screens/DelegateLetterLayoutTest.java` | 46 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 52 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 53 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackBadFieldTests.java` | 66 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackTests.java` | 50 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/generators/RatingFromEvidenceTests.java` | 92 |
