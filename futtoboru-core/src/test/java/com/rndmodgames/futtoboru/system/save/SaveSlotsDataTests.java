@@ -65,7 +65,7 @@ class SaveSlotsDataTests {
             game = r.getGame();
         }
         File file = SaveLoadSystem.saveGame(game, "Slot A");
-        SaveSummary s = SaveLoadSystem.readSummary(file, Files.readString(file.toPath()));
+        SaveSummary s = SaveLoadSystem.readSummary(file, SaveLoadSystem.readSaveText(file));
         assertTrue(s.isLoadable());
         assertEquals("Slot A", s.getName());
         assertEquals(game.getOwner().getId(), s.getManagerId());
@@ -142,7 +142,7 @@ class SaveSlotsDataTests {
         game.setSeed(424242L);
         com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordSeed(game, true);
         File file = SaveLoadSystem.saveGame(game, "Typed");
-        String text = Files.readString(file.toPath());
+        String text = SaveLoadSystem.readSaveText(file);
         com.badlogic.gdx.utils.JsonValue summary = new com.badlogic.gdx.utils.JsonReader().parse(text).get("summary");
         assertEquals(424242L, summary.getLong("seed"), "the seed is in the header");
         assertTrue(summary.getBoolean("seedTyped"));
@@ -153,7 +153,7 @@ class SaveSlotsDataTests {
 
         com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordSeed(game, false);
         file = SaveLoadSystem.saveGame(game, "Drawn");
-        text = Files.readString(file.toPath());
+        text = SaveLoadSystem.readSaveText(file);
         assertFalse(new com.badlogic.gdx.utils.JsonReader().parse(text).get("summary").has("seedTyped"),
                 "a drawn seed leaves no mark");
         s = SaveLoadSystem.readSummary(file, text);

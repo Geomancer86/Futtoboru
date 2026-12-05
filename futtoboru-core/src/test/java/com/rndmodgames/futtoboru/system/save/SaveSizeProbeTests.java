@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
@@ -28,8 +29,9 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * soak does, through {@link #SEASONS} rollovers (to the end of 1891-92); at each the save is encoded as the player's
  * save writes it (pruned, {@link SavePruning}) and its size noted with its biggest parts. With
  * {@code -Dsave.probe.unpruned=true} the same seed is played again never pruned, for the before/after numbers. The
- * sizes print as {@code SAVE-SIZE} lines; the last pruned save must stay under {@link #CEILING_BYTES}. About a minute:
- * the slow tier on Jenkins.
+ * sizes print as {@code SAVE-SIZE} lines; the last pruned save must stay under {@link #CEILING_BYTES} as JSON text and,
+ * as its file is written (gzipped, SAVE-DIET), under {@link #FILE_CEILING_BYTES}. About a minute: the slow tier on
+ * Jenkins.
  */
 @Tag("slow")
 @Tag("season")
@@ -40,6 +42,11 @@ class SaveSizeProbeTests extends BaseTest {
     static final int DAY_BUDGET = 800;
     /** {@code placeholder} (D30): the most a save may weigh after four seasons, pretty-printed JSON bytes. */
     static final long CEILING_BYTES = 30L * 1024 * 1024;
+    /**
+     * {@code placeholder} (D30), SAVE-DIET: the most a save file may weigh on disk after four seasons (the JSON text
+     * gzipped, as {@link SaveLoadSystem#saveBytes} writes it), with room for season 3's Scottish and Irish leagues.
+     */
+    static final long FILE_CEILING_BYTES = 20L * 1024 * 1024;
 
     /**
      * ECS-SAVE: the ECS world's probe plays this many seasons ({@code -Dsave.probe.ecs.seasons}); 0 (the default) skips
@@ -50,12 +57,19 @@ class SaveSizeProbeTests extends BaseTest {
     @Test
     void saveStaysUnderTheCeilingAcrossSeasons() {
         List<Long> pruned = play(true, false, SEASONS);
+        long file = LAST_FILE.get();
         if (Boolean.getBoolean("save.probe.unpruned")) {
             play(false, false, SEASONS); // the same seed never pruned, for the before/after numbers
         }
         long last = pruned.get(pruned.size() - 1);
         assertTrue(last < CEILING_BYTES, "the save after " + SEASONS + " seasons weighs " + mb(last) + " MB");
+        assertTrue(file < FILE_CEILING_BYTES, "the save file after " + SEASONS + " seasons weighs " + mb(file) + " MB");
     }
+
+    /** SAVE-DIET: the file bytes of the last save {@link #play} encoded on this thread. */
+    private static final ThreadLocal<Long> LAST_FILE = ThreadLocal.withInitial(() -> 0L);
+    /** SAVE-DIET: the file bytes of the save before it. */
+    private static final ThreadLocal<Long> PREVIOUS_FILE = ThreadLocal.withInitial(() -> 0L);
 
     /**
      * ECS-SAVE: the same seed in a world that plays every match on the ECS engine (every match stores its event log);
@@ -69,9 +83,13 @@ class SaveSizeProbeTests extends BaseTest {
         long last = pruned.get(pruned.size() - 1);
         long growth = last - pruned.get(pruned.size() - 2);
         long projected = last + Math.max(0, SEASONS - ECS_SEASONS) * growth; // the last season's growth: an upper bound
-        System.out.println("SAVE-SIZE ecs projected after " + SEASONS + " seasons: " + mb(projected) + " MB");
-        assertTrue(projected < CEILING_BYTES, "the ECS save after " + SEASONS + " seasons would weigh " + mb(projected)
-                + " MB");
+        long file = LAST_FILE.get();
+        long fileProjected = file + Math.max(0, SEASONS - ECS_SEASONS) * Math.max(0, file - PREVIOUS_FILE.get());
+        System.out.println("SAVE-SIZE ecs projected after " + SEASONS + " seasons: " + mb(projected) + " MB text, "
+                + mb(fileProjected) + " MB file");
+        // SAVE-DIET: the budget is the file on disk; the JSON text only lives in memory while saving or loading
+        assertTrue(fileProjected < FILE_CEILING_BYTES, "the ECS save file after " + SEASONS + " seasons would weigh "
+                + mb(fileProjected) + " MB");
     }
 
     /**
@@ -89,7 +107,9 @@ class SaveSizeProbeTests extends BaseTest {
         List<Long> sizes = new ArrayList<>();
         long started = System.nanoTime();
         if (ecs) { // the new game's save, so a single season gives a growth
-            sizes.add(bytes(SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0))));
+            String first = SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0));
+            sizes.add(bytes(first));
+            LAST_FILE.set((long) SaveLoadSystem.saveBytes(first).length);
             System.out.println("SAVE-SIZE " + label + " new game: " + mb(sizes.get(0)) + " MB");
         }
         for (int season = 1; season <= seasons; season++) {
@@ -102,9 +122,15 @@ class SaveSizeProbeTests extends BaseTest {
             Supplier<String> encode = () -> SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0));
             String text = pruning ? encode.get() : SavePruning.withoutPruning(encode);
             sizes.add(bytes(text));
+            long file = SaveLoadSystem.saveBytes(text).length;
+            PREVIOUS_FILE.set(LAST_FILE.get());
+            LAST_FILE.set(file);
             System.out.println("SAVE-SIZE " + label + " season " + season + " rollover "
-                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; match logs " + matchLogs(text)
-                    + "; biggest " + biggest(text) + "; in clubs " + clubParts(text) + "; "
+                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; file " + mb(file)
+                    + " MB; match logs " + matchLogs(text)
+                    + "; compact " + mb(compact(text)) + " MB; biggest " + biggest(text) + "; in clubs "
+                    + clubParts(text) + "; in matches " + tableParts(text, "matches") + "; in persons "
+                    + tableParts(text, "persons") + "; in players " + tableParts(text, "players") + "; "
                     + (System.nanoTime() - started) / 1_000_000_000L + " s");
             if (ecs && Boolean.getBoolean("save.probe.unpruned")) {
                 String raw = SavePruning.withoutPruning(encode);
@@ -175,6 +201,26 @@ class SaveSizeProbeTests extends BaseTest {
             }
             sb.append(e.getValue()).append(' ').append(mb(e.getKey() / 1000)).append(" MB, ");
         }
+        return sb.toString();
+    }
+
+    /** SAVE-DIET: the save as compact JSON, bytes. */
+    static long compact(String text) {
+        return bytes(new JsonReader().parse(text).toJson(OutputType.json));
+    }
+
+    /** SAVE-DIET: the five biggest fields of a table, summed over its rows, compact JSON bytes. */
+    static String tableParts(String text, String table) {
+        JsonValue rows = new JsonReader().parse(text).get(table);
+        Map<String, Long> fields = new java.util.HashMap<>();
+        for (JsonValue c = rows != null ? rows.child : null; c != null; c = c.next) {
+            for (JsonValue f = c.child; f != null; f = f.next) {
+                fields.merge(f.name, size(f), Long::sum);
+            }
+        }
+        StringBuilder sb = new StringBuilder();
+        fields.entrySet().stream().sorted(Map.Entry.<String, Long>comparingByValue().reversed()).limit(5)
+                .forEach(e -> sb.append(e.getKey()).append(' ').append(mb(e.getValue())).append(" MB, "));
         return sb.toString();
     }
 
