@@ -216,6 +216,11 @@ public class LoadGameDialog extends VisDialog {
         for (SaveList.Badge badge : SaveList.badges(save)) {
             title.add(skin.tag(t(badgeKey(badge)), badge.problem())).padLeft(UiTheme.space("xs"));
         }
+        if (save.isLoadable() && (save.getDifficulty() != null || save.isMadeEasier())) {
+            Table tag = skin.tag(SaveSlotRow.difficulty(save), false); // DIFF-03: Normal needs no tag in the row
+            tag.setName("difficulty-tag");
+            title.add(tag).padLeft(UiTheme.space("xs"));
+        }
         row.add(title).growX().minWidth(UiTheme.space("none")).row();
 
         // F-22: club · date · position in the row; the rest is in the details
@@ -319,6 +324,8 @@ public class LoadGameDialog extends VisDialog {
             facts.row();
             fact(facts, "load_version", version(save));
             fact(facts, "load_seed", SaveSlotRow.seed(save)); // POLISH-01
+            facts.row();
+            fact(facts, "career_difficulty", SaveSlotRow.difficulty(save)); // DIFF-03: Normal shows as plain Normal
             facts.row();
         }
         details.add(facts).growX().padTop(UiTheme.space("lg")).row();

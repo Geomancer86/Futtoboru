@@ -179,14 +179,14 @@ class DifficultyReadersTests extends BaseTest {
     @Test
     void customRowsApply() {
         Map<String, Double> mods = new TreeMap<>();
-        mods.put(DifficultyDial.PATIENCE, 40.0);
-        mods.put(DifficultyDial.FAME, 7.0);
-        mods.put(DifficultyDial.NEW_MAN, 30.0);
+        mods.put(DifficultyDial.PATIENCE, 20.0); // DIFF-03: inside the row bounds (10 to 28)
+        mods.put(DifficultyDial.FAME, 3.0);
+        mods.put(DifficultyDial.NEW_MAN, 120.0);
         mods.put(DifficultyDial.TARGET, -1.0);
         DifficultyOptions.record(game, Difficulty.CUSTOM, mods);
-        assertEquals(40, CommitteeManager.dismissAfterDays(game));
-        assertEquals(30, CommitteeManager.newManDays(game));
-        assertEquals(27, JobManager.minStandingFor(game, game.getOwner(), 20));
+        assertEquals(20, CommitteeManager.dismissAfterDays(game));
+        assertEquals(120, CommitteeManager.newManDays(game));
+        assertEquals(23, JobManager.minStandingFor(game, game.getOwner(), 20));
         assertEquals(6, CommitteeManager.target(game, game.getCurrentClub(), null, 12, 6, 6));
         // a row not set by hand is Normal's
         assertEquals(CommitteeManager.DISMISS_BELOW, CommitteeManager.dismissBelow(game));

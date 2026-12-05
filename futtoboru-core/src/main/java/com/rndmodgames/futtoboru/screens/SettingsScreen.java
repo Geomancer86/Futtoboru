@@ -632,11 +632,19 @@ public class SettingsScreen implements Screen {
         if (floor != level) {
             worldRow(pane, text("settings_difficulty_floor"), text(floor.labelKey()), text("settings_difficulty_floor_help"));
         }
-        for (DifficultyMods.Row row : DifficultyMods.rows()) {
-            String tag = row.labelAt(level);
-            String value = DifficultyMods.words(row, level)
-                    + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
-            worldRow(pane, row.name(), value, row.description());
+        if (DifficultyOptions.madeEasier(current)) {
+            worldRow(pane, text("settings_difficulty_start"), text(DifficultyOptions.startLevel(current).labelKey()),
+                    text("difficulty_made_easier"));
+        }
+        if (level == Difficulty.CUSTOM) {
+            buildCustomRows(pane, current);
+        } else {
+            for (DifficultyMods.Row row : DifficultyMods.rows()) {
+                String tag = row.labelAt(level);
+                String value = DifficultyMods.words(row, level)
+                        + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
+                worldRow(pane, row.name(), value, row.description());
+            }
         }
         Difficulty easier = level.oneEasier();
         VisTextButton ease = new VisTextButton(text("difficulty_make_easier"));
@@ -652,6 +660,45 @@ public class SettingsScreen implements Screen {
         });
         row(pane, null, text("difficulty_make_easier"), ease,
                 easier == null ? text("difficulty_easiest") : text("difficulty_make_easier_help"));
+    }
+
+    /**
+     * DIFF-03: a Custom career's rows with their values in words, the summary line and one "Easier" button per row that
+     * is not at its Easy value (a row is only ever eased, D67); the tab is built again after a press.
+     */
+    private void buildCustomRows(Table pane, SaveGame current) {
+        java.util.Map<String, Double> mods = DifficultyOptions.customMods(current);
+        Label sum = new WrapLabel(DifficultyMods.summary(mods), skin.smallAccentStyle);
+        sum.setName("difficulty-summary");
+        sum.setWrap(true);
+        row(pane, null, text("difficulty_custom"), sum, null);
+        for (DifficultyMods.Row r : DifficultyMods.rows()) {
+            double v = mods.getOrDefault(r.id(), r.normal());
+            int idx = r.pickIndex(v);
+            String tag = idx < r.normalIndex() ? "aid" : idx > r.normalIndex() ? "burden" : null;
+            String value = DifficultyMods.words(r, r.picks()[idx])
+                    + (tag == null ? "" : " (" + text(DifficultyMods.labelKey(tag)) + ")");
+            VisTable control = new VisTable();
+            control.add(new WrapLabel(value, skin.textStyle)).left().padRight(UiTheme.space("sm"));
+            VisTextButton ease = new VisTextButton(text("difficulty_row_easier"));
+            ease.setName("difficulty-row-easier-" + r.id());
+            ease.setDisabled(idx <= 0);
+            ease.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (DifficultyOptions.easeRow(current, r.id())) {
+                        Gdx.app.postRunnable(() -> {
+                            if (!leaving) {
+                                build();
+                            }
+                        });
+                    }
+                }
+            });
+            control.add(ease);
+            row(pane, null, r.name(), control, idx <= 0 ? r.description() + " " + text("difficulty_row_easiest")
+                    : r.description());
+        }
     }
 
     /** DIFF-01: asks, then lowers the career's difficulty (the floor keeps the easiest level ever played) */

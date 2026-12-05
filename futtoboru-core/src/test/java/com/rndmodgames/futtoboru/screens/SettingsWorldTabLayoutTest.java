@@ -144,6 +144,52 @@ class SettingsWorldTabLayoutTest extends BaseTest {
         }
     }
 
+    /** DIFF-03: a Custom career's rows in Settings: the summary, an Easier button per row that only eases, both sizes */
+    @Test
+    void theWorldTabOffersEasierPerCustomRowAndNeverBelowTheEasiestValue() {
+        SaveGame before = application.getCurrentGame();
+        try {
+            SaveGame game = new SaveGame();
+            game.setGameStartDate(LocalDateTime.of(1888, 4, 1, 0, 0));
+            WorldOptions.record(game, seasonOf(1888), "ecs");
+            java.util.Map<String, Double> picks = new java.util.TreeMap<>();
+            DifficultyOptions.pick(picks, "learn.rate", 2); // x0.8
+            DifficultyOptions.pick(picks, "desk.slips", 0); // at its easiest already
+            DifficultyOptions.record(game, Difficulty.CUSTOM, picks);
+            application.setCurrentGame(game);
+            for (float[] size : SIZES) {
+                UiScale.setSetting(size[0]);
+                UiScale.setSystemScale(size[1]);
+                int w = (int) size[2];
+                int h = (int) size[3];
+                graphics.set(w, h);
+                SettingsScreen settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+                try {
+                    settings.resize(w, h);
+                    settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_WORLD));
+                    settings.resize(w, h);
+                    settings.render(1 / 60f);
+                    check(settings.stage().getRoot(), w + "x" + h, new HashSet<>());
+                    Label sum = settings.stage().getRoot().findActor("difficulty-summary");
+                    assertEquals("Custom: easier than Normal in 1 ways and harder in 1.", sum.getText().toString());
+                    com.kotcrab.vis.ui.widget.VisTextButton rate = settings.stage().getRoot()
+                            .findActor("difficulty-row-easier-learn.rate");
+                    com.kotcrab.vis.ui.widget.VisTextButton slips = settings.stage().getRoot()
+                            .findActor("difficulty-row-easier-desk.slips");
+                    assertFalse(rate.isDisabled(), "a hard row can be eased");
+                    assertTrue(slips.isDisabled(), "a row at its Easy value cannot go lower");
+                } finally {
+                    settings.dispose();
+                }
+            }
+            assertTrue(DifficultyOptions.easeRow(game, "learn.rate"));
+            assertFalse(DifficultyOptions.easeRow(game, "desk.slips"));
+            assertTrue(DifficultyOptions.madeEasier(game));
+        } finally {
+            application.setCurrentGame(before);
+        }
+    }
+
     private static Season seasonOf(int year) {
         Season season = new Season();
         season.setStartDate(LocalDateTime.of(year, 4, 1, 0, 0));
