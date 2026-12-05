@@ -1446,3 +1446,45 @@ def test_era_activation_t_needs_earliest_and_v_coded_needs_pressure(pack):
     e = errors(pack)
     assert "needs a `pressure`" in e or "unknown pressure word" in e
     assert "earliest" in e
+
+
+def _body(**kw):
+    b = {"id": "t", "name": "T", "from": "1880-01-01", "majority": 0.6, "memberClubs": "*", "confidence": "placeholder",
+         "sources": ["x"]}
+    b.update(kw)
+    return b
+
+
+def _body_errors(*bodies):
+    rep = validate.Report()
+    validate.check_bodies({"bodies": list(bodies)}, "bodies.json", rep)
+    validate.check_body_links([({"bodies": list(bodies)}, "bodies.json")], {"fa-x"}, rep)
+    return "; ".join(str(e) for e in rep.errors)
+
+
+def test_body_v1_and_v2_shapes_validate():
+    assert _body_errors(_body()) == ""
+    full = _body(kind="national", country="wales", authority="fa-x", dissolved="1905-01-01",
+                 parents=[{"id": "t", "from": "1881-01-01", "until": "1890-01-01"}] and [],
+                 powers=[{"power": "laws", "from": "1886-06-02", "until": "1892-01-01"}],
+                 offices=[{"id": "president", "seats": 1}], majority={"default": 0.5 + 0.1, "laws": 0.75},
+                 members=[{"id": "a", "weight": 1, "from": "1881-01-01", "until": "1890-01-01"}],
+                 founding={"anchor": "1880-01-01", "by": "clubs", "pressure": None})
+    del full["memberClubs"]
+    assert _body_errors(full) == ""
+
+
+@pytest.mark.parametrize("extra, text", [
+    ({"colour": "red"}, "unknown field"),
+    ({"kind": "galaxy"}, "kind"),
+    ({"dissolved": "1870-01-01"}, "dissolved"),
+    ({"authority": "nobody"}, "not in authorities.json"),
+    ({"parents": [{"id": "ghost"}]}, "not a body"),
+    ({"powers": [{"power": "magic"}]}, "powers[0]"),
+    ({"powers": [{"power": "laws", "from": "1890-01-01", "until": "1889-01-01"}]}, "not after `from`"),
+    ({"offices": [{"id": "p", "seats": -1}]}, "offices[0]"),
+    ({"majority": {"laws": 0.7}}, "needs `default`"),
+    ({"founding": {"anchor": "1890-01-01"}}, "founding.anchor"),
+])
+def test_body_v2_rules_reject(extra, text):
+    assert text in _body_errors(_body(**extra))
