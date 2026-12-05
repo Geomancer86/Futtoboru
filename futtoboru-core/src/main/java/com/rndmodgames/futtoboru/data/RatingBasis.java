@@ -16,17 +16,21 @@ public class RatingBasis implements Serializable {
         HAND, EVIDENCE, PRIOR
     }
 
-    private final Kind kind;
+    private Kind kind;
     /** R (0-1) behind an evidence or prior rating; null for a hand tier */
-    private final Double r;
+    private Double r;
     /** 0-1; null when nothing says how sure the source is; 0 for the prior */
-    private final Double confidence;
+    private Double confidence;
     /** the counted facts (null = not recorded; zero is omitted in the line) */
-    private final Integer leagueApps;
-    private final Integer leagueGoals;
-    private final Integer cupApps;
-    private final Integer caps;
-    private final boolean captain;
+    private Integer leagueApps;
+    private Integer leagueGoals;
+    private Integer cupApps;
+    private Integer caps;
+    private boolean captain;
+
+    /** the save codec (libGDX Json) builds it empty, then sets the fields */
+    public RatingBasis() {
+    }
 
     public RatingBasis(Kind kind, Double r, Double confidence, Integer leagueApps, Integer leagueGoals, Integer cupApps,
             Integer caps, boolean captain) {

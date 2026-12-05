@@ -57,7 +57,8 @@ class RatingBasisLineTests extends ScreenHarness {
         RatingBasisLine.Line prior = RatingBasisLine.of(RatingBasis.prior(0.35), true);
         assertEquals("No record found: judged as a reserve of his club", prior.text());
         var widest = prior.stars();
-        var thin = RatingBasisLine.of(evidence(2, 0, 0, 0, false, 0.1), true).stars();
+        var thin = RatingBasisLine.of(new RatingBasis(RatingBasis.Kind.EVIDENCE, 0.35, 0.1, 2, 0, 0, 0, false), true)
+                .stars();
         assertTrue(widest.hi() - widest.lo() >= thin.hi() - thin.lo(), "c = 0 is the widest range");
         assertFalse(widest.exact());
         // an evidence row with no counted fact says the same as no record
