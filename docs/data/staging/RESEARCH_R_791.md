@@ -16,3 +16,8 @@ Month-only, staged agrees, no day: Tommy Arkesden 1878-07, Charlie Wilson 1877-0
 ## Squads
 No source gave a full printed name for the six short clubs. Tried: leicestershirefootballarchive.com Fosse 1898-99 season PDF (prints Loughborough surnames only: Mumford, Ward, Bosworth, Parker, Pegg, Keech; George Beardsley left for Fosse); the Loughbro-Div-2 PDF is the Loughborough and District League (wrong club). statscrew rosters empty; englishfootballleaguetables 403 (dead); 11v11, footballwebpages dead; statcity prints Man City's side only. Wikipedia has no 1898-99 season page for any of the six. Liverpool plays none of them in 1898-99.
 Next: Newton Heath (mufcinfo) or Man City pages with printed opposition line-ups; Barnsley, Glossop and Walsall club-history books.
+
+## Fold (R-791, 2026-12-05)
+- `incoming/R-791/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_births_R-791.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
