@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1902",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "lomas-athletic",
+      "quilmes-cricket-club",
+      "belgrano-athletic-club"
+    ],
+    "reason": "RSSSF prints five 1902 results as awarded without a score (25 May Lomas lp-wp Alumni; 20 Jul Alumni wp-lp Quilmes; 27 Jul Quilmes wp-lp Belgrano; 30 Aug Alumni wp-lp Lomas; 21 Sep Lomas wp-lp Quilmes). results_1902_argentina.csv keeps them without goals, so the computed wins/losses lack them; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1902.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1903",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "flores-athletic",
+      "quilmes-cricket-club",
+      "lomas-athletic",
+      "belgrano-athletic-club",
+      "barracas-athletic-club",
+      "buenos-aires-english-high-school"
+    ],
+    "reason": "RSSSF prints four 1903 results as awarded without a score (24 May Flores lp:wp Quilmes; 7 Jun Lomas wp:lp Flores; 14 Jun Flores lp:wp Belgrano; 26 Jul Barracas wp:lp Flores). results_1903_argentina.csv keeps them without goals, so the computed W/L lack them; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed RSSSF table. es Wikipedia prints Alumni GF 40 (rows and RSSSF: 39) and Lomas GA 17 (rows and RSSSF: 16); its W-D-L and all other columns equal RSSSF. The RSSSF figures are kept because the rows add up to them; es Wikipedia's are not adopted.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1903.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1904",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "quilmes-cricket-club",
+      "lomas-athletic",
+      "barracas-athletic-club"
+    ],
+    "reason": "RSSSF prints three 1904 results as awarded without a score and marked n/p (28 Aug Alumni wp:lp Quilmes; 28 Aug Lomas wp:lp Barracas; 24 Sep Barracas wp:lp Quilmes). results_1904_argentina.csv keeps them without goals, so the computed W/L lack them; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1905",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "belgrano-athletic-club",
+      "quilmes-cricket-club",
+      "barracas-athletic-club",
+      "lomas-athletic",
+      "buenos-aires-english-high-school",
+      "estudiantes-buenos-aires",
+      "reformer-athletic-club"
+    ],
+    "reason": "RSSSF prints ten 1905 results as awarded without a score (Belgrano lp:wp Quilmes 'Jun 28?'; Barracas lp-wp Lomas 30 Jul; Barracas lp-wp Quilmes 6 Aug; Alumni wp-lp Barracas 3 Sep; and on 'Sep 6?' Barracas lp-wp Alumni, Estudiantes and Belgrano and Reformer wp-lp Barracas; Reformer wp-lp Quilmes 17 Sep; Alumni wp-lp Quilmes 24 Sep). The rows keep them without goals, so the computed W/L lack them; with them added every club equals the printed W-D-L, and GF/GA of the scored rows equal the printed table. The two dates with a question mark are left blank. RSSSF also prints Belgrano abd Quilmes on 28 May (abandoned at 3-0 in the 85th minute, no result): it is a row without goals and is not counted in the table (each pair then meets twice; Belgrano and Quilmes still show 12 games each).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1905.html"
+    ]
+  }
+]

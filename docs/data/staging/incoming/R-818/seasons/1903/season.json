@@ -1,0 +1,61 @@
+{
+  "id": "1903",
+  "name": "1903 Season",
+  "description": "Staged pack for the 1903 season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1903-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1903.html",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1903",
+      "competition": "argentine-primera-division",
+      "name": "1903 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "belgrano-athletic-club",
+        "barracas-athletic-club",
+        "lomas-athletic",
+        "quilmes-cricket-club",
+        "flores-athletic"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1903.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
+      ],
+      "notes": "Six clubs (RSSSF, es Wikipedia); Flores Athletic is added (promoted, es Wikipedia) and was disaffiliated at the end of the tournament. Double round-robin, ten matches each, 30 rows, 26 April to 9 August (RSSSF); four results are awarded without a score (printed wp:lp / lp:wp). Alumni clinched the title on 5 July (10-0 Flores). RSSSF and es Wikipedia differ by one goal in the table (Alumni GF 39 v 40, Lomas GA 16 v 17): the 30 rows add up to the RSSSF figures (see table_exceptions_R-818.json). Points 2 a win, 1 a draw (implied). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1903.html",
+          "notes": "First match printed 26 April 1903 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1903.html",
+          "notes": "Last match printed 9 August 1903 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1903.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1903, every month in the start year (inverted)."
+    }
+  ]
+}
