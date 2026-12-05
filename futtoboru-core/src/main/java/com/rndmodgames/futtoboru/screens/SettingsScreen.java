@@ -609,6 +609,7 @@ public class SettingsScreen implements Screen {
         if (WorldOptions.worldMode(current).nonDefault()) {
             worldRow(pane, text("world_mode"), text(WorldOptions.worldMode(current).labelKey()), help);
         }
+        livingHistoryRows(pane, current, help);
         // TAC-13: the anachronism option (tactic steps outside their era), shown only when the career has it on
         if (WorldOptions.anachronism(current)) {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
@@ -715,6 +716,24 @@ public class SettingsScreen implements Screen {
                         });
                     }
                 }));
+    }
+
+    /**
+     * W-12: the Living History options (era/livinghistory.json), read only: how fast pressure forms a motion, the vote
+     * margins and how early a law may come. Fixed once the career starts; shown for a Living History career only.
+     */
+    private void livingHistoryRows(Table pane, SaveGame current, String help) {
+        if (WorldOptions.worldMode(current) != com.rndmodgames.futtoboru.system.newgame.WorldMode.LIVING_HISTORY) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData.Constants c = com.rndmodgames.futtoboru.engine.era.Meetings
+                .data().constants();
+        worldRow(pane, text("settings_lh_speed"), LanguageModLoader.format("settings_lh_speed_value", c.streakMonths(),
+                c.streakWindowMonths(), c.streakWindow(), c.boundSeasons()), help);
+        worldRow(pane, text("settings_lh_margins"), LanguageModLoader.format("settings_lh_margins_value",
+                Math.round(c.voteBand() * 100), Math.round(c.narrowly() * 100)), help);
+        worldRow(pane, text("settings_lh_leeway"), LanguageModLoader.format("settings_lh_leeway_value",
+                c.boundSeasons(), c.lawsPerBodyYear()), help);
     }
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
