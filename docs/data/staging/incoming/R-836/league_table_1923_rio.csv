@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1923,1,vasco-da-gama,14,12,1,1,32,19,25,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,2,clube-de-regatas-do-flamengo,14,8,3,3,39,23,19,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,3,sao-cristovao-rio,14,8,1,5,34,23,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,4,fluminense-football-club,14,5,4,5,33,26,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,5,america-football-club-rio,14,5,3,6,20,25,13,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,6,andarahy-rio,14,3,4,7,20,29,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,7,bangu-athletic-club,14,3,4,7,28,43,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923,8,botafogo-football-club,14,2,0,12,21,39,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
