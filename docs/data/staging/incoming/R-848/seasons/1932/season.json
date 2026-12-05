@@ -1,0 +1,65 @@
+{
+  "id": "1932",
+  "name": "1932 Season",
+  "description": "Staged pack for the 1932 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1932-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru32.html"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesu/uru32.html",
+          "notes": "Round 1 printed 22 May 1932 (RSSSF uru32); no later date printed, the close is a placeholder. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru32.html",
+          "notes": "Round 1 printed 22 May 1932 (RSSSF uru32); no later date printed, the close is a placeholder. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru32.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1932, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1932",
+      "competition": "uruguayan-primera-division",
+      "name": "1932 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "rampla-juniors-montevideo",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru32.html"
+      ],
+      "notes": "First professional league: created by the AUF General Assembly on 29 April 1932 (RSSSF); Capurro and Olimpia merged into CA River Plate on 11 May 1932, so ten clubs, 27 rounds (135 matches, 397 goals printed), Penarol champions, no promotion or relegation. Round 1 on 22 May 1932; no other date printed. All 135 matches staged (RSSSF uru32)."
+    }
+  ]
+}

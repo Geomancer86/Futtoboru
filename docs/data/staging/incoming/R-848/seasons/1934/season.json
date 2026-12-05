@@ -1,0 +1,65 @@
+{
+  "id": "1934",
+  "name": "1934 Season",
+  "description": "Staged pack for the 1934 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1934-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru34.html"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru34.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru34.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru34.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1934, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1934",
+      "competition": "uruguayan-primera-division",
+      "name": "1934 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "rampla-juniors-montevideo",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "racing-club-montevideo",
+        "sud-america-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru34.html"
+      ],
+      "notes": "Ten clubs, 27 rounds (135 matches, 375 goals printed), Nacional champions, no promotion or relegation. 134 of the 135 matches staged, undated (RSSSF uru34): the round 19 line prints 'Defensor 4-1 Defensor', the away club is not printed and is not decided here."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933,1,nacional-uruguay,27,20,6,1,56,10,46,champions (playoff v Penarol),SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,2,curcc,27,21,4,2,77,18,46,"level on 46 points with Nacional, playoff lost",SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,3,rampla-juniors-montevideo,27,14,4,9,39,29,32,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,4,montevideo-wanderers-uruguay,27,11,9,7,39,36,31,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,5,defensor-montevideo,27,12,5,10,50,39,29,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,6,sud-america-montevideo,27,9,7,11,30,40,25,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,7,ca-river-plate-montevideo,27,6,6,15,19,45,18,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,8,racing-club-montevideo,27,4,7,16,29,58,15,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,9,central-football-club-montevideo,27,4,6,17,33,63,14,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
+1933,10,bella-vista-montevideo,27,6,2,19,27,61,14,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru33.html
