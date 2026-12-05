@@ -1271,3 +1271,4 @@
 - 2026-12-05 · CLAIM · CAREER-04b, CAREER-11
 - 2026-12-05 · MERGE · GBH-04 @ b09cf7d7 · power router ownerOf(event, date) (power -> holder by country/date, fallback authority); events optional `power`; Meetings/Delegate pick the owner; PowerRouterTests identity 1888-1939 + date/country moves; lane tests + guards + pytest 282 green; clean merge. Branch deleted.
 - 2026-12-05 · CLAIM · CAREER-12
+- 2026-12-05 · MERGE · CAREER-04b @ 2d5dd2a6 · skills read: negotiating -> ContractTerms odds (+0.004/pt), press -> PressRelations move (3%/pt), judging already via Perception.sigma; player + AI; why lines; admin/tactics unread; clean merge, no re-pins. Branch deleted. CLAIM · CAREER-08.
