@@ -1227,3 +1227,4 @@
 
 - 2026-12-04 20:10 · NOTE · sitting 3 closed: producer score 9/10; bugs 1-12 fixed on develop (WrapLabel/UiStage root fixes, training letter, income rows, minutes reply, ground call hold, icon, weekly chart, hub steps); CAREER-D 7c2d2026 had reverted FIX-INCOME 2, restored 5b24730f
 - 2026-12-04 20:10 · CLAIM · S2-HOLIDAY, S2-SHAKE (producer: weekend playtest in season 2 from the season-1 save)
+- 2026-12-04 21:00 · MERGE · S2-HOLIDAY + S2-SHAKE @ 46946548 · Options > Holiday... (committee runs the club to a date, summary letter, autosave); SavedGameThroughRolloverTest (slow): a season-1 save plays through the 1889 rollover, nothing broke; holiday letter fixes (final table, dated title). Producer weekend playtest starts season 2 from two saves made from the sitting-3 save. Branches deleted.
