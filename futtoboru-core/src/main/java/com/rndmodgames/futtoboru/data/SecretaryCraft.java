@@ -52,7 +52,23 @@ public class SecretaryCraft implements Serializable {
     /** CAREER-11: how fast he learns languages (null: 1; a "born linguist" pick sets 2) */
     private Double languageRate;
 
+    /** CAREER-05: style key ({@code engine.team.Familiarity} layer key) to his familiarity 0..100; optional in saves */
+    private Map<String, Double> styles;
+
     public SecretaryCraft() {
+    }
+
+    /** @return his familiarity per style he has run (a copy-free live map; empty for an older save) */
+    public Map<String, Double> getStyles() {
+        if (styles == null) {
+            styles = new TreeMap<>();
+        }
+        return styles;
+    }
+
+    /** @return true when he has run any style (does not create the map) */
+    public boolean hasStyles() {
+        return styles != null && !styles.isEmpty();
     }
 
     public Map<String, String> getMentorSince() {

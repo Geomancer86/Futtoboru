@@ -210,6 +210,7 @@ public final class Familiarity {
         }
         book.matches = now;
         store(game, club, book);
+        StyleHabits.played(game, club, weights);
     }
 
     /** The detail bar after a stretch of weight {@code w} of {@code tactic}: new details cost first, then it grows. */
@@ -375,6 +376,33 @@ public final class Familiarity {
         double overall = LAYER_WEIGHTS[0] * shape + LAYER_WEIGHTS[1] * passing + LAYER_WEIGHTS[2] * defence
                 + LAYER_WEIGHTS[3] * detail;
         return new Reading(shape, passing, defence, detail, overall);
+    }
+
+    /**
+     * CAREER-05: lifts the club's value for a layer key to at least {@code floor} (a secretary's old ways: the men
+     * take to a style he knows faster than from nothing). A club with no book is seeded at the neutral point first.
+     * @return true when the value rose
+     */
+    public static boolean lift(SaveGame game, Club club, String key, double floor) {
+        if (game == null || club == null || club.getId() == null || key == null) {
+            return false;
+        }
+        if (!hasBook(game, club)) {
+            seed(game, club, inForce(club), TacticCatalogue.loadDefault().understanding().neutralFamiliarity() * 100);
+        }
+        Book book = load(game, club);
+        double f = Math.max(0, Math.min(100, floor));
+        if (f <= book.value(key)) {
+            return false;
+        }
+        put(book, key, f, book.matches);
+        store(game, club, book);
+        return true;
+    }
+
+    /** CAREER-05: the club's value for one layer key now (0 when none) */
+    public static double value(SaveGame game, Club club, String key) {
+        return game == null || club == null || club.getId() == null ? 0 : load(game, club).value(key);
     }
 
     /** TAC-08: true when the club has a book in the save (it has played, or was seeded). */

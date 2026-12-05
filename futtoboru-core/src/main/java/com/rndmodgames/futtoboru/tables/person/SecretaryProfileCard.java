@@ -142,6 +142,17 @@ public final class SecretaryProfileCard {
         } else {
             audience(card, "sp_aud_peers", new WrapLabel(LanguageModLoader.getValue("sp_aud_peers_unknown")));
         }
+        // CAREER-05: the styles he has run, words and stars (the best three)
+        List<java.util.Map.Entry<String, Double>> styles = com.rndmodgames.futtoboru.engine.team.StyleHabits.known(p);
+        if (!styles.isEmpty()) {
+            Cards.pair(card, LanguageModLoader.getValue("sp_styles"), new WrapLabel(LanguageModLoader.getValue("sp_styles_known")));
+        }
+        for (java.util.Map.Entry<String, Double> e : styles.subList(0, Math.min(3, styles.size()))) {
+            Cards.pair(card, com.rndmodgames.futtoboru.engine.team.StyleHabits.name(e.getKey()), PerceptionCard.verdict(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.Familiarity.word(e.getValue()).key()),
+                    com.rndmodgames.futtoboru.engine.team.Familiarity.stars(e.getValue()),
+                    GameFormat.integer((int) Math.round(e.getValue())), false));
+        }
         // the spells
         card.addSeparator().colspan(2).padTop(UiTheme.space("xs"));
         card.row();
