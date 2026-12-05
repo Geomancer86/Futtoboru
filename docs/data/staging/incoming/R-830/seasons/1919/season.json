@@ -1,0 +1,88 @@
+{
+  "id": "1919",
+  "name": "1919 Season",
+  "description": "Staged pack for the 1919 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1919-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1919.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-1919",
+      "competition": "campeonato-carioca",
+      "name": "1919 Campeonato Carioca",
+      "participants": [
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "villa-isabel-rio",
+        "bangu-athletic-club",
+        "carioca-rio",
+        "fluminense-football-club",
+        "mangueira-rio",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1919.htm"
+      ],
+      "notes": "Ten clubs, double round-robin of 18 matches each (90 rows to 6 Jan 1920); Fluminense champions (title match 21 Dec). Two walkovers (Bangu awarded) are rows without goals. Relegation play-off Carioca v Palmeiras: the 11 Jan 1920 leg was annulled by the Metropolitana (void row), the 21 Mar 1920 match Palmeiras 4-2 Carioca promoted Palmeiras; both in the _playoff file. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1919",
+      "competition": "campeonato-paulista-apea",
+      "name": "1919 Campeonato Paulista (APEA)",
+      "participants": [
+        "athletica-das-palmeiras-sao-paulo",
+        "mackenzie-college-sao-paulo",
+        "internacional-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "clube-athletico-paulistano",
+        "palestra-italia-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1919.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
+      ],
+      "notes": "Ten clubs, 84 rows, organised by the APEA (pt Wikipedia); Paulistano champions. Two walkovers (Mackenzie-Minas Gerais awarded to Minas Gerais; Minas Gerais 0 x WO Santos counted by both tables as a Minas Gerais win) are rows without goals. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "notes": "First match printed 1919-04-27 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "notes": "Last match printed 1919-12-31 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1919.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1919.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1919"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1919, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "1920",
+  "name": "1920 Season",
+  "description": "Staged pack for the 1920 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1920-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-1920",
+      "competition": "campeonato-carioca",
+      "name": "1920 Campeonato Carioca",
+      "participants": [
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "palmeiras-rio",
+        "america-football-club-rio",
+        "villa-isabel-rio",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "mangueira-rio",
+        "andarahy-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1920.htm"
+      ],
+      "notes": "Ten clubs (Palmeiras promoted), double round-robin of 18 matches each (90 rows to 2 Jan 1921); Flamengo champions. Interrupted matches concluded in Jan 1921 keep the printed score; one walkover (Bangu awarded) is a row without goals. Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1920",
+      "competition": "campeonato-paulista-apea",
+      "name": "1920 Campeonato Paulista (APEA)",
+      "participants": [
+        "associacao-atletica-sao-bento-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "internacional-sao-paulo",
+        "minas-gerais-sao-paulo",
+        "santos-futebol-clube",
+        "clube-athletico-paulistano",
+        "club-athletico-ypiranga-sao-paulo",
+        "mackenzie-portuguesa-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+      ],
+      "notes": "Nine clubs in the table; Santos abandoned and its nine matches are void rows (two printed WO). Palestra Italia and Paulistano level on points; Palestra won the 19 Dec play-off 2-1 (in the _playoff file) and are champions. The printed table includes the play-off goals but not its result (see exceptions). Competition assumed APEA as in 1917-1919 (1920 page not read on pt Wikipedia). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "notes": "First match printed 1920-04-11 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "notes": "Last match printed 1920-12-26 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1920.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1920.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ]
+}
