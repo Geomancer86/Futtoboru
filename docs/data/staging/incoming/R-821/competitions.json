@@ -1,0 +1,13 @@
+[
+  {
+    "id": "argentine-faf-primera-division",
+    "name": "Argentine FAF Primera Division",
+    "longName": "The Federacion Argentina de Football championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
+    ],
+    "notes": "R-821. The top league of the dissident Federacion Argentina de Football, which ran beside the AFA Primera Division in 1912 (first season) and in the years after; RSSSF heads it 'FAF'. Name follows the es Wikipedia article title (Campeonato de Primera Division de la FAF)."
+  }
+]
