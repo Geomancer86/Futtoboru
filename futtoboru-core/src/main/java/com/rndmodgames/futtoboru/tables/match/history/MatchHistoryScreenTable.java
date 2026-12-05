@@ -20,6 +20,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.match.history.MatchHistoryData.Column;
 import com.rndmodgames.futtoboru.tables.match.history.MatchHistoryData.Row;
 import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -151,7 +152,7 @@ public class MatchHistoryScreenTable extends VisTable {
         this.add(new WrapLabel(LanguageModLoader.getValue("history_ground"))).width(UiTheme.size("col.value")).left();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_result"))).width(UiTheme.size("col.value")).left();
-        this.add(new WrapLabel("")).width(UiTheme.size("col.value"));
+        UiFit.pinRight(this.add(new WrapLabel("")).minWidth(UiTheme.size("col.number"))); // QOL2-U2: room for "Watch again"
 
         // Separator
         this.row();
@@ -208,7 +209,7 @@ public class MatchHistoryScreenTable extends VisTable {
                         }
                     }
                 });
-                this.add(again).width(UiTheme.size("col.value"));
+                UiFit.pinRight(this.add(again).minWidth(UiTheme.size("col.number")).padLeft(UiTheme.space("xs")));
             } else {
                 this.add();
             }

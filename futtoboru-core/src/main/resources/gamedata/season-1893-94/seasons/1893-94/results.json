@@ -1,0 +1,2436 @@
+[
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "burslem-port-vale",
+    "away": "ardwick",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 2500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "middlesbrough-ironopolis",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "walsall",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "royal-arsenal",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "crewe-alexandra",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-04",
+    "home": "small-heath",
+    "away": "rotherham-town",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "liverpool",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "notts-county",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "small-heath",
+    "away": "burton-swifts",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "walsall",
+    "away": "burslem-port-vale",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "ardwick",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-11",
+    "home": "royal-arsenal",
+    "away": "walsall",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-11",
+    "home": "ardwick",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-11",
+    "home": "northwich-victoria",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "ardwick",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "burslem-port-vale",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "small-heath",
+    "away": "walsall",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "rotherham-town",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 1200,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-18",
+    "home": "burslem-port-vale",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-20",
+    "home": "burton-swifts",
+    "away": "ardwick",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "burton-swifts",
+    "away": "newcastle-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "liverpool",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "northwich-victoria",
+    "away": "burslem-port-vale",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "middlesbrough-ironopolis",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 800,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-25",
+    "home": "burslem-port-vale",
+    "away": "small-heath",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-25",
+    "home": "royal-arsenal",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "ardwick",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "burslem-port-vale",
+    "away": "northwich-victoria",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "newcastle-united",
+    "away": "royal-arsenal",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "notts-county",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-05",
+    "home": "notts-county",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "ardwick",
+    "away": "burslem-port-vale",
+    "homeGoals": 8,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "lincoln-city",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "liverpool",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "small-heath",
+    "away": "grimsby-town",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-14",
+    "home": "notts-county",
+    "away": "newcastle-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-14",
+    "home": "small-heath",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "burslem-port-vale",
+    "away": "rotherham-town",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "burton-swifts",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "small-heath",
+    "away": "royal-arsenal",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "grimsby-town",
+    "away": "notts-county",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-26",
+    "home": "notts-county",
+    "away": "burslem-port-vale",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "newcastle-united",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "rotherham-town",
+    "away": "burslem-port-vale",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "royal-arsenal",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "ardwick",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-04",
+    "home": "liverpool",
+    "away": "newcastle-united",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-04",
+    "home": "notts-county",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-11",
+    "home": "lincoln-city",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-11",
+    "home": "walsall",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-11",
+    "home": "royal-arsenal",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-13",
+    "home": "royal-arsenal",
+    "away": "rotherham-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-16",
+    "home": "notts-county",
+    "away": "lincoln-city",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-18",
+    "home": "burton-swifts",
+    "away": "royal-arsenal",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-18",
+    "home": "liverpool",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-18",
+    "home": "northwich-victoria",
+    "away": "newcastle-united",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 300,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-18",
+    "home": "ardwick",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-23",
+    "home": "notts-county",
+    "away": "northwich-victoria",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-25",
+    "home": "burslem-port-vale",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-25",
+    "home": "middlesbrough-ironopolis",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 200,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-25",
+    "home": "newcastle-united",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-30",
+    "home": "notts-county",
+    "away": "burton-swifts",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-02",
+    "home": "grimsby-town",
+    "away": "burslem-port-vale",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-02",
+    "home": "liverpool",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-02",
+    "home": "small-heath",
+    "away": "northwich-victoria",
+    "homeGoals": 8,
+    "awayGoals": 0,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-04",
+    "home": "burslem-port-vale",
+    "away": "grimsby-town",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-06",
+    "home": "small-heath",
+    "away": "crewe-alexandra",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "burton-swifts",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "crewe-alexandra",
+    "away": "burslem-port-vale",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "liverpool",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "newcastle-united",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "northwich-victoria",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "ardwick",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-16",
+    "home": "burslem-port-vale",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-16",
+    "home": "small-heath",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-16",
+    "home": "middlesbrough-ironopolis",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-23",
+    "home": "small-heath",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-25",
+    "home": "middlesbrough-ironopolis",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-25",
+    "home": "royal-arsenal",
+    "away": "burslem-port-vale",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-26",
+    "home": "grimsby-town",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-26",
+    "home": "walsall",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-26",
+    "home": "ardwick",
+    "away": "rotherham-town",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-27",
+    "home": "crewe-alexandra",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-28",
+    "home": "crewe-alexandra",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "ardwick",
+    "away": "royal-arsenal",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "liverpool",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "newcastle-united",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "small-heath",
+    "away": "lincoln-city",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "burton-swifts",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-01",
+    "home": "liverpool",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-01",
+    "home": "middlesbrough-ironopolis",
+    "away": "burslem-port-vale",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-01",
+    "home": "newcastle-united",
+    "away": "lincoln-city",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-02",
+    "home": "newcastle-united",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 7,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "burslem-port-vale",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 900,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "newcastle-united",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "northwich-victoria",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 7,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "rotherham-town",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-11",
+    "home": "notts-county",
+    "away": "rotherham-town",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "burton-swifts",
+    "away": "burslem-port-vale",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "crewe-alexandra",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 5,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "liverpool",
+    "away": "rotherham-town",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "newcastle-united",
+    "away": "northwich-victoria",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "grimsby-town",
+    "away": "ardwick",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-20",
+    "home": "rotherham-town",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-20",
+    "home": "notts-county",
+    "away": "walsall",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-27",
+    "home": "ardwick",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "burslem-port-vale",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "lincoln-city",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "liverpool",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "notts-county",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-06",
+    "home": "rotherham-town",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-10",
+    "home": "burslem-port-vale",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-10",
+    "home": "royal-arsenal",
+    "away": "crewe-alexandra",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-10",
+    "home": "northwich-victoria",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-12",
+    "home": "walsall",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-17",
+    "home": "newcastle-united",
+    "away": "rotherham-town",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-17",
+    "home": "royal-arsenal",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-17",
+    "home": "notts-county",
+    "away": "crewe-alexandra",
+    "homeGoals": 9,
+    "awayGoals": 1,
+    "attendance": 200,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-24",
+    "home": "lincoln-city",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-24",
+    "home": "middlesbrough-ironopolis",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 6,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-24",
+    "home": "newcastle-united",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-24",
+    "home": "crewe-alexandra",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-03",
+    "home": "crewe-alexandra",
+    "away": "royal-arsenal",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-03",
+    "home": "grimsby-town",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-03",
+    "home": "liverpool",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-10",
+    "home": "burslem-port-vale",
+    "away": "lincoln-city",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 2750,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-10",
+    "home": "newcastle-united",
+    "away": "walsall",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-10",
+    "home": "royal-arsenal",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-12",
+    "home": "walsall",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-15",
+    "home": "notts-county",
+    "away": "ardwick",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 2500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-17",
+    "home": "lincoln-city",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-17",
+    "home": "small-heath",
+    "away": "ardwick",
+    "homeGoals": 10,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-23",
+    "home": "newcastle-united",
+    "away": "crewe-alexandra",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-23",
+    "home": "rotherham-town",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-23",
+    "home": "royal-arsenal",
+    "away": "northwich-victoria",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-23",
+    "home": "lincoln-city",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-14",
+    "home": "grimsby-town",
+    "away": "newcastle-united",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (PM: date corrected — stevesfootballstats (R-497) and footballsite (R-483) both print it; was 1894-03-24)"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "liverpool",
+    "away": "crewe-alexandra",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "newcastle-united",
+    "away": "burton-swifts",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "small-heath",
+    "away": "burslem-port-vale",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "royal-arsenal",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 13000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "lincoln-city",
+    "away": "ardwick",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-26",
+    "home": "rotherham-town",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-28",
+    "home": "northwich-victoria",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-31",
+    "home": "grimsby-town",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-31",
+    "home": "royal-arsenal",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 3500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-31",
+    "home": "ardwick",
+    "away": "lincoln-city",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "burslem-port-vale",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "small-heath",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "ardwick",
+    "away": "crewe-alexandra",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 2500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-14",
+    "home": "liverpool",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-14",
+    "home": "royal-arsenal",
+    "away": "burton-swifts",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-14",
+    "home": "walsall",
+    "away": "ardwick",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 1700,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-23",
+    "home": "ardwick",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-31",
+    "home": "burton-swifts",
+    "away": "crewe-alexandra",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "burton-swifts",
+    "away": "grimsby-town",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-10",
+    "home": "burton-swifts",
+    "away": "lincoln-city",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-17",
+    "home": "burton-swifts",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-02",
+    "home": "burton-swifts",
+    "away": "northwich-victoria",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "burton-swifts",
+    "away": "rotherham-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-24",
+    "home": "burton-swifts",
+    "away": "walsall",
+    "homeGoals": 8,
+    "awayGoals": 5,
+    "attendance": 1200,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "crewe-alexandra",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-20",
+    "home": "crewe-alexandra",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "crewe-alexandra",
+    "away": "lincoln-city",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "crewe-alexandra",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "crewe-alexandra",
+    "away": "northwich-victoria",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-27",
+    "home": "crewe-alexandra",
+    "away": "rotherham-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-02",
+    "home": "crewe-alexandra",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "grimsby-town",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-10",
+    "home": "grimsby-town",
+    "away": "crewe-alexandra",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "grimsby-town",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "grimsby-town",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "grimsby-town",
+    "away": "northwich-victoria",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-10",
+    "home": "grimsby-town",
+    "away": "rotherham-town",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 600,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-30",
+    "home": "grimsby-town",
+    "away": "walsall",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 2500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-23",
+    "home": "lincoln-city",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-25",
+    "home": "lincoln-city",
+    "away": "crewe-alexandra",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "lincoln-city",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-26",
+    "home": "lincoln-city",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-16",
+    "home": "lincoln-city",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-02",
+    "home": "lincoln-city",
+    "away": "rotherham-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "lincoln-city",
+    "away": "walsall",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-28",
+    "home": "middlesbrough-ironopolis",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "middlesbrough-ironopolis",
+    "away": "crewe-alexandra",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-11",
+    "home": "middlesbrough-ironopolis",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 6,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-13",
+    "home": "middlesbrough-ironopolis",
+    "away": "lincoln-city",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-03",
+    "home": "middlesbrough-ironopolis",
+    "away": "northwich-victoria",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-09",
+    "home": "middlesbrough-ironopolis",
+    "away": "rotherham-town",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "middlesbrough-ironopolis",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-10",
+    "home": "northwich-victoria",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "northwich-victoria",
+    "away": "crewe-alexandra",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-17",
+    "home": "northwich-victoria",
+    "away": "grimsby-town",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-20",
+    "home": "northwich-victoria",
+    "away": "lincoln-city",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-07",
+    "home": "northwich-victoria",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-31",
+    "home": "northwich-victoria",
+    "away": "rotherham-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-07",
+    "home": "northwich-victoria",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 750,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-11-11",
+    "home": "rotherham-town",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-09",
+    "home": "rotherham-town",
+    "away": "crewe-alexandra",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-09",
+    "home": "rotherham-town",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-02",
+    "home": "rotherham-town",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 8,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-04-14",
+    "home": "rotherham-town",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-30",
+    "home": "rotherham-town",
+    "away": "northwich-victoria",
+    "homeGoals": 5,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-02-03",
+    "home": "rotherham-town",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-01-06",
+    "home": "walsall",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.BurtonSwifts.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-23",
+    "home": "walsall",
+    "away": "crewe-alexandra",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.CreweAlexandra.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-24",
+    "home": "walsall",
+    "away": "grimsby-town",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.GrimsbyTown.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1894-03-26",
+    "home": "walsall",
+    "away": "lincoln-city",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 4500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.LincolnCity.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-10-21",
+    "home": "walsall",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.MiddlesbroughIronopolis.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-12-23",
+    "home": "walsall",
+    "away": "northwich-victoria",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Northwich.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "football-league-second-1893-94",
+    "date": "1893-09-26",
+    "home": "walsall",
+    "away": "rotherham-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Rotherham%20Town.html att:https://www.stevesfootballstats.uk/division_two_1893-94.html"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "liverpool",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "preston-north-end",
+    "away": "reading",
+    "homeGoals": 18,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "notts-county",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "nottingham-forest",
+    "away": "heanor-town",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "sunderland",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "derby-county",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "newton-heath",
+    "away": "middlesbrough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "small-heath",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "leicester-fosse",
+    "away": "south-shore",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "middlesbrough-ironopolis",
+    "away": "luton-town",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "royal-arsenal",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "stockport-county",
+    "away": "burton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R1",
+    "date": "1894-01-27",
+    "home": "newcastle-united",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "liverpool",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "nottingham-forest",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "sheffield-wednesday",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "sunderland",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2R",
+    "date": "1894-02-21",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "burton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "newton-heath",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2R",
+    "date": "1894-02-17",
+    "home": "blackburn-rovers",
+    "away": "newton-heath",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "leicester-fosse",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2R",
+    "date": "1894-02-17",
+    "home": "derby-county",
+    "away": "leicester-fosse",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R2",
+    "date": "1894-02-10",
+    "home": "newcastle-united",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R3",
+    "date": "1894-02-24",
+    "home": "nottingham-forest",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R3R",
+    "date": "1894-03-03",
+    "home": "notts-county",
+    "away": "nottingham-forest",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R3",
+    "date": "1894-02-24",
+    "home": "sheffield-wednesday",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R3",
+    "date": "1894-02-24",
+    "home": "bolton-wanderers",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "R3",
+    "date": "1894-02-24",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "SF",
+    "date": "1894-03-10",
+    "home": "notts-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "SF",
+    "date": "1894-03-10",
+    "home": "bolton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1893-94",
+    "round": "F",
+    "date": "1894-03-31",
+    "home": "notts-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 37000,
+    "venue": "Goodison Park",
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+  }
+]

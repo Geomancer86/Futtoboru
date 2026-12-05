@@ -1,0 +1,183 @@
+{
+  "id": "1889-90",
+  "name": "1889-90 Season",
+  "description": "The 1889-90 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
+  "start": "1889-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1889-90",
+      "competition": "football-league",
+      "name": "1889-90 Football League",
+      "participants": [
+        "preston-north-end",
+        "everton",
+        "blackburn-rovers",
+        "wolverhampton-wanderers",
+        "west-bromwich-albion",
+        "accrington",
+        "derby-county",
+        "aston-villa",
+        "bolton-wanderers",
+        "notts-county",
+        "burnley",
+        "stoke"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ],
+      "notes": "Members from the reference final table (docs/data/league_table_1889-91.csv); the vote at the annual meeting decides who sits in a running career (SEASON_PACKS design choice 3)."
+    },
+    {
+      "id": "fa-cup-1889-90",
+      "competition": "fa-cup",
+      "name": "1889-90 FA Cup",
+      "participants": [
+        "preston-north-end",
+        "newton-heath",
+        "stoke",
+        "old-westminsters",
+        "blackburn-rovers",
+        "sunderland",
+        "sheffield-wednesday",
+        "swifts",
+        "bootle",
+        "sunderland-albion",
+        "bolton-wanderers",
+        "distillery",
+        "accrington",
+        "west-bromwich-albion",
+        "south-shore",
+        "aston-villa",
+        "wolverhampton-wanderers",
+        "old-carthusians",
+        "derby-midland",
+        "nottingham-forest",
+        "lincoln-city",
+        "chester",
+        "everton",
+        "derby-county",
+        "newcastle-west-end",
+        "grimsby-town",
+        "birmingham-st-georges",
+        "notts-county",
+        "small-heath",
+        "clapton",
+        "sheffield-united",
+        "burnley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "placeholder",
+          "notes": "Real entry (Wikipedia, RESULTS_1889-90.md): the 32 clubs of round 1 were 12 League clubs + 10 other exempt clubs + 10 qualifiers, so 22 exempt. Which previous-run round earned the exemption is not sourced: placeholder."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup",
+          "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+        ],
+        "notes": "Qualifying rounds: 4 (facup_1889-90.csv Q1 to Q4 sourced). Round 1 proper has 32 clubs (16 ties), then R2 (16), R3 (quarter-finals), SF, F."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper that have a club record (all 32). The full real entry stays in docs/data/facup_1889-90.csv (reference, D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-07",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+        "notes": "The first League Saturday was 1889-09-07 (docs/data/results_1889-90.csv; earliest dated match 1889-09-07)."
+      },
+      "closes": {
+        "onOrBefore": "03-22",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+        "notes": "The last League Saturday was 1890-03-22; the last dated match 1890-03-31 (results_1889-90.csv)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+        "https://stevesfootballstats.uk/football_league_1889-90.html"
+      ],
+      "notes": "SJ-89 (producer Q-4 A): rules read off the real fixture dates in results_1889-90.csv (43 distinct match days). The game builds its own fixtures (D17). Real match days off a Saturday: monday 11, thursday 6, wednesday 2, tuesday 1, a mix of Mondays, Thursdays and holiday dates, so `midweek` stays the 1888-89 Wednesday (placeholder). Christmas Day stays a no-match day (the real list had 1 match on it)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds",
+          "notes": "The first qualifying round was played on Saturday 5 Oct 1889 (facup_1889-90.csv: Q1 5 and 12 Oct)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-29",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1890_FA_Cup_final",
+          "notes": "The final was on Saturday 1890-03-29 (facup_1889-90.csv)."
+        },
+        "properFrom": "01-18",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup",
+          "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds",
+          "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+        ],
+        "notes": "SJ-89 (Q-4 A): proper rounds in the real file: R1 1890-01-18, R2 1890-02-01, R3 1890-02-15, SF 1890-03-08, F 1890-03-29. `properFrom` is the real round-1 Saturday; rounds run two weeks apart (the real gaps were 14 to 21 days). The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "SJ-89: the 1889-90 calendar rules from the real dates."
+  },
+  "freeAgents": [
+    "rowland-wright-1861",
+    "frederick-carter-1865",
+    "sidney-clark-1861",
+    "isaac-brown-1866",
+    "martin-king-1861",
+    "philip-roberts-1862",
+    "evan-martin-1861",
+    "owen-harrison-1869",
+    "leonard-lee-1864",
+    "ebenezer-smith-1862",
+    "nathan-roberts-1869",
+    "mark-ward-1861",
+    "lewis-edwards-1869",
+    "louis-robinson-1862",
+    "luke-cook-1865",
+    "israel-carter-1868",
+    "horatio-clarke-1862",
+    "philip-davies-1867"
+  ]
+}

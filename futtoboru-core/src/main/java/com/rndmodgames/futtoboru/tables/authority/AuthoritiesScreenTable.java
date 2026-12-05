@@ -14,6 +14,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.era.Meetings;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -64,6 +65,12 @@ public class AuthoritiesScreenTable extends VisTable {
         content.clear();
         content.top().left();
         content.defaults().left();
+        if (selected == null && save != null && save.getGameDate() != null) { // GBH-05: the bodies as of today
+            java.time.LocalDate today = save.getGameDate().toLocalDate();
+            content.add(new BodiesTreeTable(Meetings.data(), today, body -> Meetings.clubsOf(save, body, today),
+                    (club, text) -> EntityLink.toClub(menuManager, club, text))).left().padLeft(UiTheme.space("sm"))
+                .padTop(UiTheme.space("sm")).row();
+        }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
                 (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
     }

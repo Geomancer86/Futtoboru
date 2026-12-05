@@ -1,0 +1,36 @@
+{
+  "id": "season-1892-93",
+  "name": "Season 1892-93 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1890-91",
+    "1891-92",
+    "1892-93"
+  ],
+  "startSeasons": [
+    "1892-93"
+  ],
+  "files": [
+    "clubs.json",
+    "competitions.json",
+    "era/events.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1890-91/history.json",
+    "seasons/1890-91/results.json",
+    "seasons/1890-91/season.json",
+    "seasons/1891-92/history.json",
+    "seasons/1891-92/results.json",
+    "seasons/1891-92/season.json",
+    "seasons/1892-93/contracts.json",
+    "seasons/1892-93/economy.json",
+    "seasons/1892-93/history.json",
+    "seasons/1892-93/results.json",
+    "seasons/1892-93/season.json",
+    "seasons/1892-93/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

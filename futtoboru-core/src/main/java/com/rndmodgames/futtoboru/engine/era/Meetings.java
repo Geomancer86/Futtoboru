@@ -136,7 +136,7 @@ public final class Meetings {
             if (!"V".equals(e.activation()) || !e.effective().isAfter(start)) {
                 continue;
             }
-            if (data.body(e.authority()) == null) {
+            if (data.ownerOf(e, start) == null) {
                 pass(game, e.id(), e.effective(), EraSchedule.How.HISTORICAL);
             } else {
                 EraSchedule.schedule(game, e.id(), null);
@@ -159,7 +159,7 @@ public final class Meetings {
         LivingHistoryData data = data();
         ensureSeeded(game, base, data);
         List<String> out = new ArrayList<>();
-        for (Body body : data.bodies()) {
+        for (Body body : data.meetingBodies()) {
             if (today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
                 for (Motion m : meet(game, body, today, root, data.constants(), base, data).motions()) {
                     if (m.carried()) {
@@ -181,13 +181,13 @@ public final class Meetings {
     public static Meeting meet(SaveGame game, Body body, LocalDate date, RandomSource root, Constants c,
             EraProfile base, LivingHistoryData data) {
         List<Motion> motions = new ArrayList<>();
-        List<Candidate> candidates = gather(game, body, date, c, base, false, motions);
+        List<Candidate> candidates = gather(game, body, date, c, base, false, motions, data);
         // W-13: the club's delegate may have tabled a pending law for this meeting, below the pressure threshold
         Club mine = Delegate.seatClub(game, body, date);
         String tabledId = mine == null ? null : Delegate.tabledEvent(game, date.getYear());
         Candidate tabled = null;
         if (tabledId != null) {
-            for (Candidate x : gather(game, body, date, c, base, true, null)) {
+            for (Candidate x : gather(game, body, date, c, base, true, null, data)) {
                 if (x.event.id().equals(tabledId)) {
                     tabled = x;
                 }
@@ -284,19 +284,25 @@ public final class Meetings {
         return new Meeting(body.id(), date, motions);
     }
 
+    /** GBH-04: whether {@code body} decides {@code e} on {@code date} (the power router, authority as fallback). */
+    static boolean isOwner(LivingHistoryData data, Body body, EraProfile.Event e, LocalDate date) {
+        Body owner = data.ownerOf(e, date);
+        return owner != null ? owner.id().equals(body.id()) : body.id().equals(e.authority());
+    }
+
     /**
      * The pending laws of {@code body} the meeting of {@code date} may treat, inside the bounds. A law whose pressure
      * has not formed a motion is listed only when {@code unformed} (the delegate may table it, W-13). When
      * {@code neutral} is not null, neutral laws are decided at their anchor and added to it, as the meeting does.
      */
     private static List<Candidate> gather(SaveGame game, Body body, LocalDate date, Constants c, EraProfile base,
-            boolean unformed, List<Motion> neutral) {
+            boolean unformed, List<Motion> neutral, LivingHistoryData data) {
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         LocalDate start = game.getGameStartDate() == null ? null : game.getGameStartDate().toLocalDate();
         EraProfile scheduled = base.withSchedule(dates, start);
         List<Candidate> candidates = new ArrayList<>();
         for (EraProfile.Event e : base.events()) {
-            if (!"V".equals(e.activation()) || !body.id().equals(e.authority()) || !dates.containsKey(e.id())
+            if (!"V".equals(e.activation()) || !isOwner(data, body, e, date) || !dates.containsKey(e.id())
                     || dates.get(e.id()) != null) {
                 continue; // not this body's, or not pending
             }
@@ -341,7 +347,7 @@ public final class Meetings {
     static List<AgendaItem> agenda(SaveGame game, Body body, LocalDate date, boolean unformed, LivingHistoryData data,
             EraProfile era) {
         Constants c = data.constants();
-        List<Candidate> all = gather(game, body, date, c, era, unformed, null);
+        List<Candidate> all = gather(game, body, date, c, era, unformed, null, data);
         all.sort(Comparator.comparing((Candidate x) -> !x.forced).thenComparing(x -> !x.urgent)
                 .thenComparing(x -> -x.pressure).thenComparing(x -> x.event.id()));
         List<AgendaItem> out = new ArrayList<>();
@@ -459,6 +465,12 @@ public final class Meetings {
             }
         }
         return out;
+    }
+
+    /** GBH-05: the clubs that sit in {@code body} on {@code date} (its member clubs; empty when it lists seats or has none). */
+    public static List<Club> clubsOf(SaveGame game, Body body, LocalDate date) {
+        return body.memberClubs() == null || !body.members().isEmpty() ? List.of()
+                : memberClubs(game, body.memberClubs(), body.country(), date);
     }
 
     /** GBH-01: a body with a country only seats the clubs of that country (a club of no country has no seat). */

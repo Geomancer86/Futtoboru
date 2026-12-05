@@ -200,7 +200,8 @@ SPECS = {
                   "requires": ("strs", False), "confidence": ("enum:era_confidence", True),
                   "sources": ("strs", True), "notes": ("str", False),
                   "activation": ("enum:era_activation", False), "earliest": ("any", False),
-                  "pressure": ("any", False), "coded": ("bool", False), "affordability": ("str", False)},
+                  "pressure": ("any", False), "coded": ("bool", False), "affordability": ("str", False),
+                  "power": ("str", False)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
@@ -247,7 +248,11 @@ SPECS = {
                     "founded": ("datetime", False), "founders": ("refs:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
-                  "founded": ("datetime", True), "sources": ("strs", True)},
+                  "founded": ("datetime", True), "sources": ("strs", True),
+                  # PROMO-BODIES: end date, the dates the parent held it, confidence and notes
+                  "dissolved": ("datetime", False), "parentFrom": ("datetime", False),
+                  "parentUntil": ("datetime", False), "confidence": ("enum:confidence", False),
+                  "notes": ("str", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),
@@ -301,7 +306,9 @@ SPECS = {
     "season": {"id": ("str", True), "name": ("str", True), "description": ("str", False),
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
-               "countryCalendars": ("list:calendar", False)},
+               "countryCalendars": ("list:calendar", False),
+               # START-89b: men free on the start day (released at the retained lists)
+               "freeAgents": ("refs:person", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
@@ -360,7 +367,13 @@ SPECS = {
               "ratings": ("map:squad_rating", False),
               # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
               "footballIq": ("map:squad_footballIq", False)},
-    "squad_rating": {"tier": ("int", True), "roles": ("enums:rating_role", True), "source": ("str", True)},
+    # RAT-E4 (D62): a hand `tier` or a continuous `R` (0-1, RATINGS_FROM_EVIDENCE.md) with its `confidence` (0-1)
+    "squad_rating": {"tier": ("int", False), "R": ("num", False), "confidence": ("num", False),
+                     "roles": ("enums:rating_role", True), "source": ("str", True),
+                     "evidence": ("obj:squad_evidence", False)},
+    # RAT-E8: the counted facts behind an R (the page's "why" line)
+    "squad_evidence": {"leagueApps": ("int", False), "leagueGoals": ("int", False), "cupApps": ("int", False),
+                       "caps": ("int", False), "captain": ("bool", False), "honours": ("strs", False)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
@@ -534,6 +547,19 @@ SPECS = {
     "stature_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                        "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
+    # DIFF-01: one difficulty modifier row (placeholder values for Easy / Normal / Hard)
+    "difficulty_mod": {"id": ("str", True), "group": ("str", True), "name": ("str", True), "easy": ("num", True),
+                       "normal": ("num", True), "hard": ("num", True), "policyEasy": ("num", False),
+                       "policyNormal": ("num", False), "policyHard": ("num", False), "unit": ("str", True), "label": ("str", True),
+                       "description": ("str", True), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
+    # CAREER-07: a secretary's background (starting differences, placeholder values)
+    "career_background": {"id": ("str", True), "name": ("str", True), "fame": ("int", True), "physical": ("int", True),
+                          "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
+                          "committee": ("int", True), "press": ("int", True), "players": ("int", True),
+                          "network": ("strs", True), "weight": ("int", True),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
     # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
     "charity_cup": {"id": ("str", True), "name": ("str", True), "region": ("str", True), "charity": ("str", True),
                     "founded": ("int", False), "clubs": ("refs:club", True), "startMonth": ("int", True),
@@ -587,6 +613,8 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
+    "career/difficulty.json": ("difficulty_mod", None),
+    "career/backgrounds.json": ("career_background", None),
     "club/stature.json": ("stature_tuning", None),
     "cups/charity_cups.json": ("charity_cup", None),
     "cups/charity_tuning.json": ("charity_tuning", None),
@@ -1024,6 +1052,13 @@ def check_squad_roles(sq, where: str, rep: Report):
                     rep.error(f"{where}.ratings.{pid}", f"tier {tier} is outside {RATING_TIER_MIN}-{RATING_TIER_MAX}")
                 if isinstance(src, str) and not src.strip():
                     rep.error(f"{where}.ratings.{pid}", "empty source (a rating needs its source)")
+                # RAT-E4 (D62): R and confidence on 0-1; an entry needs a tier or an R (a hand tier wins over R)
+                for name in ("R", "confidence"):
+                    v = x.get(name)
+                    if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
+                        rep.error(f"{where}.ratings.{pid}", f"{name} {v} is outside 0-1")
+                if tier is None and x.get("R") is None:
+                    rep.error(f"{where}.ratings.{pid}", "a rating needs a tier or an R")
             if field in ("dribbling", "footballIq") and isinstance(x, dict):
                 val, src = x.get("value"), x.get("source")
                 if isinstance(val, int) and not isinstance(val, bool) and not ATTR_MIN <= val <= ATTR_MAX:
@@ -1741,8 +1776,8 @@ def check_bodies(data, where: str, rep: Report):
             rep.error(w, "expected an object")
             continue
         bid = b.get("id")
-        if bid not in ERA_AUTHORITIES:
-            rep.error(f"{w}.id", f"`{bid}` is not an era authority ({sorted(ERA_AUTHORITIES)})")
+        if not isinstance(bid, str) or re.fullmatch(r"[a-z0-9-]+", bid) is None:
+            rep.error(f"{w}.id", "expected a lower-case id")
         if bid in seen:
             rep.error(f"{w}.id", f"duplicate body `{bid}`")
         seen.add(bid)
@@ -1754,13 +1789,25 @@ def check_bodies(data, where: str, rep: Report):
             ok = isinstance(meets, str) and re.fullmatch(r"\d\d-\d\d", meets) is not None
         except (ValueError, TypeError):
             ok = False
-        if not ok:
+        # GBH-02: a body with no `meets` has no yearly meeting (it sits nowhere yet)
+        if "meets" in b and not ok:
             rep.error(f"{w}.meets", "expected a month-day MM-DD")
+        if "meets" not in b and bid in ERA_AUTHORITIES:
+            rep.error(f"{w}.meets", f"`{bid}` owns V events and needs a meeting day MM-DD")
         try:
             date.fromisoformat(str(b.get("from")))
         except ValueError:
             rep.error(f"{w}.from", "expected a date yyyy-mm-dd")
-        if not is_num(b.get("majority")) or not 0.5 < b["majority"] <= 1:
+        maj = b.get("majority")
+        if isinstance(maj, dict):  # GBH-02: {"default": share, "<power>": share}
+            if "default" not in maj:
+                rep.error(f"{w}.majority", "an object needs `default`")
+            for pk, pv in maj.items():
+                if pk != "default" and pk not in BODY_POWERS:
+                    rep.error(f"{w}.majority.{pk}", f"not a power ({sorted(BODY_POWERS)})")
+                if not is_num(pv) or not 0.5 < pv <= 1:
+                    rep.error(f"{w}.majority.{pk}", "expected a share above 0.5 and at most 1")
+        elif not is_num(maj) or not 0.5 < maj <= 1:
             rep.error(f"{w}.majority", "expected a share above 0.5 and at most 1")
         members = b.get("members")
         if members is None and not isinstance(b.get("memberClubs"), str):
@@ -1773,12 +1820,114 @@ def check_bodies(data, where: str, rep: Report):
                     if not isinstance(m, dict) or not isinstance(m.get("id"), str) or not is_num(m.get("weight")) \
                             or m["weight"] <= 0:
                         rep.error(f"{w}.members[{j}]", "expected {id, weight above 0}")
+                    else:
+                        check_body_span(m, f"{w}.members[{j}]", rep)
         if "seats" in b and (not is_int(b["seats"]) or b["seats"] < 1):
             rep.error(f"{w}.seats", "expected an integer of at least 1")
         if b.get("confidence") not in ERA_CONFIDENCE:
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(b.get("sources"), list) or not b["sources"]:
             rep.error(f"{w}.sources", "at least one source")
+        for k in b:  # GBH-02: unknown fields are rejected
+            if k not in BODY_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        check_body_v2(b, w, rep)
+        # PROMO-BODIES: the charter rows (R-734): seats, majority, meetings, quorum and powers, each with its own source
+        for j, c in enumerate(b.get("charter", [])):
+            cw = f"{w}.charter[{j}]"
+            if not isinstance(c, dict) or not isinstance(c.get("field"), str) or not isinstance(c.get("text"), str):
+                rep.error(cw, "expected {field, from, text, confidence, sources}")
+                continue
+            if c.get("confidence") not in ERA_CONFIDENCE:
+                rep.error(f"{cw}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+            if not isinstance(c.get("sources"), list) or not c["sources"]:
+                rep.error(f"{cw}.sources", "at least one source")
+
+
+BODY_POWERS = {"laws", "eligibility", "wages-transfers", "competition", "internationals", "discipline", "grounds"}
+BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClubs", "seats", "confidence", "sources",
+               "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
+               "founding"}
+BODY_KINDS = {"international", "national", "league", "county", "regional", "federation"}
+
+
+def _body_date(v):
+    try:
+        return date.fromisoformat(str(v))
+    except ValueError:
+        return None
+
+
+def check_body_span(r: dict, w: str, rep: Report):
+    """A dated row (member, parent, power): optional `from` and `until` dates, `until` after `from`."""
+    d = {}
+    for k in ("from", "until"):
+        if r.get(k) is not None:
+            d[k] = _body_date(r[k])
+            if d[k] is None:
+                rep.error(f"{w}.{k}", "expected a date yyyy-mm-dd")
+    if d.get("from") and d.get("until") and d["until"] <= d["from"]:
+        rep.error(f"{w}.until", "not after `from`")
+
+
+def check_body_v2(b: dict, w: str, rep: Report):
+    """GBH-02 (GOVERNING_BODIES 5.1/5.2): the optional kind, country, authority, parents, powers, offices, dissolved,
+    founding; every field is absent in a v1 body."""
+    if "kind" in b and b["kind"] not in BODY_KINDS:
+        rep.error(f"{w}.kind", f"expected one of {sorted(BODY_KINDS)}")
+    for k in ("country", "authority"):
+        if k in b and (not isinstance(b[k], str) or not b[k]):
+            rep.error(f"{w}.{k}", "expected an id")
+    start = _body_date(b.get("from"))
+    if b.get("dissolved") is not None:
+        d = _body_date(b["dissolved"])
+        if d is None or (start and d <= start):
+            rep.error(f"{w}.dissolved", "expected a date after `from`")
+    for j, p in enumerate(b.get("parents", [])):
+        pw = f"{w}.parents[{j}]"
+        if not isinstance(p, dict) or not isinstance(p.get("id"), str):
+            rep.error(pw, "expected {id, from, until}")
+        else:
+            check_body_span(p, pw, rep)
+    for j, p in enumerate(b.get("powers", [])):
+        pw = f"{w}.powers[{j}]"
+        if not isinstance(p, dict) or p.get("power") not in BODY_POWERS:
+            rep.error(pw, f"expected {{power, from, until}} with a power from {sorted(BODY_POWERS)}")
+        else:
+            check_body_span(p, pw, rep)
+    for j, o in enumerate(b.get("offices", [])):
+        if not isinstance(o, dict) or not isinstance(o.get("id"), str) or not is_int(o.get("seats")) or o["seats"] < 0:
+            rep.error(f"{w}.offices[{j}]", "expected {id, seats 0 or more}")
+    if "founding" in b:
+        f = b["founding"]
+        if not isinstance(f, dict) or _body_date(f.get("anchor")) is None:
+            rep.error(f"{w}.founding", "expected {anchor yyyy-mm-dd, by, pressure}")
+        elif start and abs((_body_date(f["anchor"]) - start).days) > 1:
+            rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
+
+
+def check_body_links(files, authority_ids: set, rep: Report):
+    """GBH-02 (5.2): every `authority` link resolves; parents exist and are founded first (across the loaded files)."""
+    founded = {}
+    for data, _ in files:
+        for b in data.get("bodies", []) if isinstance(data, dict) else []:
+            if isinstance(b, dict) and isinstance(b.get("id"), str):
+                founded[b["id"]] = _body_date(b.get("from"))
+    for data, where in files:
+        for i, b in enumerate(data.get("bodies", []) if isinstance(data, dict) else []):
+            if not isinstance(b, dict):
+                continue
+            w = f"{where}.bodies[{i}]"
+            if isinstance(b.get("authority"), str) and b["authority"] not in authority_ids:
+                rep.error(f"{w}.authority", f"`{b['authority']}` is not in authorities.json")
+            for j, p in enumerate(b.get("parents", []) if isinstance(b.get("parents"), list) else []):
+                pid = p.get("id") if isinstance(p, dict) else None
+                if pid not in founded:
+                    rep.error(f"{w}.parents[{j}]", f"parent `{pid}` is not a body")
+                else:
+                    pf = _body_date(p.get("from"))
+                    if founded[pid] and pf and pf < founded[pid]:
+                        rep.error(f"{w}.parents[{j}].from", f"before `{pid}` was founded ({founded[pid]})")
 
 
 LIVING_HISTORY_SHARES = ("formation", "urgent", "returnBonus", "voteBand", "ownState", "conservatism", "narrowly")
@@ -2982,6 +3131,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_baselines: list[tuple[object, str]] = []
     tree_slots: dict = {}
     era_events: list[tuple[object, str]] = []
+    era_bodies: list[tuple[object, str]] = []
+    authority_ids: set = set()
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
 
@@ -3058,6 +3209,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_exh.append((data, where))
                 elif f == "era/bodies.json":
                     check_bodies(data, where, rep)
+                    era_bodies.append((data, where))
                 elif f == "era/livinghistory.json":
                     check_livinghistory(data, where, rep)
                 else:
@@ -3149,6 +3301,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_squad_roles(rec, f"{where}[{i}]", rep)
             if spec_name == "result":
                 results.append((data, where, parts[1]))
+            if spec_name == "authority":
+                authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
             if spec_name == "contract_band":
                 check_contract_bands(data, where, rep)
             if spec_name == "economy":
@@ -3167,6 +3321,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
+    check_body_links(era_bodies, authority_ids, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)

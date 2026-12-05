@@ -45,6 +45,12 @@ final class MonthView {
     static final String[] DAY_KEYS = { "schedule_mon", "schedule_tue", "schedule_wed", "schedule_thu",
             "schedule_fri", "schedule_sat", "schedule_sun" };
 
+    /** QOL2-U4: the compact lines a day cell shows under its number (a letter marker counts as one) */
+    static final int ROWS = 3;
+
+    /** the actor name of the month grid (headless layout tests find it by it) */
+    static final String GRID_NAME = "fixtures.month.grid";
+
     /** how many fixtures the upcoming card lists */
     static final int UPCOMING = 6;
 
@@ -52,7 +58,8 @@ final class MonthView {
     }
 
     /** previous / the month / next on the left, Today on the right */
-    static VisTable navigation(YearMonth month, YearMonth thisMonth, Consumer<YearMonth> go) {
+    static VisTable navigation(YearMonth month, YearMonth thisMonth, Consumer<YearMonth> go, boolean listMode,
+            Consumer<Boolean> onView) {
         VisTable bar = new VisTable(true);
         bar.add(button("calendar_previous", () -> go.accept(month.minusMonths(1)))).left();
         VisLabel title = new WrapLabel(GameFormat.date(month, GameFormat.MONTH));
@@ -63,7 +70,14 @@ final class MonthView {
         bar.add().expandX();
         VisTextButton today = button("calendar_today", () -> go.accept(thisMonth));
         today.setDisabled(month.equals(thisMonth));
-        bar.add(today).right();
+        bar.add(today).right().padRight(UiTheme.space("md"));
+        // QOL2-U4: the Month / List toggle; the shown one is the disabled one
+        VisTextButton monthButton = button("cal4_view_month", () -> onView.accept(false));
+        monthButton.setDisabled(!listMode);
+        VisTextButton listButton = button("cal4_view_list", () -> onView.accept(true));
+        listButton.setDisabled(listMode);
+        bar.add(monthButton).right();
+        bar.add(listButton).right();
         return bar;
     }
 
@@ -82,22 +96,51 @@ final class MonthView {
      * @param right    the right-hand column (its own width is set here)
      */
     static VisScrollPane page(List<CalendarData.Cell> cells, YearMonth month, YearMonth thisMonth, LocalDate selected,
-            ShellSkin skin, String hintKey, Consumer<YearMonth> onMonth, Consumer<LocalDate> onDay,
-            Consumer<Match> onMatch, VisTable right) {
+            ShellSkin skin, String hintKey, boolean listMode, Consumer<Boolean> onView, SaveGame save,
+            Consumer<YearMonth> onMonth, Consumer<LocalDate> onDay, Consumer<Match> onMatch, VisTable right) {
         VisTable left = new VisTable();
         left.top();
-        left.add(navigation(month, thisMonth, onMonth)).growX().padBottom(UiTheme.space("sm")).row();
-        left.add(grid(cells, selected, skin, onDay, onMatch)).growX().row();
-        left.add(legend()).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
-        VisLabel hint = new WrapLabel(text(hintKey), UiTheme.style("label.small"));
-        hint.setColor(UiTheme.color("text.muted"));
-        left.add(hint).left().padTop(UiTheme.space("xs")).row();
+        left.add(navigation(month, thisMonth, onMonth, listMode, onView)).growX().padBottom(UiTheme.space("sm")).row();
+        if (listMode) {
+            left.add(list(cells, save, skin, onMatch)).growX().row();
+        } else {
+            left.add(grid(cells, selected, skin, onDay, onMatch)).growX().row();
+            left.add(legend()).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+            VisLabel hint = new WrapLabel(text(hintKey), UiTheme.style("label.small"));
+            hint.setColor(UiTheme.color("text.muted"));
+            left.add(hint).left().padTop(UiTheme.space("xs")).row();
+        }
 
         VisTable page = new VisTable();
         page.top();
         page.add(left).top().grow().minWidth(UiTheme.space("none"));
         page.add(right).top().width(UiTheme.size("schedule.form.w")).padLeft(UiTheme.space("md"));
         return UiScroll.vertical(page);
+    }
+
+    /** QOL2-U4: the month as a list: the club's fixtures of the shown month, one row each (the upcoming card's rows) */
+    static VisTable list(List<CalendarData.Cell> cells, SaveGame save, ShellSkin skin, Consumer<Match> onMatch) {
+        VisTable card = new VisTable();
+        card.top().left();
+        boolean any = false;
+        for (CalendarData.Cell cell : cells) {
+            if (!cell.inMonth()) {
+                continue;
+            }
+            for (CalendarData.Entry entry : cell.entries()) {
+                if (entry.match() != null) {
+                    card.add(fixtureRow(cell.date(), entry, save, onMatch)).growX().padBottom(UiTheme.space("xs"))
+                            .row();
+                    any = true;
+                }
+            }
+        }
+        if (!any) {
+            VisLabel none = new WrapLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
+            none.setColor(UiTheme.color("text.muted"));
+            card.add(none).left().row();
+        }
+        return card;
     }
 
     /**
@@ -110,6 +153,7 @@ final class MonthView {
     static VisTable grid(List<CalendarData.Cell> cells, LocalDate selected, ShellSkin skin, Consumer<LocalDate> onDay,
             Consumer<Match> onMatch) {
         VisTable grid = new VisTable();
+        grid.setName(GRID_NAME);
         grid.defaults().uniformX().expandX().fill().minWidth(UiTheme.space("none")).pad(UiTheme.space("xxs"));
         for (String key : DAY_KEYS) {
             VisLabel name = new WrapLabel(text(key), UiTheme.style("label.small"));
@@ -120,8 +164,9 @@ final class MonthView {
             if (i % 7 == 0) {
                 grid.row();
             }
+            // QOL2-U4: fixed row height: a cell shows at most ROWS compact lines, so the month always fits the panel
             grid.add(dayCell(cells.get(i), selected, skin, onDay, onMatch)).top().left()
-                    .minHeight(UiTheme.size("calendar.day.h"));
+                    .height(UiTheme.size("calendar.day.h")).maxHeight(UiTheme.size("calendar.day.h"));
         }
         return grid;
     }
@@ -152,9 +197,59 @@ final class MonthView {
         } else {
             table.add().expandX();
         }
+        // SCHED-TAGS (kept): the derby / cup marks sit on the number row, so a match day costs no extra line
+        List<FixtureTags.Tag> tags = new java.util.ArrayList<>();
         for (CalendarData.Entry entry : cell.entries()) {
+            if (entry.match() != null) {
+                for (FixtureTags.Tag tag : FixtureTags.of(entry.match())) {
+                    if (!tags.contains(tag)) {
+                        tags.add(tag);
+                    }
+                }
+            }
+        }
+        if (!tags.isEmpty()) {
+            table.add(FixtureTagBadge.badges(tags)).right().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none"));
+        }
+        // QOL2-U4: compact lines: fixtures one line each, every letter of the day folded into one small marker
+        List<CalendarData.Entry> lines = new java.util.ArrayList<>();
+        List<CalendarData.Entry> letters = new java.util.ArrayList<>();
+        for (CalendarData.Entry entry : cell.entries()) {
+            (isLetter(entry) ? letters : lines).add(entry);
+        }
+        int budget = ROWS - (letters.isEmpty() ? 0 : 1);
+        boolean fold = lines.size() > budget;
+        int shown = fold ? Math.max(0, budget - 1) : lines.size();
+        for (int i = 0; i < shown; i++) {
             table.row();
-            table.add(entryLine(entry, onMatch)).left().colspan(2).growX().padTop(UiTheme.space("xxs"));
+            table.add(entryLine(lines.get(i), onMatch)).left().colspan(3).growX().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
+        }
+        if (fold) {
+            List<CalendarData.Entry> rest = lines.subList(shown, lines.size());
+            VisLabel more = new WrapLabel(LanguageModLoader.format("cal4_more", rest.size()),
+                    UiTheme.style("label.small"));
+            more.setColor(UiTheme.color("text.muted"));
+            more.setEllipsis(true);
+            UiTooltips.tipText(more, joined(rest));
+            table.row();
+            table.add(more).left().colspan(3).growX().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
+        }
+        if (!letters.isEmpty()) {
+            boolean due = false;
+            for (CalendarData.Entry entry : letters) {
+                due |= entry.kind() == CalendarData.Kind.REPLY_DUE;
+            }
+            VisLabel marker = new WrapLabel(letters.size() == 1 ? text("cal4_letter_one")
+                    : LanguageModLoader.format("cal4_letters_n", letters.size()), UiTheme.style("label.small"));
+            marker.setColor(UiTheme.color(due ? "state.critical" : "category.authority"));
+            marker.setEllipsis(true);
+            UiTooltips.tipText(marker, joined(letters));
+            table.row();
+            table.add(marker).left().colspan(3).growX().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
         }
         if (onDay != null) {
             table.setTouchable(Touchable.enabled);
@@ -168,6 +263,22 @@ final class MonthView {
         return table;
     }
 
+    /** QOL2-U4: a letter-like entry (a reply to give, a scheduled authority message): folded into one marker */
+    static boolean isLetter(CalendarData.Entry entry) {
+        return entry.kind() == CalendarData.Kind.REPLY_DUE || entry.kind() == CalendarData.Kind.MESSAGE;
+    }
+
+    private static String joined(List<CalendarData.Entry> entries) {
+        StringBuilder out = new StringBuilder();
+        for (CalendarData.Entry entry : entries) {
+            if (out.length() > 0) {
+                out.append('\n');
+            }
+            out.append(longText(entry));
+        }
+        return out.toString();
+    }
+
     static boolean hasFixture(CalendarData.Cell cell) {
         for (CalendarData.Entry entry : cell.entries()) {
             if (entry.match() != null) {
@@ -177,25 +288,35 @@ final class MonthView {
         return false;
     }
 
-    /** a strip in the entry's colour and its short text ("H Bury", "A Wolves 2-1", "Training week away") */
+    /**
+     * QOL2-U4: one compact line of a day cell: a strip in the entry's colour, "H Bury" cut with "..." at the cell's
+     * edge (the tooltip has it all), and for a played fixture its score and W / D / L in the result colour.
+     */
     private static VisTable entryLine(CalendarData.Entry entry, Consumer<Match> onMatch) {
         VisTable line = new VisTable();
         line.left();
-        VisTable top = new VisTable();
-        top.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+        line.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
-        VisLabel label = new WrapLabel(shortText(entry), UiTheme.style("label.small"));
-        label.setWrap(true);
+        boolean score = entry.match() != null && entry.played();
+        boolean fixture = entry.match() != null;
+        VisLabel label = new WrapLabel(fixture ? FriendlyArranger.fill(text("calendar_chip"), side(entry),
+                abbreviate(opponent(entry))) : shortText(entry), UiTheme.style("label.small"));
+        label.setEllipsis(true);
         label.setAlignment(Align.left);
         label.setColor(lineColor(entry));
-        top.add(label).growX().minWidth(UiTheme.space("none"));
-        line.add(top).growX().minWidth(UiTheme.space("none")).row();
-        // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, indented past the colour strip
-        List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
-        if (!tags.isEmpty()) {
-            line.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none"))
-                    .padLeft(UiTheme.size("calendar.strip.w") + UiTheme.space("xs"));
+        VisTable body = new VisTable();
+        body.left();
+        body.add(label).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+        if (score) {
+            body.row();
+            VisLabel result = new WrapLabel(FriendlyArranger.fill(text("cal4_score"), entry.own(), entry.other(),
+                    text(outcomeKey(entry.outcome()))), UiTheme.style("label.small"));
+            result.setEllipsis(true);
+            result.setAlignment(Align.left);
+            result.setColor(lineColor(entry));
+            body.add(result).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         }
+        line.add(body).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         UiTooltips.tipText(line, longText(entry));
         if (entry.match() != null && onMatch != null) {
             line.setTouchable(Touchable.enabled);
@@ -208,6 +329,29 @@ final class MonthView {
             });
         }
         return line;
+    }
+
+    /** QOL2-FIX: a club in a day cell is its three-letter code: initials of a long name, else its first letters */
+    static String abbreviate(String name) {
+        String[] words = name.trim().split("\s+");
+        StringBuilder out = new StringBuilder();
+        if (words.length > 1) {
+            for (String word : words) {
+                if (!word.isEmpty() && out.length() < 3) {
+                    out.append(Character.toUpperCase(word.charAt(0)));
+                }
+            }
+        } else {
+            out.append(name.trim(), 0, Math.min(3, name.trim().length()));
+        }
+        return out.toString().toUpperCase();
+    }
+
+    private static String outcomeKey(CalendarData.Outcome outcome) {
+        if (outcome == CalendarData.Outcome.WIN) {
+            return "cal4_won";
+        }
+        return outcome == CalendarData.Outcome.LOSS ? "cal4_lost" : "cal4_drawn";
     }
 
     /** what a day shows: the side and the opponent, the score once played */
@@ -374,47 +518,51 @@ final class MonthView {
             return card;
         }
         for (CalendarData.Dated dated : next) {
-            CalendarData.Entry entry = dated.entry();
-            VisTable row = new VisTable();
-            row.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
-                    .padRight(UiTheme.space("xs"));
-            VisTable lines = new VisTable();
-            lines.defaults().left();
-            String day = LanguageModLoader.format("calendar_upcoming_date",
-                    text(DAY_KEYS[dated.date().getDayOfWeek().getValue() - 1]),
-                    GameFormat.formatter("schedule_day_pattern", "d MMM").format(dated.date()));
-            VisLabel when = new WrapLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
-            when.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
-            lines.add(when).left().row();
-            VisLabel who = new WrapLabel(shortText(entry));
-            who.setEllipsis(true);
-            who.setColor(lineColor(entry));
-            lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
-            // SCHED-TAGS: the big-match marks (Derby, Cup) on the upcoming-fixtures card
-            List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
-            if (!tags.isEmpty()) {
-                lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
-            }
-            String where = neutralGround(entry.match(), save);
-            VisLabel state = new WrapLabel(where != null ? where : stateText(entry.match()),
-                    UiTheme.style("label.small"));
-            state.setColor(UiTheme.color("text.secondary"));
-            state.setEllipsis(true);
-            lines.add(state).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
-            row.add(lines).growX().minWidth(UiTheme.space("none"));
-            UiTooltips.tipText(row, longText(entry));
-            if (entry.match() != null && onMatch != null) {
-                row.setTouchable(Touchable.enabled);
-                row.addListener(new ClickListener() {
-                    @Override
-                    public void clicked(InputEvent event, float x, float y) {
-                        onMatch.accept(entry.match());
-                    }
-                });
-            }
-            card.add(row).growX().padBottom(UiTheme.space("xs")).row();
+            card.add(fixtureRow(dated.date(), dated.entry(), save, onMatch)).growX().padBottom(UiTheme.space("xs"))
+                    .row();
         }
         return card;
+    }
+
+    /** one fixture as a row: the day and competition over the side, the opponent and the state (or the result) */
+    static VisTable fixtureRow(LocalDate date, CalendarData.Entry entry, SaveGame save, Consumer<Match> onMatch) {
+        VisTable row = new VisTable();
+        row.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+                .padRight(UiTheme.space("xs"));
+        VisTable lines = new VisTable();
+        lines.defaults().left();
+        String day = LanguageModLoader.format("calendar_upcoming_date",
+                text(DAY_KEYS[date.getDayOfWeek().getValue() - 1]),
+                GameFormat.formatter("schedule_day_pattern", "d MMM").format(date));
+        VisLabel when = new WrapLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
+        when.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
+        lines.add(when).left().row();
+        VisLabel who = new WrapLabel(shortText(entry));
+        who.setEllipsis(true);
+        who.setColor(lineColor(entry));
+        lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+        // SCHED-TAGS: the big-match marks (Derby, Cup)
+        List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
+        if (!tags.isEmpty()) {
+            lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
+        }
+        String where = neutralGround(entry.match(), save);
+        VisLabel state = new WrapLabel(where != null ? where : stateText(entry.match()), UiTheme.style("label.small"));
+        state.setColor(UiTheme.color("text.secondary"));
+        state.setEllipsis(true);
+        lines.add(state).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+        row.add(lines).growX().minWidth(UiTheme.space("none"));
+        UiTooltips.tipText(row, longText(entry));
+        if (entry.match() != null && onMatch != null) {
+            row.setTouchable(Touchable.enabled);
+            row.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    onMatch.accept(entry.match());
+                }
+            });
+        }
+        return row;
     }
 
     /** P2-14: "v Bolton (at Kennington Oval)" for a cup tie at a neutral ground, else null */

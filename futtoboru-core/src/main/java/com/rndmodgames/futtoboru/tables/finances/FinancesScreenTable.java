@@ -286,6 +286,7 @@ public class FinancesScreenTable extends VisTable {
         left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
         VisLabel balanceLabel = hover(new WrapLabel(Money.format(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
+        balanceLabel.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
         left.add(balanceLabel).left();
         card.add(left).left().top().expandX().padRight(UiTheme.space("xl"));
@@ -351,10 +352,17 @@ public class FinancesScreenTable extends VisTable {
             case HOLDS:
                 line = LanguageModLoader.getValue("finances_forecast_holds");
                 break;
+            case MENDING: // QOL2-U3
+                line = LanguageModLoader.getValue("finances_forecast_mending");
+                break;
+            case IN_DEBT:
+                line = LanguageModLoader.getValue("finances_forecast_in_debt");
+                break;
             default:
                 line = LanguageModLoader.getValue("finances_forecast_unknown");
         }
-        card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT ? "state.negative"
+        card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT || f.kind() == FinanceForecast.Kind.IN_DEBT
+                ? "state.negative" : f.kind() == FinanceForecast.Kind.MENDING ? "state.warning"
                 : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap")).row();
         if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {
@@ -380,6 +388,7 @@ public class FinancesScreenTable extends VisTable {
         t.add(tipped(Cards.header(bare(label)), label)).left().row();
         VisLabel value = hover(new WrapLabel(Money.format(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
+        value.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         value.setColor(UiTheme.color(stateToken(amount)));
         t.add(value).left().padTop(UiTheme.space("xxs"));
         return t;

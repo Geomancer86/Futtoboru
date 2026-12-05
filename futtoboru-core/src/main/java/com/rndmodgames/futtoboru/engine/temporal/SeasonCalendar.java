@@ -207,6 +207,30 @@ public final class SeasonCalendar {
         return fit;
     }
 
+    /** FIX-CUPDRAW: days from the qualifying draw to the first qualifying tie, at least (D30: placeholder) */
+    public static final int QUALIFYING_LEAD_DAYS = 14;
+
+    /**
+     * FIX-CUPDRAW: the midweek dates a qualifying round drawn on {@code drawDay} can be played on, earliest first:
+     * the early cup dates (kept free of league fixtures) at least {@link #QUALIFYING_LEAD_DAYS} after the draw and
+     * a week (a replay) before the first round proper is drawn. 1888-89, drawn on 6 Oct: 24 Oct to 19 Dec.
+     */
+    public List<LocalDate> qualifyingDateCandidates(LocalDate drawDay) {
+        List<LocalDate> out = new ArrayList<>();
+        LocalDate firstDraw = cupFirstDraw();
+        for (LocalDate d : earlyCupWednesdays(cup.maxEarlyRounds)) {
+            if (!d.isBefore(drawDay.plusDays(QUALIFYING_LEAD_DAYS)) && d.plusDays(7).isBefore(firstDraw)) {
+                out.add(d);
+            }
+        }
+        return out;
+    }
+
+    /** Days between two cup rounds (two weeks) */
+    public int daysBetweenRounds() {
+        return cup.daysBetweenRounds;
+    }
+
     /** The dates of a cup of the given number of rounds, first round first; the last is the final */
     public List<LocalDateTime> cupRoundDates(int rounds) {
         List<LocalDate> saturdays = cupSaturdays();

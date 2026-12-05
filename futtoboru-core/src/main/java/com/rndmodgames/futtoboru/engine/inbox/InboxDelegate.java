@@ -425,6 +425,7 @@ public final class InboxDelegate {
                     continue;
                 }
                 handleNow(game, club, d, m, root, messages);
+                m.setHandledByPolicy(Boolean.TRUE); // CAREER-04a: the secretary learns less of a desk he handed over
                 handled++;
             }
         }

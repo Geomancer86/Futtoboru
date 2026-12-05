@@ -8,6 +8,7 @@ import pytest
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import packcopy  # noqa: E402
 import validate  # noqa: E402
 
 ROOT = validate.DEFAULT_ROOT
@@ -34,7 +35,7 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
 @pytest.fixture
 def pack(tmp_path):
     dst = tmp_path / "gamedata"
-    shutil.copytree(ROOT, dst)
+    packcopy.copy_core(ROOT, dst)  # START-89: core only (shipped start-season packs point at core)
     shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
     return dst
 
@@ -342,6 +343,29 @@ def test_rating_typos_are_errors(pack):
     assert "striker" in out
     assert "unknown field `foot`" in out
     assert "`someone-else-1860` is not a player of this squad" in out
+
+
+def test_rating_from_evidence_r_and_confidence(pack):
+    """RAT-E4 (D62): an entry may carry a continuous R (0-1) and confidence (0-1) instead of, or beside, a tier."""
+    def mixed(d):
+        p = d[0]["players"]
+        d[0]["ratings"] = {p[0]: {"R": 0.62, "confidence": 0.8, "roles": [], "source": "R-702"},
+                           p[1]: {"tier": 4, "R": 0.3, "confidence": 1, "roles": [], "source": "hand"},
+                           p[2]: {"tier": 2, "roles": [], "source": "hand"}}
+    edit(pack.joinpath(*SQUADS), mixed)
+    assert "ratings" not in errors(pack)
+
+    def bad(d):
+        p = d[0]["players"]
+        d[0]["ratings"] = {p[0]: {"R": 1.2, "confidence": -0.1, "roles": [], "source": "R-702"},
+                           p[1]: {"roles": [], "source": "x"},
+                           p[2]: {"R": "high", "roles": [], "source": "x"}}
+    edit(pack.joinpath(*SQUADS), bad)
+    out = errors(pack)
+    assert "R 1.2 is outside 0-1" in out
+    assert "confidence -0.1 is outside 0-1" in out
+    assert "a rating needs a tier or an R" in out
+    assert ".R: expected a number" in out
 
 
 # ---------------------------------------------------------------------------------------------- G-04 contract bands
@@ -1422,3 +1446,45 @@ def test_era_activation_t_needs_earliest_and_v_coded_needs_pressure(pack):
     e = errors(pack)
     assert "needs a `pressure`" in e or "unknown pressure word" in e
     assert "earliest" in e
+
+
+def _body(**kw):
+    b = {"id": "t", "name": "T", "from": "1880-01-01", "majority": 0.6, "memberClubs": "*", "confidence": "placeholder",
+         "sources": ["x"]}
+    b.update(kw)
+    return b
+
+
+def _body_errors(*bodies):
+    rep = validate.Report()
+    validate.check_bodies({"bodies": list(bodies)}, "bodies.json", rep)
+    validate.check_body_links([({"bodies": list(bodies)}, "bodies.json")], {"fa-x"}, rep)
+    return "; ".join(str(e) for e in rep.errors)
+
+
+def test_body_v1_and_v2_shapes_validate():
+    assert _body_errors(_body()) == ""
+    full = _body(kind="national", country="wales", authority="fa-x", dissolved="1905-01-01",
+                 parents=[{"id": "t", "from": "1881-01-01", "until": "1890-01-01"}] and [],
+                 powers=[{"power": "laws", "from": "1886-06-02", "until": "1892-01-01"}],
+                 offices=[{"id": "president", "seats": 1}], majority={"default": 0.5 + 0.1, "laws": 0.75},
+                 members=[{"id": "a", "weight": 1, "from": "1881-01-01", "until": "1890-01-01"}],
+                 founding={"anchor": "1880-01-01", "by": "clubs", "pressure": None})
+    del full["memberClubs"]
+    assert _body_errors(full) == ""
+
+
+@pytest.mark.parametrize("extra, text", [
+    ({"colour": "red"}, "unknown field"),
+    ({"kind": "galaxy"}, "kind"),
+    ({"dissolved": "1870-01-01"}, "dissolved"),
+    ({"authority": "nobody"}, "not in authorities.json"),
+    ({"parents": [{"id": "ghost"}]}, "not a body"),
+    ({"powers": [{"power": "magic"}]}, "powers[0]"),
+    ({"powers": [{"power": "laws", "from": "1890-01-01", "until": "1889-01-01"}]}, "not after `from`"),
+    ({"offices": [{"id": "p", "seats": -1}]}, "offices[0]"),
+    ({"majority": {"laws": 0.7}}, "needs `default`"),
+    ({"founding": {"anchor": "1890-01-01"}}, "founding.anchor"),
+])
+def test_body_v2_rules_reject(extra, text):
+    assert text in _body_errors(_body(**extra))

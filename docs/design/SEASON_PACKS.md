@@ -95,7 +95,22 @@ data, real members and all. Two more hard-codes: `findUpcomingEdition` matches t
 | Cup exemptions name a club now outside the world's top | the rule uses the save's last cup and table, not the real list |
 
 ## 6. Pending decisions
-**D-2 Start seasons at 1.0.**
+**D-2 Start seasons at 1.0.** **START-89 (producer 4 Dec): B for 1889-90.** The classpath pack `gamedata/season-1889-90/`
+(listed in `index.txt`, `startSeasons: ["1889-90"]`, ids block 800 000) is built from staging by
+`python tools/data/build_start_pack.py --season 1889-90` (staged squads + the clubs, grounds and men core lacks;
+short squads topped up to 11 with `generated` men, D65; missing grounds/capacities generated, D67; contracts and
+economy carried from 1888-89 as placeholders). New Game lists every declared start season; picking one rebuilds the
+database for it (`DatabaseLoader.chooseStartSeason`, `GameData.useStartSeason`); a save rebuilds for the season of its
+`gameStartDate`. Core stays 1888-89 only; PACK-89 retires the pack when it promotes the season into core.
+**PACK-92 (D61 Q-6 B, D68):** `season-1892-93` (ids block 700 000) and `season-1893-94` (600 000) are built the same way
+(`--season 1892-93`, then `--season 1893-94`; a build reads only the packs listed before it in `index.txt`). A start
+pack also brings the staged seasons between the last loaded season and its own as history (`season.json` without
+calendar, `history.json`, real results from the `docs/data` CSVs: 1890-91 and 1891-92 ride in `season-1892-93`), the
+real results of its own season (an edition with an undated played match is left out: 1893-94 First Division), the
+staged League events core lacks (`league-1892-first-division-sixteen` in `season-1892-93/era/events.json` until a
+promotion moves it to core; a rebuild then drops it), and a staged man that `proposed/dedupe.json` merged into a loaded
+man takes his id. `--results-only` adds real results to a built pack (`season-1889-90`). `pack_ready`/`pack_gate` count
+every loaded pack as core.
 - **A (rec): 1888-89 only.** `startSeasons: ["1888-89"]`. Later packs need only rules, the newcomer listing, clubs and
   reference; thin squads (1889-90 has 5 empty) cost nothing in play. LOAD-02 stays small (start state = 1888-89).
   `WorldOptions.nonDefaultSeason` is never true; one save fixture line; the playtest script stays one path.

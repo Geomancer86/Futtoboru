@@ -184,7 +184,8 @@ class InboxTrayLayoutTest extends BaseTest {
                 settle(stage);
                 assertEquals(List.of(ground), screen.shownLetters(), where);
                 assertEquals("deepdale", ((VisTextField) screen.findActor("inbox-search")).getText());
-                assertTrue(text(screen).contains(LanguageModLoader.format("inbox_messages_count", 1)), where);
+                // QOL2-U3: the list title counts the shown letters (and their unread ones)
+                assertTrue(text(screen).contains(InboxData.listTitle(screen.shownLetters())), where);
                 assertFits(stage, screen, where + " search");
                 screen.setSearch("sub paid");
                 assertEquals(List.of(plain), screen.shownLetters(), where + ": subject and body words");

@@ -109,7 +109,7 @@ public class CommitteeScreenTable extends VisTable {
         // the season's expectations (and the wage band that needs a vote)
         VisTable expectations = Cards.card();
         Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())), 1);
-        for (String line : CommitteeManager.expectationLines(currentGame, c, club)) {
+        for (String line : CommitteeManager.expectationLines(currentGame, c, club, balanceOf(club))) {
             expectations.add(Cards.prose("- " + line, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"))
                     .row();
         }
@@ -275,8 +275,12 @@ public class CommitteeScreenTable extends VisTable {
                     if (give.isDisabled()) {
                         return;
                     }
-                    com.rndmodgames.futtoboru.engine.messages.PressRelations.give(club, chosen, statement,
-                            currentGame.getGameDate(), rules);
+                    if (com.rndmodgames.futtoboru.engine.messages.PressRelations.give(currentGame, club, chosen, statement,
+                            currentGame.getGameDate(), rules) && chosen != null) {
+                        // CAREER-04a: a statement chosen among several teaches press handling
+                        com.rndmodgames.futtoboru.engine.career.CraftLearning.statement(currentGame, chosen.id(),
+                                currentGame.getGameDate().toLocalDate());
+                    }
                     updateDynamicComponents();
                 }
             });
@@ -304,6 +308,13 @@ public class CommitteeScreenTable extends VisTable {
         java.time.LocalDateTime now = currentGame.getGameDate();
         for (String kind : Motions.KINDS) {
             motionRow(card, currentGame, club, kind, now);
+        }
+        // MEANS-01: ask the committee for more for wages (once a month, on the overdraft facility), with the means now
+        motionRow(card, currentGame, club, CommitteeMotion.WAGE_MEANS, now);
+        String meansLine = meansLine(currentGame, club, now);
+        if (meansLine != null) {
+            card.add(Cards.prose(meansLine, "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
+                    .padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm")).row();
         }
         // GRD-01a: close-season ground works, each a motion of its own (the same vote, the same minute book)
         Cards.section(card, LanguageModLoader.getValue("ground_works_heading"), 2);
@@ -554,6 +565,26 @@ public class CommitteeScreenTable extends VisTable {
     }
 
 
+    /**
+     * MEANS-01: "Wages: 21 pounds a week of means, 19 paid." and, once granted, the share the committee added this
+     * season; null for a club whose wages have no limit.
+     */
+    static String meansLine(SaveGame game, Club club, java.time.LocalDateTime now) {
+        if (game == null || club == null || now == null) {
+            return null;
+        }
+        int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate());
+        java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, club,
+                season, now.toLocalDate());
+        if (means == null) {
+            return null;
+        }
+        String line = LanguageModLoader.format("means_wages_line", Money.format(means), Money.format(
+                com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
+        int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
+        return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
+    }
+
     /** One motion: what it asks (and costs), the button, then how the committee leans or why it cannot be put. */
     private void motionRow(VisTable card, SaveGame currentGame, Club club, String kind, java.time.LocalDateTime now) {
         boolean ground = GroundWorks.isKind(kind);
@@ -630,7 +661,12 @@ public class CommitteeScreenTable extends VisTable {
                     LanguageModLoader.format(CommitteeReadout.moverKey(regret), regret.args(""))));
         }
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, club);
-        if (place != null && c.getTargetPosition() != null) {
+        if (place != null && c.getTargetPosition() != null && place.played() == 0) {
+            lines.add(LanguageModLoader.getValue("league_season_not_started")); // QOL2-U3
+        } else if (place != null && c.getTargetPosition() != null && c.getTargetPosition() >= place.clubs()) {
+            lines.add(LanguageModLoader.format("committee_why_place_any", GameFormat.integer(place.position()),
+                    GameFormat.integer(place.clubs()))); // QOL2-U3: a target that cannot fail is no target
+        } else if (place != null && c.getTargetPosition() != null) {
             lines.add(LanguageModLoader.format("committee_why_place", GameFormat.integer(place.position()),
                     GameFormat.integer(place.clubs()), GameFormat.integer(c.getTargetPosition())));
         }
@@ -677,6 +713,11 @@ public class CommitteeScreenTable extends VisTable {
     private static String confidenceColour(int confidence) {
         return confidence >= 65 ? "state.positive" : confidence >= 35 ? "text.secondary"
                 : confidence >= 20 ? "state.warning" : "state.negative";
+    }
+
+    /** QOL2-U3: the club's live balance (zero for none) */
+    public static java.math.BigDecimal balanceOf(Club club) {
+        return club == null || club.getClubBalance() == null ? java.math.BigDecimal.ZERO : club.getClubBalance();
     }
 
     private static Person personById(SaveGame game, Long id) {

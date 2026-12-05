@@ -532,9 +532,10 @@ class FullSeasonTests extends BaseTest {
                 assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + d);
                 assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + path);
             } else if (m.getRound() <= first.cupEdition.getQualifyingRounds()) {
-                // FIX-CUPBOT: the qualifying round is played midweek before the first round proper
+                // FIX-CUPBOT: the qualifying round is played midweek before the first round proper; FIX-CUPDRAW: in
+                // the autumn, drawn when the cup opens, before the first round proper's draw
                 assertEquals(DayOfWeek.WEDNESDAY, d.getDayOfWeek(), "qualifying tie " + path + " on " + d);
-                assertTrue(d.isAfter(SeasonCalendar.forSeason(1888).cupFirstDraw()), "after the first draw: " + d);
+                assertTrue(d.isBefore(SeasonCalendar.forSeason(1888).cupFirstDraw()), "before the first draw: " + d);
             } else {
                 LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d; // POST-01
                 assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "cup tie " + path + " on " + fixed);
@@ -581,7 +582,11 @@ class FullSeasonTests extends BaseTest {
     void theFaCupOpensInOctoberIsDrawnRoundByRoundAndEndsAtNeutralGrounds() {
         assertEquals(LocalDate.of(1888, 10, 6), first.cupOpenedOn, "opened with the qualifying rounds");
         assertEquals(LocalDate.of(1888, 10, 6), first.cupEdition.getStartDate().toLocalDate());
-        assertEquals(LocalDate.of(1889, 1, 7), first.roundDrawnOn.get(1), "first round drawn in January");
+        // FIX-CUPDRAW: the qualifying round is drawn when the cup opens (the day its entry is known)
+        LocalDate qualifyingDrawn = first.roundDrawnOn.get(1);
+        assertNotNull(qualifyingDrawn, "qualifying round drawn");
+        assertTrue(!qualifyingDrawn.isBefore(LocalDate.of(1888, 10, 6)) && qualifyingDrawn.isBefore(LocalDate.of(1888, 10, 9)),
+                "qualifying round drawn when the cup opens: " + qualifyingDrawn);
 
         Map<Integer, LocalDate> roundDay = new HashMap<>();
         int lastRound = 0;
@@ -592,7 +597,7 @@ class FullSeasonTests extends BaseTest {
             }
         }
         assertEquals(6, lastRound, "a qualifying round and the five rounds of 32 clubs (FIX-CUPBOT)");
-        // FIX-CUPBOT: the one qualifying round is drawn with the first round proper, the exempt clubs' ties known then
+        // FIX-CUPDRAW: the first round proper (the exempt clubs and the qualifiers) is drawn on the January draw day
         assertEquals(LocalDate.of(1889, 1, 7), first.roundDrawnOn.get(2), "first round proper drawn in January");
         for (int r = 3; r <= lastRound; r++) {
             LocalDate drawn = first.roundDrawnOn.get(r);

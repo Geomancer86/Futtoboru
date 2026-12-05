@@ -259,7 +259,7 @@ public final class Delegate {
         if (ceremonial) {
             LocalDate start = game.getGameStartDate().toLocalDate();
             for (EraProfile.Event e : era.events()) {
-                if ("V".equals(e.activation()) && body.id().equals(e.authority()) && e.effective().isAfter(meeting)
+                if ("V".equals(e.activation()) && Meetings.isOwner(data, body, e, meeting) && e.effective().isAfter(meeting)
                         && !e.effective().isAfter(meeting.plusYears(1)) && e.effective().isAfter(start)) {
                     motions.add(item(game, body, year, e, Meetings.levelOf(game, e), false, me, states, meanInjury, c,
                             data));
@@ -355,7 +355,7 @@ public final class Delegate {
             return sent;
         }
         LocalDate ahead = today.plusDays(LETTER_DAYS);
-        for (Body body : data.bodies()) {
+        for (Body body : data.meetingBodies()) {
             if (ahead.equals(body.meeting(ahead.getYear())) && !ahead.isBefore(body.from())
                     && !game.getDelegateBook().containsKey("letter " + ahead.getYear() + " " + body.id())) {
                 Brief b = brief(game, data, era, body.id(), ahead.getYear());

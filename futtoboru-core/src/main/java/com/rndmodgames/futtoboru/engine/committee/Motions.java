@@ -13,7 +13,10 @@ import com.rndmodgames.futtoboru.data.CommitteeMotion.MemberVote;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
+import com.rndmodgames.futtoboru.engine.contracts.WageRelief;
 import com.rndmodgames.futtoboru.engine.discipline.RuleBook;
 import com.rndmodgames.futtoboru.data.SupportersMood;
 import com.rndmodgames.futtoboru.engine.fans.Supporters;
@@ -62,6 +65,10 @@ public final class Motions {
     static final double HARD_WEEK = 0.05;
     /** a ground work binds the club for good (placeholder) */
     static final double HARD_GROUND = 0.1;
+    /** MEANS-01: more for wages binds the season's books (placeholder) */
+    static final double HARD_MEANS = 0.05;
+    /** MEANS-01: how much each stature word above the middle eases more for wages (placeholder) */
+    static final double MEANS_STANDING = 0.05;
     /** AI secretaries put a motion on this day of the month, with this chance. */
     public static final int AI_DAY = 8;
     static final double AI_CHANCE = 0.35;
@@ -79,6 +86,9 @@ public final class Motions {
         }
         if (isPressKind(kind)) {
             return "motion_kind_" + kind; // PRESS-01
+        }
+        if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
+            return "motion_kind_wage_means"; // MEANS-01
         }
         return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
@@ -161,6 +171,9 @@ public final class Motions {
             BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
             return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
+        if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
+            return whyNotMeans(game, club, c, now); // MEANS-01
+        }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int carried = 0;
             for (CommitteeMotion m : c.getMotions()) {
@@ -191,6 +204,52 @@ public final class Motions {
             return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
         return "motion_no_committee";
+    }
+
+    /**
+     * MEANS-01 rule 3: "more for wages" may be asked once a month (the one motion a month), at most
+     * {@link WageRelief#GRANTS_A_SEASON} carried a season, by a club whose wages have a limit to raise and whose bank
+     * still lends (the facility pays for it, so a club past its limit is refused before the vote).
+     */
+    static String whyNotMeans(SaveGame game, Club club, ClubCommittee c, LocalDateTime now) {
+        int carried = 0;
+        for (CommitteeMotion m : c.getMotions()) {
+            if (CommitteeMotion.WAGE_MEANS.equals(m.getKind()) && m.isPassed()
+                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                carried++;
+            }
+        }
+        if (carried >= WageRelief.GRANTS_A_SEASON) {
+            return "motion_means_enough";
+        }
+        if (game == null || StartingTerms.engagingMeans(game, club, ContractCalendar.seasonOf(now.toLocalDate()),
+                now.toLocalDate()) == null) {
+            return "motion_means_no_limit";
+        }
+        BigDecimal limit = club.getBudget() != null ? club.getBudget().getFacilityLimit() : null;
+        if (limit == null || limit.signum() <= 0
+                || com.rndmodgames.futtoboru.engine.finances.BudgetManager.debt(club).compareTo(limit) >= 0) {
+            return "motion_means_no_facility";
+        }
+        return null;
+    }
+
+    /**
+     * MEANS-01: an AI secretary asks for more for wages by the same rule when his squad is below the band's size and
+     * the wages left would not carry one more man at the band's maximum, with the club out of debt.
+     */
+    static boolean aiWantsMeans(SaveGame game, Club club, LocalDateTime now) {
+        java.time.LocalDate day = now.toLocalDate();
+        int season = ContractCalendar.seasonOf(day);
+        com.rndmodgames.futtoboru.data.ContractBand band = ContractManager.bandOf(game, club, season);
+        BigDecimal means = StartingTerms.engagingMeans(game, club, season, day);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        if (means == null || band.getSeasonWageMax() == null || balance.signum() < 0
+                || club.getPlayers().size() >= band.getSquadSize()) {
+            return false;
+        }
+        BigDecimal room = means.subtract(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false));
+        return room.compareTo(band.getSeasonWageMax()) < 0;
     }
 
     /**
@@ -300,7 +359,8 @@ public final class Motions {
         } else {
             money = balance.compareTo(cost.multiply(BigDecimal.valueOf(FULL_PURSE_TIMES))) >= 0 ? 0.1 : -0.05;
         }
-        double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
+        double hard = CommitteeMotion.WAGE_MEANS.equals(kind) ? meansHard(club)
+                : CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
                 : GroundWorks.isKind(kind) ? HARD_GROUND
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK
                 : CommitteeMotion.ADMISSION.equals(kind) ? numbers().get(PressRules.HARD_ADMISSION)
@@ -325,6 +385,18 @@ public final class Motions {
                     rules && at == 0 ? "motion_reason_" + kind + (yes ? "_yes" : "_no") : reason(at, yes)));
         }
         return votes;
+    }
+
+    /**
+     * MEANS-01: what more for wages weighs with the members: {@link #HARD_MEANS}, eased for a club of standing (its
+     * stature, D60 P6: a great name's committee finds the money) and stiffened for a parish side; placeholders (D30).
+     */
+    static double meansHard(Club club) {
+        double hard = HARD_MEANS;
+        if (com.rndmodgames.futtoboru.engine.club.ClubStature.pointsOrNull(club) != null) {
+            hard -= MEANS_STANDING * (com.rndmodgames.futtoboru.engine.club.ClubStature.of(club) - 3);
+        }
+        return hard;
     }
 
     private static String reason(int factor, boolean yes) {
@@ -414,6 +486,10 @@ public final class Motions {
             motion.setMatchId(friendly.getId());
             return true;
         }
+        if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
+            WageRelief.grant(club, ContractCalendar.seasonOf(now.toLocalDate())); // MEANS-01: on the facility
+            return true;
+        }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int band = c.getWageBandPence() != null ? c.getWageBandPence() : Committee.DEFAULT_BAND_PENCE;
             c.setWageBandPence(band + Math.max(1, (int) Math.round(band * BAND_WIDEN)));
@@ -444,6 +520,12 @@ public final class Motions {
             }
             String rules = RuleBook.aiProposal(game, club, now); // DIS-03b: his own rule book, same put and vote by name
             if (rules != null && put(game, club, rules, now, root) != null) {
+                put++;
+                continue;
+            }
+            // MEANS-01: short of wages for the men it needs, he asks for more by the player's rule (no draw)
+            if (whyNot(game, club, CommitteeMotion.WAGE_MEANS, now) == null && aiWantsMeans(game, club, now)
+                    && put(game, club, CommitteeMotion.WAGE_MEANS, now, root) != null) {
                 put++;
                 continue;
             }

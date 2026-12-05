@@ -20,8 +20,7 @@ class FixtureTagsLayoutTest extends SaveScreenHarness {
     void theTaggedScreensRenderSound() {
         for (int[] window : WINDOWS) {
             openScreen(window[0], window[1]);
-            for (GameScreenId id : new GameScreenId[] { GameScreenId.HOME, GameScreenId.SCHEDULE,
-                    GameScreenId.CALENDAR }) {
+            for (GameScreenId id : new GameScreenId[] { GameScreenId.HOME, GameScreenId.SCHEDULE }) {
                 open(id);
                 assertSound(id + " at " + window[0] + "x" + window[1]);
             }

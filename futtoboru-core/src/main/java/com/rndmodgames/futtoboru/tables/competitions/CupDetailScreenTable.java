@@ -122,8 +122,9 @@ public class CupDetailScreenTable extends VisTable {
                 + LanguageModLoader.format("cup_participants", participantsText))).padLeft(pad).padTop(tight).row();
             if (currentEdition.getQualifyingRounds() > 0 || !currentEdition.getExemptClubsIds().isEmpty()) {
                 // CUP-02: how this season's entry was made (exempt by last season's run, qualifying for the rest)
-                contentTable.add(CompetitionUi.dim(LanguageModLoader.format("cup_entry_line",
-                    currentEdition.getExemptClubsIds().size(), currentEdition.getQualifyingRounds())))
+                contentTable.add(CompetitionUi.dim(GameFormat.plural("cup_entry_line",
+                    currentEdition.getQualifyingRounds(), currentEdition.getExemptClubsIds().size(),
+                    currentEdition.getQualifyingRounds())))
                     .padLeft(pad).padTop(tight).row();
             }
         }

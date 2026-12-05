@@ -1,0 +1,4085 @@
+[
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "accrington",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 6,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "blackburn-rovers",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "everton",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "notts-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "stoke",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-03",
+    "home": "wolverhampton-wanderers",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-05",
+    "home": "burnley",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "aston-villa",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "derby-county",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "newton-heath",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "nottingham-forest",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "sunderland",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "sheffield-wednesday",
+    "away": "accrington",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-10",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-12",
+    "home": "preston-north-end",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 1200,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-12",
+    "home": "stoke",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 6,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "blackburn-rovers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "bolton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "burnley",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "notts-county",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "preston-north-end",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "stoke",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-17",
+    "home": "west-bromwich-albion",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-19",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 11239,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "accrington",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "bolton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "burnley",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "derby-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "everton",
+    "away": "newton-heath",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "nottingham-forest",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "sunderland",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-09-24",
+    "home": "wolverhampton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "blackburn-rovers",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "derby-county",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "everton",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "notts-county",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "sunderland",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "sheffield-wednesday",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-01",
+    "home": "west-bromwich-albion",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-03",
+    "home": "sheffield-wednesday",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-06",
+    "home": "notts-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "accrington",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "burnley",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "everton",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 18000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "newton-heath",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "notts-county",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 15000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "preston-north-end",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-08",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-10",
+    "home": "aston-villa",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "aston-villa",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 11000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "blackburn-rovers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "bolton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 4,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "newton-heath",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 10,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "preston-north-end",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "sunderland",
+    "away": "accrington",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-15",
+    "home": "west-bromwich-albion",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-19",
+    "home": "derby-county",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 5,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-19",
+    "home": "newton-heath",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-20",
+    "home": "nottingham-forest",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "burnley",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "everton",
+    "away": "accrington",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 14000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "preston-north-end",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "stoke",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "sunderland",
+    "away": "west-bromwich-albion",
+    "homeGoals": 8,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "sheffield-wednesday",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-22",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "aston-villa",
+    "away": "derby-county",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "blackburn-rovers",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "bolton-wanderers",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "burnley",
+    "away": "accrington",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "nottingham-forest",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "stoke",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "sheffield-wednesday",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 20000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-10-29",
+    "home": "west-bromwich-albion",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "accrington",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "aston-villa",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 15000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 6,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "newton-heath",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 4,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "notts-county",
+    "away": "stoke",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "sunderland",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 15000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-05",
+    "home": "wolverhampton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-07",
+    "home": "west-bromwich-albion",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "derby-county",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "newton-heath",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "nottingham-forest",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 5,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-12",
+    "home": "west-bromwich-albion",
+    "away": "accrington",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-14",
+    "home": "stoke",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "newton-heath",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "notts-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 8,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "stoke",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "sunderland",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "sheffield-wednesday",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-19",
+    "home": "wolverhampton-wanderers",
+    "away": "accrington",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "accrington",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "aston-villa",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "blackburn-rovers",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "burnley",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "derby-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "everton",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 5,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "notts-county",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-11-26",
+    "home": "west-bromwich-albion",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-01",
+    "home": "nottingham-forest",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "bolton-wanderers",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "burnley",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "derby-county",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "nottingham-forest",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "sheffield-wednesday",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-03",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-08",
+    "home": "notts-county",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "accrington",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "aston-villa",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "everton",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "newton-heath",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "nottingham-forest",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "sheffield-wednesday",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-10",
+    "home": "west-bromwich-albion",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "accrington",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 4,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "blackburn-rovers",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "notts-county",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "stoke",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "sunderland",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 20000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-17",
+    "home": "wolverhampton-wanderers",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "aston-villa",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "blackburn-rovers",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "derby-county",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 11000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "newton-heath",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "nottingham-forest",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-24",
+    "home": "west-bromwich-albion",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-26",
+    "home": "accrington",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-26",
+    "home": "derby-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-26",
+    "home": "preston-north-end",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-26",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-26",
+    "home": "wolverhampton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 14000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-27",
+    "home": "wolverhampton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "accrington",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "blackburn-rovers",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "burnley",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "newton-heath",
+    "away": "derby-county",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "notts-county",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1892-12-31",
+    "home": "preston-north-end",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-02",
+    "home": "accrington",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-02",
+    "home": "bolton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-02",
+    "home": "sunderland",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-02",
+    "home": "sheffield-wednesday",
+    "away": "west-bromwich-albion",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 15000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-03",
+    "home": "sunderland",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "aston-villa",
+    "away": "sheffield-wednesday",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "everton",
+    "away": "notts-county",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "nottingham-forest",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "preston-north-end",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 16000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "stoke",
+    "away": "newton-heath",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-07",
+    "home": "west-bromwich-albion",
+    "away": "burnley",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-12",
+    "home": "nottingham-forest",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "accrington",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 18000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "newton-heath",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "notts-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "stoke",
+    "away": "bolton-wanderers",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "sunderland",
+    "away": "aston-villa",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-14",
+    "home": "sheffield-wednesday",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 18000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-26",
+    "home": "notts-county",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-28",
+    "home": "blackburn-rovers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-28",
+    "home": "nottingham-forest",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-28",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-01-28",
+    "home": "sunderland",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "blackburn-rovers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "burnley",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "derby-county",
+    "away": "newton-heath",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 27500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "notts-county",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "stoke",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-11",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-13",
+    "home": "sheffield-wednesday",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-14",
+    "home": "sunderland",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-25",
+    "home": "accrington",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-25",
+    "home": "blackburn-rovers",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 3500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-25",
+    "home": "bolton-wanderers",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-25",
+    "home": "nottingham-forest",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 15000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-02-25",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-02",
+    "home": "nottingham-forest",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 4100,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-04",
+    "home": "bolton-wanderers",
+    "away": "accrington",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-04",
+    "home": "newton-heath",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "attendance": 13000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-06",
+    "home": "aston-villa",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-11",
+    "home": "nottingham-forest",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-11",
+    "home": "stoke",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-11",
+    "home": "sunderland",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-11",
+    "home": "sheffield-wednesday",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "accrington",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "aston-villa",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "bolton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "burnley",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "stoke",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-18",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-25",
+    "home": "aston-villa",
+    "away": "accrington",
+    "homeGoals": 6,
+    "awayGoals": 4,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-25",
+    "home": "bolton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-25",
+    "home": "derby-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "accrington",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "bolton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "burnley",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 9500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "newton-heath",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-03-31",
+    "home": "preston-north-end",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "bolton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 13000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "burnley",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 14000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "newton-heath",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "sheffield-wednesday",
+    "away": "stoke",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-01",
+    "home": "west-bromwich-albion",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "everton",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 20000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "preston-north-end",
+    "away": "accrington",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "stoke",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "sheffield-wednesday",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-03",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-04",
+    "home": "aston-villa",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-04",
+    "home": "sunderland",
+    "away": "newton-heath",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-08",
+    "home": "burnley",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-08",
+    "home": "derby-county",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-08",
+    "home": "newton-heath",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-08",
+    "home": "notts-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-10",
+    "home": "preston-north-end",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-13",
+    "home": "preston-north-end",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8200,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-15",
+    "home": "accrington",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-15",
+    "home": "burnley",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-15",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-15",
+    "home": "wolverhampton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4300,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-1892-93",
+    "date": "1893-04-17",
+    "home": "preston-north-end",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_one_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "ardwick",
+    "away": "bootle",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "burton-swifts",
+    "away": "crewe-alexandra",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "grimsby-town",
+    "away": "northwich-victoria",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "sheffield-united",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "small-heath",
+    "away": "burslem-port-vale",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-03",
+    "home": "walsall",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-10",
+    "home": "bootle",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-10",
+    "home": "crewe-alexandra",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-10",
+    "home": "darwen",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-10",
+    "home": "northwich-victoria",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-10",
+    "home": "walsall",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-12",
+    "home": "ardwick",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-17",
+    "home": "bootle",
+    "away": "burslem-port-vale",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-17",
+    "home": "crewe-alexandra",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-17",
+    "home": "grimsby-town",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-17",
+    "home": "sheffield-united",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-17",
+    "home": "walsall",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-24",
+    "home": "ardwick",
+    "away": "northwich-victoria",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-24",
+    "home": "burslem-port-vale",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-24",
+    "home": "burton-swifts",
+    "away": "bootle",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-24",
+    "home": "darwen",
+    "away": "walsall",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-24",
+    "home": "small-heath",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-09-26",
+    "home": "sheffield-united",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "ardwick",
+    "away": "walsall",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "burslem-port-vale",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "crewe-alexandra",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "grimsby-town",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "lincoln-city",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-01",
+    "home": "northwich-victoria",
+    "away": "bootle",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-03",
+    "home": "burton-swifts",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-08",
+    "home": "burslem-port-vale",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-08",
+    "home": "darwen",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-08",
+    "home": "grimsby-town",
+    "away": "bootle",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-08",
+    "home": "small-heath",
+    "away": "crewe-alexandra",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-08",
+    "home": "walsall",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1200,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-10",
+    "home": "burslem-port-vale",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-15",
+    "home": "sheffield-united",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-22",
+    "home": "ardwick",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-22",
+    "home": "darwen",
+    "away": "bootle",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-22",
+    "home": "lincoln-city",
+    "away": "burslem-port-vale",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-22",
+    "home": "northwich-victoria",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-22",
+    "home": "walsall",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-10-29",
+    "home": "small-heath",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-05",
+    "home": "bootle",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-05",
+    "home": "burton-swifts",
+    "away": "northwich-victoria",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-05",
+    "home": "crewe-alexandra",
+    "away": "walsall",
+    "homeGoals": 5,
+    "awayGoals": 6,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-05",
+    "home": "darwen",
+    "away": "burslem-port-vale",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-05",
+    "home": "grimsby-town",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-12",
+    "home": "burslem-port-vale",
+    "away": "bootle",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 1300,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-12",
+    "home": "lincoln-city",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-12",
+    "home": "small-heath",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-19",
+    "home": "darwen",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-26",
+    "home": "ardwick",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-26",
+    "home": "crewe-alexandra",
+    "away": "burslem-port-vale",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-26",
+    "home": "northwich-victoria",
+    "away": "walsall",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-11-26",
+    "home": "sheffield-united",
+    "away": "bootle",
+    "homeGoals": 8,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-03",
+    "home": "bootle",
+    "away": "northwich-victoria",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-03",
+    "home": "burslem-port-vale",
+    "away": "lincoln-city",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-03",
+    "home": "darwen",
+    "away": "crewe-alexandra",
+    "homeGoals": 7,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-03",
+    "home": "grimsby-town",
+    "away": "burton-swifts",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-03",
+    "home": "small-heath",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-10",
+    "home": "burslem-port-vale",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 10,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-10",
+    "home": "darwen",
+    "away": "small-heath",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-17",
+    "home": "ardwick",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-17",
+    "home": "bootle",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-17",
+    "home": "burton-swifts",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-17",
+    "home": "sheffield-united",
+    "away": "burslem-port-vale",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-17",
+    "home": "small-heath",
+    "away": "walsall",
+    "homeGoals": 12,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-24",
+    "home": "burton-swifts",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-24",
+    "home": "grimsby-town",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-24",
+    "home": "lincoln-city",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-24",
+    "home": "northwich-victoria",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 6,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-24",
+    "home": "walsall",
+    "away": "bootle",
+    "homeGoals": 4,
+    "awayGoals": 4,
+    "attendance": 500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-26",
+    "home": "lincoln-city",
+    "away": "crewe-alexandra",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-31",
+    "home": "bootle",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-31",
+    "home": "burslem-port-vale",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-31",
+    "home": "crewe-alexandra",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1892-12-31",
+    "home": "northwich-victoria",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-07",
+    "home": "crewe-alexandra",
+    "away": "bootle",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-07",
+    "home": "lincoln-city",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-07",
+    "home": "northwich-victoria",
+    "away": "grimsby-town",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-07",
+    "home": "sheffield-united",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-14",
+    "home": "burton-swifts",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-14",
+    "home": "darwen",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-14",
+    "home": "grimsby-town",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-14",
+    "home": "small-heath",
+    "away": "northwich-victoria",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-14",
+    "home": "walsall",
+    "away": "crewe-alexandra",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 750,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-21",
+    "home": "bootle",
+    "away": "ardwick",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 800,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-23",
+    "home": "sheffield-united",
+    "away": "northwich-victoria",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2250,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-28",
+    "home": "crewe-alexandra",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-01-30",
+    "home": "ardwick",
+    "away": "grimsby-town",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-04",
+    "home": "burton-swifts",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 700,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-04",
+    "home": "crewe-alexandra",
+    "away": "ardwick",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-06",
+    "home": "sheffield-united",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-11",
+    "home": "burslem-port-vale",
+    "away": "grimsby-town",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-11",
+    "home": "lincoln-city",
+    "away": "burton-swifts",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-11",
+    "home": "walsall",
+    "away": "northwich-victoria",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-14",
+    "home": "darwen",
+    "away": "northwich-victoria",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-18",
+    "home": "ardwick",
+    "away": "crewe-alexandra",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-18",
+    "home": "grimsby-town",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-18",
+    "home": "northwich-victoria",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-18",
+    "home": "small-heath",
+    "away": "bootle",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-18",
+    "home": "walsall",
+    "away": "burslem-port-vale",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-25",
+    "home": "bootle",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-25",
+    "home": "crewe-alexandra",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-25",
+    "home": "lincoln-city",
+    "away": "northwich-victoria",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-02-25",
+    "home": "small-heath",
+    "away": "grimsby-town",
+    "homeGoals": 8,
+    "awayGoals": 3,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-04",
+    "home": "ardwick",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-04",
+    "home": "burslem-port-vale",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 800,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-04",
+    "home": "lincoln-city",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-04",
+    "home": "walsall",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-18",
+    "home": "bootle",
+    "away": "walsall",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-18",
+    "home": "burton-swifts",
+    "away": "burslem-port-vale",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-18",
+    "home": "darwen",
+    "away": "grimsby-town",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-18",
+    "home": "sheffield-united",
+    "away": "crewe-alexandra",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-25",
+    "home": "bootle",
+    "away": "crewe-alexandra",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-25",
+    "home": "burslem-port-vale",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-25",
+    "home": "northwich-victoria",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-25",
+    "home": "sheffield-united",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-31",
+    "home": "grimsby-town",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-03-31",
+    "home": "lincoln-city",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-01",
+    "home": "burton-swifts",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-01",
+    "home": "grimsby-town",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-01",
+    "home": "lincoln-city",
+    "away": "bootle",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-01",
+    "home": "small-heath",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-08",
+    "home": "burton-swifts",
+    "away": "grimsby-town",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-08",
+    "home": "northwich-victoria",
+    "away": "burslem-port-vale",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-12",
+    "home": "crewe-alexandra",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-15",
+    "home": "bootle",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-15",
+    "home": "northwich-victoria",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-15",
+    "home": "walsall",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "football-league-second-1892-93",
+    "date": "1893-04-17",
+    "home": "ardwick",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_division_two_1892-93.html"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "blackpool",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "darwen",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 4,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "burnley",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "preston-north-end",
+    "away": "burton-swifts",
+    "homeGoals": 9,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "marlow",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "notts-county",
+    "away": "shankhouse",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "nottingham-forest",
+    "away": "casuals",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "blackburn-rovers",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "sheffield-wednesday",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "WP-FAC93;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1R",
+    "date": "1893-01-30",
+    "home": "derby-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "WP-FAC93;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1R",
+    "date": "1893-02-02",
+    "home": "sheffield-wednesday",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1R",
+    "date": "1893-01-28",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "accrington",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "grimsby-town",
+    "away": "stockton",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "sunderland",
+    "away": "royal-arsenal",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 23867,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "loughborough",
+    "away": "northwich-victoria",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R1",
+    "date": "1893-01-21",
+    "home": "newcastle-united",
+    "away": "middlesbrough",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "darwen",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "blackburn-rovers",
+    "away": "northwich-victoria",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "sheffield-wednesday",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "accrington",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "wolverhampton-wanderers",
+    "away": "middlesbrough",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "everton",
+    "away": "nottingham-forest",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 25000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "sheffield-united",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 14769,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R2",
+    "date": "1893-02-04",
+    "home": "middlesbrough-ironopolis",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R3",
+    "date": "1893-02-18",
+    "home": "preston-north-end",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R3R",
+    "date": "1893-02-25",
+    "home": "middlesbrough-ironopolis",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 7,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R3",
+    "date": "1893-02-18",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 26000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R3",
+    "date": "1893-02-18",
+    "home": "wolverhampton-wanderers",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "R3",
+    "date": "1893-02-18",
+    "home": "everton",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 30000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "SF",
+    "date": "1893-03-04",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "SF",
+    "date": "1893-03-04",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "WP-FAC93"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "SFR",
+    "date": "1893-03-16",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 30000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "SFR",
+    "date": "1893-03-20",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 20000,
+    "source": "WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1892-93",
+    "round": "F",
+    "date": "1893-03-25",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 45067,
+    "venue": "Fallowfield Stadium",
+    "source": "WP-FAC93 att:https://stevesfootballstats.uk/fa_cup_1892-93.html"
+  }
+]

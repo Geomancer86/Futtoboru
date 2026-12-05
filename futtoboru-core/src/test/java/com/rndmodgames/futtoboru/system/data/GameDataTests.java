@@ -37,14 +37,14 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
-        assertEquals(List.of("core"), data.getPacks());
+        assertEquals(List.of("core", "season-1889-90", "season-1892-93", "season-1893-94"), data.getPacks()); // START-89, PACK-92
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
-        assertEquals(46, data.all(GameData.CLUB).size());
+        assertEquals(46, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",
                 "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven"), data.laterClubs("1888-89"));
         // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
         // + SCO-1890's staged Scots and generated fillers (206)
-        assertEquals(751, data.all(GameData.PERSON).size());
+        assertEquals(751, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(13, data.all(GameData.POOL_REGION).size());
         assertEquals(46, data.records("squad", "1888-89").size());
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
@@ -302,7 +302,7 @@ class GameDataTests {
 
     @Test
     void badPositionOrDribblingIsAnErrorAndTheSquadIsSkipped() {
-        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only
         String squads = base.read("core/seasons/1888-89/squads.json")
                 .replace("\"fred-dewhurst-1863\": { \"position\": \"inside-right\"",
                         "\"fred-dewhurst-1863\": { \"position\": \"striker\"")

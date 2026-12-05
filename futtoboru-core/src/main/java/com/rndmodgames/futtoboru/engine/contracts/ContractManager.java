@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -446,6 +447,8 @@ public class ContractManager {
                     && c.getOfferSentDate().toLocalDate().isBefore(today)) {
                 Player p = playerOf(club, c);
                 answer(club, p, c, running, today);
+                // CAREER-04a: talks answered teach the secretary negotiating (the terms were his choice)
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.talks(g, p, c.getOffers(), today);
                 lines.add(replyLine(p, c));
             }
         }
@@ -466,6 +469,10 @@ public class ContractManager {
         // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
         ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
+        // CAREER-04b: the player's own secretary's hand at terms, said once on his page
+        if (game() != null && club == game().getCurrentClub() && odds.terms().containsKey(ContractTerms.TERM_HAND)) {
+            CraftEffects.say(game().getOwner(), CraftEffects.handWhy(odds.terms().get(ContractTerms.TERM_HAND)));
+        }
         c.setAnswer(ContractTerms.accepts(odds.chance(), rng) ? PlayerContract.Answer.ACCEPTED
                 : PlayerContract.Answer.DECLINED);
         // RET-01 / RET-02f: why he said no (the largest term against him), for the row and the letter
@@ -647,7 +654,8 @@ public class ContractManager {
             proposal.setReplyBy(day.plusDays(PROPOSAL_REPLY_DAYS).atTime(23, 59, 59)); // BUG-12
             letter(mine, MESSAGE_SIGNING_PROPOSAL, LanguageModLoader.format("contracts_proposal_title",
                     ContractCalendar.seasonName(next)), LanguageModLoader.format("contracts_proposal_body",
-                    formatDate(proposal.getReplyBy().toLocalDate()), lines(proposal.getLines(), "")),
+                    formatDate(proposal.getReplyBy().toLocalDate()), lines(proposal.getLines(), ""))
+                    + "\n\n" + shortOfMenLine(g, mine, proposal.getSeason()), // MEANS-01: why it may sign them
                     GameScreenId.SIGNING_PROPOSAL, proposal.getReplyBy().toLocalDate());
         }
         if (mine != null && containsSame(settled, mine)) {
@@ -969,8 +977,18 @@ public class ContractManager {
         }
         men.sort(java.util.Comparator.comparing((Player p) -> wage.get(idOf(p)))
                 .thenComparing(ContractManager::idOf));
+        // MEANS-01 rule 1: a club short of men signs the cheapest up to its band's minimum whatever its means, the
+        // wages carried on the overdraft facility
+        int letShort = WageRelief.menShort(g, club, band);
         for (Player p : men) {
             BigDecimal w = wage.get(idOf(p));
+            if (letShort > 0) {
+                letShort--;
+                if (room != null) {
+                    room = room.subtract(w);
+                }
+                continue;
+            }
             if (room == null) {
                 continue; // an amateur club with no means engages them all as amateurs (sign handles the terms)
             }
@@ -995,7 +1013,16 @@ public class ContractManager {
         return null;
     }
 
-    private static boolean needsMen(Club club, ContractBand band) {
+    /**
+     * MEANS-01: the why line of a short club's proposal: "Short of men: the committee lets you sign up to N, the wages
+     * carried on the bank's overdraft."
+     */
+    public static String shortOfMenLine(SaveGame g, Club club, int season) {
+        return LanguageModLoader.format("means_short_of_men",
+                com.rndmodgames.localization.GameFormat.integer(bandOf(g, club, season).getMinimumSquad()));
+    }
+
+    static boolean needsMen(Club club, ContractBand band) {
         return club.getPlayers().size() < band.getMinimumSquad() || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers());
     }
 
@@ -1081,7 +1108,9 @@ public class ContractManager {
         // FIX-DEBT (D31): what the ground and last year's books let the club pay; a club with no room left for even
         // the least wage engages him as an amateur (expenses only)
         LocalDate today = g.getGameDate() != null ? g.getGameDate().toLocalDate() : start.toLocalDate();
-        BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
+        // MEANS-01 rule 1: a club short of men engages him on his terms (up to the band's maximum) whatever its means
+        boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
+        BigDecimal means = professional && !shortRelief ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
         if (room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
             professional = false;
@@ -1101,6 +1130,9 @@ public class ContractManager {
             if (room != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
                 wage = ContractBand.ofShillings(Math.max(StartingTerms.MIN_WAGE_SHILLINGS,
                         Math.min(ContractBand.shillings(wage), ContractBand.shillings(room))));
+            }
+            if (shortRelief && band.getSeasonWageMax() != null && wage.compareTo(band.getSeasonWageMax()) > 0) {
+                wage = band.getSeasonWageMax(); // MEANS-01: never above the band's season maximum
             }
             c.setWeeklyWage(wage);
             c.setSummerWage(rng.nextDouble() < band.getSummerPayShare() ? ContractTerms.summerFor(wage, band)
@@ -1425,14 +1457,9 @@ public class ContractManager {
         return sb.toString();
     }
 
-    /** The date in the language's numeric pattern ({@code schedule_date_pattern}) */
+    /** The date in words, in the game language (QOL2-U5) */
     public static String formatDate(LocalDate day) {
-        String pattern = LanguageModLoader.getValue("schedule_date_pattern");
-        try {
-            return DateTimeFormatter.ofPattern(pattern, Locale.ENGLISH).format(day);
-        } catch (RuntimeException e) { // a bad pattern in a language file
-            return DateTimeFormatter.ofPattern("dd/MM/yyyy", Locale.ENGLISH).format(day);
-        }
+        return com.rndmodgames.localization.GameFormat.mediumDate(day);
     }
 
     /** The April letter: the retained list is open. */

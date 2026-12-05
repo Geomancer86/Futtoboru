@@ -9,7 +9,9 @@ public final class LawRecord {
 
     /** Types. */
     public static final int OUT_OF_PLAY = 1, GOAL = 2, DISPUTED_GOAL = 3, OFFSIDE = 4, FOUL = 5, HANDBALL = 6,
-            CARRYING = 7, SENDING_OFF = 8, HALF_TIME = 9, FULL_TIME = 10, RESTART_TAKEN = 11;
+            CARRYING = 7, SENDING_OFF = 8, HALF_TIME = 9, FULL_TIME = 10, RESTART_TAKEN = 11,
+            /** RULE-EFF1: the penalty taker played the ball twice (IFAB 1892): an indirect free kick, no appeal. */
+            SECOND_TOUCH = 12;
     /** Foul kinds. */
     public static final int FOUL_NONE = 0, FOUL_FROM_BEHIND = 1, FOUL_KEEPER_CHARGE = 2,
             /** A fair charge that floored a man, claimed as a foul. */

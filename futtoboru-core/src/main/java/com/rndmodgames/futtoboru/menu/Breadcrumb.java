@@ -43,7 +43,10 @@ public final class Breadcrumb {
             Map.entry(GameScreenId.ANNUAL_MEETING, "crumb_annual_meeting"),
             Map.entry(GameScreenId.SIGNING_PROPOSAL, "crumb_signing_proposal"),
             Map.entry(GameScreenId.LEAGUE_DRAW, "crumb_draw"),
-            Map.entry(GameScreenId.CUP_DRAW, "crumb_draw"));
+            Map.entry(GameScreenId.CUP_DRAW, "crumb_draw"),
+            Map.entry(GameScreenId.JOB_OFFER, "crumb_job_offers"),
+            Map.entry(GameScreenId.NEGOTIATION, "crumb_negotiation"),
+            Map.entry(GameScreenId.AUTHORITIES, "crumb_authorities"));
 
     private Breadcrumb() {
     }
@@ -74,12 +77,26 @@ public final class Breadcrumb {
         if (entries.isEmpty()) {
             return out;
         }
-        int from = Math.max(0, entries.size() - max);
-        if (from > 0) {
-            out.add(new Crumb(from - 1, "...", false, true));
+        // QOL2-U6: no two crumbs in a row with one title (a cup page and its bracket, "My Applications" twice): the
+        // later page stands for both, so the last crumb is always the page shown
+        List<Integer> kept = new ArrayList<>();
+        List<String> titles = new ArrayList<>();
+        for (int i = 0; i < entries.size(); i++) {
+            String t = title.apply(entries.get(i));
+            if (!kept.isEmpty() && java.util.Objects.equals(titles.get(titles.size() - 1), t)) {
+                kept.set(kept.size() - 1, i);
+                continue;
+            }
+            kept.add(i);
+            titles.add(t);
         }
-        for (int i = from; i < entries.size(); i++) {
-            out.add(new Crumb(i, title.apply(entries.get(i)), i == entries.size() - 1, false));
+        int n = kept.size();
+        int from = Math.max(0, n - max);
+        if (from > 0) {
+            out.add(new Crumb(kept.get(from - 1), "...", false, true));
+        }
+        for (int i = from; i < n; i++) {
+            out.add(new Crumb(kept.get(i), titles.get(i), i == n - 1, false));
         }
         return out;
     }

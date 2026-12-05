@@ -1,0 +1,228 @@
+{
+  "id": "1893-94",
+  "name": "1893-94 Season",
+  "description": "The 1893-94 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
+  "start": "1893-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1893-94",
+      "competition": "football-league",
+      "name": "1893-94 Football League First Division",
+      "participants": [
+        "aston-villa",
+        "sunderland",
+        "derby-county",
+        "blackburn-rovers",
+        "burnley",
+        "everton",
+        "nottingham-forest",
+        "west-bromwich-albion",
+        "wolverhampton-wanderers",
+        "sheffield-united",
+        "stoke",
+        "sheffield-wednesday",
+        "bolton-wanderers",
+        "preston-north-end",
+        "darwen",
+        "newton-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1893-94.html"
+      ],
+      "notes": "16 members, as the final table of the Wikipedia 1893-94 Football League: the 16 of 1892-93 minus Accrington (resigned after the April 1893 test match) and Notts County (lost the test match to Darwen), plus Darwen and Sheffield United (won the April 1893 test matches). Wikipedia's order is kept (Preston 14th, which the test-match table also uses); Steve's Football Stats has Preston 13th and Bolton 14th on 22 points with 29 games (a result missing there). Era `league.topDivisionClubs` stays 16 (event league-1892-first-division-sixteen)."
+    },
+    {
+      "id": "football-league-second-1893-94",
+      "competition": "football-league-second",
+      "name": "1893-94 Football League Second Division",
+      "participants": [
+        "liverpool",
+        "small-heath",
+        "notts-county",
+        "newcastle-united",
+        "grimsby-town",
+        "burton-swifts",
+        "burslem-port-vale",
+        "lincoln-city",
+        "royal-arsenal",
+        "walsall",
+        "middlesbrough-ironopolis",
+        "crewe-alexandra",
+        "ardwick",
+        "rotherham-town",
+        "northwich-victoria"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+      ],
+      "notes": "15 members, from the Wikipedia final table: Second Division of 12 -> 15, with Liverpool, Middlesbrough Ironopolis, Newcastle United, Rotherham Town and Woolwich Arsenal (staged `royal-arsenal`) newly elected in May 1893; Bootle (resigned/folded) are not in it and Walsall appear as Walsall Town Swifts (id `walsall`). Liverpool champions; Middlesbrough Ironopolis liquidated at the end of the season. Needs the era parameter `league.secondDivisionClubs` 15 (proposed event, see proposed/era_events_R-405.json)."
+    },
+    {
+      "id": "fa-cup-1893-94",
+      "competition": "fa-cup",
+      "name": "1893-94 FA Cup",
+      "participants": [
+        "liverpool",
+        "grimsby-town",
+        "preston-north-end",
+        "reading",
+        "stoke",
+        "everton",
+        "notts-county",
+        "burnley",
+        "nottingham-forest",
+        "heanor-town",
+        "aston-villa",
+        "wolverhampton-wanderers",
+        "west-bromwich-albion",
+        "blackburn-rovers",
+        "sunderland",
+        "accrington",
+        "derby-county",
+        "darwen",
+        "newton-heath",
+        "middlesbrough",
+        "small-heath",
+        "bolton-wanderers",
+        "leicester-fosse",
+        "south-shore",
+        "middlesbrough-ironopolis",
+        "luton-town",
+        "royal-arsenal",
+        "sheffield-wednesday",
+        "stockport-county",
+        "burton-wanderers",
+        "newcastle-united",
+        "sheffield-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1893-94 FA Cup): the 16 First Division clubs plus Liverpool, Small Heath, Notts County, Middlesbrough Ironopolis and Newcastle United of the Second Division were exempt from the qualifying rounds, and Accrington received a bye to the first round: 16 + 5 + 1 = 22 of the 32. Crewe Alexandra and Northwich Victoria entered at the second qualifying round. The previous-run round that earned an exemption is not sourced: the `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 4 (14 Oct 1893 with 106 clubs, 4 Nov with 80, 25 Nov with 40, 16 Dec with 20). Round 1 proper has 32 clubs (16 ties) on 27 Jan 1894, then R2 (16 clubs), R3 (8), SF (4), F."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper printed on the Wikipedia 1893-94 FA Cup page (clubs without a staged record are not in this list: none missing). The full real entry stays reference-only (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-02",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+        "notes": "The first League Saturday was 1893-09-02 (Aston Villa 3-2 West Bromwich Albion, Wikipedia 1893-94 Aston Villa season; Liverpool's first Second Division match was the same day)."
+      },
+      "closes": {
+        "onOrBefore": "04-14",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://www.stevesfootballstats.uk/football_league_division_one_1893-94.html",
+        "notes": "First Division match days run to Saturday 1894-04-14 (Aston Villa 3-1 Nottingham Forest) and Monday 1894-04-16 (Steve's Football Stats: last match 16 April 1894); the test matches followed on 1894-04-28. The Second Division's last day was not read."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+        "https://www.stevesfootballstats.uk/football_league_division_one_1893-94.html",
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Aston_Villa_F.C._season"
+      ],
+      "notes": "First Division match days printed by Steve's Football Stats include Monday 25 Dec 1893 and Tuesday 26 Dec 1893, so no Christmas Day bar for this season (`noMatchOn` empty; the 1892-93 pack barred 12-25 because Christmas Day 1892 was a Sunday). The First Division plays 30 matches, the Second 28 (15 clubs)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-14",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup",
+          "notes": "The first qualifying round was Saturday 1893-10-14 (Wikipedia 1893-94 FA Cup; 106 clubs; no preliminary round is listed)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-31",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup",
+          "notes": "The final was on Saturday 1894-03-31 at Goodison Park, Liverpool (Notts County 4-1 Bolton Wanderers, 37,000)."
+        },
+        "properFrom": "01-27",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+        ],
+        "notes": "Rounds as printed on the Wikipedia page: qualifying 14 Oct, 4 Nov, 25 Nov, 16 Dec 1893; R1 proper 27 Jan 1894; R2 10 Feb; R3 24 Feb; semi-finals 10 Mar; final 31 Mar. Rounds run two weeks apart. The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-405: the 1893-94 calendar rules from the dates printed on the pages cited; `midweek` stays the 1888-89 Wednesday (placeholder)."
+  },
+  "freeAgents": [
+    "tom-edwards-1869",
+    "dan-edwards-1875",
+    "nathaniel-parker-1866",
+    "richard-harris-1866",
+    "moses-white-1867",
+    "walter-bennett-1874",
+    "louis-griffiths-1869",
+    "ambrose-baker-1870",
+    "morris-harris-1873",
+    "jeremiah-harrison-1866",
+    "philip-harris-1867",
+    "thomas-phillips-1862",
+    "abraham-wright-1868",
+    "alexander-williams-1865",
+    "morgan-brown-1870",
+    "cornelius-green-1869",
+    "edmund-allen-1868",
+    "george-jones-1873",
+    "ernest-johnson-1870",
+    "jonathan-griffiths-1873",
+    "sam-clarke-1866",
+    "richard-white-1875",
+    "edgar-edwards-1873",
+    "ralph-king-1871",
+    "elias-davies-1867",
+    "clement-turner-1869",
+    "horatio-harrison-1872",
+    "jonathan-cooper-1863",
+    "sidney-wright-1873",
+    "charles-wright-1871",
+    "emanuel-brown-1865",
+    "ezra-morgan-1867",
+    "enoch-king-1867",
+    "edmund-hall-1869",
+    "jacob-phillips-1868",
+    "leonard-hughes-1873",
+    "seth-cooper-1872"
+  ]
+}

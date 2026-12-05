@@ -89,7 +89,6 @@ public class MainMenuManager {
     private FinancesScreenTable financesScreenTable = null;
     private com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable committeeScreenTable = null;
     private com.rndmodgames.futtoboru.tables.club.TrainingScreenTable trainingScreenTable = null;
-    private com.rndmodgames.futtoboru.tables.schedule.CalendarScreenTable calendarScreenTable = null;
     private CompetitionsScreenTable competitionsScreenTable = null;
     private LeagueDetailScreenTable leagueDetailScreenTable = null;
     private CupDetailScreenTable cupDetailScreenTable = null;
@@ -193,9 +192,6 @@ public class MainMenuManager {
         financesScreenTable = new FinancesScreenTable(game);
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
         trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
-        calendarScreenTable = new com.rndmodgames.futtoboru.tables.schedule.CalendarScreenTable(game);
-        calendarScreenTable.setMenuManager(this);
-        calendarScreenTable.setSkin(skin); // U-20 polish: a faint box per day
         competitionsScreenTable = new CompetitionsScreenTable(game);
         competitionsScreenTable.setMenuManager(this);
         leagueDetailScreenTable = new LeagueDetailScreenTable(game);
@@ -521,6 +517,32 @@ public class MainMenuManager {
         return history.canGoBack();
     }
 
+    /**
+     * FIX-CUPDRAW: the open edition of the game's first cup (charity cups aside) on the game date, not yet won; null
+     * when there is none.
+     */
+    static com.rndmodgames.futtoboru.data.CompetitionEdition currentCupEdition(
+            com.rndmodgames.futtoboru.system.SaveGame game) {
+        if (game == null || game.getAllCups() == null || game.getGameDate() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition cup : game.getAllCups()) {
+            if (cup == null || cup.getEditions() == null
+                    || !com.rndmodgames.futtoboru.data.Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                    || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup.getEditions()) {
+                if (e != null && e.getChampionsId() == null && e.getStartDate() != null && e.getEndDate() != null
+                        && !game.getGameDate().isBefore(e.getStartDate())
+                        && !game.getGameDate().isAfter(e.getEndDate())) {
+                    return e;
+                }
+            }
+        }
+        return null;
+    }
+
     /** The screen asked for cannot be shown (no club, nothing selected): show {@code screen} in its place. */
     private void redirectTo(GameScreenId screen) {
         history.dropCurrent();
@@ -560,6 +582,11 @@ public class MainMenuManager {
      * Handle the Table Switching for the Main Screen
      */
     public void setActiveMainScreen(GameScreenId screen) {
+
+        // QOL2-U4: the Calendar is part of the Fixtures screen now; an old link or history entry lands there
+        if (screen == GameScreenId.CALENDAR) {
+            screen = GameScreenId.SCHEDULE;
+        }
 
         // Clear the main table
         parentTable.clear();
@@ -760,6 +787,10 @@ public class MainMenuManager {
                 }
             }
             
+            if (edition == null) {
+                // FIX-CUPDRAW: no draw pending: the season's FA Cup, whose screen says when its next draw is
+                edition = currentCupEdition(currentGame);
+            }
             if (edition != null) {
                 cupDrawScreenTable.setCompetitionEdition(edition);
                 parentTable.add(cupDrawScreenTable).grow().fill();
@@ -928,16 +959,6 @@ public class MainMenuManager {
             
             break;
             
-        case CALENDAR:
-            // F-15: the month grid of the club's fixtures, training weeks and letters
-            if (currentClub == null) {
-                redirectTo(GameScreenId.HOME);
-                return;
-            }
-            calendarScreenTable.updateDynamicComponents();
-            parentTable.add(calendarScreenTable).grow();
-            break;
-
         case MATCH_PREVIEW:
 
             // BUG-03: the fixture clicked in the Calendar (again on Back from its Team sheet); any other way here
@@ -1348,10 +1369,6 @@ public class MainMenuManager {
         
         case SCHEDULE:
             scheduleScreenTable.updateDynamicComponents();
-            break;
-
-        case CALENDAR:
-            calendarScreenTable.updateDynamicComponents();
             break;
 
         case FINANCES:

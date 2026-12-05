@@ -56,6 +56,12 @@ public class Person implements Serializable {
      * Default: 50 (neutral)
      */
     private Integer reputation = 50;
+
+    /**
+     * CAREER-02: why his standing moved, the last lines (one per season or event, "year;change;reason,reason");
+     * optional in saves (null reads as empty); see {@code engine/jobs/FameLog}.
+     */
+    private List<String> fameLog;
     
     /**
      * Job Applications (v1.0)
@@ -88,6 +94,60 @@ public class Person implements Serializable {
 
     /** R-09: how he judges a footballer (staff, the secretary), null for a man who has never been asked to judge */
     private StaffJudgement judgement;
+
+    /** CAREER-07: his background data id ({@code system.newgame.Backgrounds}); null (old saves) is the clerk */
+    private String backgroundId;
+    /** CAREER-04a: the skills he learns by doing (negotiating, administration, press, tactics) and their ledger; optional */
+    private SecretaryCraft craft;
+    /** CAREER-12: the secretary he succeeded / who succeeded him (person ids); optional */
+    private Long predecessorId;
+    private Long successorId;
+    /** CAREER-12: the committee's goodwill a successful predecessor left him (confidence points, once); optional */
+    private Integer legacyTrust;
+    /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
+    private Integer retirementLetter;
+    /** CAREER-12: since when he has had no post (first seen); optional */
+    private LocalDateTime joblessSince;
+
+    public Long getPredecessorId() {
+        return predecessorId;
+    }
+
+    public void setPredecessorId(Long predecessorId) {
+        this.predecessorId = predecessorId;
+    }
+
+    public Long getSuccessorId() {
+        return successorId;
+    }
+
+    public void setSuccessorId(Long successorId) {
+        this.successorId = successorId;
+    }
+
+    public int getLegacyTrust() {
+        return legacyTrust != null ? legacyTrust : 0;
+    }
+
+    public void setLegacyTrust(Integer legacyTrust) {
+        this.legacyTrust = legacyTrust;
+    }
+
+    public int getRetirementLetter() {
+        return retirementLetter != null ? retirementLetter : 0;
+    }
+
+    public void setRetirementLetter(Integer retirementLetter) {
+        this.retirementLetter = retirementLetter;
+    }
+
+    public LocalDateTime getJoblessSince() {
+        return joblessSince;
+    }
+
+    public void setJoblessSince(LocalDateTime joblessSince) {
+        this.joblessSince = joblessSince;
+    }
 
     //
     public Person() {
@@ -206,6 +266,17 @@ public class Person implements Serializable {
 
     public void setReputation(Integer reputation) {
         this.reputation = reputation;
+    }
+
+    public List<String> getFameLog() {
+        if (fameLog == null) {
+            fameLog = new ArrayList<>();
+        }
+        return fameLog;
+    }
+
+    public void setFameLog(List<String> fameLog) {
+        this.fameLog = fameLog;
     }
 
     public List<Long> getActiveApplicationIds() {
@@ -370,5 +441,31 @@ public class Person implements Serializable {
 
     public void setJudgement(StaffJudgement judgement) {
         this.judgement = judgement;
+    }
+
+    /** @return the data id of his background (CAREER-07), or null for none (the clerk) */
+    public String getBackgroundId() {
+        return backgroundId;
+    }
+
+    public void setBackgroundId(String backgroundId) {
+        this.backgroundId = backgroundId;
+    }
+
+    /** CAREER-04a: his craft, made on first use (old saves: none until he does something) */
+    public SecretaryCraft getCraft() {
+        return craft;
+    }
+
+    public void setCraft(SecretaryCraft craft) {
+        this.craft = craft;
+    }
+
+    /** CAREER-04a: his craft, made now when he had none */
+    public SecretaryCraft craft() {
+        if (craft == null) {
+            craft = new SecretaryCraft();
+        }
+        return craft;
     }
 }

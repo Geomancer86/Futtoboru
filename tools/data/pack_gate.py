@@ -139,7 +139,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     members = rep.get("members") or []
     squads = _rows(staging / "seasons" / season / "squads.json") or _rows(core / "seasons" / season / "squads.json")
     by_club = {s.get("club"): s for s in squads if isinstance(s, dict)}
-    people = {p.get("id"): p for p in _rows(core / "people.json") + _rows(staging / "people.json") if isinstance(p, dict)}
+    people = {p.get("id"): p for p in pack_ready.loaded(core_root, "people.json") + _rows(staging / "people.json") if isinstance(p, dict)}
     proposed = staging / "proposed"
 
     men: list[str] = []
@@ -159,7 +159,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     c11 = sum(1 for _c, _n, s in rep["squads"] if s >= 11)
     c14 = sum(1 for _c, _n, s in rep["squads"] if s >= 14)
 
-    grounds = {g.get("id"): g for g in _rows(core / "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
+    grounds = {g.get("id"): g for g in pack_ready.loaded(core_root, "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
     # every ground-history sidecar (R-703, R-742, ...), not only R-703's file (2026-12-04)
     gh_rows = [r for f in sorted(proposed.glob("ground_history_*.json")) for r in _rows(f) if isinstance(r, dict)]
     gh = {r.get("ground") for r in gh_rows if r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
@@ -178,7 +178,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     has_cap_gen = has_cap + sum(cap_basis.values())
 
     places = _rows(staging / "places.json") + _rows(core / "places.json")
-    clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
+    clubs = {c.get("id"): c for c in pack_ready.loaded(core_root, "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
     club_towns = {r.get("club"): r.get("place") for r in _rows(proposed / "club_towns.json")
                   if isinstance(r, dict) and r.get("club") and r.get("place") and r.get("sources")}
     towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places, club_towns))
@@ -189,7 +189,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     econ = _economy_sourced(staging / "seasons" / season)
     econ_gen = _economy_sourced(staging / "seasons" / season, ECON_FILLED)
 
-    events = _rows(staging / "era" / "events.json") + _rows(core / "era" / "events.json")
+    events = _rows(staging / "era" / "events.json") + pack_ready.loaded(core_root, "era/events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
              and lo <= _norm(e.get("effective") or e.get("announced")) <= hi]
     coded = sum(1 for e in rules if e.get("effects"))

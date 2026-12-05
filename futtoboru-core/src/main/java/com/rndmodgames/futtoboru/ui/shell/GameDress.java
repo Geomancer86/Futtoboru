@@ -273,7 +273,8 @@ final class GameDress {
         float scale = label.getFontScaleX();
         if (font == skin.skinFont) {
             float roleScale = style == skin.visSmallLabel && Math.abs(scale - 1f) < EPSILON ? SMALL_ROLE : scale;
-            BitmapFont target = skin.gameRoleFont(roleScale);
+            BitmapFont target = label.getUserObject() == ShellSkin.MONEY ? skin.gameMoneyFont(roleScale)
+                    : skin.gameRoleFont(roleScale);
             if (target != skin.skinFont) { // no FreeType (a headless run): leave the bitmap font as it is
                 label.setStyle(skin.restyle(style, target));
                 fixScale(label, target);
@@ -281,7 +282,8 @@ final class GameDress {
         } else if (skin.isGameFont(font)) {
             if (Math.abs(scale - 1f) > EPSILON && Math.abs(scale - skin.baseScale(font)) > EPSILON) {
                 // a role scale the screen set after the label was dressed (a heading updated in place)
-                BitmapFont target = skin.gameRoleFont(scale);
+                BitmapFont target = label.getUserObject() == ShellSkin.MONEY ? skin.gameMoneyFont(scale)
+                        : skin.gameRoleFont(scale);
                 if (target != font) {
                     label.setStyle(skin.restyle(style, target));
                 }

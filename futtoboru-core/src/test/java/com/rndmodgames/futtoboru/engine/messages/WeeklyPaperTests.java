@@ -378,6 +378,34 @@ class WeeklyPaperTests {
         assertFalse(body.contains("leaves Everton"), body);
     }
 
+    /** CAREER-06: an approach to the player's secretary that the paper heard of is printed; one it did not is not */
+    @Test
+    void anApproachThePaperHeardOfIsPrinted() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club everton = club("Everton", "Dick");
+        Person owner = game.getOwner();
+        owner.setId(game.getIdAllocator().nextId());
+        owner.setLastname("Holt");
+        com.rndmodgames.futtoboru.data.jobs.JobOpening opening = new com.rndmodgames.futtoboru.data.jobs.JobOpening();
+        opening.setId(game.getIdAllocator().nextId());
+        opening.setClubId(everton.getId());
+        game.getActiveJobOpenings().add(opening);
+        com.rndmodgames.futtoboru.data.jobs.JobOffer offer = new com.rndmodgames.futtoboru.data.jobs.JobOffer();
+        offer.setId(game.getIdAllocator().nextId());
+        offer.setApproach(true);
+        offer.setRecipientId(owner.getId());
+        offer.setJobOpeningId(opening.getId());
+        offer.setOfferDate(LocalDateTime.of(1888, 10, 3, 0, 0));
+        game.getPendingOffers().add(offer);
+
+        String quiet = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+        assertFalse(quiet.contains("Everton have written"), quiet);
+
+        offer.setReported(true);
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+        assertTrue(body.contains("It is said that Everton have written to Mr Holt of Burnley."), body);
+    }
+
     // ------------------------------------------------------------------------------------- NP-04 regional papers
 
     private static Press.Paper paper(String id, String tone, List<String> favours, List<String> needles, int appetite) {

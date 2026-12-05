@@ -1,0 +1,2249 @@
+[
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "accrington",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "aston-villa",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "darwen",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "notts-county",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "stoke",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "sunderland",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-05",
+    "home": "west-bromwich-albion",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-07",
+    "home": "burnley",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-07",
+    "home": "everton",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "aston-villa",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 12100,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "blackburn-rovers",
+    "away": "notts-county",
+    "homeGoals": 5,
+    "awayGoals": 4,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "bolton-wanderers",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "derby-county",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "preston-north-end",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-12",
+    "home": "stoke",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-14",
+    "home": "wolverhampton-wanderers",
+    "away": "accrington",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 3500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "bolton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "burnley",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "darwen",
+    "away": "accrington",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "derby-county",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 16000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "preston-north-end",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-19",
+    "home": "west-bromwich-albion",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-21",
+    "home": "preston-north-end",
+    "away": "burnley",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 300,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-26",
+    "home": "accrington",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-26",
+    "home": "blackburn-rovers",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-26",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-26",
+    "home": "notts-county",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-26",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-28",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-09-28",
+    "home": "wolverhampton-wanderers",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 1400,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-01",
+    "home": "notts-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "bolton-wanderers",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "darwen",
+    "away": "stoke",
+    "homeGoals": 9,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "preston-north-end",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "sunderland",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-03",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "accrington",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "aston-villa",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 16000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "notts-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-10",
+    "home": "stoke",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "bolton-wanderers",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "burnley",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "darwen",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 5,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "derby-county",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "west-bromwich-albion",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-17",
+    "home": "wolverhampton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 900,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "accrington",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "blackburn-rovers",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "bolton-wanderers",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "notts-county",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "stoke",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-24",
+    "home": "sunderland",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "bolton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "darwen",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "derby-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "sunderland",
+    "away": "accrington",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-10-31",
+    "home": "west-bromwich-albion",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-02",
+    "home": "west-bromwich-albion",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 6700,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "accrington",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "aston-villa",
+    "away": "notts-county",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "stoke",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-07",
+    "home": "wolverhampton-wanderers",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-09",
+    "home": "stoke",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "bolton-wanderers",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "burnley",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "darwen",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "notts-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "preston-north-end",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "sunderland",
+    "away": "derby-county",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-14",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "accrington",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "aston-villa",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "blackburn-rovers",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 9000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "derby-county",
+    "away": "darwen",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "sunderland",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "west-bromwich-albion",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-21",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "burnley",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "darwen",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "everton",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "notts-county",
+    "away": "accrington",
+    "homeGoals": 9,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "stoke",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-11-28",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 900,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "aston-villa",
+    "away": "burnley",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "blackburn-rovers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "derby-county",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "stoke",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "sunderland",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-05",
+    "home": "west-bromwich-albion",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "burnley",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "everton",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "preston-north-end",
+    "away": "notts-county",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 300,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "stoke",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "sunderland",
+    "away": "darwen",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-12",
+    "home": "west-bromwich-albion",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 5800,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-19",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-19",
+    "home": "derby-county",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-19",
+    "home": "notts-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-19",
+    "home": "stoke",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-19",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-25",
+    "home": "blackburn-rovers",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-25",
+    "home": "everton",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 16000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-25",
+    "home": "preston-north-end",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-26",
+    "home": "aston-villa",
+    "away": "darwen",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-26",
+    "home": "blackburn-rovers",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-26",
+    "home": "derby-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-26",
+    "home": "west-bromwich-albion",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-26",
+    "home": "wolverhampton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 20000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-28",
+    "home": "aston-villa",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 14000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1891-12-28",
+    "home": "wolverhampton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 7200,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-01",
+    "home": "bolton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-01",
+    "home": "darwen",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-02",
+    "home": "accrington",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-02",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-02",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-02",
+    "home": "notts-county",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-02",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 1300,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-04",
+    "home": "accrington",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-09",
+    "home": "accrington",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-09",
+    "home": "aston-villa",
+    "away": "derby-county",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-09",
+    "home": "burnley",
+    "away": "darwen",
+    "homeGoals": 9,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-09",
+    "home": "notts-county",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-09",
+    "home": "preston-north-end",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-01-23",
+    "home": "accrington",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-06",
+    "home": "derby-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-06",
+    "home": "stoke",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-13",
+    "home": "burnley",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-20",
+    "home": "notts-county",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-27",
+    "home": "accrington",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-02-27",
+    "home": "darwen",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-01",
+    "home": "darwen",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-01",
+    "home": "notts-county",
+    "away": "burnley",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-01",
+    "home": "sunderland",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-05",
+    "home": "accrington",
+    "away": "sunderland",
+    "homeGoals": 3,
+    "awayGoals": 5,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-05",
+    "home": "blackburn-rovers",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-05",
+    "home": "burnley",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-05",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-05",
+    "home": "preston-north-end",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-12",
+    "home": "aston-villa",
+    "away": "accrington",
+    "homeGoals": 12,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-12",
+    "home": "blackburn-rovers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-12",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-12",
+    "home": "sunderland",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-19",
+    "home": "blackburn-rovers",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-19",
+    "home": "derby-county",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-19",
+    "home": "everton",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-26",
+    "home": "bolton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-26",
+    "home": "burnley",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-26",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-03-26",
+    "home": "sunderland",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 18000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-02",
+    "home": "accrington",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-02",
+    "home": "darwen",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 6,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-02",
+    "home": "sunderland",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-02",
+    "home": "wolverhampton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-02",
+    "home": "bolton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League (score); date from the stevesfootballstats.uk table snapshots (the match row is missing there) att:https://www.stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-04",
+    "home": "west-bromwich-albion",
+    "away": "darwen",
+    "homeGoals": 12,
+    "awayGoals": 0,
+    "attendance": 1109,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-09",
+    "home": "notts-county",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-11",
+    "home": "west-bromwich-albion",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-15",
+    "home": "burnley",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-15",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-15",
+    "home": "preston-north-end",
+    "away": "accrington",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "aston-villa",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "burnley",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 6000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "darwen",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "everton",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "sunderland",
+    "away": "blackburn-rovers",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-16",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 1200,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-18",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 6,
+    "attendance": 8000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-18",
+    "home": "everton",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "attendance": 11500,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-18",
+    "home": "preston-north-end",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-23",
+    "home": "darwen",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 7,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-23",
+    "home": "stoke",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "football-league-1891-92",
+    "date": "1892-04-30",
+    "home": "burnley",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://stevesfootballstats.uk/football_league_1891-92.html"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "blackpool",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-23",
+    "home": "preston-north-end",
+    "away": "middlesbrough-ironopolis",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "stoke",
+    "away": "casuals",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "stoke",
+    "away": "casuals",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "nottingham-forest",
+    "away": "newcastle-east-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "aston-villa",
+    "away": "heanor-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "bootle",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "old-westminsters",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "wolverhampton-wanderers",
+    "away": "crewe-alexandra",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "crewe-alexandra",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "sunderland",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "sunderland",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "luton-town",
+    "away": "middlesbrough",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "crusaders",
+    "away": "accrington",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "sunderland-albion",
+    "away": "birmingham-st-georges",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1R",
+    "date": "1892-01-23",
+    "home": "sunderland-albion",
+    "away": "birmingham-st-georges",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R1",
+    "date": "1892-01-16",
+    "home": "small-heath",
+    "away": "royal-arsenal",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "burnley",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "aston-villa",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "sheffield-wednesday",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "accrington",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "WP-FAC92;match void (replayed)"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2R",
+    "date": "1892-02-06",
+    "home": "accrington",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "middlesbrough",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 12135,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R2",
+    "date": "1892-01-30",
+    "home": "sunderland-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R3",
+    "date": "1892-02-13",
+    "home": "stoke",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 9000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R3R",
+    "date": "1892-02-20",
+    "home": "sunderland",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 9000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R3",
+    "date": "1892-02-13",
+    "home": "nottingham-forest",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R3",
+    "date": "1892-02-13",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "WP-FAC92"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "R3",
+    "date": "1892-02-13",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10477,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "SF",
+    "date": "1892-02-27",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 28000,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "SF",
+    "date": "1892-02-27",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 21076,
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "SFR",
+    "date": "1892-03-05",
+    "home": "nottingham-forest",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 15930,
+    "venue": "Molineux (per Wikipedia)",
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "SFR",
+    "date": "1892-03-09",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 8024,
+    "venue": "Derby (neutral; per Wikipedia)",
+    "source": "WP-FAC92 att:https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1891-92",
+    "round": "F",
+    "date": "1892-03-19",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 32810,
+    "venue": "Kennington Oval",
+    "source": "WP-FAC92;scorers Geddes 4, Nicholls 27, Reynolds 55; referee J.C. Clegg"
+  }
+]

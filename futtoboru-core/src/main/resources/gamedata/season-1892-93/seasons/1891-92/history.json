@@ -1,0 +1,62 @@
+[
+  {
+    "id": "history-league-table-1891-92",
+    "kind": "other",
+    "date": "1892",
+    "clubs": [
+      "sunderland",
+      "preston-north-end",
+      "bolton-wanderers",
+      "aston-villa",
+      "everton",
+      "wolverhampton-wanderers",
+      "burnley",
+      "notts-county",
+      "blackburn-rovers",
+      "derby-county",
+      "accrington",
+      "west-bromwich-albion",
+      "stoke",
+      "darwen"
+    ],
+    "summary": "Final 1891-92 League table (position, club, points): 1 sunderland 42; 2 preston-north-end 37; 3 bolton-wanderers 36; 4 aston-villa 30; 5 everton 28; 6 wolverhampton-wanderers 26; 7 burnley 26; 8 notts-county 26; 9 blackburn-rovers 26; 10 derby-county 24; 11 accrington 20; 12 west-bromwich-albion 18; 13 stoke 14; 14 darwen 11. Champions: Sunderland.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Reference only (D17). Full P/W/D/L/GF/GA in docs/data/league_table_1891-92.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1891-92",
+    "kind": "other",
+    "date": "1892-03-19",
+    "clubs": [
+      "west-bromwich-albion",
+      "aston-villa"
+    ],
+    "summary": "1891-92 FA Cup winners: West Bromwich Albion 3-0 Aston Villa, Kennington Oval, 1892-03-19.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup",
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ],
+    "notes": "Reference only (D17); docs/data/facup_1891-92.csv."
+  },
+  {
+    "id": "history-re-election-1892",
+    "kind": "re-election",
+    "date": "1892",
+    "clubs": [
+      "accrington",
+      "stoke",
+      "darwen",
+      "west-bromwich-albion"
+    ],
+    "summary": "Re-election 1892 (bottom four): Accrington re-elected (7 votes), Stoke re-elected (6 votes), Darwen failed (4 votes) and went to the new Second Division; West Bromwich Albion, FA Cup holders, were spared re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Reference only (D17). Day and place of the May 1892 meeting not found; Stoke's vote is 6 in three tables, 7 in one forum list (docs/data/history/SEASON_1892-93.md, LEAGUE_1892.md)."
+  }
+]

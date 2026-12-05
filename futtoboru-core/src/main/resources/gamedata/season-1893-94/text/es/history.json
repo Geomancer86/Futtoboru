@@ -1,0 +1,50 @@
+{
+  "club": {
+    "bury": {
+      "hook": "Una fusión de equipos de iglesia, profesional desde el principio, que ganó dos títulos de la Lancashire League.",
+      "history": [
+        "El Bury se formó el 24 de abril de 1885 a partir de dos equipos de iglesia y arrendó un terreno en Gigg Lane al conde de Derby. Fue profesional desde el comienzo.",
+        "Directivos del club fueron los principales impulsores de la Lancashire League de 1889. El Bury fue segundo en la primera temporada y campeón en 1890-91 (33 puntos en 20 partidos) y en 1891-92 (40 en 22, perdiendo solo dos). Ganó la Lancashire Cup en 1891-92 e ingresó en la Football League en 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bury_F.C.",
+        "https://www.rsssf.org/tablese/englancashirehist.html"
+      ]
+    },
+    "dundee": {
+      "hook": "Los Dark Blues: East End y Our Boys se fundieron en 1893 para lograr plaza en la Liga.",
+      "history": [
+        "El Dundee se formó en 1893 con la fusión de East End y Our Boys para pedir plaza en la Liga escocesa. Su primer partido de Liga fue un 3-3 con el Rangers en West Craigie Park el 12 de agosto de 1893; jugó en Carolina Port hasta mudarse a Dens Park en 1899.",
+        "Subcampeon en 1902-03 (solo 12 goles encajados, el menor total de un club británico en una temporada completa), 1906-07 y 1908-09, ganó su primer título en 1910, la Copa de Escocia, al batir al Clyde en una final que necesitó dos repeticiones."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dundee_F.C.",
+        "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final"
+      ]
+    },
+    "gainsborough-trinity": {
+      "hook": "Un club recreativo de un vicario que ganó la Midland League en 1890-91.",
+      "history": [
+        "El Trinity Recreationists se formó en 1873 por el vicario de Holy Trinity, el reverendo George Hodgkinson, y se mudó a Northolme en 1884. Ingresó en la Midland League en 1889 y en 1890-91 la ganó con 24 puntos en 18 partidos.",
+        "Fue subcampeón por detrás del Rotherham Town un año después."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "reading": {
+      "hook": "Un club del valle del Támesis que se hizo profesional en 1895 y construyó Elm Park.",
+      "history": [
+        "El Reading se fundó el 25 de diciembre de 1871 en una reunión pública en las Bridge Street Rooms, organizada por Joseph Edward Sydenham. Pasó por el Recreation Ground, el Cricket Ground, Coley Park y el Caversham Cricket Ground.",
+        "Estuvo en la primera División Uno de la Southern League en 1894 y acabó quinto de nueve. Profesional desde 1895, construyó Elm Park, inaugurado el 5 de septiembre de 1896 y su casa durante 102 años.",
+        "En la Southern League se mantuvo en la máxima categoría durante todo el periodo, con un cuarto puesto en 1895-96 y 1899-1900 y un descenso hasta el noveno en 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reading_F.C.",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      ]
+    }
+  }
+}

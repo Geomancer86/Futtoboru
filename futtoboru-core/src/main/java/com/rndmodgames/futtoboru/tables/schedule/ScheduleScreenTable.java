@@ -13,7 +13,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 
 /**
- * The Schedule screen (U-08, U-21 PT-D03): the club's month on the left ({@link MonthView}: fixtures with the
+ * The Fixtures screen (was Schedule + Calendar, QOL2-U4; U-08, U-21 PT-D03): the club's month on the left ({@link MonthView}: fixtures with the
  * competition colour, the club's match days filled, a click picks the day), the legend under it; on the right a card
  * of the upcoming fixtures and the card to arrange a friendly on the picked day. One vertical scroll for the whole
  * screen (no nested pane, so the wheel never goes diagonal, PT-E03).
@@ -25,6 +25,8 @@ public class ScheduleScreenTable extends VisTable {
     private ShellSkin skin;
     private YearMonth month;
     private LocalDate selectedDate;
+    /** QOL2-U4: Month / List toggle, kept for the session */
+    private boolean listMode;
 
     final ArrangeFriendlyTable arrangeFriendlyTable;
     /** QOL-13: the gate book's sort and filter, kept for the session */
@@ -61,14 +63,7 @@ public class ScheduleScreenTable extends VisTable {
         }
         VisTable right = new VisTable();
         right.top();
-        right.add(MonthView.upcomingCard(save, skin, m -> {
-            // BUG-03: a fixture in the list opens its own preview (a played one its result)
-            com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() != null
-                    ? game.getGameEngine().getMainMenuManager() : null;
-            if (menu != null) {
-                menu.showMatchPreview(m);
-            }
-        })).growX().row();
+        right.add(MonthView.upcomingCard(save, skin, this::open)).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
         right.add(GateBookCard.build(save, currentClub, skin, this::rebuild, gateBookView)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
         right.add(GateLeakCard.build(save, currentClub, skin, Futtoboru.randomOf(game), this::rebuild)).growX()
@@ -77,10 +72,27 @@ public class ScheduleScreenTable extends VisTable {
         // U-08/PT-D03: the Schedule and the Calendar share one maintained layout (MonthView.page); the day click here
         // picks a date for the arrange-a-friendly form (no onMatch, so the day takes the click).
         add(MonthView.page(CalendarData.forGame(save, month), month, thisMonth, selectedDate, skin, "calendar_pick_hint",
-                m -> {
+                listMode, list -> {
+                    listMode = list;
+                    rebuild();
+                }, save, m -> {
                     month = m;
                     rebuild();
-                }, this::pick, null, right)).grow();
+                }, this::pick, this::open, right)).grow();
+    }
+
+    /** QOL2-U4: a click on a fixture (the old Calendar's): a played one its result, else its Match Preview (BUG-03) */
+    private void open(com.rndmodgames.futtoboru.data.Match match) {
+        com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() != null
+                ? game.getGameEngine().getMainMenuManager() : null;
+        if (menu == null) {
+            return;
+        }
+        if (Boolean.TRUE.equals(match.getIsPlayed())) {
+            menu.showMatchResult(match);
+        } else {
+            menu.showMatchPreview(match);
+        }
     }
 
     /** a click on a day: the friendly form takes it */

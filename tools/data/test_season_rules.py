@@ -12,6 +12,7 @@ sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import pack_ready  # noqa: E402
 import season_rules as sr  # noqa: E402
+import packcopy  # noqa: E402
 import validate  # noqa: E402
 import validate_staging as vs  # noqa: E402
 
@@ -97,7 +98,7 @@ def test_amateur_dual_club_is_not_a_double_squad():
 @pytest.fixture
 def pack(tmp_path):
     dst = tmp_path / "gamedata"
-    shutil.copytree(ROOT, dst)
+    packcopy.copy_core(ROOT, dst)  # START-89: core only (shipped start-season packs point at core)
     shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
     return dst
 

@@ -57,7 +57,10 @@ class SeasonPackLoadTests extends BaseTest {
         assertEquals("1888-89", data.startSeason());
         assertEquals("1888-89", data.squadOf("preston-north-end").season(), "a club's squad is its start-season one");
         GameData shipped = GameData.loadDefault();
-        assertEquals(List.of("1888-89"), shipped.getStartSeasons(), "core/pack.json startSeasons (D-2 A)");
+        // START-89 (producer 4 Dec, D-2 B for 1889-90): the season-1889-90 pack adds its start season after core's
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94"), shipped.getStartSeasons(),
+                "core + the season-1889-90, season-1892-93 and season-1893-94 startSeasons (PACK-92)");
+        assertEquals("1888-89", shipped.startSeason(), "the default start season stays 1888-89");
     }
 
     @Test
@@ -99,7 +102,11 @@ class SeasonPackLoadTests extends BaseTest {
         String withPack = newCareer(SeasonPackFixture.load());
         assertTrue(shipped.contains("preston-north-end") && shipped.contains("stoke"));
         assertFalse(withPack.contains(SeasonPackFixture.LEAGUE_EDITION));
-        assertEquals(shipped, withPack, "same clubs, squads, competitions and editions in the new 1888-89 game");
+        // PACK-92: the shipped season-1892-93 pack brings the Second Division's competition record (LG-1892a's record,
+        // used by SecondDivision.create when the game forms it in 1892); an 1888-89 game lists it without editions
+        assertTrue(shipped.contains("\nfootball-league-second:\n"), "the record is listed, with no edition");
+        assertEquals(shipped.replace("\nfootball-league-second:\n", "\n"), withPack,
+                "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
     /** A new 1888-89 career managing Preston on {@code data}: its clubs, squads and competitions. */

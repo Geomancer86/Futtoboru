@@ -105,6 +105,11 @@ public class ClubCommittee implements Serializable {
     /** GRD-02: a committee man watches the gate (paid monthly). */
     private boolean gateWatched;
 
+    /** MEANS-01: the football year of the committee's grant for wages, null when none (optional in saves). */
+    private Integer meansGrantYear;
+    /** MEANS-01: the grant, a percentage added to that season's means for wages (optional in saves). */
+    private Integer meansGrantPercent;
+
     public ClubCommittee() {
     }
 
@@ -448,5 +453,21 @@ public class ClubCommittee implements Serializable {
 
     public void setGateWatched(boolean gateWatched) {
         this.gateWatched = gateWatched;
+    }
+
+    public Integer getMeansGrantYear() {
+        return meansGrantYear;
+    }
+
+    public void setMeansGrantYear(Integer meansGrantYear) {
+        this.meansGrantYear = meansGrantYear;
+    }
+
+    public Integer getMeansGrantPercent() {
+        return meansGrantPercent;
+    }
+
+    public void setMeansGrantPercent(Integer meansGrantPercent) {
+        this.meansGrantPercent = meansGrantPercent;
     }
 }

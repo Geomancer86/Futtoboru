@@ -1,0 +1,98 @@
+{
+  "id": "1891-92",
+  "name": "1891-92 Season",
+  "description": "The 1891-92 season, history for a career that starts in 1892-93 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1891-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1891-92",
+      "competition": "football-league",
+      "name": "1891-92 Football League",
+      "participants": [
+        "sunderland",
+        "preston-north-end",
+        "bolton-wanderers",
+        "aston-villa",
+        "everton",
+        "wolverhampton-wanderers",
+        "burnley",
+        "notts-county",
+        "blackburn-rovers",
+        "derby-county",
+        "accrington",
+        "west-bromwich-albion",
+        "stoke",
+        "darwen"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+      ],
+      "notes": "Members from the reference final table (docs/data/league_table_1891-92.csv): the 12 of 1890-91 plus Stoke and Darwen, elected in summer 1891 (docs/data/history/SEASON_1891-92.md); the vote at the annual meeting decides who sits in a running career (SEASON_PACKS design choice 3)."
+    },
+    {
+      "id": "fa-cup-1891-92",
+      "competition": "fa-cup",
+      "name": "1891-92 FA Cup",
+      "participants": [
+        "blackpool",
+        "sheffield-united",
+        "preston-north-end",
+        "middlesbrough-ironopolis",
+        "stoke",
+        "casuals",
+        "nottingham-forest",
+        "newcastle-east-end",
+        "blackburn-rovers",
+        "derby-county",
+        "aston-villa",
+        "sheffield-wednesday",
+        "bolton-wanderers",
+        "bootle",
+        "darwen",
+        "old-westminsters",
+        "west-bromwich-albion",
+        "wolverhampton-wanderers",
+        "crewe-alexandra",
+        "sunderland",
+        "notts-county",
+        "luton-town",
+        "middlesbrough",
+        "accrington",
+        "everton",
+        "burnley",
+        "sunderland-albion",
+        "birmingham-st-georges",
+        "small-heath",
+        "royal-arsenal",
+        "heanor-town",
+        "crusaders"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "placeholder",
+          "notes": "Real entry (SEASON_1891-92.md): the 32 clubs of round 1 were the 14 League clubs + 8 bye clubs (Forest, The Wednesday, Middlesbrough, Royal Arsenal, Bootle, Crusaders, Sunderland Albion, Birmingham St George's) + 10 qualifiers, so 22 exempt. Which previous-run round earned the exemption is not sourced: placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 4 is a placeholder (facup_1891-92.csv holds the proper rounds only; SEASON_1891-92.md says 160 clubs entered). Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3 (quarter-finals), SF, F. Five R1 ties and one R2 tie were declared void and replayed a week later (reference CSV)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1891-92.csv (reference, D17)."
+    }
+  ]
+}

@@ -202,6 +202,45 @@ public class DatabaseLoader {
 
     }
 
+    /** START-89: the start season the next build uses (a declared {@code startSeasons} id); null = the default. */
+    private String startSeasonChoice;
+
+    /**
+     * START-89: the start season of the next build ({@link #rebuild()}, {@link #load}): a season of {@code pack.json}
+     * {@code startSeasons} (New Game's season step, or the season a loaded save started in); null or an unknown id =
+     * the first declared one (1888-89). Call before the build, like {@link #setRandom}.
+     */
+    public static synchronized void chooseStartSeason(String seasonDataId) {
+        holder().startSeasonChoice = seasonDataId;
+    }
+
+    /** START-89: the start season the database was (or will be) built for: its start state's season data id */
+    public String getStartSeason() {
+        return gameData != null ? gameData.startSeason() : startSeasonChoice;
+    }
+
+    /**
+     * START-89: the declared start season a game that started on {@code gameStart} was built from: the one with the
+     * latest {@code season.json} start on or before it (an August start begins after its season's April start), or
+     * null when none (the default then).
+     */
+    public static String startSeasonOf(GameData data, java.time.LocalDateTime gameStart) {
+        if (data == null || gameStart == null) {
+            return null;
+        }
+        String best = null;
+        LocalDateTime bestStart = null;
+        for (String id : data.startableSeasons()) {
+            DataRecord r = data.get(GameData.SEASON, id);
+            LocalDateTime start = r == null || r.str("start") == null ? null : LocalDateTime.parse(r.str("start"));
+            if (start != null && !start.isAfter(gameStart) && (bestStart == null || start.isAfter(bestStart))) {
+                best = id;
+                bestStart = start;
+            }
+        }
+        return best;
+    }
+
     /**
      * The game's database, built from the default game data on first use.
      *
@@ -371,6 +410,7 @@ public class DatabaseLoader {
 
         clear();
         gameData = data;
+        data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
         press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
@@ -755,7 +795,7 @@ public class DatabaseLoader {
             stadium.setDataId(g.id());
             stadium.setName(g.str("name"));
             stadium.setBuiltYear(g.integer("opened"));
-            stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
+            stadium.setCapacity(capacityOf(data, g, startYear));
             stadium.setValue(g.decimal("value"));
             stadium.setDescription(g.str("description"));
             stadium.setUrlSource(g.first("sources"));
@@ -764,6 +804,21 @@ public class DatabaseLoader {
             stadium.setAnnualRent(g.decimal("annualRent"));
             groundsByDataId.put(g.id(), stadium);
         }
+    }
+
+    /**
+     * GRD-01: a ground's capacity in the start season; START-89: a ground the data gives none (capacity is optional)
+     * holds {@code finances/rules.json} {@code default-ground-capacity} (placeholder), so no reader of
+     * {@code Stadium.getCapacity()} meets a null.
+     */
+    private static Integer capacityOf(GameData data, DataRecord ground, int startYear) {
+        Integer capacity = com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
+        if (capacity != null) {
+            return capacity;
+        }
+        DataRecord rule = data.get(GameData.FINANCE_RULE,
+                com.rndmodgames.futtoboru.engine.finances.FinanceRules.DEFAULT_GROUND_CAPACITY);
+        return rule != null && rule.has("value") ? rule.decimal("value").intValue() : 10_000;
     }
 
     /** GRD-01: the start year of the start season (the year of its start date); 1888 when the pack names none */
@@ -800,7 +855,8 @@ public class DatabaseLoader {
                 contractBands.put(startYear, bands);
             }
             List<com.rndmodgames.futtoboru.data.ClubEconomy> economy = loadEconomies(data, r.id());
-            if (!economy.isEmpty() || r.id().equals(start)) {
+            // START-1892: a start season without its own economy keeps the latest earlier one (as wage bands do)
+            if (!economy.isEmpty() || (r.id().equals(start) && economies.floorEntry(startYear) == null)) {
                 economies.put(startYear, economy);
             }
             if (!r.id().equals(start)) {
@@ -860,6 +916,7 @@ public class DatabaseLoader {
             laterSquadSeasons.add(season);
 
             loadSquads(data, season, dataIds, rng, startYear, leagueClubs, null, season.getStartDate());
+            loadFreeAgents(r, season, rng);
 
             // Editions of this season (participants by runtime club id)
             Map<CompetitionEdition, Competition> editions = new LinkedHashMap<>();
@@ -955,6 +1012,18 @@ public class DatabaseLoader {
         return out;
     }
 
+    /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
+    public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
+        if (!rating.continuous()) {
+            return com.rndmodgames.futtoboru.data.RatingBasis.hand();
+        }
+        GameData.Evidence ev = rating.evidence();
+        return new com.rndmodgames.futtoboru.data.RatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.Kind.EVIDENCE,
+                rating.r(), rating.confidence(), ev == null ? null : ev.leagueApps(),
+                ev == null ? null : ev.leagueGoals(), ev == null ? null : ev.cupApps(), ev == null ? null : ev.caps(),
+                ev != null && ev.captain());
+    }
+
     /**
      * GD-PACK2: false when the man's moves involve {@code club} but he is registered for the other club on {@code day}
      * (no moves, or a squad of a third club: true).
@@ -984,6 +1053,54 @@ public class DatabaseLoader {
                 int startYear = com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.firstSeason(
                         f.founded().toLocalDate(), f.countryDataId());
                 loadSquads(data, season, dataIds, rng, startYear, only, only, f.founded());
+            }
+            loadFoundedBeforeStart(data, season, dataIds, rng);
+        }
+    }
+
+    /**
+     * START-1892 (the Scotland gap): a league founded on or before the start day whose founders have no squad in the
+     * start season (the Scottish League in an 1892-93 start) gets them from the latest earlier season that lists
+     * them, as of the start day, so LeagueFoundingDay.atStart can found it. After every start id; an 1888-89 start
+     * has no such league, so its ids never move.
+     */
+    private void loadFoundedBeforeStart(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
+        int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(start.getStartDate())
+                .getStartYear();
+        for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
+            if (f.founded().isAfter(start.getStartDate())) {
+                continue;
+            }
+            Set<String> missing = new java.util.LinkedHashSet<>();
+            for (String id : f.founders()) {
+                if (!clubsByDataId.containsKey(canonical(GameData.CLUB, id))) {
+                    missing.add(id);
+                }
+            }
+            List<DataRecord> earlier = new ArrayList<>(data.all(GameData.SEASON));
+            java.util.Collections.reverse(earlier);
+            for (DataRecord r : earlier) {
+                if (missing.isEmpty()) {
+                    break;
+                }
+                if (r.id().equals(start.getDataId())
+                        || LocalDateTime.parse(r.str("start")).isAfter(start.getStartDate())) {
+                    continue;
+                }
+                Set<String> here = new HashSet<>();
+                for (DataRecord sq : data.records("squad", r.id())) {
+                    if (missing.contains(sq.ref("club"))) {
+                        here.add(sq.ref("club"));
+                    }
+                }
+                if (here.isEmpty()) {
+                    continue;
+                }
+                Season source = new Season(); // the squads' own season, only to read them (never a season of play)
+                source.setDataId(r.id());
+                source.setClubs(new ArrayList<>());
+                loadSquads(data, source, dataIds, rng, startYear, here, here, start.getStartDate());
+                missing.removeAll(here);
             }
         }
     }
@@ -1044,7 +1161,7 @@ public class DatabaseLoader {
                 stadium.setDataId(g.id());
                 stadium.setName(g.str("name"));
                 stadium.setBuiltYear(g.integer("opened"));
-                stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
+                stadium.setCapacity(capacityOf(data, g, startYear));
                 stadium.setValue(g.decimal("value"));
                 stadium.setDescription(g.str("description"));
                 stadium.setUrlSource(g.first("sources"));
@@ -1069,6 +1186,10 @@ public class DatabaseLoader {
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
             Map<Player, String> placeholders = new LinkedHashMap<>();
+            // RAT-E5 (D62): a squad with any evidence-scored entry (R) gives its unrated men the c = 0 prior, not the coin
+            boolean evidencePack = ratings.values().stream().anyMatch(x -> x.r() != null);
+            Map<Player, String> priorMen = new LinkedHashMap<>();
+            Map<Player, String> ratedMen = new LinkedHashMap<>();
             for (String personId : sq.refs("players")) {
                 // GD-PACK2: a man with a sourced move is registered for the `from` club until its date, then `to`:
                 // on the start date only that club's squad holds him (the later date moves him, SquadMoves)
@@ -1083,11 +1204,25 @@ public class DatabaseLoader {
                 Player player = createPlayer(person, club, start, dataIds, rng, startYear, band);
                 player.setPosition(positions.get(personId));
                 GameData.SquadRating rating = ratings.get(personId);
-                if (rating != null) {
+                if (rating != null && rating.continuous()) {
+                    // RAT-E4 (D62): scored from evidence, R drives the attributes (age step from a full birth date)
+                    DataRecord personRecord = data.get(GameData.PERSON, personId);
+                    com.rndmodgames.futtoboru.system.generators.RatingProfile.applyContinuous(player,
+                            player.getPosition(), rating.r(),
+                            com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
+                                    personRecord == null ? null : personRecord.str("born"), startYear),
+                            rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
+                } else if (rating != null) {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
-                if (rating == null && leagueClubs.contains(club.getDataId())
+                if (rating != null) {
+                    ratedMen.put(player, personId);
+                    player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
+                }
+                if (rating == null && evidencePack) {
+                    priorMen.put(player, personId); // RAT-E5: the c = 0 prior, once positions are filled
+                } else if (rating == null && leagueClubs.contains(club.getDataId())
                         && !"off".equals(System.getProperty("futtoboru.ratings"))) {
                     placeholders.put(player, personId);
                 }
@@ -1112,6 +1247,36 @@ public class DatabaseLoader {
                 }
                 if (footballIq.containsKey(e.getValue())) {
                     p.setFootballIq(footballIq.get(e.getValue()).floatValue());
+                }
+            }
+            if (!priorMen.isEmpty()) {
+                // RAT-E5: club-and-position reserve level from the club's men with evidence (confidence >= 0.5)
+                Map<com.rndmodgames.futtoboru.data.Position, List<Double>> lineR = new java.util.HashMap<>();
+                for (Map.Entry<Player, String> re : ratedMen.entrySet()) {
+                    Player p = re.getKey();
+                    GameData.SquadRating sr = ratings.get(re.getValue());
+                    if (sr != null && sr.r() != null && sr.confidence() != null && sr.confidence() >= 0.5
+                            && p.getPosition() != null) {
+                        lineR.computeIfAbsent(p.getPosition(), k -> new ArrayList<>()).add(sr.r());
+                    }
+                }
+                boolean amateur = com.rndmodgames.futtoboru.data.ContractBand.AMATEUR.equals(band.getStanding());
+                for (Map.Entry<Player, String> e : priorMen.entrySet()) {
+                    Player p = e.getKey();
+                    double r = com.rndmodgames.futtoboru.system.generators.RatingProfile.priorR(
+                            lineR.get(p.getPosition()), amateur);
+                    p.setRatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.prior(r));
+                    DataRecord personRecord = data.get(GameData.PERSON, e.getValue());
+                    com.rndmodgames.futtoboru.system.generators.RatingProfile.applyContinuous(p, p.getPosition(), r,
+                            com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
+                                    personRecord == null ? null : personRecord.str("born"), startYear),
+                            java.util.Collections.emptyList(), rng.fork("player:" + p.getId()).fork("rating"));
+                    if (dribbling.containsKey(e.getValue())) {
+                        p.setDribbling(dribbling.get(e.getValue()).floatValue());
+                    }
+                    if (footballIq.containsKey(e.getValue())) {
+                        p.setFootballIq(footballIq.get(e.getValue()).floatValue());
+                    }
                 }
             }
             if (filled > 0) {
@@ -1140,6 +1305,32 @@ public class DatabaseLoader {
                     + " they play as separate copies until the data review (docs/data/REVIEW_1888-89.md)");
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + season.getClubs().size() + " SEASON CLUBS");
+    }
+
+    /**
+     * START-89b: the men a start season lists as free on its first day (released at the retained lists): players
+     * with generated attributes, the slot the free pool is shortest of and the tier 2-3 band of an unrated man; no
+     * club and no contract. {@code NewCareerBuilder} puts them among the game's free agents.
+     */
+    private void loadFreeAgents(DataRecord seasonRecord, Season season, RandomSource rng) {
+        for (String personId : seasonRecord.refs("freeAgents")) {
+            Person person = personsByDataId.get(personId);
+            if (person == null || !squadListed.add(personId)) {
+                continue; // unknown man, or one a squad already holds
+            }
+            Player player = new Player();
+            player.setId(person.getId());
+            player.setPerson(person);
+            RandomSource playerRng = rng.fork("player:" + person.getId());
+            new PlayerAttributeGenerator().generatePlayerAttributes(player, person, season.getStartDate(),
+                    playerRng.fork("attributes"));
+            season.getFreeAgents().add(player);
+        }
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(season.getFreeAgents());
+        for (Player p : season.getFreeAgents()) {
+            com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
+                    rng.fork("player:" + p.getId()).fork("placeholder"));
+        }
     }
 
     private Person copyOf(Person canonical, long runtimeId) {

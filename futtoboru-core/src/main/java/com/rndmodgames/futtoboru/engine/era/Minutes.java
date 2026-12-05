@@ -98,7 +98,7 @@ public final class Minutes {
             return sent;
         }
         boolean living = Meetings.living(game);
-        for (Body body : data.bodies()) {
+        for (Body body : data.meetingBodies()) {
             if (!today.equals(body.meeting(today.getYear())) || today.isBefore(body.from())) {
                 continue;
             }

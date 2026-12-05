@@ -165,6 +165,30 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** CAREER-07 (D46): the manager step's background pick shows words and stars for each choice and still fits */
+    @Test
+    void backgroundPickShowsWordsAndStarsAndFits() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            screen.buildStepNow(NewCareerScreen.MANAGER, true);
+            assertEquals(0, screen.backgroundBox().getSelectedIndex(), "clerk is the default");
+            for (int[] size : SIZES) {
+                screen.buildStepNow(NewCareerScreen.MANAGER, true);
+                assertEquals(5, screen.backgroundBox().getItems().size);
+                for (int i = 0; i < 5; i++) {
+                    screen.backgroundBox().setSelectedIndex(i);
+                    String text = screen.backgroundInfo().getText().toString();
+                    String where = size[0] + "x" + size[1] + " background " + i;
+                    assertTrue(text.contains("stars)"), where + ": " + text);
+                    assertTrue(text.contains("\n"), where);
+                    assertFits(screen.stage(), size, where, true);
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
     /** ALL-01f2 (D46): the club step tags the clubs the Alliance will ask, with a why line, and the cards still fit */
     @Test
     void combinationClubsCarryATagAndAWhyLine() {
@@ -203,6 +227,169 @@ class NewCareerScreenLayoutTest extends BaseTest {
             }
         } finally {
             screen.dispose();
+        }
+    }
+
+    /**
+     * START-89: the season step offers 1888-89 and 1889-90 (two cards that fit at 1280x720 and 2560x1440); picking
+     * 1889-90 builds its world, so the club step lists that season's clubs (Preston first among them) and still fits.
+     */
+    @Test
+    void seasonStepOffers1889AndItsClubsFit() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            List<String> ids = new ArrayList<>();
+            for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
+                ids.add(o.season().getDataId());
+            }
+            assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94"), ids); // PACK-92
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(0, false);
+                String where = size[0] + "x" + size[1] + " season step";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertEquals(4, grid.getChildren().size, where + ": a card per start season");
+            }
+            screen.pickSeasonAt(1);
+            assertEquals("1889-90", screen.choices().season().getDataId());
+            assertEquals("1889-90", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+            assertNotNull(screen.choices().season().getSeasonScripts(), "the picked season is the built one");
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step 1889-90";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertNotNull(grid.findActor("club:preston-north-end"), where + ": Preston can be picked");
+            }
+            screen.pickSeasonAt(2); // PACK-92: 1892-93, two divisions of clubs on the club step
+            assertEquals("1892-93", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step 1892-93";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                assertNotNull(grid.findActor("club:sunderland"), where + ": Sunderland can be picked");
+            }
+            screen.pickSeasonAt(0); // the next test meets the default world again
+            assertEquals("1888-89", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /**
+     * CARRY-89b: the 1889-90 card carries "Fresh start", "Carry on my 1888-89 career" and the why line inside the card;
+     * the save picker (one 1888-89 save, then none) fits at 1280x720 and 2560x1440 with its rows inside the window.
+     */
+    @Test
+    void carryOnChoiceAndSavePickerFit() throws java.io.IOException {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        java.io.File previous = com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder();
+        java.io.File folder = java.nio.file.Files.createTempDirectory("futtoboru-carry-layout").toFile();
+        try {
+            int index = 1; // PACK-92: 1892-93 and 1893-94 follow on the season step
+            assertEquals("1889-90", screen.seasonOptions().get(index).season().getDataId());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(0, false);
+                String where = size[0] + "x" + size[1] + " season step";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group card = (Group) ((Group) screen.stage().getRoot().findActor("card-grid")).getChildren().get(index);
+                for (String name : new String[] { "carry-fresh", "carry-on", "carry-why" }) {
+                    Actor a = card.findActor(name);
+                    assertNotNull(a, where + ": " + name);
+                    assertTrue(a.getWidth() > 0f && a.getHeight() > 0f, where + ": " + name + " laid out");
+                    assertTrue(left(a) >= left(card) - EPS && left(a) + a.getWidth() <= left(card) + card.getWidth() + EPS,
+                            where + ": " + name + " inside its card");
+                    float bottom = a.localToStageCoordinates(new Vector2(0, 0)).y;
+                    float cardBottom = card.localToStageCoordinates(new Vector2(0, 0)).y;
+                    assertTrue(bottom >= cardBottom - EPS, where + ": " + name + " below its card");
+                }
+                com.badlogic.gdx.scenes.scene2d.ui.Label why = card.findActor("carry-why");
+                assertTrue(why.getText().toString().contains("1888-89") && why.getText().toString().contains("1889-90"),
+                        why.getText().toString());
+            }
+
+            com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(folder);
+            java.io.File saves = com.rndmodgames.futtoboru.system.SaveLoadSystem.getSavesFolder();
+            assertTrue(saves.mkdirs());
+            for (boolean withSave : new boolean[] { true, false }) {
+                java.io.File file = new java.io.File(saves, "autumn.json");
+                if (withSave) {
+                    try (java.io.InputStream raw = getClass().getClassLoader()
+                            .getResourceAsStream("saves/v0.6.1_1888-89_autumn.json.gz");
+                            java.io.InputStream in = new java.util.zip.GZIPInputStream(raw)) {
+                        java.nio.file.Files.write(file.toPath(), in.readAllBytes());
+                    }
+                } else {
+                    assertTrue(file.delete());
+                }
+                CarryOverSavePicker picker = screen.carryOnPicker(index, stage());
+                try {
+                    assertEquals(withSave ? 1 : 0, picker.saves().size());
+                    for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                        String where = size[0] + "x" + size[1] + " picker " + (withSave ? "one save" : "empty");
+                        assertPickerFits(picker.stage(), size, where);
+                        Actor row = picker.stage().getRoot().findActor("carry-save-0");
+                        assertEquals(withSave, row != null, where + ": the save's row");
+                        assertEquals(!withSave, picker.stage().getRoot().findActor("carry-empty") != null,
+                                where + ": the empty line");
+                        assertNotNull(picker.stage().getRoot().findActor("carry-go"), where);
+                        assertNotNull(picker.stage().getRoot().findActor("carry-back"), where);
+                    }
+                } finally {
+                    picker.dispose();
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(previous);
+            for (java.io.File f : java.util.Objects.requireNonNull(folder.listFiles())) {
+                for (java.io.File g : java.util.Objects.requireNonNull(f.listFiles())) {
+                    g.delete();
+                }
+                f.delete();
+            }
+            folder.delete();
+            screen.dispose();
+        }
+    }
+
+    /** the picker at this size: nothing scrolls sideways, every actor of the root inside the window */
+    private static void assertPickerFits(Stage stage, int[] size, String where) {
+        stage.getViewport().update(size[0], size[1], true);
+        for (int i = 0; i < 6; i++) {
+            validate(stage.getRoot());
+        }
+        ScrollPane overflow = null;
+        for (Actor child : stage.getRoot().getChildren()) {
+            if (child instanceof ScrollPane) {
+                overflow = (ScrollPane) child;
+            }
+        }
+        assertNotNull(overflow, where);
+        assertEquals(0f, overflow.getMaxX(), EPS, where + ": the screen scrolls sideways");
+        List<Actor> all = new ArrayList<>();
+        collectAll(overflow.getActor(), all);
+        for (Actor a : all) {
+            if (a.isVisible() && a.getWidth() > 0f) {
+                assertTrue(left(a) >= -EPS && left(a) + a.getWidth() <= size[0] + EPS,
+                        where + ": " + a + " " + left(a) + ".." + (left(a) + a.getWidth()));
+            }
+        }
+    }
+
+    private static void collectAll(Actor actor, List<Actor> out) {
+        out.add(actor);
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collectAll(child, out);
+            }
         }
     }
 

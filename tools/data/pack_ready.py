@@ -35,6 +35,21 @@ def _json(path: Path, default):
         return default
 
 
+def loaded(core_root: Path, fname: str) -> list:
+    """PACK-92 (D68): the rows of `fname` in every pack the game loads (gamedata/index.txt, core first): a season pack's
+    clubs, grounds and men are in the game as much as core's. Without an index, core only."""
+    index = core_root / "index.txt"
+    names = ["core"]
+    if index.exists():
+        names = [l.strip() for l in index.read_text(encoding="utf-8").splitlines()
+                 if l.strip() and not l.lstrip().startswith("#")] or names
+    out = []
+    for n in names:
+        rows = _json(core_root / n / fname, [])
+        out += rows if isinstance(rows, list) else []
+    return out
+
+
 def _csv(path: Path) -> list[dict]:
     try:
         with path.open(encoding="utf-8", newline="") as f:
@@ -190,7 +205,7 @@ def wartime_report(season: str, staging: Path, core_root: Path) -> dict:
     for f in sorted(data.glob(f"wartime_tables_{season}.csv")):
         for r in _csv(f):
             tables.setdefault(r.get("tournament", ""), []).append(r)
-    core_clubs = {c.get("id") for c in _json(core / "clubs.json", []) if isinstance(c, dict)}
+    core_clubs = {c.get("id") for c in loaded(core_root, "clubs.json") if isinstance(c, dict)}
     stg_clubs = {c.get("id") for c in _json(staging / "clubs.json", []) if isinstance(c, dict)}
     members: list[str] = []
     for e in editions:
@@ -270,7 +285,7 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
     rep["members"] = members
 
     # clubs: core, staging
-    core_clubs = {c.get("id") for c in _json(core / "clubs.json", []) if isinstance(c, dict)}
+    core_clubs = {c.get("id") for c in loaded(core_root, "clubs.json") if isinstance(c, dict)}
     stg_clubs = {c.get("id") for c in _json(staging / "clubs.json", []) if isinstance(c, dict)}
     rep["missing_in_core"] = sorted(c for c in members if c not in core_clubs)
     unknown = [c for c in rep["missing_in_core"] if c not in stg_clubs]
@@ -321,7 +336,7 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
     if squads is None:
         squads = _json(core / "seasons" / season / "squads.json", [])
     by_club = {s.get("club"): s for s in squads if isinstance(s, dict)}
-    people = {p.get("id"): p for p in _json(core / "people.json", []) + _json(staging / "people.json", [])
+    people = {p.get("id"): p for p in loaded(core_root, "people.json") + _json(staging / "people.json", [])
               if isinstance(p, dict)}
 
     def sourced(pid) -> bool:

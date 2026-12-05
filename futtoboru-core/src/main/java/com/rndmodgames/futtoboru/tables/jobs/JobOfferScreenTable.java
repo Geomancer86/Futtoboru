@@ -9,8 +9,6 @@ import java.util.List;
 import java.util.Locale;
 
 import com.badlogic.gdx.Game;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -20,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.jobs.CommitteeReaction;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -42,6 +41,14 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class JobOfferScreenTable extends VisTable {
 
     private static final int COLUMNS = 6;
+    /** CAREER-03: widget names (headless tests find the answers by them) */
+    public static final String NAME_ACCEPT = "offer.accept";
+    public static final String NAME_DECLINE = "offer.decline";
+    public static final String NAME_TIME = "offer.askTime";
+    public static final String NAME_WHY = "offer.why";
+    /** CAREER-06: the committee's reaction line, and the button that shows it the letter */
+    public static final String NAME_REACTION = "offer.reaction";
+    public static final String NAME_SHOW = "offer.showCommittee";
     static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("dd MMM yyyy", Locale.ENGLISH);
 
     Game game;
@@ -92,9 +99,10 @@ public class JobOfferScreenTable extends VisTable {
 
         List<JobOffer> offers = jobManager.getPlayerOffers(currentGame.getOwner());
         if (offers.isEmpty()) {
-            offersListTable.row();
-            offersListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_offers"), "text.secondary")).left()
-                    .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+            com.rndmodgames.futtoboru.ui.EmptyState.into(offersListTable, new com.rndmodgames.futtoboru.ui.EmptyState(
+                    LanguageModLoader.getValue("jobs_no_offers"), LanguageModLoader.getValue("jobs_no_offers_why"),
+                    menuManager == null ? null : LanguageModLoader.getValue("job_board"),
+                    () -> menuManager.openMenuEntry(GameScreenId.JOB_BOARD)));
             return;
         }
 
@@ -121,11 +129,39 @@ public class JobOfferScreenTable extends VisTable {
                     offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
                             : LanguageModLoader.getValue("not_available"));
 
+            if (offer.isApproach()) {
+                // CAREER-03: the club wrote to him; they say why
+                card.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)
+                        .left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                VisLabel why = Cards.prose(JobManager.approachWhy(offer), "text.primary");
+                why.setName(NAME_WHY);
+                card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+                // CAREER-06: how his own committee took it, and why (words and stars)
+                String reaction = CommitteeReaction.reactionWhy(currentGame, offer);
+                if (!reaction.isEmpty()) {
+                    VisLabel line = Cards.prose(CommitteeReaction.reactionHeadline(offer)
+                            + " " + reaction, "text.primary");
+                    line.setName(NAME_REACTION);
+                    card.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                }
+            }
             VisTable buttonsTable = new VisTable(true);
-            buttonsTable.add(button("jobs_reject", null, () -> {
+            buttonsTable.add(button(offer.isApproach() ? "approach_decline" : "jobs_reject", null, () -> {
                 jobManager.rejectOffer(offer);
                 updateDynamicComponents();
-            }));
+            }, NAME_DECLINE));
+            if (offer.isApproach() && !offer.isTimeAsked()) {
+                buttonsTable.add(button("approach_ask_time", null, () -> {
+                    jobManager.askForTime(offer);
+                    updateDynamicComponents();
+                }, NAME_TIME));
+            }
+            if (offer.isApproach() && !offer.isShown() && currentGame.getCurrentClub() != null) {
+                buttonsTable.add(button("career06_show", null, () -> {
+                    jobManager.showToCommittee(offer);
+                    updateDynamicComponents();
+                }, NAME_SHOW));
+            }
             if (offer.canNegotiate(gameDate)) {
                 buttonsTable.add(button("jobs_negotiate", null, () -> {
                     if (menuManager != null) {
@@ -134,7 +170,7 @@ public class JobOfferScreenTable extends VisTable {
                     }
                 }));
             }
-            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"),() -> accept(offer, club, profession)));
+            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"), () -> accept(offer, club, profession), NAME_ACCEPT));
             card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm")).row();
 
             offersListTable.row();
@@ -160,17 +196,20 @@ public class JobOfferScreenTable extends VisTable {
 
     /** a button; {@code style} "blue" for the primary action (the walker gives it the theme's primary face) */
     private VisTextButton button(String labelKey, String style, Runnable action) {
+        return button(labelKey, style, action, null);
+    }
+
+    private VisTextButton button(String labelKey, String style, Runnable action, String name) {
         VisTextButton button = style == null ? new VisTextButton(LanguageModLoader.getValue(labelKey))
                 : new VisTextButton(LanguageModLoader.getValue(labelKey), style);
-        button.addCaptureListener(new InputListener() {
+        if (name != null) {
+            button.setName(name);
+        }
+        // one answer per click (D46: the change event is what keyboard and headless tests fire)
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int b) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int b) {
-                if (button.isPressed() && jobManager != null) {
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (jobManager != null) {
                     action.run();
                 }
             }

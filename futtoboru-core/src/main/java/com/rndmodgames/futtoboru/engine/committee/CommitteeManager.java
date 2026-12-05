@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
@@ -116,6 +117,8 @@ public final class CommitteeManager {
         if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
             return;
         }
+        SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
+        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff); // CAREER-12: retirements, succession
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null) {
@@ -137,7 +140,24 @@ public final class CommitteeManager {
             // a new secretary starts afresh
             c.setSecretaryId(holder);
             c.setSecretarySince(holder != null ? today : null);
-            c.setConfidence(START_CONFIDENCE);
+            // CAREER-07: the player's background is the committee's first impression of him
+            // (CAREER-07, D31: the same for an AI club's secretary)
+            Person man = null;
+            if (holder != null) {
+                Person owner = game.getOwner();
+                if (owner != null && holder.equals(owner.getId())) {
+                    man = owner;
+                } else {
+                    for (Person p : game.getAllPersons()) {
+                        if (holder.equals(p.getId())) {
+                            man = p;
+                            break;
+                        }
+                    }
+                }
+            }
+            // CAREER-12: a successful predecessor leaves his successor a little goodwill (once, at his first day)
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() + man.getLegacyTrust() : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }
@@ -733,7 +753,7 @@ public final class CommitteeManager {
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());
         }
-        SecretaryFame.move(secretary, -SecretaryFame.DISMISSED_DROP); // CAREER-01
+        SecretaryFame.dismissed(secretary, footballYear(today)); // CAREER-01/02
         if (ours) {
             com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
         }
@@ -820,8 +840,12 @@ public final class CommitteeManager {
                 cup = tally[0] > 0 ? (tally[1] >= c.getCupTiesExpected() ? 1 : -1) : 0;
             }
             int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
-            int fame = SecretaryFame.move(judged, SecretaryFame.seasonDelta(fplace, c.getTargetPosition(), cup,
+            int fame = SecretaryFame.applySeason(judged, year, SecretaryFame.season(fplace, c.getTargetPosition(), cup,
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
+            if (!ours) {
+                // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, today.toLocalDate());
+            }
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
                         .append('\n');
@@ -851,6 +875,11 @@ public final class CommitteeManager {
 
     /** The expectations, one line each, in the game language. */
     public static List<String> expectationLines(SaveGame game, ClubCommittee c, Club club) {
+        return expectationLines(game, c, club, c == null ? null : c.getStartBalance());
+    }
+
+    /** QOL2-U3: the same, the balance line naming {@code shownBalance} (the club's live balance on the screen). */
+    public static List<String> expectationLines(SaveGame game, ClubCommittee c, Club club, BigDecimal shownBalance) {
         List<String> lines = new ArrayList<>();
         if (c == null || c.getSeasonYear() == null) {
             return lines;
@@ -865,7 +894,7 @@ public final class CommitteeManager {
                     league != null ? league.getName() : ""));
         }
         lines.add(LanguageModLoader.format(c.isKeepBalancePositive() ? "committee_exp_balance_positive"
-                : "committee_exp_balance_debt", Money.format(c.getStartBalance())));
+                : "committee_exp_balance_debt", Money.format(shownBalance)));
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
         }
@@ -1011,7 +1040,7 @@ public final class CommitteeManager {
         }
     }
 
-    static Person person(SaveGame game, Long id) {
+    public static Person person(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }

@@ -42,17 +42,21 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.CountryOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.Difficulty;
+import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -104,6 +108,10 @@ public class NewCareerScreen implements Screen {
     private List<CountryOption> countries = new ArrayList<>();
     private SavedManager selectedManager;
     private boolean creatingManager;
+    /** CAREER-07: the background pick of the manager form (its ids in order) and the words under it */
+    private final com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+    private final List<String> backgroundIds = new ArrayList<>();
+    private Label backgroundInfo;
     private boolean unattached;
     /** the furthest step shown: the summary's background and club appear once "Your start" was reached */
     private int reached = SEASON;
@@ -127,6 +135,10 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
+    private ShellChoice difficultyChoice;
+    private Label difficultyWhy;
+    private VisTable difficultyTable;
     // DESK-PRESET: the desk preset dial of the Your start step and its why line
     private Label deskWhy;
     /** START-AUG: the start choice's why line */
@@ -219,6 +231,24 @@ public class NewCareerScreen implements Screen {
 
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
+        // START-89: a start season the database is not built for builds its world now (its clubs for the next steps)
+        Season built = builder.useSeason(season);
+        if (built != season) {
+            for (int i = 0; i < seasons.size(); i++) {
+                SeasonOption o = seasons.get(i);
+                if (o.season() == season) {
+                    seasons.set(i, new SeasonOption(built, o.name(), o.description(), o.startDate(), o.urlSource(),
+                            o.countries(), o.research()));
+                }
+            }
+            Profession p = choices.profession();
+            if (p != null && p.getDataId() != null) {
+                Profession fresh = game.getSession().database().getProfessionByDataId(p.getDataId());
+                choices.profession(fresh != null ? fresh : p);
+            }
+            choices.club(null);
+        }
+        season = built;
         choices.season(season);
         countries = builder.countries(season);
         List<Country> selected = new ArrayList<>();
@@ -375,6 +405,7 @@ public class NewCareerScreen implements Screen {
                 refresh();
             });
             card.top().left();
+            card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
             VisTable head = new VisTable();
             head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
             Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
@@ -408,6 +439,15 @@ public class NewCareerScreen implements Screen {
                     card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
                 }
             }
+            // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
+            int[] shape = builder.leagueShape(option.season());
+            if (shape[0] > 0) {
+                Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
+                        Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
+                league.setName("season-league");
+                league.setWrap(true);
+                card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
+            }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {
                 line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
@@ -417,7 +457,8 @@ public class NewCareerScreen implements Screen {
                         .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
             }
             card.add().expandY().row();
-            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
+            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm")).row();
+            carryOnChoice(card, option);
             grid.addActor(card);
         }
         content.add(grid).growX().left();
@@ -492,6 +533,7 @@ public class NewCareerScreen implements Screen {
         form.add(new WrapLabel(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
         placeOfBirth.setBoxWidth(fieldWidth);
         form.add(placeOfBirth).colspan(2).minWidth(UiTheme.space("none")).padBottom(UiTheme.space("md")).row();
+        addBackgroundPick(form, fieldWidth);
 
         TextButton create = new VisTextButton(text("create_manager"));
         create.addListener(changed(this::createManager));
@@ -507,6 +549,57 @@ public class NewCareerScreen implements Screen {
         form.add(formErrors).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
                 .padTop(UiTheme.space("sm")).row();
         return form;
+    }
+
+    /** CAREER-07: the five backgrounds as a pick (default clerk) with the era line and the effects in words and stars */
+    private void addBackgroundPick(VisTable form, float fieldWidth) {
+        form.add(new WrapLabel(text("career_background"), skin.smallDimStyle)).colspan(2).row();
+        String keep = selectedBackgroundId();
+        backgroundIds.clear();
+        com.badlogic.gdx.utils.Array<String> names = new com.badlogic.gdx.utils.Array<>();
+        for (Backgrounds.Background b : Backgrounds.all()) {
+            backgroundIds.add(b.id());
+            names.add(Backgrounds.name(b));
+        }
+        for (com.badlogic.gdx.scenes.scene2d.EventListener l : backgroundBox.getListeners()) {
+            if (l instanceof com.badlogic.gdx.scenes.scene2d.utils.ChangeListener) {
+                backgroundBox.removeListener(l);
+            }
+        }
+        backgroundBox.setItems(names);
+        int index = backgroundIds.indexOf(keep);
+        backgroundBox.setSelectedIndex(Math.max(0, index));
+        backgroundBox.setName("background-box");
+        backgroundInfo = new WrapLabel("", skin.smallDimStyle);
+        backgroundInfo.setWrap(true);
+        backgroundBox.addListener(changed(this::showBackground));
+        showBackground();
+        form.add(backgroundBox).colspan(2).left().width(fieldWidth).padBottom(UiTheme.space("xs")).row();
+        form.add(backgroundInfo).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
+                .padBottom(UiTheme.space("md")).row();
+    }
+
+    private String selectedBackgroundId() {
+        int i = backgroundBox.getSelectedIndex();
+        return i >= 0 && i < backgroundIds.size() ? backgroundIds.get(i) : Backgrounds.DEFAULT;
+    }
+
+    private void showBackground() {
+        Backgrounds.Background b = Backgrounds.get(selectedBackgroundId());
+        if (b == null || backgroundInfo == null) {
+            return;
+        }
+        backgroundInfo.setText(Backgrounds.description(b) + "\n" + String.join("\n", Backgrounds.effectLines(b)));
+    }
+
+    /** the background box (the layout test picks each one) */
+    com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox() {
+        return backgroundBox;
+    }
+
+    /** the words under the background pick */
+    Label backgroundInfo() {
+        return backgroundInfo;
     }
 
     /** a cell at most {@code width} wide that shrinks with its table (PT1-02: nothing widens the step) */
@@ -575,6 +668,25 @@ public class NewCareerScreen implements Screen {
         worldModeWhy.setName("world-mode-why");
         worldModeWhy.setWrap(true);
         shareWidth(content.add(worldModeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // DIFF-01 (D67): the difficulty; Normal is the vision, Easy and Hard are named aids and burdens, all in words
+        content.add(caption("difficulty")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        Difficulty[] levels = Difficulty.values();
+        String[] levelLabels = new String[levels.length];
+        for (int i = 0; i < levels.length; i++) {
+            levelLabels[i] = text(levels[i].labelKey());
+        }
+        difficultyChoice = skin.segmented(levelLabels, choices.difficulty().ordinal(), this::pickDifficulty);
+        difficultyChoice.setName("difficulty-dial");
+        content.add(difficultyChoice).left().row();
+        difficultyWhy = new WrapLabel(difficultyWhyText(), skin.smallDimStyle);
+        difficultyWhy.setName("difficulty-why");
+        difficultyWhy.setWrap(true);
+        shareWidth(content.add(difficultyWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        difficultyTable = new VisTable();
+        difficultyTable.setName("difficulty-table");
+        fillDifficultyTable();
+        shareWidth(content.add(difficultyTable), UiTheme.size("newcareer.content.w")).left().padTop(UiTheme.space("xs"))
+                .row();
         // CRAM-INFLATION: money and inflation, a world option fixed at New Game
         content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         String[] modes = new String[Inflation.MODES.length];
@@ -664,6 +776,51 @@ public class NewCareerScreen implements Screen {
         return sub == null ? why : text(sub) + ". " + why;
     }
 
+    /** DIFF-01: the difficulty picked; its why line and the modifier table follow (the preset dial is not touched) */
+    void pickDifficulty(int index) {
+        choices.difficulty(Difficulty.values()[index]);
+        if (difficultyChoice != null) {
+            difficultyChoice.select(choices.difficulty().ordinal());
+        }
+        if (difficultyWhy != null) {
+            difficultyWhy.setText(difficultyWhyText());
+        }
+        fillDifficultyTable();
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** DIFF-01: the subtitle ("A kindly committee") and the one-line why of the chosen level */
+    private String difficultyWhyText() {
+        Difficulty level = choices.difficulty();
+        String why = text(level.whyKey());
+        String sub = level.subtitleKey();
+        return sub == null ? why : text(sub) + ". " + why;
+    }
+
+    /** DIFF-01: one row per modifier of the chosen level: what it changes, its value in words, Game aid / Game burden */
+    private void fillDifficultyTable() {
+        if (difficultyTable == null) {
+            return;
+        }
+        difficultyTable.clearChildren();
+        Difficulty level = choices.difficulty();
+        float width = UiTheme.size("newcareer.content.w");
+        for (DifficultyMods.Row row : DifficultyMods.rows()) {
+            Label name = new WrapLabel(row.name(), skin.textStyle);
+            name.setWrap(true);
+            Label value = new WrapLabel(DifficultyMods.words(row, level), skin.smallDimStyle);
+            value.setWrap(true);
+            String tag = row.labelAt(level);
+            Label label = new WrapLabel(tag == null ? "" : text(DifficultyMods.labelKey(tag)), skin.smallAccentStyle);
+            label.setWrap(true);
+            shareWidth(difficultyTable.add(name), width * 0.45f).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(value), width * 0.30f).left().padRight(UiTheme.space("sm"));
+            shareWidth(difficultyTable.add(label), width * 0.20f).left().row();
+        }
+    }
+
     /** W-01 (D63 Q2): true when WORLD_DIVERGENCE option B may be picked with the chosen world setting (else greyed) */
     boolean divergenceGuidedAllowed() {
         return WorldOptions.divergenceGuidedAllowed(choices.worldMode());
@@ -676,6 +833,86 @@ public class NewCareerScreen implements Screen {
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
         }
+    }
+
+    /** START-89: the season cards in order (what the season step shows) */
+    List<SeasonOption> seasonOptions() {
+        return seasons;
+    }
+
+    /** START-89: a season card clicked (its world is built when the database holds another season) */
+    void pickSeasonAt(int index) {
+        SeasonOption option = seasons.get(index);
+        if (option.season() != choices.season()) {
+            pickSeason(option.season());
+        }
+    }
+
+    // ------------------------------------------------------------------ CARRY-89b: carry on a career
+
+    /**
+     * CARRY-89b: a season that follows another start season offers two starts on its card, "Fresh start" (the season
+     * as New Game builds it) and "Carry on my 1888-89 career" (the save picker), and says what a carry-on keeps.
+     */
+    private void carryOnChoice(Button card, SeasonOption option) {
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        if (from == null) {
+            return;
+        }
+        final int index = seasons.indexOf(option);
+        String fromLabel = Season.label(SeasonCalendar.startYearOf(from.startDate().toLocalDate()));
+        String toLabel = Season.label(SeasonCalendar.startYearOf(option.startDate().toLocalDate()));
+        Label why = new WrapLabel(LanguageModLoader.format("newcareer_carry_why", fromLabel, toLabel),
+                skin.smallDimStyle);
+        why.setName("carry-why");
+        why.setWrap(true);
+        card.add(why).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+        TextButton fresh = new VisTextButton(text("newcareer_carry_fresh"));
+        fresh.setName("carry-fresh");
+        fresh.addListener(changed(() -> freshStartAt(index)));
+        TextButton carry = skin.primary(new VisTextButton(LanguageModLoader.format("newcareer_carry_on", fromLabel)));
+        carry.setName("carry-on");
+        carry.addListener(changed(() -> openCarryOn(index)));
+        ownClick(fresh);
+        ownClick(carry);
+        card.add(fresh).growX().padTop(UiTheme.space("xs")).row();
+        card.add(carry).growX().padTop(UiTheme.space("xxs"));
+    }
+
+    /** a button on a card: its press stays its own (the card under it is not picked as well) */
+    private static void ownClick(Actor button) {
+        button.addListener(new InputListener() {
+            @Override
+            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
+                event.stop();
+                return false;
+            }
+        });
+    }
+
+    /** CARRY-89b: "Fresh start" on a season card: the season picked (its world built), then the next step */
+    void freshStartAt(int index) {
+        pickSeasonAt(index);
+        refresh();
+        next();
+    }
+
+    /** CARRY-89b: "Carry on my career" on a season card: the save picker for the season before opens */
+    void openCarryOn(int index) {
+        if (leaving) {
+            return;
+        }
+        leaving = true;
+        Gdx.app.postRunnable(() -> game.setScreen(carryOnPicker(index, null)));
+    }
+
+    /** CARRY-89b: the save picker for the card at {@code index} (on {@code stage}; null = its own stage) */
+    CarryOverSavePicker carryOnPicker(int index, Stage on) {
+        SeasonOption option = seasons.get(index);
+        SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
+        int fromYear = SeasonCalendar.startYearOf(from.startDate().toLocalDate());
+        return on == null ? new CarryOverSavePicker(game, option.season(), fromYear)
+                : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }
 
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
@@ -1044,6 +1281,13 @@ public class NewCareerScreen implements Screen {
             badge.setName("world-mode-badge");
             summary.add(badge).colspan(2).left().row();
         }
+        // DIFF-01: a level other than Normal is badged
+        if (choices.difficulty().nonDefault()) {
+            summaryRow("difficulty", text(choices.difficulty().labelKey()));
+            Label badge = new WrapLabel(text("newcareer_sum_badge_difficulty"), skin.smallAccentStyle);
+            badge.setName("difficulty-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
         if (Inflation.nonDefault(Inflation.selectedId())) {
             summaryRow("inflation", text(Inflation.labelKey(Inflation.selectedId())));
             summary.add(new WrapLabel(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
@@ -1192,7 +1436,8 @@ public class NewCareerScreen implements Screen {
     /** Create manager: checked, saved as a profile (as before) and selected; false with the mistakes shown */
     private boolean createManager() {
         NewManagerForm form = new NewManagerForm(firstNameField.getText(), lastNameField.getText(),
-                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
+                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState(),
+                selectedBackgroundId());
         Season season = choices.season();
         List<String> errors = NewCareerBuilder.validateManager(form, season != null ? season.getStartDate() : null);
         if (!errors.isEmpty()) {
@@ -1218,6 +1463,7 @@ public class NewCareerScreen implements Screen {
         firstNameField.setText("");
         lastNameField.setText("");
         birthDate.reset();
+        backgroundBox.setSelectedIndex(Math.max(0, backgroundIds.indexOf(Backgrounds.DEFAULT)));
         choices.manager(selectedManager.person());
         rebuildLater();
         return true;
@@ -1317,7 +1563,7 @@ public class NewCareerScreen implements Screen {
         }
         List<String> parts = new ArrayList<>(option.leagues());
         parts.addAll(option.cups());
-        parts.add(LanguageModLoader.format("newcareer_country_clubs", option.clubs()));
+        parts.add(GameFormat.plural("newcareer_country_clubs", option.clubs()));
         parts.add(LanguageModLoader.format("newcareer_country_players", option.estimatedPlayers()));
         return String.join(" · ", parts);
     }

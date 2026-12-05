@@ -151,7 +151,8 @@ public final class ReplyMarks {
     }
 
     /** The letters with men to add or ignore (an agent's names are paid for or ignored). */
-    static boolean isCandidateLetter(String type) {
+    /** CAREER-04a: public, the secretary learns from the men he answers in these letters */
+    public static boolean isCandidateLetter(String type) {
         return CandidateSources.MSG_LETTER.equals(type) || CandidateSources.MSG_ADVERT.equals(type)
                 || CandidateSources.MSG_TIP.equals(type) || CandidateSources.MSG_AGENT.equals(type)
                 || CandidateSources.MSG_AGENT_NAMES.equals(type) || CandidateSources.MSG_RELEASED.equals(type);

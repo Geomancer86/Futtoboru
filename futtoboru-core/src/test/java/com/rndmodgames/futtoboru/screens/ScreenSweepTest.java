@@ -90,7 +90,8 @@ class ScreenSweepTest {
     static final Map<GameScreenId, String> SKIPPED = Map.of(
             GameScreenId.NONE, "not a screen: the stored number of no screen",
             GameScreenId.LEAGUE, "not used: no case, the menu manager shows Home",
-            GameScreenId.WORLD, "not used: no case, the menu manager shows Home");
+            GameScreenId.WORLD, "not used: no case, the menu manager shows Home",
+            GameScreenId.CALENDAR, "QOL2-U4: merged into Fixtures; the old id opens SCHEDULE (swept there)");
 
     /** Scroll panes meant to scroll sideways inside a screen (the screen itself never does), by content class. */
     static final Map<String, String> SIDEWAYS_BY_DESIGN = Map.of(

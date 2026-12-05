@@ -41,6 +41,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.contracts.FollowAdviceTests;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -367,7 +368,7 @@ class RetainedListScreenLayoutTest extends BaseTest {
             assertNotEquals(counts, labelText(screen, "header-counts"));
             assertNotEquals(bill, labelText(screen, "bill-line"));
             assertNotEquals(row, labelText(screen, "row-state"));
-            assertEquals(LanguageModLoader.format("retained_send_count", 1),
+            assertEquals(GameFormat.plural("retained_send_count", 1),
                     ((VisTextButton) screen.findActor("send")).getText().toString(), "Send carries its count");
             assertNotEquals(send, ((VisTextButton) screen.findActor("send")).getText().toString());
             PlayerContract first = world.engine.getContractManager().endingContracts(mine).get(0);

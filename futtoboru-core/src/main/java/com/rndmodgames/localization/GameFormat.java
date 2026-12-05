@@ -26,8 +26,8 @@ public final class GameFormat {
 
     /** Month and year, "October 1888" (F-15 calendar title). */
     public static final String MONTH = "date_month_pattern";
-    /** Numeric date, "10/13/1888" (US) or "13/10/1888". */
-    public static final String NUMERIC = "date_numeric_pattern";
+    /** Date without the year, "Oct 13" (US), "13 Oct"; only where the year is plain from the screen. */
+    public static final String SHORT = "date_short_pattern";
     /** Date with a short month name, "Oct 13, 1888" (US), "13 Oct 1888", "13 oct 1888". */
     public static final String MEDIUM = "date_medium_pattern";
     /** Date with the day of the week and the month in full, "Saturday, October 13, 1888". */
@@ -41,7 +41,7 @@ public final class GameFormat {
 
     /** Built-in patterns when a bundle lacks a key or holds a bad pattern (English US, like the label fallback). */
     private static final Map<String, String> FALLBACK = Map.of(
-            NUMERIC, "MM/dd/yyyy",
+            SHORT, "MMM d",
             MONTH, "MMMM yyyy",
             MEDIUM, "MMM d, yyyy",
             LONG, "EEEE, MMMM d, yyyy",
@@ -132,9 +132,29 @@ public final class GameFormat {
         return value == null ? "" : formatter(patternKey).format(value);
     }
 
-    /** "10/13/1888" (US) or "13/10/1888" */
-    public static String numericDate(TemporalAccessor value) {
-        return date(value, NUMERIC);
+    /** "Oct 13" (US), "13 Oct": no year. There is no numeric form: all game dates are words (QOL2-U5). */
+    public static String shortDate(TemporalAccessor value) {
+        return date(value, SHORT);
+    }
+
+    /**
+     * A letter title without its trailing " (Oct 13, 1888)" when that is the day of the letter itself: the inbox date
+     * column already says it (QOL2-U5). Any other bracket is kept.
+     */
+    public static String withoutOwnDate(String title, TemporalAccessor day) {
+        if (title == null || day == null) {
+            return title;
+        }
+        String suffix = " (" + mediumDate(day) + ")";
+        return title.endsWith(suffix) ? title.substring(0, title.length() - suffix.length()) : title;
+    }
+
+    /**
+     * "1 club", "2 clubs": the bundle key {@code base + "_one"} when {@code count} is 1, else {@code base + "_other"}
+     * (QOL2-U5). {@code args} fill the label; with none, {@code count} is {0}.
+     */
+    public static String plural(String base, long count, Object... args) {
+        return LanguageModLoader.format(base + (count == 1 ? "_one" : "_other"), args.length == 0 ? new Object[] { count } : args);
     }
 
     /** "Oct 13, 1888" (US), "13 Oct 1888" (UK), "13 oct 1888" */

@@ -44,6 +44,8 @@ with a number range no loaded pack uses (the next free block of 100 000: `python
 <folder>`). A pack may add seasons (`seasons/<id>/season.json`, rules only unless in `startSeasons`), squads in another
 pack's season (its clubs in the 1888-89 start world), clubs, grounds, people, competitions, era `events.json` (never a
 second `baseline.json`) and `startSeasons` (appended; the first loaded start season stays the default).
+  A start season's `season.json` may list `freeAgents` (person ids, START-89b): men free on its first day, put among the
+  game's free agents (position and tier 2-3 ability given at load); a squad's `balance` is that club's start balance.
 - **Skipped as a whole** (one error in the `DataReport`, the game starts without it): no or invalid `pack.json`, `id`
   not its folder name, a listed file missing or not JSON, no `ids.json`, a range overlapping a loaded pack's. A folder
   without `pack.json` is ignored (warning). **Inside a loaded pack** a broken record is skipped as in core, and a
@@ -150,6 +152,9 @@ game's start season) and by calibration tests; never to schedule or decide a mat
 An optional `ratings` object on a squad entry, keyed like `positions`: `{ "<person id>": { "tier": 1-5, "roles": [...],
 "source": "..." } }`. Tier and roles set the man's attributes at load from his own seed fork; no entry = the generated
 attributes. Method, tier rules and tables: [data/history/RATINGS_1888-89.md](data/history/RATINGS_1888-89.md).
+RAT-E4 (D62): an entry scored from evidence carries `"R"` (0-1) and `"confidence"` (0-1) instead of a tier: key
+attributes centred on 9 + 10R with the physical/mental age step ([design/RATINGS_FROM_EVIDENCE.md](design/RATINGS_FROM_EVIDENCE.md)
+3.3, 3.5); shown as tier 1 + floor(4.999R). A hand `tier` wins over `R` when both are given. One of the two is required.
 
 ## Positions and dribbling (E-01)
 Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by a person id of that squad's `players`:
@@ -284,6 +289,31 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
   left). An advert or an agent's fee is one `ClubExpenses` record of period type `ONE_OFF`.
 - Java: `GameData` checks the same rules; `RecruitmentData` and `LanguageData` (from `DatabaseLoader`) are the
   read-only lookups.
+
+## Governing bodies, schema v2 (GBH-02, D64)
+
+`core/era/bodies.json` records keep their v1 fields (`id`, `name`, `from`, `meets`, `majority`, `members` /
+`memberClubs`, `seats`, `confidence`, `sources`, `notes`, `charter`). Every field below is optional; a v1 body loads and
+plays exactly as before (`LivingHistoryData.Body`, test `BodySchemaV2Tests`). D42: no new core body rows before 15 Dec.
+
+    "kind": "national", "country": "wales", "authority": "fa-wales",
+    "parents":  [ { "id": "ifab", "from": "1886-06-02", "until": "1900-01-01" } ],
+    "members":  [ { "id": "a", "weight": 1, "from": "1881-01-01", "until": "1890-01-01" } ],
+    "powers":   [ { "power": "laws", "from": "1886-06-02", "until": "1892-01-01", "note": "..." } ],
+    "offices":  [ { "id": "president", "seats": 1 } ],
+    "dissolved": "1905-01-01",
+    "founding": { "anchor": "1880-01-01", "by": "clubs", "pressure": null },
+    "majority": { "default": 0.5, "laws": 0.667 }
+
+- `kind`: international, national, league, county, regional or federation. `country` and `authority` are ids;
+  `authority` must be in `authorities.json`.
+- Dated rows (`parents`, `members`, `powers`): `from` and `until` optional, `until` after `from`; `Body.parentOn`,
+  `membersOn`, `powersOn(date)` read them. `parents[].id` must be a body, not founded after the link starts.
+- `powers[].power`: laws, eligibility, wages-transfers, competition, internationals, discipline or grounds.
+- `dissolved`: a date after `from`; `Body.alive(date)`. `founding.anchor` is within a day of `from`.
+- `majority`: a share (0.5, 1] or `{default, <power>: share}`; `Body.majority(power)`.
+- A body with no `meets` sits nowhere yet. Unknown fields are rejected. `validate.py` (`check_bodies`, `check_body_v2`,
+  `check_body_links`) and the loader apply the same rules; pytest `test_body_*` in `tools/data/test_data.py`.
 
 ## Grounds through time (GRD-01, D61 F4)
 

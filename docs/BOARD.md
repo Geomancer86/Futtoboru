@@ -22,6 +22,21 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+| GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
+| RULE-EFF2 (B3 next #11, D61 F6 batch 2): next uncoded real-effect era events (ACT-01) given real readers, after WS RULE-EFF1 | BOOK3PRO | `b3/RULE-EFF2` | 2026-12-05 |
+| CAREER-09 (B3 next #10): AI secretaries retire by age; the player's retirement letter at 65+ | BOOK3PRO | `b3/CAREER-09` | 2026-12-05 |
+## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
+| # | Card | Goal | Model | Needs / source |
+|---|---|---|---|---|
+| 6 | GBH-04 | TAKEN by WORKSTATION (ws/GBH-04 running) | - | - |
+| 8 | W-12 | Living History options + "Rules of the game: when and how" list with the vote (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 |
+| 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
+| CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
+| CAREER-08: D66 Secretary profile page (five audiences, skills, career spells) + full dressing-room view Person.dressingRoom (promises, retained list, selection, discipline, training load, results) | WORKSTATION | `ws/CAREER-08` | 2026-12-05 |
+| PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
+| PROMO-PEOPLE: D68: core births R-710/722/725/729/733, R-726 core-id dedupes (Kelso by hand), R-747 core restores | WORKSTATION | `ws/PROMO-PEOPLE` | 2026-12-05 |
+Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
+
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
@@ -34,7 +49,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
 |---|---|---|---|
-| RAT-E1 (claimed WS) | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

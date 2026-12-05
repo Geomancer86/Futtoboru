@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
@@ -144,6 +145,11 @@ public class TeamSheetEditor extends VisTable {
     }
 
     private void rebuild() {
+        build();
+        UiFit.fit(this); // QOL2-U2: the columns shrink to the viewport (the tactics card was cut on the right)
+    }
+
+    private void build() {
         clearChildren();
         top().left();
         if (club == null || sheet == null) {
@@ -611,7 +617,7 @@ public class TeamSheetEditor extends VisTable {
     }
 
     /** {@code position_abbr_centre_forward} */
-    static String abbreviationKey(Position p) {
+    public static String abbreviationKey(Position p) {
         return "position_abbr_" + p.name().toLowerCase(java.util.Locale.ROOT);
     }
 
