@@ -3042,9 +3042,43 @@ public class GameData {
         long last = IdAllocator.REGISTRY_MAX;
         long next = Long.MAX_VALUE;
         final Map<String, Map<String, Long>> ids = new LinkedHashMap<>();
+        /** PACK-89: kind -> lower data id -> {number, from pack} of the records moved in from a season pack */
+        final Map<String, Map<String, Moved>> moved = new LinkedHashMap<>();
 
         Registry(String where) {
             this.where = where;
+        }
+    }
+
+    /** PACK-89: a record moved into a pack keeps the number the {@code from} pack registered for it. */
+    record Moved(long number, String from) {
+    }
+
+    /** PACK-89: reads {@code moved} (kind -> data id -> {number, from}); numbers outside the pack's range are allowed. */
+    private void readMoved(JsonValue data, String where, Registry reg) {
+        JsonValue moved = data.get("moved");
+        if (moved == null) {
+            return;
+        }
+        if (!moved.isObject()) {
+            report.error(where, "`moved` must be an object of kind -> {data id: {number, from}}");
+            return;
+        }
+        for (JsonValue kind = moved.child; kind != null; kind = kind.next) {
+            if (!ids.containsKey(kind.name) || !kind.isObject()) {
+                report.error(where + ".moved", "unknown kind `" + kind.name + "` or not an object");
+                continue;
+            }
+            Map<String, Moved> table = reg.moved.computeIfAbsent(kind.name, k -> new LinkedHashMap<>());
+            for (JsonValue e = kind.child; e != null; e = e.next) {
+                JsonValue n = e.isObject() ? e.get("number") : null;
+                JsonValue from = e.isObject() ? e.get("from") : null;
+                if (n == null || !n.isLong() || from == null || !from.isString()) {
+                    report.error(where + ".moved." + kind.name + "." + e.name, "expected {\"number\": n, \"from\": pack}");
+                    continue;
+                }
+                table.put(e.name.toLowerCase(), new Moved(n.asLong(), from.asString()));
+            }
         }
     }
 
@@ -3070,6 +3104,7 @@ public class GameData {
         } else {
             report.error(where, "`next` must be a whole number");
         }
+        readMoved(data, where, reg);
         JsonValue kinds = data.get("ids");
         if (kinds == null || !kinds.isObject()) {
             report.error(where, "`ids` must be an object of kind -> {data id: number}");
@@ -3118,6 +3153,38 @@ public class GameData {
                         continue;
                     }
                     if (entries.computeIfAbsent(k.getKey(), x -> new HashMap<>()).putIfAbsent(e.getKey(), e.getValue()) != null) {
+                        report.error(reg.where, k.getKey() + " `" + e.getKey() + "` has two entries");
+                    }
+                }
+            }
+        }
+        // PACK-89: a record moved in from a season pack keeps that pack's number. With the pack loaded its own entry
+        // must be there with the same number (one registration); without it the moved entry numbers the record.
+        for (Map.Entry<String, Registry> pr : registries.entrySet()) {
+            Registry reg = pr.getValue();
+            for (Map.Entry<String, Map<String, Moved>> k : reg.moved.entrySet()) {
+                for (Map.Entry<String, Moved> e : k.getValue().entrySet()) {
+                    Moved m = e.getValue();
+                    String label = pr.getKey() + " moved " + k.getKey() + " `" + e.getKey() + "`";
+                    if (reg.ids.getOrDefault(k.getKey(), Collections.emptyMap()).containsKey(e.getKey())) {
+                        report.error(reg.where, k.getKey() + " `" + e.getKey() + "` is both in `ids` and in `moved`");
+                        continue;
+                    }
+                    Registry from = registries.get(m.from());
+                    if (from != null) {
+                        Long had = from.ids.getOrDefault(k.getKey(), Collections.emptyMap()).get(e.getKey());
+                        if (had == null || had != m.number()) {
+                            report.error(reg.where, label + " has number " + m.number() + " but " + m.from()
+                                    + "/ids.json has " + had);
+                        }
+                        continue;
+                    }
+                    String prev = byNumber.putIfAbsent(m.number(), label);
+                    if (prev != null) {
+                        report.error(reg.where, "number " + m.number() + " is used twice (" + prev + " and " + label + ")");
+                        continue;
+                    }
+                    if (entries.computeIfAbsent(k.getKey(), x -> new HashMap<>()).putIfAbsent(e.getKey(), m.number()) != null) {
                         report.error(reg.where, k.getKey() + " `" + e.getKey() + "` has two entries");
                     }
                 }

@@ -1495,3 +1495,25 @@ def test_body_v1_and_v2_shapes_validate():
 ])
 def test_body_v2_rules_reject(extra, text):
     assert text in _body_errors(_body(**extra))
+
+
+def test_a_moved_record_keeps_its_pack_number_and_a_real_duplicate_is_an_error(pack):
+    """PACK-89: a record moved from a season pack into core keeps the pack's number through core's `moved` (core-only
+    and with every pack loaded alike); an id registered twice in core, or a moved number another record holds, is an
+    error."""
+    moved = json.loads((ROOT / "core" / "ids.json").read_text(encoding="utf-8"))["moved"]
+    hib = moved["club"]["hibernian"]
+    assert hib["from"] == "season-1889-90"
+    pack_ids = json.loads((ROOT / hib["from"] / "ids.json").read_text(encoding="utf-8"))
+    assert pack_ids["ids"]["club"]["hibernian"] == hib["number"], "the pack's entry stays (append-only)"
+    assert numbers(pack)[("club", "hibernian")] == hib["number"], "core-only: the moved entry numbers it"
+    assert numbers(ROOT)[("club", "hibernian")] == hib["number"], "with the pack loaded: the same number"
+    assert "moved" not in errors(pack)
+    edit(pack / "core" / "ids.json", lambda d: d["ids"]["club"].update({"hibernian": d["next"] - 1}))
+    assert "is both in `ids` and in `moved`" in errors(pack)
+
+    def clash(d):
+        d["ids"]["club"].pop("hibernian")
+        d["moved"]["club"]["hibernian"]["number"] = d["ids"]["club"]["preston-north-end"]
+    edit(pack / "core" / "ids.json", clash)
+    assert "is used twice" in errors(pack)

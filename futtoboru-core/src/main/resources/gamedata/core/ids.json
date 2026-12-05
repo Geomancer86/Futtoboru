@@ -372,18 +372,7 @@
       "linthouse": 1771,
       "royal-albert": 1772,
       "moffat": 1773,
-      "dykebar": 1774,
-      "alloa-athletic": 1956,
-      "east-stirlingshire": 1957,
-      "hibernian": 1958,
-      "kilbirnie": 1959,
-      "leith-athletic": 1960,
-      "motherwell": 1961,
-      "partick-thistle": 1962,
-      "queens-park": 1963,
-      "kilmarnock": 1964,
-      "greenock-morton": 1965,
-      "raith-rovers": 1966
+      "dykebar": 1774
     },
     "ground": {
       "deepdale": 244,
@@ -448,17 +437,7 @@
       "langlands-park": 1780,
       "raploch-park": 1781,
       "well-village-cricket-field": 1782,
-      "thistle-park-paisley": 1783,
-      "alloa-athletic-ground": 1967,
-      "bank-park": 1968,
-      "hampden-park-1884": 1969,
-      "hibernian-ground": 1970,
-      "kilbirnie-ground": 1971,
-      "merchiston-park": 1972,
-      "motherwell-ground": 1973,
-      "partick-thistle-ground": 1974,
-      "greenock-morton-ground": 1975,
-      "rugby-park-1877": 1976
+      "thistle-park-paisley": 1783
     },
     "person": {
       "fred-dewhurst-1863": 361,
@@ -1400,45 +1379,7 @@
       "joe-martin-g922": 1952,
       "joseph-james-g923": 1953,
       "owen-bennett-g924": 1954,
-      "edward-parker-g925": 1955,
-      "alex-mcleod-1865": 1977,
-      "charles-kelly-1865-2": 1978,
-      "frank-watt-1865": 1979,
-      "george-anderson-1865": 1980,
-      "george-gillespie-1858": 1981,
-      "george-mcmillan-1865": 1982,
-      "hugh-mcaulay-1865": 1983,
-      "hugh-mcqueen-1865": 1984,
-      "humphrey-jones-1862": 1985,
-      "james-gray-1865": 1986,
-      "james-logan-1865": 1987,
-      "james-mcghee-1865-2": 1988,
-      "james-quigley-1865": 1989,
-      "james-white-1865": 1990,
-      "john-dewar-1865": 1991,
-      "john-lappin-1865": 1992,
-      "john-quigley-1865": 1993,
-      "matthew-mcqueen-1865": 1994,
-      "robert-clements-1865": 1995,
-      "robert-laing-1865": 1996,
-      "roddy-mcleod-1865": 1997,
-      "sandy-mcmahon-1870": 1998,
-      "thomas-robertson-1863": 1999,
-      "walter-arnott-1861": 2000,
-      "william-berry-1867": 2001,
-      "william-gulliland-1871": 2002,
-      "william-paul-1866": 2003,
-      "william-sellar-1864": 2004,
-      "donald-sillars-1868": 2005,
-      "james-blessington-1865": 2006,
-      "james-henderson-1865-2": 2007,
-      "john-mccorkindale-1865": 2008,
-      "robert-burnside-1865": 2009,
-      "robert-mccartney-1865": 2010,
-      "robert-smellie-1867": 2011,
-      "thomas-hamilton-1872": 2012,
-      "thomas-waddell-1870": 2013,
-      "william-bowie-1865": 2014
+      "edward-parker-g925": 1955
     },
     "region": {
       "lancashire": 908,
@@ -2110,5 +2051,249 @@
       "bob-ramsay-1863",
       "bob-kelso-1863"
     ]
+  },
+  "moved": {
+    "club": {
+      "alloa-athletic": {
+        "number": 800000,
+        "from": "season-1889-90"
+      },
+      "east-stirlingshire": {
+        "number": 800017,
+        "from": "season-1889-90"
+      },
+      "greenock-morton": {
+        "number": 400016,
+        "from": "season-1905-06"
+      },
+      "hibernian": {
+        "number": 800018,
+        "from": "season-1889-90"
+      },
+      "kilbirnie": {
+        "number": 800019,
+        "from": "season-1889-90"
+      },
+      "kilmarnock": {
+        "number": 500010,
+        "from": "season-1898-99"
+      },
+      "leith-athletic": {
+        "number": 800021,
+        "from": "season-1889-90"
+      },
+      "motherwell": {
+        "number": 800023,
+        "from": "season-1889-90"
+      },
+      "partick-thistle": {
+        "number": 800029,
+        "from": "season-1889-90"
+      },
+      "queens-park": {
+        "number": 800031,
+        "from": "season-1889-90"
+      },
+      "raith-rovers": {
+        "number": 300035,
+        "from": "season-1919-20"
+      }
+    },
+    "ground": {
+      "alloa-athletic-ground": {
+        "number": 800043,
+        "from": "season-1889-90"
+      },
+      "bank-park": {
+        "number": 800047,
+        "from": "season-1889-90"
+      },
+      "greenock-morton-ground": {
+        "number": 400054,
+        "from": "season-1905-06"
+      },
+      "hampden-park-1884": {
+        "number": 800062,
+        "from": "season-1889-90"
+      },
+      "hibernian-ground": {
+        "number": 800063,
+        "from": "season-1889-90"
+      },
+      "kilbirnie-ground": {
+        "number": 800065,
+        "from": "season-1889-90"
+      },
+      "merchiston-park": {
+        "number": 800070,
+        "from": "season-1889-90"
+      },
+      "motherwell-ground": {
+        "number": 800072,
+        "from": "season-1889-90"
+      },
+      "partick-thistle-ground": {
+        "number": 800080,
+        "from": "season-1889-90"
+      },
+      "rugby-park-1877": {
+        "number": 400067,
+        "from": "season-1905-06"
+      }
+    },
+    "person": {
+      "alex-mcleod-1865": {
+        "number": 800094,
+        "from": "season-1889-90"
+      },
+      "charles-kelly-1865-2": {
+        "number": 800132,
+        "from": "season-1889-90"
+      },
+      "donald-sillars-1868": {
+        "number": 700165,
+        "from": "season-1892-93"
+      },
+      "frank-watt-1865": {
+        "number": 800162,
+        "from": "season-1889-90"
+      },
+      "george-anderson-1865": {
+        "number": 800168,
+        "from": "season-1889-90"
+      },
+      "george-gillespie-1858": {
+        "number": 800171,
+        "from": "season-1889-90"
+      },
+      "george-mcmillan-1865": {
+        "number": 800173,
+        "from": "season-1889-90"
+      },
+      "hugh-mcaulay-1865": {
+        "number": 800182,
+        "from": "season-1889-90"
+      },
+      "hugh-mcqueen-1865": {
+        "number": 800183,
+        "from": "season-1889-90"
+      },
+      "humphrey-jones-1862": {
+        "number": 800186,
+        "from": "season-1889-90"
+      },
+      "james-blessington-1865": {
+        "number": 700247,
+        "from": "season-1892-93"
+      },
+      "james-gray-1865": {
+        "number": 800209,
+        "from": "season-1889-90"
+      },
+      "james-henderson-1865-2": {
+        "number": 700263,
+        "from": "season-1892-93"
+      },
+      "james-logan-1865": {
+        "number": 800217,
+        "from": "season-1889-90"
+      },
+      "james-mcghee-1865-2": {
+        "number": 800222,
+        "from": "season-1889-90"
+      },
+      "james-quigley-1865": {
+        "number": 800234,
+        "from": "season-1889-90"
+      },
+      "james-white-1865": {
+        "number": 800237,
+        "from": "season-1889-90"
+      },
+      "john-dewar-1865": {
+        "number": 800265,
+        "from": "season-1889-90"
+      },
+      "john-lappin-1865": {
+        "number": 800271,
+        "from": "season-1889-90"
+      },
+      "john-mccorkindale-1865": {
+        "number": 700335,
+        "from": "season-1892-93"
+      },
+      "john-quigley-1865": {
+        "number": 800278,
+        "from": "season-1889-90"
+      },
+      "matthew-mcqueen-1865": {
+        "number": 800289,
+        "from": "season-1889-90"
+      },
+      "robert-burnside-1865": {
+        "number": 700400,
+        "from": "season-1892-93"
+      },
+      "robert-clements-1865": {
+        "number": 800306,
+        "from": "season-1889-90"
+      },
+      "robert-laing-1865": {
+        "number": 800310,
+        "from": "season-1889-90"
+      },
+      "robert-mccartney-1865": {
+        "number": 700411,
+        "from": "season-1892-93"
+      },
+      "robert-smellie-1867": {
+        "number": 700421,
+        "from": "season-1892-93"
+      },
+      "roddy-mcleod-1865": {
+        "number": 800312,
+        "from": "season-1889-90"
+      },
+      "sandy-mcmahon-1870": {
+        "number": 800321,
+        "from": "season-1889-90"
+      },
+      "thomas-hamilton-1872": {
+        "number": 700446,
+        "from": "season-1892-93"
+      },
+      "thomas-robertson-1863": {
+        "number": 800328,
+        "from": "season-1889-90"
+      },
+      "thomas-waddell-1870": {
+        "number": 700452,
+        "from": "season-1892-93"
+      },
+      "walter-arnott-1861": {
+        "number": 800340,
+        "from": "season-1889-90"
+      },
+      "william-berry-1867": {
+        "number": 800344,
+        "from": "season-1889-90"
+      },
+      "william-bowie-1865": {
+        "number": 700484,
+        "from": "season-1892-93"
+      },
+      "william-gulliland-1871": {
+        "number": 800350,
+        "from": "season-1889-90"
+      },
+      "william-paul-1866": {
+        "number": 800359,
+        "from": "season-1889-90"
+      },
+      "william-sellar-1864": {
+        "number": 800362,
+        "from": "season-1889-90"
+      }
+    }
   }
 }
