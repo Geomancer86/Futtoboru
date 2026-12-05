@@ -869,6 +869,11 @@ public final class CommitteeManager {
 
     /** The expectations, one line each, in the game language. */
     public static List<String> expectationLines(SaveGame game, ClubCommittee c, Club club) {
+        return expectationLines(game, c, club, c == null ? null : c.getStartBalance());
+    }
+
+    /** QOL2-U3: the same, the balance line naming {@code shownBalance} (the club's live balance on the screen). */
+    public static List<String> expectationLines(SaveGame game, ClubCommittee c, Club club, BigDecimal shownBalance) {
         List<String> lines = new ArrayList<>();
         if (c == null || c.getSeasonYear() == null) {
             return lines;
@@ -883,7 +888,7 @@ public final class CommitteeManager {
                     league != null ? league.getName() : ""));
         }
         lines.add(LanguageModLoader.format(c.isKeepBalancePositive() ? "committee_exp_balance_positive"
-                : "committee_exp_balance_debt", Money.format(c.getStartBalance())));
+                : "committee_exp_balance_debt", Money.format(shownBalance)));
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
         }

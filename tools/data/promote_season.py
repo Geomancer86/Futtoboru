@@ -98,6 +98,17 @@ def _strip_unknown_to_java(core: Path) -> None:
         _write(path, recs)
 
 
+def _drop_packs_with(gamedata: Path, season: str) -> None:
+    """START-89: the copy is core only. The shipped start-season packs (season-1889-90) hold records and seasons the
+    promotion moves into core, so they are left out (folder and index line), as PACK-89 retires them."""
+    index = gamedata / "index.txt"
+    lines = index.read_text(encoding="utf-8").splitlines()
+    for p in sorted(x for x in gamedata.iterdir() if x.is_dir() and x.name != "core"):
+        shutil.rmtree(p)
+        lines = [l for l in lines if l.strip() != p.name]
+    index.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+
 def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
                    fresh: bool = True) -> Result:
     """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
@@ -111,6 +122,7 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
         if out.exists():
             shutil.rmtree(out)
         shutil.copytree(root, out)
+        _drop_packs_with(out, season)
     core = out / "core"
     if (core / "seasons" / season).exists():
         res.blockers.append(f"core already has seasons/{season}")

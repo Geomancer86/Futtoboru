@@ -37,6 +37,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import packcopy  # noqa: E402
 import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
@@ -800,7 +801,7 @@ def build(staging: Path, core_root: Path, tmp: Path):
     errors: list[str] = []
     plan: dict = {}
     root = tmp / "gamedata"
-    shutil.copytree(core_root, root)
+    packcopy.copy_core(core_root, root)  # START-89: core only (staging merges into core; start packs hold copies)
     core = root / "core"
     manifest = read(core / "pack.json")
     files = manifest["files"]

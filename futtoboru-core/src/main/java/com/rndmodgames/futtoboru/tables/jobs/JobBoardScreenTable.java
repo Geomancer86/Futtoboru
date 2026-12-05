@@ -109,9 +109,9 @@ public class JobBoardScreenTable extends VisTable {
 
         List<JobOpening> jobs = jobManager.getAvailableJobs();
         if (jobs.isEmpty()) {
-            jobsListTable.row();
-            jobsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_openings"), "text.secondary"))
-                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+            com.rndmodgames.futtoboru.ui.EmptyState.into(jobsListTable, new com.rndmodgames.futtoboru.ui.EmptyState(
+                    LanguageModLoader.getValue("jobs_no_openings_title"),
+                    LanguageModLoader.getValue("jobs_no_openings_why"), null, null));
             return;
         }
 

@@ -24,9 +24,37 @@ public final class SeasonPackFixture {
     private SeasonPackFixture() {
     }
 
-    /** The shipped data with the fake 1889-90 season pack in core. */
-    public static GameData load() {
+    /**
+     * START-89: the shipped classpath data with {@code core} as the only pack (the shipped start-season packs such as
+     * {@code season-1889-90} left out), so a fixture can put its own later season into core.
+     */
+    public static GameData.Source coreOnly() {
         GameData.Source base = new GameData.ClasspathSource("gamedata");
+        return new GameData.Source() {
+            @Override
+            public String read(String path) {
+                if (path.equals("index.txt")) {
+                    return "core\n";
+                }
+                return path.startsWith("core/") ? base.read(path) : null;
+            }
+
+            @Override
+            public List<String> listJson(String folder) {
+                return base.listJson(folder);
+            }
+
+            @Override
+            public List<String> listFolders() {
+                List<String> folders = base.listFolders();
+                return folders == null ? null : folders.contains("core") ? List.of("core") : List.of();
+            }
+        };
+    }
+
+    /** The shipped data with the fake 1889-90 season pack in core (core only, no shipped start-season pack). */
+    public static GameData load() {
+        GameData.Source base = coreOnly();
         GameData.Source fixture = new GameData.ClasspathSource(FIXTURE);
         return GameData.load(new GameData.Source() {
             @Override

@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
 import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
 import com.rndmodgames.futtoboru.tables.squad.PlayersListData.Column;
 import com.rndmodgames.futtoboru.tables.squad.PlayersListData.Row;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
@@ -128,12 +129,12 @@ public class PlayersListTable extends VisTable {
                 "tip_team_sheet_spirits")).left().width(UiTheme.size("col.value"));
         for (Attribute a : ATTRIBUTES) {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
-            this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
-                    .left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-            this.add(new WrapLabel(""));
+            this.add(UiFit.scrolling(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh),
+                    "tip_attr_" + a.tip()))).left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+            this.add(UiFit.scrolling(new WrapLabel("")));
         }
         this.row();
-        this.addSeparator().colspan(columnCount);
+        this.addSeparator().colspan(columnCount).getActor().setName(UiFit.SCROLLS); // as wide as the whole list
 
         List<Row<Player>> rows = new ArrayList<>();
         for (Player p : currentPlayers) {
@@ -171,7 +172,10 @@ public class PlayersListTable extends VisTable {
             VisTable nameCell = new VisTable();
             nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h"))
                     .padRight(UiTheme.space("xs"));
-            nameCell.add(playerDetailLink).left().expandX();
+            // QOL2-U2: the name takes the slack and gives way (ellipsis), so the "vs" button is always the last cell of
+            // the name column, at the same place on every row, never over the Age column
+            playerDetailLink.setEllipsis(true);
+            nameCell.add(playerDetailLink).left().growX().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
             if (com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData(), player.getPerson())) { // FILLER-MARK
                 nameCell.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).padLeft(UiTheme.space("xs"));
             }
@@ -372,9 +376,9 @@ public class PlayersListTable extends VisTable {
             }
             shown = cell;
         }
-        this.add(shown).left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(
-                com.rndmodgames.futtoboru.tables.player.Cards.changeShown(changeText, figures))).left();
+        this.add(UiFit.scrolling(shown)).left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+        this.add(UiFit.scrolling(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(
+                com.rndmodgames.futtoboru.tables.player.Cards.changeShown(changeText, figures)))).left();
     }
 
     public List<Player> getCurrentPlayers() {

@@ -176,6 +176,10 @@ public class CupDrawScreenTable extends VisTable {
         // first draw; P2-14: a later round of a cup drawn round by round). Replays are not part of a draw.
         int maxRound = 0;
         for (Match m : editionMatches) {
+            // FIX-CUPDRAW: a round of an open draw not drawn yet (its clubs only placed) is no draw to show
+            if (m.getRound() != null && currentEdition.isOpenDraw() && m.getRound() > currentEdition.getDrawnRounds()) {
+                continue;
+            }
             if (m.getRound() != null && m.getHomeClubId() != null && m.getAwayClubId() != null
                     && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))
                     && (maxRound == 0 || m.getRound() < maxRound)) {
@@ -183,9 +187,9 @@ public class CupDrawScreenTable extends VisTable {
             }
         }
 
-        // If no round found, default to round 1 (first round)
+        // FIX-CUPDRAW: no drawn round with an unplayed tie: nothing to show (the screen says when the next draw is)
         if (maxRound == 0) {
-            maxRound = 1;
+            return;
         }
 
         // Collect the ties of that round (for the draw screen)
@@ -290,6 +294,22 @@ public class CupDrawScreenTable extends VisTable {
             return;
         }
 
+        // FIX-CUPDRAW: nothing drawn to show and no draw due today: one line saying when the next draw is (the panel
+        // was blank, or offered to make a draw that is not due)
+        if (drawOrder == null || drawOrder.isEmpty()) {
+            java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+            java.time.LocalDate next = com.rndmodgames.futtoboru.engine.AuthorityManager.nextDrawDay(currentGame,
+                    currentCup, currentEdition, today);
+            if (com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)
+                    || (next != null && next.isAfter(today))) {
+                String name = currentEdition.getName() != null ? currentEdition.getName() : currentCup.getName();
+                contentTable.add(CompetitionUi.title(name)).padLeft(pad).padTop(pad).row();
+                contentTable.add(new WrapLabel(nextDrawText(next))).growX().padLeft(pad).padTop(UiTheme.space("xs"))
+                        .row();
+                return;
+            }
+        }
+
         // Title, the hint, then the actions (U-20 lane C: above the list, so they never sit off screen)
         contentTable.add(CompetitionUi.title(LanguageModLoader.format("draw_cup_title", currentCup.getName(), roundName)))
             .padLeft(pad).padTop(pad).row();
@@ -377,6 +397,26 @@ public class CupDrawScreenTable extends VisTable {
         contentTable.add().height(UiTheme.space("lg")).row();
     }
     
+    /** FIX-CUPDRAW: "No draw to make yet: next draw on 7 January 1889" (no date: every round is drawn) */
+    public static String nextDrawText(java.time.LocalDate next) {
+        if (next == null) {
+            return LanguageModLoader.getValue("draw_cup_none_left");
+        }
+        return LanguageModLoader.format("draw_cup_next_on", com.rndmodgames.futtoboru.engine.messages.MessageManager
+                .formatDay(next.getDayOfMonth(), next.getMonthValue(), next.getYear()));
+    }
+
+    /** For tests: the text of the screen's labels */
+    public String text() {
+        StringBuilder out = new StringBuilder();
+        for (com.badlogic.gdx.scenes.scene2d.Actor a : contentTable.getChildren()) {
+            if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.Label) {
+                out.append(((com.badlogic.gdx.scenes.scene2d.ui.Label) a).getText()).append('\n');
+            }
+        }
+        return out.toString();
+    }
+
     private void markDrawMessageAsComplete() {
         if (currentGame == null || currentGame.getAllMessages() == null) return;
         

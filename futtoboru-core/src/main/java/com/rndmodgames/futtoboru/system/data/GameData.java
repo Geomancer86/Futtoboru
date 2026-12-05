@@ -354,7 +354,8 @@ public class GameData {
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
-        spec("squad_rating", "tier", "int!", "roles", "enums:rating_role!", "source", "str!");
+        spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
+                "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
         // FUT-03 IQ-03: a sourced football sense value (most are placeholders per D30 until research gives evidence)
@@ -613,6 +614,8 @@ public class GameData {
     private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
+    /** START-89: the start season picked at New Game or read from a save ({@link #useStartSeason}); null = default */
+    private volatile String chosenStartSeason;
     /** H-05: text entries read, waiting for their keys to be resolved. */
     private final List<PendingText> pendingTexts = new ArrayList<>();
     /** H-05: language -> kind (club, person) -> canonical id -> text. */
@@ -797,21 +800,49 @@ public class GameData {
         for (Map.Entry<String, JsonValue> e : squadTable(squad, "ratings").entrySet()) {
             String person = resolve(PERSON, e.getKey());
             JsonValue tier = e.getValue().get("tier");
-            if (person == null || tier == null || !tier.isLong()) {
+            JsonValue r = e.getValue().get("R");
+            JsonValue c = e.getValue().get("confidence");
+            boolean hasTier = tier != null && tier.isLong();
+            boolean hasR = r != null && r.isNumber();
+            if (person == null || !hasTier && !hasR) {
                 continue;
             }
             List<String> roles = new ArrayList<>();
-            JsonValue r = e.getValue().get("roles");
-            for (JsonValue x = r == null ? null : r.child; x != null; x = x.next) {
+            JsonValue rl = e.getValue().get("roles");
+            for (JsonValue x = rl == null ? null : rl.child; x != null; x = x.next) {
                 roles.add(x.asString());
             }
-            out.put(person, new SquadRating(tier.asInt(), roles));
+            out.put(person, new SquadRating(hasTier ? Integer.valueOf(tier.asInt()) : null,
+                    hasR ? Double.valueOf(r.asDouble()) : null,
+                    c != null && c.isNumber() ? Double.valueOf(c.asDouble()) : null, roles));
         }
         return out;
     }
 
-    /** RAT-01: one man's rating tier (1-5) and role notes, see docs/data/history/RATINGS_1888-89.md. */
-    public record SquadRating(int tier, List<String> roles) {
+    /**
+     * RAT-01: one man's rating tier (1-5) and role notes, see docs/data/history/RATINGS_1888-89.md. RAT-E4 (D62): or a
+     * continuous {@code r} (0-1) with its {@code confidence} (0-1) scored from evidence (RATINGS_FROM_EVIDENCE.md);
+     * a hand tier wins over R when both are given (section 4, L3), so the five tiers of a hand entry act as before.
+     *
+     * @param handTier the hand tier, or null
+     * @param r        the evidence percentile, or null
+     */
+    public record SquadRating(Integer handTier, Double r, Double confidence, List<String> roles) {
+        /** RAT-01: a hand entry */
+        public SquadRating(int tier, List<String> roles) {
+            this(tier, null, null, roles);
+        }
+
+        /** @return true when the attributes come from R (no hand tier) */
+        public boolean continuous() {
+            return handTier == null && r != null;
+        }
+
+        /** @return the five-tier value shown to the player: the hand tier, else the tier of R */
+        public int tier() {
+            return handTier != null ? handTier
+                    : com.rndmodgames.futtoboru.system.generators.RatingProfile.tierOf(r == null ? 0 : r);
+        }
     }
 
     /** E-01: a squad's sourced dribbling values by canonical person id (most players have none: derived). */
@@ -918,6 +949,42 @@ public class GameData {
         return any;
     }
 
+    /**
+     * START-89: the declared start seasons that have a live {@code season.json} (what New Game's season step offers),
+     * in load order.
+     */
+    public List<String> startableSeasons() {
+        List<String> out = new ArrayList<>();
+        for (String id : startSeasons) {
+            DataRecord r = get(SEASON, id);
+            if (r != null && !out.contains(r.id())) {
+                out.add(r.id());
+            }
+        }
+        return out;
+    }
+
+    /** START-89: true when {@code id} is a declared start season with a live {@code season.json} (case ignored) */
+    public boolean isStartSeason(String id) {
+        if (id == null) {
+            return false;
+        }
+        for (String s : startableSeasons()) {
+            if (s.equalsIgnoreCase(id)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * START-89: the start season the next database build uses ({@link #startSeason()}); null, or a season that is
+     * not a declared start season, = the default (the first declared one).
+     */
+    public void useStartSeason(String id) {
+        chosenStartSeason = id;
+    }
+
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order */
     public List<String> getStartSeasons() {
         return Collections.unmodifiableList(startSeasons);
@@ -931,6 +998,13 @@ public class GameData {
      */
     public String startSeason() {
         List<DataRecord> seasons = all(SEASON);
+        if (chosenStartSeason != null && isStartSeason(chosenStartSeason)) {
+            for (DataRecord r : seasons) {
+                if (r.id().equalsIgnoreCase(chosenStartSeason)) {
+                    return r.id();
+                }
+            }
+        }
         for (String id : startSeasons) {
             for (DataRecord r : seasons) {
                 if (r.id().equalsIgnoreCase(id)) {
@@ -2099,6 +2173,18 @@ public class GameData {
                     JsonValue src = x.get("source");
                     if (tier != null && tier.isLong() && (tier.asLong() < 1 || tier.asLong() > 5)) {
                         report.error(where + ".ratings." + x.name, "tier " + tier.asLong() + " is outside 1-5");
+                    }
+                    // RAT-E4 (D62): R and confidence are 0-1; an entry needs a tier or an R
+                    JsonValue r = x.get("R");
+                    JsonValue c = x.get("confidence");
+                    if (r != null && r.isNumber() && (r.asDouble() < 0 || r.asDouble() > 1)) {
+                        report.error(where + ".ratings." + x.name, "R " + r.asDouble() + " is outside 0-1");
+                    }
+                    if (c != null && c.isNumber() && (c.asDouble() < 0 || c.asDouble() > 1)) {
+                        report.error(where + ".ratings." + x.name, "confidence " + c.asDouble() + " is outside 0-1");
+                    }
+                    if (tier == null && r == null) {
+                        report.error(where + ".ratings." + x.name, "a rating needs a tier or an R");
                     }
                     if (src != null && src.isString() && src.asString().trim().isEmpty()) {
                         report.error(where + ".ratings." + x.name, "empty source (a rating needs its source)");

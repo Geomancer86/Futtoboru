@@ -99,9 +99,10 @@ public class JobOfferScreenTable extends VisTable {
 
         List<JobOffer> offers = jobManager.getPlayerOffers(currentGame.getOwner());
         if (offers.isEmpty()) {
-            offersListTable.row();
-            offersListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_offers"), "text.secondary")).left()
-                    .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+            com.rndmodgames.futtoboru.ui.EmptyState.into(offersListTable, new com.rndmodgames.futtoboru.ui.EmptyState(
+                    LanguageModLoader.getValue("jobs_no_offers"), LanguageModLoader.getValue("jobs_no_offers_why"),
+                    menuManager == null ? null : LanguageModLoader.getValue("job_board"),
+                    () -> menuManager.openMenuEntry(GameScreenId.JOB_BOARD)));
             return;
         }
 

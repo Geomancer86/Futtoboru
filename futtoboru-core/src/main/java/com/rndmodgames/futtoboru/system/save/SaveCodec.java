@@ -230,7 +230,7 @@ public final class SaveCodec {
             int start = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
             json.writeValue("season", com.rndmodgames.futtoboru.data.Season.label(start)); // same text, no machine locale
         }
-        writePosition(json, club);
+        writePosition(json, game, club);
         // POLISH-01: the world seed for the load list, and whether it was typed at New Career (optional fields)
         if (game.getSeed() != null) {
             json.writeValue("seed", game.getSeed());
@@ -242,17 +242,21 @@ public final class SaveCodec {
     }
 
     /** F-22: the club's league position for the load list; skipped when it can't be worked out. */
-    private static void writePosition(Json json, Club club) {
+    private static void writePosition(Json json, SaveGame game, Club club) {
         try {
-            if (club == null || club.getCurrentLeague() == null) {
+            // QOL2-U3: the league as the committee and the Home table find it (the club's own field can be empty)
+            com.rndmodgames.futtoboru.data.League league = club == null ? null
+                    : com.rndmodgames.futtoboru.engine.committee.CommitteeManager.leagueOf(game, club);
+            if (league == null) {
                 return;
             }
             java.util.List<Club> table = new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager()
-                    .calculateStandings(club.getCurrentLeague());
+                    .calculateStandings(league);
             int at = table.indexOf(club);
             if (at >= 0) {
                 json.writeValue("position", at + 1);
                 json.writeValue("leagueSize", table.size());
+                json.writeValue("played", club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0);
             }
         } catch (RuntimeException e) {
             com.rndmodgames.futtoboru.system.Log.warn(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT, "SaveCodec",
@@ -415,6 +419,24 @@ public final class SaveCodec {
     }
 
     /**
+     * START-89: the declared start season the saved game started in (its {@code game.gameStartDate}), or null (the
+     * default start season: every save made before START-89 started in 1888-89).
+     */
+    static String startSeasonOf(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        String start = game == null ? null : game.getString("gameStartDate", null);
+        if (start == null) {
+            return null;
+        }
+        try {
+            GameData data = DatabaseLoader.getInstance().getGameData();
+            return DatabaseLoader.startSeasonOf(data, java.time.LocalDateTime.parse(start));
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    /**
      * PT1-13b: the second part of {@link #decode} (render thread): the database rebuilt from the game's seed, the
      * game read and bound to it. Never throws.
      */
@@ -429,6 +451,8 @@ public final class SaveCodec {
             if (seed != null && seed.isLong()) {
                 DatabaseLoader.setRandom(RandomSource.seeded(seed.asLong()).fork("database"));
             }
+            // START-89: the database is built for the season the game started in (1888-89 when the save says none)
+            DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {

@@ -54,8 +54,7 @@ public final class MenuEntries {
             new MenuEntry("inbox", GameScreenId.INBOX, Audience.ALL, GROUP_MAIN),
             new MenuEntry("squad", GameScreenId.MAIN_SQUAD, Audience.MANAGER, GROUP_MAIN),
 
-            new MenuEntry("schedule", GameScreenId.SCHEDULE, Audience.MANAGER, GROUP_MATCHES),
-            new MenuEntry("calendar", GameScreenId.CALENDAR, Audience.MANAGER, GROUP_MATCHES),
+            new MenuEntry("fixtures_menu", GameScreenId.SCHEDULE, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("match_history", GameScreenId.MATCH_HISTORY, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("competitions", GameScreenId.COMPETITIONS, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("history", GameScreenId.HISTORY, Audience.ALL, GROUP_MATCHES),
@@ -91,6 +90,7 @@ public final class MenuEntries {
             Map.entry(GameScreenId.NEGOTIATION, GameScreenId.MY_APPLICATIONS),
             Map.entry(GameScreenId.LEAGUE_DRAW, GameScreenId.INBOX),
             Map.entry(GameScreenId.CUP_DRAW, GameScreenId.INBOX),
+            Map.entry(GameScreenId.CALENDAR, GameScreenId.SCHEDULE), // QOL2-U4: merged into Fixtures
             Map.entry(GameScreenId.MATCH_PREVIEW, GameScreenId.SCHEDULE),
             Map.entry(GameScreenId.MATCH_RESULT, GameScreenId.SCHEDULE),
             // UI-LINKS-A (LINK-03): the country page is reached from a nationality link, most often on a person page

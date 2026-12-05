@@ -371,7 +371,8 @@ public class SaveLoadSystem {
                 status, managerId, s != null ? s.getString("managerDataId", null) : null,
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
                 s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
-                .withSeed(headerSeed(root, s), headerSeedTyped(root, s));
+                .withSeed(headerSeed(root, s), headerSeedTyped(root, s))
+                .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 
     /** POLISH-01: the world seed from the header, else from the game's own fields (saves written before it). */

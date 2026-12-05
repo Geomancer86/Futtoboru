@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -292,6 +293,7 @@ public class SquadScreenTable extends VisTable{
         
         //
         playersList.updateDynamicComponents();
+        UiFit.open(playersScrollPane); // QOL2-U2: the list opens at its name column
 
         // G-01: the team sheet tab follows the displayed club
         showTab();

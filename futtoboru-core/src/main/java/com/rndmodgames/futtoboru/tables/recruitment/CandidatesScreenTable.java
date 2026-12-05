@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
@@ -40,6 +41,7 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -128,7 +130,7 @@ public class CandidatesScreenTable extends VisTable {
         });
         top.add(box).left();
         List<Candidate> men = CandidatePools.inRegion(save, regionId);
-        VisLabel count = new WrapLabel(LanguageModLoader.format("candidates_count", men.size()));
+        VisLabel count = new WrapLabel(GameFormat.plural("candidates_count", men.size()));
         count.setColor(UiTheme.color("text.secondary"));
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
@@ -187,7 +189,9 @@ public class CandidatesScreenTable extends VisTable {
         buildRows(save, men);
         help.add(CandidateHelp.panel(verdictRows)).left();
         content.add(rows).left().top();
+        UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
+        UiFit.open(scroll);
         this.add(scroll).grow().row();
         scroll.invalidateHierarchy(); // PT-E05: the content was refilled, the pane measures it again
         scroll.layout();
@@ -257,7 +261,7 @@ public class CandidatesScreenTable extends VisTable {
                 best.setColor(UiTheme.color("accent"));
                 rec.add(best).left();
             }
-            rows.add(rec).left().top();
+            rows.add(rec).left().top().minWidth(UiTheme.size("col.label"));
             // name, with where he comes from and plays on a dim line under it
             VisTable who = new VisTable();
             // QOL-PLAYERLINK: the name opens his detail page; a small "Report" button opens the inline report
@@ -376,7 +380,7 @@ public class CandidatesScreenTable extends VisTable {
                 comparing = p.getId() != null && p.getId().equals(comparing) ? null : p.getId();
                 updateDynamicComponents();
             })).left();
-            rows.add(actions).left().top();
+            UiFit.pinRight(rows.add(actions).top());
             rows.row();
         }
     }

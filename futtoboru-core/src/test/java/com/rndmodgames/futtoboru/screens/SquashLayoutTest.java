@@ -75,7 +75,8 @@ class SquashLayoutTest extends SaveScreenHarness {
         for (int k = 0; k < 30; k++) {
             screen.render(0.1f); // the bar is rebuilt
         }
-        assertNotNull(button("match_preview"), "the bar offers the match");
+        // QOL2-U1: Match Preview is on the bar or, when short of room, in the "..." overflow
+        assertTrue(button("match_preview") != null || button("topbar_more") != null, "the bar offers the match");
         assertNotNull(button("play_match_and_continue"), "and Play and continue");
         frame();
     }

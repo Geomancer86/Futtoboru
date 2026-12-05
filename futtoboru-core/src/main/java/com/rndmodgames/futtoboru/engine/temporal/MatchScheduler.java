@@ -229,7 +229,11 @@ public class MatchScheduler {
                 ground = club.getStadium();
             }
             NeutralVenues.Gate gateRule = NeutralVenues.gateOf(scheduled, game.getCurrentGame());
-            int maxTickets = ground.getCapacity() - currentAttendance;
+            // START-89: a club without a ground (or a ground without a capacity) sells to the placeholder default
+            int capacity = ground != null && ground.getCapacity() != null ? ground.getCapacity()
+                    : com.rndmodgames.futtoboru.engine.finances.FinanceRules.rules()
+                            .get(com.rndmodgames.futtoboru.engine.finances.FinanceRules.DEFAULT_GROUND_CAPACITY).intValue();
+            int maxTickets = capacity - currentAttendance;
             if (scheduled.getMatchType() != null && scheduled.getMatchType() == Match.FRIENDLY_MATCH) {
                 // G-12a: a friendly draws its local following, not a full ground (economy.json friendlyCrowdMax)
                 int most = economyOf(club, scheduled).getFriendlyCrowdMax();
@@ -250,8 +254,8 @@ public class MatchScheduler {
             }
             
             Log.info(Log.ENGINE_SCHEDULING, "MATCH            : " + homeClub.getName() + " vs " + awayClub.getName());
-            Log.info(Log.ENGINE_SCHEDULING, "STADIUM NAME     : " + ground.getName());
-            Log.info(Log.ENGINE_SCHEDULING, "STADIUM CAPACITY : " + ground.getCapacity());
+            Log.info(Log.ENGINE_SCHEDULING, "STADIUM NAME     : " + (ground != null ? ground.getName() : null));
+            Log.info(Log.ENGINE_SCHEDULING, "STADIUM CAPACITY : " + capacity);
             Log.info(Log.ENGINE_SCHEDULING, "TICKETS SOLD     : " + currentAttendance);
             Log.info(Log.ENGINE_SCHEDULING, "TICKETS AVAILABLE: " + maxTickets);
             
@@ -262,7 +266,7 @@ public class MatchScheduler {
                  * Friendly matches have drastically reduced attendance (15% of league matches)
                  * Based on historical research: 1888-89 friendlies had 500-700 vs much higher league attendance
                  */
-                int baseMaxPerDay = ground.getCapacity() / 7; // sell out on 7 days
+                int baseMaxPerDay = capacity / 7; // sell out on 7 days
                 
                 // Apply match type modifier
                 double attendanceMultiplier = 1.0;

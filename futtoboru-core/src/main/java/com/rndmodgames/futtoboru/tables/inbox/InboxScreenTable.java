@@ -231,6 +231,12 @@ public class InboxScreenTable extends VisTable {
     }
 
     /** a label in a token colour (labels inside a button keep the colour they are given) */
+    /** the title without its own date in brackets: the date column says it (QOL2-U5) */
+    private static String ownTitle(Message message) {
+        return GameFormat.withoutOwnDate(message.getTitle(),
+                message.getMessageTime() == null ? null : message.getMessageTime().toLocalDate());
+    }
+
     private static VisLabel label(String text, String colorToken, boolean small) {
         VisLabel label = small ? new WrapLabel(text, UiTheme.style("label.small")) : new WrapLabel(text);
         label.setColor(UiTheme.color(colorToken));
@@ -450,7 +456,7 @@ public class InboxScreenTable extends VisTable {
         messagesListTable.top().left();
         messagesListTable.defaults().growX().left();
         String title = filedView ? LanguageModLoader.format("inbox_filed_title", shown.size())
-                : LanguageModLoader.format("inbox_messages_count", shown.size());
+                : InboxData.listTitle(shown);
         listCount.setText(title);
         if (shown.isEmpty()) {
             boolean searching = !com.rndmodgames.futtoboru.tables.main.FindData.fold(query).isEmpty();
@@ -576,7 +582,7 @@ public class InboxScreenTable extends VisTable {
                 .width(UiTheme.size("inbox.dot.w"));
 
         // Subject: left, cut with "..." when long; the text colour when unread, dim when read
-        String titleText = message.getTitle() != null ? message.getTitle() : LanguageModLoader.getValue("inbox_no_title");
+        String titleText = message.getTitle() != null ? ownTitle(message) : LanguageModLoader.getValue("inbox_no_title");
         VisLabel subject = label(titleText, message == selectedMessage ? "selection"
                 : unread ? "text.unread" : "text.read", false);
         subject.setEllipsis(true);

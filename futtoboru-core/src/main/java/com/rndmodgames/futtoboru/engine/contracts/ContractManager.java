@@ -1425,14 +1425,9 @@ public class ContractManager {
         return sb.toString();
     }
 
-    /** The date in the language's numeric pattern ({@code schedule_date_pattern}) */
+    /** The date in words, in the game language (QOL2-U5) */
     public static String formatDate(LocalDate day) {
-        String pattern = LanguageModLoader.getValue("schedule_date_pattern");
-        try {
-            return DateTimeFormatter.ofPattern(pattern, Locale.ENGLISH).format(day);
-        } catch (RuntimeException e) { // a bad pattern in a language file
-            return DateTimeFormatter.ofPattern("dd/MM/yyyy", Locale.ENGLISH).format(day);
-        }
+        return com.rndmodgames.localization.GameFormat.mediumDate(day);
     }
 
     /** The April letter: the retained list is open. */

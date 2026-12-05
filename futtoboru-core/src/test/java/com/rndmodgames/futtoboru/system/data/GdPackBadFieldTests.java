@@ -12,7 +12,7 @@ class GdPackBadFieldTests {
 
     /** Core plus a 1889-90 season.json made from the given text (kept off the pack's other seasons). */
     private static List<String> errorsWith(String seasonText, String historyText) {
-        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only
         GameData data = GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {

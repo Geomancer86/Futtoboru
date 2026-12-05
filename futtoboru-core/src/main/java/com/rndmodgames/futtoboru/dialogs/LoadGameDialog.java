@@ -388,6 +388,10 @@ public class LoadGameDialog extends VisDialog {
                     }
                 });
         hold.dialog(question);
+        TextButton delete = ShellSkin.firstButton(question); // QOL2-U9: the destructive answer in the danger colour
+        if (delete != null) {
+            hold.danger(delete);
+        }
     }
 
     private static ChangeListener changed(final Runnable action) {

@@ -55,6 +55,9 @@ final class SaveSlotRow {
         if (s.getPosition() == null) {
             return null;
         }
+        if (s.getPlayed() != null && s.getPlayed() == 0) {
+            return LanguageModLoader.getValue("league_season_not_started"); // QOL2-U3
+        }
         return s.getLeagueSize() != null ? LanguageModLoader.format("load_position_value", s.getPosition(),
                 s.getLeagueSize()) : String.valueOf(s.getPosition());
     }
