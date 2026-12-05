@@ -1,0 +1,122 @@
+[
+  {
+    "season": "1915-16",
+    "club": "celtic",
+    "ground": "celtic-park-1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 20 August 1892, tenant \"Celtic\" listed 1892-present; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1915-16",
+    "club": "rangers",
+    "ground": "ibrox-park-1899",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 30 December 1899, tenants \"Rangers (1899-Present)\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1915-16",
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 10 April 1886, tenant Heart of Midlothian F.C. \"1886-present\"; lead \"Hearts have played at the present site of Tynecastle since 1886\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1916-17",
+    "club": "celtic",
+    "ground": "celtic-park-1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 20 August 1892, tenant \"Celtic\" listed 1892-present; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1916-17",
+    "club": "rangers",
+    "ground": "ibrox-park-1899",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 30 December 1899, tenants \"Rangers (1899-Present)\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1916-17",
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 10 April 1886, tenant Heart of Midlothian F.C. \"1886-present\"; lead \"Hearts have played at the present site of Tynecastle since 1886\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1917-18",
+    "club": "celtic",
+    "ground": "celtic-park-1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 20 August 1892, tenant \"Celtic\" listed 1892-present; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1917-18",
+    "club": "rangers",
+    "ground": "ibrox-park-1899",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 30 December 1899, tenants \"Rangers (1899-Present)\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1917-18",
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 10 April 1886, tenant Heart of Midlothian F.C. \"1886-present\"; lead \"Hearts have played at the present site of Tynecastle since 1886\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1918-19",
+    "club": "celtic",
+    "ground": "celtic-park-1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 20 August 1892, tenant \"Celtic\" listed 1892-present; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1918-19",
+    "club": "rangers",
+    "ground": "ibrox-park-1899",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 30 December 1899, tenants \"Rangers (1899-Present)\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  },
+  {
+    "season": "1918-19",
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-783: infobox Opened 10 April 1886, tenant Heart of Midlothian F.C. \"1886-present\"; lead \"Hearts have played at the present site of Tynecastle since 1886\"; open end, start printed, club still there; page prints no WWI closure or sharing. No earlier squad_grounds sidecar row for this club."
+  }
+]

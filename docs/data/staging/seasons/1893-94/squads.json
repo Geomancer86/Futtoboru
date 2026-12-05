@@ -556,7 +556,7 @@
     "ground": "deepdale",
     "players": [
       "james-trainer-1863",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "jimmy-ross-1866",
       "moses-sanders-1873",
       "frank-becton-1873",
@@ -566,8 +566,7 @@
       "archibald-pinnell-1865",
       "davie-russell-1865-3",
       "james-sharp-1869",
-      "john-cowan-1865",
-      "bob-holmes-1867"
+      "john-cowan-1865"
     ],
     "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 30 Oct 1893, 15 Jan and 20 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list: Trainer, Holmes, Ross, Sanders, Becton, Drummond, Gordon, Dunn named); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
@@ -694,7 +693,7 @@
     "club": "everton",
     "ground": "goodison-park",
     "players": [
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "alf-milward-1865",
       "edgar-chadwick-1869",
       "johnny-holt-1865",
@@ -712,7 +711,6 @@
       "bob-howarth-1865",
       "abe-hartley-1865",
       "billy-lindsay-1865",
-      "bob-kelso-1865",
       "fred-nidd-1869",
       "james-mcewen-1872",
       "john-whitehead-everton-1865",

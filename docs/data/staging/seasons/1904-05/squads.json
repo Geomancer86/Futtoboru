@@ -1164,7 +1164,8 @@
       "laurie-pember-doncaster-rovers-1865",
       "tom-tompkins-doncaster-rovers-1865"
     ],
-    "notes": "R-508: doncaster-rovers first (re)entry season 1904-05: men printed with full names and placed at the club in 1904-05 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Billy_Law, https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876), https://en.wikipedia.org/wiki/James_Shinner, https://en.wikipedia.org/wiki/Joe_Raby, https://en.wikipedia.org/wiki/Len_Hyde, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://en.wikipedia.org/wiki/Tommy_Thorpe, https://query.wikidata.org/ R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4237, https://www.lfchistory.net/games/4243). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-508: doncaster-rovers first (re)entry season 1904-05: men printed with full names and placed at the club in 1904-05 by Wikidata P54 spans (full statements, year resolution), Wikipedia infobox/list spans or the Blackpool season page; not a full squad, nothing copied from another season. Sources: https://en.wikipedia.org/wiki/Billy_Law, https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876), https://en.wikipedia.org/wiki/James_Shinner, https://en.wikipedia.org/wiki/Joe_Raby, https://en.wikipedia.org/wiki/Len_Hyde, https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, https://en.wikipedia.org/wiki/Tommy_Thorpe, https://query.wikidata.org/ R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4237, https://www.lfchistory.net/games/4243). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Intake_Ground",
+    "ground": "intake-ground-doncaster"
   },
   {
     "club": "barnsley",
@@ -1185,7 +1186,8 @@
       "frank-heppinstall-barnsley-1865",
       "george-wall-1885"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4228, https://www.lfchistory.net/games/4218). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4228, https://www.lfchistory.net/games/4218). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "burton-united",
@@ -1201,7 +1203,8 @@
       "harry-frost-burton-united-1865",
       "clem-beddow-burton-united-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4239, https://www.lfchistory.net/games/4212). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4239, https://www.lfchistory.net/games/4212). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Peel_Croft",
+    "ground": "peel-croft"
   },
   {
     "club": "chesterfield-town",
@@ -1223,7 +1226,8 @@
       "herbert-munday-chesterfield-town-1865",
       "frank-kelly-chesterfield-town-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4230, https://www.lfchistory.net/games/4214). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4230, https://www.lfchistory.net/games/4214). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/Saltergate",
+    "ground": "saltergate"
   },
   {
     "club": "gainsborough-trinity",
@@ -1242,7 +1246,8 @@
       "bill-floyd-gainsborough-trinity-1865",
       "abe-foxall-1865"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4238, https://www.lfchistory.net/games/4224). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4238, https://www.lfchistory.net/games/4224). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/The_Northolme",
+    "ground": "northolme"
   },
   {
     "club": "glossop-north-end",
@@ -1260,6 +1265,7 @@
       "eddie-murphy-glossop-north-end-1865",
       "fred-spiksley-1870"
     ],
-    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4229, https://www.lfchistory.net/games/4213). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+    "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4229, https://www.lfchistory.net/games/4213). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season. Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   }
 ]

@@ -1,0 +1,4402 @@
+[
+  {
+    "season": "1934-35",
+    "club": "royal-arsenal",
+    "ground": "highbury",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Arsenal F.C. (1913-2006) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield Wednesday (1899-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "ardwick",
+    "ground": "maine-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-782 sidecar: R-782: Maine Road page infobox Tenant \"Manchester City (1923-2003)\", Opened 1923, Closed 2003; \"home to Manchester City from 1923 to 2003\". Hyde Road (1887-1923) ended before this season; club id ardwick = Manchester City."
+  },
+  {
+    "season": "1934-35",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Grimsby Town 1899-present infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Derby County (1895-1997) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "liverpool",
+    "ground": "anfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Liverpool \"since their formation in 1892\" (infobox 1892 to present)."
+  },
+  {
+    "season": "1934-35",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Bromwich Albion (1900-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stoke City (1878-1997) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "aston-villa",
+    "ground": "villa-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Aston Villa (1897-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "portsmouth",
+    "ground": "fratton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Portsmouth (1899-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-779 sidecar: R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1934-35",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "leeds-united",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leeds United (1919-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "small-heath",
+    "ground": "st-andrews-birmingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Birmingham City (1906-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ayresome Park page: infobox Opened 1903, Closed 1995; lead \"the home of Middlesbrough from its construction in time for the 1903-04 season\" until the Riverside Stadium opened in 1995 (both ends printed). R-760 held this for lack of a printed range."
+  },
+  {
+    "season": "1934-35",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leicester City FC (1891-2002) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "brentford",
+    "ground": "griffin-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brentford (1904-2020) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bolton Wanderers F.C. (1895-1997) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "west-ham-united",
+    "ground": "boleyn-ground-upton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Ham United (1904-2016) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackpool infobox \"1900, 1901-present\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "newton-heath",
+    "ground": "old-trafford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Manchester United 1910-present infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Newcastle United (1892-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "plymouth-argyle",
+    "ground": "home-park-plymouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Plymouth Argyle F.C. (1903-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bury (1885-2019, 2023-) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield United 1889-present infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Burnley 1883-present infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "norwich-city",
+    "ground": "the-nest-norwich",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Nest_(football_ground)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Norwich City F.C. 1908-1935."
+  },
+  {
+    "season": "1934-35",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1934-35",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "swansea-town",
+    "ground": "vetch-field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Swansea City A.F.C. (1912-2005) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "burslem-port-vale",
+    "ground": "old-recreation-ground-hanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912)."
+  },
+  {
+    "season": "1934-35",
+    "club": "southampton",
+    "ground": "the-dell-southampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southampton (1898-2001) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "doncaster-rovers",
+    "ground": "belle-vue-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Doncaster Rovers (1922-2006) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "halifax-town",
+    "ground": "the-shay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shay"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Halifax Town A.F.C. (1921-2008) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "chester",
+    "ground": "sealand-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sealand_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sealand Road page: \"home stadium of Chester City Football Club ... from 1906 until 1990\"; infobox Completed 1906, Closed 1990."
+  },
+  {
+    "season": "1934-35",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "darlington",
+    "ground": "feethams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Darlington F.C. (1883-2003) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "tranmere-rovers",
+    "ground": "prenton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prenton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tranmere Rovers (1912-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stockport County (1902-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "mansfield-town",
+    "ground": "field-mill-mansfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Field_Mill"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Field Mill page: infobox Tenants \"Mansfield Town (1919-present)\"; \"Mansfield Town first started playing matches there in the 1919-20 season\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1934-35",
+    "club": "rotherham-united",
+    "ground": "millmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rotherham County (1907-1925) and Rotherham United (1925-2008) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Saltergate page: infobox Opened 1871, Closed 2010; lead \"in use from 1871 until the club's relocation in July 2010\" (both ends printed; infobox has no Tenants line). R-760 held this for lack of a printed range; the lead now supplies it."
+  },
+  {
+    "season": "1934-35",
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wrexham A.F.C. (1864-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "hartlepools-united",
+    "ground": "victoria-ground-hartlepool",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Hartlepool United F.C. (1908-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "crewe-alexandra",
+    "ground": "gresty-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crewe Alexandra F.C. (1906-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Walsall F.C. (1896-1990) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "york-city",
+    "ground": "bootham-crescent-york",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootham_Crescent"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Bootham Crescent page: infobox Tenants \"York City F.C. (1932-2020)\"; opened 31 August 1932; League matches there from 1932 to 2004 and 2012 to 2016."
+  },
+  {
+    "season": "1934-35",
+    "club": "new-brighton",
+    "ground": "sandheys-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sandheys Park page: opened 1921, tenant New Brighton A.F.C.; used by the club \"from 1921 until World War II\"; last Football League match there 2 September 1939 (printed), so it covers 1934-35 to 1938-39. Replaces the R-760 row, which had no end."
+  },
+  {
+    "season": "1934-35",
+    "club": "barrow",
+    "ground": "holker-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holker_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"have played at the ground since 1909\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "accrington-stanley",
+    "ground": "peel-park-accrington",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Accrington Stanley (1919-1963) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "south-shields",
+    "ground": "redheugh-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Redheugh Park page: infobox Opened 1930, Closed 1971, tenant Gateshead; \"built in 1930 when South Shields F.C. moved to Gateshead from Horsley Hill and became Gateshead AFC\". Club id south-shields = the club that became Gateshead AFC (clubs.json). Range from Opened/Closed (no Tenants years printed). Horsley Hill (1908-1930, R-760) ended before these seasons."
+  },
+  {
+    "season": "1934-35",
+    "club": "rochdale",
+    "ground": "spotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotland_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rochdale A.F.C. (1907-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "southport-central",
+    "ground": "haig-avenue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haig_Avenue"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southport; \"moved to what is now called Haig Avenue in 1905\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "carlisle-united",
+    "ground": "brunton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Brunton Park page: infobox Tenants \"Carlisle United (1909-present)\"; opened 2 September 1909; open end, start printed, club still there."
+  },
+  {
+    "season": "1934-35",
+    "club": "charlton-athletic",
+    "ground": "the-valley-charlton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Valley_(London)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Charlton Athletic (1919-1985, 1992-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "reading",
+    "ground": "elm-park-reading",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"played at Elm Park for 102 years, from 1896 to 1998\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "coventry-city",
+    "ground": "highfield-road-coventry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Coventry City (1899-2005) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "luton-town",
+    "ground": "kenilworth-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Luton Town (1905-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "crystal-palace",
+    "ground": "selhurst-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crystal Palace (1924-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "watford",
+    "ground": "vicarage-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Watford (1922-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "northampton-town",
+    "ground": "county-ground-northampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Northampton Town (1897-1994) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "bristol-rovers",
+    "ground": "eastville-stadium-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Eastville Stadium (1897-1986) navbox."
+  },
+  {
+    "season": "1934-35",
+    "club": "brighton-and-hove-albion",
+    "ground": "goldstone-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brighton & Hove Albion (1902-1997) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "torquay-united",
+    "ground": "plainmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Plainmoor page: infobox Tenants \"Torquay United (1921-present)\"; \"Since 1921, the stadium has been the home of Torquay United Football Club\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1934-35",
+    "club": "exeter-city",
+    "ground": "st-james-park-exeter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Exeter City (1904-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "millwall-athletic",
+    "ground": "the-den-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: The Old Den (1910-1993)."
+  },
+  {
+    "season": "1934-35",
+    "club": "queens-park-rangers",
+    "ground": "loftus-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "clapton-orient",
+    "ground": "lea-bridge-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lea_Bridge_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Lea Bridge Stadium page: infobox Tenants \"Clapton Orient (1930-1937)\"; \"It was the home ground of Clapton Orient between 1930 and 1937.\" Leyton Orient page: moved to Brisbane Road in time for the start of 1937-38. Club id clapton-orient = the Leyton Orient club. Earlier Millfields Road row (R-760) ends 1930."
+  },
+  {
+    "season": "1934-35",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "swindon-town",
+    "ground": "county-ground-swindon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"home to Swindon Town Football Club since 1896\"."
+  },
+  {
+    "season": "1934-35",
+    "club": "afc-bournemouth",
+    "ground": "dean-court-bournemouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vitality_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bournemouth (1910-present) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "aldershot",
+    "ground": "recreation-ground-aldershot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Recreation Ground (Aldershot) page: infobox Tenants \"Aldershot (1927-1992)\" (Aldershot F.C., not Aldershot Town); both ends printed."
+  },
+  {
+    "season": "1934-35",
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ninian Park page: infobox Tenants \"Cardiff City (1910-2009)\"; opened 1 September 1910, closed 2009."
+  },
+  {
+    "season": "1934-35",
+    "club": "new-brompton",
+    "ground": "priestfield-new-brompton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Gillingham F.C. (1893-present, known as New Brompton F.C. until 1912) infobox."
+  },
+  {
+    "season": "1934-35",
+    "club": "southend-united",
+    "ground": "southend-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Southend Stadium page: \"It was also the home ground of Southend United F.C. between 1934 and 1955\" (both ends printed); infobox Opened 15 April 1933, Closed 26 December 1985. Replaces the held R-760 Kursaal row (move May 1934)."
+  },
+  {
+    "season": "1934-35",
+    "club": "newport-county",
+    "ground": "somerton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox."
+  },
+  {
+    "season": "1935-36",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Derby County (1895-1997) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-779 sidecar: R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1935-36",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stoke City (1878-1997) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "brentford",
+    "ground": "griffin-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brentford (1904-2020) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "royal-arsenal",
+    "ground": "highbury",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Arsenal F.C. (1913-2006) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "ardwick",
+    "ground": "maine-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-782 sidecar: R-782: Maine Road page infobox Tenant \"Manchester City (1923-2003)\", Opened 1923, Closed 2003; \"home to Manchester City from 1923 to 2003\". Hyde Road (1887-1923) ended before this season; club id ardwick = Manchester City."
+  },
+  {
+    "season": "1935-36",
+    "club": "portsmouth",
+    "ground": "fratton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Portsmouth (1899-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "leeds-united",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leeds United (1919-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "small-heath",
+    "ground": "st-andrews-birmingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Birmingham City (1906-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bolton Wanderers F.C. (1895-1997) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ayresome Park page: infobox Opened 1903, Closed 1995; lead \"the home of Middlesbrough from its construction in time for the 1903-04 season\" until the Riverside Stadium opened in 1995 (both ends printed). R-760 held this for lack of a printed range."
+  },
+  {
+    "season": "1935-36",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Grimsby Town 1899-present infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Bromwich Albion (1900-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "liverpool",
+    "ground": "anfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Liverpool \"since their formation in 1892\" (infobox 1892 to present)."
+  },
+  {
+    "season": "1935-36",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield Wednesday (1899-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "aston-villa",
+    "ground": "villa-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Aston Villa (1897-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "newton-heath",
+    "ground": "old-trafford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Manchester United 1910-present infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "charlton-athletic",
+    "ground": "the-valley-charlton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Valley_(London)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Charlton Athletic (1919-1985, 1992-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield United 1889-present infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "west-ham-united",
+    "ground": "boleyn-ground-upton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Ham United (1904-2016) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leicester City FC (1891-2002) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "plymouth-argyle",
+    "ground": "home-park-plymouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Plymouth Argyle F.C. (1903-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Newcastle United (1892-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackpool infobox \"1900, 1901-present\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "norwich-city",
+    "ground": "carrow-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Carrow Road page: infobox Opened 1935, tenant \"Norwich City (1935-present)\"; opened 31 August 1935, purpose-built by the club; open end, start printed, club still there. The Nest (1908-1935, R-760 sidecar) covers 1934-35."
+  },
+  {
+    "season": "1935-36",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "swansea-town",
+    "ground": "vetch-field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Swansea City A.F.C. (1912-2005) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bury (1885-2019, 2023-) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Burnley 1883-present infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1935-36",
+    "club": "southampton",
+    "ground": "the-dell-southampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southampton (1898-2001) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "doncaster-rovers",
+    "ground": "belle-vue-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Doncaster Rovers (1922-2006) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "burslem-port-vale",
+    "ground": "old-recreation-ground-hanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912)."
+  },
+  {
+    "season": "1935-36",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Saltergate page: infobox Opened 1871, Closed 2010; lead \"in use from 1871 until the club's relocation in July 2010\" (both ends printed; infobox has no Tenants line). R-760 held this for lack of a printed range; the lead now supplies it."
+  },
+  {
+    "season": "1935-36",
+    "club": "chester",
+    "ground": "sealand-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sealand_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sealand Road page: \"home stadium of Chester City Football Club ... from 1906 until 1990\"; infobox Completed 1906, Closed 1990."
+  },
+  {
+    "season": "1935-36",
+    "club": "tranmere-rovers",
+    "ground": "prenton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prenton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tranmere Rovers (1912-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stockport County (1902-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "crewe-alexandra",
+    "ground": "gresty-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crewe Alexandra F.C. (1906-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "hartlepools-united",
+    "ground": "victoria-ground-hartlepool",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Hartlepool United F.C. (1908-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "accrington-stanley",
+    "ground": "peel-park-accrington",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Accrington Stanley (1919-1963) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Walsall F.C. (1896-1990) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "rotherham-united",
+    "ground": "millmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rotherham County (1907-1925) and Rotherham United (1925-2008) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "darlington",
+    "ground": "feethams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Darlington F.C. (1883-2003) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "carlisle-united",
+    "ground": "brunton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Brunton Park page: infobox Tenants \"Carlisle United (1909-present)\"; opened 2 September 1909; open end, start printed, club still there."
+  },
+  {
+    "season": "1935-36",
+    "club": "south-shields",
+    "ground": "redheugh-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Redheugh Park page: infobox Opened 1930, Closed 1971, tenant Gateshead; \"built in 1930 when South Shields F.C. moved to Gateshead from Horsley Hill and became Gateshead AFC\". Club id south-shields = the club that became Gateshead AFC (clubs.json). Range from Opened/Closed (no Tenants years printed). Horsley Hill (1908-1930, R-760) ended before these seasons."
+  },
+  {
+    "season": "1935-36",
+    "club": "barrow",
+    "ground": "holker-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holker_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"have played at the ground since 1909\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "york-city",
+    "ground": "bootham-crescent-york",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootham_Crescent"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Bootham Crescent page: infobox Tenants \"York City F.C. (1932-2020)\"; opened 31 August 1932; League matches there from 1932 to 2004 and 2012 to 2016."
+  },
+  {
+    "season": "1935-36",
+    "club": "halifax-town",
+    "ground": "the-shay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shay"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Halifax Town A.F.C. (1921-2008) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wrexham A.F.C. (1864-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "mansfield-town",
+    "ground": "field-mill-mansfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Field_Mill"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Field Mill page: infobox Tenants \"Mansfield Town (1919-present)\"; \"Mansfield Town first started playing matches there in the 1919-20 season\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1935-36",
+    "club": "rochdale",
+    "ground": "spotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotland_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rochdale A.F.C. (1907-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "southport-central",
+    "ground": "haig-avenue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haig_Avenue"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southport; \"moved to what is now called Haig Avenue in 1905\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "new-brighton",
+    "ground": "sandheys-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sandheys Park page: opened 1921, tenant New Brighton A.F.C.; used by the club \"from 1921 until World War II\"; last Football League match there 2 September 1939 (printed), so it covers 1934-35 to 1938-39. Replaces the R-760 row, which had no end."
+  },
+  {
+    "season": "1935-36",
+    "club": "coventry-city",
+    "ground": "highfield-road-coventry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Coventry City (1899-2005) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "luton-town",
+    "ground": "kenilworth-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Luton Town (1905-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "reading",
+    "ground": "elm-park-reading",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"played at Elm Park for 102 years, from 1896 to 1998\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "queens-park-rangers",
+    "ground": "loftus-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "watford",
+    "ground": "vicarage-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Watford (1922-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "crystal-palace",
+    "ground": "selhurst-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crystal Palace (1924-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "brighton-and-hove-albion",
+    "ground": "goldstone-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brighton & Hove Albion (1902-1997) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "afc-bournemouth",
+    "ground": "dean-court-bournemouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vitality_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bournemouth (1910-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "torquay-united",
+    "ground": "plainmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Plainmoor page: infobox Tenants \"Torquay United (1921-present)\"; \"Since 1921, the stadium has been the home of Torquay United Football Club\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1935-36",
+    "club": "aldershot",
+    "ground": "recreation-ground-aldershot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Recreation Ground (Aldershot) page: infobox Tenants \"Aldershot (1927-1992)\" (Aldershot F.C., not Aldershot Town); both ends printed."
+  },
+  {
+    "season": "1935-36",
+    "club": "millwall-athletic",
+    "ground": "the-den-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: The Old Den (1910-1993)."
+  },
+  {
+    "season": "1935-36",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "clapton-orient",
+    "ground": "lea-bridge-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lea_Bridge_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Lea Bridge Stadium page: infobox Tenants \"Clapton Orient (1930-1937)\"; \"It was the home ground of Clapton Orient between 1930 and 1937.\" Leyton Orient page: moved to Brisbane Road in time for the start of 1937-38. Club id clapton-orient = the Leyton Orient club. Earlier Millfields Road row (R-760) ends 1930."
+  },
+  {
+    "season": "1935-36",
+    "club": "northampton-town",
+    "ground": "county-ground-northampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Northampton Town (1897-1994) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "new-brompton",
+    "ground": "priestfield-new-brompton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Gillingham F.C. (1893-present, known as New Brompton F.C. until 1912) infobox."
+  },
+  {
+    "season": "1935-36",
+    "club": "bristol-rovers",
+    "ground": "eastville-stadium-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Eastville Stadium (1897-1986) navbox."
+  },
+  {
+    "season": "1935-36",
+    "club": "southend-united",
+    "ground": "southend-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Southend Stadium page: \"It was also the home ground of Southend United F.C. between 1934 and 1955\" (both ends printed); infobox Opened 15 April 1933, Closed 26 December 1985. Replaces the held R-760 Kursaal row (move May 1934)."
+  },
+  {
+    "season": "1935-36",
+    "club": "swindon-town",
+    "ground": "county-ground-swindon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"home to Swindon Town Football Club since 1896\"."
+  },
+  {
+    "season": "1935-36",
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ninian Park page: infobox Tenants \"Cardiff City (1910-2009)\"; opened 1 September 1910, closed 2009."
+  },
+  {
+    "season": "1935-36",
+    "club": "newport-county",
+    "ground": "somerton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox."
+  },
+  {
+    "season": "1935-36",
+    "club": "exeter-city",
+    "ground": "st-james-park-exeter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Exeter City (1904-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "ardwick",
+    "ground": "maine-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-782 sidecar: R-782: Maine Road page infobox Tenant \"Manchester City (1923-2003)\", Opened 1923, Closed 2003; \"home to Manchester City from 1923 to 2003\". Hyde Road (1887-1923) ended before this season; club id ardwick = Manchester City."
+  },
+  {
+    "season": "1936-37",
+    "club": "charlton-athletic",
+    "ground": "the-valley-charlton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Valley_(London)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Charlton Athletic (1919-1985, 1992-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "royal-arsenal",
+    "ground": "highbury",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Arsenal F.C. (1913-2006) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Derby County (1895-1997) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "brentford",
+    "ground": "griffin-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brentford (1904-2020) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ayresome Park page: infobox Opened 1903, Closed 1995; lead \"the home of Middlesbrough from its construction in time for the 1903-04 season\" until the Riverside Stadium opened in 1995 (both ends printed). R-760 held this for lack of a printed range."
+  },
+  {
+    "season": "1936-37",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "portsmouth",
+    "ground": "fratton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Portsmouth (1899-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stoke City (1878-1997) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "small-heath",
+    "ground": "st-andrews-birmingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Birmingham City (1906-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Grimsby Town 1899-present infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-779 sidecar: R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1936-37",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Bromwich Albion (1900-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "liverpool",
+    "ground": "anfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Liverpool \"since their formation in 1892\" (infobox 1892 to present)."
+  },
+  {
+    "season": "1936-37",
+    "club": "leeds-united",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leeds United (1919-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bolton Wanderers F.C. (1895-1997) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "newton-heath",
+    "ground": "old-trafford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Manchester United 1910-present infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield Wednesday (1899-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leicester City FC (1891-2002) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackpool infobox \"1900, 1901-present\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bury (1885-2019, 2023-) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Newcastle United (1892-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "plymouth-argyle",
+    "ground": "home-park-plymouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Plymouth Argyle F.C. (1903-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "west-ham-united",
+    "ground": "boleyn-ground-upton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Ham United (1904-2016) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield United 1889-present infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "coventry-city",
+    "ground": "highfield-road-coventry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Coventry City (1899-2005) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "aston-villa",
+    "ground": "villa-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Aston Villa (1897-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Burnley 1883-present infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Saltergate page: infobox Opened 1871, Closed 2010; lead \"in use from 1871 until the club's relocation in July 2010\" (both ends printed; infobox has no Tenants line). R-760 held this for lack of a printed range; the lead now supplies it."
+  },
+  {
+    "season": "1936-37",
+    "club": "swansea-town",
+    "ground": "vetch-field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Swansea City A.F.C. (1912-2005) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "norwich-city",
+    "ground": "carrow-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Carrow Road page: infobox Opened 1935, tenant \"Norwich City (1935-present)\"; opened 31 August 1935, purpose-built by the club; open end, start printed, club still there. The Nest (1908-1935, R-760 sidecar) covers 1934-35."
+  },
+  {
+    "season": "1936-37",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "southampton",
+    "ground": "the-dell-southampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southampton (1898-2001) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1936-37",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "doncaster-rovers",
+    "ground": "belle-vue-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Doncaster Rovers (1922-2006) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stockport County (1902-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "chester",
+    "ground": "sealand-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sealand_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sealand Road page: \"home stadium of Chester City Football Club ... from 1906 until 1990\"; infobox Completed 1906, Closed 1990."
+  },
+  {
+    "season": "1936-37",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "hartlepools-united",
+    "ground": "victoria-ground-hartlepool",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Hartlepool United F.C. (1908-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "halifax-town",
+    "ground": "the-shay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shay"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Halifax Town A.F.C. (1921-2008) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wrexham A.F.C. (1864-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "mansfield-town",
+    "ground": "field-mill-mansfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Field_Mill"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Field Mill page: infobox Tenants \"Mansfield Town (1919-present)\"; \"Mansfield Town first started playing matches there in the 1919-20 season\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1936-37",
+    "club": "carlisle-united",
+    "ground": "brunton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Brunton Park page: infobox Tenants \"Carlisle United (1909-present)\"; opened 2 September 1909; open end, start printed, club still there."
+  },
+  {
+    "season": "1936-37",
+    "club": "burslem-port-vale",
+    "ground": "old-recreation-ground-hanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912)."
+  },
+  {
+    "season": "1936-37",
+    "club": "york-city",
+    "ground": "bootham-crescent-york",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootham_Crescent"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Bootham Crescent page: infobox Tenants \"York City F.C. (1932-2020)\"; opened 31 August 1932; League matches there from 1932 to 2004 and 2012 to 2016."
+  },
+  {
+    "season": "1936-37",
+    "club": "accrington-stanley",
+    "ground": "peel-park-accrington",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Accrington Stanley (1919-1963) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "southport-central",
+    "ground": "haig-avenue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haig_Avenue"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southport; \"moved to what is now called Haig Avenue in 1905\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "new-brighton",
+    "ground": "sandheys-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sandheys Park page: opened 1921, tenant New Brighton A.F.C.; used by the club \"from 1921 until World War II\"; last Football League match there 2 September 1939 (printed), so it covers 1934-35 to 1938-39. Replaces the R-760 row, which had no end."
+  },
+  {
+    "season": "1936-37",
+    "club": "barrow",
+    "ground": "holker-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holker_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"have played at the ground since 1909\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "rotherham-united",
+    "ground": "millmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rotherham County (1907-1925) and Rotherham United (1925-2008) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "rochdale",
+    "ground": "spotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotland_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rochdale A.F.C. (1907-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "tranmere-rovers",
+    "ground": "prenton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prenton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tranmere Rovers (1912-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "crewe-alexandra",
+    "ground": "gresty-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crewe Alexandra F.C. (1906-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "south-shields",
+    "ground": "redheugh-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Redheugh Park page: infobox Opened 1930, Closed 1971, tenant Gateshead; \"built in 1930 when South Shields F.C. moved to Gateshead from Horsley Hill and became Gateshead AFC\". Club id south-shields = the club that became Gateshead AFC (clubs.json). Range from Opened/Closed (no Tenants years printed). Horsley Hill (1908-1930, R-760) ended before these seasons."
+  },
+  {
+    "season": "1936-37",
+    "club": "darlington",
+    "ground": "feethams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Darlington F.C. (1883-2003) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "luton-town",
+    "ground": "kenilworth-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Luton Town (1905-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "brighton-and-hove-albion",
+    "ground": "goldstone-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brighton & Hove Albion (1902-1997) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "watford",
+    "ground": "vicarage-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Watford (1922-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "reading",
+    "ground": "elm-park-reading",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"played at Elm Park for 102 years, from 1896 to 1998\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "afc-bournemouth",
+    "ground": "dean-court-bournemouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vitality_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bournemouth (1910-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "northampton-town",
+    "ground": "county-ground-northampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Northampton Town (1897-1994) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "millwall-athletic",
+    "ground": "the-den-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: The Old Den (1910-1993)."
+  },
+  {
+    "season": "1936-37",
+    "club": "queens-park-rangers",
+    "ground": "loftus-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "southend-united",
+    "ground": "southend-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Southend Stadium page: \"It was also the home ground of Southend United F.C. between 1934 and 1955\" (both ends printed); infobox Opened 15 April 1933, Closed 26 December 1985. Replaces the held R-760 Kursaal row (move May 1934)."
+  },
+  {
+    "season": "1936-37",
+    "club": "new-brompton",
+    "ground": "priestfield-new-brompton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Gillingham F.C. (1893-present, known as New Brompton F.C. until 1912) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "clapton-orient",
+    "ground": "lea-bridge-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lea_Bridge_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Lea Bridge Stadium page: infobox Tenants \"Clapton Orient (1930-1937)\"; \"It was the home ground of Clapton Orient between 1930 and 1937.\" Leyton Orient page: moved to Brisbane Road in time for the start of 1937-38. Club id clapton-orient = the Leyton Orient club. Earlier Millfields Road row (R-760) ends 1930."
+  },
+  {
+    "season": "1936-37",
+    "club": "swindon-town",
+    "ground": "county-ground-swindon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"home to Swindon Town Football Club since 1896\"."
+  },
+  {
+    "season": "1936-37",
+    "club": "crystal-palace",
+    "ground": "selhurst-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crystal Palace (1924-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "bristol-rovers",
+    "ground": "eastville-stadium-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Eastville Stadium (1897-1986) navbox."
+  },
+  {
+    "season": "1936-37",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Walsall F.C. (1896-1990) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ninian Park page: infobox Tenants \"Cardiff City (1910-2009)\"; opened 1 September 1910, closed 2009."
+  },
+  {
+    "season": "1936-37",
+    "club": "newport-county",
+    "ground": "somerton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox."
+  },
+  {
+    "season": "1936-37",
+    "club": "torquay-united",
+    "ground": "plainmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Plainmoor page: infobox Tenants \"Torquay United (1921-present)\"; \"Since 1921, the stadium has been the home of Torquay United Football Club\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1936-37",
+    "club": "exeter-city",
+    "ground": "st-james-park-exeter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Exeter City (1904-present) infobox."
+  },
+  {
+    "season": "1936-37",
+    "club": "aldershot",
+    "ground": "recreation-ground-aldershot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Recreation Ground (Aldershot) page: infobox Tenants \"Aldershot (1927-1992)\" (Aldershot F.C., not Aldershot Town); both ends printed."
+  },
+  {
+    "season": "1937-38",
+    "club": "royal-arsenal",
+    "ground": "highbury",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Arsenal F.C. (1913-2006) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "charlton-athletic",
+    "ground": "the-valley-charlton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Valley_(London)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Charlton Athletic (1919-1985, 1992-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ayresome Park page: infobox Opened 1903, Closed 1995; lead \"the home of Middlesbrough from its construction in time for the 1903-04 season\" until the Riverside Stadium opened in 1995 (both ends printed). R-760 held this for lack of a printed range."
+  },
+  {
+    "season": "1937-38",
+    "club": "brentford",
+    "ground": "griffin-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brentford (1904-2020) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bolton Wanderers F.C. (1895-1997) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "leeds-united",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leeds United (1919-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "liverpool",
+    "ground": "anfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Liverpool \"since their formation in 1892\" (infobox 1892 to present)."
+  },
+  {
+    "season": "1937-38",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackpool infobox \"1900, 1901-present\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Derby County (1895-1997) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-779 sidecar: R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1937-38",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leicester City FC (1891-2002) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stoke City (1878-1997) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "small-heath",
+    "ground": "st-andrews-birmingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Birmingham City (1906-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "portsmouth",
+    "ground": "fratton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Portsmouth (1899-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Grimsby Town 1899-present infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "ardwick",
+    "ground": "maine-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-782 sidecar: R-782: Maine Road page infobox Tenant \"Manchester City (1923-2003)\", Opened 1923, Closed 2003; \"home to Manchester City from 1923 to 2003\". Hyde Road (1887-1923) ended before this season; club id ardwick = Manchester City."
+  },
+  {
+    "season": "1937-38",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Bromwich Albion (1900-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "aston-villa",
+    "ground": "villa-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Aston Villa (1897-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "newton-heath",
+    "ground": "old-trafford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Manchester United 1910-present infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield United 1889-present infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "coventry-city",
+    "ground": "highfield-road-coventry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Coventry City (1899-2005) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Burnley 1883-present infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1937-38",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "west-ham-united",
+    "ground": "boleyn-ground-upton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Ham United (1904-2016) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bury (1885-2019, 2023-) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Saltergate page: infobox Opened 1871, Closed 2010; lead \"in use from 1871 until the club's relocation in July 2010\" (both ends printed; infobox has no Tenants line). R-760 held this for lack of a printed range; the lead now supplies it."
+  },
+  {
+    "season": "1937-38",
+    "club": "luton-town",
+    "ground": "kenilworth-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Luton Town (1905-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "plymouth-argyle",
+    "ground": "home-park-plymouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Plymouth Argyle F.C. (1903-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "norwich-city",
+    "ground": "carrow-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Carrow Road page: infobox Opened 1935, tenant \"Norwich City (1935-present)\"; opened 31 August 1935, purpose-built by the club; open end, start printed, club still there. The Nest (1908-1935, R-760 sidecar) covers 1934-35."
+  },
+  {
+    "season": "1937-38",
+    "club": "southampton",
+    "ground": "the-dell-southampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southampton (1898-2001) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield Wednesday (1899-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "swansea-town",
+    "ground": "vetch-field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Swansea City A.F.C. (1912-2005) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Newcastle United (1892-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stockport County (1902-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "tranmere-rovers",
+    "ground": "prenton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prenton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tranmere Rovers (1912-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "doncaster-rovers",
+    "ground": "belle-vue-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Doncaster Rovers (1922-2006) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "south-shields",
+    "ground": "redheugh-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Redheugh Park page: infobox Opened 1930, Closed 1971, tenant Gateshead; \"built in 1930 when South Shields F.C. moved to Gateshead from Horsley Hill and became Gateshead AFC\". Club id south-shields = the club that became Gateshead AFC (clubs.json). Range from Opened/Closed (no Tenants years printed). Horsley Hill (1908-1930, R-760) ended before these seasons."
+  },
+  {
+    "season": "1937-38",
+    "club": "rotherham-united",
+    "ground": "millmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rotherham County (1907-1925) and Rotherham United (1925-2008) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "crewe-alexandra",
+    "ground": "gresty-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crewe Alexandra F.C. (1906-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "chester",
+    "ground": "sealand-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sealand_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sealand Road page: \"home stadium of Chester City Football Club ... from 1906 until 1990\"; infobox Completed 1906, Closed 1990."
+  },
+  {
+    "season": "1937-38",
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wrexham A.F.C. (1864-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "york-city",
+    "ground": "bootham-crescent-york",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootham_Crescent"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Bootham Crescent page: infobox Tenants \"York City F.C. (1932-2020)\"; opened 31 August 1932; League matches there from 1932 to 2004 and 2012 to 2016."
+  },
+  {
+    "season": "1937-38",
+    "club": "carlisle-united",
+    "ground": "brunton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Brunton Park page: infobox Tenants \"Carlisle United (1909-present)\"; opened 2 September 1909; open end, start printed, club still there."
+  },
+  {
+    "season": "1937-38",
+    "club": "new-brighton",
+    "ground": "sandheys-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sandheys Park page: opened 1921, tenant New Brighton A.F.C.; used by the club \"from 1921 until World War II\"; last Football League match there 2 September 1939 (printed), so it covers 1934-35 to 1938-39. Replaces the R-760 row, which had no end."
+  },
+  {
+    "season": "1937-38",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "burslem-port-vale",
+    "ground": "old-recreation-ground-hanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912)."
+  },
+  {
+    "season": "1937-38",
+    "club": "southport-central",
+    "ground": "haig-avenue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haig_Avenue"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southport; \"moved to what is now called Haig Avenue in 1905\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "rochdale",
+    "ground": "spotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotland_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rochdale A.F.C. (1907-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "halifax-town",
+    "ground": "the-shay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shay"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Halifax Town A.F.C. (1921-2008) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "darlington",
+    "ground": "feethams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Darlington F.C. (1883-2003) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "hartlepools-united",
+    "ground": "victoria-ground-hartlepool",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Hartlepool United F.C. (1908-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "barrow",
+    "ground": "holker-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holker_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"have played at the ground since 1909\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "accrington-stanley",
+    "ground": "peel-park-accrington",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Accrington Stanley (1919-1963) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "millwall-athletic",
+    "ground": "the-den-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: The Old Den (1910-1993)."
+  },
+  {
+    "season": "1937-38",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "queens-park-rangers",
+    "ground": "loftus-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "watford",
+    "ground": "vicarage-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Watford (1922-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "brighton-and-hove-albion",
+    "ground": "goldstone-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brighton & Hove Albion (1902-1997) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "reading",
+    "ground": "elm-park-reading",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"played at Elm Park for 102 years, from 1896 to 1998\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "crystal-palace",
+    "ground": "selhurst-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crystal Palace (1924-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "swindon-town",
+    "ground": "county-ground-swindon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"home to Swindon Town Football Club since 1896\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "northampton-town",
+    "ground": "county-ground-northampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Northampton Town (1897-1994) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ninian Park page: infobox Tenants \"Cardiff City (1910-2009)\"; opened 1 September 1910, closed 2009."
+  },
+  {
+    "season": "1937-38",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1937-38",
+    "club": "southend-united",
+    "ground": "southend-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Southend Stadium page: \"It was also the home ground of Southend United F.C. between 1934 and 1955\" (both ends printed); infobox Opened 15 April 1933, Closed 26 December 1985. Replaces the held R-760 Kursaal row (move May 1934)."
+  },
+  {
+    "season": "1937-38",
+    "club": "afc-bournemouth",
+    "ground": "dean-court-bournemouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vitality_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bournemouth (1910-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "mansfield-town",
+    "ground": "field-mill-mansfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Field_Mill"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Field Mill page: infobox Tenants \"Mansfield Town (1919-present)\"; \"Mansfield Town first started playing matches there in the 1919-20 season\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1937-38",
+    "club": "bristol-rovers",
+    "ground": "eastville-stadium-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Eastville Stadium (1897-1986) navbox."
+  },
+  {
+    "season": "1937-38",
+    "club": "newport-county",
+    "ground": "somerton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox."
+  },
+  {
+    "season": "1937-38",
+    "club": "exeter-city",
+    "ground": "st-james-park-exeter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Exeter City (1904-present) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "aldershot",
+    "ground": "recreation-ground-aldershot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Recreation Ground (Aldershot) page: infobox Tenants \"Aldershot (1927-1992)\" (Aldershot F.C., not Aldershot Town); both ends printed."
+  },
+  {
+    "season": "1937-38",
+    "club": "clapton-orient",
+    "ground": "brisbane-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Leyton Orient page: \"They have played home matches at Brisbane Road since 1937\" (move made in time for the start of 1937-38); open end, start year printed, club still there. Lea Bridge Stadium 1930-1937 covers the earlier seasons (see the row for 1936-37)."
+  },
+  {
+    "season": "1937-38",
+    "club": "torquay-united",
+    "ground": "plainmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Plainmoor page: infobox Tenants \"Torquay United (1921-present)\"; \"Since 1921, the stadium has been the home of Torquay United Football Club\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1937-38",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Walsall F.C. (1896-1990) infobox."
+  },
+  {
+    "season": "1937-38",
+    "club": "new-brompton",
+    "ground": "priestfield-new-brompton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Gillingham F.C. (1893-present, known as New Brompton F.C. until 1912) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Everton (1892-2025) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wolverhampton Wanderers (1889-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "charlton-athletic",
+    "ground": "the-valley-charlton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Valley_(London)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Charlton Athletic (1919-1985, 1992-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ayresome Park page: infobox Opened 1903, Closed 1995; lead \"the home of Middlesbrough from its construction in time for the 1903-04 season\" until the Riverside Stadium opened in 1995 (both ends printed). R-760 held this for lack of a printed range."
+  },
+  {
+    "season": "1938-39",
+    "club": "royal-arsenal",
+    "ground": "highbury",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Arsenal F.C. (1913-2006) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Derby County (1895-1997) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stoke City (1878-1997) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bolton Wanderers F.C. (1895-1997) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Preston North End (1878-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Grimsby Town 1899-present infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "liverpool",
+    "ground": "anfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Liverpool \"since their formation in 1892\" (infobox 1892 to present)."
+  },
+  {
+    "season": "1938-39",
+    "club": "aston-villa",
+    "ground": "villa-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Aston Villa (1897-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "leeds-united",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leeds United (1919-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "newton-heath",
+    "ground": "old-trafford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Manchester United 1910-present infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackpool infobox \"1900, 1901-present\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sunderland (1898-1997) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "portsmouth",
+    "ground": "fratton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Portsmouth (1899-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "brentford",
+    "ground": "griffin-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Griffin_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brentford (1904-2020) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "huddersfield-town",
+    "ground": "leeds-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-779 sidecar: R-779: infobox Opened 1908, Closed 1994, tenant \"Huddersfield Town A.F.C.\" (1908-1994); lead \"home of Huddersfield Town A.F.C. from 1908 to 1994\" (fetched)."
+  },
+  {
+    "season": "1938-39",
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Chelsea (1905-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "small-heath",
+    "ground": "st-andrews-birmingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Birmingham City (1906-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Leicester City FC (1891-2002) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Blackburn Rovers (1881, 1890-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield United 1889-present infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Sheffield Wednesday (1899-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "coventry-city",
+    "ground": "highfield-road-coventry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Coventry City (1899-2005) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "ardwick",
+    "ground": "maine-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-782 sidecar: R-782: Maine Road page infobox Tenant \"Manchester City (1923-2003)\", Opened 1923, Closed 2003; \"home to Manchester City from 1923 to 2003\". Hyde Road (1887-1923) ended before this season; club id ardwick = Manchester City."
+  },
+  {
+    "season": "1938-39",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Saltergate page: infobox Opened 1871, Closed 2010; lead \"in use from 1871 until the club's relocation in July 2010\" (both ends printed; infobox has no Tenants line). R-760 held this for lack of a printed range; the lead now supplies it."
+  },
+  {
+    "season": "1938-39",
+    "club": "luton-town",
+    "ground": "kenilworth-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Luton Town (1905-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "tottenham-hotspur",
+    "ground": "white-hart-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tottenham Hotspur (1899-2017) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Newcastle United (1892-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Bromwich Albion (1900-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "west-ham-united",
+    "ground": "boleyn-ground-upton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: West Ham United (1904-2016) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Fulham (1896-2002, 2004-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "millwall-athletic",
+    "ground": "the-den-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: The Old Den (1910-1993)."
+  },
+  {
+    "season": "1938-39",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Burnley 1883-present infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "plymouth-argyle",
+    "ground": "home-park-plymouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Plymouth Argyle F.C. (1903-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bury (1885-2019, 2023-) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973."
+  },
+  {
+    "season": "1938-39",
+    "club": "southampton",
+    "ground": "the-dell-southampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southampton (1898-2001) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "swansea-town",
+    "ground": "vetch-field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Swansea City A.F.C. (1912-2005) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Nottingham Forest (1898-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "norwich-city",
+    "ground": "carrow-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Carrow Road page: infobox Opened 1935, tenant \"Norwich City (1935-present)\"; opened 31 August 1935, purpose-built by the club; open end, start printed, club still there. The Nest (1908-1935, R-760 sidecar) covers 1934-35."
+  },
+  {
+    "season": "1938-39",
+    "club": "tranmere-rovers",
+    "ground": "prenton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prenton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Tranmere Rovers (1912-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Barnsley (1887-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "doncaster-rovers",
+    "ground": "belle-vue-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Doncaster Rovers (1922-2006) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bradford City (1903-1985, 1986-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "southport-central",
+    "ground": "haig-avenue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haig_Avenue"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Southport; \"moved to what is now called Haig Avenue in 1905\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Oldham Athletic (1906-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "chester",
+    "ground": "sealand-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sealand_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sealand Road page: \"home stadium of Chester City Football Club ... from 1906 until 1990\"; infobox Completed 1906, Closed 1990."
+  },
+  {
+    "season": "1938-39",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: permanent home ground opened March 1906 (Anlaby Road); \"would house the team until 1939\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "crewe-alexandra",
+    "ground": "gresty-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crewe Alexandra F.C. (1906-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Stockport County (1902-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "south-shields",
+    "ground": "redheugh-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redheugh_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Redheugh Park page: infobox Opened 1930, Closed 1971, tenant Gateshead; \"built in 1930 when South Shields F.C. moved to Gateshead from Horsley Hill and became Gateshead AFC\". Club id south-shields = the club that became Gateshead AFC (clubs.json). Range from Opened/Closed (no Tenants years printed). Horsley Hill (1908-1930, R-760) ended before these seasons."
+  },
+  {
+    "season": "1938-39",
+    "club": "rotherham-united",
+    "ground": "millmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rotherham County (1907-1925) and Rotherham United (1925-2008) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "halifax-town",
+    "ground": "the-shay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Shay"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Halifax Town A.F.C. (1921-2008) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "barrow",
+    "ground": "holker-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holker_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"have played at the ground since 1909\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Wrexham A.F.C. (1864-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "rochdale",
+    "ground": "spotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotland_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Rochdale A.F.C. (1907-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "new-brighton",
+    "ground": "sandheys-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Sandheys Park page: opened 1921, tenant New Brighton A.F.C.; used by the club \"from 1921 until World War II\"; last Football League match there 2 September 1939 (printed), so it covers 1934-35 to 1938-39. Replaces the R-760 row, which had no end."
+  },
+  {
+    "season": "1938-39",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Lincoln City (1895-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "darlington",
+    "ground": "feethams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feethams"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Darlington F.C. (1883-2003) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "carlisle-united",
+    "ground": "brunton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Brunton Park page: infobox Tenants \"Carlisle United (1909-present)\"; opened 2 September 1909; open end, start printed, club still there."
+  },
+  {
+    "season": "1938-39",
+    "club": "york-city",
+    "ground": "bootham-crescent-york",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootham_Crescent"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Bootham Crescent page: infobox Tenants \"York City F.C. (1932-2020)\"; opened 31 August 1932; League matches there from 1932 to 2004 and 2012 to 2016."
+  },
+  {
+    "season": "1938-39",
+    "club": "hartlepools-united",
+    "ground": "victoria-ground-hartlepool",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Park_(Hartlepool)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Hartlepool United F.C. (1908-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "accrington-stanley",
+    "ground": "peel-park-accrington",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Park_(Accrington)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Accrington Stanley (1919-1963) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "newport-county",
+    "ground": "somerton-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox."
+  },
+  {
+    "season": "1938-39",
+    "club": "crystal-palace",
+    "ground": "selhurst-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Crystal Palace (1924-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "brighton-and-hove-albion",
+    "ground": "goldstone-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Brighton & Hove Albion (1902-1997) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "watford",
+    "ground": "vicarage-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicarage_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Watford (1922-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "reading",
+    "ground": "elm-park-reading",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"played at Elm Park for 102 years, from 1896 to 1998\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "queens-park-rangers",
+    "ground": "loftus-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loftus_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "ipswich-town",
+    "ground": "portman-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portman_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Portman Road page: infobox Tenants \"Ipswich Town (1884-present)\"; \"home ground of Ipswich Town since 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1938-39",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bristol City F.C. (1904-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "swindon-town",
+    "ground": "county-ground-swindon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"home to Swindon Town Football Club since 1896\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "aldershot",
+    "ground": "recreation-ground-aldershot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreation_Ground,_Aldershot"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Recreation Ground (Aldershot) page: infobox Tenants \"Aldershot (1927-1992)\" (Aldershot F.C., not Aldershot Town); both ends printed."
+  },
+  {
+    "season": "1938-39",
+    "club": "notts-county",
+    "ground": "meadow-lane-1910",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Notts County (1910-present) infobox; \"On 3 September 1910, County moved to Meadow Lane\"."
+  },
+  {
+    "season": "1938-39",
+    "club": "southend-united",
+    "ground": "southend-stadium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Southend Stadium page: \"It was also the home ground of Southend United F.C. between 1934 and 1955\" (both ends printed); infobox Opened 15 April 1933, Closed 26 December 1985. Replaces the held R-760 Kursaal row (move May 1934)."
+  },
+  {
+    "season": "1938-39",
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Ninian Park page: infobox Tenants \"Cardiff City (1910-2009)\"; opened 1 September 1910, closed 2009."
+  },
+  {
+    "season": "1938-39",
+    "club": "exeter-city",
+    "ground": "st-james-park-exeter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James_Park_(Exeter)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Exeter City (1904-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "afc-bournemouth",
+    "ground": "dean-court-bournemouth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vitality_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Bournemouth (1910-present) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "mansfield-town",
+    "ground": "field-mill-mansfield",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Field_Mill"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Field Mill page: infobox Tenants \"Mansfield Town (1919-present)\"; \"Mansfield Town first started playing matches there in the 1919-20 season\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1938-39",
+    "club": "northampton-town",
+    "ground": "county-ground-northampton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Northampton Town (1897-1994) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "burslem-port-vale",
+    "ground": "old-recreation-ground-hanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912)."
+  },
+  {
+    "season": "1938-39",
+    "club": "torquay-united",
+    "ground": "plainmoor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Plainmoor page: infobox Tenants \"Torquay United (1921-present)\"; \"Since 1921, the stadium has been the home of Torquay United Football Club\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1938-39",
+    "club": "clapton-orient",
+    "ground": "brisbane-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: Leyton Orient page: \"They have played home matches at Brisbane Road since 1937\" (move made in time for the start of 1937-38); open end, start year printed, club still there. Lea Bridge Stadium 1930-1937 covers the earlier seasons (see the row for 1936-37)."
+  },
+  {
+    "season": "1938-39",
+    "club": "walsall",
+    "ground": "fellows-park-walsall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Walsall F.C. (1896-1990) infobox."
+  },
+  {
+    "season": "1938-39",
+    "club": "bristol-rovers",
+    "ground": "eastville-stadium-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-786: reused printed range from the R-760 sidecar: Tenancy printed: Eastville Stadium (1897-1986) navbox."
+  }
+]

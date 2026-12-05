@@ -920,7 +920,8 @@
       "lady-woodger-1883",
       "william-cope-1884"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3920, https://www.lfchistory.net/games/3946"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3920, https://www.lfchistory.net/games/3946 Ground source: https://en.wikipedia.org/wiki/Boundary_Park",
+    "ground": "boundary-park"
   },
   {
     "club": "royal-arsenal",
@@ -950,7 +951,8 @@
       "george-burrell-1865",
       "eddie-king-1890"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3921, https://www.lfchistory.net/games/3940"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3921, https://www.lfchistory.net/games/3940 Ground source: https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)",
+    "ground": "manor-ground-plumstead"
   },
   {
     "club": "chelsea",
@@ -981,7 +983,8 @@
       "bill-cartwright-1865",
       "jack-harwood-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3922, https://www.lfchistory.net/games/3953"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3922, https://www.lfchistory.net/games/3953 Ground source: https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "ground": "stamford-bridge"
   },
   {
     "club": "bradford-city",
@@ -1006,7 +1009,8 @@
       "billy-chesser-1893",
       "frank-thompson-1885"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3923, https://www.lfchistory.net/games/3942"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3923, https://www.lfchistory.net/games/3942 Ground source: https://en.wikipedia.org/wiki/Valley_Parade",
+    "ground": "valley-parade-bradford"
   },
   {
     "club": "west-bromwich-albion",
@@ -1030,7 +1034,8 @@
       "bill-jackson-1865",
       "amos-lloyd-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3925, https://www.lfchistory.net/games/3944"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3925, https://www.lfchistory.net/games/3944 Ground source: https://en.wikipedia.org/wiki/The_Hawthorns",
+    "ground": "the-hawthorns"
   },
   {
     "club": "everton",
@@ -1055,7 +1060,8 @@
       "william-hodge-everton-1865",
       "bobby-simpson-everton-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3926, https://www.lfchistory.net/games/3945"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3926, https://www.lfchistory.net/games/3945 Ground source: https://en.wikipedia.org/wiki/Goodison_Park",
+    "ground": "goodison-park"
   },
   {
     "club": "sheffield-wednesday",
@@ -1074,7 +1080,8 @@
       "ted-glennon-1865",
       "bob-mcskimming-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3927, https://www.lfchistory.net/games/3947"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3927, https://www.lfchistory.net/games/3947 Ground source: https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+    "ground": "owlerton-hillsborough"
   },
   {
     "club": "sheffield-united",
@@ -1094,7 +1101,8 @@
       "joe-smith-sheffield-united-1865",
       "bernard-wilkinson-1878"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3928, https://www.lfchistory.net/games/3938"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3928, https://www.lfchistory.net/games/3938 Ground source: https://en.wikipedia.org/wiki/Bramall_Lane",
+    "ground": "bramall-lane"
   },
   {
     "club": "blackburn-rovers",
@@ -1115,7 +1123,8 @@
       "william-cameron-blackburn-rovers-1865",
       "wattie-aitkenhead-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3929, https://www.lfchistory.net/games/3950"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3929, https://www.lfchistory.net/games/3950 Ground source: https://en.wikipedia.org/wiki/Ewood_Park",
+    "ground": "ewood-park"
   },
   {
     "club": "derby-county",
@@ -1135,7 +1144,8 @@
       "ernie-scattergood-derby-county-1865",
       "george-richards-1865-2"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3930, https://www.lfchistory.net/games/3948"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3930, https://www.lfchistory.net/games/3948 Ground source: https://en.wikipedia.org/wiki/Baseball_Ground",
+    "ground": "baseball-ground-derby"
   },
   {
     "club": "tottenham-hotspur",
@@ -1160,7 +1170,8 @@
       "jabez-darnell-1865",
       "charlie-brittain-tottenham-hotspur-1887"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3931, https://www.lfchistory.net/games/3949"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3931, https://www.lfchistory.net/games/3949 Ground source: https://en.wikipedia.org/wiki/White_Hart_Lane",
+    "ground": "white-hart-lane"
   },
   {
     "club": "middlesbrough",
@@ -1180,7 +1191,8 @@
       "donald-mcleod-1865",
       "joe-crozier-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3932, https://www.lfchistory.net/games/3951"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3932, https://www.lfchistory.net/games/3951 Ground source: https://en.wikipedia.org/wiki/Ayresome_Park https://en.wikipedia.org/wiki/Riverside_Stadium",
+    "ground": "ayresome-park"
   },
   {
     "club": "notts-county",
@@ -1205,7 +1217,8 @@
       "jim-woolley-1865",
       "walter-bird-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3933, https://www.lfchistory.net/games/3952"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3933, https://www.lfchistory.net/games/3952 Ground source: https://en.wikipedia.org/wiki/Meadow_Lane",
+    "ground": "meadow-lane-1910"
   },
   {
     "club": "bolton-wanderers",
@@ -1229,7 +1242,8 @@
       "william-stott-1865",
       "joe-thomas-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3937, https://www.lfchistory.net/games/3957"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3937, https://www.lfchistory.net/games/3957 Ground source: https://en.wikipedia.org/wiki/Burnden_Park",
+    "ground": "burnden-park"
   },
   {
     "club": "newcastle-united",
@@ -1256,7 +1270,8 @@
       "tommy-lowes-1865",
       "john-mcdonald-1865-4"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3939, https://www.lfchistory.net/games/3941 PM (R-553 fold): john-mcdonald-1865 -> john-mcdonald-1865-4 (the man born 1886, Wikidata Q6247639; split from the 1895-96 Newcastle/Rangers man)."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata P54 full statements with a span covering the season); not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.lfchistory.net/games/3939, https://www.lfchistory.net/games/3941 PM (R-553 fold): john-mcdonald-1865 -> john-mcdonald-1865-4 (the man born 1886, Wikidata Q6247639; split from the 1895-96 Newcastle/Rangers man). Ground source: https://en.wikipedia.org/wiki/St_James%27_Park",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "barnsley",
@@ -1274,7 +1289,8 @@
       "jack-cooper-1865",
       "john-bethune-1888"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Oakwell_Stadium",
+    "ground": "oakwell"
   },
   {
     "club": "burnley",
@@ -1296,7 +1312,8 @@
       "jerry-dawson-1888",
       "samuel-gunton-1883"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Turf_Moor",
+    "ground": "turf-moor"
   },
   {
     "club": "huddersfield-town",
@@ -1323,7 +1340,8 @@
       "james-howie-1865",
       "james-macauley-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Leeds_Road",
+    "ground": "leeds-road"
   },
   {
     "club": "leeds-city",
@@ -1348,7 +1366,8 @@
       "arthur-price-1865",
       "tony-hogg-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Bury%20(h).php"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Bury%20(h).php Ground source: https://en.wikipedia.org/wiki/Elland_Road",
+    "ground": "elland-road"
   },
   {
     "club": "grimsby-town",
@@ -1365,7 +1384,8 @@
       "jimmy-gordon-grimsby-town-1865",
       "thomas-rippon-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players Ground source: https://en.wikipedia.org/wiki/Blundell_Park",
+    "ground": "blundell-park"
   },
   {
     "club": "lincoln-city",
@@ -1383,7 +1403,8 @@
       "tom-fern-1886",
       "tommy-wield-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Sincil_Bank",
+    "ground": "sincil-bank"
   },
   {
     "club": "fulham",
@@ -1401,7 +1422,8 @@
       "wattie-white-fulham-1865",
       "arthur-reynolds-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players Ground source: https://en.wikipedia.org/wiki/Craven_Cottage",
+    "ground": "craven-cottage"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1419,7 +1441,8 @@
       "ted-collins-1865",
       "george-hedley-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players Ground source: https://en.wikipedia.org/wiki/Molineux_Stadium",
+    "ground": "molineux"
   },
   {
     "club": "bury",
@@ -1442,7 +1465,8 @@
       "george-brooks-bury-1865",
       "george-foot-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(25%E2%80%9399_appearances)"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(25%E2%80%9399_appearances) Ground source: https://en.wikipedia.org/wiki/Gigg_Lane",
+    "ground": "gigg-lane"
   },
   {
     "club": "hull-city",
@@ -1455,7 +1479,8 @@
       "patrick-o-connell-1887",
       "arthur-temple-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "anlaby-road-hull"
   },
   {
     "club": "bradford-park-avenue",
@@ -1467,7 +1492,8 @@
       "george-halley-1887",
       "jimmy-smith-1889"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+    "ground": "park-avenue-bradford"
   },
   {
     "club": "clapton-orient",
@@ -1480,7 +1506,8 @@
       "fred-parker-1886",
       "ned-liddell-1878"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "ground": "millfields-road-clapton"
   },
   {
     "club": "leicester-fosse",
@@ -1495,7 +1522,8 @@
       "shirley-hubbard-1865",
       "tommy-benfield-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players Ground source: https://en.wikipedia.org/wiki/Filbert_Street",
+    "ground": "filbert-street"
   },
   {
     "club": "bristol-city",
@@ -1513,7 +1541,8 @@
       "sam-bowyer-1865",
       "tommy-broad-bristol-city-1887"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium",
+    "ground": "ashton-gate"
   },
   {
     "club": "nottingham-forest",
@@ -1526,7 +1555,8 @@
       "tommy-gibson-notts-county-1865",
       "john-derrick-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players Ground source: https://en.wikipedia.org/wiki/City_Ground",
+    "ground": "city-ground-nottingham"
   },
   {
     "club": "glossop-north-end",
@@ -1539,7 +1569,8 @@
       "john-cuffe-1880",
       "jack-brennan-1892"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/North_Road,_Glossop",
+    "ground": "north-road-glossop"
   },
   {
     "club": "stockport-county",
@@ -1549,7 +1580,8 @@
       "harry-crossthwaite-1890",
       "jimmy-mitton-stockport-county-1890"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park",
+    "ground": "edgeley-park"
   },
   {
     "club": "blackpool",
@@ -1567,7 +1599,8 @@
       "jimmy-connor-1865",
       "bob-crewdson-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._players"
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._players Ground source: https://en.wikipedia.org/wiki/Bloomfield_Road",
+    "ground": "bloomfield-road"
   },
   {
     "club": "preston-north-end",
@@ -1580,7 +1613,8 @@
       "billy-hayes-1895",
       "william-kirby-1882"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. Ground source: https://en.wikipedia.org/wiki/Deepdale_(stadium)",
+    "ground": "deepdale"
   },
   {
     "club": "motherwell",

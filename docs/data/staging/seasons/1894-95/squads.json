@@ -124,7 +124,7 @@
     "players": [
       "thomas-cain-1865",
       "charlie-parry-1869",
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "dickie-boyle-1869",
       "william-stewart-1867",
       "david-storrier-1865",
@@ -141,7 +141,6 @@
       "jack-southworth-1866",
       "smart-arridge-1872",
       "james-adams-1864",
-      "bob-kelso-1865",
       "richard-williams-1866",
       "tom-cain-1874"
     ],
@@ -582,7 +581,7 @@
     "players": [
       "jonathan-staley-1868",
       "johnny-mcmillan-1871",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "john-goodall-1863",
       "steve-bloomer-1874",
       "jack-robinson-1870",
@@ -704,7 +703,7 @@
     "ground": "deepdale",
     "players": [
       "james-trainer-1863",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "moses-sanders-1873",
       "frank-becton-1873",
       "george-drummond-1865",
@@ -716,7 +715,6 @@
       "james-sharp-1869",
       "fred-nidd-1869",
       "willie-orr-1873",
-      "bob-holmes-1867",
       "sandy-tait-1873"
     ],
     "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 17 Dec 1894, 23 Feb, 1-2 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list; Blyth joined 1894 per his page); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/february1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bob-howarth-1865: infobox 1891-94 Everton, 1894-99 Preston | fred-nidd-1869: infobox boundary only",
