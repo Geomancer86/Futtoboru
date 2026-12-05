@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "person",
+  "id": "walter-bull-notts-county-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1871-12-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Bull"
+  ],
+  "notes": "R-766: Wikipedia article prints Walter Bull, born 19 December 1871, Notts County 1894-1904; staged man is Notts County 1898-1904 (the only staged Walter Bull)"
+ },
+ {
+  "kind": "person",
+  "id": "james-iremonger-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1876-03-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_Iremonger"
+  ],
+  "notes": "R-766: Wikipedia article prints James Iremonger, born 5 March 1876, Nottingham Forest 1895-1910; the only staged James Iremonger (no squad row); staged jim-iremonger-1865 (Forest 1898-1904) is probably the same man, not merged"
+ },
+ {
+  "kind": "person",
+  "id": "james-iremonger-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_Iremonger"
+  ],
+  "notes": "R-766: birth now sourced"
+ }
+]
