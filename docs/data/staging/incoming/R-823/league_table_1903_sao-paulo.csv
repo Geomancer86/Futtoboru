@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1903,1,sao-paulo-athletic-club,8,6,1,1,21,5,13,champions,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903
+1903,2,clube-athletico-paulistano,8,6,1,1,14,4,13,lost the play-off,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903
+1903,3,mackenzie-college-sao-paulo,8,3,1,4,10,8,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903
+1903,4,internacional-sao-paulo,8,2,0,6,8,27,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903
+1903,5,germania-sao-paulo,8,1,1,6,8,17,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903
