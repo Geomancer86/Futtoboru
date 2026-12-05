@@ -93,6 +93,8 @@ def test_void_row_rule():
     assert not v({"home_goals": "", "source": "SRC:x;replay at River Plate of the annulled 26 Oct match; score not printed"})
     assert not v({"home_goals": "", "source": "SRC:x;continuation of the match suspended at 42 on 1922-12-24"})
     assert v({"home_goals": "", "source": "SRC:x;suspended, then continued or played again: printed 0:1 at suspension"})
+    assert not v({"home_goals": "", "source": "SRC:x;decided on points for a (printed 1-1 when suspended at 44)"})
+    assert v({"home_goals": "", "source": "SRC:x;first part of a suspended match (printed 0-1); the continuation row follows"})
 
 
 def test_argentine_division_files():

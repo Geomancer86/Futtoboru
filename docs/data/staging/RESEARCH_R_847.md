@@ -7,3 +7,8 @@ Sources: RSSSF arg29.html, arg30.html, read through the summarising fetch tool (
 - 1930 Primera Division: 36 clubs, 637 rows (630 matches = the table's 1260 appearances, plus 7 suspended first parts), 23 March 1930 to 12 April 1931. Rounds 19 to 35 print one date per round block; rows take the block date (also for Nov 2 blocks inside rounds 10, 11, 13, 27, 30, 35). Table equals rows for 30 clubs; the six others differ only by the goals of three matches decided on points. New club: honor-y-patria-buenos-aires (clubs.json); club-atletico-colegiales-argentina, estudiantes-c-buenos-aires (printed "Estudiantes (C)" in 1929), estudiantes-buenos-aires (printed "Estudiantes BA" in 1930) are existing records; "Platense (VL)" = platense (as 1927-28).
 - Exceptions in table_exceptions_R-847.json (3). seasons/1929 and 1930 season.json hold all existing editions, countries and countryCalendars plus the Argentine ones.
 - Primera B of 1929 (printed on arg29.html) is not read here.
+
+## Fold (R-847, 2026-12-05)
+- `incoming/R-847/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -15,7 +15,8 @@
     "peru",
     "bolivia",
     "venezuela",
-    "ecuador"
+    "ecuador",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -220,6 +221,31 @@
         "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg29.html",
+          "notes": "First match printed 1929-07-21. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg29.html",
+          "notes": "Last match printed within the calendar year 1929-12-29; the rest of the season (postponed matches, continuations, awards, play-offs) falls in the following months. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg29.html"
+        ],
+        "notes": "Matches on Sundays; some dates are Thursdays or other days as printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1929, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -438,6 +464,52 @@
         "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
       ],
       "notes": "Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1929",
+      "competition": "argentine-primera-division",
+      "name": "1929 Argentine Primera Division (Asociacion Amateurs Argentina de Football)",
+      "participants": [
+        "gimnasia-y-esgrima-la-plata",
+        "river-plate-buenos-aires",
+        "club-atletico-lanus",
+        "racing-club-avellaneda",
+        "club-almagro",
+        "talleres-remedios-de-escalada",
+        "club-san-fernando",
+        "club-atletico-colegiales-argentina",
+        "club-el-porvenir",
+        "estudiantes-la-plata",
+        "club-atletico-tigre",
+        "argentino-del-sud",
+        "banfield-athletic-club",
+        "club-atletico-huracan",
+        "club-atletico-atlanta",
+        "club-atletico-san-isidro",
+        "estudiantes-c-buenos-aires",
+        "platense",
+        "boca-juniors",
+        "san-lorenzo-de-almagro",
+        "club-atletico-independiente",
+        "estudiantil-porteno",
+        "chacarita-juniors",
+        "velez-sarsfield",
+        "argentinos-juniors",
+        "barracas-central",
+        "sportivo-palermo-buenos-aires",
+        "quilmes-cricket-club",
+        "club-atletico-defensores-de-belgrano",
+        "sportivo-buenos-aires",
+        "excursionistas-buenos-aires",
+        "argentino-de-quilmes",
+        "argentino-de-banfield",
+        "ferro-carril-oeste",
+        "sportivo-barracas"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg29.html"
+      ],
+      "notes": "The 1929 Primera Division (RSSSF arg29.html): played as two groups (Odd, 18 clubs; Even, 17 clubs; 17 or 16 matches each, one round-robin), then a three-match play-off for first place in Group Even (Boca Juniors v San Lorenzo), a third-place match and a championship final between the two group winners (Gimnasia y Esgrima LP beat Boca Juniors 2-1 on 9 February 1930). Many clubs withdrew or forfeited in December 1929 and January 1930 (awards as printed). The season runs 21 July 1929 to 9 February 1930. One edition holds all 35 clubs."
     }
   ]
 }

@@ -3113,5 +3113,86 @@
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-lanus",
+      "club-atletico-tigre",
+      "club-el-porvenir",
+      "estudiantes-la-plata",
+      "gimnasia-y-esgrima-la-plata",
+      "river-plate-buenos-aires",
+      "racing-club-avellaneda",
+      "club-almagro",
+      "talleres-remedios-de-escalada",
+      "club-san-fernando",
+      "club-atletico-colegiales-argentina",
+      "argentino-del-sud",
+      "banfield-athletic-club",
+      "club-atletico-huracan",
+      "club-atletico-atlanta",
+      "club-atletico-san-isidro",
+      "estudiantes-c-buenos-aires",
+      "platense",
+      "boca-juniors",
+      "estudiantil-porteno",
+      "chacarita-juniors",
+      "velez-sarsfield",
+      "argentinos-juniors",
+      "sportivo-palermo-buenos-aires",
+      "quilmes-cricket-club",
+      "sportivo-buenos-aires",
+      "excursionistas-buenos-aires",
+      "argentino-de-quilmes",
+      "argentino-de-banfield",
+      "ferro-carril-oeste",
+      "sportivo-barracas"
+    ],
+    "reason": "Primera Division 1929, Group Odd. The printed table equals the rows for 14 of 18 clubs. Tigre v Lanus of 29 December 1929 (abandoned at 1-0 in 54, Tigre lost points, Lanus awarded the points per the printed discrepancy list) is a row without goals because matches decided on points are rows without goals and no score is taken from a table; the printed table counts its goal (Lanus GA 17, Tigre GF 28 against 16 and 27 in the rows) and the win. Estudiantes LP v El Porvenir of 15 September 1929 (abandoned at 0-0 in 75, Estudiantes LP lost points) is a row without goals; the printed table credits El Porvenir with the win (a credited side the page does not print) and Estudiantes LP with the loss, so El Porvenir has 15 points in the rows against 17 printed and Estudiantes LP has one loss fewer. Withdrawals and forfeits (wp-lp / lp-wp / lp-lp) are awards, rows without goals that count as a win and a loss (lp-lp: a loss each) and agree with the table. Talleres RE v Gimnasia y Esgrima LP (printed 26 January 1930, 0-1, with the note that 8 September was abandoned at 0-1 in 75) is one row dated 26 January 1930, a continuation as printed; the page prints no separate first-part row. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: gimnasia-y-esgrima-la-plata, river-plate-buenos-aires, racing-club-avellaneda, club-almagro, talleres-remedios-de-escalada, club-san-fernando, club-atletico-colegiales-argentina, argentino-del-sud, banfield-athletic-club, club-atletico-huracan, club-atletico-atlanta, club-atletico-san-isidro, estudiantes-c-buenos-aires, platense, boca-juniors, estudiantil-porteno, chacarita-juniors, velez-sarsfield, argentinos-juniors, sportivo-palermo-buenos-aires, quilmes-cricket-club, sportivo-buenos-aires, excursionistas-buenos-aires, argentino-de-quilmes, argentino-de-banfield, ferro-carril-oeste, sportivo-barracas.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg29.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1929",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "barracas-central",
+      "club-atletico-defensores-de-belgrano"
+    ],
+    "reason": "Primera Division 1929, Group Even. The printed table equals the rows for 15 of 17 clubs. Defensores de Belgrano v Barracas Central of 25 August 1929 (abandoned at 1-1 in 70, Defensores de Belgrano lost points, Barracas Central awarded the points per the printed discrepancy list) is a row without goals; the printed table counts its goal each and the win for Barracas Central (rows: 13 points, 15 GF, 29 GA; printed: 15 points, 16 GF, 30 GA; Defensores de Belgrano one loss fewer, one goal fewer each way). Independiente v Argentinos Juniors (printed 3-1, abandoned in 75, Argentinos Juniors lost points) and Argentino de Quilmes v Independiente (printed 3-1, abandoned in 78, not continued) keep their printed scores and agree with the table. The play-off for first place of Group Even (Boca Juniors v San Lorenzo, 19 and 26 January and 2 February 1930), the third-place match (San Lorenzo forfeited to River Plate) and the final (Gimnasia y Esgrima LP beat Boca Juniors 2-1) are in results_1929_argentina_playoff.csv and are not in the group tables.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg29.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1930",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "chacarita-juniors",
+      "club-atletico-huracan",
+      "ferro-carril-oeste",
+      "club-san-fernando",
+      "excursionistas-buenos-aires",
+      "sportivo-palermo-buenos-aires",
+      "argentino-del-sud",
+      "sportivo-buenos-aires",
+      "talleres-remedios-de-escalada",
+      "racing-club-avellaneda",
+      "gimnasia-y-esgrima-la-plata",
+      "sportivo-barracas",
+      "estudiantes-buenos-aires",
+      "club-almagro",
+      "honor-y-patria-buenos-aires"
+    ],
+    "reason": "Primera Division 1930. The printed table equals the rows for 30 of 36 clubs on goals (the six clubs with goal differences are Chacarita Juniors, Huracan, Ferro Carril Oeste, San Fernando, Excursionistas and Sportivo Palermo). Three matches suspended and not continued were decided on points and are rows without goals: Sportivo Palermo v Chacarita Juniors (8 June, printed 1-1 at 44, Chacarita won points), Excursionistas v Ferro Carril Oeste (9 November, printed 1-1 at 50, Excursionistas won points) and Huracan v San Fernando (3 January 1931, printed 3-3 at 60, Huracan won points); the printed table counts their goals (1 each, 1 each, 3 each). A fourth, Argentino del Sud v Sportivo Buenos Aires (24 August, printed 0-0 at 10, Argentino del Sud lost points; credited side not printed) has no goals, so no goal difference; the table credits Sportivo Buenos Aires with the win. Suspended matches that were not continued but not decided on points keep their printed scores. Seven suspended first parts (Barracas Central v Ferro Carril Oeste, continued 5 April 1931; Quilmes v Defensores de Belgrano, Argentinos Juniors v Chacarita Juniors and El Porvenir v San Lorenzo, replayed 28 December; Argentino de Banfield v Independiente, Estudiantil Porteno v Boca Juniors and Banfield v Ferro Carril Oeste, continued 28 December) are rows without goals plus the later row. Withdrawals (wp-lp / lp-wp) are awards and agree with the table. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: talleres-remedios-de-escalada, racing-club-avellaneda, gimnasia-y-esgrima-la-plata, sportivo-barracas, estudiantes-buenos-aires, club-almagro, honor-y-patria-buenos-aires.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg30.html"
+    ]
   }
 ]

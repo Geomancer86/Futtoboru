@@ -14,7 +14,8 @@
     "peru",
     "bolivia",
     "venezuela",
-    "ecuador"
+    "ecuador",
+    "argentina"
   ],
   "editions": [
     {
@@ -184,6 +185,53 @@
         "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
       ],
       "notes": "The page gives 9 teams for 1930 and 1931. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1930",
+      "competition": "argentine-primera-division",
+      "name": "1930 Argentine Primera Division (Asociacion Amateurs Argentina de Football)",
+      "participants": [
+        "boca-juniors",
+        "estudiantes-la-plata",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "talleres-remedios-de-escalada",
+        "racing-club-avellaneda",
+        "club-atletico-independiente",
+        "gimnasia-y-esgrima-la-plata",
+        "chacarita-juniors",
+        "quilmes-cricket-club",
+        "sportivo-buenos-aires",
+        "platense",
+        "banfield-athletic-club",
+        "club-atletico-huracan",
+        "velez-sarsfield",
+        "sportivo-barracas",
+        "argentinos-juniors",
+        "ferro-carril-oeste",
+        "club-san-fernando",
+        "club-atletico-tigre",
+        "estudiantil-porteno",
+        "estudiantes-buenos-aires",
+        "club-almagro",
+        "club-atletico-atlanta",
+        "club-atletico-defensores-de-belgrano",
+        "club-el-porvenir",
+        "excursionistas-buenos-aires",
+        "club-atletico-lanus",
+        "barracas-central",
+        "argentino-de-banfield",
+        "sportivo-palermo-buenos-aires",
+        "argentino-de-quilmes",
+        "club-atletico-colegiales-argentina",
+        "club-atletico-san-isidro",
+        "honor-y-patria-buenos-aires",
+        "argentino-del-sud"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg30.html"
+      ],
+      "notes": "The 1930 Primera Division (RSSSF arg30.html): 36 clubs, 35 matches each, Boca Juniors champions with 61 points; Honor y Patria and Argentino del Sud relegated (printed). The season runs 23 March 1930 to 12 April 1931 (postponed matches and continuations carry their printed dates)."
     }
   ],
   "countryCalendars": [
@@ -363,6 +411,31 @@
         "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg30.html",
+          "notes": "First match printed 1930-03-23. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg30.html",
+          "notes": "Last match printed within the calendar year 1930-12-28; the rest of the season (postponed matches, continuations, awards, play-offs) falls in the following months. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg30.html"
+        ],
+        "notes": "Matches on Sundays; some dates are Thursdays or other days as printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1930, every month in the start year (inverted)."
     }
   ]
 }

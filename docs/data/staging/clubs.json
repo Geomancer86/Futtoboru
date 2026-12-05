@@ -84664,5 +84664,17 @@
       "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
     ],
     "notes": "R-849: amateur APEA 1935 starter that abandoned the championship; its two matches (16 Jun 0-1 v Jardim America, 7 Jul 3-4 v EC Sao Caetano) are void rows. Table-only record."
+  },
+  {
+    "id": "honor-y-patria-buenos-aires",
+    "name": "Honor y Patria",
+    "fullName": "Honor y Patria",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg30.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
+    ],
+    "notes": "R-847: printed \"Honor y Patria\" in the 1930 Primera Division (35th of 36, 14 points, relegated). es Wikipedia: from Bernal, promoted as champion of the Segunda Division. Founding date and ground not read here."
   }
 ]
