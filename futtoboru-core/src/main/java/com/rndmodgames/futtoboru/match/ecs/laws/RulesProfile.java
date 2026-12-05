@@ -62,10 +62,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
                 y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
                 y >= 1913 ? 10 : 6, y >= 1889, y >= 1891,
-                // RULE-EFF1: the 1892 second touch, 1892 dangerous play and 1893 pushing laws still wait in the
-                // staging pack (D42); the table follows the shipped era until F1 promotes them, then reads y < 1892,
-                // y >= 1892, y >= 1893 (EraRulesTests compares the two every season)
-                true, false, false);
+                y < 1892, y >= 1892, y >= 1893);
     }
 
     /**

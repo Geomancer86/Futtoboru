@@ -23,18 +23,17 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Vec3;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
-import com.rndmodgames.futtoboru.system.data.RuleEff1Fixture;
 
 /**
  * RULE-EFF1: the 1889-1893 laws with effects in the ECS engine, each the season before and the season it comes in:
  * the referee's free kick for dangerous play without appeal (1889), no goal from a goal kick (1890), the referee
  * acting without appeal (1891), the 1891 markings, the kicker's second touch and dangerous play (1892), pushing a
  * penalty offence (1893), and the 1889 ball weight. No officials in these worlds: the truth decides an appeal. The
- * 1891 markings, 1892 and 1893 laws still wait in staging (D42), so the era here is core plus {@link RuleEff1Fixture}.
+ * era is the shipped core (the laws were promoted from staging, PROMO-LAWS).
  */
 class RuleEff1LawsTest {
 
-    private static final EraProfile ERA = RuleEff1Fixture.profile();
+    private static final EraProfile ERA = EraProfile.loadDefault();
     private static final EraProfile SHIPPED = EraProfile.loadDefault();
     private static final double HL = Laws.PITCH.halfLength();
 
@@ -73,8 +72,9 @@ class RuleEff1LawsTest {
         for (int y = 1888; y <= 1896; y++) {
             RulesProfile shipped = RulesProfile.fromEra(SHIPPED.at(LocalDate.of(y, 10, 1)), y);
             assertEquals(RulesProfile.forSeason(y), shipped, "season " + y);
-            assertTrue(shipped.penaltyKickerSecondTouch() && !shipped.dangerousPlay() && !shipped.penaltyForPushing(),
-                    "the staged laws are not in core before 15 Dec (D42)");
+            assertEquals(y < 1892, shipped.penaltyKickerSecondTouch(), "second touch " + y);
+            assertEquals(y >= 1892, shipped.dangerousPlay(), "dangerous play " + y);
+            assertEquals(y >= 1893, shipped.penaltyForPushing(), "pushing " + y);
         }
     }
 
