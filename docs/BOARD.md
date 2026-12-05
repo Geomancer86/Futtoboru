@@ -24,7 +24,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
 | GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 | RULE-EFF2 (B3 next #11, D61 F6 batch 2): next uncoded real-effect era events (ACT-01) given real readers, after WS RULE-EFF1 | BOOK3PRO | `b3/RULE-EFF2` | 2026-12-05 |
-| CAREER-09 (B3 next #10): AI secretaries retire by age; the player's retirement letter at 65+ | BOOK3PRO | `b3/CAREER-09` | 2026-12-05 |
+| CAREER-09: COVERED by WS CAREER-12 (merged 5 Dec: AI retire by age, player's retirement letter from 60, asked at 70, succession). **B3: please drop b3/CAREER-09**; CAREER-10 (legacy: honours list, longest-serving, testimonial letter) is free for B3 | BOOK3PRO | `b3/CAREER-09` (drop) | 2026-12-05 |
 ## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-92b: fix: Second Division size by season (12 in 1892-93, 15 in 1893-94; game falls back to 12) + 1893-94 First Division results (2 undated matches) | WORKSTATION | `ws/PACK-92b` | 2026-12-05 |
 | PROMO-PEOPLE: D68: core births R-710/722/725/729/733, R-726 core-id dedupes (Kelso by hand), R-747 core restores | WORKSTATION | `ws/PROMO-PEOPLE` | 2026-12-05 |
 | DIFF-02: D67 Easy/Hard values live: difficulty.json rows read by their systems (learning, growth scaled by club staff on Easy), lower-only Make it easier; Normal unchanged | WORKSTATION | `ws/DIFF-02` | 2026-12-05 |
+| CAREER-04c: D67 staff school (DIFFICULTY §2.3): mentors (trainer, committee men, captain, clerk, friendly paper) speed his learning, ranks, 8-week rule, cap +50%; AI season-end step; facilities behind grounds fields | WORKSTATION | `ws/CAREER-04c` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
