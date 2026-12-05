@@ -1,0 +1,69 @@
+[
+  {
+    "standing": "league",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": 160,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+    ],
+    "notes": "1923-24: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+    ],
+    "notes": "1923-24: no staged money row; every field inherited (see provenance)."
+  },
+  {
+    "standing": "amateur",
+    "clubs": [
+      "old-carthusians",
+      "old-westminsters",
+      "old-brightonians",
+      "swifts",
+      "chatham-town",
+      "heeley",
+      "derby-junction"
+    ],
+    "professionalShare": 0,
+    "seasonWageMin": 0,
+    "seasonWageMax": 0,
+    "summerWageMin": 0,
+    "summerWageMax": 0,
+    "summerPayShare": 0,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+      "https://en.wikipedia.org/wiki/Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Heeley_F.C.",
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+    ],
+    "notes": "1923-24: no staged money row; every field inherited (see provenance)."
+  }
+]

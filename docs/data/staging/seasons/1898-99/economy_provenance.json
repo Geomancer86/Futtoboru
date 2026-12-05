@@ -9,12 +9,16 @@
         "pence": 300
       },
       "leagueAdmissionPence": {
-        "status": "rule-in-force",
+        "status": "sourced",
         "value": 6,
-        "printed": "6d (League minimum admission rule)",
+        "printed": "6d",
         "pence": 6,
         "confidence": "unverified",
-        "source": "1890 annual meeting"
+        "sources": [
+          "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
+          "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx"
+        ],
+        "note": "rule-in-force, League minimum admission 1890 (6d): Northumbria dissertation (O. White) p. 39 citing Inglis p. 21; Scambler: 'The minimum price of admission for a League match was sixpence (2.5p)'. No later change to the minimum is printed in either, so the 1890 rule stands as in force; Scambler adds only that prices rose 'to an average of one shilling (5p) between the Wars' (an average, not a minimum, not recorded as a value)."
       },
       "cupAdmissionPence": {
         "status": "inherited",
@@ -305,9 +309,9 @@
       },
       "seasonWageMax": {
         "status": "inherit-sourced",
-        "value": 100,
-        "pence": 1200,
-        "inheritedFrom": "1890-91",
+        "value": 80,
+        "pence": 960,
+        "inheritedFrom": "1905-06",
         "confidence": "placeholder"
       },
       "summerWageMin": {

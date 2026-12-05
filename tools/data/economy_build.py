@@ -45,8 +45,22 @@ PER_WEEK = {"week": 1.0, "weekly": 1.0, "year": 1 / 52, "annum": 1 / 52, "month"
 _LSD = re.compile(r"(\d+(?:\.\d+)?)\s*(guineas?|gns?|£|l|s|d)(?![a-z])")
 
 
-def seasons() -> list:
-    return [f"{y}-{(y + 1) % 100:02d}" if y != 1899 else "1899-1900" for y in range(FIRST, LAST + 1)]
+LAST_PACK = 1938  # last season start year of the pack range (1938-39)
+START_SEASONS = ("1888-89", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26")  # D61 Q-6 start seasons
+_SEASON_DIR = re.compile(r"^(\d{4})-(\d{2}|\d{4})$")
+
+
+def seasons(staging: Path = STAGING) -> list:
+    """The chain built, in start-year order: 1888-89..1899-1900, every start season, and every season with a staged
+    folder (2026-12-04, D61 PM: later start seasons had no build). Each season inherits from the one before it."""
+    names = {f"{y}-{(y + 1) % 100:02d}" if y != 1899 else "1899-1900" for y in range(FIRST, LAST + 1)}
+    names |= set(START_SEASONS)
+    sdir = staging / "seasons"
+    if sdir.is_dir():
+        # capped at the pack range (pack_ready.SEASONS ends 1938-39): inheriting 1888 wages / the 1890 6d rule into modern
+        # staged seasons would be misleading, not a build
+        names |= {p.name for p in sdir.iterdir() if p.is_dir() and _SEASON_DIR.match(p.name) and FIRST <= int(p.name[:4]) <= LAST_PACK}
+    return sorted(names, key=lambda s: int(s[:4]))
 
 
 def window(season: str):
@@ -149,9 +163,12 @@ def _candidates(season: str, proposed: Path):
         if isinstance(r, dict) and r.get("season") == season:
             ev.append({"kind": "season-average-crowd", **{k: v for k, v in r.items() if k != "sources"}})
 
-    rows = _json(proposed / "economy_R-704.json", [])
-    rows = rows.get("rows", []) if isinstance(rows, dict) else rows
-    for r in rows if isinstance(rows, list) else []:
+    rows = []  # every economy_R-*.json (R-704, R-732, R-758...), not only R-704's file (2026-12-04)
+    for f in sorted(proposed.glob("economy_R-*.json")) if proposed.exists() else []:
+        d = _json(f, [])
+        d = d.get("rows", []) if isinstance(d, dict) else d
+        rows += d if isinstance(d, list) else []
+    for r in rows:
         if not isinstance(r, dict) or r.get("season") != season:
             continue
         item = re.sub(r"[_\s]+", "-", str(r.get("item", "")).lower())
@@ -209,11 +226,11 @@ def _record(f, st, prev, prev_season, base):
 
 
 def build_all(staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
-    """Chain 1888-89 .. 1899-1900; returns {season: {'economy': [..], 'contracts': [..], 'evidence': [..]}}."""
+    """Chain every season of seasons(staging) (1888-89 onward); returns {season: {'economy': [..], 'contracts': [..], 'evidence': [..]}}."""
     proposed = staging / "proposed"
     base = _base(core_root)
     prev, prev_season, out = None, None, {}
-    for season in seasons():
+    for season in seasons(staging):
         cand, ev = _candidates(season, proposed)
         res = {}
         for f in ("economy", "contracts"):
@@ -269,7 +286,7 @@ def _nearest_sourced(built: dict, order: list, i: int, f: str, field: str):
         rec = next((r for r in built[s][f] if r["standing"] == "league"), {})
         if (rec.get("provenance") or {}).get(field, {}).get("status") != "sourced":
             continue
-        key = (abs(j - i), j > i)
+        key = (abs(int(s[:4]) - int(order[i][:4])), j > i)
         if best is None or key < best[0]:
             best = (key, s, rec)
     return best and (best[1], best[2])
@@ -329,7 +346,7 @@ def write(built: dict, staging: Path = STAGING, which=None) -> None:
 
 
 def report(built: dict) -> str:
-    out = ["# ECON-01 report: money by season 1888-89..1899-1900", "",
+    out = ["# ECON-01 report: money by season (1888-89 onward: start seasons and staged seasons)", "",
            "Built by `python tools/data/economy_build.py --all`. S = sourced for the season, I = inherited from the latest earlier season, "
            "M = missing, R = rule-in-force, and (D67, L1/L2 only) the 3 levels `inherit-sourced` = taken from the nearest sourced season, "
            "`generated` = an era baseline (placeholder). Gate items (league standing): wage min/max (contracts.json), admission and prize money "
@@ -365,8 +382,8 @@ def main(argv=None) -> int:
     ap.add_argument("--staging", type=Path, default=STAGING)
     ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
     a = ap.parse_args(argv)
-    if not a.all and a.season not in seasons():
-        print("give a season 1888-89..1899-1900 or --all", file=sys.stderr)
+    if not a.all and a.season not in seasons(a.staging):
+        print("give a built season (see seasons()) or --all", file=sys.stderr)
         return 2
     built = build_all(a.staging, a.core_root)
     if a.all:
