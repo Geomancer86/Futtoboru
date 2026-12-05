@@ -21,6 +21,9 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * @author Geomancer86
  */
 public class ClubInfoScreenTable extends VisTable {
+    /** actor name of the cards that tell the club's history (ground story, history panel, records): they may name past seasons */
+    public static final String HISTORY_CARD = "club.history";
+
 
     // keep track for easy access
     Futtoboru game;
@@ -95,6 +98,7 @@ public class ClubInfoScreenTable extends VisTable {
 
         VisTable story = ClubFacts.stadiumStory(club);
         if (story != null) {
+            story.setName(HISTORY_CARD); // history text: a test may skip it when it hunts stale live data
             this.add(story).colspan(2).left().growX().pad(gap);
             this.row();
         }
@@ -102,12 +106,15 @@ public class ClubInfoScreenTable extends VisTable {
         VisTable historyPanel = ClubHistoryPanel.build(club, game.getSession(), game.getGameEngine().getMainMenuManager());
         if (historyPanel != null) {
             VisTable card = Cards.card();
+            card.setName(HISTORY_CARD);
             card.add(historyPanel).left().growX();
             this.add(card).colspan(2).left().growX().pad(gap);
             this.row();
         }
         // AN-02: the club's record book, from the matches played
-        this.add(ClubRecordsPanel.records(currentGame, club)).colspan(2).left().growX().pad(gap);
+        VisTable records = ClubRecordsPanel.records(currentGame, club);
+        records.setName(HISTORY_CARD); // the club's all-time records name their seasons
+        this.add(records).colspan(2).left().growX().pad(gap);
         this.row();
     }
 
