@@ -1083,7 +1083,15 @@ public class DatabaseLoader {
                 Player player = createPlayer(person, club, start, dataIds, rng, startYear, band);
                 player.setPosition(positions.get(personId));
                 GameData.SquadRating rating = ratings.get(personId);
-                if (rating != null) {
+                if (rating != null && rating.continuous()) {
+                    // RAT-E4 (D62): scored from evidence, R drives the attributes (age step from a full birth date)
+                    DataRecord personRecord = data.get(GameData.PERSON, personId);
+                    com.rndmodgames.futtoboru.system.generators.RatingProfile.applyContinuous(player,
+                            player.getPosition(), rating.r(),
+                            com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
+                                    personRecord == null ? null : personRecord.str("born"), startYear),
+                            rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
+                } else if (rating != null) {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
