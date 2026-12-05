@@ -1,0 +1,218 @@
+{
+  "id": "1911",
+  "name": "1911 Season",
+  "description": "Staged pack for the 1911 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1911-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+    "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911",
+    "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+    "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1911",
+      "competition": "uruguayan-primera-division",
+      "name": "1911 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "dublin-montevideo",
+        "nacional-uruguay",
+        "bristol-montevideo",
+        "central-football-club-montevideo",
+        "libertad-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+        "https://1891.uy/campeonatos/1/1911/partidos"
+      ],
+      "notes": "Eight clubs, double round-robin of 14 rounds (56 matches, es Wikipedia). Rows staged: the 14 CURCC matches only (1891.uy club database; no free source found prints the other matches); RSSSF and es Wikipedia tables agree. Libertad relegated, Universal promoted."
+    },
+    {
+      "id": "argentine-primera-division-1911",
+      "competition": "argentine-primera-division",
+      "name": "1911 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "porteno-athletic-club",
+        "club-atletico-san-isidro",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "gimnasia-y-esgrima-buenos-aires",
+        "belgrano-athletic-club",
+        "estudiantes-buenos-aires",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg11.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
+      ],
+      "notes": "Nine clubs, double round-robin, 72 results of which one is a walkover (RSSSF, page arg11.html; es Wikipedia prints the table, same figures). Racing Club is new in the Primera. Alumni and Porteno finished level on 23 points; Alumni won the championship playoff 2-1 on 26 November (at Gimnasia y Esgrima BA). Porteno v Belgrano Athletic (19 Nov) is a walkover, Belgrano withdrew. No relegation (es Wikipedia: the Asociacion cancelled relegations). Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1911",
+      "competition": "campeonato-paulista",
+      "name": "1911 Campeonato Paulista",
+      "participants": [
+        "sao-paulo-athletic-club",
+        "sport-club-americano-sao-paulo",
+        "clube-athletico-paulistano",
+        "germania-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+        "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
+      ],
+      "notes": "Six clubs, single round-robin of 5 matches each planned (24 rows played); Athletica das Palmeiras left the championship after 16 July (it had asked for its 3-4 defeat to be annulled; the league upheld the result). Sao Paulo Athletic champions. One match date disagrees: pt Wikipedia prints 12/12 for Ypiranga 1-2 Sao Paulo Athletic (listed between 1 and 22 October), RSSSF prints 12 October; the row follows RSSSF. Table as printed by pt Wikipedia (RSSSF prints the five clubs that stayed). Home and away as printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "football-association-of-chile-championship-1911",
+      "competition": "football-association-of-chile-championship",
+      "name": "1911 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF: eight teams took part."
+    },
+    {
+      "id": "santiago-football-association-league-1911",
+      "competition": "santiago-football-association-league",
+      "name": "1911 Copa Unión (Santiago)",
+      "participants": [
+        "magallanes",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911"
+      ],
+      "notes": "Champion only, no CSV. Eight clubs, single round-robin (Alianza, Eleuterio Ramírez, English, Gimnástico, London, Magallanes A and B, Santiago National; participants holds the clubs with records, Magallanes A/B not told apart). Printed points only: Eleuterio Ramírez 13, Santiago National 11, Magallanes A 10, Gimnástico 9, English 6, London 4, Magallanes B 3, Alianza 1. Eleuterio Ramírez champion."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-19",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1911/partidos",
+          "notes": "First printed match 1911-04-19 (Penarol round 1). Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1911/partidos",
+          "notes": "Last printed match 1911-12-03. Only Penarol matches are printed (1891.uy club database), so this is the first/last date of that club, not of the league. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1911/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-07",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg11.html",
+          "notes": "First match printed 7 May 1911 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg11.html",
+          "notes": "Last match printed 26 November 1911, the championship playoff (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg11.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1911_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "notes": "First match printed 1911-05-03 (earliest of the LPF and APEA editions, RSSSF and pt Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "notes": "Last match printed 1911-10-29 (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+          "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    }
+  ]
+}

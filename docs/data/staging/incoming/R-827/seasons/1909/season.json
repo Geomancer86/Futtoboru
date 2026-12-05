@@ -1,0 +1,191 @@
+{
+  "id": "1909",
+  "name": "1909 Season",
+  "description": "Staged pack for the 1909 season (calendar-year season): the Uruguayan Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1909-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+    "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+    "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1909",
+      "competition": "uruguayan-primera-division",
+      "name": "1909 Uruguayan Primera Division",
+      "participants": [
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "river-plate-fc-montevideo",
+        "nacional-uruguay",
+        "dublin-montevideo",
+        "central-football-club-montevideo",
+        "bristol-montevideo",
+        "colon-montevideo",
+        "teutonia-montevideo",
+        "french-montevideo",
+        "oriental-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+      ],
+      "notes": "Eleven clubs, double round-robin of 20 matches each; Central, Colon and Oriental promoted. Final table only; RSSSF and es Wikipedia agree on every figure (RSSSF prints Central and Bristol both 6th and skips 8th)."
+    },
+    {
+      "id": "argentine-primera-division-1909",
+      "competition": "argentine-primera-division",
+      "name": "1909 Argentine Primera Division",
+      "participants": [
+        "buenos-aires-english-high-school",
+        "river-plate-buenos-aires",
+        "quilmes-cricket-club",
+        "estudiantes-buenos-aires",
+        "belgrano-athletic-club",
+        "club-atletico-san-isidro",
+        "porteno-athletic-club",
+        "argentino-de-quilmes",
+        "reformer-athletic-club",
+        "lomas-athletic"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1909.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1909_(Argentina)"
+      ],
+      "notes": "Ten clubs, double round-robin, 90 results (RSSSF; es Wikipedia prints only the table, same figures). Alumni won with 32 points. Five results are awarded without a score (Reformer, San Isidro, Argentino de Quilmes and Porteno withdrew); the last three, in the round of 21 November, have no separate date printed. Estudiantes v River Plate of 5 September was suspended at 0-0 and finished on 11 November. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-paulista-1909",
+      "competition": "campeonato-paulista",
+      "name": "1909 Campeonato Paulista",
+      "participants": [
+        "athletica-das-palmeiras-sao-paulo",
+        "clube-athletico-paulistano",
+        "sport-club-americano-sao-paulo",
+        "germania-sao-paulo",
+        "sao-paulo-athletic-club",
+        "internacional-sao-paulo"
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
+      ],
+      "notes": "Six clubs, 30 listed matches (the infobox says 29) from 13 May to 21 November 1909 (pt Wikipedia). Internacional is marked 'Desclassificado da liga' but kept in the table with 14 points. AA das Palmeiras and Paulistano were level; AA das Palmeiras won the play-off 2-1 on 5 December (results_1909_sao-paulo_playoff.csv); the printed table includes it for both. Two walkovers (10 and 17 October) are rows without goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1909",
+      "competition": "football-association-of-chile-championship",
+      "name": "1909 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1909",
+      "competition": "santiago-football-association-league",
+      "name": "1909 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Gimnástico champion, runner-up National Star (Asociación de Football de Santiago page list). No table, participants or results read."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1909.html",
+          "notes": "First match printed 2 May 1909 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1909.html",
+          "notes": "Last round printed 21 November 1909 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1909.html",
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1909_(Argentina)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-13",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909",
+          "notes": "First match printed 13 May 1909. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909",
+          "notes": "Last league match printed 21 November 1909; the title play-off was 5 December. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
+    }
+  ]
+}
