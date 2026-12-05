@@ -490,5 +490,15 @@
       "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
     ],
     "notes": "R-825. From 1913 two Sao Paulo championships ran side by side: the LPF (competition campeonato-paulista) and the APEA, founded by Paulistano, Mackenzie and AA das Palmeiras. The FPF (founded 1941) recognised both as official editions (pt Wikipedia footnote)."
+  },
+  {
+    "id": "campeonato-carioca-afrj",
+    "name": "Campeonato Carioca (AFRJ)",
+    "longName": "The 1912 championship of the Associacao de Football do Rio de Janeiro, a breakaway league of the Campeonato Carioca",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824. Rival league to the LMSA in 1912 (Botafogo champions); the clubs rejoined the merged Metropolitana in 1913."
   }
 ]

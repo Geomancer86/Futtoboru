@@ -17,7 +17,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1909-07-11,botafogo-football-club,haddock-lobo-rio,13,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
 1909-07-18,riachuelo-rio,america-football-club-rio,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
 1909-07-25,haddock-lobo-rio,riachuelo-rio,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
-1909-08-15,haddock-lobo-rio,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; abandoned or interrupted, printed score 2-2, no goals recorded; printed 2-2 and ""Mangueira abandoned""; the printed table counts the 2-2 in the Mangueira GF/GA"
+1909-08-15,haddock-lobo-rio,mangueira-rio,2,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; abandoned or interrupted, printed score 2-2, no goals recorded; printed 2-2 and ""Mangueira abandoned""; the printed table counts the 2-2 in the Mangueira GF/GA; PM 2026-12-05: the printed 2-2 stood (the printed table counts it), so goals are entered"
 1909-08-22,fluminense-football-club,botafogo-football-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm
 1909-08-22,riachuelo-rio,mangueira-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm; walkover awarded to riachuelo-rio as printed, no score printed; printed 0-WO (marker beside Mangueira)"
 1909-08-29,america-football-club-rio,haddock-lobo-rio,8,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1909.htm

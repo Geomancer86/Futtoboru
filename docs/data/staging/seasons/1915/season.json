@@ -108,6 +108,24 @@
         "https://www.rsssf.org/tablesa/arg15.html"
       ],
       "notes": "One league after the AFA and FAF merged, 25 clubs, single double round-robin of 24 matches each (300 matches; RSSSF page arg15.html). Racing Club and San Isidro finished level on 46 points; Racing won the championship playoff 1-0 on 6 January 1916 (results_1915_argentina_playoff.csv; the playoff is not in the printed table). Racing's last league match was 2 January 1916. Kimberley, Defensores de Belgrano, Comercio and Floresta were relegated. Quilmes v Estudiantes (BA) of 18 April (printed 0:4) was annulled and replayed on 1 November. Five matches are printed as awards without a score (wp-lp / lp-wp) and three printed scores carry a note that a club lost the points (Banfield v Porteno 10 October, Banfield v San Isidro 31 October, Racing v Independiente 12 December); the printed scores are kept and the table counts the points as awarded. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1915",
+      "competition": "campeonato-carioca",
+      "name": "1915 Campeonato Carioca",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "rio-cricket-and-athletic-association",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
+      ],
+      "notes": "Seven clubs, two turns of six matches each (first-turn champion and overall champion Flamengo), 2 May to 31 Oct 1915 (42 matches) plus a 1 Nov replay of the 18 Jul match America-Fluminense (annulled after a pitch invasion; America won the replay 5-3 per the RSSSF notes). RSSSF prints a first-turn table and a second-turn table that runs over all 12 matches, which is the final table staged. The 2 May Flamengo 2-2 Rio Cricket was awarded to Flamengo (Rio Cricket fielded E. Calvert, not yet 30 days registered); 11 Jul Sao Cristovao did not attend (WO) against Rio Cricket. Rio Cricket, last, lost the relegation play-off to the second-division champion Andarahy (three rows in results_1915_rio_playoff.csv). Points 2 a win, 1 a draw."
     }
   ],
   "countryCalendars": [

@@ -1579,3 +1579,4 @@
 - 2026-12-05 · FREEZE · producer: no new Jenkins builds until further notice; no ci runs, no develop pushes (they build); research pushes only.
 - 2026-12-05 · MERGE (research) · R-820 (Argentina 1906-10); gate void rule (no goals + keyword); CLAIM R-821..R-823 (research only, Jenkins freeze).
 - 2026-12-05 · MERGE (research) · R-822 (Uruguay 1911-15, CURCC-only rows filed _curcc) + R-823 (Sao Paulo 1903-10); gate void keyword cancel; CLAIM R-824, R-825.
+- 2026-12-05 · MERGE (research) · R-825 (Sao Paulo 1911-15 + APEA), R-826 (Argentina 1914-15), R-824 (Rio 1907-15 + AFRJ); gate void-row rule; validate 0; branches deleted (D49). Research only (Jenkins freeze).

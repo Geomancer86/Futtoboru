@@ -82279,5 +82279,49 @@
       "https://www.rsssf.org/tablesa/arg15.html"
     ],
     "notes": "R-826: played the 1914 FAF Primera (last of eight, 14 games) and the 1915 AFA Primera (last of 25, relegated; RSSSF 'Floresta'). Town, founding year and full name not researched."
+  },
+  {
+    "id": "paulistano-football-club-rio",
+    "name": "Paulistano (Rio)",
+    "fullName": "Paulistano Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: club of the 1912 AFRJ (third of six, 10 points; 4-2-4). Not the Paulistano of Sao Paulo. Moved to the second division for 1913. No founding year read."
+  },
+  {
+    "id": "germania-football-club-rio",
+    "name": "Germania (Rio)",
+    "fullName": "Germania Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: club of the 1912 AFRJ (fourth of six, 7 points). Not Germania of Sao Paulo. Moved to the second division for 1913. No founding year read."
+  },
+  {
+    "id": "sport-club-americano-rio",
+    "name": "Americano (Rio)",
+    "fullName": "Sport Club Americano (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: S.C. Americano of the 1912 AFRJ (second of six, 17 points, 8-1-1) and of the 1913 merged championship (ten clubs; ninth/tenth, eliminated after the first turn, 0 points). Not Americano of Sao Paulo. No founding year read."
+  },
+  {
+    "id": "internacional-football-club-rio-afrj",
+    "name": "Internacional FC (Rio)",
+    "fullName": "Internacional Football Club (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824: sixth of six in the 1912 AFRJ (1 win, 2 points). Whether it is the club of the 1907 LMSA (internacional-rio-de-janeiro, Associacao Athletica Internacional) is not stated by the source, so it is a separate record. No founding year read."
   }
 ]

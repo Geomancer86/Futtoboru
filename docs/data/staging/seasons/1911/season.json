@@ -72,6 +72,23 @@
         "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
       ],
       "notes": "Six clubs, single round-robin of 5 matches each planned (24 rows played); Athletica das Palmeiras left the championship after 16 July (it had asked for its 3-4 defeat to be annulled; the league upheld the result). Sao Paulo Athletic champions. One match date disagrees: pt Wikipedia prints 12/12 for Ypiranga 1-2 Sao Paulo Athletic (listed between 1 and 22 October), RSSSF prints 12 October; the row follows RSSSF. Table as printed by pt Wikipedia (RSSSF prints the five clubs that stayed). Home and away as printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1911",
+      "competition": "campeonato-carioca",
+      "name": "1911 Campeonato Carioca (LMSA)",
+      "participants": [
+        "paysandu-cricket-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "rio-cricket-and-athletic-association",
+        "america-football-club-rio",
+        "riachuelo-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
+      ],
+      "notes": "LMSA first division, four clubs in the printed table (Fluminense champions, America, Rio Cricket, Paysandu), 7 May to 22 Oct 1911 (15 rows). Botafogo played three matches and one interrupted match (1-1 v America, 25 Jun, after a fight between players) and then withdrew; its results are disregarded in the printed table and the league banned it from 1912. Riachuelo closed on 11 May and abandoned the championship. Paysandu qualified through the April Torneio Seletivo (four rows in results_1911_rio_playoff.csv). RSSSF prints the table with the points LOST (Pps); points here are 12 less points lost. Title match America 0-2 Fluminense, 1 Oct. No second (AFRJ) competition is on the RSSSF page for 1911; the AFRJ first appears in 1912."
     }
   ],
   "countryCalendars": [

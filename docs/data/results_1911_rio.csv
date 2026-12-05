@@ -1,8 +1,8 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
 1911-05-07,paysandu-cricket-club,fluminense-football-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
-1911-05-14,botafogo-football-club,rio-cricket-and-athletic-association,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table
+1911-05-14,botafogo-football-club,rio-cricket-and-athletic-association,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table; void: results disregarded in the printed table (printed 3-0, PM 2026-12-05)"
 1911-05-28,rio-cricket-and-athletic-association,america-football-club-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
-1911-06-04,paysandu-cricket-club,botafogo-football-club,0,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table
+1911-06-04,paysandu-cricket-club,botafogo-football-club,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; Botafogo results disregarded in the printed table; void: results disregarded in the printed table (printed 0-4, PM 2026-12-05)"
 1911-06-11,rio-cricket-and-athletic-association,fluminense-football-club,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
 1911-06-25,botafogo-football-club,america-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm; abandoned or interrupted, printed score 1-1, no goals recorded; interrupted after a fight between players; Botafogo later withdrew; Botafogo results disregarded in the printed table"
 1911-07-02,paysandu-cricket-club,america-football-club-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm

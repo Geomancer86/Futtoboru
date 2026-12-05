@@ -115,6 +115,43 @@
         "http://www.rsssfbrasil.com/tablessz/sp1912.htm"
       ],
       "notes": "Seven clubs (Mackenzie and Internacional back), 38 matches played of 42 planned: four are marked not played (Internacional-Americano, Mackenzie-Paulistano, Sao Paulo Athletic-Paulistano, Internacional-Mackenzie; rows without date or score). Americano champions; Table equal in pt Wikipedia and RSSSF. Americano moved its seat from Santos to Sao Paulo (page footnote). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1912",
+      "competition": "campeonato-carioca",
+      "name": "1912 Campeonato Carioca (LMSA)",
+      "participants": [
+        "fluminense-football-club",
+        "rio-cricket-and-athletic-association",
+        "mangueira-rio",
+        "clube-de-regatas-do-flamengo",
+        "sao-cristovao-rio",
+        "america-football-club-rio",
+        "paysandu-cricket-club",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+      ],
+      "notes": "LMSA Taca Colombo, eight clubs (Flamengo's first season), double round robin 14 matches each, 3 May to 1 Nov 1912 (56 rows). Paysandu champions after the title match Fluminense 2-4 Paysandu (20 Oct); the points are 2 a win, 1 a draw. Two walkovers over Mangueira/Bangu and one over Sao Cristovao are rows without goals; Bangu withdrew at 30 minutes of the 26 May match against Sao Cristovao (1-0 printed, points awarded). Rival league: AFRJ, edition campeonato-carioca-afrj-1912."
+    },
+    {
+      "id": "campeonato-carioca-afrj-1912",
+      "competition": "campeonato-carioca-afrj",
+      "name": "1912 Campeonato Carioca (AFRJ)",
+      "participants": [
+        "cattete-rio",
+        "paulistano-football-club-rio",
+        "sport-club-americano-rio",
+        "botafogo-football-club",
+        "internacional-football-club-rio-afrj",
+        "germania-football-club-rio",
+        "petropolitano-petropolis"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+      ],
+      "notes": "AFRJ (Associacao de Football do Rio de Janeiro), six clubs in the printed final table (Botafogo champions), 12 May to 27 Oct 1912. Petropolitano (of Petropolis) played three matches (rows kept) and withdrew; it is in the first-turn table but not in the final table. Two matches are annulled (9 Jun Paulistano v Americano, replayed 11 Aug; 20 Oct Americano v Paulistano, referee added over ten minutes); three walkovers by Cattete and one by Internacional are rows without goals. The 18 Aug Botafogo 2-0 Americano is the only second-turn match tagged as such by RSSSF. Points 2 a win, 1 a draw (PG column)."
     }
   ],
   "countryCalendars": [

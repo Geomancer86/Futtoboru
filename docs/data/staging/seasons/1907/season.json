@@ -70,6 +70,21 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
       ],
       "notes": "Six clubs (Internacional de Santos new), double round-robin of 30 fixtures, 29 played (Sao Paulo Athletic v Internacional de Santos was cancelled at the clubs' request, no row), 3 May to 15 November 1907 (pt Wikipedia). Internacional won the title; Paulistano and Americano tied for second on 11 points with no tie-break. The 20 October Germania v Internacional match ended 3-3 on the field and was awarded to Germania after an LPF judgment: a row without goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1907",
+      "competition": "campeonato-carioca",
+      "name": "1907 Campeonato Carioca (LMSA)",
+      "participants": [
+        "internacional-rio-de-janeiro",
+        "fluminense-football-club",
+        "paysandu-cricket-club",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1907.htm"
+      ],
+      "notes": "Four clubs (Fluminense, Botafogo, Internacional, Paysandu), single round each way, 5 May to 27 Oct 1907 (12 matches), LMSA, all matches at the Rua Guanabara ground in Laranjeiras (RSSSF). Two walkovers (29 Sep Botafogo, 6 Oct Fluminense, both over Internacional, who did not appear) are rows without goals. RSSSF prints Botafogo and Fluminense both as champions: they did not agree how to decide the title, the LMSA was dissolved without naming a champion, and the FERJ declared both champions in 1996. Internacional was expelled from the Metropolitana for the 29 Sep walkover; Fluminense, Paysandu and Rio Cricket left in solidarity. Points 2 a win (printed table)."
     }
   ],
   "countryCalendars": [

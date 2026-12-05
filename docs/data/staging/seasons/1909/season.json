@@ -74,6 +74,24 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
       ],
       "notes": "Six clubs, 30 listed matches (the infobox says 29) from 13 May to 21 November 1909 (pt Wikipedia). Internacional is marked 'Desclassificado da liga' but kept in the table with 14 points. AA das Palmeiras and Paulistano were level; AA das Palmeiras won the play-off 2-1 on 5 December (results_1909_sao-paulo_playoff.csv); the printed table includes it for both. Two walkovers (10 and 17 October) are rows without goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1909",
+      "competition": "campeonato-carioca",
+      "name": "1909 Campeonato Carioca (LMSA)",
+      "participants": [
+        "mangueira-rio",
+        "haddock-lobo-rio",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "riachuelo-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1909.htm"
+      ],
+      "notes": "Six clubs in the printed table (Fluminense, Botafogo, America, Riachuelo, Haddock Lobo, Mangueira), 2 May to 31 Oct 1909, LMSA. Three matches involving Bangu (9 May, 23 May, 6 Jun) are printed 'anulled' and are not in the table (rows without goals, printed score in the note); Haddock Lobo v Mangueira (15 Aug, 2-2) is printed with 'Mangueira abandoned' yet counted in the table; four walkovers over Mangueira and one over Haddock Lobo (10 Oct) are rows without goals. Title match Riachuelo 2-8 Fluminense (26 Sep). Points 2 a win, 1 a draw."
     }
   ],
   "countryCalendars": [

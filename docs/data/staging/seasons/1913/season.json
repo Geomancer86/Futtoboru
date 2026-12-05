@@ -113,6 +113,27 @@
         "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
       ],
       "notes": "APEA (Associacao Paulista de Esportes Atleticos), first edition: Mackenzie, AA das Palmeiras, Paulistano; double round-robin of 9 rows (RSSSF and pt Wikipedia equal, table equals the rows). Paulistano champions. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-1913",
+      "competition": "campeonato-carioca",
+      "name": "1913 Campeonato Carioca",
+      "participants": [
+        "paysandu-cricket-club",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "sport-club-americano-rio",
+        "bangu-athletic-club",
+        "mangueira-rio",
+        "clube-de-regatas-do-flamengo",
+        "sao-cristovao-rio",
+        "rio-cricket-and-athletic-association",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1913.htm"
+      ],
+      "notes": "Merged championship of the Metropolitana (LMSA and AFRJ clubs) after the 1912 split: ten clubs in the first turn (45 rows), seven in the second turn after Mangueira, Bangu and Americano were eliminated, 3 May to 7 Dec 1913 (67 rows, incl. one annulled match). America champions after the title match America 1-0 Sao Cristovao (30 Nov, a replay of the annulled 23 Nov match). Americano did not attend four matches and the printed table does not count the 1-0 scores shown for three of them; five walkovers in all (Americano x4, Paysandu, Rio Cricket) are rows without goals. Points 2 a win, 1 a draw."
     }
   ],
   "countryCalendars": [

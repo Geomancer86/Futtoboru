@@ -21,3 +21,8 @@ Source: RSSSF Brazil (rsssfbrasil.com/tablesr/rj1907.htm .. rj1915.htm), one fet
 - Players' goals/scorers and referees printed by RSSSF were not entered.
 - New clubs (`clubs.json`): Paulistano (Rio), Germânia (Rio), Americano (Rio), Internacional FC (Rio, AFRJ) with the RSSSF source only; Internacional of 1907 kept as the existing `internacional-rio-de-janeiro`, the AFRJ one is separate because no source links them. New competition `campeonato-carioca-afrj` in `competitions.json`.
 - Brazil calendars for 1911-1915 added to the season files (1907-1910 kept as they were).
+
+## Fold (R-824, 2026-12-05)
+- `incoming/R-824/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

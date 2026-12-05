@@ -138,6 +138,24 @@
         "https://www.rsssf.org/tablesa/arg14.html"
       ],
       "notes": "The dissident Federacion Argentina de Football league, third season; the AFA and the FAF merged for 1915. Ten clubs started, eight are in the printed table (14 games each; RSSSF page arg14.html). Porteno won, unbeaten (24 points). Tigre was ejected after 14 matches and Argentino de Quilmes lost its affiliation after 7: all their results (printed with scores) were annulled and are rows without goals. Floresta v Kimberley (4 October, printed 2:3) was suspended in 66 minutes and the points went to Kimberley; the printed score is kept and the table adds up with it. Floresta withdrew from the 1 November match v Independiente (printed lp-wp, award to Independiente). Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1914",
+      "competition": "campeonato-carioca",
+      "name": "1914 Campeonato Carioca",
+      "participants": [
+        "fluminense-football-club",
+        "paysandu-cricket-club",
+        "america-football-club-rio",
+        "sao-cristovao-rio",
+        "clube-de-regatas-do-flamengo",
+        "rio-cricket-and-athletic-association",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1914.htm"
+      ],
+      "notes": "Seven clubs, double round robin (12 each), 3 May to 22 Nov 1914 (42 rows), Metropolitana. Flamengo champions, decided by the title match Flamengo 2-1 Fluminense (15 Nov). One walkover (31 May, Botafogo did not attend America). Paysandu, last, was to meet the second-division champion Bangu in a relegation match; Paysandu withdrew, the match was not played and not recorded as a walkover (RSSSF), so Bangu went up for 1915. Points 2 a win, 1 a draw."
     }
   ],
   "countryCalendars": [

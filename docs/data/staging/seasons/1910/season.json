@@ -71,6 +71,23 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1910"
       ],
       "notes": "Six clubs (Ypiranga new), double round-robin, 30 matches from 3 May to 20 November 1910 (pt Wikipedia). AA das Palmeiras champions, no play-off. 10 July Paulistano 2-1 Americano is played but points were awarded to Americano (Paulistano left the field after a sending-off, page footnote); 6 November Germania v Paulistano is a walkover (Paulistano short of players) and has no goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "campeonato-carioca-1910",
+      "competition": "campeonato-carioca",
+      "name": "1910 Campeonato Carioca (LMSA)",
+      "participants": [
+        "america-football-club-rio",
+        "fluminense-football-club",
+        "riachuelo-rio",
+        "haddock-lobo-rio",
+        "botafogo-football-club",
+        "rio-cricket-and-athletic-association"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1910.htm"
+      ],
+      "notes": "Six clubs, double round robin, 1 May to 30 Oct 1910 (30 matches), LMSA. Five walkovers (Rio Cricket, Riachuelo three times, Haddock Lobo did not attend) are rows without goals. Botafogo champions (18 points). Points 2 a win, 1 a draw."
     }
   ],
   "countryCalendars": [

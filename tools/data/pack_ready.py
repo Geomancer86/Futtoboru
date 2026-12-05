@@ -100,7 +100,7 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
 "uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
-                 "campeonato-paulista-apea": "_sao-paulo-apea", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "campeonato-paulista-apea": "_sao-paulo-apea", "campeonato-carioca-afrj": "_rio-afrj", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
                  "la-paz-football-association-championship": "_bolivia",
                  "football-association-of-chile-championship": "_chile", "venezuelan-primera-division": "_venezuela",
                  "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
