@@ -1,0 +1,153 @@
+package com.rndmodgames.futtoboru.system.newgame;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.history.HistoryEntry;
+import com.rndmodgames.futtoboru.history.HistoryProvider;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * PACK-98 (D56, D61 Q-1/Q-6, D68): New Game offers 1898-99 (the {@code season-1898-99} start pack). A career started
+ * there has both League divisions of eighteen (the 1898 enlargements, core era events), every member able to field
+ * eleven, the rules in force on the opening day (automatic promotion, added time) and 1894-95..1897-98 as history.
+ */
+@Tag("slow")
+class StartSeason1898Tests extends BaseTest {
+
+    private static final long SEED = 1898L;
+    private static final String SEASON = "1898-99";
+
+    static List<String> startable;
+    static LocalDateTime gameStart;
+    static Map<String, Integer> sizes = new LinkedHashMap<>();
+    static Map<String, Integer> shortSquads = new LinkedHashMap<>();
+    static EraProfile.Resolved opening;
+    static Map<String, String> champions = new LinkedHashMap<>();
+    static Map<String, HistoryEntry.Source> sources = new LinkedHashMap<>();
+
+    @BeforeAll
+    static void start() {
+        Futtoboru app = new Futtoboru(SEED);
+        app.prepareNewGame();
+        NewCareerBuilder builder = new NewCareerBuilder(app);
+        Season preview = null;
+        for (NewCareerBuilder.SeasonOption o : builder.seasons()) {
+            if (SEASON.equals(o.season().getDataId())) {
+                preview = o.season();
+            }
+        }
+        assertNotNull(preview, SEASON + " is offered");
+        Season season = builder.useSeason(preview);
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        assertEquals(SEASON, db.getStartSeason(), "the world is built for " + SEASON);
+        startable = new ArrayList<>(db.getGameData().startableSeasons());
+        Country england = db.getCountryByDataId("england");
+        Person owner = new Person();
+        owner.setName("Test");
+        owner.setLastname("Secretary");
+        owner.setBirthDate(LocalDateTime.of(1860, 7, 14, 0, 0));
+        owner.setCountry(england);
+        List<Country> selected = new ArrayList<>();
+        selected.add(england);
+        SaveGame game = builder.start(new NewCareerChoices().season(season).manager(owner).countries(selected)
+                .startingCountry(england).profession(db.getProfessionByDataId(Profession.MANAGER))
+                .club(db.getClubByDataId("sheffield-united")).seed(SEED));
+        gameStart = game.getGameStartDate();
+        for (Competition c : game.getAllLeagues()) {
+            for (CompetitionEdition e : c.getEditions()) {
+                if (e.getDataId() != null && e.getDataId().endsWith(SEASON)
+                        && e.getDataId().startsWith("football-league")) {
+                    sizes.put(e.getDataId(), e.getParticipantClubsIds().size());
+                    for (Long id : e.getParticipantClubsIds()) {
+                        Club club = game.getClubById(id);
+                        if (club == null || club.getPlayers().size() < 11) {
+                            shortSquads.put(club == null ? "#" + id : club.getDataId(),
+                                    club == null ? 0 : club.getPlayers().size());
+                        }
+                    }
+                }
+            }
+        }
+        opening = app.getGameEngine().era().at(LocalDate.of(1898, 9, 3), null, "football-league");
+        GameData data = db.getGameData();
+        for (HistoryEntry e : HistoryProvider.winners(HistoryProvider.forGame(game, data))) {
+            if (!e.cup && !champions.containsKey(e.season)) {
+                champions.put(e.season, e.winner);
+                sources.put(e.season, e.source);
+            }
+        }
+    }
+
+    @AfterAll
+    static void finish() {
+        DatabaseLoader.chooseStartSeason(null);
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    @Test
+    void newGameOffers1898() {
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94", SEASON), startable);
+        assertEquals(LocalDateTime.of(1898, 4, 1, 4, 0), gameStart);
+    }
+
+    @Test
+    void twoDivisionsOfEighteen() {
+        assertEquals(Map.of("football-league-1898-99", 18, "football-league-second-1898-99", 18), sizes);
+    }
+
+    @Test
+    void everyLeagueClubFieldsEleven() {
+        assertTrue(shortSquads.isEmpty(), "short in 1898-99: " + shortSquads);
+    }
+
+    @Test
+    void theRulesOfSeptember1898AreInForce() {
+        assertEquals(18, opening.getInt("league.topDivisionClubs"));
+        assertEquals(18, opening.getInt("league.secondDivisionClubs"));
+        assertEquals("AUTOMATIC", opening.getString("league.promotion"), "test matches abolished in 1898");
+        assertTrue(opening.getBoolean("rules.addedTime"), "IFAB 1898: the referee adds time lost");
+        assertTrue(opening.getBoolean("rules.penaltyForPushing"));
+        assertTrue(opening.getBoolean("rules.refereeFullControl"), "IFAB 1895");
+        assertFalse(opening.getBoolean("rules.directFreeKicks"), "not before 1903");
+        for (String id : List.of("league-1894-second-division-sixteen", "league-1898-second-division-eighteen",
+                "league-1898-automatic-promotion", "ifab-1898-intentional-handling-pushing")) {
+            assertTrue(opening.appliedEvents().contains(id), id);
+        }
+    }
+
+    @Test
+    void theSeasonsBeforeAreHistory() {
+        assertEquals("Sheffield United", champions.get("1897-98"), "1897-98 champions");
+        assertEquals(HistoryEntry.Source.REFERENCE, sources.get("1897-98"));
+        for (String s : List.of("1894-95", "1895-96", "1896-97")) {
+            assertNotNull(champions.get(s), s + " champions are history");
+        }
+    }
+}

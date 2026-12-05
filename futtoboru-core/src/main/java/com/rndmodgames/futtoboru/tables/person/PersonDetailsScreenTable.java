@@ -157,7 +157,31 @@ public class PersonDetailsScreenTable extends VisTable {
                     .padBottom(gap);
             row();
         }
+        // REF-02 (D68): a man the papers named as a match official: his seasons, read-only history
+        VisTable officials = officialsCard(data.person);
+        if (officials != null) {
+            add(officials).colspan(2).top().left().growX().padBottom(gap);
+            row();
+        }
         add().grow();
+    }
+
+    /** REF-02: the seasons this person is printed as a match official (Marindin, Clegg, Hughes), or null when none. */
+    private VisTable officialsCard(Person p) {
+        if (!(game instanceof Futtoboru) || p == null || p.getDataId() == null) {
+            return null;
+        }
+        java.util.List<com.rndmodgames.futtoboru.history.OfficialsHistory> rows = com.rndmodgames.futtoboru.history.OfficialsHistory
+                .ofPerson(((Futtoboru) game).getSession().database().getGameData(), p.getDataId());
+        if (rows.isEmpty()) {
+            return null;
+        }
+        VisTable card = Cards.card("off_person_title");
+        card.add(com.rndmodgames.futtoboru.tables.history.OfficialsView.list(rows, true)).left().top();
+        card.row();
+        Cards.paragraph(card, LanguageModLoader.getValue("off_note"), paragraph() * 2);
+        card.row();
+        return card;
     }
 
     /** LINK-02: another man's post, in plain words: his profession, his club and league, the club he last left. */

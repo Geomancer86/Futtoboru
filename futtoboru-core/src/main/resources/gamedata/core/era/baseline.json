@@ -30,6 +30,7 @@
       "maxSubstitutes": 0,
       "minutes": 90,
       "addedTime": false,
+      "handballIntentOnly": false,
       "benchOrders": 0
     },
     "ball": {

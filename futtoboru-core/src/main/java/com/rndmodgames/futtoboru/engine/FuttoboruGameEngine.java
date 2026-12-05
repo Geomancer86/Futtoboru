@@ -931,6 +931,9 @@ public class FuttoboruGameEngine {
                 eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
             }
         });
+        // W-09: Living History's hazards (crowd collapse, club collapse): the monthly draw and the follow-up letters
+        step("era.hazards", () -> com.rndmodgames.futtoboru.engine.era.Hazards.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
         // W-13: the club's delegate: the letter before a meeting, the ceremonial minutes in Historical
         step("era.delegate", () -> com.rndmodgames.futtoboru.engine.era.Delegate.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));

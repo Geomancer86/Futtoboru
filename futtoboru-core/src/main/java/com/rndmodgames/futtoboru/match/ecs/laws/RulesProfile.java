@@ -41,12 +41,15 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              runs on past its 45 minutes by a share of its dead-ball time. False before
  * @param advantage             RULE-EFF2: the referee need not stop play for a foul when stopping it would favour the
  *                              offender (IFAB June 1903; H). False before
+ * @param handballIntentOnly    PACK-98: only intentional handling is an offence (IFAB June 1898; H): an outfielder's
+ *                              instinctive handball is judged on weaker evidence. False before
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
         RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
         boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
-        boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage) {
+        boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage,
+        boolean handballIntentOnly) {
 
     public RulesProfile {
         if (offsideOpponents < 1 || offsideOpponents > 3) {
@@ -66,7 +69,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
                 y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
                 y >= 1913 ? 10 : 6, y >= 1889, y >= 1891,
-                y < 1892, y >= 1892, y >= 1893, y >= 1898, y >= 1903);
+                y < 1892, y >= 1892, y >= 1893, y >= 1898, y >= 1903, y >= 1898);
     }
 
     /**
@@ -98,7 +101,8 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 flag(era, "rules.dangerousPlay", seasonStartYear >= 1892),
                 flag(era, "rules.penaltyForPushing", seasonStartYear >= 1893),
                 flag(era, "rules.addedTime", seasonStartYear >= 1898),
-                flag(era, "rules.advantage", seasonStartYear >= 1903));
+                flag(era, "rules.advantage", seasonStartYear >= 1903),
+                flag(era, "rules.handballIntentOnly", seasonStartYear >= 1898));
     }
 
     private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,

@@ -1,0 +1,127 @@
+{
+  "id": "1896-97",
+  "name": "1896-97 Season",
+  "description": "The 1896-97 season, history for a career that starts in 1898-99 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1896-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1896-97",
+      "competition": "football-league",
+      "name": "1896-97 Football League First Division",
+      "participants": [
+        "aston-villa",
+        "sheffield-united",
+        "derby-county",
+        "preston-north-end",
+        "liverpool",
+        "sheffield-wednesday",
+        "everton",
+        "bolton-wanderers",
+        "bury",
+        "wolverhampton-wanderers",
+        "nottingham-forest",
+        "west-bromwich-albion",
+        "stoke",
+        "blackburn-rovers",
+        "sunderland",
+        "burnley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+      ],
+      "notes": "16 members from the final table printed on the Wikipedia League page (no results file yet, so the reference table and results are not in docs/data); the vote decides who sits in a running career (SEASON_PACKS design choice 3). Era `league.topDivisionClubs` is 16 until the staged/core 1898 event."
+    },
+    {
+      "id": "football-league-second-1896-97",
+      "competition": "football-league-second",
+      "name": "1896-97 Football League Second Division",
+      "participants": [
+        "notts-county",
+        "newton-heath",
+        "grimsby-town",
+        "small-heath",
+        "newcastle-united",
+        "ardwick",
+        "gainsborough-trinity",
+        "blackpool",
+        "leicester-fosse",
+        "royal-arsenal",
+        "darwen",
+        "walsall",
+        "loughborough",
+        "burton-swifts",
+        "burton-wanderers",
+        "lincoln-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+      ],
+      "notes": "16 members from the final table on the Wikipedia League page. Manchester City is `ardwick` and Woolwich Arsenal `royal-arsenal` (staged under their early names). How each got in: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1896-97",
+      "competition": "fa-cup",
+      "name": "1896-97 FA Cup",
+      "participants": [
+        "liverpool",
+        "burton-swifts",
+        "preston-north-end",
+        "ardwick",
+        "stoke",
+        "glossop-north-end",
+        "blackburn-rovers",
+        "sheffield-united",
+        "aston-villa",
+        "newcastle-united",
+        "sheffield-wednesday",
+        "nottingham-forest",
+        "grimsby-town",
+        "bolton-wanderers",
+        "sunderland",
+        "burnley",
+        "derby-county",
+        "barnsley",
+        "luton-town",
+        "west-bromwich-albion",
+        "everton",
+        "burton-wanderers",
+        "newton-heath",
+        "kettering",
+        "stockton",
+        "bury",
+        "small-heath",
+        "notts-county",
+        "millwall-athletic",
+        "wolverhampton-wanderers",
+        "southampton",
+        "heanor-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1896%E2%80%9397_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1896-97 FA Cup): the 16 First Division clubs had byes to round 1 proper, and so did six Second Division clubs (Notts County, Small Heath, Burton Wanderers, Grimsby Town, Newcastle United, Manchester City): 16 + 6 = 22 exempt of the 32. The other Second Division sides entered the third qualifying round; Newton Heath and Burton Swifts qualified, with non-league Stockton, Barnsley St Peter's, Heanor Town, Glossop North End, Kettering, Luton Town, Millwall Athletic and Southampton St Mary's. The previous-run round that earned an exemption is not sourced: the `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1896%E2%80%9397_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 6 = a preliminary round (from Sat 10 Oct 1896) and five qualifying rounds (the first season with five, per the page; ranges 10-31 Oct, 31 Oct-21 Nov, 21 Nov-12 Dec, 12 Dec-2 Jan, 2-16 Jan). Round 1 proper (16 ties, 32 clubs) was played Sat 30 Jan 1897; SF 20 Mar 1897; final Sat 10 Apr 1897 at Crystal Palace (65,891, Aston Villa 3-2 Everton). Club `barnsley` stands for Barnsley St Peter's (the club's name until 1897, see the barnsley record)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page. The real entry is reference (D17)."
+    }
+  ]
+}

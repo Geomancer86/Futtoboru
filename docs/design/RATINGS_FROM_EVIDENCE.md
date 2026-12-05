@@ -188,3 +188,10 @@ Answers: 1 five tiers shown, R underneath · 2 weights kept · 3 review after th
    1919-20, 1925-26) and 15 for follow-on seasons?
 7. **Club finish** is shown in the review list as a flag only. Confirm it must never be an input (D17 and D39 say so; this
    restates it).
+
+## 9. Open after the 1898-99 hand review (PM, 2026-12-05; for the post-pilot review, D62 Q3, weights unchanged now)
+- **A. Apps gap:** a man with honours or a captaincy but no season apps row falls to confidence 0 (Needham, Foulke,
+  Bennett, Morren before R-795). A sampling gap: fixed with data (career-statistics tables), not with weights.
+- **B. Division level:** tiers are relative to the sampled clubs (six in 1898-99) with no First/Second Division weighting,
+  so Second Division regulars rank level with First Division men (Small Heath's Robertson R 0.90 above Meredith 0.85).
+  Question: division level as an input, or a pool split per division (1898-99 review)? Club finish stays a flag only (§8.7).

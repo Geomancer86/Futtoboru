@@ -1,0 +1,4713 @@
+[
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-01",
+    "home": "aston-villa",
+    "away": "sheffield-wednesday",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-02",
+    "home": "stoke",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "aston-villa",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "stoke",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "liverpool",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "notts-county",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "sheffield-united",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "aston-villa",
+    "away": "bury",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "stoke",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "sheffield-wednesday",
+    "away": "liverpool",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "blackburn-rovers",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "liverpool",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "west-bromwich-albion",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-27",
+    "home": "sheffield-wednesday",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "aston-villa",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "preston-north-end",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "stoke",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "liverpool",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "aston-villa",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "everton",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 40000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "stoke",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "liverpool",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "notts-county",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "sunderland",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "aston-villa",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "stoke",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "derby-county",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "liverpool",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "preston-north-end",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-08",
+    "home": "stoke",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "aston-villa",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "bolton-wanderers",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "west-bromwich-albion",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "bolton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "liverpool",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "stoke",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "nottingham-forest",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "sunderland",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "aston-villa",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "stoke",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "wolverhampton-wanderers",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "liverpool",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "stoke",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "bolton-wanderers",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "everton",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "sheffield-wednesday",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-27",
+    "home": "liverpool",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-27",
+    "home": "stoke",
+    "away": "bury",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-27",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-29",
+    "home": "sheffield-united",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "bury",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "liverpool",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "blackburn-rovers",
+    "away": "liverpool",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "sheffield-united",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "stoke",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "aston-villa",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "stoke",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-17",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "sunderland",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "aston-villa",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "liverpool",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-19",
+    "home": "nottingham-forest",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "aston-villa",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "preston-north-end",
+    "away": "stoke",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "bury",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "liverpool",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-19",
+    "home": "liverpool",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-26",
+    "home": "bury",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-26",
+    "home": "nottingham-forest",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-26",
+    "home": "stoke",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-31",
+    "home": "liverpool",
+    "away": "bury",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "aston-villa",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "notts-county",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-08",
+    "home": "blackburn-rovers",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-09",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-11",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-11",
+    "home": "liverpool",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-12",
+    "home": "derby-county",
+    "away": "liverpool",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-16",
+    "home": "liverpool",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-30",
+    "home": "aston-villa",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "blackburn-rovers",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "blackburn-rovers",
+    "away": "bury",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "blackburn-rovers",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/january1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "blackburn-rovers",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "blackburn-rovers",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "blackburn-rovers",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "blackburn-rovers",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "blackburn-rovers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "blackburn-rovers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-26",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "bolton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "bolton-wanderers",
+    "away": "bury",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "bolton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-26",
+    "home": "bolton-wanderers",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "bolton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "bolton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-08",
+    "home": "bolton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "bolton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "bolton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "bury",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "bury",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "bury",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "bury",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-04",
+    "home": "bury",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "bury",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "bury",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "bury",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-08",
+    "home": "bury",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "bury",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "bury",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "bury",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-29",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "derby-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "derby-county",
+    "away": "bury",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-11",
+    "home": "derby-county",
+    "away": "nottingham-forest",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "derby-county",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "derby-county",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "derby-county",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "derby-county",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "derby-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "derby-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "derby-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "everton",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "everton",
+    "away": "bury",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-08",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "everton",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "everton",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/december1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-21",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "everton",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-11",
+    "home": "everton",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "everton",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "everton",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/september1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "nottingham-forest",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "nottingham-forest",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-09",
+    "home": "nottingham-forest",
+    "away": "bury",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "nottingham-forest",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "nottingham-forest",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html att:https://www.bluecorrespondent.co.uk/1897-98/march1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "nottingham-forest",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "nottingham-forest",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "nottingham-forest",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "nottingham-forest",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "nottingham-forest",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "nottingham-forest",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-08",
+    "home": "nottingham-forest",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "notts-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-29",
+    "home": "notts-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "notts-county",
+    "away": "bury",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-12",
+    "home": "notts-county",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "notts-county",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "notts-county",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "notts-county",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "notts-county",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "notts-county",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "notts-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "notts-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "notts-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-12",
+    "home": "preston-north-end",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-29",
+    "home": "preston-north-end",
+    "away": "bury",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "preston-north-end",
+    "away": "derby-county",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-25",
+    "home": "preston-north-end",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-26",
+    "home": "preston-north-end",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "preston-north-end",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-18",
+    "home": "preston-north-end",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "preston-north-end",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "preston-north-end",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-27",
+    "home": "preston-north-end",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-04",
+    "home": "sheffield-united",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-07",
+    "home": "sheffield-united",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "sheffield-united",
+    "away": "bury",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-01",
+    "home": "sheffield-united",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-22",
+    "home": "sheffield-united",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html att:https://www.bluecorrespondent.co.uk/1897-98/february1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "sheffield-united",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-19",
+    "home": "sheffield-united",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "sheffield-united",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "sheffield-united",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-27",
+    "home": "sheffield-united",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-11",
+    "home": "sheffield-united",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-22",
+    "home": "sheffield-united",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-12",
+    "home": "sunderland",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-22",
+    "home": "sunderland",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-15",
+    "home": "sunderland",
+    "away": "bury",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "sunderland",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-18",
+    "home": "sunderland",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/december1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-23",
+    "home": "sunderland",
+    "away": "nottingham-forest",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-03",
+    "home": "sunderland",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "sunderland",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "sunderland",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "sunderland",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "sunderland",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "sunderland",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-19",
+    "home": "sheffield-wednesday",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-12",
+    "home": "sheffield-wednesday",
+    "away": "bury",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-26",
+    "home": "sheffield-wednesday",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "sheffield-wednesday",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/february1898.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-01",
+    "home": "sheffield-wednesday",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 6,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-20",
+    "home": "sheffield-wednesday",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-11",
+    "home": "sheffield-wednesday",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-16",
+    "home": "sheffield-wednesday",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "sheffield-wednesday",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "sheffield-wednesday",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "sheffield-wednesday",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-05",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-12",
+    "home": "west-bromwich-albion",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-08",
+    "home": "west-bromwich-albion",
+    "away": "bury",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-19",
+    "home": "west-bromwich-albion",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-06",
+    "home": "west-bromwich-albion",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/november1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-11",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-05",
+    "home": "west-bromwich-albion",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "west-bromwich-albion",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-03-26",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-02-19",
+    "home": "west-bromwich-albion",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-01-29",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-23",
+    "home": "west-bromwich-albion",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-02",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-09",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-04",
+    "home": "wolverhampton-wanderers",
+    "away": "bury",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-04",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-09",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Everton.html att:https://www.bluecorrespondent.co.uk/1897-98/october1897.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-25",
+    "home": "wolverhampton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-30",
+    "home": "wolverhampton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-09-01",
+    "home": "wolverhampton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-10-02",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.SheffieldUnited.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-11-13",
+    "home": "wolverhampton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1898-04-16",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-1897-98",
+    "date": "1897-12-28",
+    "home": "wolverhampton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Wolves.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-01",
+    "home": "ardwick",
+    "away": "gainsborough-trinity",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-01",
+    "home": "royal-arsenal",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "burton-swifts",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "darwen",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "newcastle-united",
+    "away": "royal-arsenal",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "newton-heath",
+    "away": "lincoln-city",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-06",
+    "home": "burnley",
+    "away": "royal-arsenal",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "burton-swifts",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "ardwick",
+    "away": "loughborough",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "small-heath",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "walsall",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "royal-arsenal",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "blackpool",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "loughborough",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "newcastle-united",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "newton-heath",
+    "away": "luton-town",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "royal-arsenal",
+    "away": "gainsborough-trinity",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "blackpool",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "lincoln-city",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "ardwick",
+    "away": "royal-arsenal",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "small-heath",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "burnley",
+    "away": "newcastle-united",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "darwen",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "loughborough",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "luton-town",
+    "away": "royal-arsenal",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "newton-heath",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "ardwick",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "newcastle-united",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "small-heath",
+    "away": "gainsborough-trinity",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "royal-arsenal",
+    "away": "luton-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "blackpool",
+    "away": "small-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "newton-heath",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "royal-arsenal",
+    "away": "newcastle-united",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "ardwick",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "newcastle-united",
+    "away": "blackpool",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "small-heath",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "royal-arsenal",
+    "away": "leicester-fosse",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-30",
+    "home": "burnley",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-30",
+    "home": "newton-heath",
+    "away": "walsall",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "grimsby-town",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "lincoln-city",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "small-heath",
+    "away": "loughborough",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "walsall",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "grimsby-town",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "newton-heath",
+    "away": "newcastle-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "royal-arsenal",
+    "away": "walsall",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-20",
+    "home": "leicester-fosse",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-20",
+    "home": "ardwick",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "newcastle-united",
+    "away": "small-heath",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "newton-heath",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "royal-arsenal",
+    "away": "blackpool",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-04",
+    "home": "gainsborough-trinity",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-04",
+    "home": "leicester-fosse",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-04",
+    "home": "small-heath",
+    "away": "walsall",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-11",
+    "home": "ardwick",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-11",
+    "home": "walsall",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "burton-swifts",
+    "away": "newcastle-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "grimsby-town",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "loughborough",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "walsall",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "blackpool",
+    "away": "newcastle-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "ardwick",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "small-heath",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "gainsborough-trinity",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "lincoln-city",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "newcastle-united",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "small-heath",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "blackpool",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "luton-town",
+    "away": "ardwick",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "newcastle-united",
+    "away": "walsall",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "newton-heath",
+    "away": "burton-swifts",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-03",
+    "home": "ardwick",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-03",
+    "home": "newcastle-united",
+    "away": "loughborough",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "ardwick",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "small-heath",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "royal-arsenal",
+    "away": "newton-heath",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-12",
+    "home": "newton-heath",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "burton-swifts",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "lincoln-city",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "newcastle-united",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "newton-heath",
+    "away": "blackpool",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "walsall",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-22",
+    "home": "newcastle-united",
+    "away": "leicester-fosse",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-24",
+    "home": "ardwick",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-29",
+    "home": "small-heath",
+    "away": "blackpool",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "burnley",
+    "away": "small-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "royal-arsenal",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-12",
+    "home": "grimsby-town",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-12",
+    "home": "small-heath",
+    "away": "luton-town",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-19",
+    "home": "gainsborough-trinity",
+    "away": "small-heath",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-19",
+    "home": "luton-town",
+    "away": "newcastle-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "gainsborough-trinity",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "newcastle-united",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "newton-heath",
+    "away": "royal-arsenal",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "darwen",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "royal-arsenal",
+    "away": "small-heath",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-07",
+    "home": "burnley",
+    "away": "newton-heath",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "darwen",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "small-heath",
+    "away": "grimsby-town",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-16",
+    "home": "newcastle-united",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "darwen",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "lincoln-city",
+    "away": "ardwick",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "royal-arsenal",
+    "away": "loughborough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-21",
+    "home": "luton-town",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "gainsborough-trinity",
+    "away": "royal-arsenal",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "leicester-fosse",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "ardwick",
+    "away": "luton-town",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "newcastle-united",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-29",
+    "home": "newton-heath",
+    "away": "loughborough",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-30",
+    "home": "ardwick",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "grimsby-town",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "leicester-fosse",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "luton-town",
+    "away": "small-heath",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "newcastle-united",
+    "away": "gainsborough-trinity",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "royal-arsenal",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-08",
+    "home": "newton-heath",
+    "away": "gainsborough-trinity",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "burton-swifts",
+    "away": "ardwick",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "leicester-fosse",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "newton-heath",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "loughborough",
+    "away": "newcastle-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "ardwick",
+    "away": "small-heath",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "royal-arsenal",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-12",
+    "home": "small-heath",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-16",
+    "home": "loughborough",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-16",
+    "home": "ardwick",
+    "away": "burton-swifts",
+    "homeGoals": 9,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-16",
+    "home": "small-heath",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-23",
+    "home": "newton-heath",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-23",
+    "home": "small-heath",
+    "away": "royal-arsenal",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "blackpool",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "blackpool",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-08",
+    "home": "blackpool",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "blackpool",
+    "away": "gainsborough-trinity",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-30",
+    "home": "blackpool",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "blackpool",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-20",
+    "home": "blackpool",
+    "away": "lincoln-city",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-23",
+    "home": "blackpool",
+    "away": "loughborough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-30",
+    "home": "blackpool",
+    "away": "luton-town",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-02",
+    "home": "blackpool",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "burnley",
+    "away": "blackpool",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "burnley",
+    "away": "burton-swifts",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "burnley",
+    "away": "darwen",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "burnley",
+    "away": "gainsborough-trinity",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-11",
+    "home": "burnley",
+    "away": "grimsby-town",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "burnley",
+    "away": "leicester-fosse",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "burnley",
+    "away": "lincoln-city",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-28",
+    "home": "burnley",
+    "away": "loughborough",
+    "homeGoals": 9,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "burnley",
+    "away": "luton-town",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "burnley",
+    "away": "walsall",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "burton-swifts",
+    "away": "blackpool",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "burton-swifts",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-19",
+    "home": "burton-swifts",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-23",
+    "home": "burton-swifts",
+    "away": "gainsborough-trinity",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-01",
+    "home": "burton-swifts",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "burton-swifts",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "burton-swifts",
+    "away": "lincoln-city",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-08",
+    "home": "burton-swifts",
+    "away": "loughborough",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "burton-swifts",
+    "away": "luton-town",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "burton-swifts",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "darwen",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "darwen",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "darwen",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-01",
+    "home": "darwen",
+    "away": "gainsborough-trinity",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "darwen",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "darwen",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "darwen",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "darwen",
+    "away": "loughborough",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "darwen",
+    "away": "luton-town",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-12",
+    "home": "darwen",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "gainsborough-trinity",
+    "away": "blackpool",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "gainsborough-trinity",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-23",
+    "home": "gainsborough-trinity",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-24",
+    "home": "gainsborough-trinity",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "gainsborough-trinity",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "gainsborough-trinity",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "gainsborough-trinity",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "gainsborough-trinity",
+    "away": "loughborough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "gainsborough-trinity",
+    "away": "luton-town",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-22",
+    "home": "gainsborough-trinity",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "grimsby-town",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "grimsby-town",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "grimsby-town",
+    "away": "burton-swifts",
+    "homeGoals": 7,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "grimsby-town",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "grimsby-town",
+    "away": "gainsborough-trinity",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-18",
+    "home": "grimsby-town",
+    "away": "leicester-fosse",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-02",
+    "home": "grimsby-town",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-04",
+    "home": "grimsby-town",
+    "away": "loughborough",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-22",
+    "home": "grimsby-town",
+    "away": "luton-town",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "grimsby-town",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "leicester-fosse",
+    "away": "blackpool",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "leicester-fosse",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "leicester-fosse",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "leicester-fosse",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-16",
+    "home": "leicester-fosse",
+    "away": "gainsborough-trinity",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "leicester-fosse",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-12",
+    "home": "leicester-fosse",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "leicester-fosse",
+    "away": "loughborough",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "leicester-fosse",
+    "away": "luton-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "leicester-fosse",
+    "away": "walsall",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-11",
+    "home": "lincoln-city",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-08",
+    "home": "lincoln-city",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-29",
+    "home": "lincoln-city",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "lincoln-city",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "lincoln-city",
+    "away": "gainsborough-trinity",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-25",
+    "home": "lincoln-city",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-05",
+    "home": "lincoln-city",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "lincoln-city",
+    "away": "loughborough",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-04",
+    "home": "lincoln-city",
+    "away": "luton-town",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "lincoln-city",
+    "away": "walsall",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-26",
+    "home": "loughborough",
+    "away": "blackpool",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-22",
+    "home": "loughborough",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "loughborough",
+    "away": "burton-swifts",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "loughborough",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "loughborough",
+    "away": "gainsborough-trinity",
+    "homeGoals": 0,
+    "awayGoals": 5,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "loughborough",
+    "away": "grimsby-town",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-13",
+    "home": "loughborough",
+    "away": "leicester-fosse",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-27",
+    "home": "loughborough",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-16",
+    "home": "loughborough",
+    "away": "luton-town",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-04",
+    "home": "loughborough",
+    "away": "walsall",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-29",
+    "home": "luton-town",
+    "away": "blackpool",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-19",
+    "home": "luton-town",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-06",
+    "home": "luton-town",
+    "away": "burton-swifts",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "luton-town",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-11",
+    "home": "luton-town",
+    "away": "gainsborough-trinity",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "luton-town",
+    "away": "grimsby-town",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-08",
+    "home": "luton-town",
+    "away": "leicester-fosse",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-18",
+    "home": "luton-town",
+    "away": "lincoln-city",
+    "homeGoals": 9,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-15",
+    "home": "luton-town",
+    "away": "loughborough",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-05",
+    "home": "luton-town",
+    "away": "walsall",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "newcastle-united",
+    "away": "luton-town",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-12-27",
+    "home": "walsall",
+    "away": "blackpool",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-25",
+    "home": "walsall",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-23",
+    "home": "walsall",
+    "away": "burton-swifts",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-09-27",
+    "home": "walsall",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-11",
+    "home": "walsall",
+    "away": "gainsborough-trinity",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-11-20",
+    "home": "walsall",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-02-26",
+    "home": "walsall",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-03-12",
+    "home": "walsall",
+    "away": "lincoln-city",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1897-10-09",
+    "home": "walsall",
+    "away": "loughborough",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-01-08",
+    "home": "walsall",
+    "away": "luton-town",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html"
+  },
+  {
+    "edition": "football-league-second-1897-98",
+    "date": "1898-04-09",
+    "home": "royal-arsenal",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "burnley",
+    "away": "royal-arsenal",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "bury",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "liverpool",
+    "away": "hucknall-st-johns",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "preston-north-end",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "southampton",
+    "away": "leicester-fosse",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "notts-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "nottingham-forest",
+    "away": "grimsby-town",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "long-eaton-rangers",
+    "away": "gainsborough-trinity",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "west-bromwich-albion",
+    "away": "new-brighton-tower",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "sunderland",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "luton-town",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "newton-heath",
+    "away": "walsall",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "sheffield-united",
+    "away": "burslem-port-vale",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1R",
+    "date": "1898-02-02",
+    "home": "burslem-port-vale",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R1",
+    "date": "1898-01-29",
+    "home": "ardwick",
+    "away": "wigan-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "burnley",
+    "away": "burslem-port-vale",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "southampton",
+    "away": "newcastle-united",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2R",
+    "date": "1898-02-17",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "nottingham-forest",
+    "away": "gainsborough-trinity",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "bolton-wanderers",
+    "away": "ardwick",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2",
+    "date": "1898-02-12",
+    "home": "newton-heath",
+    "away": "liverpool",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R2R",
+    "date": "1898-02-16",
+    "home": "liverpool",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3",
+    "date": "1898-02-26",
+    "home": "burnley",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3",
+    "date": "1898-02-26",
+    "home": "bolton-wanderers",
+    "away": "southampton",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3R",
+    "date": "1898-03-02",
+    "home": "southampton",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3",
+    "date": "1898-02-26",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3",
+    "date": "1898-02-26",
+    "home": "derby-county",
+    "away": "liverpool",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "R3R",
+    "date": "1898-03-02",
+    "home": "liverpool",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "SF",
+    "date": "1898-03-19",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "SF",
+    "date": "1898-03-19",
+    "home": "nottingham-forest",
+    "away": "southampton",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "SFR",
+    "date": "1898-03-24",
+    "home": "nottingham-forest",
+    "away": "southampton",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  },
+  {
+    "edition": "fa-cup-1897-98",
+    "round": "F",
+    "date": "1898-04-16",
+    "home": "nottingham-forest",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 62017,
+    "venue": "Crystal Palace",
+    "source": "SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+  }
+]

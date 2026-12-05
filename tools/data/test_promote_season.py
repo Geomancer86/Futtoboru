@@ -61,6 +61,19 @@ def test_copies_the_season_and_its_records_and_never_touches_core(tmp_path):
     assert core_digest() == before
 
 
+def test_a_retired_alias_id_resolves_to_the_kept_core_record(tmp_path):
+    """PROMO-PEOPLE dedupes: a staged squad still naming a retired id (core aliases.json) is no blocker, and the
+    copied season points at the kept core id."""
+    stg = season_staging(tmp_path)
+    put(stg, "seasons/1889-90/squads.json",
+        [{"club": "tiny-town", "players": ["tiny-man-1865", "bob-kelso-1863", "bob-kelso-1865"]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out, generate=False)
+    assert not any("bob-kelso-1863" in b for b in res.blockers)
+    copied = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))
+    assert copied[0]["players"].count("bob-kelso-1865") == 1 and "bob-kelso-1863" not in copied[0]["players"]
+
+
 def test_a_club_in_neither_core_nor_staging_is_a_blocker(tmp_path):
     res = pseason.promote_season("1889-90", season_staging(tmp_path, with_club=False), validate.DEFAULT_ROOT,
                                  tmp_path / "out")

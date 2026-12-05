@@ -80,6 +80,25 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
     assert "seasons/1892-93/results.json" in m92["files"], "a 1893-94 start shows 1892-93 as history"
 
 
+def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_history():
+    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1894-95..1897-98 as history
+    (season, history, real results with every played match dated)."""
+    pack = validate.DEFAULT_ROOT / "season-1898-99"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1898-99"]
+    assert manifest["seasons"] == ["1894-95", "1895-96", "1896-97", "1897-98", "1898-99"]
+    rec = json.loads((pack / "seasons/1898-99/season.json").read_text(encoding="utf-8"))
+    sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+    assert sizes["football-league"] == 18 and sizes["football-league-second"] == 18
+    squads = json.loads((pack / "seasons/1898-99/squads.json").read_text(encoding="utf-8"))
+    on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
+    assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
+    for s in manifest["seasons"][:-1]:
+        results = json.loads((pack / f"seasons/{s}/results.json").read_text(encoding="utf-8"))
+        assert {r["edition"] for r in results} >= {f"football-league-{s}", f"football-league-second-{s}"}, s
+        assert all(r.get("date") for r in results), s
+
+
 def test_start_squads_meet_the_band_minimum_and_balances_cover_the_close_season():
     """START-89b: League clubs at the band's minimumSquad (16), the others at theirs, a balance that keeps a club out
     of the red to September, and a seeded free-agent list of generated men."""

@@ -234,9 +234,15 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     need = _needs(season_dir)
     map_path = out / MAP_FILE
     mapping: dict[str, str] = _read(map_path) if (not fresh and map_path.exists()) else {}
+    aliases_all = _read(core / "aliases.json") if (core / "aliases.json").exists() else {}
+    alias_map: dict[str, str] = {}  # a retired id (aliases.json) used by a staged season points at the kept core record
     for kind, fname in KIND_FILE.items():
         core_recs = _read(core / fname)
         have = _ids(core_recs)
+        for old_id, kept in (aliases_all.get(kind) or {}).items():
+            if old_id in need[kind] and kept in have and old_id not in have:
+                alias_map[old_id] = kept
+                need[kind].discard(old_id)
         sp = staging / fname
         staged = {r["id"]: r for r in (_read(sp) if sp.exists() else []) if isinstance(r, dict) and r.get("id")}
         todo = sorted(r for r in need[kind] if mapping.get(r, r) not in have)
@@ -256,6 +262,16 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
                 res.blockers.append(f"{kind} `{rid}` is used by seasons/{season} but is in neither core nor staging")
         if res.added[kind]:
             _write(core / fname, core_recs)
+    if alias_map:
+        for name in SEASON_FILES:  # retired ids in the copied season files become the kept ids; staged files untouched
+            f = core / "seasons" / season / name
+            if f.exists():
+                data = _rewrite_ids(_read(f), alias_map)
+                if name == "squads.json":  # a squad that named both the retired and the kept id keeps the man once
+                    for sq in data:
+                        if isinstance(sq, dict) and isinstance(sq.get("players"), list):
+                            sq["players"] = list(dict.fromkeys(sq["players"]))
+                _write(f, data)
     if mapping:
         _write(map_path, dict(sorted(mapping.items())))
         for name in SEASON_FILES:  # the copied season files point at the new ids; the staged ones are untouched

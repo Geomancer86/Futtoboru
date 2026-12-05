@@ -288,3 +288,38 @@ def test_generated_ground_carried_forward_and_counted_as_generated(tmp_path):
     later = {"1902-03": [{"club": "y", "ground": "stj"}]}  # no earlier ground: the nearest later one is carried back
     assert pack_gate.gen_fill.carried_ground("y", "1901-02", later) == ("stj", "1902-03")
     assert "carried back" in pack_gate.gen_fill.ground_note("1902-03", "1901-02")
+
+
+def test_continental_opponents_are_out_of_scope_and_listed(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    sdir = staging / "seasons" / SEASON
+    _w(staging / "clubs.json", [{"id": "blackburn-rovers", "name": "Blackburn Rovers", "country": "england"},
+                                {"id": "cardiff-city", "name": "Cardiff City", "country": "wales"},
+                                {"id": "hamburg", "name": "Hamburg", "country": "germany"}])
+    _w(sdir / "season.json", {"countries": ["england"], "editions": [
+        {"id": "football-league-1892-93", "competition": "football-league", "participants": ["blackburn-rovers", "cardiff-city"]},
+        {"id": "european-cup-1892-93", "competition": "european-cup", "participants": ["hamburg"]}]})
+    d = pack_gate.measure(SEASON, staging, core_root)["_detail"]
+    # Hamburg only through the European edition: out; Cardiff plays in the League: stays in scope
+    assert d["out_of_scope"] == ["hamburg"]
+    assert d["clubs"] == 2
+    res = pack_gate.evaluate(SEASON, staging, core_root)
+    assert any("out_of_scope" in line and "hamburg" in line for line in pack_gate.render(res))
+
+
+def test_wartime_seasons_are_history_only(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    assert pack_gate.is_history_only("1916-17", {})  # wartime, by the pack_ready list
+    assert not pack_gate.is_history_only(SEASON, {})
+    assert pack_gate.is_history_only(SEASON, {"historyOnly": True})  # from data
+    assert not pack_gate.is_history_only("1916-17", {"historyOnly": False})
+    _w(staging / "seasons" / SEASON / "season.json", {"historyOnly": True, "editions": [
+        {"id": "e", "competition": "football-league", "participants": ["blackburn-rovers"]}]})
+    m = pack_gate.measure(SEASON, staging, core_root)
+    for k in pack_gate.HISTORY_SKIP:
+        assert m[k] is None
+    res = pack_gate.evaluate(SEASON, staging, core_root)
+    for c in res["conditions"]:
+        if c["key"] in pack_gate.HISTORY_SKIP:
+            assert all(v is None for v in c["pass"].values())
+    assert sum("history-only" in line for line in pack_gate.render(res)) == len(pack_gate.HISTORY_SKIP)

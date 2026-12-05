@@ -1,0 +1,238 @@
+{
+  "id": "1898-99",
+  "name": "1898-99 Season",
+  "description": "The 1898-99 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
+  "start": "1898-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1898-99",
+      "competition": "football-league",
+      "name": "1898-99 Football League First Division",
+      "participants": [
+        "aston-villa",
+        "liverpool",
+        "burnley",
+        "everton",
+        "notts-county",
+        "blackburn-rovers",
+        "sunderland",
+        "wolverhampton-wanderers",
+        "derby-county",
+        "bury",
+        "nottingham-forest",
+        "stoke",
+        "newcastle-united",
+        "west-bromwich-albion",
+        "preston-north-end",
+        "sheffield-united",
+        "bolton-wanderers",
+        "sheffield-wednesday"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately by R-501). Manchester City is `ardwick` and The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1898-99",
+      "competition": "football-league-second",
+      "name": "1898-99 Football League Second Division",
+      "participants": [
+        "ardwick",
+        "glossop-north-end",
+        "leicester-fosse",
+        "newton-heath",
+        "new-brighton-tower",
+        "walsall",
+        "royal-arsenal",
+        "small-heath",
+        "burslem-port-vale",
+        "grimsby-town",
+        "barnsley",
+        "lincoln-city",
+        "burton-swifts",
+        "gainsborough-trinity",
+        "luton-town",
+        "blackpool",
+        "loughborough",
+        "darwen"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Woolwich Arsenal is `royal-arsenal`; Glossop is `glossop-north-end`; Chesterfield Town `chesterfield-town`. Entry: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1898-99",
+      "competition": "fa-cup",
+      "name": "1898-99 FA Cup",
+      "participants": [
+        "bristol-city",
+        "sunderland",
+        "burnley",
+        "sheffield-united",
+        "liverpool",
+        "blackburn-rovers",
+        "preston-north-end",
+        "grimsby-town",
+        "notts-county",
+        "kettering",
+        "nottingham-forest",
+        "aston-villa",
+        "sheffield-wednesday",
+        "stoke",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "west-bromwich-albion",
+        "south-shore",
+        "everton",
+        "jarrow",
+        "small-heath",
+        "ardwick",
+        "heanor-town",
+        "bury",
+        "royal-arsenal",
+        "derby-county",
+        "new-brompton",
+        "southampton",
+        "tottenham-hotspur",
+        "newton-heath",
+        "glossop-north-end",
+        "newcastle-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1898-99 FA Cup): the 18 First Division clubs had byes to round 1 proper, as did Newton Heath, Woolwich Arsenal and Manchester City from the Second Division, and Southampton, the previous season's Southern League champions, were given the last automatic place (the page does not call it a bye): 18 + 3 + 1 = 22 exempt of the 32. The previous-run round that earned an exemption is not sourced: `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: preliminary round Sat 1898-09-24 and five qualifying rounds (1 Oct, 15 Oct, 29 Oct, 19 Nov and a fifth the page dates 'Saturday 10 December 1899', a typo for 1898). Proper rounds: R1 proper Sat 1899-01-28, R2 02-11, R3 02-25, SF 03-18, F 04-15."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+        "notes": "Placeholder opening rule carried from 1897-98. First matches: Sat 1898-09-03 (Port Vale 2-0 Barnsley and Glossop 4-1 Blackburn Rovers, per the Wikipedia Port Vale season page and the staged era event league-1898-second-division-new-clubs)."
+      },
+      "closes": {
+        "onOrBefore": "04-29",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+        "notes": "Last day: Sat 1899-04-29 (Aston Villa v Liverpool, the match that decided the First Division title: the League page lists it on 29 April 1899; whether it was the last match of the whole League is not printed). The closing day of the whole League is not sourced."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+      ],
+      "notes": "R-502: both divisions on one Saturday calendar; `midweek` stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1897-98). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup",
+          "notes": "The preliminary round was Saturday 24 September 1898 (Wikipedia 1898-99 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-15",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup",
+          "notes": "The final was Saturday 1899-04-15 at Crystal Palace (Sheffield United 4-1 Derby County, 73,833, referee A. Scragg) (Wikipedia)."
+        },
+        "properFrom": "01-28",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1898%E2%80%9399_FA_Cup"
+        ],
+        "notes": "R-502: R1 proper Sat 1899-01-28, R2 02-11, R3 02-25, SF 03-18, F 04-15. Rounds run two weeks apart from R1 (placeholder rhythm); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-502: calendar rules of 1898-99 from the dates on the Wikipedia pages read."
+  },
+  "freeAgents": [
+    "wilson-williams-1871",
+    "christopher-carter-1872",
+    "edwin-james-1873",
+    "louis-jackson-1876",
+    "seth-moore-1875",
+    "horace-harris-1876",
+    "morgan-shaw-1877",
+    "phillip-watson-1876",
+    "louis-allen-1877",
+    "job-clark-1873",
+    "ralph-brown-1876",
+    "levi-robinson-1871",
+    "frederic-robinson-1871",
+    "edmund-griffiths-1870",
+    "eli-lee-1872",
+    "griffith-allen-1874",
+    "ralph-williams-1870",
+    "edwin-hill-1872",
+    "reuben-moore-1880",
+    "william-brown-1872",
+    "philip-thomas-1871",
+    "thomas-martin-1873",
+    "christopher-jones-1869",
+    "morris-king-1876",
+    "edmund-williams-1873",
+    "herbert-wright-1874",
+    "nathan-thompson-1876",
+    "elijah-watson-1876",
+    "sidney-thompson-1870",
+    "jeremiah-martin-1871",
+    "edmund-bennett-1872",
+    "leonard-allen-1878",
+    "harry-white-1871",
+    "ephraim-davis-1876",
+    "lawrence-watson-1876",
+    "peter-white-1874",
+    "job-davies-1874",
+    "samuel-evans-1872",
+    "george-griffiths-1874",
+    "morris-johnson-1873",
+    "jonas-harris-1875",
+    "elijah-lewis-1875"
+  ]
+}

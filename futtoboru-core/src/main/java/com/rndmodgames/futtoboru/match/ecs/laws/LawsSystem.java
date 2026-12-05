@@ -524,7 +524,9 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * umpires decide; upheld, a free kick where he handled it (a penalty from 1891 in the zone). True if play stopped.
      */
     private boolean outfieldHandball(ActionRecord r, long now) {
-        if (!takenUpFoul(lp.appealHandball, 1, false)) {
+        // PACK-98: from IFAB 1898 only intentional handling is an offence: the reflex is weaker evidence
+        double evidence = rules.handballIntentOnly() ? lp.instinctiveHandballEvidence : 1;
+        if (!takenUpFoul(lp.appealHandball, evidence, false)) {
             return false;
         }
         Team wronged = TEAMS[r.team].other();
@@ -533,7 +535,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = r.beforeX;
         rec.y = r.beforeY;
         state.appeals++;
-        if (!judgeTaken(rec, wronged.ordinal(), 1, foulNoise, r.beforeX, r.beforeY)) {
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, r.beforeX, r.beforeY)) {
             return false;
         }
         state.appealsGiven++;

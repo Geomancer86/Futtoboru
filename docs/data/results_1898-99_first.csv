@@ -233,75 +233,75 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1899-04-29,aston-villa,liverpool,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.AstonVilla.html date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.Liverpool.html
 1899-04-29,sunderland,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.Sunderland.html
 1899-04-29,wolverhampton-wanderers,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.Everton.html date:https://www.footballsite.co.uk/Statistics/Seasons/1898-99/ClubResults/1898-99.Wolves.html
-,blackburn-rovers,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackburn-rovers,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackburn-rovers,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackburn-rovers,notts-county,6,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackburn-rovers,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,blackburn-rovers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-09-10,blackburn-rovers,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-09-17,blackburn-rovers,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-03,blackburn-rovers,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-09-24,blackburn-rovers,notts-county,6,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-05,blackburn-rovers,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-07,blackburn-rovers,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-11-12,blackburn-rovers,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,blackburn-rovers,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bolton-wanderers,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-01-14,blackburn-rovers,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-17,bolton-wanderers,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-09-03,bolton-wanderers,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-24,bolton-wanderers,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-15,bolton-wanderers,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-26,bolton-wanderers,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-12,bolton-wanderers,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-02-18,bolton-wanderers,stoke,0,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,bolton-wanderers,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,bury,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-12-31,bolton-wanderers,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-01,bury,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-28,bury,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-31,bury,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-05,bury,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-10,bury,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-08,bury,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-12-24,bury,stoke,5,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,bury,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,derby-county,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-02-11,bury,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-28,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-07,derby-county,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-14,derby-county,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-09-10,derby-county,notts-county,4,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-22,derby-county,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-19,derby-county,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-10-29,derby-county,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,derby-county,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,blackburn-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,notts-county,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,preston-north-end,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-09-03,derby-county,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-21,notts-county,blackburn-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-11,notts-county,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-25,notts-county,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-18,notts-county,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-28,notts-county,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-22,notts-county,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-07,notts-county,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-10-29,notts-county,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-11,preston-north-end,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-03-04,preston-north-end,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-17,preston-north-end,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-03-18,preston-north-end,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-04-08,preston-north-end,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-03,preston-north-end,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-10-01,preston-north-end,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,preston-north-end,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,notts-county,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,sheffield-united,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-09-24,preston-north-end,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-25,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-04,sheffield-united,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-03-11,sheffield-united,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-11,sheffield-united,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-12-10,sheffield-united,notts-county,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-02-18,sheffield-united,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-09-17,sheffield-united,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,sheffield-united,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,stoke,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1898-09-10,sheffield-united,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-03-11,stoke,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-10-22,stoke,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
 1899-04-22,stoke,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,stoke,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-02-25,stoke,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1898-12-17,stoke,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
 1898-11-14,stoke,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
 1899-01-14,stoke,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
 1898-11-05,stoke,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season
-,west-bromwich-albion,blackburn-rovers,6,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
-,west-bromwich-albion,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League
+1899-03-25,west-bromwich-albion,blackburn-rovers,6,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-03-11,west-bromwich-albion,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-04-08,west-bromwich-albion,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-09-17,west-bromwich-albion,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-04-15,west-bromwich-albion,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1899-01-21,west-bromwich-albion,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
+1898-11-26,west-bromwich-albion,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b rule, PACK-98)
 1899-03-04,west-bromwich-albion,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season

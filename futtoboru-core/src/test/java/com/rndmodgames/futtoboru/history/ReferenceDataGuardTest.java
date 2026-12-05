@@ -49,7 +49,9 @@ class ReferenceDataGuardTest {
     void onlyTheStartPathAndHistoryReadSeasonPackReference() throws IOException {
         // NG-WORLD's ResearchDepth only rates the start season's data on the New Game screen (display, never read by play)
         List<String> hits = scan(PACK_READS, Set.of(LOADER, START_PATH,
-                "com/rndmodgames/futtoboru/system/newgame/ResearchDepth.java"));
+                "com/rndmodgames/futtoboru/system/newgame/ResearchDepth.java",
+                // New Game's league shape counts the start season's divisions and clubs for display (start path)
+                "com/rndmodgames/futtoboru/system/newgame/NewCareerBuilder.java"));
         assertTrue(hits.isEmpty(), "a season's real members, entries and AGM outcomes are start state of the start"
                 + " season (DatabaseLoader) or reference (history/), never read by play (D17, LOAD-02):\n"
                 + String.join("\n", hits));

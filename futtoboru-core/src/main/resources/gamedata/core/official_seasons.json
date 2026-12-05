@@ -1,0 +1,4018 @@
+[
+  {
+    "id": "official-a-shelton-nottingham--1892-93--referee",
+    "official": "official-a-shelton-nottingham",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Nottingham",
+    "matches": [
+      {
+        "date": "1892-10-15",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "west-bromwich-albion",
+        "away": "everton",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-albut--1889-90--umpire",
+    "official": "official-albut",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-11-23",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-armitt--1892-93--referee",
+    "official": "official-armitt",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1893-02-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "sheffield-wednesday",
+        "away": "everton",
+        "homePrinted": "Sheffield Wednesday",
+        "awayPrinted": "Everton",
+        "matchNote": "Date is the report date.",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-armitt-leek--1890-91--referee",
+    "official": "official-armitt-leek",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Leek",
+    "matches": [
+      {
+        "date": "1890-12-20",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier 'Mr. Arnott of Leek' as replacement for Mr. M.P. Betts",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-as-ormsrod-accrington--1888-89--referee",
+    "official": "official-as-ormsrod-accrington",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Accrington",
+    "matches": [
+      {
+        "date": "1888-11-17",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 'Mr AS.Ormsrod (Accrington)'; Cricket and Football Field 'Mr. Ormerod'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-berry--1888-89--umpire",
+    "official": "official-berry",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "matchNote": "A 'Frank Sugg, the referee' for a Notts County v Everton match (date unprinted, October page offset 100000) is not placed.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      },
+      {
+        "date": "1889-01-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "stoke",
+        "homePrinted": "Everton",
+        "awayPrinted": "Stoke",
+        "matchNote": "The Courier does not say which side each umpire served.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      },
+      {
+        "date": "1889-01-19",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "printedNote": "'the Everton umpire'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-berry-e--1888-89--umpire",
+    "official": "official-berry-e",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "matchNote": "Mercury prints 'referee J.J.Bentley' and the umpires; Athletic News 'Mr. J. J. Bentley', no umpires. (e)/(o) are the printed side markers.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      },
+      {
+        "date": "1888-10-06",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "aston-villa",
+        "homePrinted": "Everton",
+        "awayPrinted": "Aston Villa",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      },
+      {
+        "date": "1888-10-27",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "derby-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Derby County",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      },
+      {
+        "date": "1888-11-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      },
+      {
+        "date": "1888-11-24",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-bisseker--1890-91--umpire",
+    "official": "official-bisseker",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "west-bromwich-albion",
+        "away": "everton",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-briscoe-w--1888-89--umpire",
+    "official": "official-briscoe-w",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-20",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "matchNote": "Date taken from 'Saturday morning last' in the 27 Oct report; Mercury headed 22 Oct.",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-brodie--1892-93--referee",
+    "official": "official-brodie",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1893-01-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "notts-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Notts County",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-browne--1888-89--umpire",
+    "official": "official-browne",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-15",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "notts-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Notts County",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-brownlow--1888-89--referee",
+    "official": "official-brownlow",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-12-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "preston-north-end",
+        "away": "everton",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/december1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/december1888.html"
+    ]
+  },
+  {
+    "id": "official-c-crump-birmingham--1889-90--referee",
+    "official": "official-c-crump-birmingham",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Birmingham",
+    "matches": [
+      {
+        "date": "1890-01-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier and Derby Daily Telegraph",
+        "matchNote": "Printed date 20 Jan; match 'this (Saturday) afternoon' so 18 Jan. Courier body calls it 'the English League Cup competition'.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-c-gilbert-notts--1891-92--linesman",
+    "official": "official-c-gilbert-notts",
+    "season": "1891-92",
+    "role": "linesman",
+    "place": "Notts",
+    "matches": [
+      {
+        "date": "1892-01-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "matchNote": "'F. Geary (Everton)' is printed as a name of that spelling; not matched to any player.",
+        "flags": [
+          "era-role-mismatch"
+        ],
+        "printedRole": "umpire",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-c-grump--1889-90--referee",
+    "official": "official-c-grump",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-09-16",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier 'C. Grump'; other reports 'Mr. Crump'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes--1890-91--referee",
+    "official": "official-c-j-hughes",
+    "season": "1890-91",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1891-03-21",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Kennington Oval)",
+        "home": "blackburn-rovers",
+        "away": "notts-county",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Notts County",
+        "eventId": "fa-1891-cup-final-blackburn-notts",
+        "source": "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-cheshire--1892-93--referee",
+    "official": "official-c-j-hughes-cheshire",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Cheshire",
+    "matches": [
+      {
+        "date": "1893-02-04",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "nottingham-forest",
+        "homePrinted": "Everton",
+        "awayPrinted": "Nottingham Forest",
+        "matchNote": "Second round.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      },
+      {
+        "date": "1893-03-04",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final at Bramall Lane.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      },
+      {
+        "date": "1893-03-16",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final replay (0-0); report dated 17 Mar.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      },
+      {
+        "date": "1893-03-25",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Fallowfield, Manchester)",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "eventId": "fa-1893-cup-final-wolves-everton",
+        "matchNote": "Wikipedia 1893_FA_Cup_final also prints referee C. J. Hughes, no linesmen.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-cheshire-association--1889-90--referee",
+    "official": "official-c-j-hughes-cheshire-association",
+    "season": "1889-90",
+    "role": "referee",
+    "association": "Cheshire Association",
+    "place": "Cheshire Association",
+    "matches": [
+      {
+        "date": "1890-02-01",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "stoke",
+        "away": "everton",
+        "homePrinted": "Stoke",
+        "awayPrinted": "Everton",
+        "printedNote": "Athletic News '(Northwich)'; Courier 'C.S.Hughes'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-c-j-hughes-northwich--1892-93--referee",
+    "official": "official-c-j-hughes-northwich",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1893-01-21",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "printedNote": "Cricket and Football Field 'Mr. C.J. Hughes'; Mercury preview 'Mr. A.Hall'",
+        "matchNote": "First-round tie.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-c-m-lindsay--1889-90--umpire",
+    "official": "official-c-m-lindsay",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-10-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-c-tillotson-birmingham--1892-93--referee",
+    "official": "official-c-tillotson-birmingham",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Birmingham",
+    "matches": [
+      {
+        "date": "1892-12-17",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "printedNote": "Football News 'Mr. Tillotson'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+    ]
+  },
+  {
+    "id": "official-cecil-shelton--1888-89--umpire",
+    "official": "official-cecil-shelton",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "matchNote": "A 'Frank Sugg, the referee' for a Notts County v Everton match (date unprinted, October page offset 100000) is not placed.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-charles-clegg--1891-92--referee",
+    "official": "official-charles-clegg",
+    "season": "1891-92",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-03-19",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Kennington Oval)",
+        "home": "west-bromwich-albion",
+        "away": "aston-villa",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Aston Villa",
+        "eventId": "fa-1892-cup-final-wba-villa",
+        "source": "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-clegg--1891-92--referee",
+    "official": "official-clegg",
+    "season": "1891-92",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1891-10-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "printedNote": "Preston Herald 'Mr. Clegg', named in context as the referee",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+    ]
+  },
+  {
+    "id": "official-cooper--1888-89--referee",
+    "official": "official-cooper",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-02-23",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/february1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/february1889.html"
+    ]
+  },
+  {
+    "id": "official-cooper-blackburn--1888-89--referee",
+    "official": "official-cooper-blackburn",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Blackburn",
+    "matches": [
+      {
+        "date": "1888-11-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "printedNote": "Cricket and Football Field 'Mr. Cooper, Blackburn'; Mercury 'J.Cooper'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-crump-birmingham--1889-90--referee",
+    "official": "official-crump-birmingham",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Birmingham",
+    "matches": [
+      {
+        "date": "1889-09-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "printedNote": "Mercury 'Mr. Crump, of Birmingham'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-dallard--1889-90--umpire",
+    "official": "official-dallard",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-16",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-duxbury--1889-90--referee",
+    "official": "official-duxbury",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-11-23",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-duxbury--1891-92--referee",
+    "official": "official-duxbury",
+    "season": "1891-92",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1891-09-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "accrington",
+        "away": "everton",
+        "homePrinted": "Accrington",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+    ]
+  },
+  {
+    "id": "official-e-barry--1889-90--umpire",
+    "official": "official-e-barry",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-21",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "printedNote": "printed 'E.Barry'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-e-berry--1888-89--umpire",
+    "official": "official-e-berry",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      },
+      {
+        "date": "1888-09-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "matchNote": "Umpires from the Liverpool Mercury report dated 1 Oct 1888 (page october1888); the September page names Mr. Helme only.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-e-berry--1889-90--umpire",
+    "official": "official-e-berry",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-16",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      },
+      {
+        "date": "1889-10-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-e-johnson--1891-92--linesman",
+    "official": "official-e-johnson",
+    "season": "1891-92",
+    "role": "linesman",
+    "matches": [
+      {
+        "date": "1892-01-23",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "matchNote": "First-round replay at Anfield; Athletic News prints 'Messrs JG Hall, and Johnson'. A Burnley Express report of 27 Jan names 'Mr. Armitt' for an Everton v Burnley Cup match; not separately placed.",
+        "flags": [
+          "era-role-mismatch"
+        ],
+        "printedRole": "umpire",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-earlem-davenham--1891-92--referee",
+    "official": "official-earlem-davenham",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Davenham",
+    "matches": [
+      {
+        "date": "1891-11-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "printedNote": "Sporting Life 'Mr. Earlem (Davenham)'; Mercury 'Mr. Erlam, Davenham'",
+        "matchNote": "Reports dated 9 Nov 1891.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-f-geary-everton--1891-92--linesman",
+    "official": "official-f-geary-everton",
+    "season": "1891-92",
+    "role": "linesman",
+    "place": "Everton",
+    "matches": [
+      {
+        "date": "1892-01-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "matchNote": "'F. Geary (Everton)' is printed as a name of that spelling; not matched to any player.",
+        "flags": [
+          "era-role-mismatch"
+        ],
+        "printedRole": "umpire",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-f-perry--1888-89--umpire",
+    "official": "official-f-perry",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-15",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "notts-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Notts County",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-f-t-norris--1889-90--referee",
+    "official": "official-f-t-norris",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-11-18",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "printedNote": "Courier 'Fitzroy Norris referee'; Cricket and Football Field 'Mr. F. T. Norris'; Mercury 'M. F.Norris'",
+        "matchNote": "Date is the report date; a second report is dated 23 Nov 1889 (same referee).",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-f-t-norris-bolton--1888-89--referee",
+    "official": "official-f-t-norris-bolton",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1888-11-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "blackburn-rovers",
+        "away": "everton",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Everton",
+        "printedNote": "Cricket and Football Field 'Mr. F.T. Norris, of Bolton'; Athletic News 'Mr. Fitzroy Norris'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-f-t-norris-bolton--1892-93--referee",
+    "official": "official-f-t-norris-bolton",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1893-02-25",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "accrington",
+        "away": "everton",
+        "homePrinted": "Accrington",
+        "awayPrinted": "Everton",
+        "printedNote": "Lancashire Evening Post 'Mr. Fitzroy Noris, Bolton'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-fairhurst-bolton--1888-89--referee",
+    "official": "official-fairhurst-bolton",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1888-10-27",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "derby-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Derby County",
+        "printedNote": "Mercury 'Mr. Fairhurst (Bolton)'; Cricket and Football Field 'Mr. W. Fairhurst'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris--1888-89--referee",
+    "official": "official-fitzroy-norris",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-09-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      },
+      {
+        "date": "1888-12-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "accrington",
+        "away": "everton",
+        "homePrinted": "Accrington",
+        "awayPrinted": "Everton",
+        "printedNote": "printed 'Mr. Fitzroy, Norris.'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/december1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/december1888.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris--1889-90--referee",
+    "official": "official-fitzroy-norris",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-10-01",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "wolverhampton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Wolverhampton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      },
+      {
+        "date": "1889-11-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "stoke",
+        "away": "everton",
+        "homePrinted": "Stoke",
+        "awayPrinted": "Everton",
+        "matchNote": "Courier report dated 11 Nov 1889.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+      },
+      {
+        "date": "1890-02-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris--1892-93--referee",
+    "official": "official-fitzroy-norris",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-09-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "newton-heath",
+        "away": "everton",
+        "homePrinted": "Newton Heath",
+        "awayPrinted": "Everton",
+        "printedNote": "Manchester Courier; Mercury 'Mr Fitzoy Norris'",
+        "matchNote": "Other printed dates for a Newton Heath v Everton League match with the same referee: a Monday report of 3 Oct (replay of a match stopped for darkness) and 19 Oct ('replay'); the dates conflict and are not resolved.",
+        "flags": [
+          "date-unresolved"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris-bolton--1888-89--referee",
+    "official": "official-fitzroy-norris-bolton",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1889-01-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "stoke",
+        "homePrinted": "Everton",
+        "awayPrinted": "Stoke",
+        "matchNote": "The Courier does not say which side each umpire served.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-fitzroy-norris-bolton--1892-93--referee",
+    "official": "official-fitzroy-norris-bolton",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1892-09-17",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "blackburn-rovers",
+        "away": "everton",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 'Mr F Morris'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-fox--1891-92--referee",
+    "official": "official-fox",
+    "season": "1891-92",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-04-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/april1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/april1892.html"
+    ]
+  },
+  {
+    "id": "official-francis-marindin--1888-89--referee",
+    "official": "official-francis-marindin",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-03-30",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Kennington Oval)",
+        "home": "preston-north-end",
+        "away": "wolverhampton-wanderers",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Wolverhampton Wanderers",
+        "eventId": "fa-1889-cup-final-preston-wolves",
+        "printedNote": "printed 'Major Francis Marindin'",
+        "source": "https://en.wikipedia.org/wiki/1889_FA_Cup_final"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-francis-marindin--1889-90--referee",
+    "official": "official-francis-marindin",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-03-29",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Kennington Oval)",
+        "home": "blackburn-rovers",
+        "away": "sheffield-wednesday",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "The Wednesday",
+        "eventId": "fa-1890-cup-final-townley-hat-trick",
+        "printedNote": "printed 'Major Francis Marindin'",
+        "source": "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "official-frank-sugg--1889-90--umpire",
+    "official": "official-frank-sugg",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-11-23",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/november1889.html"
+    ]
+  },
+  {
+    "id": "official-g-hay--1889-90--umpire",
+    "official": "official-g-hay",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-01-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier",
+        "matchNote": "Printed date 20 Jan; match 'this (Saturday) afternoon' so 18 Jan. Courier body calls it 'the English League Cup competition'.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-geary--1891-92--linesman",
+    "official": "official-geary",
+    "season": "1891-92",
+    "role": "linesman",
+    "matches": [
+      {
+        "date": "1892-02-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "printedNote": "Everton player acting as printed",
+        "matchNote": "A report of 20 Feb ('postponed return match', Mr. Heath, Geary linesman) may be the same match.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-h-j-hughes-northwich--1891-92--referee",
+    "official": "official-h-j-hughes-northwich",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1892-01-02",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "printedNote": "Burnley Express; Athletic News prints 'Mr. Hughes'",
+        "matchNote": "A second extracted Everton v Burnley League line dated 9 Jan with 'Mr. Hughes' is probably the same match; not counted twice.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-h-jope--1888-89--referee",
+    "official": "official-h-jope",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-10-20",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 22 Oct 'H.Jope'; a later report 'Mr. Jope' not labelled referee",
+        "matchNote": "Date taken from 'Saturday morning last' in the 27 Oct report; Mercury headed 22 Oct.",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-h-muscroft--1890-91--umpire",
+    "official": "official-h-muscroft",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1891-02-02",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-wednesday",
+        "away": "everton",
+        "homePrinted": "Sheffield Wednesday",
+        "awayPrinted": "Everton",
+        "matchNote": "Competition not printed.",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-harrison--1888-89--umpire",
+    "official": "official-harrison",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-11-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-heath--1889-90--referee",
+    "official": "official-heath",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-12-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "notts-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Notts County",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-heath-hanley--1891-92--referee",
+    "official": "official-heath-hanley",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Hanley",
+    "matches": [
+      {
+        "date": "1892-02-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "matchNote": "A report of 20 Feb ('postponed return match', Mr. Heath, Geary linesman) may be the same match.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-helme--1892-93--referee",
+    "official": "official-helme",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-10-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-holloway--1890-91--umpire",
+    "official": "official-holloway",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-12-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "printed '(Derby County)'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-holloway-sheffield--1890-91--referee",
+    "official": "official-holloway-sheffield",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1890-12-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-hugh-mclntyre--1888-89--referee",
+    "official": "official-hugh-mclntyre",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-01-05",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "printedNote": "printed 'Mr. Hugh Mclntyre'",
+        "matchNote": "No umpire named; 'a Bootle man filling the position of umpire for Everton'.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-hughes-northwich--1890-91--referee",
+    "official": "official-hughes-northwich",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1891-03-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/march1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/march1891.html"
+    ]
+  },
+  {
+    "id": "official-hughes-northwich--1891-92--referee",
+    "official": "official-hughes-northwich",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1891-12-28",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "matchNote": "Birmingham Daily Post of 29 Dec 1891.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/december1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/december1891.html"
+    ]
+  },
+  {
+    "id": "official-hughes-northwich--1892-93--referee",
+    "official": "official-hughes-northwich",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1893-01-23",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "matchNote": "First-round second match.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg--1890-91--referee",
+    "official": "official-j-c-clegg",
+    "season": "1890-91",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1891-02-02",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-wednesday",
+        "away": "everton",
+        "homePrinted": "Sheffield Wednesday",
+        "awayPrinted": "Everton",
+        "matchNote": "Competition not printed.",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg-chairman-of-the-football-association--1891-92--referee",
+    "official": "official-j-c-clegg-chairman-of-the-football-association",
+    "season": "1891-92",
+    "role": "referee",
+    "association": "chairman of the Football Association",
+    "place": "chairman of the Football Association",
+    "matches": [
+      {
+        "date": "1891-10-31",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "preston-north-end",
+        "away": "everton",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Everton",
+        "matchNote": "Sporting Life report dated 2 Nov 1891; a linesman is mentioned unnamed.",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-j-c-clegg-sheffield--1889-90--referee",
+    "official": "official-j-c-clegg-sheffield",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1889-12-28",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "blackburn-rovers",
+        "away": "everton",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-j-c-tillotson-birmingham--1892-93--referee",
+    "official": "official-j-c-tillotson-birmingham",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Birmingham",
+    "matches": [
+      {
+        "date": "1892-11-05",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Cricket and Football Field 'Mr. Tilsotson'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+      },
+      {
+        "date": "1893-01-28",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "stoke",
+        "away": "everton",
+        "homePrinted": "Stoke",
+        "awayPrinted": "Everton",
+        "printedNote": "preview of 27 Jan",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-j-c-tillotson-birmingham-association--1890-91--umpire",
+    "official": "official-j-c-tillotson-birmingham-association",
+    "season": "1890-91",
+    "role": "umpire",
+    "association": "Birmingham Association",
+    "place": "Birmingham Association",
+    "matches": [
+      {
+        "date": "1891-01-17",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-j-fox-sheffield--1892-93--referee",
+    "official": "official-j-fox-sheffield",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1893-04-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+    ]
+  },
+  {
+    "id": "official-j-g-hall--1891-92--linesman",
+    "official": "official-j-g-hall",
+    "season": "1891-92",
+    "role": "linesman",
+    "matches": [
+      {
+        "date": "1892-01-23",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "matchNote": "First-round replay at Anfield; Athletic News prints 'Messrs JG Hall, and Johnson'. A Burnley Express report of 27 Jan names 'Mr. Armitt' for an Everton v Burnley Cup match; not separately placed.",
+        "flags": [
+          "era-role-mismatch"
+        ],
+        "printedRole": "umpire",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-j-hay--1889-90--umpire",
+    "official": "official-j-hay",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-01-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Derby Daily Telegraph 'Messrs. J. Hay and J. Tomlinson'",
+        "matchNote": "Printed date 20 Jan; match 'this (Saturday) afternoon' so 18 Jan. Courier body calls it 'the English League Cup competition'.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-j-henry-strawson-lincoln-city--1890-91--umpire",
+    "official": "official-j-henry-strawson-lincoln-city",
+    "season": "1890-91",
+    "role": "umpire",
+    "place": "Lincoln City",
+    "matches": [
+      {
+        "date": "1891-01-17",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-j-hindle--1889-90--umpire",
+    "official": "official-j-hindle",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-10-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-j-howcroft-middlesbrough--1892-93--linesman",
+    "official": "official-j-howcroft-middlesbrough",
+    "season": "1892-93",
+    "role": "linesman",
+    "place": "Middlesbrough",
+    "matches": [
+      {
+        "date": "1893-03-16",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final replay (0-0); report dated 17 Mar.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-j-howcroft-northumberland--1892-93--linesman",
+    "official": "official-j-howcroft-northumberland",
+    "season": "1892-93",
+    "role": "linesman",
+    "place": "Northumberland",
+    "matches": [
+      {
+        "date": "1893-03-04",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final at Bramall Lane.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley--1888-89--referee",
+    "official": "official-j-j-bentley",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "matchNote": "Mercury prints 'referee J.J.Bentley' and the umpires; Athletic News 'Mr. J. J. Bentley', no umpires. (e)/(o) are the printed side markers.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley--1889-90--umpire",
+    "official": "official-j-j-bentley",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-21",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley-bolton--1889-90--referee",
+    "official": "official-j-j-bentley-bolton",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1889-10-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "printedNote": "Courier 'J.Bentley (Bolton)'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-j-j-bentley-bolton--1892-93--referee",
+    "official": "official-j-j-bentley-bolton",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Bolton",
+    "matches": [
+      {
+        "date": "1892-09-24",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "newton-heath",
+        "homePrinted": "Everton",
+        "awayPrinted": "Newton Heath",
+        "printedNote": "Mercury 'Mr J.J.Bently'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-j-lewis--1892-93--referee",
+    "official": "official-j-lewis",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-12-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "wolverhampton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Wolverhampton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+    ]
+  },
+  {
+    "id": "official-j-lewis-blackburn--1891-92--referee",
+    "official": "official-j-lewis-blackburn",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Blackburn",
+    "matches": [
+      {
+        "date": "1891-10-17",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+    ]
+  },
+  {
+    "id": "official-j-lewis-blackburn--1892-93--referee",
+    "official": "official-j-lewis-blackburn",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Blackburn",
+    "matches": [
+      {
+        "date": "1892-10-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "matchNote": "A report dated 5 Nov names Mr. Lewis giving a penalty at Bolton: date conflict (see R-416).",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+      },
+      {
+        "date": "1892-12-24",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-j-mcintyre-manchester--1892-93--referee",
+    "official": "official-j-mcintyre-manchester",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Manchester",
+    "matches": [
+      {
+        "date": "1892-11-12",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "stoke",
+        "homePrinted": "Everton",
+        "awayPrinted": "Stoke",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+      },
+      {
+        "date": "1892-12-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "preston-north-end",
+        "away": "everton",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/december1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/december1892.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-j-tomlinson--1889-90--umpire",
+    "official": "official-j-tomlinson",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-01-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Derby Daily Telegraph",
+        "matchNote": "Printed date 20 Jan; match 'this (Saturday) afternoon' so 18 Jan. Courier body calls it 'the English League Cup competition'.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-j-tomlinson-sheffield--1892-93--referee",
+    "official": "official-j-tomlinson-sheffield",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1893-01-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-john-lewis-blackburn--1892-93--referee",
+    "official": "official-john-lewis-blackburn",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Blackburn",
+    "matches": [
+      {
+        "date": "1892-10-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "sunderland",
+        "homePrinted": "Everton",
+        "awayPrinted": "Sunderland",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+      },
+      {
+        "date": "1893-03-20",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final second replay at Ewood Park.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/october1892.html"
+    ]
+  },
+  {
+    "id": "official-johnston-stoke--1889-90--referee",
+    "official": "official-johnston-stoke",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Stoke",
+    "matches": [
+      {
+        "date": "1890-03-15",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "derby-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Derby County",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/march1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/march1890.html"
+    ]
+  },
+  {
+    "id": "official-johnstone-stoke--1889-90--referee",
+    "official": "official-johnstone-stoke",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Stoke",
+    "matches": [
+      {
+        "date": "1889-10-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 'Mr. Johnstone (Stoke)'; Cricket and Football Field 'Mr. Johnson, Stoke'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-jones-wednesbury--1890-91--referee",
+    "official": "official-jones-wednesbury",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Wednesbury",
+    "matches": [
+      {
+        "date": "1890-11-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-jope--1888-89--referee",
+    "official": "official-jope",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-01-19",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-jope--1890-91--referee",
+    "official": "official-jope",
+    "season": "1890-91",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "west-bromwich-albion",
+        "away": "everton",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+      },
+      {
+        "date": "1890-10-04",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "derby-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Derby County",
+        "printedNote": "Courier 'Mr. Jopp'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-jope--1892-93--referee",
+    "official": "official-jope",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-11-26",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "sheffield-wednesday",
+        "homePrinted": "Everton",
+        "awayPrinted": "Sheffield Wednesday",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/november1892.html"
+    ]
+  },
+  {
+    "id": "official-jope-birmingham-association--1890-91--referee",
+    "official": "official-jope-birmingham-association",
+    "season": "1890-91",
+    "role": "referee",
+    "association": "Birmingham Association",
+    "place": "Birmingham Association",
+    "matches": [
+      {
+        "date": "1890-11-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "preston-north-end",
+        "away": "everton",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-jope-wednesbury--1889-90--referee",
+    "official": "official-jope-wednesbury",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Wednesbury",
+    "matches": [
+      {
+        "date": "1889-09-21",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      },
+      {
+        "date": "1889-09-30",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      },
+      {
+        "date": "1889-10-19",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier 'Mr Jope'; Cricket and Football Field 'Mr. Jope, Wednesbury'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-jope-wednesbury--1890-91--referee",
+    "official": "official-jope-wednesbury",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Wednesbury",
+    "matches": [
+      {
+        "date": "1890-09-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-jope-wh--1888-89--referee",
+    "official": "official-jope-wh",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-11-24",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-kearsley-j--1888-89--umpire",
+    "official": "official-kearsley-j",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-11-24",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/november1888.html"
+    ]
+  },
+  {
+    "id": "official-kersley--1889-90--umpire",
+    "official": "official-kersley",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-02-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "printedNote": "also printed 'Kearsley' elsewhere",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-lewis-blackburn--1891-92--referee",
+    "official": "official-lewis-blackburn",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Blackburn",
+    "matches": [
+      {
+        "date": "1891-11-21",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-lockett--1888-89--umpire",
+    "official": "official-lockett",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-01-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "stoke",
+        "homePrinted": "Everton",
+        "awayPrinted": "Stoke",
+        "matchNote": "The Courier does not say which side each umpire served.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/january1889.html"
+    ]
+  },
+  {
+    "id": "official-lockett-secretary-of-the-league--1890-91--referee",
+    "official": "official-lockett-secretary-of-the-league",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "secretary of the League",
+    "matches": [
+      {
+        "date": "1890-11-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "blackburn-rovers",
+        "away": "everton",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Everton",
+        "printedNote": "Sporting Life 'Mr. Lockett, secretary the League, was the referee'; Athletic News 'Mr. Locket'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-lockett-stoke--1890-91--referee",
+    "official": "official-lockett-stoke",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Stoke",
+    "matches": [
+      {
+        "date": "1890-09-27",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "accrington",
+        "away": "everton",
+        "homePrinted": "Accrington",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-lockett-stoke--1891-92--referee",
+    "official": "official-lockett-stoke",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Stoke",
+    "matches": [
+      {
+        "date": "1891-12-05",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "blackburn-rovers",
+        "away": "everton",
+        "homePrinted": "Blackburn Rovers",
+        "awayPrinted": "Everton",
+        "printedNote": "Athletic News 'Mr. H. Lockett'",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/december1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/december1891.html"
+    ]
+  },
+  {
+    "id": "official-lowles-derby--1892-93--referee",
+    "official": "official-lowles-derby",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Derby",
+    "matches": [
+      {
+        "date": "1893-01-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/january1893.html"
+    ]
+  },
+  {
+    "id": "official-lythgoe--1892-93--referee",
+    "official": "official-lythgoe",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-09-05",
+        "competition": "football-league",
+        "competitionPrinted": "League (disputed)",
+        "home": "everton",
+        "away": "sheffield-united",
+        "homePrinted": "Everton",
+        "awayPrinted": "Sheffield United",
+        "matchNote": "Mercury and Echo call it League; the Liverpool Courier calls it a friendly.",
+        "flags": [
+          "competition-disputed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      },
+      {
+        "date": "1893-04-26",
+        "competition": "football-league",
+        "competitionPrinted": "League (per a column)",
+        "home": "everton",
+        "away": "sheffield-united",
+        "homePrinted": "Everton",
+        "awayPrinted": "Sheffield United",
+        "matchNote": "Named in the Goodisonia column, not a match report.",
+        "flags": [
+          "weak"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html",
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-m-earlam-northwich--1889-90--umpire",
+    "official": "official-m-earlam-northwich",
+    "season": "1889-90",
+    "role": "umpire",
+    "place": "Northwich",
+    "matches": [
+      {
+        "date": "1890-02-01",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "stoke",
+        "away": "everton",
+        "homePrinted": "Stoke",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-m-p-betts--1891-92--referee",
+    "official": "official-m-p-betts",
+    "season": "1891-92",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-01-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "matchNote": "'F. Geary (Everton)' is printed as a name of that spelling; not matched to any player.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-m-p-betts-london--1890-91--referee",
+    "official": "official-m-p-betts-london",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "London",
+    "matches": [
+      {
+        "date": "1891-01-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "printedNote": "Sporting Life 'Mr. Betts (London)'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-m-roberts-derby--1892-93--linesman",
+    "official": "official-m-roberts-derby",
+    "season": "1892-93",
+    "role": "linesman",
+    "place": "Derby",
+    "matches": [
+      {
+        "date": "1893-03-04",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final at Bramall Lane.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      },
+      {
+        "date": "1893-03-25",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Fallowfield, Manchester)",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "eventId": "fa-1893-cup-final-wolves-everton",
+        "matchNote": "Wikipedia 1893_FA_Cup_final also prints referee C. J. Hughes, no linesmen.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-mcintyre-manchester--1888-89--referee",
+    "official": "official-mcintyre-manchester",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Manchester",
+    "matches": [
+      {
+        "date": "1888-10-06",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "aston-villa",
+        "homePrinted": "Everton",
+        "awayPrinted": "Aston Villa",
+        "printedNote": "Mercury 'Mr, McIntyre (Manchester)'; Cricket and Football Field 'Mr. J. McIntyre'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      },
+      {
+        "date": "1889-02-09",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "wolverhampton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Wolverhampton Wanderers",
+        "printedNote": "printed 'Mr. (Manchester) McIntyre'",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/february1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/february1889.html",
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-moon-wednesbury-old-athletic--1888-89--referee",
+    "official": "official-moon-wednesbury-old-athletic",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Wednesbury Old Athletic",
+    "matches": [
+      {
+        "date": "1888-10-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "notts-county",
+        "away": "everton",
+        "homePrinted": "Notts County",
+        "awayPrinted": "Everton",
+        "printedNote": "Lancashire Evening Post 'Mr. Moon (Wednesbury Old Athletic)'; Nottingham Evening Post 'W.O.A.C.'; Mercury of 15 Oct 'Mr Meon'",
+        "matchNote": "A 'Frank Sugg, the referee' for a Notts County v Everton match (date unprinted, October page offset 100000) is not placed.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-n-j-ross--1892-93--linesman",
+    "official": "official-n-j-ross",
+    "season": "1892-93",
+    "role": "linesman",
+    "matches": [
+      {
+        "date": "1893-02-11",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-norris--1889-90--referee",
+    "official": "official-norris",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-02-22",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "accrington",
+        "away": "everton",
+        "homePrinted": "Accrington",
+        "awayPrinted": "Everton",
+        "printedNote": "Lancashire Evening Post 'Mr. Norris'; Athletic News 'Referee Norris'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-oldham-o--1888-89--umpire",
+    "official": "official-oldham-o",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "accrington",
+        "homePrinted": "Everton",
+        "awayPrinted": "Accrington",
+        "matchNote": "Mercury prints 'referee J.J.Bentley' and the umpires; Athletic News 'Mr. J. J. Bentley', no umpires. (e)/(o) are the printed side markers.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-ormerod--1890-91--referee",
+    "official": "official-ormerod",
+    "season": "1890-91",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-10-18",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  },
+  {
+    "id": "official-ormerod-accrington--1890-91--referee",
+    "official": "official-ormerod-accrington",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Accrington",
+    "matches": [
+      {
+        "date": "1890-12-06",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-parkinson--1888-89--umpire",
+    "official": "official-parkinson",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-09-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "matchNote": "Umpires from the Liverpool Mercury report dated 1 Oct 1888 (page october1888); the September page names Mr. Helme only.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-r-stockton--1889-90--umpire",
+    "official": "official-r-stockton",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-30",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-ramsey-g--1888-89--umpire",
+    "official": "official-ramsey-g",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-06",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "aston-villa",
+        "homePrinted": "Everton",
+        "awayPrinted": "Aston Villa",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-richardson--1888-89--umpire",
+    "official": "official-richardson",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-27",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "derby-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Derby County",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-roberts--1889-90--referee",
+    "official": "official-roberts",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-04-28",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/april1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/april1890.html"
+    ]
+  },
+  {
+    "id": "official-roberts-chester--1891-92--referee",
+    "official": "official-roberts-chester",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Chester",
+    "matches": [
+      {
+        "date": "1891-11-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "darwen",
+        "away": "everton",
+        "homePrinted": "Darwen",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/november1891.html"
+    ]
+  },
+  {
+    "id": "official-roberts-derby--1892-93--linesman",
+    "official": "official-roberts-derby",
+    "season": "1892-93",
+    "role": "linesman",
+    "place": "Derby",
+    "matches": [
+      {
+        "date": "1893-03-16",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "matchNote": "Semi-final replay (0-0); report dated 17 Mar.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-rogers-bootle--1890-91--referee",
+    "official": "official-rogers-bootle",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Bootle",
+    "matches": [
+      {
+        "date": "1890-10-25",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "west-bromwich-albion",
+        "homePrinted": "Everton",
+        "awayPrinted": "West Bromwich Albion",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  },
+  {
+    "id": "official-s-ormerod--1892-93--referee",
+    "official": "official-s-ormerod",
+    "season": "1892-93",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1892-09-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "nottingham-forest",
+        "homePrinted": "Everton",
+        "awayPrinted": "Nottingham Forest",
+        "printedNote": "Cricket and Football Field 'Mr. S. Ormerod'; Sporting Life 'Mr. G. Ormerod, of Accrington'",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-s-thomas--1891-92--linesman",
+    "official": "official-s-thomas",
+    "season": "1891-92",
+    "role": "linesman",
+    "matches": [
+      {
+        "date": "1892-02-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "printedNote": "acting for Burnley",
+        "matchNote": "A report of 20 Feb ('postponed return match', Mr. Heath, Geary linesman) may be the same match.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/february1892.html"
+    ]
+  },
+  {
+    "id": "official-sam-ormerod--1889-90--referee",
+    "official": "official-sam-ormerod",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-09-14",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "printedNote": "Mercury 'Mr. Sam Ormerod'; Athletic News 'Portly Sam Ormrod'",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      },
+      {
+        "date": "1889-12-14",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "matchNote": "Abandoned in fog; competition not printed on the page.",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-shaw-w--1888-89--umpire",
+    "official": "official-shaw-w",
+    "season": "1888-89",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1888-10-20",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "matchNote": "Date taken from 'Saturday morning last' in the 27 Oct report; Mercury headed 22 Oct.",
+        "flags": [
+          "date-from-report"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/october1888.html"
+    ]
+  },
+  {
+    "id": "official-stacey-sheffield--1891-92--referee",
+    "official": "official-stacey-sheffield",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1891-09-05",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "west-bromwich-albion",
+        "away": "everton",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 'Mr. Stacey, Sheffield'; Athletic News 'Mr. Stancy, of Sheffield'",
+        "matchNote": "Reports dated 7 Sep 1891.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+    ]
+  },
+  {
+    "id": "official-stacey-sheffield--1892-93--referee",
+    "official": "official-stacey-sheffield",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1893-04-01",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/april1893.html"
+    ]
+  },
+  {
+    "id": "official-stocklaw--1890-91--umpire",
+    "official": "official-stocklaw",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-12-13",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "printed '(Everton)'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/december1890.html"
+    ]
+  },
+  {
+    "id": "official-stockton--1890-91--umpire",
+    "official": "official-stockton",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-09-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "west-bromwich-albion",
+        "away": "everton",
+        "homePrinted": "West Bromwich Albion",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+      },
+      {
+        "date": "1891-01-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html",
+      "https://www.bluecorrespondent.co.uk/1890-91/september1890.html"
+    ]
+  },
+  {
+    "id": "official-sudell--1890-91--umpire",
+    "official": "official-sudell",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1891-01-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "printedNote": "printed as umpire for North End",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-t-a-tomlinson--1890-91--umpire",
+    "official": "official-t-a-tomlinson",
+    "season": "1890-91",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1891-02-02",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-wednesday",
+        "away": "everton",
+        "homePrinted": "Sheffield Wednesday",
+        "awayPrinted": "Everton",
+        "matchNote": "Competition not printed.",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/february1891.html"
+    ]
+  },
+  {
+    "id": "official-t-armitt-leek--1891-92--referee",
+    "official": "official-t-armitt-leek",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Leek",
+    "matches": [
+      {
+        "date": "1892-01-16",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "matchNote": "First-round tie; the source says both clubs protested and the match was played as a friendly.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      },
+      {
+        "date": "1892-01-23",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "burnley",
+        "homePrinted": "Everton",
+        "awayPrinted": "Burnley",
+        "matchNote": "First-round replay at Anfield; Athletic News prints 'Messrs JG Hall, and Johnson'. A Burnley Express report of 27 Jan names 'Mr. Armitt' for an Everton v Burnley Cup match; not separately placed.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/january1892.html"
+    ]
+  },
+  {
+    "id": "official-t-armitt-leek--1892-93--referee",
+    "official": "official-t-armitt-leek",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Leek",
+    "matches": [
+      {
+        "date": "1893-02-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "everton",
+        "away": "sheffield-wednesday",
+        "homePrinted": "Everton",
+        "awayPrinted": "Sheffield Wednesday",
+        "matchNote": "Third round.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-t-gunning-london--1892-93--linesman",
+    "official": "official-t-gunning-london",
+    "season": "1892-93",
+    "role": "linesman",
+    "place": "London",
+    "matches": [
+      {
+        "date": "1893-03-25",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup final (Fallowfield, Manchester)",
+        "home": "wolverhampton-wanderers",
+        "away": "everton",
+        "homePrinted": "Wolverhampton Wanderers",
+        "awayPrinted": "Everton",
+        "eventId": "fa-1893-cup-final-wolves-everton",
+        "printedNote": "Athletic News 'T. Gunning (London Football Association)'; Mercury 'T.Gumley, (London)'",
+        "matchNote": "Wikipedia 1893_FA_Cup_final also prints referee C. J. Hughes, no linesmen.",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/march1893.html"
+    ]
+  },
+  {
+    "id": "official-t-helme-famworth--1888-89--referee",
+    "official": "official-t-helme-famworth",
+    "season": "1888-89",
+    "role": "referee",
+    "place": "Famworth",
+    "matches": [
+      {
+        "date": "1888-09-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "bolton-wanderers",
+        "away": "everton",
+        "homePrinted": "Bolton Wanderers",
+        "awayPrinted": "Everton",
+        "printedNote": "town printed 'Famworth'",
+        "matchNote": "Umpires from the Liverpool Mercury report dated 1 Oct 1888 (page october1888); the September page names Mr. Helme only.",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-t-helme-farnworth--1892-93--referee",
+    "official": "official-t-helme-farnworth",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Farnworth",
+    "matches": [
+      {
+        "date": "1893-02-11",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "preston-north-end",
+        "homePrinted": "Everton",
+        "awayPrinted": "Preston North End",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/february1893.html"
+    ]
+  },
+  {
+    "id": "official-tomlinson-derby--1892-93--referee",
+    "official": "official-tomlinson-derby",
+    "season": "1892-93",
+    "role": "referee",
+    "place": "Derby",
+    "matches": [
+      {
+        "date": "1892-09-10",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1892-93/september1892.html"
+    ]
+  },
+  {
+    "id": "official-torniston--1889-90--umpire",
+    "official": "official-torniston",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1890-01-18",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "printedNote": "Courier 'Messrs. Torniston and G. Hay'",
+        "matchNote": "Printed date 20 Jan; match 'this (Saturday) afternoon' so 18 Jan. Courier body calls it 'the English League Cup competition'.",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/january1890.html"
+    ]
+  },
+  {
+    "id": "official-w-chatterton--1889-90--umpire",
+    "official": "official-w-chatterton",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-10-07",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "derby-county",
+        "away": "everton",
+        "homePrinted": "Derby County",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/october1889.html"
+    ]
+  },
+  {
+    "id": "official-w-f-beardshaw--1889-90--referee",
+    "official": "official-w-f-beardshaw",
+    "season": "1889-90",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1889-12-10",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-united",
+        "away": "everton",
+        "homePrinted": "Sheffield United",
+        "awayPrinted": "Everton",
+        "matchNote": "Competition not printed (probably a friendly).",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope--1888-89--referee",
+    "official": "official-w-h-jope",
+    "season": "1888-89",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1888-09-15",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "notts-county",
+        "homePrinted": "Everton",
+        "awayPrinted": "Notts County",
+        "source": "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1888-89/september1888.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope--1890-91--referee",
+    "official": "official-w-h-jope",
+    "season": "1890-91",
+    "role": "referee",
+    "matches": [
+      {
+        "date": "1890-11-29",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "printedNote": "Courier/Athletic News of 1 Dec 1890 print Jope for the same match",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/november1890.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope-wednesbury--1889-90--referee",
+    "official": "official-w-h-jope-wednesbury",
+    "season": "1889-90",
+    "role": "referee",
+    "place": "Wednesbury",
+    "matches": [
+      {
+        "date": "1889-12-21",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "preston-north-end",
+        "away": "everton",
+        "homePrinted": "Preston North End",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-w-h-jope-wednesbury--1890-91--referee",
+    "official": "official-w-h-jope-wednesbury",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Wednesbury",
+    "matches": [
+      {
+        "date": "1891-01-17",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury of 15 Jan 'Mr. W. L. Jope'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/january1891.html"
+    ]
+  },
+  {
+    "id": "official-w-h-proctor-nottingham--1889-90--umpire",
+    "official": "official-w-h-proctor-nottingham",
+    "season": "1889-90",
+    "role": "umpire",
+    "place": "Nottingham",
+    "matches": [
+      {
+        "date": "1890-02-01",
+        "competition": "fa-cup",
+        "competitionPrinted": "FA Cup",
+        "home": "stoke",
+        "away": "everton",
+        "homePrinted": "Stoke",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-w-h-stacey-sheffield--1891-92--referee",
+    "official": "official-w-h-stacey-sheffield",
+    "season": "1891-92",
+    "role": "referee",
+    "place": "Sheffield",
+    "matches": [
+      {
+        "date": "1891-09-19",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "blackburn-rovers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Blackburn Rovers",
+        "matchNote": "Report dated 21 Sep 1891.",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+      },
+      {
+        "date": "1891-10-03",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "sunderland",
+        "away": "everton",
+        "homePrinted": "Sunderland",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/october1891.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1891-92/october1891.html",
+      "https://www.bluecorrespondent.co.uk/1891-92/september1891.html"
+    ]
+  },
+  {
+    "id": "official-w-madon--1889-90--umpire",
+    "official": "official-w-madon",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-12-10",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-united",
+        "away": "everton",
+        "homePrinted": "Sheffield United",
+        "awayPrinted": "Everton",
+        "printedNote": "also printed 'W. Madin'",
+        "matchNote": "Competition not printed (probably a friendly).",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-w-orridge--1889-90--umpire",
+    "official": "official-w-orridge",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-09-30",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "everton",
+        "away": "bolton-wanderers",
+        "homePrinted": "Everton",
+        "awayPrinted": "Bolton Wanderers",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/september1889.html"
+    ]
+  },
+  {
+    "id": "official-w-sugg--1889-90--umpire",
+    "official": "official-w-sugg",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-12-10",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "sheffield-united",
+        "away": "everton",
+        "homePrinted": "Sheffield United",
+        "awayPrinted": "Everton",
+        "matchNote": "Competition not printed (probably a friendly).",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      },
+      {
+        "date": "1890-02-08",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html",
+      "https://www.bluecorrespondent.co.uk/1889-90/february1890.html"
+    ]
+  },
+  {
+    "id": "official-walter-sugg--1889-90--umpire",
+    "official": "official-walter-sugg",
+    "season": "1889-90",
+    "role": "umpire",
+    "matches": [
+      {
+        "date": "1889-12-14",
+        "competition": null,
+        "competitionPrinted": "not printed",
+        "home": "burnley",
+        "away": "everton",
+        "homePrinted": "Burnley",
+        "awayPrinted": "Everton",
+        "matchNote": "Abandoned in fog; competition not printed on the page.",
+        "flags": [
+          "competition-not-printed"
+        ],
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1889-90/december1889.html"
+    ]
+  },
+  {
+    "id": "official-widdoson-notts-forest--1890-91--referee",
+    "official": "official-widdoson-notts-forest",
+    "season": "1890-91",
+    "role": "referee",
+    "place": "Notts Forest",
+    "matches": [
+      {
+        "date": "1890-10-11",
+        "competition": "football-league",
+        "competitionPrinted": "League",
+        "home": "aston-villa",
+        "away": "everton",
+        "homePrinted": "Aston Villa",
+        "awayPrinted": "Everton",
+        "printedNote": "Mercury 'Widdoson, Notts Forest'; Birmingham Daily Post 'Mr. S. Widdowson'",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bluecorrespondent.co.uk/1890-91/october1890.html"
+    ]
+  }
+]
