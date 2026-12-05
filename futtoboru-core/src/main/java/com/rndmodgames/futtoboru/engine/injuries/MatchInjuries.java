@@ -39,8 +39,11 @@ public final class MatchInjuries {
         if (date == null) {
             return 1.0;
         }
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r =
-                com.rndmodgames.futtoboru.engine.era.EraRules.at(date);
+        return lawKnockFactor(com.rndmodgames.futtoboru.engine.era.EraRules.at(date));
+    }
+
+    /** As {@link #lawKnockFactor(java.time.LocalDate)} for one resolved day of the era data. */
+    public static double lawKnockFactor(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r) {
         return r.has("rules.dangerousPlay") && r.getBoolean("rules.dangerousPlay") ? DANGEROUS_PLAY_KNOCK_FACTOR : 1.0;
     }
 

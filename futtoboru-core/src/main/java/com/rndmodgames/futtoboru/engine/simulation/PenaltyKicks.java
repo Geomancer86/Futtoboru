@@ -96,7 +96,11 @@ public final class PenaltyKicks {
         if (date == null) {
             return AWARD_PER_HALF;
         }
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.at(date, competition);
+        return awardPerHalf(EraRules.at(date, competition));
+    }
+
+    /** As {@link #awardPerHalf(LocalDate, String)} for one resolved day of the era data. */
+    public static double awardPerHalf(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r) {
         boolean pushing = r.has("rules.penaltyForPushing") && r.getBoolean("rules.penaltyForPushing");
         return AWARD_PER_HALF * (pushing ? 1 + PUSHING_SHARE : 1);
     }

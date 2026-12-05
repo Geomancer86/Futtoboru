@@ -23,16 +23,19 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Vec3;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.system.data.RuleEff1Fixture;
 
 /**
  * RULE-EFF1: the 1889-1893 laws with effects in the ECS engine, each the season before and the season it comes in:
  * the referee's free kick for dangerous play without appeal (1889), no goal from a goal kick (1890), the referee
  * acting without appeal (1891), the 1891 markings, the kicker's second touch and dangerous play (1892), pushing a
- * penalty offence (1893), and the 1889 ball weight. No officials in these worlds: the truth decides an appeal.
+ * penalty offence (1893), and the 1889 ball weight. No officials in these worlds: the truth decides an appeal. The
+ * 1891 markings, 1892 and 1893 laws still wait in staging (D42), so the era here is core plus {@link RuleEff1Fixture}.
  */
 class RuleEff1LawsTest {
 
-    private static final EraProfile ERA = EraProfile.loadDefault();
+    private static final EraProfile ERA = RuleEff1Fixture.profile();
+    private static final EraProfile SHIPPED = EraProfile.loadDefault();
     private static final double HL = Laws.PITCH.halfLength();
 
     private static EraProfile.Resolved at(int y, int m, int d) {
@@ -41,6 +44,13 @@ class RuleEff1LawsTest {
 
     private static RulesProfile on(int y, int m, int d) {
         return RulesProfile.fromEra(at(y, m, d), m >= 7 ? y : y - 1);
+    }
+
+    /** {@link Laws#params} with the laws of {@code season} from the era with the staged laws (a March day). */
+    private static PhysicsParams params(int season) {
+        PhysicsParams p = Laws.params(season);
+        p.rules = on(season + 1, 3, 1);
+        return p;
     }
 
     // ---- era data to RulesProfile ----------------------------------------------------------------------------------
@@ -61,7 +71,10 @@ class RuleEff1LawsTest {
         assertTrue(on(1893, 9, 1).penaltyForPushing());
         assertEquals(RulesProfile.season1888(), on(1889, 3, 2), "1888-89 reads the 1888 laws");
         for (int y = 1888; y <= 1896; y++) {
-            assertEquals(RulesProfile.forSeason(y), on(y, 10, 1), "season " + y);
+            RulesProfile shipped = RulesProfile.fromEra(SHIPPED.at(LocalDate.of(y, 10, 1)), y);
+            assertEquals(RulesProfile.forSeason(y), shipped, "season " + y);
+            assertTrue(shipped.penaltyKickerSecondTouch() && !shipped.dangerousPlay() && !shipped.penaltyForPushing(),
+                    "the staged laws are not in core before 15 Dec (D42)");
         }
     }
 
@@ -91,7 +104,7 @@ class RuleEff1LawsTest {
 
     /** A charge from behind nobody appeals; the referee's danger share sure; {@code dangerAt} the danger impulse. */
     private static LawRecord unappealedCharge(int season, double dangerAt, Entity[] e) {
-        PhysicsParams p = Laws.params(season);
+        PhysicsParams p = params(season);
         p.laws.appealFoul = 0;
         p.laws.refereeDangerShare = 1;
         p.laws.refereeDiscretionShare = 0;
@@ -115,7 +128,7 @@ class RuleEff1LawsTest {
     // ---- 1891: the referee acts without appeal ---------------------------------------------------------------------
 
     private static LawRecord unappealedOrdinaryCharge(int season, Entity[] e) {
-        PhysicsParams p = Laws.params(season);
+        PhysicsParams p = params(season);
         p.laws.appealFoul = 0;
         p.laws.refereeDangerShare = 0;
         p.laws.refereeDiscretionShare = 1;
@@ -141,7 +154,7 @@ class RuleEff1LawsTest {
 
     /** A fair charge face on, hard enough to floor the man; dangerous from impulse 0. */
     private static LawRecord fairChargeFaceOn(int season, Entity[] e) {
-        PhysicsParams p = Laws.params(season);
+        PhysicsParams p = params(season);
         p.laws.dangerousImpulseNs = 0;
         p.laws.refereeDangerShare = 0;
         p.laws.refereeDiscretionShare = 0;
@@ -177,7 +190,7 @@ class RuleEff1LawsTest {
 
     /** An away forward pushed from behind by a home back near the west goal (home defends west), ball at his feet. */
     private static LawRecord pushInTheZone(int season) {
-        PhysicsParams p = Laws.params(season);
+        PhysicsParams p = params(season);
         p.laws.appealPush = 1;
         p.laws.appealTrip = 1;
         p.laws.penaltyAwardShare = 1;
@@ -218,7 +231,7 @@ class RuleEff1LawsTest {
 
     /** Home takes a penalty, then the taker plays the ball again before anyone else. */
     private static MatchWorld secondTouchScene(int season, Entity[] out) {
-        PhysicsParams p = Laws.params(season);
+        PhysicsParams p = params(season);
         MatchWorld w = Laws.world(p, 7);
         double spot = HL - 12 * PitchParams.YARD;
         Entity taker = Laws.player(w, Team.HOME, Position.CENTRE_FORWARD, spot - 0.6, 0, 0);

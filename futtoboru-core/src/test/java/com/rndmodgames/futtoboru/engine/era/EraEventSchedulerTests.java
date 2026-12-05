@@ -58,9 +58,9 @@ class EraEventSchedulerTests extends BaseTest {
         for (int day = 0; day < 3; day++) { // 31 May .. 2 June
             world.engine.continueGame();
         }
-        // 1 June: league-1891-fourteen-clubs; 2 June: the IFAB laws (RULE-EFF1: and the new pitch markings)
-        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen",
-                "ifab-1891-penalty-area-markings"), ids(world.game));
+        // 1 June: league-1891-fourteen-clubs; 2 June: the two IFAB laws
+        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen"),
+                ids(world.game));
         Message penalty = era(world.game).get(1);
         assertEquals(MessageCategory.AUTHORITY, penalty.getCategory());
         assertEquals("ifab", penalty.getSender());
