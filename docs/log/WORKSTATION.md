@@ -1457,3 +1457,4 @@
 - 2026-12-05 · MERGE · CAL-CAREER @ d9447d6f · FarmBotGuardTest hard green (farm 0 levels above honest over 10 seasons; §2.5 rules 1-8 checked); advisory (not tuned, D67/no early calibration): admin able S3 (target 2), practised S7, master S15; judging slow for a hands-on clerk (technical stuck ~7, few deed kinds); desk preset 15-25% slower; leading club +14..60%; AI out-learns the player on judging/tactics (fixed 30 practice/season) -> producer's call at playtest. Clean merge. Branch deleted.
 - 2026-12-05 · CLAIM · CAREER-05
 - 2026-12-05 · MERGE · DIFF-03 @ 0d9187e2 · Custom panel (rows as words, summary line), Settings ease-only per row to its Easy value, bounds refused at record and load, difficultyStart -> 'made easier', tags on Load list + Committee career card; DifficultyReadersTests custom values moved in-bounds. Clean merge. Branch deleted.
+- 2026-12-05 · CLAIM · W-11
