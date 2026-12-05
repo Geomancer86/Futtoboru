@@ -1828,6 +1828,9 @@ def check_bodies(data, where: str, rep: Report):
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(b.get("sources"), list) or not b["sources"]:
             rep.error(f"{w}.sources", "at least one source")
+        for k in b:  # GBH-02: unknown fields are rejected
+            if k not in BODY_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
         check_body_v2(b, w, rep)
         # PROMO-BODIES: the charter rows (R-734): seats, majority, meetings, quorum and powers, each with its own source
         for j, c in enumerate(b.get("charter", [])):
@@ -1842,6 +1845,9 @@ def check_bodies(data, where: str, rep: Report):
 
 
 BODY_POWERS = {"laws", "eligibility", "wages-transfers", "competition", "internationals", "discipline", "grounds"}
+BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClubs", "seats", "confidence", "sources",
+               "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
+               "founding"}
 BODY_KINDS = {"international", "national", "league", "county", "regional", "federation"}
 
 

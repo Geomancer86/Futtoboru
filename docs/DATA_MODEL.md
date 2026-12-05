@@ -290,6 +290,31 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
 - Java: `GameData` checks the same rules; `RecruitmentData` and `LanguageData` (from `DatabaseLoader`) are the
   read-only lookups.
 
+## Governing bodies, schema v2 (GBH-02, D64)
+
+`core/era/bodies.json` records keep their v1 fields (`id`, `name`, `from`, `meets`, `majority`, `members` /
+`memberClubs`, `seats`, `confidence`, `sources`, `notes`, `charter`). Every field below is optional; a v1 body loads and
+plays exactly as before (`LivingHistoryData.Body`, test `BodySchemaV2Tests`). D42: no new core body rows before 15 Dec.
+
+    "kind": "national", "country": "wales", "authority": "fa-wales",
+    "parents":  [ { "id": "ifab", "from": "1886-06-02", "until": "1900-01-01" } ],
+    "members":  [ { "id": "a", "weight": 1, "from": "1881-01-01", "until": "1890-01-01" } ],
+    "powers":   [ { "power": "laws", "from": "1886-06-02", "until": "1892-01-01", "note": "..." } ],
+    "offices":  [ { "id": "president", "seats": 1 } ],
+    "dissolved": "1905-01-01",
+    "founding": { "anchor": "1880-01-01", "by": "clubs", "pressure": null },
+    "majority": { "default": 0.5, "laws": 0.667 }
+
+- `kind`: international, national, league, county, regional or federation. `country` and `authority` are ids;
+  `authority` must be in `authorities.json`.
+- Dated rows (`parents`, `members`, `powers`): `from` and `until` optional, `until` after `from`; `Body.parentOn`,
+  `membersOn`, `powersOn(date)` read them. `parents[].id` must be a body, not founded after the link starts.
+- `powers[].power`: laws, eligibility, wages-transfers, competition, internationals, discipline or grounds.
+- `dissolved`: a date after `from`; `Body.alive(date)`. `founding.anchor` is within a day of `from`.
+- `majority`: a share (0.5, 1] or `{default, <power>: share}`; `Body.majority(power)`.
+- A body with no `meets` sits nowhere yet. Unknown fields are rejected. `validate.py` (`check_bodies`, `check_body_v2`,
+  `check_body_links`) and the loader apply the same rules; pytest `test_body_*` in `tools/data/test_data.py`.
+
 ## Grounds through time (GRD-01, D61 F4)
 
 A `grounds.json` record may carry its history; every field below is optional and a record without them loads and plays
