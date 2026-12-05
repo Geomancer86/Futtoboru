@@ -1540,3 +1540,4 @@
 - 2026-12-05 · TOOL (research) · pack_gate/pack_ready gate calendar-year Argentine seasons (window Jan-Dec, files results/league_table_<YYYY>_argentina.csv, no FA Cup/calendar blockers; tests). 1893 before: 4 blockers (results, table, 2 squads; clubs not in core), placeholders 92.9%, births 2.4%, grounds 20%.
 - 2026-12-05 · MERGE (research) · R-803 (Argentina 1893 results/table/history) + R-804 (1894 results/table); 1893 blockers 4 -> 2, 1894 results/table blockers cleared; branches deleted (D49).
 - 2026-12-05 · MERGE (research) · R-802 · Argentina 1893 grounds 20 -> 80%, EHS 1 man; Railway entry dropped (no men, user-wiki ground); branch deleted (D49).
+- 2026-12-05 · NIL (research) · R-805 Argentina 1893 births/positions: nothing printed free; ceiling. Argentine news 1893-1900 already staged (~28 events).
