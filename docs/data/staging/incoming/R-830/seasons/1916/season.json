@@ -1,0 +1,107 @@
+{
+  "id": "1916",
+  "name": "1916 Season",
+  "description": "Staged pack for the 1916 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1916-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1916.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1916.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(APEA)"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-1916",
+      "competition": "campeonato-carioca",
+      "name": "1916 Campeonato Carioca",
+      "participants": [
+        "fluminense-football-club",
+        "sao-cristovao-rio",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "andarahy-rio",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1916.htm"
+      ],
+      "notes": "Seven clubs, double round-robin of 12 matches each (43 rows); America champions. Botafogo and Bangu level on points: Botafogo won the 17 Dec tie-break (kept in the _playoff file with the 14 Jan 1917 relegation play-off Sao Cristovao 5-3 Carioca). Two matches annulled and then reinstated keep their goals; the 22 Oct Fluminense-Flamengo annulled for a pitch invasion has no goals (replayed 8 Dec). Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-1916",
+      "competition": "campeonato-paulista",
+      "name": "1916 Campeonato Paulista (LPF)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "maranhao-sao-paulo",
+        "germania-sao-paulo",
+        "ruggerone-sao-paulo",
+        "internacional-sao-paulo",
+        "uniao-lapa-fc",
+        "paysandu-sao-paulo",
+        "luzitano-sao-paulo",
+        "associacao-atletica-campos-eliseos-sao-paulo",
+        "alumni-sao-paulo",
+        "sport-club-americano-sao-paulo",
+        "italo-sao-paulo",
+        "vicentino-sao-paulo",
+        "minas-gerais-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1916.htm"
+      ],
+      "notes": "LPF: 12 clubs in the table; Germania and Internacional abandoned and their matches are void rows (printed score in the note); four walkovers against Ruggerone are rows without goals. Corinthians champions; the leagues merged and the season was cut short (printed). Table (RSSSF) equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1916",
+      "competition": "campeonato-paulista-apea",
+      "name": "1916 Campeonato Paulista (APEA)",
+      "participants": [
+        "mackenzie-college-sao-paulo",
+        "palestra-italia-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "clube-athletico-paulistano",
+        "santos-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1916.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(APEA)"
+      ],
+      "notes": "APEA: 7 clubs, 43 rows, Paulistano champions. RSSSF prints a note that a Santos-Sao Bento match was cancelled but lists only one such match, which both tables count. The table is pt Wikipedia; RSSSF differs (see exceptions). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1916.htm",
+          "notes": "First match printed 1916-05-03 (earliest of the Rio and Sao Paulo editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1916.htm",
+          "notes": "Last match printed 1916-12-17 within the year (latest of the editions; a few matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1916.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1916.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(APEA)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1916, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ]
+}
