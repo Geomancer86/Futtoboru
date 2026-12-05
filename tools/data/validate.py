@@ -360,7 +360,9 @@ SPECS = {
               "ratings": ("map:squad_rating", False),
               # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
               "footballIq": ("map:squad_footballIq", False)},
-    "squad_rating": {"tier": ("int", True), "roles": ("enums:rating_role", True), "source": ("str", True)},
+    # RAT-E4 (D62): a hand `tier` or a continuous `R` (0-1, RATINGS_FROM_EVIDENCE.md) with its `confidence` (0-1)
+    "squad_rating": {"tier": ("int", False), "R": ("num", False), "confidence": ("num", False),
+                     "roles": ("enums:rating_role", True), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
@@ -1030,6 +1032,13 @@ def check_squad_roles(sq, where: str, rep: Report):
                     rep.error(f"{where}.ratings.{pid}", f"tier {tier} is outside {RATING_TIER_MIN}-{RATING_TIER_MAX}")
                 if isinstance(src, str) and not src.strip():
                     rep.error(f"{where}.ratings.{pid}", "empty source (a rating needs its source)")
+                # RAT-E4 (D62): R and confidence on 0-1; an entry needs a tier or an R (a hand tier wins over R)
+                for name in ("R", "confidence"):
+                    v = x.get(name)
+                    if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
+                        rep.error(f"{where}.ratings.{pid}", f"{name} {v} is outside 0-1")
+                if tier is None and x.get("R") is None:
+                    rep.error(f"{where}.ratings.{pid}", "a rating needs a tier or an R")
             if field in ("dribbling", "footballIq") and isinstance(x, dict):
                 val, src = x.get("value"), x.get("source")
                 if isinstance(val, int) and not isinstance(val, bool) and not ATTR_MIN <= val <= ATTR_MAX:

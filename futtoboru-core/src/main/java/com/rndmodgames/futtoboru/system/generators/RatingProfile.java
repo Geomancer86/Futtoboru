@@ -15,7 +15,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * docs/data/history/RATINGS_1888-89.md). The tier gives a range for the <b>key</b> attributes of his line (the ones
  * {@code TeamRatings.line} reads) and a lower range for the rest; each role adds a draw of +2..+4 to a few attributes.
  * Every number is drawn from the man's own fork (D17: careers are not scripted, two runs of the same man differ by seed).
- * A man without a rating keeps the generated attributes ({@link PlayerAttributeGenerator}).
+ * A man without a rating keeps the generated attributes ({@link PlayerAttributeGenerator}). RAT-E4 (D62): an entry
+ * scored from evidence carries a continuous {@code R} instead ({@link #applyContinuous}); a hand tier wins over it.
  */
 public final class RatingProfile {
 
@@ -108,6 +109,105 @@ public final class RatingProfile {
             int hi = isKey ? t[1] : t[3];
             set(player, attr, lo + rng.nextInt(hi - lo + 1));
         }
+        finish(player, roles, rng);
+    }
+
+    // ------------------------------------------------------------------------ RAT-E4 (D62): continuous R
+
+    /** Key attribute centre = {@code KEY_BASE + KEY_SPAN * R} (RATINGS_FROM_EVIDENCE.md 3.3: R 0 gives 9, R 1 gives 19). */
+    static final double KEY_BASE = 9.0, KEY_SPAN = 10.0;
+    /** the other attributes sit this far under the key centre */
+    static final double OTHER_OFFSET = 3.5;
+    /** the seeded draw around each centre, either side */
+    static final double DRAW = 2.0;
+    /** 3.5: the attributes the age step moves (only when they are key attributes of his line) */
+    static final List<String> PHYSICAL = Arrays.asList("speed", "acceleration", "stamina", "endurance", "jumping");
+    static final List<String> MENTAL = Arrays.asList("positioning", "perception", "teamwork", "concentration",
+            "leadership");
+    /** 3.5: {age under, physical step, mental step}; the last row is 35 and over */
+    static final double[][] AGE_STEPS = { { 19, -1.5, -1.5 }, { 22, -0.5, -1.0 }, { 29, 0, 0 }, { 32, -1.0, 0.5 },
+            { 35, -2.0, 1.0 }, { Integer.MAX_VALUE, -3.0, 1.0 } };
+    /** the R at which tier 2..5 starts: {@code tier = 1 + floor(4.999 R)} (3.3), as four rising cuts for the stars */
+    public static final double[] R_CUTS = { 1 / 4.999, 2 / 4.999, 3 / 4.999, 4 / 4.999 };
+
+    /** @return the five-tier value (1-5) shown for a continuous R (3.3, D62: five tiers shown, R underneath) */
+    public static int tierOf(double r) {
+        return 1 + (int) Math.floor(4.999 * Math.max(0, Math.min(1, r)));
+    }
+
+    /**
+     * D46/D62: the stars of a rating: exact whole stars of its tier when nothing says how sure the source is, else as
+     * wide as its confidence (spread 0.5 + 1.5 (1 - c) stars either side, as tools/data/ratings_from_evidence.py).
+     */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars(double r, Double confidence) {
+        if (confidence == null) {
+            return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(tierOf(r));
+        }
+        double spreadStars = 0.5 + 1.5 * (1 - Math.max(0, Math.min(1, confidence)));
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.around(r, R_CUTS, spreadStars * 4);
+    }
+
+    /** @return the bundle key of the tier's word ({@code perceive_band_1..5}, the same words as the attributes) */
+    public static String tierWordKey(int tier) {
+        return "perceive_band_" + Math.max(1, Math.min(5, tier));
+    }
+
+    /**
+     * 3.5: the man's age on 1 September of the season's first year, as the script reads it; {@code null} (no age step)
+     * when the birth is not a full date (a placeholder year such as "1865").
+     */
+    public static Integer ageOn(String born, int seasonStartYear) {
+        if (born == null || born.length() < 10) {
+            return null;
+        }
+        try {
+            int y = Integer.parseInt(born.substring(0, 4));
+            int m = Integer.parseInt(born.substring(5, 7));
+            return seasonStartYear - y - (m > 9 ? 1 : 0);
+        } catch (NumberFormatException e) {
+            return null;
+        }
+    }
+
+    /** @return {physical, mental} step of the key centre for an age; none when the age is unknown */
+    static double[] ageStep(Integer age) {
+        if (age == null) {
+            return new double[] { 0, 0 };
+        }
+        for (double[] row : AGE_STEPS) {
+            if (age < row[0]) {
+                return new double[] { row[1], row[2] };
+            }
+        }
+        return new double[] { 0, 0 };
+    }
+
+    /**
+     * RAT-E4 (RATINGS_FROM_EVIDENCE.md 3.3, 3.5): the man's attributes from a continuous rating percentile R (0-1):
+     * key attributes of his line centred on 9 + 10R (physical/mental ones moved by the age step), the rest 3.5 lower,
+     * each drawn +-2 around its centre from his own fork and clamped 3-23; roles as {@link #apply}.
+     *
+     * @param age his age for the step, {@code null} = unknown (no step)
+     */
+    public static void applyContinuous(Player player, Position position, double r, Integer age, List<String> roles,
+            RandomSource rng) {
+        double key = KEY_BASE + KEY_SPAN * Math.max(0, Math.min(1, r));
+        double[] step = ageStep(age);
+        List<String> keys = keyAttributes(position);
+        for (String attr : ALL) {
+            double centre;
+            if (keys.contains(attr)) {
+                centre = key + (PHYSICAL.contains(attr) ? step[0] : MENTAL.contains(attr) ? step[1] : 0);
+            } else {
+                centre = key - OTHER_OFFSET;
+            }
+            set(player, attr, (int) Math.round(centre + (rng.nextDouble() * 2 - 1) * DRAW));
+        }
+        finish(player, roles, rng);
+    }
+
+    /** the role lifts, then dribbling and football sense re-derived */
+    private static void finish(Player player, List<String> roles, RandomSource rng) {
         for (String role : roles) {
             List<String> attrs = ROLES.get(role);
             if (attrs == null) {
