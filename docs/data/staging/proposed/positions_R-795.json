@@ -1,0 +1,17 @@
+{
+  "_comment": "R-795: Di Jones position from his own article (infobox position Full back; text: normally left-back).",
+  "rows": [
+    {
+      "person": "di-jones-1867",
+      "nameAsPrinted": "Di Jones",
+      "club": "ardwick",
+      "season": "1898-99",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Di_Jones",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Infobox position field, not a season page."
+    }
+  ]
+}

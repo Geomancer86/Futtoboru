@@ -549,7 +549,6 @@
       "bert-kingaby-1865",
       "tom-riley-1865",
       "barney-allen-1865",
-      "rowland-codling-1865",
       "joe-hisbent-1865",
       "arthur-elston-1865"
     ],
@@ -1396,9 +1395,10 @@
       "alf-gilson-1879",
       "alan-haig-brown-clapton-orient-1865",
       "richard-orton-clapton-orient-1865",
-      "david-dougal-clapton-orient-1865"
+      "david-dougal-clapton-orient-1865",
+      "rowland-codling-1865"
     ],
-    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q20876299, https://www.wikidata.org/wiki/Q2470716, https://www.wikidata.org/wiki/Q4912242, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6222331, https://www.wikidata.org/wiki/Q7172913, https://www.wikidata.org/wiki/Q7507764 Ground source: https://en.wikipedia.org/wiki/Millfields_Road",
+    "notes": "R-534: men a fetched page places at this club in 1905-06 (lfchistory.net Liverpool game pages ids 4246-4283, opposition XIs only, and/or Wikidata full P54 statements); not a full squad. Sources: https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/, https://www.bounder.friardale.co.uk/Results/1905.htm, https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q20876299, https://www.wikidata.org/wiki/Q2470716, https://www.wikidata.org/wiki/Q4912242, https://www.wikidata.org/wiki/Q5496003, https://www.wikidata.org/wiki/Q6222331, https://www.wikidata.org/wiki/Q7172913, https://www.wikidata.org/wiki/Q7507764 Ground source: https://en.wikipedia.org/wiki/Millfields_Road PM 2026-12-05: rowland-codling-1865 added (his Wikipedia article: Clapton Orient 1905-06).",
     "ground": "millfields-road-clapton"
   },
   {

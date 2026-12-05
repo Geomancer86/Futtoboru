@@ -19961,5 +19961,30 @@
     ],
     "notes": "PM 2026-12-05 (D61 PM): one page ties them — lead 'Robert Robison Kelso', its reference [1] 'Robert Robinson Kelso', born 2 Oct 1865 Cardross, Dundee 1896-1898 (the staged id's Dundee seasons); bob-kelso-1865 is the core record (PROMO-PEOPLE).",
     "applied": true
+  },
+  {
+    "drop": "rowland-codling-1865",
+    "mode": "remove-squad-entries-only",
+    "squads": [
+      {
+        "season": "1905-06",
+        "club": "aston-villa"
+      }
+    ],
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rowland_Codling"
+    ],
+    "notes": "PM 2026-12-05 (D61 PM): his article puts him at Clapton Orient in 1905-06 and at Aston Villa from 1906; the staged Villa 1905-06 entry is wrong.",
+    "applied": true
+  },
+  {
+    "keep": "rowland-codling-1865",
+    "drop": "ralph-codling-clapton-orient-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rowland_Codling"
+    ],
+    "notes": "PM 2026-12-05: Clapton Orient 1905-06 already lists 'Ralph Codling' (theoszone line-up); Rowland Codling's article has him at Orient that season. Probably one man, but no page prints both first names: kept apart until one does."
   }
 ]
