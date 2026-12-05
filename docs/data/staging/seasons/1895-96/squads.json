@@ -1228,7 +1228,8 @@
       "ben-garfield-1871",
       "norman-brettle-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4529, https://www.lfchistory.net/games/4542. Reused a staged id only where the exact name is unique and staged at this club."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4529, https://www.lfchistory.net/games/4542. Reused a staged id only where the exact name is unique and staged at this club. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1893-94; replace when research finds the ground for this season.",
+    "ground": "derby-turn-burton"
   },
   {
     "club": "crewe-alexandra",
@@ -1284,6 +1285,7 @@
       "fred-widdowson-1865",
       "william-mathieson-rotherham-town-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox rows Longden 1893-1896, Wharton 1895-1896, Webster 1895-1896 at Rotherham Town. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4527, https://www.lfchistory.net/games/4535. Reused a staged id only where the exact name is unique and staged at this club."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-766: Wikipedia infobox rows Longden 1893-1896, Wharton 1895-1896, Webster 1895-1896 at Rotherham Town. R-769: names printed in match line-ups on https://www.lfchistory.net/games/4527, https://www.lfchistory.net/games/4535. Reused a staged id only where the exact name is unique and staged at this club. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1893-94; replace when research finds the ground for this season.",
+    "ground": "clifton-grove-rotherham"
   }
 ]
