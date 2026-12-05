@@ -114,7 +114,7 @@ In the game's words: a guess 2299 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1234 marked lines in 383 files.
+1235 marked lines in 384 files.
 
 | File | Lines |
 |---|---|
@@ -254,6 +254,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialDays.java` | 46, 52 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Trials.java` | 34, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/WatchTrips.java` | 29, 41, 43, 45 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchReport.java` | 135 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchVoices.java` | 271, 275, 277, 280, 284, 296 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/MatchWhy.java` | 38, 86, 88, 90, 92, 97, 99, 101 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/report/TacticLedger.java` | 59, 68, 70, 72, 74 |
@@ -458,7 +459,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/officials/MatchOfficialsTest.java` | 115 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/recruitment/AiSigningRateTest.java` | 112, 139, 141, 143 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/EventReportTests.java` | 45 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/MatchReportTests.java` | 43, 55, 175, 177, 185, 198, 199, 200, 245 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/MatchReportTests.java` | 41, 53, 172, 174, 182, 195, 196, 197, 242 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/MatchVoicesTests.java` | 90 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/SecondDivisionTests.java` | 355, 362 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/SeasonGuards.java` | 30, 34 |
