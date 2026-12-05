@@ -67,6 +67,7 @@ messages.paper
 messages.replyMarks
 inbox.delegation
 inbox.trust
+secretary.craft
 inbox.budget
 attributes.daily
 attributes.snapshots

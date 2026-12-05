@@ -446,6 +446,8 @@ public class ContractManager {
                     && c.getOfferSentDate().toLocalDate().isBefore(today)) {
                 Player p = playerOf(club, c);
                 answer(club, p, c, running, today);
+                // CAREER-04a: talks answered teach the secretary negotiating (the terms were his choice)
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.talks(g, p, c.getOffers(), today);
                 lines.add(replyLine(p, c));
             }
         }

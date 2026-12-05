@@ -23,6 +23,8 @@ public final class DifficultyMods {
     private static final String FILE = "gamedata/core/career/difficulty.json";
     private static final String UNIT_POINTS = "points";
     private static List<Row> rows;
+    /** CAREER-04a: a row's second value set (the {@code policyEasy/policyNormal/policyHard} fields), by row id */
+    private static final java.util.Map<String, double[]> POLICY = new java.util.HashMap<>();
 
     private DifficultyMods() {
     }
@@ -71,6 +73,23 @@ public final class DifficultyMods {
         return null;
     }
 
+    /**
+     * CAREER-04a: the second value of a row at a level, where the row has one ({@code learn.delegated}: the share of a
+     * desk answered by a standing policy rather than handed over by hand), else {@code fallback}. Custom is Normal.
+     */
+    public static synchronized double policy(String id, Difficulty level, double fallback) {
+        rows();
+        double[] v = POLICY.get(id);
+        if (v == null) {
+            return fallback;
+        }
+        return switch (level) {
+        case EASY -> v[0];
+        case HARD -> v[2];
+        default -> v[1];
+        };
+    }
+
     private static List<Row> load() {
         List<Row> out = new ArrayList<>();
         try (InputStream in = DifficultyMods.class.getClassLoader().getResourceAsStream(FILE)) {
@@ -82,6 +101,11 @@ public final class DifficultyMods {
                 out.add(new Row(r.getString("id"), r.getString("group", ""), r.getString("name", r.getString("id")),
                         r.getDouble("easy", 0), r.getDouble("normal", 0), r.getDouble("hard", 0),
                         r.getString("unit", ""), r.getString("label", "both"), r.getString("description", "")));
+                if (r.has("policyNormal")) {
+                    double normal = r.getDouble("policyNormal");
+                    POLICY.put(r.getString("id"), new double[] { r.getDouble("policyEasy", normal), normal,
+                            r.getDouble("policyHard", normal) });
+                }
             }
         } catch (java.io.IOException e) {
             return out;

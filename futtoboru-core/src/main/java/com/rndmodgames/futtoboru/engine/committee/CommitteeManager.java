@@ -823,6 +823,10 @@ public final class CommitteeManager {
             int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
             int fame = SecretaryFame.applySeason(judged, year, SecretaryFame.season(fplace, c.getTargetPosition(), cup,
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
+            if (!ours) {
+                // CAREER-04a (D31): an AI secretary learns his season's work in the aggregate form
+                com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, today.toLocalDate());
+            }
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
                         .append('\n');

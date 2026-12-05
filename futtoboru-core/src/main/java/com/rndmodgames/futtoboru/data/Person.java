@@ -95,6 +95,9 @@ public class Person implements Serializable {
     /** R-09: how he judges a footballer (staff, the secretary), null for a man who has never been asked to judge */
     private StaffJudgement judgement;
 
+    /** CAREER-04a: the skills he learns by doing (negotiating, administration, press, tactics) and their ledger; optional */
+    private SecretaryCraft craft;
+
     //
     public Person() {
         
@@ -387,5 +390,22 @@ public class Person implements Serializable {
 
     public void setJudgement(StaffJudgement judgement) {
         this.judgement = judgement;
+    }
+
+    /** CAREER-04a: his craft, made on first use (old saves: none until he does something) */
+    public SecretaryCraft getCraft() {
+        return craft;
+    }
+
+    public void setCraft(SecretaryCraft craft) {
+        this.craft = craft;
+    }
+
+    /** CAREER-04a: his craft, made now when he had none */
+    public SecretaryCraft craft() {
+        if (craft == null) {
+            craft = new SecretaryCraft();
+        }
+        return craft;
     }
 }

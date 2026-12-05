@@ -1,0 +1,129 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
+
+/**
+ * CAREER-04a (docs/design/DIFFICULTY.md section 2, SECRETARY_CAREER.md section 3.3): what a man learns by doing, beside
+ * his judging ({@link StaffJudgement}, the four judging groups grow here too). Three skills of the desk on the 3..23
+ * scale (negotiating, administration, press handling) and his familiarity with coaching and tactics, plus the
+ * bookkeeping of learning: the practice of the week not yet turned into growth, the part of a point earned, the points
+ * learned this season (the season cap), the deeds of the last 30 days (the repeat rules) and the last why lines. All
+ * optional in saves (an older save gets the defaults on first use, no {@code SAVE_VERSION} bump). Draw-free: nothing
+ * here is random. The engine is {@code engine.career.CraftLearning}.
+ */
+public class SecretaryCraft implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** placeholder (D30): a clerk's start (DIFFICULTY.md 2.4: administration 8, others 6) until CAREER-07 backgrounds */
+    public static final int DEFAULT_ADMINISTRATION = 8;
+    public static final int DEFAULT_OTHER = 6;
+
+    private Integer negotiating;
+    private Integer administration;
+    private Integer press;
+    private Integer tactics;
+    /** skill id to the practice of the running week, turned into growth on Mondays */
+    private Map<String, Double> practice = new TreeMap<>();
+    /** skill id to the part of the next point earned (0..1) */
+    private Map<String, Double> progress = new TreeMap<>();
+    /** skill id to the points learned this season ({@link #season}) */
+    private Map<String, Integer> seasonGain = new TreeMap<>();
+    /** skill id to the kind of the last deed that taught it (for the why line) */
+    private Map<String, String> lastKind = new TreeMap<>();
+    /** the season (its first year, from 1 July) {@link #seasonGain} counts */
+    private Integer season;
+    /** the deeds of the last 30 days: {@code yyyy-mm-dd|kind|matter} */
+    private List<String> deeds = new ArrayList<>();
+    /** the last why lines ({@code engine.inbox.WhyLine} specs), newest last */
+    private List<String> why = new ArrayList<>();
+
+    public SecretaryCraft() {
+    }
+
+    public int getNegotiating() {
+        return negotiating != null ? negotiating : DEFAULT_OTHER;
+    }
+
+    public void setNegotiating(Integer negotiating) {
+        this.negotiating = negotiating;
+    }
+
+    public int getAdministration() {
+        return administration != null ? administration : DEFAULT_ADMINISTRATION;
+    }
+
+    public void setAdministration(Integer administration) {
+        this.administration = administration;
+    }
+
+    public int getPress() {
+        return press != null ? press : DEFAULT_OTHER;
+    }
+
+    public void setPress(Integer press) {
+        this.press = press;
+    }
+
+    public int getTactics() {
+        return tactics != null ? tactics : DEFAULT_OTHER;
+    }
+
+    public void setTactics(Integer tactics) {
+        this.tactics = tactics;
+    }
+
+    public Map<String, Double> getPractice() {
+        if (practice == null) {
+            practice = new TreeMap<>();
+        }
+        return practice;
+    }
+
+    public Map<String, Double> getProgress() {
+        if (progress == null) {
+            progress = new TreeMap<>();
+        }
+        return progress;
+    }
+
+    public Map<String, Integer> getSeasonGain() {
+        if (seasonGain == null) {
+            seasonGain = new TreeMap<>();
+        }
+        return seasonGain;
+    }
+
+    public Map<String, String> getLastKind() {
+        if (lastKind == null) {
+            lastKind = new TreeMap<>();
+        }
+        return lastKind;
+    }
+
+    public Integer getSeason() {
+        return season;
+    }
+
+    public void setSeason(Integer season) {
+        this.season = season;
+    }
+
+    public List<String> getDeeds() {
+        if (deeds == null) {
+            deeds = new ArrayList<>();
+        }
+        return deeds;
+    }
+
+    public List<String> getWhy() {
+        if (why == null) {
+            why = new ArrayList<>();
+        }
+        return why;
+    }
+}

@@ -85,6 +85,10 @@ club's letters and minutes:
 | handed over by hand ("Delegate this one": he chose the man and saw his stars) | 35% | 100% |
 | by a standing policy (`DeskPreset` or "from now on") | 20% | 100% |
 
+Built (CAREER-04a, `engine/career/CraftLearning`): the delegate learns the rest of the deed (65% / 80%, always at Normal
+numbers); a delegated deed is counted only after its undo window closes; committee men (not persons) do not learn yet;
+AI secretaries grow in an aggregate season-end form at their club's review.
+
 Why line on the letter stamp and on the Responsibilities card: *"Mr Hall answered the trial letter. He learned most of
 it; you learned about a fifth by reading his reply."* On the desk preset at New Career: *"Desks you hand over teach you
 less: about a fifth of what you would learn by answering yourself."*

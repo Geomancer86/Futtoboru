@@ -275,8 +275,12 @@ public class CommitteeScreenTable extends VisTable {
                     if (give.isDisabled()) {
                         return;
                     }
-                    com.rndmodgames.futtoboru.engine.messages.PressRelations.give(club, chosen, statement,
-                            currentGame.getGameDate(), rules);
+                    if (com.rndmodgames.futtoboru.engine.messages.PressRelations.give(club, chosen, statement,
+                            currentGame.getGameDate(), rules) && chosen != null) {
+                        // CAREER-04a: a statement chosen among several teaches press handling
+                        com.rndmodgames.futtoboru.engine.career.CraftLearning.statement(currentGame, chosen.id(),
+                                currentGame.getGameDate().toLocalDate());
+                    }
                     updateDynamicComponents();
                 }
             });
