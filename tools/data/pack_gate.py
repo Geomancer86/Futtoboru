@@ -132,6 +132,26 @@ def town_present(club: str, name: str, places: list[dict], club_towns: dict | No
     return False
 
 
+HISTORY_SKIP = ("G1.men11", "G1.men14", "G1.grounds", "G1.capacity", "G1.towns")
+
+
+def is_history_only(season: str, sj: dict | None = None) -> bool:
+    """Wartime seasons ship as history only (no start, no play). From data: season.json `historyOnly: true/false`;
+    without the flag the pack_ready.WARTIME seasons (regional wartime competitions, no Football League edition) count."""
+    if isinstance(sj, dict) and "historyOnly" in sj:
+        return bool(sj["historyOnly"])
+    return season in pack_ready.WARTIME
+
+
+EUROPEAN_KEYS = ("european", "europe", "mitropa", "champions", "uefa", "cup-winners", "fairs", "latin-cup")
+
+
+def is_european(edition: dict) -> bool:
+    """A continental cup edition (its clubs are opponents, not members of the pack's countries)."""
+    comp = str(edition.get("competition") or edition.get("id") or "").lower()
+    return any(k in comp for k in EUROPEAN_KEYS)
+
+
 def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
     """The measured values of every condition for one season, plus a few detail counts."""
     core = core_root / "core"
@@ -141,6 +161,25 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     by_club = {s.get("club"): s for s in squads if isinstance(s, dict)}
     people = {p.get("id"): p for p in pack_ready.loaded(core_root, "people.json") + _rows(staging / "people.json") if isinstance(p, dict)}
     proposed = staging / "proposed"
+
+    # GATE-SCOPE: G1 rows count only clubs of the season's `countries`; the rest (continental cup opponents) are listed
+    sj = _json(next((p for p in (staging / "seasons" / season / "season.json", core / "seasons" / season / "season.json")
+                     if p.exists()), staging / "none.json"), {})
+    sj = sj if isinstance(sj, dict) else {}
+    history_only = is_history_only(season, sj)
+    countries = set(sj.get("countries") or [])
+    club_country = {c.get("id"): c.get("country") for c in pack_ready.loaded(core_root, "clubs.json") + _rows(staging / "clubs.json")
+                    if isinstance(c, dict)}
+    all_members = members
+    eds = [e for e in sj.get("editions") or [] if isinstance(e, dict)]
+    domestic = {c for e in eds if not is_european(e) for c in e.get("participants") or []}  # a Welsh club in the League stays in
+    euro_only = {c for e in eds if is_european(e) for c in e.get("participants") or []}
+    # GATE-SCOPE2: staged squads of foreign clubs count as out of scope even when no edition names them
+    squad_clubs = {t[0] for t in rep["squads"]} | set(by_club)
+    out_of_scope = sorted(c for c in set(all_members) | euro_only | squad_clubs
+                          if countries and club_country.get(c) and club_country[c] not in countries and c not in domestic)
+    members = [c for c in all_members if c not in out_of_scope]  # unknown country stays in scope: nothing hides silently
+    sq_in = [t for t in rep["squads"] if t[0] not in out_of_scope]
 
     men: list[str] = []
     for c in members:
@@ -156,8 +195,8 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
              if isinstance(r, dict) and r.get("season") == season}
     n = len(uniq)
     clubs_n = len(members)
-    c11 = sum(1 for _c, _n, s in rep["squads"] if s >= 11)
-    c14 = sum(1 for _c, _n, s in rep["squads"] if s >= 14)
+    c11 = sum(1 for _c, _n, s in sq_in if s >= 11)
+    c14 = sum(1 for _c, _n, s in sq_in if s >= 14)
 
     grounds = {g.get("id"): g for g in pack_ready.loaded(core_root, "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
     # every ground-history sidecar (R-703, R-742, ...), not only R-703's file (2026-12-04)
@@ -197,7 +236,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     coded = sum(1 for e in rules if e.get("effects"))
 
     # D65: what the generator's fill (gen_fill, run by promote_season) adds on top of the sourced values
-    sizes = [s for _c, _n, s in rep["squads"]]
+    sizes = [s for _c, _n, s in sq_in]
     gen = {
         "G1.men11": _pct(sum(1 for sz in sizes if sz + gen_fill.topup_count(sz) >= gen_fill.MEN_TARGET), len(sizes)),
         "G1.grounds": _pct(has_ground_gen, clubs_n), "G1.capacity": _pct(has_cap_gen, clubs_n),
@@ -209,11 +248,14 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G2.ratings": _pct(sum(1 for m in uniq if m in rated or m in people), n),
         "G2.positions": _pct(sum(1 for m in uniq if m in pos_rows or m in people), n),
     }
+    if history_only:  # wartime: shipped as history only, no start or play: these rows are skipped (value None)
+        for k in HISTORY_SKIP:
+            gen.pop(k, None)
     placeholders = sum(1 for p in known if is_placeholder(p)) + (n - len(known))
-    return {
-        "G1.core": _pct(clubs_n - len(rep["missing_in_core"]), clubs_n),
+    res = {
+        "G1.core": _pct(len(all_members) - len(rep["missing_in_core"]), len(all_members)),
         "G1.blockers": len(rep["blockers"]),
-        "G1.men11": _pct(c11, len(rep["squads"])), "G1.men14": _pct(c14, len(rep["squads"])),
+        "G1.men11": _pct(c11, len(sq_in)), "G1.men14": _pct(c14, len(sq_in)),
         "G1.grounds": _pct(has_ground, clubs_n), "G1.capacity": _pct(has_cap, clubs_n),
         "G1.towns": _pct(towns, clubs_n),
         "G2.sourced": _pct(sum(s for _c, _n, s in rep["squads"]), sum(nn for _c, nn, _s in rep["squads"])),
@@ -225,13 +267,18 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
         "_gen": gen,
         "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ, "economy_filled": econ_gen,
-                    "capacity_generated_by": cap_basis, "grounds_generated": sorted(gen_ground)},
+                    "capacity_generated_by": cap_basis, "grounds_generated": sorted(gen_ground),
+                    "out_of_scope": out_of_scope, "history_only": history_only},
     }
+    if history_only:
+        for k in HISTORY_SKIP:
+            res[k] = None
+    return res
 
 
 def passes(key: str, value, level: str):
     t = THRESHOLDS[key].get(level)
-    if t is None:
+    if t is None or value is None:
         return None
     return value >= t if THRESHOLDS[key]["op"] == "min" else value <= t
 
@@ -241,7 +288,7 @@ def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) 
     conds = [{"key": key, "gate": key.split(".")[0], "label": LABELS[key], "measured": m[key],
               "generated": m["_gen"].get(key),
               "thresholds": {lv: THRESHOLDS[key][lv] for lv in LEVELS},
-              "pass": {lv: passes(key, m["_gen"][key] if key in GEN_KEYS and lv in GEN_LEVELS else m[key], lv)
+              "pass": {lv: passes(key, m["_gen"].get(key) if key in GEN_KEYS and lv in GEN_LEVELS else m[key], lv)
                        for lv in LEVELS}} for key in THRESHOLDS]
 
     def reached(cs) -> int:
@@ -276,6 +323,10 @@ def render(res: dict, level: str = "L3") -> list[str]:
     for c in res["conditions"]:
         k, mv = c["key"], c["measured"]
         u = THRESHOLDS[k]["unit"]
+        if mv is None:
+            out.append(f"{c['gate']:<4} {c['label']:<30} {'history-only':>20} "
+                       + " ".join(f"{_fmt(k, c['thresholds'][lv]):>11}" for lv in LEVELS) + "  -")
+            continue
         shown = ECONOMY_NAMES[mv] if u == "lvl" else f"{mv:g}{'%' if u == '%' else ''}"
         if c.get("generated") is not None and u == "lvl":  # D67: sourced level (L3) / with the filled items (L1, L2)
             shown = f"{ECONOMY_NAMES[mv]} / {ECONOMY_GEN_NAMES[c['generated']]}"
@@ -285,6 +336,9 @@ def render(res: dict, level: str = "L3") -> list[str]:
         status = "-" if ok is None else ("PASS" if ok else "FAIL")
         out.append(f"{c['gate']:<4} {c['label']:<30} {shown:>20} "
                    + " ".join(f"{_fmt(k, c['thresholds'][lv]):>11}" for lv in LEVELS) + f"  {status}")
+    oos = res["detail"].get("out_of_scope")
+    if oos:
+        out.append(f"out_of_scope ({len(oos)} clubs of other countries, not counted in G1): " + ", ".join(oos))
     out.append(f"highest level reached: {res['level']}")
     return out
 

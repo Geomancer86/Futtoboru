@@ -328,7 +328,9 @@ SPECS = {
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
                "countryCalendars": ("list:calendar", False),
                # START-89b: men free on the start day (released at the retained lists)
-               "freeAgents": ("refs:person", False)},
+               "freeAgents": ("refs:person", False),
+               # GATE-SCOPE2: a season shipped as history only (no start, no play); data only, the game ignores it
+               "historyOnly": ("bool", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
