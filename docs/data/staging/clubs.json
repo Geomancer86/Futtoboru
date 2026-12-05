@@ -84521,5 +84521,148 @@
       "https://www.rsssf.org/tablesu/uru32.html"
     ],
     "notes": "R-848: RSSSF 1932 'Capurro and Olimpia merged into CA River Plate' (11 May 1932); in the 1932 Primera 6th of 10. A separate record from river-plate-fc-montevideo (the 1898 club in the 1908-1916 tables): no merge decided on the name. capurro-montevideo and olimpia-montevideo stay as they are. Founding data not read."
+  },
+  {
+    "id": "confianca-rio",
+    "name": "Confianca",
+    "fullName": "Confianca (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (10 clubs in 1933: 6th-equal with 19 points, 18 games); withdrew in 1934 in solidarity with SC Brasil. Table-only record; not linked to Associacao Desportiva Confianca (Sergipe)."
+  },
+  {
+    "id": "cocota-rio",
+    "name": "Cocota",
+    "fullName": "Cocota (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (printed Cocota in 1933, Cocoto in 1934); withdrew in 1934. Table-only record."
+  },
+  {
+    "id": "mavilis-rio",
+    "name": "Mavilis",
+    "fullName": "Mavilis (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: AMEA club 1933-34 (seventh in 1933, second in the 1934 valid-matches table). Table-only record."
+  },
+  {
+    "id": "portuguesa-rio",
+    "name": "Portuguesa (Rio)",
+    "fullName": "Portuguesa (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ],
+    "notes": "R-849: Rio club called only Portuguesa on RSSSF Brasil: AMEA 1933-34 (eighth in 1933, last in 1934, withdrew 1934) and LCF 1935 (last). One record for the three seasons on the same name and city; not shown to be the Portuguesa-RJ record (associacao-atletica-portuguesa-rio-de-janeiro, Ilha do Governador, founded 1924) nor Portuguesa of Sao Paulo or Santos."
+  },
+  {
+    "id": "modesto-rio",
+    "name": "Modesto",
+    "fullName": "Modesto (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849: LCF 1935 club (fifth of six); lost 21 Jul match v Portuguesa on points (a player fielded under a false name). Table-only record."
+  },
+  {
+    "id": "paulista-sp",
+    "name": "Paulista (SP)",
+    "fullName": "Esporte Clube Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm"
+    ],
+    "notes": "R-849: printed Paulista (SP) in the table and EC Paulista in the match list; professional LPF 1934 (seventh of eight) and 1935 (sixth of seven). City not printed; not merged with paulista-jundiai."
+  },
+  {
+    "id": "estudantes-sao-paulo",
+    "name": "Estudantes",
+    "fullName": "Estudantes (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, third of eight. Table-only record."
+  },
+  {
+    "id": "ec-sao-caetano-sao-paulo",
+    "name": "EC Sao Caetano",
+    "fullName": "Esporte Clube Sao Caetano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, fourth of eight. Not merged with associacao-desportiva-sao-caetano (a 1989 club). Table-only record."
+  },
+  {
+    "id": "sirio-libanes-sao-paulo",
+    "name": "Sirio Libanes",
+    "fullName": "Sirio Libanes (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, fifth of eight (12 games). Not shown to be esporte-clube-sirio (professional LPF 1933-34); not merged on name alone."
+  },
+  {
+    "id": "jardim-america-sao-paulo",
+    "name": "Jardim America",
+    "fullName": "Jardim America (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, sixth of eight. Table-only record."
+  },
+  {
+    "id": "humberto-i-sao-paulo",
+    "name": "Humberto I",
+    "fullName": "Humberto I (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, seventh of eight. Table-only record."
+  },
+  {
+    "id": "ordem-e-progresso-sao-paulo",
+    "name": "Ordem e Progresso",
+    "fullName": "Ordem e Progresso (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935, last of eight (13 games, 2 points). Table-only record."
+  },
+  {
+    "id": "independente-sao-paulo",
+    "name": "Independente",
+    "fullName": "Independente (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849: amateur APEA 1935 starter that abandoned the championship; its two matches (16 Jun 0-1 v Jardim America, 7 Jul 3-4 v EC Sao Caetano) are void rows. Table-only record."
   }
 ]

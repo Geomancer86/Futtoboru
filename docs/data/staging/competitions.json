@@ -605,5 +605,39 @@
       "https://www.rsssf.org/tablesm/mex30.html"
     ],
     "notes": "R-846. Created on 28 August 1922 by the merger of the Liga Mexicana and the Liga Nacional (RSSSF mex22); from 1923-24 the Federacion Central de Futbol (RSSSF mex23). Mexico City clubs, 1922-23 to 1929-30; the amateur era before the 1943 professional league."
+  },
+  {
+    "id": "campeonato-carioca-lcf",
+    "name": "Campeonato Carioca (LCF)",
+    "longName": "The professional championship of the Liga Carioca de Football (1933-1935), rival of the amateur AMEA championship and, from 1935, of the FMD",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1934.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. From 1933 Rio ran two championships side by side: the professional LCF (Bangu champions 1933, Vasco 1934, America 1935) and the amateur AMEA (Botafogo 1933-34). RSSSF Brasil prints both without labelling either official; the LCF is staged as its own competition."
+  },
+  {
+    "id": "campeonato-carioca-fmd",
+    "name": "Campeonato Carioca (FMD)",
+    "longName": "The championship of the Federacao Metropolitana de Desportos, 1935-1936 (rival of the LCF in 1935)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints the 1935 FMD championship (Botafogo champions, matches until 26 Jan 1936) next to the LCF one; the FMD ran the 1935-36 season. Staged as its own competition, rows kept in the 1935 file."
+  },
+  {
+    "id": "campeonato-paulista-lpf-pro",
+    "name": "Campeonato Paulista (LPF, professional)",
+    "longName": "The professional Sao Paulo championship of the Liga Paulista de Futebol (from 1933)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1933.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints one Paulista table for 1933 and 1934 without naming the organiser (staged here as the professional LPF, assumed) and for 1935 names the LPF (professional) and the APEA (amateur) separately; Palestra Italia champions 1933-34, Santos 1935."
   }
 ]

@@ -29,3 +29,8 @@ Sources: RSSSF Brasil `rsssfbrasil.com/tablesr/rj<YYYY>.htm` and `tablessz/sp<YY
 - The match lists came through a summarising tool; small misreadings are possible where table and rows differ without a cause (1931 Sao Paulo, 1935 LPF, 1935 APEA above all). The page tables for the walkover cases credit the side printed first (or second in 1931) with a win; the rows do not decide it.
 - Not staged: LMDT (unofficial) Rio championships, second-level tables, torneio inicio, top scorers, line-ups.
 - Remaining: pt Wikipedia cross-check of all fourteen leagues; 1933 and 1934 amateur APEA of Sao Paulo (not on the RSSSF page); 1936 onwards.
+
+## Fold (R-849, 2026-12-05)
+- `incoming/R-849/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

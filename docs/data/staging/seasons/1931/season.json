@@ -9,7 +9,8 @@
     "https://1891.uy/campeonatos/1/1931/partidos"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -38,6 +39,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year 1931, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1931.htm",
+          "notes": "First match printed 1931-03-29 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1931.htm",
+          "notes": "Last match printed 1931-12-27 within the year (latest of the editions; some matches fall in the next January). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1931.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1931.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1931, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ],
   "editions": [
@@ -65,6 +92,53 @@
         "https://1891.uy/campeonatos/1/1931/partidos"
       ],
       "notes": "Twelve clubs, 22 rounds (132 matches, 358 goals), Wanderers champions, Misiones relegated (RSSSF). Printed: Olimpia v Sud America suspended, both teams lost the points; es Wikipedia: Penarol did not show up against Wanderers two rounds from the end ('hacia mucho calor'). The edition ran to 3 Jan 1932 (last Penarol row). Rows staged: the 22 Penarol rows (1891.uy), reproducing the printed 9-8-5, 29-15 with the two walkovers counted as losses."
+    },
+    {
+      "id": "campeonato-carioca-amea-1931",
+      "competition": "campeonato-carioca-amea",
+      "name": "1931 Campeonato Carioca (AMEA)",
+      "participants": [
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "sport-club-brasil-rio",
+        "andarahy-rio",
+        "carioca-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1931.htm"
+      ],
+      "notes": "R-849: 11 clubs in the printed table, 111 rows (4 without goals: walkovers, awards, void or annulled, see the row notes); first in the table america-football-club-rio. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-apea-1931",
+      "competition": "campeonato-paulista-apea",
+      "name": "1931 Campeonato Paulista (APEA)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "santos-futebol-clube",
+        "atletico-santista-santos",
+        "portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "guarani-campinas",
+        "juventus-sao-paulo",
+        "esporte-clube-sirio",
+        "internacional-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "ce-america-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "germania-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1931.htm"
+      ],
+      "notes": "R-849: 14 clubs in the printed table, 182 rows (1 without goals: walkovers, awards, void or annulled, see the row notes); first in the table sao-paulo-futebol-clube. Rows or table differences are filed in table_exceptions."
     }
   ]
 }

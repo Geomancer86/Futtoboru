@@ -2915,5 +2915,203 @@
       "https://www.rsssf.org/tablesu/uru34.html"
     ],
     "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "america-football-club-rio",
+      "clube-de-regatas-do-flamengo"
+    ],
+    "reason": "R-849: the two walkover rows (29 Nov Sao Cristovao WOx0 America, 27 Dec SC Brasil WOx0 Flamengo) have no goals and no credited side in the rows; the printed table counts a win for America (14 W, 20 played) and for Flamengo (10 W, 20 played), so the rows give one win and one game fewer each.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1931.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "sport-club-brasil-rio"
+    ],
+    "reason": "R-849: table 20 played 4-6-10 GF 30 GA 46 pts 14, rows 18 played 4-5-9 GF 28 GA 44: the rows leave out the 22 Nov match v Flamengo (printed 2-3, annulled by the AMEA after a pitch invasion, void row) and the 27 Dec walkover v Flamengo (no goals); the table seems to count both, not reproduced.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1931.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "sao-cristovao-rio"
+    ],
+    "reason": "R-849: table 20 played 5-4-11 GF 43 GA 49 pts 14, rows 20 played 5-5-10 GF 45 GA 51 (one draw more, 2 goals each way): the match list prints three Fluminense v Sao Cristovao matches (12 Apr 2-2, 20 Sep 2-2, 13 Dec 3-3) and Sao Cristovao v Bonsucesso 12 Apr 2-5 next to Bonsucesso v Sao Cristovao 4 Oct; one 2-2 is probably a misprint or a misreading of the summarised list; the 29 Nov walkover v America has no goals. Not decided.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1931.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "andarahy-rio",
+      "carioca-rio"
+    ],
+    "reason": "R-849: the 6 Dec Carioca v Andarahy match (printed 3-3, Andarahy left the pitch at 67 minutes, points awarded to Carioca) is a row without goals; the printed table keeps its goals and counts it as a Carioca win (Carioca 4-2-14 GF 31 GA 63 pts 10, Andarahy 4-2-14 GF 33 GA 51 pts 10), so the rows differ by that match.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1931.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1931",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "santos-futebol-clube",
+      "atletico-santista-santos",
+      "portuguesa-sao-paulo",
+      "sport-club-corinthians-paulista",
+      "guarani-campinas",
+      "internacional-sao-paulo",
+      "associacao-atletica-sao-bento-sao-paulo",
+      "germania-sao-paulo"
+    ],
+    "reason": "R-849: the printed table differs from the 182 rows for 9 clubs with no stated cause: Sao Paulo 20-5-1 GA 30 v rows 19-6-1 GA 32; Santos 25 played 18-6-1 GA 28 v rows 26 played 18-6-2 GA 29 (the page prints 25 for Santos and Atletico Santista, 26 for the rest); Atletico Santista GF 66 v 67; Portuguesa 26 played 14-4-8 v 25 played 14-4-7 (the 20 Sep walkover Atletico Santista 0 x WO Portuguesa has no goals and no credited side; the table counts it for Portuguesa); Corinthians 11-8-7 GA 47 v 10-9-7 GA 48; Guarani GA 49 v 50; Internacional GF 35 GA 51 v 37-52; Sao Bento 4-6-16 v 5-5-16 GF 46; Germania 4-2-20 v 4-3-19 GF 37. The match list came through a summarising tool; a misreading is possible. Not decided.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1931.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1932",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "portuguesa-sao-paulo"
+    ],
+    "reason": "R-849: table Sao Paulo GF 34 GA 12 v rows 36-13; Portuguesa GF 22 GA 24 v rows 23-26 (all other columns equal); no cause on the page. The 12-club table is 66 rows, all printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1932.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "confianca-rio",
+      "cocota-rio",
+      "mavilis-rio",
+      "sport-club-brasil-rio",
+      "river-rio"
+    ],
+    "reason": "R-849: the rows without goals are the 30 Apr SC Brasil v Confianca award (printed 4-0, points to Confianca, ineligible player) and the walkovers 12 Nov River 0 x WO Cocota, 19 Nov SC Brasil 0 x WO River, 3 Dec Cocota 0 x WO Mavilis; the printed table counts them: a win for Confianca (6 W, GA 35 keeps the 4 goals of the award), and a win for the side printed first in each walkover (River, SC Brasil, Cocota) with a loss for the other, no goals added. The credited side of a walkover is not stated on the page, so the rows have none. Matches of Sao Cristovao, Flamengo and Carioca (abandoned after 21 May) are void rows (10), and the table equals the rows without them.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "campeonato-carioca-lcf",
+    "clubs": [
+      "bonsucesso-rio",
+      "clube-de-regatas-do-flamengo"
+    ],
+    "reason": "R-849: the 5 Nov Flamengo v Bonsucesso match (printed 2-2, awarded to Bonsucesso because Flamengo fielded the ineligible player Vanni) is a row without goals; the printed table keeps its goals and counts a Bonsucesso win (4-2-4, GF 16 GA 23, 10 pts) and a Flamengo defeat with the 2 goals (2-1-7 GF 13 GA 20). The page prints the LCF title match as a separate entry that is the 12 Nov Bangu 4-0 Fluminense already in the list.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1934",
+    "competition": "campeonato-carioca-amea",
+    "clubs": [
+      "andarahy-rio",
+      "portuguesa-rio"
+    ],
+    "reason": "R-849: the page prints two tables: the one staged counts valid matches only (5 clubs, 8 games each; Confianca, SC Brasil, Cocota, Engenho de Dentro and River withdrew and their 22 matches are void rows with the printed scores), the other counts all matches (Botafogo 11, Andarahy 12, Olaria 11, Mavilis 11, Portuguesa 12 played; ranked by points lost, not staged). The 9 Sep Andarahy 0 x WO Portuguesa (printed as awarded 1-0, Portuguesa withdrew) is a row without goals; the staged table counts it as an Andarahy win (3-3-2 pts 9) and a Portuguesa loss (1-0-7), so the rows differ by that match. The 10 Jun Mavilis 0 x WO River is also a row without goals. Interrupted matches: 29 Jul Olaria 3-0 Mavilis (concluded 28 Oct) kept with its printed score.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1934.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1934",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "esporte-clube-sirio"
+    ],
+    "reason": "R-849: table Santos GF 22 v rows 23; Sirio GA 57 v rows 58 (all other columns equal); no cause on the page, the list came through a summarising tool so a misreading of one score is possible. The page names no organiser; staged as the professional LPF (assumed).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "campeonato-carioca-fmd",
+    "clubs": [
+      "vasco-da-gama",
+      "sao-cristovao-rio",
+      "bangu-athletic-club",
+      "madureira-esporte-clube",
+      "carioca-rio",
+      "olaria-rio"
+    ],
+    "reason": "R-849: rows without goals: walkovers 29 Dec Madureira 0 x WO Carioca, 12 Jan Olaria 0 x WO Carioca, 23 Jan Vasco 0 x WO Carioca, 26 Jan Sao Cristovao 0 x WO Carioca (printed note: Carioca left the championship and its remaining matches were awarded as losses), the 26 Dec Sao Cristovao v Bangu match (not played, printed as awarded a draw on 7 Feb 1936, no score) and the SC Brasil rows (withdrew, void). The printed table counts those: a win for Vasco, Sao Cristovao, Madureira and Olaria and a loss for Carioca, and a draw for Sao Cristovao and Bangu; 21 games each. The 12 Jan Vasco v Sao Cristovao match is printed as annulled with the result standing 0-0; staged as a 0-0 row.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "campeonato-carioca-lcf",
+    "clubs": [
+      "modesto-rio",
+      "portuguesa-rio"
+    ],
+    "reason": "R-849: the 21 Jul Portuguesa v Modesto match (printed 3-4, points awarded to Portuguesa because Modesto fielded a player under a false name) is a row without goals; the printed table keeps its goals and counts a Portuguesa win (2-0-13 GF 25 GA 64) and a Modesto defeat (2-1-12 GF 19 GA 56). The page prints the 10 Nov Flamengo 2-2 America as the title match too (one row).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "palestra-italia-sao-paulo",
+      "portuguesa-santista-santos",
+      "paulista-sp",
+      "juventus-sao-paulo"
+    ],
+    "reason": "R-849: the printed table does not add up (GF 155 v GA 165 over 7 clubs) and differs from the 42 rows: Santos GF 31 GA 11 v rows 32-12; Palestra Italia GF 24 GA 12 v rows 28-13; Portuguesa Santista GA 31 v rows 22 (GF 28 v 29); Paulista (SP) GF 17 GA 43 v rows 18-44; Juventus GF 12 GA 27 v rows 14-32; W-D-L and points equal. The match list names Espanha for Hespanha and EC Paulista for Paulista (SP) (one club each).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1935",
+    "competition": "campeonato-paulista-apea",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo",
+      "estudantes-sao-paulo"
+    ],
+    "reason": "R-849: rows without goals: 4 Aug Estudantes v Ypiranga (printed 1-1, points awarded to Ypiranga), void rows for Independente (abandoned the championship: 16 Jun and 7 Jul); the 5 Jan 1936 tie-break (printed 2-2, Ypiranga left the field, points awarded to Portuguesa) is an award row in the playoff file. Table: Ypiranga 14 played 11-0-3 GF 50 GA 33 v rows 13 played 10-0-3 GF 45 GA 25 (the award keeps its goals in the table); Estudantes 14 played 9-2-3 GF 47 GA 16 v rows 13 played 9-2-2 GF 46 GA 15; Portuguesa GF 65 GA 17 v rows 58-13 (7 goals more printed than in the list, no cause on the page; a misreading of the list is possible). Sirio Libanes played 12, Jardim America 13, Ordem e Progresso 13, as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ]
   }
 ]
