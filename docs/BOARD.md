@@ -18,10 +18,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
-| GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
-| CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
-| CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
-| CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+| GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
