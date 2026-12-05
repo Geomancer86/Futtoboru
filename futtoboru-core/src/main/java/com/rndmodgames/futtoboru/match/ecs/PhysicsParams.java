@@ -221,7 +221,7 @@ public final class PhysicsParams {
         PhysicsParams p = copy();
         p.rules = RulesProfile.fromEra(era, seasonStartYear);
         p.ballRadiusM = era.getDouble("ball.radiusM");
-        p.ballDryMassKg = era.getDouble("ball.massDryG") / 1000.0;
+        p.ballDryMassKg = legalBallMassG(era) / 1000.0;
         p.ballWaterUptakeMax = era.getDouble("ball.waterUptakeMax");
         p.ballUptakeTauMin = era.getDouble("ball.uptakeTauMin");
         p.ballRestitutionRigid = era.getDouble("ball.restitution");
@@ -236,6 +236,25 @@ public final class PhysicsParams {
         p.laws = laws.copy();
         p.laws.penaltyAwardShare = era.getDouble("rules.penaltyAwardShare"); // CAL-E: intentional fouls only (1891)
         return p.validate();
+    }
+
+    /**
+     * RULE-EFF1: the ball's dry mass on the day, grams: {@code ball.massDryG} held inside the Laws' limits
+     * {@code ball.massMinG} .. {@code ball.massMaxG} (13-15 oz = 369-425 g from IFAB 1889, 14-16 oz from 1937; 0 = no
+     * limit, as in 1888-89). The 400 g ball of the day was already inside the 1889 limits, so it plays the same; a pack
+     * with a lighter or heavier ball is brought to the limit.
+     */
+    public static double legalBallMassG(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era) {
+        double g = era.getDouble("ball.massDryG");
+        double min = era.has("ball.massMinG") ? era.getDouble("ball.massMinG") : 0;
+        double max = era.has("ball.massMaxG") ? era.getDouble("ball.massMaxG") : 0;
+        if (min > 0 && g < min) {
+            g = min;
+        }
+        if (max > 0 && g > max) {
+            g = max;
+        }
+        return g;
     }
 
     /** Seconds per simulation tick. */

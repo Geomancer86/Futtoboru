@@ -26,10 +26,23 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              reach him (IFAB June 1895: the appeal struck from Laws 12 and 14; H). False until 1895-96
  * @param restartDistanceYd     B-13 / ERA-25: how near the ball the other side may stand at a free kick or corner, yards:
  *                              six from 1873, ten from 1913 (IFAB 1913; Free kick history, M)
+ * @param refereeFreeKickWithoutAppeal RULE-EFF1: the referee may give a free kick for dangerous play without waiting
+ *                              for an appeal (IFAB June 1889; H). False in 1888-89
+ * @param refereeActsWithoutAppeal RULE-EFF1: the referee on the field decides disputed points of play (fouls,
+ *                              handball) without waiting for an appeal (IFAB June 1891; H); offside, carrying and an
+ *                              unheard shout still wait for the full control of 1895
+ * @param penaltyKickerSecondTouch RULE-EFF1: the penalty taker may play the ball again before another player has
+ *                              (true until IFAB June 1892, Law 14; H)
+ * @param dangerousPlay         RULE-EFF1: play likely to cause injury is a foul, so a dangerous fair charge is
+ *                              punished (IFAB June 1892, Law 12; H). False before
+ * @param penaltyForPushing     RULE-EFF1: pushing in the penalty zone is a penalty offence (IFAB June 1893; H); the 1891
+ *                              law named only tripping, holding and handling
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
-        RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd) {
+        RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
+        boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
+        boolean dangerousPlay, boolean penaltyForPushing) {
 
     public RulesProfile {
         if (offsideOpponents < 1 || offsideOpponents > 3) {
@@ -48,17 +61,20 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         int y = seasonStartYear;
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
                 y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
-                y >= 1913 ? 10 : 6);
+                y >= 1913 ? 10 : 6, y >= 1889, y >= 1891, y < 1892, y >= 1892, y >= 1893);
     }
 
     /**
      * The Laws from an era profile (G-11: {@code EraProfile.at(date)}). Only parameters whose meaning matches are
      * read. ERA-25: the restart laws come from the day too ({@link RestartLaws#fromEra}: goal direct from a free kick
      * 1903, no offside from a throw-in 1920, goal direct from a corner 1924), and the ten yards of 1913
-     * (rules.restartDistanceYd; a pack without it keeps the season's). TODO (era names not yet mapped):
-     * keeperHandlingPurpose, keeperSteps,
-     * refereeActsWithoutAppeal (refereeFullControl is read), refereeFreeKickWithoutAppeal, refereeDecisionFinal, advantage, maxSubstitutes,
-     * minutes, addedTime, and all of ball.* / kit.* (grams vs kg in PhysicsParams).
+     * (rules.restartDistanceYd; a pack without it keeps the season's). RULE-EFF1: the referee's free kick without
+     * appeal (1889), his acting without appeal (1891), the kicker's second touch (1892), dangerous play (1892) and the
+     * penalty for pushing (1893); a pack without one keeps the season's. The ball (ball.*, grams to kg, the 1889 weight
+     * limits) is mapped in {@code PhysicsParams.withEra}, the kit in {@code KitParams.fromEra}. TODO (era names not yet
+     * mapped): keeperHandlingPurpose, keeperSteps, advantage, maxSubstitutes, minutes, addedTime. Not mapped on
+     * purpose: refereeDecisionFinal (1893: no protest on points of fact after the match; the game has no result
+     * protest, and on the pitch the referee already has the last word from 1891).
      */
     public static RulesProfile fromEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era,
             int seasonStartYear) {
@@ -69,9 +85,18 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                         : KeeperHandling.OWN_HALF,
                 RestartLaws.fromEra(era, seasonStartYear), era.getBoolean("rules.refereeFullControl"),
                 era.has("rules.restartDistanceYd") ? era.getDouble("rules.restartDistanceYd")
-                        : seasonStartYear >= 1913 ? 10 : 6);
+                        : seasonStartYear >= 1913 ? 10 : 6,
+                flag(era, "rules.refereeFreeKickWithoutAppeal", seasonStartYear >= 1889),
+                flag(era, "rules.refereeActsWithoutAppeal", seasonStartYear >= 1891),
+                flag(era, "rules.penaltyKickerSecondTouch", seasonStartYear < 1892),
+                flag(era, "rules.dangerousPlay", seasonStartYear >= 1892),
+                flag(era, "rules.penaltyForPushing", seasonStartYear >= 1893));
     }
 
+    private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,
+            boolean otherwise) {
+        return era.has(param) ? era.getBoolean(param) : otherwise;
+    }
     /** 1888-89, the starting season. */
     public static RulesProfile season1888() {
         return forSeason(1888);

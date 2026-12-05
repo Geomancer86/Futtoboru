@@ -70,7 +70,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1889-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1890)"
@@ -97,7 +97,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -144,7 +144,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -264,7 +264,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -301,6 +301,33 @@
     ]
   },
   {
+    "id": "ifab-1891-penalty-area-markings",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-06-02",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "LINE_1891"
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1891-penalty-area-markings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1891-06-02",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "RULE-EFF1 (from staging): the 1891 amendments brought the pitch markings (twelve-yard line, six-yard half-circles at the posts, centre circle) that the penalty law needs. Same value and day as ifab-1891-penalty-kick's rules.penaltyArea, so a Historical game reads the same ground; in Living History the markings (T) arrive on the date even when the penalty kick (V) waits for a vote. Instant result: no pitch, no effect."
+  },
+  {
     "id": "league-1892-second-division",
     "kind": "authority",
     "authority": "football-league",
@@ -330,7 +357,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -361,6 +388,59 @@
       "https://spartacus-educational.com/Fgoalkeeper.htm"
     ],
     "notes": "IFAB 1892 or FA 1894: sources disagree; 1892 used (same as RulesProfile)."
+  },
+  {
+    "id": "ifab-1892-penalty-kicker-no-second-touch",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyKickerSecondTouch",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1892-penalty-kicker-no-second-touch"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "RULE-EFF1 (from staging): Law 14, the kicker may not play the ball again until another player has played it (SFA proposal). ECS: the taker's second touch after a penalty (off the post or bar, no other man between) is an indirect free kick to the defenders. Instant result: a kick is one draw (scored, saved, wide) with no rebound, which is already the 1892 law: no effect."
+  },
+  {
+    "id": "ifab-1892-dangerous-play-defined",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.dangerousPlay",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1892-dangerous-play-defined"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/"
+    ],
+    "notes": "RULE-EFF1 (from staging): playing in a dangerous manner is defined (any play likely to cause injury is a foul). ECS: a fair charge hard enough to be dangerous (LawsParams.dangerousImpulseNs, placeholder D30) that floors a man is a foul and a free kick (never a penalty). Instant result: the knock chance falls a little (MatchInjuries.DANGEROUS_PLAY_KNOCK_FACTOR, placeholder D30)."
   },
   {
     "id": "ifab-1893-referee-decision-final",
@@ -412,11 +492,37 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "wages",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://spartacus-educational.com/Ftransfer.htm"
     ]
+  },
+  {
+    "id": "ifab-1893-penalty-for-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1893-06-01",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyForPushing",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1893-penalty-for-pushing"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "discipline",
+    "coded": true,
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "RULE-EFF1 (from staging): pushing an opponent inside the penalty zone is added to the penalty offences (FA proposal; the 1891 law named only intentional tripping, holding and handling). ECS: a push in the zone may be a penalty from this date, a free kick before. Instant result: the chance of a penalty in a half rises by PenaltyKicks.PUSHING_SHARE (placeholder D30). Day of the 1893 meeting not found; 1 June follows core's convention."
   },
   {
     "id": "press-1894-trainer-at-dead-ball",
@@ -539,7 +645,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -626,7 +732,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
@@ -842,7 +948,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -876,7 +982,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -952,7 +1058,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
@@ -1101,7 +1207,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1131,7 +1237,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "league-size",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -1161,7 +1267,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ]
@@ -1191,7 +1297,7 @@
     "confidence": "unverified",
     "activation": "V",
     "pressure": "solvency",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://markmetcalfwfb.blogspot.com/2023/03/1947-when-football-stars-then-being.html"
@@ -1218,7 +1324,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "scoring",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1368,7 +1474,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1937-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://doi.org/10.1007/s12283-025-00521-8"

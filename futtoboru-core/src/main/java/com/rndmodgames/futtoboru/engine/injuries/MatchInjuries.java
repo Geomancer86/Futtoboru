@@ -21,7 +21,27 @@ public final class MatchInjuries {
     static final int RETURN_AFTER = 10;
     static final int RETURN_SPAN = 20;
 
+    /**
+     * RULE-EFF1, placeholder (D30): from IFAB 1892 ({@code rules.dangerousPlay}) play likely to cause injury is a foul,
+     * so a man is knocked a little less often in the instant result (the ECS engine punishes the dangerous charge
+     * itself and does not roll these).
+     */
+    public static final double DANGEROUS_PLAY_KNOCK_FACTOR = 0.9;
+
     private MatchInjuries() {
+    }
+
+    /**
+     * RULE-EFF1: the knock factor of the laws on {@code date}: {@link #DANGEROUS_PLAY_KNOCK_FACTOR} once dangerous play
+     * is a foul (1892), else 1 (null date: 1888-89).
+     */
+    public static double lawKnockFactor(java.time.LocalDate date) {
+        if (date == null) {
+            return 1.0;
+        }
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r =
+                com.rndmodgames.futtoboru.engine.era.EraRules.at(date);
+        return r.has("rules.dangerousPlay") && r.getBoolean("rules.dangerousPlay") ? DANGEROUS_PLAY_KNOCK_FACTOR : 1.0;
     }
 
     /**

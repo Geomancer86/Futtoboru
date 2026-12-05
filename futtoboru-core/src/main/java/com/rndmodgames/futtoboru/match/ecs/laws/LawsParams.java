@@ -89,6 +89,24 @@ public final class LawsParams {
      * still hold where higher. Read on the appeal draw itself, so nothing moves before 1895-96.
      */
     public double refereeOwnCallShare = 0.9;
+    /**
+     * RULE-EFF1 (placeholder D30): from IFAB 1889 ({@link RulesProfile#refereeFreeKickWithoutAppeal}) the chance the
+     * referee gives a free kick himself for a dangerous foul ({@link #dangerousImpulseNs}) that nobody appealed. On the
+     * appeal draw itself, so nothing moves before 1889-90.
+     */
+    public double refereeDangerShare = 0.5;
+    /**
+     * RULE-EFF1 (placeholder D30): from IFAB 1891 ({@link RulesProfile#refereeActsWithoutAppeal}) the chance the referee
+     * on the field takes up a real foul or handball that nobody appealed (offside and carrying still wait for an appeal
+     * until 1895). Kept low: a referee new to the field still waited for the shout most of the time.
+     */
+    public double refereeDiscretionShare = 0.15;
+    /**
+     * RULE-EFF1 (placeholder D30): impulse from which a contact counts as dangerous play, N·s: the 1889 referee may whistle
+     * it unappealed, and from 1892 ({@link RulesProfile#dangerousPlay}) a fair charge this hard that floors a man is a
+     * foul. Below {@link #violentImpulseNs}.
+     */
+    public double dangerousImpulseNs = 200;
 
     // ---- sendings-off (D19-4: very rare) ---------------------------------------------------------------------------
 
@@ -144,7 +162,8 @@ public final class LawsParams {
         req(carrySigmaSteps >= 0 && carryLeanSteps >= 0, "carry noise");
         req(p(appealOffside) && p(appealNearOffside) && p(appealFoul) && p(appealFairChargeDown)
                 && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
-                && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0 && p(refereeOwnCallShare), "appeals");
+                && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0 && p(refereeOwnCallShare)
+                && p(refereeDangerShare) && p(refereeDiscretionShare) && dangerousImpulseNs >= 0, "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
         req(p(penaltyAwardShare), "penalty award share");
         return this;

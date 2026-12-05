@@ -284,24 +284,6 @@
     "notes": "A goal-line handball in a Scottish Cup match on 20 December 1890 is cited as one incident that lent support to the penalty-kick proposal. Match not identified by the page."
   },
   {
-    "id": "ifab-1891-penalty-area-markings",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1891-06-02",
-    "effective": "1891-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.ifab-1891-penalty-area-markings",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ],
-    "notes": "1891 amendments also introduced the pitch markings (goal area, penalty area, centre spot and circle). Announced at the same IFAB meeting as the penalty (2 June 1891, per the Penalty kick page); effective 1891-92. Outside the Jun 1890-May 1891 window but listed so nothing is announced early."
-  },
-  {
     "id": "press-1891-first-penalty-airdrie-charity-cup",
     "kind": "rule",
     "authority": "press",
@@ -9775,58 +9757,6 @@
       "https://en.wikipedia.org/wiki/Bohemian_F.C."
     ],
     "notes": "Dalymount Park, Dublin, officially opened on 7 September 1901 with Bohemians 4-2 Shelbourne before about 3,000 (Harold Sloan scored the first goal). Outside the 1888-1900 window; kept as a note for the next batch."
-  },
-  {
-    "id": "ifab-1892-penalty-kicker-no-second-touch",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1892-06-13",
-    "effective": "1892-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.ifab-1892-penalty-kicker-no-second-touch"
-    },
-    "confidence": "verified",
-    "sources": [
-      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/",
-      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
-    ],
-    "notes": "Law 14: the kicker may not touch the ball again until another player has played it (proposal by the SFA). Wikipedia adds that time may be extended so a penalty can be taken. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention. No era parameter for penalty-kick detail; effects empty."
-  },
-  {
-    "id": "ifab-1892-dangerous-play-defined",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1892-06-13",
-    "effective": "1892-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.ifab-1892-dangerous-play-defined"
-    },
-    "confidence": "verified",
-    "sources": [
-      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/"
-    ],
-    "notes": "Playing in a dangerous manner is defined (any play likely to cause injury is a foul) and deliberately turning an opponent's back is prohibited. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention. Effects empty: no foul-severity parameter exists."
-  },
-  {
-    "id": "ifab-1893-penalty-for-pushing",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1893-06-01",
-    "effective": "1893-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.ifab-1893-penalty-for-pushing"
-    },
-    "confidence": "verified",
-    "sources": [
-      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
-    ],
-    "notes": "Pushing an opponent inside the penalty area is added to the offences punished by a penalty kick (proposal by the FA). Day of the 1893 meeting not found; 1 June follows core's convention."
   },
   {
     "id": "ifab-1895-referee-full-power",
