@@ -190,7 +190,7 @@ public final class ForeignLeagues {
         List<Result> out = new ArrayList<>();
         for (int y : yearsOn(to, seed)) {
             for (Result r : season(seed, y).matches()) {
-                if (r.date().isAfter(from) && !r.date().isAfter(to)) {
+                if (!r.date().isBefore(from) && r.date().isBefore(to)) { // the paper's week: [from, to), as WeeklyPaper's other sections
                     out.add(r);
                 }
             }
@@ -202,7 +202,7 @@ public final class ForeignLeagues {
     public static Season endedBetween(long seed, LocalDate from, LocalDate to) {
         for (int y : yearsOn(to, seed)) {
             Season s = season(seed, y);
-            if (!s.matches().isEmpty() && s.closing().isAfter(from) && !s.closing().isAfter(to)) {
+            if (!s.matches().isEmpty() && !s.closing().isBefore(from) && s.closing().isBefore(to)) {
                 return s;
             }
         }
