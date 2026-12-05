@@ -886,6 +886,10 @@ public class SaveGame implements Serializable {
 
     /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
     private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
+    /** CAREER-12: a succession the player has been offered and has not answered (engine/jobs/Succession). Optional. */
+    private com.rndmodgames.futtoboru.data.jobs.SuccessionOffer succession;
+    /** CAREER-12: the men the player was before the present one (oldest first), as they left. Optional. */
+    private List<com.rndmodgames.futtoboru.data.jobs.Predecessor> predecessors = new ArrayList<>();
 
     /** TAC-07: each club's cohesion matrix, packed, by club id (engine/team/Cohesion). Optional in saves, no bump. */
     private java.util.Map<String, String> cohesion = new java.util.TreeMap<>();
@@ -921,6 +925,21 @@ public class SaveGame implements Serializable {
     }
 
     /** @return the recent secretaries' moves between clubs (never null) */
+    public com.rndmodgames.futtoboru.data.jobs.SuccessionOffer getSuccession() {
+        return succession;
+    }
+
+    public void setSuccession(com.rndmodgames.futtoboru.data.jobs.SuccessionOffer succession) {
+        this.succession = succession;
+    }
+
+    public List<com.rndmodgames.futtoboru.data.jobs.Predecessor> getPredecessors() {
+        if (predecessors == null) {
+            predecessors = new ArrayList<>();
+        }
+        return predecessors;
+    }
+
     public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
         if (secretaryMoves == null) {
             secretaryMoves = new ArrayList<>();
