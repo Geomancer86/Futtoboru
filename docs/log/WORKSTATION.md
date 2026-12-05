@@ -1396,3 +1396,4 @@
 - 2026-12-05 · CLAIM (research) · R-774 Argentina 1894-96 structure.
 - 2026-12-05 · MERGE (research) · R-774 @ 083be19d · Argentina 1894-96 season and history files (staging-only, D43) (validate 0 errors); branch deleted (D49).
 - 2026-12-05 · CLAIM (research) · R-775 Argentina 1897-1900 structure.
+- 2026-12-05 · MERGE (research) · R-775 · Argentina 1897-1900 season and history files; 1899 goals left unchosen (no whole-table agreement) (validate 0 errors); branch deleted (D49).

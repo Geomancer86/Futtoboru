@@ -9,13 +9,13 @@
       "lomas-athletic",
       "lanus-athletic-club"
     ],
-    "summary": "Final 1899 table as printed by RSSSF (second printed version; position, club, played-won-drawn-lost, goals, points): 1 belgrano-athletic-club 6-5-1-0 8:2 11; 2 lobos-athletic-club 6-4-1-1 4:2 9; 3 lomas-athletic 6-1-1-4 2:8 3; 4 lanus-athletic-club 6-0-1-5 1:3 1. Champions: Belgrano Athletic, confirmed 9 September (0-0 v Lobos at English High School); en Wikipedia: its first title, top scorer Percy Hooton (Belgrano), 3 goals.",
+    "summary": "Final 1899 table (position, club, played-won-drawn-lost, points as printed; goals differ between the printed versions): 1 belgrano-athletic-club 6-5-1-0 11; 2 lobos-athletic-club 6-4-1-1 9; 3 lomas-athletic 6-1-1-4 3; 4 lanus-athletic-club 6-0-1-5 1. Goals: RSSSF version A Belgrano 10:2, Lobos 4:2, Lomas 2:8, Lanus 1:5 (balances 17:17); RSSSF version B Belgrano 8:2, Lobos 4:2, Lomas 2:8, Lanus 1:3 (balances 15:15); en Wikipedia Belgrano 10:2, Lanus 1:3 (matches neither version whole). No version chosen. Champions: Belgrano Athletic, confirmed 9 September (0-0 v Lobos at English High School); en Wikipedia: its first title, top scorer Percy Hooton (Belgrano), 3 goals.",
     "confidence": "medium",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1899.html",
       "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Source conflict kept: RSSSF prints two versions of the table differing only in goals (first version Belgrano 10:2, Lanus 1:5; second Belgrano 8:2, Lanus 1:3); en Wikipedia prints Belgrano 10:2 and Lanus 1:3. en Wikipedia says Lanus completed only two games, the other four being awarded. Reference only (D17)."
+    "notes": "Source conflict kept: RSSSF prints two versions of the table differing only in goals (first version Belgrano 10:2, Lanus 1:5; second Belgrano 8:2, Lanus 1:3); en Wikipedia prints Belgrano 10:2 and Lanus 1:3. en Wikipedia says Lanus completed only two games, the other four being awarded. Reference only (D17). PM 2026-12-05: no goals version chosen — each RSSSF version balances on its own and en Wikipedia matches neither whole, so no two sources agree on a whole table (R-471 rule); the lane had used version B."
   },
   {
     "id": "history-1899-belgrano-champion",
