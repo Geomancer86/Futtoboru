@@ -140,9 +140,22 @@ public final class CommitteeManager {
             c.setSecretaryId(holder);
             c.setSecretarySince(holder != null ? today : null);
             // CAREER-07: the player's background is the committee's first impression of him
-            Person owner = game.getOwner();
-            boolean him = holder != null && owner != null && holder.equals(owner.getId());
-            c.setConfidence(clamp(START_CONFIDENCE + (him ? Backgrounds.of(owner).committee() : 0)));
+            // (CAREER-07, D31: the same for an AI club's secretary)
+            Person man = null;
+            if (holder != null) {
+                Person owner = game.getOwner();
+                if (owner != null && holder.equals(owner.getId())) {
+                    man = owner;
+                } else {
+                    for (Person p : game.getAllPersons()) {
+                        if (holder.equals(p.getId())) {
+                            man = p;
+                            break;
+                        }
+                    }
+                }
+            }
+            c.setConfidence(clamp(START_CONFIDENCE + (man != null ? Backgrounds.of(man).committee() : 0)));
             c.setWarnings(0);
             c.setLastWarning(null);
         }

@@ -147,4 +147,20 @@ class BackgroundsTests extends BaseTest {
         StaffRoles.judgementOf(trainer, Profession.TRAINER, List.of(), root);
         assertNull(trainer.getBackgroundId());
     }
+
+    @Test
+    void anAiSecretaryStartsWithHisBackgroundsFame() {
+        for (long id = 1; id <= 60; id++) {
+            Person p = new Person();
+            p.setId(id);
+            StaffRoles.judgementOf(p, Profession.SECRETARY, List.of(), RandomSource.seeded(1888));
+            assertEquals(50 + Backgrounds.of(p).fame(), p.getReputation(), p.getBackgroundId());
+        }
+        Person high = new Person();
+        high.setId(7L);
+        high.setReputation(99);
+        high.setBackgroundId(null);
+        StaffRoles.judgementOf(high, Profession.SECRETARY, List.of(), RandomSource.seeded(1888));
+        assertTrue(high.getReputation() <= 100);
+    }
 }

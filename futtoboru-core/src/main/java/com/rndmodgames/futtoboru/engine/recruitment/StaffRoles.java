@@ -250,6 +250,9 @@ public final class StaffRoles {
         }
         if (person.getBackgroundId() == null) {
             person.setBackgroundId(Backgrounds.draw(root.fork("background:" + person.getId())));
+            // D31: his fame moves by the background's delta, as the player's does (clamped 0..100)
+            int fame = person.getReputation() + Backgrounds.of(person).fame();
+            person.setReputation(Math.max(0, Math.min(100, fame)));
         }
         return Backgrounds.apply(base, Backgrounds.of(person));
     }
