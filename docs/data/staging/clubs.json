@@ -82907,5 +82907,25 @@
       "https://www.rsssf.org/tablesu/uruhist.html"
     ],
     "notes": "R-833: Montevideo club promoted to the Primera for 1920; 7th of 12 in 1920 (8-3-11, 32-49, 19 pts). Name as printed (RSSSF and es Wikipedia \"Uruguay Onward\"); founding data not read."
+  },
+  {
+    "id": "general-mitre-buenos-aires",
+    "name": "General Mitre",
+    "fullName": "General Mitre",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ],
+    "notes": "R-832: Asociacion Amateurs 1921, disbanded after 17 matches (RSSSF note: General Mitre was disbanded after having played 17 matches); its matches are printed annulled. Town, founding and full name not researched."
+  },
+  {
+    "id": "platense-ii-buenos-aires",
+    "name": "Platense II",
+    "fullName": "Platense II",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ],
+    "notes": "R-832: AAF Copa Campeonato 1922 (last of 17, 9 points) per RSSSF \"Platense II\"; the AAF 1921 rows without a table row print \"Platense\". Whether it is the club platense is not stated on the page and not decided here."
   }
 ]

@@ -14,3 +14,8 @@ NOT DONE (time): 1922 Asociacion Amateurs (21 clubs, 57 rounds), and 1923, 1924,
 - Mapping: Sportivo Almagro = hispano-argentino (as R-828); Estudiantes BA = estudiantes-buenos-aires (not merged with estudiantes-c-buenos-aires, 1920); Platense in the AAF 1921 = platense; El Porvenir = club-el-porvenir; "Platense II" (AAF 1922) = new record, identity with platense not decided. New clubs: general-mitre-buenos-aires, platense-ii-buenos-aires.
 - The RSSSF match lists are incomplete or the page text came through the fetch tool partly; the tables match the rows, so no rows were added from a table.
 - Undated rows: none (every round prints a date; the round 25 AAF 1921 line was printed on 16 Dec).
+
+## Fold (R-832, 2026-12-05)
+- `incoming/R-832/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1760,5 +1760,71 @@
       "https://1891.uy/campeonatos/1/1920/partidos"
     ],
     "kind": "conflict"
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-del-plata",
+      "nueva-chicago",
+      "club-el-porvenir",
+      "sportivo-del-norte",
+      "estudiantes-la-plata",
+      "porteno-athletic-club"
+    ],
+    "reason": "AAF Copa Campeonato 1921. The printed match list gives Del Plata 0-0 Nueva Chicago (round 1, 3 April) and Nueva Chicago 1-1 Del Plata (round 11); with both rows the computed row of each club has one game and one draw more (19 games, 4 and 8 draws, 20 points) than the printed table (18 games, 3 and 7 draws, 19 points); goals agree. Which row the table leaves out is not printed; both stay as rows with their printed score. Platense (7 annulled rows without goals, the association did not count them) is not in the table. Sportivo del Norte v Del Plata (9 June, suspended at 65) is a row without goals, continued on 25 December (that match is the 25 December row 1-2); the table adds up. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-el-porvenir, sportivo-del-norte, estudiantes-la-plata, porteno-athletic-club.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "quilmes-cricket-club",
+      "club-atletico-defensores-de-belgrano",
+      "san-lorenzo-de-almagro",
+      "banfield-athletic-club",
+      "barracas-central",
+      "estudiantil-porteno"
+    ],
+    "reason": "Asociacion Amateurs 1921. Round 44 prints both Independiente 3-0 Quilmes (11 December) and Independiente wp-lp Quilmes [Quilmes withdrew] (award, no score). Both are rows; with both, Independiente has 39 games, 23 wins, 65 GF, 55 points and Quilmes 39 games, 22 losses, 68 GA against the printed 38 games, 22 wins, 62 GF, 53 points and 21 losses, 65 GA: the printed table does not count the 3-0 row. Not decided which of the two rows is the played match. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-atletico-defensores-de-belgrano, san-lorenzo-de-almagro, banfield-athletic-club, barracas-central, estudiantil-porteno.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1921",
+    "competition": "argentine-aam-primera-division",
+    "clubs": [
+      "club-atletico-atlanta",
+      "ferro-carril-oeste"
+    ],
+    "reason": "Asociacion Amateurs 1921. The printed table has Ferro Carril Oeste GF 22 and Atlanta GA 44; the match list rows sum to GF 21 and GA 43 (Atlanta 2-0 Ferro Carril Oeste on 24 July is the only match of the pair with a goal for Ferro in the table). Either the printed score or the table has a goal wrong; the row keeps the printed score, not taken from the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg21.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1922",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-huracan",
+      "club-atletico-alvear",
+      "club-atletico-del-plata",
+      "club-progresista",
+      "nueva-chicago",
+      "sportivo-del-norte",
+      "sportivo-barracas"
+    ],
+    "reason": "AAF Copa Campeonato 1922. Two suspended matches decided on points are rows without goals: Huracan 1-1 Alvear (8 December, suspended at 74, Huracan won points) and Del Plata 1-0 Progresista (8 October, suspended at 79, continued on 14 January 1923 and then Del Plata wp-lp Progresista, Progresista withdrew). The printed table counts their goals in addition to the awards (Huracan GF 37 GA 8 against 36 and 7 computed, Alvear GF 30 GA 17 against 29 and 16, Del Plata GF 27 against 26, Progresista GA 32 against 31); games, W-D-L and points all equal the rows. The printed scores are not taken into the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: nueva-chicago, sportivo-del-norte, sportivo-barracas.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg22.html"
+    ]
   }
 ]
