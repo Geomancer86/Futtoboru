@@ -171,7 +171,25 @@ public final class Leagues {
         if (league == null || isFootballLeague(game, league)) {
             return 1;
         }
-        return league.getLevel() != null ? league.getLevel() : 2;
+        if (league.getLevel() != null) {
+            return league.getLevel();
+        }
+        Integer data = dataLevel(dataIdOf(game, league)); // FIX-DIV3: a save made before levels came from data
+        return data != null ? data : 2;
+    }
+
+    /**
+     * FIX-DIV3: the level a Football League competition's record declares ({@code level}, authority
+     * {@code football-league}: the Third Division sections 3), or null. Other authorities' leagues (the Scottish
+     * League's level 1 is the top of its own pyramid) give null, so who may apply to which league stays as it was.
+     */
+    public static Integer dataLevel(String dataId) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (db == null || dataId == null || FOOTBALL_LEAGUE.equals(dataId)
+                || !FOOTBALL_LEAGUE.equals(db.getCompetitionAuthority(dataId)) || db.getGameData() == null) {
+            return null;
+        }
+        return db.getGameData().competitionLevel(dataId);
     }
 
     /**

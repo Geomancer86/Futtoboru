@@ -1399,8 +1399,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1920-06-01",
-    "effective": "1920-09-01",
-    "dateCertainty": "year",
+    "effective": "1920-08-28",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.offsideFromThrowIn",
@@ -1416,16 +1416,18 @@
     "pressure": "scoring",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Manchester_City_F.C._season"
+    ],
+    "notes": "FIX-DIV3: in force from the first League Saturday of 1920-21, 28 August 1920 (the club season pages date the first League matches that day, e.g. Liverpool v Manchester City); it was 1 September, so the opening day ran the old law."
   },
   {
     "id": "league-1920-third-division",
     "kind": "authority",
     "authority": "football-league",
     "announced": "1920-06-01",
-    "effective": "1920-09-01",
-    "dateCertainty": "year",
+    "effective": "1920-08-28",
+    "dateCertainty": "day",
     "scope": {
       "competitions": [
         "football-league"
@@ -1436,6 +1438,11 @@
         "param": "league.divisions",
         "op": "set",
         "value": 3
+      },
+      {
+        "param": "league.secondDivisionReElection",
+        "op": "set",
+        "value": 0
       }
     ],
     "message": {
@@ -1446,8 +1453,11 @@
     "pressure": "league-size",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/English_Football_League"
-    ]
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "FIX-DIV3: from the first League Saturday of 1920-21 (28 August 1920). From then the Second Division's bottom clubs no longer seek re-election (secondDivisionReElection 0): its bottom club went down to the Third Division after 1920-21 (Stockport County) and its bottom two to the Third Division North or South from 1921-22, while each Third section's champion went up and its bottom two sought re-election (the season pages' tables); the moves are coded in ThirdDivision (one down per section's champion up)."
   },
   {
     "id": "league-1920-maximum-wage-nine",
@@ -1543,8 +1553,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1924-06-01",
-    "effective": "1924-09-01",
-    "dateCertainty": "year",
+    "effective": "1924-08-30",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.goalFromCorner",
@@ -1560,8 +1570,10 @@
     "pressure": "scoring",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Manchester_City_F.C._season"
+    ],
+    "notes": "FIX-DIV3: in force from the first League Saturday of 1924-25, 30 August 1924 (the club season pages date the first League matches that day, e.g. Bury v Manchester City); it was 1 September, so the opening day ran the old law."
   },
   {
     "id": "press-1925-dassler-studs",
