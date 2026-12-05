@@ -1,0 +1,63 @@
+{
+  "id": "1906",
+  "name": "1906 Season",
+  "description": "Staged pack for the 1906 season (calendar-year season): the first Campeonato Carioca, run by the Liga Metropolitana de Football (rules and reference; start state stays 1888-89).",
+  "start": "1906-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+    "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+    "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-1906",
+      "competition": "campeonato-carioca",
+      "name": "1906 Campeonato Carioca",
+      "participants": [
+        "fluminense-football-club",
+        "paysandu-cricket-club",
+        "rio-cricket-and-athletic-association",
+        "botafogo-football-club",
+        "bangu-athletic-club",
+        "football-and-athletic-club-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+        "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
+      ],
+      "notes": "Six first-division clubs (RSSSF Brazil; pt Wikipedia spells Paysandu as 'Paissandu'). Double round-robin, ten matches each, 3 May to 28 October 1906 (30 matches), organised by the Liga Metropolitana de Football. Points 2 a win (implied by the printed table). Three matches were walkovers (RSSSF: Rio Cricket v Paysandu 17 June, Paysandu v Bangu 16 September, Football and Athletic v Rio Cricket 28 October); they are rows without goals. The relegation play-off of 4 November (Football and Athletic 5-2 Riachuelo, the second-level champion) is a 31st row, outside the printed table. The 14 October decider (Rio Cricket 1-4 Fluminense) was played at Niteroi. The RSSSF page was read through a summariser; pt Wikipedia agrees on the four matches it lists. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-03",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "notes": "First match printed 3 May 1906 (Paysandu 1-7 Fluminense). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "10-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "notes": "Last league match printed 28 October 1906 (a walkover); the relegation play-off was 4 November. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+          "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
+    }
+  ]
+}
