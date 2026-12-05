@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912,1,lima-cricket-and-football-club,,,,,,,12,champions on head-to-head record (level on points with Association FBC),SRC:https://www.rsssf.org/tablesp/peru1912.html;es Wikipedia 12
+1912,2,association-fbc-lima,,,,,,,12,level on points; runners-up on head-to-head,SRC:https://www.rsssf.org/tablesp/peru1912.html
+1912,3,jorge-chavez-lima,,,,,,,9,,SRC:https://www.rsssf.org/tablesp/peru1912.html
+1912,4,alianza-lima,,,,,,,9,"printed ""Sport Alianza""",SRC:https://www.rsssf.org/tablesp/peru1912.html
+1912,5,sport-inca-lima,,,,,,,7,,SRC:https://www.rsssf.org/tablesp/peru1912.html;es Wikipedia prints Sport Inca 4 and Miraflores 7 (swapped; the RSSSF order agrees with the printed rows)
+1912,6,miraflores-sporting-lima,,,,,,,4,relegated,SRC:https://www.rsssf.org/tablesp/peru1912.html;es Wikipedia prints 7
+1912,7,sport-vitarte-lima,,,,,,,3,relegated,SRC:https://www.rsssf.org/tablesp/peru1912.html
+1912,8,escuela-militar-de-chorrillos-lima,,,,,,,,withdrew halfway through the season (RSSSF: last with a single point); listed without points,"SRC:https://www.rsssf.org/tablesp/peru1912.html;es Wikipedia ""Retirado"""
