@@ -1230,3 +1230,14 @@
 - 2026-12-04 21:00 · MERGE · S2-HOLIDAY + S2-SHAKE @ 46946548 · Options > Holiday... (committee runs the club to a date, summary letter, autosave); SavedGameThroughRolloverTest (slow): a season-1 save plays through the 1889 rollover, nothing broke; holiday letter fixes (final table, dated title). Producer weekend playtest starts season 2 from two saves made from the sitting-3 save. Branches deleted.
 - 2026-12-04 21:20 · DECISION · producer: season 2 must be picked on New Game like season 1 (the holiday saves were not what was asked). 1889-90 start season with two starts: fresh (real 1889-90 world) and "Carry on my 1888-89 career" from a season-1 save (SEASON_PACKS D-2 B for 1889-90)
 - 2026-12-04 21:20 · CLAIM · START-89, CARRY-89
+- 2026-12-05 · FIX · S2-HOLIDAY Spanish fragments (sp_sp, sp_la) to usted; Jenkins DEV #429 red on SpanishRegisterTest, fixed inline (text only).
+- 2026-12-04 · MERGE · FIX-SOAK2 @ 46d69212c · SoakTests: a charity cup still within its own edition (runs to early May) is not yet required to have a winner at the 28 Apr season check; one stuck past its end date still fails Branch deleted (D49).
+
+- 2026-12-04 · MERGE · CAREER-DIFF @ 7e5b7188 · docs/design/DIFFICULTY.md. Branch deleted.
+- 2026-12-04 · MERGE · GATE-GEN @ d16ebdc3 (research, fast-forward of the 2 rebased commits) · generated men/births/ratings/positions + 11-man top-up count at L1/L2, gen_fill.py, rule-in-force admission. Pilot still level none: core participants (promotion), 1 pack-ready blocker, capacity, economy, rule effects. Branch deleted.
+- 2026-12-04 · MERGE · CAREER-02 @ d69c64a5 + CAREER-03 @ ab3e3a91 · fame log + why lines, SAVE_VERSION 7 backfill; approaches + offer letters, AI poaching. Branches deleted.
+- 2026-12-04 · DECISION · D67 difficulty (all recommended), generated capacity + inherited/generated money at L1/L2, research to the next pack's start season
+- 2026-12-04 · CLAIM · GATE-GEN2 (D67)
+- 2026-12-04 · NOTE · CAREER-02/03 merge: local fast tier 3316, 1 fail (TacticSaveTests saveVersion 6 -> 7, fixed)
+- 2026-12-04 · CLAIM · DIFF-01, CAREER-06
+- 2026-12-04 21:25 · NOTE · START-89 (WS) overlaps b3/START-1892 (data-driven start-season list + later-season world builder): START-89 keeps NewCareerBuilder/NewGameClubs changes generic (startSeasons from pack.json, no 1889 name match) so either lands first and the other rebases; B3 please say in your log if START-1892 is close to merging

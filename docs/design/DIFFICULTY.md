@@ -213,6 +213,8 @@ need not abandon a career; the tag keeps the easiest level ever played). RPG pic
 
 ## 6. Build cards (45-minute lanes) and open questions
 
+**Answered (D67, producer 2026-12-04):** all nine open questions as recommended.
+
 | Card | What | Size | Needs |
 |---|---|---|---|
 | DIFF-01 | `system/newgame/Difficulty` + `DifficultyMods` (data file, placeholders), save keys, `nonDefault` badge, New Career row, World mirror; inert. Tests: round-trip, Normal leaves no mark, headless layout | S | — |

@@ -9,8 +9,6 @@ import java.util.List;
 import java.util.Locale;
 
 import com.badlogic.gdx.Game;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -42,6 +40,11 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class JobOfferScreenTable extends VisTable {
 
     private static final int COLUMNS = 6;
+    /** CAREER-03: widget names (headless tests find the answers by them) */
+    public static final String NAME_ACCEPT = "offer.accept";
+    public static final String NAME_DECLINE = "offer.decline";
+    public static final String NAME_TIME = "offer.askTime";
+    public static final String NAME_WHY = "offer.why";
     static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("dd MMM yyyy", Locale.ENGLISH);
 
     Game game;
@@ -121,11 +124,25 @@ public class JobOfferScreenTable extends VisTable {
                     offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
                             : LanguageModLoader.getValue("not_available"));
 
+            if (offer.isApproach()) {
+                // CAREER-03: the club wrote to him; they say why
+                card.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)
+                        .left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                VisLabel why = Cards.prose(JobManager.approachWhy(offer), "text.primary");
+                why.setName(NAME_WHY);
+                card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+            }
             VisTable buttonsTable = new VisTable(true);
-            buttonsTable.add(button("jobs_reject", null, () -> {
+            buttonsTable.add(button(offer.isApproach() ? "approach_decline" : "jobs_reject", null, () -> {
                 jobManager.rejectOffer(offer);
                 updateDynamicComponents();
-            }));
+            }, NAME_DECLINE));
+            if (offer.isApproach() && !offer.isTimeAsked()) {
+                buttonsTable.add(button("approach_ask_time", null, () -> {
+                    jobManager.askForTime(offer);
+                    updateDynamicComponents();
+                }, NAME_TIME));
+            }
             if (offer.canNegotiate(gameDate)) {
                 buttonsTable.add(button("jobs_negotiate", null, () -> {
                     if (menuManager != null) {
@@ -134,7 +151,7 @@ public class JobOfferScreenTable extends VisTable {
                     }
                 }));
             }
-            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"),() -> accept(offer, club, profession)));
+            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"), () -> accept(offer, club, profession), NAME_ACCEPT));
             card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm")).row();
 
             offersListTable.row();
@@ -160,17 +177,20 @@ public class JobOfferScreenTable extends VisTable {
 
     /** a button; {@code style} "blue" for the primary action (the walker gives it the theme's primary face) */
     private VisTextButton button(String labelKey, String style, Runnable action) {
+        return button(labelKey, style, action, null);
+    }
+
+    private VisTextButton button(String labelKey, String style, Runnable action, String name) {
         VisTextButton button = style == null ? new VisTextButton(LanguageModLoader.getValue(labelKey))
                 : new VisTextButton(LanguageModLoader.getValue(labelKey), style);
-        button.addCaptureListener(new InputListener() {
+        if (name != null) {
+            button.setName(name);
+        }
+        // one answer per click (D46: the change event is what keyboard and headless tests fire)
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int b) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int b) {
-                if (button.isPressed() && jobManager != null) {
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (jobManager != null) {
                     action.run();
                 }
             }

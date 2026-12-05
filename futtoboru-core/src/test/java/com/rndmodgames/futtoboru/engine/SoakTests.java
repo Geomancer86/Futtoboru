@@ -211,6 +211,13 @@ class SoakTests extends BaseTest {
                 continue;
             }
             CompetitionEdition edition = cup.getEditions().get(index);
+            // CHARITY-01: a charity cup opens in April and runs on past the season's end (4 rounds and a replay reach
+            // into May), so it is held to a winner only once its own last day (the edition's end date) has passed
+            if (edition.getChampionsId() == null && com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)
+                    && edition.getEndDate() != null && game.getGameDate() != null
+                    && edition.getEndDate().isAfter(game.getGameDate())) {
+                continue;
+            }
             assertNotNull(edition.getChampionsId(), where + " " + cup.getName() + ": cup winner");
             assertNotNull(edition.getRunnersUpId(), where + " " + cup.getName() + ": cup runner-up");
             cups++;

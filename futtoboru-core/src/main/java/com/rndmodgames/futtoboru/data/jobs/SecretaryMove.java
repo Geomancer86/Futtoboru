@@ -16,6 +16,16 @@ public class SecretaryMove implements Serializable {
     private Long person;
     private Long fromClub;
     private Long toClub;
+    /** CAREER-03: the club approached him (he did not apply) */
+    private boolean approached;
+
+    public boolean isApproached() {
+        return approached;
+    }
+
+    public void setApproached(boolean approached) {
+        this.approached = approached;
+    }
 
     public SecretaryMove() {
     }

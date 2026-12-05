@@ -39,6 +39,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class PersonDetailsScreenTable extends VisTable {
 
+    /** CAREER-02: lines of why his name moved shown on the page */
+    private static final int FAME_LINES = 3;
     private static final Set<GameScreenId> NO_LINK = Set.of(GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY);
 
     private final Game game;
@@ -151,7 +153,14 @@ public class PersonDetailsScreenTable extends VisTable {
         // STARS-01 (D46): his name in the game as a word and stars, the figure only with "Show figures" on
         Cards.pair(card, LanguageModLoader.getValue("pd_reputation"), com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                 LanguageModLoader.getValue(ManagerDetailsData.reputationKey(d.reputation)),
-                ManagerDetailsData.reputationStars(d.reputation), GameFormat.integer(d.reputation), false));
+                ManagerDetailsData.reputationStars(d.reputation,
+                        p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
+                GameFormat.integer(d.reputation), false));
+        // CAREER-02: why it moved, the last three lines (words only)
+        for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
+            Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);
+            card.row();
+        }
         return card;
     }
 

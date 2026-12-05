@@ -56,6 +56,12 @@ public class Person implements Serializable {
      * Default: 50 (neutral)
      */
     private Integer reputation = 50;
+
+    /**
+     * CAREER-02: why his standing moved, the last lines (one per season or event, "year;change;reason,reason");
+     * optional in saves (null reads as empty); see {@code engine/jobs/FameLog}.
+     */
+    private List<String> fameLog;
     
     /**
      * Job Applications (v1.0)
@@ -206,6 +212,17 @@ public class Person implements Serializable {
 
     public void setReputation(Integer reputation) {
         this.reputation = reputation;
+    }
+
+    public List<String> getFameLog() {
+        if (fameLog == null) {
+            fameLog = new ArrayList<>();
+        }
+        return fameLog;
+    }
+
+    public void setFameLog(List<String> fameLog) {
+        this.fameLog = fameLog;
     }
 
     public List<Long> getActiveApplicationIds() {

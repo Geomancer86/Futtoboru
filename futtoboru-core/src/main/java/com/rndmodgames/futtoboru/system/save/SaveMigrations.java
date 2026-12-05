@@ -39,6 +39,8 @@ public final class SaveMigrations {
         // SAVE-RED: v4 -> v5 changes no field; the load switches a v4 career to the ECS engine (EngineSwitch)
         STEPS.put(4, UnaryOperator.identity());
         STEPS.put(5, SaveMigrations::addTactics);
+        // CAREER-02: v6 -> v7 adds the optional Person.fameLog; the fame backfill runs after the load (SaveCodec)
+        STEPS.put(6, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

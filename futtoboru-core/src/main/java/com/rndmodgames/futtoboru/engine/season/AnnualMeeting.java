@@ -333,6 +333,12 @@ public final class AnnualMeeting {
                     CommitteeManager.dismissAtMeeting(game, club, committee, now, app.getClubStaffManager());
                 }
             }
+            if (r.isReengaged() && committee.getSecretaryId() != null
+                    && !CommitteeManager.newMan(committee, now)) {
+                // CAREER-02: the committee keeping its secretary is a mark in his favour (player and AI alike)
+                com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.reelected(
+                        CommitteeManager.person(game, committee.getSecretaryId()), CommitteeManager.footballYear(now));
+            }
             game.getAnnualMeetings().add(r);
             made.add(r);
             if (ours) {
