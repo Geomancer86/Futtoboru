@@ -38795,7 +38795,7 @@
   },
   {
     "id": "ifab-1925-offside-two-staged-notes",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1925-06-08",
     "effective": "1925-09-01",
@@ -38815,7 +38815,7 @@
       "https://en.wikipedia.org/wiki/Offside_(association_football)",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ],
-    "notes": "Detail for core event ifab-1925-offside-two (rules.offsideOpponents = 2, effective 1 September 1925; this staged event has no effects, news and context only). The Scottish FA had proposed the two-defender offside law repeatedly since 1893 and IFAB rejected it each time. The English FA tested it in a trial at Highbury on 30 March 1925 (second half), considered it at its annual meeting on 8 June 1925 where it was approved by a large majority, and IFAB adopted it at a meeting later that month (exact day not on the page read). Referees were overwhelmingly opposed; opponents said it gave 'undue advantage to attackers'. Effects on the page: a more stretched game, longer balls instead of short passing and the development of the W-M formation; League goals rose from 4,700 in 1,848 games (1924-25) to 6,373 in the same number of games (1925-26). The page does not name Bill McCracken or Newcastle's offside trap as a cause (that account is not sourced here)."
+    "notes": "Detail for core event ifab-1925-offside-two (rules.offsideOpponents = 2, effective 1 September 1925; this staged event has no effects, news and context only). The Scottish FA had proposed the two-defender offside law repeatedly since 1893 and IFAB rejected it each time. The English FA tested it in a trial at Highbury on 30 March 1925 (second half), considered it at its annual meeting on 8 June 1925 where it was approved by a large majority, and IFAB adopted it at a meeting later that month (exact day not on the page read). Referees were overwhelmingly opposed; opponents said it gave 'undue advantage to attackers'. Effects on the page: a more stretched game, longer balls instead of short passing and the development of the W-M formation; League goals rose from 4,700 in 1,848 games (1924-25) to 6,373 in the same number of games (1925-26). The page does not name Bill McCracken or Newcastle's offside trap as a cause (that account is not sourced here). PM 2026-12-05 (D61 PM): relabelled rule -> authority (news only, no effects; the law itself is core ifab-1925-offside-two), as with press-1899."
   },
   {
     "id": "fa-1925-highbury-offside-trial",
