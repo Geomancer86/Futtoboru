@@ -7,3 +7,9 @@ Files: `results_<YYYY>_<country>.csv`, `league_table_<YYYY>_<country>.csv`, `tab
 - **1902 Sao Paulo**: 21 rows = 20 league + the 26 Oct title play-off (SPAC 2-1 Paulistano, noted, outside the table). 5 clubs reused (sao-paulo-athletic-club, clube-athletico-paulistano, mackenzie-college-sao-paulo, germania-sao-paulo, internacional-sao-paulo). Table equals the 20 rows for every club; exception filed for the play-off row only. New staged season.json (only squads.json existed).
 - **1906 Rio**: 31 rows = 30 league (27 scored + 3 walkovers without score) + 4 Nov relegation play-off v Riachuelo (riachuelo-rio). 6 clubs + Riachuelo reused. With the 3 walkover wins added W/D/L equal the printed table; GF/GA equal. Exception filed. New staged season.json.
 - No new club records needed; all ids exist in staging clubs.json.
+
+## Fold (R-814, 2026-12-05)
+- `incoming/R-814/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1902/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
