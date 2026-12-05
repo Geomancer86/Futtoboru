@@ -1,0 +1,62 @@
+[
+  {
+    "id": "eureka-buenos-aires",
+    "name": "Eureka",
+    "fullName": "Eureka",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ],
+    "notes": "R-828: AFA 1919 (one of the six clubs of the restarted championship, 5 games, 4th) per RSSSF 'Eureka' (Buenos Aires); no other record read. Town, founding and full name not researched."
+  },
+  {
+    "id": "atletico-estudiantes-buenos-aires",
+    "name": "Atletico Estudiantes",
+    "fullName": "Atletico Estudiantes",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html"
+    ],
+    "notes": "R-828: AFA 1919 first stage and Asociacion Amateurs 1919 (last of 14) per RSSSF 'Atletico Estudiantes' (Buenos Aires). Whether it is the same club as estudiantes-buenos-aires (Primera to 1918) or estudiantes-c-buenos-aires (1920) is not stated by RSSSF and is not decided here."
+  },
+  {
+    "id": "estudiantes-c-buenos-aires",
+    "name": "Estudiantes (C)",
+    "fullName": "Estudiantes (C)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: Asociacion Amateur 1920 (last of 19) per RSSSF 'Estudiantes (C)'; the bracket letter is not explained on the page. Whether it is atletico-estudiantes-buenos-aires (1919) is not stated and not decided here."
+  },
+  {
+    "id": "sportivo-buenos-aires",
+    "name": "Sportivo Buenos Aires",
+    "fullName": "Sportivo Buenos Aires",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: Asociacion Amateur 1920 (16th of 19) per RSSSF. Town, founding and full name not researched."
+  },
+  {
+    "id": "sportivo-del-norte",
+    "name": "Sportivo del Norte",
+    "fullName": "Sportivo del Norte",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: AFA Copa Campeonato 1920 (8th of 13) per RSSSF. Town, founding and full name not researched."
+  },
+  {
+    "id": "palermo-buenos-aires",
+    "name": "Palermo",
+    "fullName": "Palermo",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828: AFA Copa Campeonato 1920 (last of 13, disaffiliated during the season) per RSSSF 'Palermo', listed beside Sportivo Palermo. Whether it is palermo-athletic-club is not stated and not decided here."
+  }
+]

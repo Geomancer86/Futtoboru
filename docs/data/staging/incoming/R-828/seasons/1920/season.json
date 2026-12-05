@@ -1,0 +1,95 @@
+{
+  "id": "1920",
+  "name": "1920 Season",
+  "description": "Staged pack for the 1920 season (calendar-year season): the Argentine Primera Division (AFA and the dissident Asociacion Amateurs) (rules and reference; start state stays 1888-89).",
+  "start": "1920-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg20.html"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1920",
+      "competition": "argentine-primera-division",
+      "name": "1920 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "banfield-athletic-club",
+        "club-atletico-huracan",
+        "porteno-athletic-club",
+        "club-atletico-del-plata",
+        "sportivo-barracas",
+        "nueva-chicago",
+        "sportivo-del-norte",
+        "estudiantes-la-plata",
+        "sportivo-palermo-buenos-aires",
+        "club-atletico-lanus",
+        "hispano-argentino",
+        "palermo-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg20.html"
+      ],
+      "notes": "The AFA Copa Campeonato 1920 (RSSSF arg20.html): 13 clubs, 24 matches each; Boca Juniors champions with 43 points. Lanus, Sportivo Almagro and Palermo left the AFA during the season (the two first joined the Asociacion Amateur); the unplayed matches of those clubs were decided by point awarding, and some forfeits (Nueva Chicago, Estudiantes LP, Porteno) were awards too: all are rows without goals. Three matches are printed lp-lp (both clubs lost the points: Palermo v Lanus, Palermo v Sportivo Almagro, Sportivo Almagro v Lanus). Matches run to 9 January 1921. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1920",
+      "competition": "argentine-aam-primera-division",
+      "name": "1920 Argentine Asociacion Amateur Primera Division",
+      "participants": [
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "san-lorenzo-de-almagro",
+        "club-atletico-atlanta",
+        "gimnasia-y-esgrima-la-plata",
+        "velez-sarsfield",
+        "platense",
+        "club-atletico-independiente",
+        "club-atletico-san-isidro",
+        "quilmes-cricket-club",
+        "estudiantil-porteno",
+        "ferro-carril-oeste",
+        "club-atletico-defensores-de-belgrano",
+        "barracas-central",
+        "club-atletico-tigre",
+        "sportivo-buenos-aires",
+        "hispano-argentino",
+        "club-atletico-lanus",
+        "estudiantes-c-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg20.html"
+      ],
+      "notes": "The Asociacion Amateur Primera Division 1920 (RSSSF arg20.html, P. Wally): 19 clubs; River Plate champions with 56 points (two ahead of Racing Club). Lanus and Sportivo Almagro joined in round 22 from the AFA and played 17 matches. Matches run to 9 January 1921. Seven awards (Tigre, Sportivo Buenos Aires, San Isidro forfeits, Sportivo Almagro could not field a team, Estudiantil Porteno and others) are rows without goals. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg20.html",
+          "notes": "First match printed 1920-03-21 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-26",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg20.html",
+          "notes": "Last league match of the calendar year 1920-12-26; the printed matches run on to 1921-01-09 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg20.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some midweek and Saturday dates printed; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1920, every month in the start year (inverted)."
+    }
+  ]
+}

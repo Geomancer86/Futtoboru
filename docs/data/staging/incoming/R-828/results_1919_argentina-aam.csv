@@ -1,0 +1,93 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1919-09-28,club-atletico-atlanta,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste
+1919-09-28,atletico-estudiantes-buenos-aires,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-09-28,estudiantil-porteno,gimnasia-y-esgrima-la-plata,5,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-09-28,racing-club-avellaneda,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-09-28,club-atletico-san-isidro,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-09-28,sportivo-barracas,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,club-atletico-defensores-de-belgrano,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,club-atletico-independiente,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,river-plate-buenos-aires,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,san-lorenzo-de-almagro,atletico-estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-05,club-atletico-tigre,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,atletico-estudiantes-buenos-aires,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,platense,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,racing-club-avellaneda,sportivo-barracas,5,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,river-plate-buenos-aires,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,club-atletico-san-isidro,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,san-lorenzo-de-almagro,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-12,velez-sarsfield,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,club-atletico-atlanta,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste
+1919-10-19,atletico-estudiantes-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,club-atletico-defensores-de-belgrano,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,estudiantil-porteno,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,gimnasia-y-esgrima-la-plata,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,club-atletico-independiente,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-19,river-plate-buenos-aires,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-26,estudiantil-porteno,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-26,platense,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-26,racing-club-avellaneda,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-26,river-plate-buenos-aires,club-atletico-tigre,,,,"SRC:https://www.rsssf.org/tablesa/arg19.html;annulled (void when the championship was restarted on 19 Sep 1919); printed 1:1 (RSSSF); annulled and replayed on 7 December at River Plate, Tigre as home (RSSSF)"
+1919-10-26,club-atletico-san-isidro,atletico-estudiantes-buenos-aires,6,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-10-26,sportivo-barracas,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-01,atletico-estudiantes-buenos-aires,club-atletico-atlanta,0,5,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,estudiantil-porteno,club-atletico-san-isidro,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,racing-club-avellaneda,platense,4,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,san-lorenzo-de-almagro,river-plate-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,sportivo-barracas,club-atletico-independiente,3,4,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-02,velez-sarsfield,club-atletico-tigre,5,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-09,club-atletico-atlanta,club-atletico-defensores-de-belgrano,3,2,,"SRC:https://www.rsssf.org/tablesa/arg19.html;finished at 84 minutes, score stood on 22 November (RSSSF); at Ferro Carril Oeste"
+1919-11-09,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-09,club-atletico-independiente,estudiantil-porteno,6,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-09,platense,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-09,club-atletico-tigre,atletico-estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-09,river-plate-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-11,club-atletico-atlanta,velez-sarsfield,2,0,,"SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste; abandoned in 66 minutes, remaining 24 minutes on 6 January but Velez did not show up (RSSSF); printed score kept"
+1919-11-11,club-atletico-defensores-de-belgrano,san-lorenzo-de-almagro,3,1,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at half-time (45 minutes), remaining 45 minutes on 4 January but San Lorenzo did not show up (RSSSF); printed score kept"
+1919-11-11,gimnasia-y-esgrima-la-plata,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-11,river-plate-buenos-aires,club-atletico-independiente,0,0,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at 0-0 in 54 minutes at River Plate, annulled, replayed on 11 November at Independiente (RSSSF); printed result kept"
+1919-11-11,sportivo-barracas,estudiantil-porteno,0,4,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at 0-0 at half-time (45 minutes) at Barracas, annulled, replayed on 14 December at Estudiantil (RSSSF); printed result kept"
+1919-11-11,club-atletico-tigre,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-16,atletico-estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,,,,"SRC:https://www.rsssf.org/tablesa/arg19.html;awarded to club-atletico-defensores-de-belgrano (lp-wp as printed), no score (RSSSF); Estudiantes did not show up (RSSSF); Atletico Estudiantes lost the points (lp:wp as printed)"
+1919-11-16,estudiantil-porteno,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-16,club-atletico-san-isidro,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg19.html;awarded to river-plate-buenos-aires (lp-wp as printed), no score (RSSSF); not played, awarded on 29 December (RSSSF); San Isidro lost the points (lp:wp as printed)"
+1919-11-16,san-lorenzo-de-almagro,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-16,club-atletico-tigre,club-atletico-atlanta,0,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-16,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,san-lorenzo-de-almagro,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,racing-club-avellaneda,club-atletico-san-isidro,4,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,sportivo-barracas,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,platense,atletico-estudiantes-buenos-aires,8,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,club-atletico-atlanta,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste
+1919-11-23,club-atletico-defensores-de-belgrano,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-23,gimnasia-y-esgrima-la-plata,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-30,club-atletico-atlanta,racing-club-avellaneda,0,5,,"SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste; abandoned in 41 minutes, remaining 49 minutes on 4 January but Atlanta did not show up (RSSSF); printed score kept"
+1919-11-30,atletico-estudiantes-buenos-aires,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-11-30,platense,club-atletico-san-isidro,1,0,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned in 20 minutes at Platense, remaining 70 minutes on 14 December at San Isidro but San Isidro did not show up (RSSSF); printed score kept"
+1919-11-30,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,0,1,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at 1-1 at half-time (45 minutes) at River Plate, annulled, replayed on 30 November at Gimnasia (RSSSF); printed result kept"
+1919-11-30,san-lorenzo-de-almagro,club-atletico-tigre,2,1,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned in 50 minutes, score indirectly stood on 7 January (RSSSF)"
+1919-11-30,sportivo-barracas,club-atletico-defensores-de-belgrano,2,2,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at 0-0 at half-time, annulled, replayed on 7 December, abandoned again at 1-2 in 75 minutes, remaining 15 minutes on 6 January (RSSSF); printed result kept"
+1919-11-30,velez-sarsfield,estudiantil-porteno,3,2,,"SRC:https://www.rsssf.org/tablesa/arg19.html;abandoned at 0-0 at half-time (45 minutes) at Velez, annulled, replayed on 30 November at Estudiantil (RSSSF); printed result kept"
+1919-12-07,club-atletico-tigre,river-plate-buenos-aires,1,1,,"SRC:https://www.rsssf.org/tablesa/arg19.html;replay at River Plate with Tigre as home of the match annulled on 26 October; the replay score is not printed in the match list, 1-1 is the only score that makes the printed table add up (draw, one goal each for River Plate and Tigre)"
+1919-12-07,club-atletico-independiente,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-07,atletico-estudiantes-buenos-aires,estudiantil-porteno,0,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-07,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,0,3,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-07,platense,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-07,club-atletico-san-isidro,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-08,estudiantil-porteno,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-13,racing-club-avellaneda,atletico-estudiantes-buenos-aires,10,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-14,racing-club-avellaneda,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-14,club-atletico-independiente,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-14,river-plate-buenos-aires,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-14,san-lorenzo-de-almagro,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-21,velez-sarsfield,platense,5,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-21,club-atletico-defensores-de-belgrano,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-21,club-atletico-atlanta,club-atletico-san-isidro,8,2,,SRC:https://www.rsssf.org/tablesa/arg19.html;at Ferro Carril Oeste
+1919-12-21,sportivo-barracas,atletico-estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg19.html;finished at 75 minutes
+1919-12-21,racing-club-avellaneda,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-28,club-atletico-independiente,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-28,river-plate-buenos-aires,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919-12-28,club-atletico-san-isidro,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1920-01-03,velez-sarsfield,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg19.html;awarded to velez-sarsfield (wp-lp as printed), no score (RSSSF); Sportivo Barracas did not show up (RSSSF)"
