@@ -321,6 +321,7 @@ public class RetainedListScreenTable extends VisTable {
     /** An in-game link (INTERFACE_GUIDE): the man's player screen */
     private LinkLabel nameLink(Player p) {
         LinkLabel name = new LinkLabel(p.getPerson().getName() + " " + p.getPerson().getLastname());
+        name.setEllipsis(true); // UiFit shrinks the column on a small screen; the link still opens the man
         name.setListener(new LinkLabel.LinkLabelListener() {
             @Override
             public void clicked(String url) {

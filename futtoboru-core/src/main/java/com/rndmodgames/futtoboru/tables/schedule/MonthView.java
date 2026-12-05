@@ -298,18 +298,25 @@ final class MonthView {
         line.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
         boolean score = entry.match() != null && entry.played();
-        VisLabel label = new WrapLabel(score ? FriendlyArranger.fill(text("calendar_chip"), side(entry),
-                opponent(entry)) : shortText(entry), UiTheme.style("label.small"));
+        boolean fixture = entry.match() != null;
+        VisLabel label = new WrapLabel(fixture ? FriendlyArranger.fill(text("calendar_chip"), side(entry),
+                abbreviate(opponent(entry))) : shortText(entry), UiTheme.style("label.small"));
         label.setEllipsis(true);
         label.setAlignment(Align.left);
         label.setColor(lineColor(entry));
-        line.add(label).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+        VisTable body = new VisTable();
+        body.left();
+        body.add(label).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         if (score) {
+            body.row();
             VisLabel result = new WrapLabel(FriendlyArranger.fill(text("cal4_score"), entry.own(), entry.other(),
                     text(outcomeKey(entry.outcome()))), UiTheme.style("label.small"));
+            result.setEllipsis(true);
+            result.setAlignment(Align.left);
             result.setColor(lineColor(entry));
-            line.add(result).right().padLeft(UiTheme.space("xs"));
+            body.add(result).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         }
+        line.add(body).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         UiTooltips.tipText(line, longText(entry));
         if (entry.match() != null && onMatch != null) {
             line.setTouchable(Touchable.enabled);
@@ -322,6 +329,22 @@ final class MonthView {
             });
         }
         return line;
+    }
+
+    /** QOL2-FIX: a club in a day cell is its three-letter code: initials of a long name, else its first letters */
+    static String abbreviate(String name) {
+        String[] words = name.trim().split("\s+");
+        StringBuilder out = new StringBuilder();
+        if (words.length > 1) {
+            for (String word : words) {
+                if (!word.isEmpty() && out.length() < 3) {
+                    out.append(Character.toUpperCase(word.charAt(0)));
+                }
+            }
+        } else {
+            out.append(name.trim(), 0, Math.min(3, name.trim().length()));
+        }
+        return out.toString().toUpperCase();
     }
 
     private static String outcomeKey(CalendarData.Outcome outcome) {

@@ -94,6 +94,17 @@ final class CandidateHelp {
         return t;
     }
 
+    /** QOL2-U8: the coach lines only (our pick and the next step), the "what is this" text is behind the "?" */
+    static VisTable coach(List<Row> rows) {
+        Advice a = advise(rows);
+        VisTable t = new VisTable(true);
+        if (!a.adviceLine().isEmpty()) {
+            t.add(wrapped(a.adviceLine(), "state.positive")).left().width(UiTheme.size("text.wrap")).row();
+        }
+        t.add(wrapped(a.stepLine(), "accent")).left().width(UiTheme.size("text.wrap")).row();
+        return t;
+    }
+
     private static VisLabel wrapped(String text, String colour) {
         VisLabel l = new WrapLabel(text);
         l.setWrap(true);
