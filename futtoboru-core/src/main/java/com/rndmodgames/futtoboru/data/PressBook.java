@@ -82,11 +82,23 @@ public class PressBook implements Serializable {
         return null;
     }
 
+    /** DIFF-04: the relation every paper starts at (a "Silver tongue" pick: -10); optional, null = 0 */
+    private Integer baseline;
+
+    public int getBaseline() {
+        return baseline != null ? baseline : 0;
+    }
+
+    public void setBaseline(Integer baseline) {
+        this.baseline = baseline;
+    }
+
     /** @return the entry of a paper, made when there is none */
     public Entry entry(String paperId) {
         Entry e = find(paperId);
         if (e == null) {
             e = new Entry(paperId);
+            e.setRelation(getBaseline());
             getPapers().add(e);
         }
         return e;

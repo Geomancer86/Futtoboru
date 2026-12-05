@@ -332,6 +332,10 @@ public class LoadGameDialog extends VisDialog {
             facts.row();
             fact(facts, "career_difficulty", SaveSlotRow.difficulty(save)); // DIFF-03: Normal shows as plain Normal
             facts.row();
+            if (SaveSlotRow.gameAid(save) != null) {
+                fact(facts, "rpg_picks_label", SaveSlotRow.gameAid(save)); // DIFF-04
+                facts.row();
+            }
             if (SaveSlotRow.sandbox(save) != null) {
                 fact(facts, "career_world", SaveSlotRow.sandbox(save)); // W-11
                 facts.row();

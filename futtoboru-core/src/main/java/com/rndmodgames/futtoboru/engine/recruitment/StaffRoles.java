@@ -254,7 +254,7 @@ public final class StaffRoles {
             int fame = person.getReputation() + Backgrounds.of(person).fame();
             person.setReputation(Math.max(0, Math.min(100, fame)));
         }
-        return Backgrounds.apply(base, Backgrounds.of(person));
+        return com.rndmodgames.futtoboru.system.newgame.RpgPicks.judging(person, Backgrounds.apply(base, Backgrounds.of(person))); // DIFF-04
     }
 
     /** @return the pool regions a man at this club knows men in: the club's region, or none */

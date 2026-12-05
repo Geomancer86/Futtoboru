@@ -65,6 +65,47 @@ public final class SecretaryProfileCard {
         return (room + DressingRoom.MAX) / 2;
     }
 
+    /**
+     * DIFF-04: the player's game aids ("Game aid: Born linguist") and, on Custom with a milestone reached, the card that
+     * offers one more pick with its why line ("The club won the League.") and one button for each pick he may take.
+     */
+    static void gameAid(VisTable card, SaveGame save, float wrap) {
+        java.util.List<String> picks = com.rndmodgames.futtoboru.system.newgame.RpgPicks.of(save);
+        if (!picks.isEmpty()) {
+            Cards.paragraph(card, com.rndmodgames.futtoboru.system.newgame.RpgPicks.recordLine(picks), wrap).colspan(2);
+            card.row();
+        }
+        if (com.rndmodgames.futtoboru.system.newgame.RpgPicks.pending(save) <= 0) {
+            return;
+        }
+        Cards.paragraph(card, com.rndmodgames.futtoboru.system.newgame.RpgPicks.milestoneText(save), wrap).colspan(2);
+        card.row();
+        VisTable choices = new VisTable();
+        choices.setName("rpg-milestone");
+        for (String id : com.rndmodgames.futtoboru.system.newgame.RpgPicks.ALL) {
+            if (com.rndmodgames.futtoboru.system.newgame.RpgPicks.isFlaw(id) || !com.rndmodgames.futtoboru.system.newgame.RpgPicks
+                    .canTake(com.rndmodgames.futtoboru.system.newgame.DifficultyOptions.level(save), picks, id,
+                            com.rndmodgames.futtoboru.system.newgame.RpgPicks.milestonesEarned(save))) {
+                continue;
+            }
+            com.kotcrab.vis.ui.widget.VisTextButton take = new com.kotcrab.vis.ui.widget.VisTextButton(
+                    LanguageModLoader.format("rpg_milestone_take", com.rndmodgames.futtoboru.system.newgame.RpgPicks.name(id)));
+            take.setName("rpg-take-" + id);
+            take.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (com.rndmodgames.futtoboru.system.newgame.RpgPicks.takeMilestone(save, id)) {
+                        choices.clear();
+                        choices.add(new WrapLabel(com.rndmodgames.futtoboru.system.newgame.RpgPicks.recordLine(
+                                com.rndmodgames.futtoboru.system.newgame.RpgPicks.of(save)))).left();
+                    }
+                }
+            });
+            choices.add(take).left().padBottom(UiTheme.space("xs")).row();
+        }
+        card.add(choices).colspan(2).left().row();
+    }
+
     /** the card: his background, the five audiences, the spells table */
     public static VisTable of(SaveGame save, Person p, Person owner, Club club) {
         VisTable card = Cards.card("sp_title");
@@ -74,6 +115,9 @@ public final class SecretaryProfileCard {
         String bg = p.getBackgroundId() == null ? Backgrounds.DEFAULT : p.getBackgroundId();
         String bgKey = "career_bg_" + bg;
         Cards.pair(card, LanguageModLoader.getValue("career_background"), new WrapLabel(LanguageModLoader.getValue(bgKey)));
+        if (self && save != null) {
+            gameAid(card, save, wrap);
+        }
         // 1. his committee
         ClubCommittee committee = club == null ? null : club.getCommittee();
         if (committee != null) {

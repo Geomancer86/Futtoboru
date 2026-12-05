@@ -65,7 +65,9 @@ public record CraftRates(double handShare, double policyShare, double rate, int 
     /** the numbers {@code man} learns by: the career's level for the player's own man, Normal for anyone else */
     public static CraftRates forMan(SaveGame game, Person man) {
         if (game != null && man != null && man == game.getOwner()) {
-            return of(DifficultyOptions.level(game), DifficultyOptions.customMods(game));
+            CraftRates r = of(DifficultyOptions.level(game), DifficultyOptions.customMods(game));
+            double thick = com.rndmodgames.futtoboru.system.newgame.RpgPicks.rateFactor(man); // DIFF-04: Thick skin
+            return thick == 1 ? r : new CraftRates(r.handShare(), r.policyShare(), r.rate() * thick, r.seasonCap());
         }
         return normal();
     }

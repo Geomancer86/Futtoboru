@@ -342,7 +342,7 @@ public final class CraftLearning {
                 continue;
             }
             double progress = c.getProgress().getOrDefault(skill, 0.0)
-                    + K * e.getValue() * headroom(level) * age * rates.rate()
+                    + K * e.getValue() * headroom(level) * age * rates.rate() * com.rndmodgames.futtoboru.system.newgame.RpgPicks.growthFactor(man, skill)
                     * StaffSchool.multiplier(school, skill);
             int gained = c.getSeasonGain().getOrDefault(skill, 0);
             while (progress >= 1) {

@@ -100,6 +100,7 @@ public final class DressingRoom {
         if (man == null || delta == 0 || Double.isNaN(delta) || day == null) {
             return;
         }
+        delta *= com.rndmodgames.futtoboru.system.newgame.RpgPicks.swingFactor(man); // DIFF-04: Short temper
         man.setDressingRoom(Math.max(-MAX, Math.min(MAX, of(man) + delta)));
         say(man, yearOf(day), delta, source);
     }
