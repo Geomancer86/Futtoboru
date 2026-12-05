@@ -2038,7 +2038,7 @@ def check_livinghistory(data, where: str, rep: Report):
         for kind, h in hazards.items():
             if not isinstance(h, dict) or not is_num(h.get("base")) or not 0 <= h["base"] <= 1:
                 rep.error(f"{where}.hazards.{kind}.base", "expected a number 0..1")
-            elif h.get("pressure") not in ERA_PRESSURES:
+            elif not all(w.strip() in ERA_PRESSURES for w in str(h.get("pressure")).split(",")):  # W-10: a comma list
                 rep.error(f"{where}.hazards.{kind}.pressure", f"expected one of {sorted(ERA_PRESSURES)}")
     if data.get("confidence") not in ERA_CONFIDENCE:
         rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
