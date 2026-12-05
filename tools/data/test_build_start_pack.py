@@ -37,3 +37,43 @@ def test_the_shipped_pack_is_a_start_season_with_elevens_and_grounds():
     assert any(p.get("generated") for p in people), "short squads are topped up with generated men (D65)"
     ids = json.loads((PACK / "ids.json").read_text(encoding="utf-8"))
     assert ids["range"] == [800000, 899999], "the top block: mods made against core keep 100 000 up"
+
+
+def test_a_dedupe_merge_into_a_loaded_man_keeps_the_loaded_id(tmp_path):
+    (tmp_path / "proposed").mkdir()
+    (tmp_path / "proposed" / "dedupe.json").write_text(json.dumps([
+        {"keep": "a-1865", "drop": "a2-1865"}, {"keep": "a2-1865", "drop": "a3-1865"},
+        {"keep": "x", "drop": "y", "core": True}, {"keep": "z", "drop": "w"}]), encoding="utf-8")
+    keep = bsp.keep_ids(tmp_path, {"a-1865", "x"})
+    assert keep == {"a2-1865": "a-1865", "a3-1865": "a-1865"}, "chains followed; core rows and unloaded keeps left"
+    sq = bsp._remap_squad({"club": "c", "players": ["a3-1865", "a-1865", "b"], "positions": {"a3-1865": {}}}, keep)
+    assert sq["players"] == ["a-1865", "b"] and set(sq["positions"]) == {"a-1865"}
+
+
+def test_history_seasons_skip_calendar_year_ids(tmp_path):
+    for s in ("1889-90", "1890-91", "1891", "1891-92", "1892-93"):
+        (tmp_path / "seasons" / s).mkdir(parents=True)
+        (tmp_path / "seasons" / s / "season.json").write_text("{}", encoding="utf-8")
+    root = tmp_path / "gd"
+    (root / "core").mkdir(parents=True)
+    (root / "core" / "pack.json").write_text(json.dumps({"seasons": ["1888-89"]}), encoding="utf-8")
+    (root / "season-1889-90").mkdir()
+    (root / "season-1889-90" / "pack.json").write_text(json.dumps({"seasons": ["1889-90"]}), encoding="utf-8")
+    assert bsp.history_seasons("1892-93", root, "season-1892-93", tmp_path) == ["1890-91", "1891-92"]
+
+
+def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
+    for season, second in (("1892-93", 12), ("1893-94", 15)):
+        pack = validate.DEFAULT_ROOT / f"season-{season}"
+        manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+        assert manifest["startSeasons"] == [season]
+        assert f"season-{season}" in (validate.DEFAULT_ROOT / "index.txt").read_text(encoding="utf-8").split()
+        rec = json.loads((pack / f"seasons/{season}/season.json").read_text(encoding="utf-8"))
+        sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
+        assert sizes["football-league"] == 16 and sizes["football-league-second"] == second
+        squads = json.loads((pack / f"seasons/{season}/squads.json").read_text(encoding="utf-8"))
+        on = bsp.registered(squads, datetime.date.fromisoformat(rec["start"][:10]))
+        assert all(len(men) >= 11 for men in on.values()), {c: len(m) for c, m in on.items() if len(m) < 11}
+    m92 = json.loads((validate.DEFAULT_ROOT / "season-1892-93" / "pack.json").read_text(encoding="utf-8"))
+    assert m92["seasons"] == ["1890-91", "1891-92", "1892-93"], "the seasons before it come as history"
+    assert "seasons/1892-93/results.json" in m92["files"], "a 1893-94 start shows 1892-93 as history"

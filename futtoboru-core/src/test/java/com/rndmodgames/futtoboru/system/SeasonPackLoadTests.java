@@ -58,7 +58,8 @@ class SeasonPackLoadTests extends BaseTest {
         assertEquals("1888-89", data.squadOf("preston-north-end").season(), "a club's squad is its start-season one");
         GameData shipped = GameData.loadDefault();
         // START-89 (producer 4 Dec, D-2 B for 1889-90): the season-1889-90 pack adds its start season after core's
-        assertEquals(List.of("1888-89", "1889-90"), shipped.getStartSeasons(), "core + season-1889-90 startSeasons");
+        assertEquals(List.of("1888-89", "1889-90", "1892-93", "1893-94"), shipped.getStartSeasons(),
+                "core + the season-1889-90, season-1892-93 and season-1893-94 startSeasons (PACK-92)");
         assertEquals("1888-89", shipped.startSeason(), "the default start season stays 1888-89");
     }
 

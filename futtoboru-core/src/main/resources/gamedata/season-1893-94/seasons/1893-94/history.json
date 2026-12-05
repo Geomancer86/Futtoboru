@@ -1,0 +1,175 @@
+[
+  {
+    "id": "history-league-table-1893-94-first",
+    "kind": "other",
+    "date": "1894",
+    "clubs": [
+      "aston-villa",
+      "sunderland",
+      "derby-county",
+      "blackburn-rovers",
+      "burnley",
+      "everton",
+      "nottingham-forest",
+      "west-bromwich-albion",
+      "wolverhampton-wanderers",
+      "sheffield-united",
+      "stoke",
+      "sheffield-wednesday",
+      "bolton-wanderers",
+      "preston-north-end",
+      "darwen",
+      "newton-heath"
+    ],
+    "summary": "Final 1893-94 First Division table (position, club, points): 1 aston-villa 44; 2 sunderland 38; 3 derby-county 36; 4 blackburn-rovers 34; 5 burnley 34; 6 everton 33; 7 nottingham-forest 32; 8 west-bromwich-albion 32; 9 wolverhampton-wanderers 31; 10 sheffield-united 31; 11 stoke 29; 12 sheffield-wednesday 26; 13 bolton-wanderers 24; 14 preston-north-end 23; 15 darwen 19; 16 newton-heath 14. Champions: Aston Villa.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_one_1893-94.html"
+    ],
+    "notes": "Reference only (D17). Order as the Wikipedia table; Steve's Football Stats gives Preston 13th (23) and Bolton 14th (22 points, 29 games) and Sunderland 29 games; the 30-game pages agree on the rest."
+  },
+  {
+    "id": "history-league-table-1893-94-second",
+    "kind": "other",
+    "date": "1894",
+    "clubs": [
+      "liverpool",
+      "small-heath",
+      "notts-county",
+      "newcastle-united",
+      "grimsby-town",
+      "burton-swifts",
+      "burslem-port-vale",
+      "lincoln-city",
+      "royal-arsenal",
+      "walsall",
+      "middlesbrough-ironopolis",
+      "crewe-alexandra",
+      "ardwick",
+      "rotherham-town",
+      "northwich-victoria"
+    ],
+    "summary": "Final 1893-94 Second Division table (position, club, points): 1 liverpool 50; 2 small-heath 42; 3 notts-county 39; 4 newcastle-united 36; 5 grimsby-town 32; 6 burton-swifts 31; 7 burslem-port-vale 30; 8 lincoln-city 28; 9 royal-arsenal 28; 10 walsall 23; 11 middlesbrough-ironopolis 20; 12 crewe-alexandra 19; 13 ardwick 18; 14 rotherham-town 15; 15 northwich-victoria 9. Champions: Liverpool, unbeaten (22 won, 6 drawn).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Reference only (D17). Middlesbrough Ironopolis were liquidated at the end of the season; Northwich Victoria (15th) resigned from the League."
+  },
+  {
+    "id": "history-fa-cup-final-1893-94",
+    "kind": "other",
+    "date": "1894-03-31",
+    "clubs": [
+      "notts-county",
+      "bolton-wanderers"
+    ],
+    "summary": "1893-94 FA Cup winners: Notts County 4-1 Bolton Wanderers, Goodison Park, Liverpool, 1894-03-31 (37,000). Notts County were then a Second Division club.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+    ],
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1893",
+    "kind": "agm",
+    "date": "1893-05-26",
+    "clubs": [
+      "sheffield-united",
+      "small-heath",
+      "everton",
+      "bootle",
+      "liverpool",
+      "middlesbrough-ironopolis",
+      "rotherham-town",
+      "newcastle-united",
+      "royal-arsenal"
+    ],
+    "summary": "League annual meeting, Friday 26 May 1893, Crosby Hotel, Manchester, William McGregor presiding (Preston Chronicle of 27 May 1893 as transcribed on playupliverpool): a motion to enlarge the First Division from 16 to 20 clubs, proposed by the Sheffield United delegate and seconded by Small Heath, opposed by Everton and supported by Bootle, was lost 14 votes to 13. Liverpool and Middlesbrough Ironopolis applied for the First Division and were refused (no club may enter it without first playing in the Second; no count printed). Rotherham Town and Newcastle United were admitted to the Second Division (no counts); applications for the two remaining vacancies went to the Emergency Committee, meeting the following Wednesday in London. Fixtures were to be set on 1 June 1893 at Anderton's Hotel, London. Woolwich Arsenal's election is dated 31 May 1893 in the era events (Woolwich blog).",
+    "confidence": "medium",
+    "sources": [
+      "https://playupliverpool.com/1893/05/26/liverpool-again-rejected-for-the-first-division-of-the-football-league/",
+      "https://blog.woolwicharsenal.co.uk/archives/12557",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Reference only (D17). The staged proposed/league_1892-93_reference.json says the 1893 meeting heard motions for 20 or 18 clubs, both defeated; the transcript read here has the 20-club motion only (14-13). The date 26 May is the newspaper-report date printed by playupliverpool; the meeting day in the Preston Chronicle report is not separately stated. Accrington's resignation and Bootle's exit are not in this report. Re-election votes (the eight clubs below the top four of the Second Division) not found."
+  },
+  {
+    "id": "history-test-match-1894-liverpool-newton-heath",
+    "kind": "other",
+    "date": "1894-04-28",
+    "clubs": [
+      "liverpool",
+      "newton-heath"
+    ],
+    "summary": "Test match 1894-04-28, Ewood Park, Blackburn (5,000): Liverpool (Second Division champions) 2-0 Newton Heath (16th in the First); scorers Gordon 20' and Bradshaw 30'. Liverpool elected to the First Division; Newton Heath went down.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match."
+  },
+  {
+    "id": "history-test-match-1894-small-heath-darwen",
+    "kind": "other",
+    "date": "1894-04-28",
+    "clubs": [
+      "small-heath",
+      "darwen"
+    ],
+    "summary": "Test match 1894-04-28, Victoria Ground, Stoke (3,000): Small Heath (2nd in the Second Division) 3-1 Darwen (15th in the First). Small Heath elected to the First Division; Darwen went down.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match. Scorers and line-ups not read."
+  },
+  {
+    "id": "history-test-match-1894-preston-notts-county",
+    "kind": "other",
+    "date": "1894-04-28",
+    "clubs": [
+      "preston-north-end",
+      "notts-county"
+    ],
+    "summary": "Test match 1894-04-28, Olive Grove, Sheffield (8,000): Preston North End (14th in the First) 4-0 Notts County (3rd in the Second, the FA Cup winners of 31 March). Preston stayed in the First Division; Notts County stayed in the Second.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match. Scorers and line-ups not read."
+  },
+  {
+    "id": "history-agm-1894",
+    "kind": "agm",
+    "date": "1894-05",
+    "clubs": [
+      "bury",
+      "burton-wanderers",
+      "leicester-fosse",
+      "ardwick",
+      "rotherham-town",
+      "northwich-victoria",
+      "middlesbrough-ironopolis",
+      "liverpool",
+      "small-heath",
+      "darwen",
+      "newton-heath"
+    ],
+    "summary": "May 1894 annual meeting (Second Division 15 -> 16 clubs): Bury, Burton Wanderers (Midland League champions 1893-94) and Leicester Fosse were elected to the Second Division; Middlesbrough Ironopolis (liquidated) and Northwich Victoria (did not seek re-election) left; Ardwick (13th) and Rotherham Town (14th) were re-elected; Liverpool and Small Heath were promoted and Darwen and Newton Heath relegated by the 28 April tests. From 1894-95 only the bottom three of the Second Division stood for re-election.",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "Reference only (D17). Day, place and every vote count are NOT found: playupliverpool.com has no May 1894 meeting report (only the 29 May fixtures meeting and a Port Vale protest on 2 May), and the Bury, Leicester City and Burton Wanderers Wikipedia pages give the year only."
+  }
+]

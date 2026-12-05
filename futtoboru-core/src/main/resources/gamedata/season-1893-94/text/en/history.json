@@ -1,0 +1,50 @@
+{
+  "club": {
+    "bury": {
+      "hook": "A church-team merger that was professional from the start and won two Lancashire League titles.",
+      "history": [
+        "Bury were formed on 24 April 1885 from two church teams and leased a plot on Gigg Lane from the Earl of Derby. They were professional from the beginning.",
+        "Officials of the club were the prime movers of the Lancashire League of 1889. Bury were second in the first season and champions in 1890-91 (33 points from 20) and 1891-92 (40 from 22, losing twice). They won the Lancashire Cup in 1891-92 and joined the Football League in 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bury_F.C.",
+        "https://www.rsssf.org/tablese/englancashirehist.html"
+      ]
+    },
+    "dundee": {
+      "hook": "The Dark Blues: East End and Our Boys merged in 1893 to win a League place.",
+      "history": [
+        "Dundee was formed in 1893 by merging East End and Our Boys to seek election to the Scottish League. Its first League game was a 3-3 draw with Rangers at West Craigie Park on 12 August 1893; it played at Carolina Port until moving to Dens Park in 1899.",
+        "Runners-up in 1902-03 (only 12 goals conceded, fewest by a British club in a full season), 1906-07 and 1908-09, Dundee won its first trophy in 1910, the Scottish Cup, beating Clyde in a final that needed two replays."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dundee_F.C.",
+        "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final"
+      ]
+    },
+    "gainsborough-trinity": {
+      "hook": "A vicar's recreation club that won the Midland League in 1890-91.",
+      "history": [
+        "Trinity Recreationists were formed in 1873 by the vicar of Holy Trinity, the Reverend George Hodgkinson, and moved to the Northolme in 1884. They joined the Midland League in 1889 and in 1890-91 won it with 24 points from 18 games.",
+        "They were runners-up to Rotherham Town a year later."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "reading": {
+      "hook": "A Thames Valley club that went professional in 1895 and built Elm Park for the Southern League.",
+      "history": [
+        "Reading were founded on 25 December 1871 at a public meeting at the Bridge Street Rooms, organised by Joseph Edward Sydenham. They moved between the Recreation Ground, the Cricket Ground, Coley Park and the Caversham Cricket Ground.",
+        "They were in the first Southern League Division One of 1894 and finished fifth of nine. Professional from 1895, they built Elm Park, which opened on 5 September 1896 and was their home for 102 years.",
+        "In the Southern League they stayed in the top flight through the period, with a best of fourth in 1895-96, 1899-1900 and a drop to ninth in 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reading_F.C.",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      ]
+    }
+  }
+}

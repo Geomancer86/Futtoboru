@@ -1,0 +1,5547 @@
+[
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "joe-cullen-1868",
+      "jerry-reynolds-1867",
+      "dan-doyle-1864",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "tom-dunbar-1865",
+      "john-madden-1865",
+      "james-blessington-1865",
+      "joe-cassidy-1872",
+      "james-mcginn-1865",
+      "john-campbell-1872",
+      "john-curran-liverpool-1864",
+      "sandy-mcmahon-1870",
+      "john-divers-1865",
+      "charles-mceleny-1865",
+      "joseph-cullen-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309091.html, https://londonhearts.com/scores/games/189403101.html, https://londonhearts.com/scores/games/189405191.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1894_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
+    "positions": {
+      "joe-cullen-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jerry-reynolds-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "dan-doyle-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "willie-maley-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-kelly-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "tom-dunbar-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-madden-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "james-blessington-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-cassidy-1872": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-mcginn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-campbell-1872": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-curran-liverpool-1864": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "sandy-mcmahon-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-divers-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charles-mceleny-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "joseph-cullen-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-barr-1865",
+      "thomas-mcmillan-1865",
+      "alf-smith-1865",
+      "albert-sanderson-1865",
+      "daniel-thomson-1865",
+      "alex-lang-1865",
+      "john-daniel-taylor-1865",
+      "lawrence-bell-1865",
+      "william-campbell-1865",
+      "robert-johnstone-1865",
+      "alex-miller-1865",
+      "robert-ferrier-1865",
+      "william-andrews-1865",
+      "jack-taylor-1872",
+      "john-mcleod-1866",
+      "james-mcgregor-dumbarton-1865",
+      "william-nash-1865",
+      "albert-saunderson-dumbarton-1865",
+      "robert-hendry-dumbarton-1865",
+      "david-mcleod-dumbarton-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309301.html, https://londonhearts.com/scores/games/189404281.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": [],
+    "positions": {
+      "john-barr-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "thomas-mcmillan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alf-smith-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "albert-sanderson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "daniel-thomson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alex-lang-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-daniel-taylor-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "lawrence-bell-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-campbell-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "robert-johnstone-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-miller-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "robert-ferrier-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-andrews-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jack-taylor-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-mcleod-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-mcgregor-dumbarton-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-nash-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "albert-saunderson-dumbarton-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-hendry-dumbarton-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-mcleod-dumbarton-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "george-ramsay-1865",
+      "john-m-dow-1865",
+      "david-ferrier-1865",
+      "henry-matthew-1865",
+      "william-longair-1865",
+      "robert-petrie-1865",
+      "frank-george-1865",
+      "alexander-gilligan-1865",
+      "alexander-lowson-keillor-1865",
+      "francis-barrett-1865",
+      "george-campbell-1865",
+      "alex-craig-1865",
+      "david-mcinroy-1865",
+      "james-dundas-1865",
+      "james-brown-1865-2",
+      "jim-buttar-dundee-1865",
+      "william-craik-dundee-1865",
+      "bill-ferrier-dundee-1865",
+      "bill-graham-dundee-1865",
+      "william-maxwell-1865-2",
+      "bill-mckie-dundee-1865",
+      "george-mcnaughton-dundee-1865",
+      "george-reid-1865",
+      "john-ritchie-dundee-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310211.html, https://londonhearts.com/scores/games/189312161.html, https://londonhearts.com/scores/games/189403171.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": "dundee-ground",
+    "moves": [],
+    "positions": {
+      "george-ramsay-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-m-dow-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-ferrier-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "henry-matthew-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-longair-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "robert-petrie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frank-george-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alexander-gilligan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alexander-lowson-keillor-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "francis-barrett-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-campbell-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alex-craig-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-mcinroy-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-dundas-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-brown-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jim-buttar-dundee-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-craik-dundee-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bill-ferrier-dundee-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "bill-graham-dundee-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-maxwell-1865-2": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bill-mckie-dundee-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-mcnaughton-dundee-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "george-reid-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-ritchie-dundee-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "jimmy-adams-1864",
+      "willie-hogg-1865",
+      "isaac-begbie-1868",
+      "george-hogg-1865",
+      "john-waterston-1865",
+      "willie-taylor-1869",
+      "willie-michael-1865",
+      "bob-mclaren-1865",
+      "johnny-walker-1865",
+      "davie-baird-1869",
+      "john-stirling-1865",
+      "robert-gordon-1865",
+      "charles-brown-1865",
+      "tom-chambers-1865",
+      "davie-russell-1871",
+      "bobby-rae-1865",
+      "william-cox-1865-2",
+      "tom-wilkie-1865",
+      "robert-craigie-gray-1865",
+      "william-nicoll-1865",
+      "jock-mcdonald-1865",
+      "james-turner-1865",
+      "terence-mcmanus-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308051.html, https://londonhearts.com/scores/games/189308101.html, https://londonhearts.com/scores/games/189308121.html, https://londonhearts.com/scores/games/189308191.html, https://londonhearts.com/scores/games/189308261.html, https://londonhearts.com/scores/games/189309021.html, https://londonhearts.com/scores/games/189309091.html, https://londonhearts.com/scores/games/189309161.html, https://londonhearts.com/scores/games/189309181.html, https://londonhearts.com/scores/games/189309231.html, https://londonhearts.com/scores/games/189309301.html, https://londonhearts.com/scores/games/189310071.html, https://londonhearts.com/scores/games/189310141.html, https://londonhearts.com/scores/games/189310211.html, https://londonhearts.com/scores/games/189310281.html, https://londonhearts.com/scores/games/189311041.html, https://londonhearts.com/scores/games/189311111.html, https://londonhearts.com/scores/games/189311181.html, https://londonhearts.com/scores/games/189311251.html, https://londonhearts.com/scores/games/189312021.html, https://londonhearts.com/scores/games/189312091.html, https://londonhearts.com/scores/games/189312161.html, https://londonhearts.com/scores/games/189312231.html, https://londonhearts.com/scores/games/189312301.html, https://londonhearts.com/scores/games/189401011.html, https://londonhearts.com/scores/games/189401031.html, https://londonhearts.com/scores/games/189401061.html, https://londonhearts.com/scores/games/189401201.html, https://londonhearts.com/scores/games/189401271.html, https://londonhearts.com/scores/games/189402031.html, https://londonhearts.com/scores/games/189402101.html, https://londonhearts.com/scores/games/189402241.html, https://londonhearts.com/scores/games/189403031.html, https://londonhearts.com/scores/games/189403101.html, https://londonhearts.com/scores/games/189403171.html, https://londonhearts.com/scores/games/189403231.html, https://londonhearts.com/scores/games/189403241.html, https://londonhearts.com/scores/games/189403311.html, https://londonhearts.com/scores/games/189404071.html, https://londonhearts.com/scores/games/189404141.html, https://londonhearts.com/scores/games/189404161.html, https://londonhearts.com/scores/games/189404211.html, https://londonhearts.com/scores/games/189404281.html, https://londonhearts.com/scores/games/189404301.html, https://londonhearts.com/scores/games/189405051.html, https://londonhearts.com/scores/games/189405121.html, https://londonhearts.com/scores/games/189405191.html, https://londonhearts.com/scores/games/189405211.html, https://londonhearts.com/scores/games/189405311.html",
+    "positions": {
+      "jock-fairbairn-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jimmy-adams-1864": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-hogg-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "isaac-begbie-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-hogg-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-waterston-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "willie-taylor-1869": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "willie-michael-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-mclaren-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "johnny-walker-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "davie-baird-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-stirling-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-gordon-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "charles-brown-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-chambers-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "davie-russell-1871": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "bobby-rae-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-cox-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "tom-wilkie-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-craigie-gray-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-nicoll-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jock-mcdonald-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-turner-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "terence-mcmanus-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "patrick-mccall-1865",
+      "hugh-rooney-1865",
+      "john-quigley-1865",
+      "patrick-gallacher-1865-2",
+      "allan-martin-1865",
+      "joseph-murphy-1865",
+      "james-mcgeachan-1865",
+      "alexander-howie-1865",
+      "john-kennedy-1865",
+      "william-smith-1865-3",
+      "pat-murray-1865",
+      "patrick-cowan-1865",
+      "bernard-breslin-1865",
+      "william-donnelly-1865",
+      "thomas-mcfarlane-1865",
+      "charles-amos-1865-2"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308121.html, https://londonhearts.com/scores/games/189310281.html, https://londonhearts.com/scores/games/189312091.html, https://londonhearts.com/scores/games/189312301.html, https://londonhearts.com/scores/games/189401061.html, https://londonhearts.com/scores/games/189401271.html, https://londonhearts.com/scores/games/189405311.html",
+    "positions": {
+      "patrick-mccall-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugh-rooney-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-quigley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "patrick-gallacher-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "allan-martin-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joseph-murphy-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcgeachan-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alexander-howie-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-kennedy-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-smith-1865-3": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "pat-murray-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "patrick-cowan-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "bernard-breslin-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-donnelly-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-mcfarlane-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "charles-amos-1865-2": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ground": "hibernian-ground"
+  },
+  {
+    "club": "leith-athletic",
+    "ground": "bank-park",
+    "players": [
+      "william-cox-1865-3",
+      "peter-stevenson-1865",
+      "william-cowan-1865",
+      "john-young-1865",
+      "robert-mccartney-1865",
+      "thomas-cleghorn-1865",
+      "barney-lee-1865",
+      "charles-henderson-1865",
+      "john-scott-1865-2",
+      "james-henderson-1865-2",
+      "george-mann-1865",
+      "david-ross-1865",
+      "james-sneddon-1865",
+      "james-wilson-1865",
+      "andrew-bruce-1865",
+      "william-walker-1865",
+      "william-anderson-1865",
+      "james-mcfarlane-1865",
+      "archibald-kay-1865",
+      "john-paterson-1865-2",
+      "isaac-lithgow-1865",
+      "thomas-allan-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308101.html, https://londonhearts.com/scores/games/189308191.html, https://londonhearts.com/scores/games/189312021.html, https://londonhearts.com/scores/games/189401011.html, https://londonhearts.com/scores/games/189402241.html, https://londonhearts.com/scores/games/189404301.html, https://londonhearts.com/scores/games/189405121.html, https://londonhearts.com/scores/games/189405211.html",
+    "positions": {
+      "william-cox-1865-3": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "peter-stevenson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-cowan-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-young-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "robert-mccartney-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-cleghorn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "barney-lee-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "charles-henderson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-scott-1865-2": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-henderson-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-mann-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "david-ross-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-sneddon-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-wilson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-bruce-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-walker-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-anderson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcfarlane-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "archibald-kay-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-paterson-1865-2": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "isaac-lithgow-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-allan-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "andrew-baird-1866",
+      "donald-currie-sillars-1865",
+      "robert-j-smellie-1865",
+      "john-gillespie-1865-2",
+      "john-mcfarland-1865",
+      "allan-stewart-1865",
+      "william-gulliland-1871",
+      "thomas-smith-waddell-1865",
+      "james-hamilton-1869",
+      "william-lambie-1873",
+      "donald-sillars-1868",
+      "david-stewart-1865",
+      "davidson-berry-1875"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189311111.html, https://londonhearts.com/scores/games/189312231.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad.",
+    "positions": {
+      "andrew-baird-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "donald-currie-sillars-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-j-smellie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-gillespie-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-mcfarland-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "allan-stewart-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-gulliland-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "thomas-smith-waddell-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-hamilton-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-lambie-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "donald-sillars-1868": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "david-stewart-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "davidson-berry-1875": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-haddow-1869",
+      "nicol-smith-1865",
+      "jock-drummond-1870",
+      "robert-marshall-1865",
+      "andrew-mccreadie-1863",
+      "david-mitchell-1866",
+      "james-steel-1865",
+      "robert-f-blyth-1865",
+      "john-gray-1865-2",
+      "david-boyd-1865",
+      "john-barker-1865",
+      "hugh-mccreadie-1874",
+      "john-mcpherson-1865",
+      "neil-kerr-1871",
+      "archibald-mckenzie-1865",
+      "john-muir-1865",
+      "john-johnstone-1865-3",
+      "archie-montgomery-1865",
+      "james-davie-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310141.html, https://londonhearts.com/scores/games/189404141.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893%E2%80%9394_Rangers_F.C._season, https://en.wikipedia.org/wiki/1894_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
+    "positions": {
+      "david-haddow-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "nicol-smith-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jock-drummond-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-marshall-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "andrew-mccreadie-1863": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "david-mitchell-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-steel-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-f-blyth-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-gray-1865-2": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "david-boyd-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-barker-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "hugh-mccreadie-1874": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "neil-kerr-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archibald-mckenzie-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-muir-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-johnstone-1865-3": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archie-montgomery-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "james-davie-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "renton",
+    "ground": "tontine-park",
+    "players": [
+      "george-davie-1865-2",
+      "archibald-mccall-1865",
+      "robert-mcdermid-1865-2",
+      "robert-duncan-1865",
+      "robert-allison-1865",
+      "david-tait-1865-2",
+      "james-mccall-1865",
+      "john-mcnee-1865",
+      "robert-glen-1865-3",
+      "john-murray-1865-2",
+      "john-bell-1865-3"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189311041.html, https://londonhearts.com/scores/games/189403031.html",
+    "positions": {
+      "george-davie-1865-2": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "archibald-mccall-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-mcdermid-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-duncan-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "robert-allison-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "david-tait-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mccall-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-mcnee-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-glen-1865-3": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-murray-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-bell-1865-3": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "john-a-lindsay-1865",
+      "walter-arnott-1861",
+      "robert-foyer-1865",
+      "james-mcnab-1865",
+      "william-urquhart-baird-1865",
+      "george-murdoch-1865-2",
+      "francis-adams-1865",
+      "robert-s-steel-1865",
+      "jimmy-oswald-1868",
+      "robert-dobie-1865",
+      "bernard-crossan-1865",
+      "george-sibbald-1865",
+      "herbert-laverock-1865",
+      "robert-laing-1865-2",
+      "joseph-brady-1865-2",
+      "william-cowan-1865-2",
+      "jack-wilson-1865",
+      "george-mcdonald-1865",
+      "robert-foyers-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308051.html, https://londonhearts.com/scores/games/189310071.html, https://londonhearts.com/scores/games/189404071.html, https://londonhearts.com/scores/games/189404211.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad.",
+    "positions": {
+      "john-a-lindsay-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "walter-arnott-1861": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-foyer-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcnab-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-urquhart-baird-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-murdoch-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francis-adams-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-s-steel-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-oswald-1868": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "robert-dobie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bernard-crossan-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "george-sibbald-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "herbert-laverock-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-laing-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-brady-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-cowan-1865-2": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-wilson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-mcdonald-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-foyers-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    },
+    "ground": "st-bernards-ground"
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "john-patrick-1865",
+      "david-crawford-1865",
+      "james-mirk-1865",
+      "john-douglas-1865",
+      "andrew-campbell-brown-1865",
+      "edward-mcbain-1865",
+      "archibald-taylor-brash-1865",
+      "john-herbert-fyfe-1865",
+      "matthew-mullen-1865",
+      "walter-shaw-1865",
+      "james-mclean-1865",
+      "alex-wylie-1865",
+      "david-bell-1865",
+      "alex-smith-1865-2",
+      "robert-allison-st-mirren-1865",
+      "archie-brash-st-mirren-1865",
+      "bertrand-fyfe-st-mirren-1865",
+      "harry-hamilton-1865",
+      "robert-mcfarlane-1865-2",
+      "johnny-mullen-st-mirren-1865",
+      "john-white-st-mirren-1865",
+      "james-wilson-st-mirren-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308261.html, https://londonhearts.com/scores/games/189311181.html, https://londonhearts.com/scores/games/189311251.html, https://londonhearts.com/scores/games/189402031.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1893-94/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": [],
+    "positions": {
+      "john-patrick-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-crawford-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-mirk-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-douglas-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "andrew-campbell-brown-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "edward-mcbain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archibald-taylor-brash-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-herbert-fyfe-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "matthew-mullen-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "walter-shaw-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mclean-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alex-wylie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-bell-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-smith-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-allison-st-mirren-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "archie-brash-st-mirren-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "bertrand-fyfe-st-mirren-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-hamilton-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-mcfarlane-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "johnny-mullen-st-mirren-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-white-st-mirren-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-wilson-st-mirren-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "sunderland",
+    "ground": "newcastle-road",
+    "players": [
+      "ned-doig-1866",
+      "john-walker-1865-2",
+      "peter-meehan-1865",
+      "hughie-wilson-1869",
+      "james-dalton-1865",
+      "billy-dunlop-1865",
+      "james-gillespie-1865",
+      "john-harvey-1865",
+      "john-campbell-1869",
+      "jimmy-millar-1871",
+      "john-scott-1865",
+      "donald-gow-1868",
+      "jimmy-dale-1865",
+      "john-auld-1862",
+      "will-gibson-1865",
+      "jimmy-hannah-1868",
+      "tom-porteous-1865",
+      "tommy-hyslop-1874"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309181.html, https://londonhearts.com/scores/games/189401031.html R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "peter-meehan-1865",
+        "from": "hibernian",
+        "to": "sunderland",
+        "date": "1893-06",
+        "source": "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+      }
+    ],
+    "positions": {
+      "ned-doig-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-walker-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "peter-meehan-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hughie-wilson-1869": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-dalton-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "billy-dunlop-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-gillespie-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-harvey-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-campbell-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jimmy-millar-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-scott-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "donald-gow-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jimmy-dale-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-auld-1862": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "will-gibson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jimmy-hannah-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "tom-porteous-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tommy-hyslop-1874": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "kenneth-l-anderson-1865",
+      "robert-tait-1865",
+      "hugh-fleming-smith-1865",
+      "james-a-kirkwood-1865",
+      "john-arthur-h-harvey-1865",
+      "robert-stevenson-woolwich-arsenal-1869",
+      "james-l-morrison-1865-2",
+      "tom-mcinnes-1869",
+      "robert-boyd-1867",
+      "william-johnston-1865",
+      "hugh-henderson-1865",
+      "george-bowman-1872",
+      "robert-barbour-1865",
+      "william-blair-1865",
+      "andrew-stewart-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309021.html, https://londonhearts.com/scores/games/189309231.html",
+    "positions": {
+      "kenneth-l-anderson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-tait-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-fleming-smith-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-a-kirkwood-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-arthur-h-harvey-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "robert-stevenson-woolwich-arsenal-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-l-morrison-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "tom-mcinnes-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-boyd-1867": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-johnston-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-henderson-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "george-bowman-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-barbour-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-blair-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-stewart-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "players": [
+      "michael-whitham-1867",
+      "harry-thickett-1865",
+      "bob-cain-1866",
+      "rab-howell-1865",
+      "billy-hendry-1865",
+      "ernest-needham-1873",
+      "harry-hammond-1868",
+      "arthur-watson-1865",
+      "hugh-morris-1865",
+      "arthur-mccabe-1865",
+      "billy-croxon-1865",
+      "bob-hill-1865",
+      "charlie-howlett-1865",
+      "fred-davies-1865",
+      "george-groves-1868",
+      "george-waller-1864",
+      "e-lilley-1868",
+      "hugh-gallacher-1865",
+      "john-drummond-1865",
+      "walter-hill-1865",
+      "will-lilley-1865",
+      "jimmy-yates-1865-2",
+      "frank-gamble-1871",
+      "harry-thickitt-1873",
+      "walter-wigmore-1865-2",
+      "frederick-h-davies-1871"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Sheffield United XIs v Everton 2 Sep, 9-11 Dec 1893, 12 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia List of Sheffield United players); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "michael-whitham-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "harry-thickett-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-cain-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rab-howell-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "billy-hendry-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ernest-needham-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-hammond-1868": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "arthur-watson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-morris-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "arthur-mccabe-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "billy-croxon-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "bob-hill-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "charlie-howlett-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fred-davies-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-groves-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-waller-1864": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "e-lilley-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-gallacher-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-drummond-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-hill-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "will-lilley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-yates-1865-2": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "frank-gamble-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "harry-thickitt-1873": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-wigmore-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frederick-h-davies-1871": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "players": [
+      "harry-wood-1868",
+      "david-black-1865-2",
+      "david-wykes-1867",
+      "dickie-baugh-1864",
+      "george-swift-1870",
+      "george-woodhall-1864",
+      "harry-allen-1866",
+      "harry-haynes-1865",
+      "joe-butcher-1865",
+      "tommy-dunn-1865",
+      "william-rose-1861"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton Sep-Dec 1893, Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. harry-haynes-1865: text: February 1893 (season 1892-93); staged man carries the 1865 placeholder, Wikipedia gives born 1873",
+    "moves": [
+      {
+        "person": "harry-haynes-1865",
+        "from": "walsall",
+        "to": "wolverhampton-wanderers",
+        "date": "1893-02",
+        "source": "https://en.wikipedia.org/wiki/Harry_Haynes"
+      }
+    ],
+    "positions": {
+      "harry-wood-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-black-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-wykes-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dickie-baugh-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-swift-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-woodhall-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-allen-1866": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "harry-haynes-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-butcher-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "tommy-dunn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-rose-1861": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "town-ground-nottingham",
+    "players": [
+      "dan-allsopp-1865",
+      "archie-ritchie-1872",
+      "albert-smith-1869",
+      "alec-stewart-1865",
+      "alex-higgins-1863",
+      "alexander-barbour-1862",
+      "arthur-shaw-1865",
+      "john-mcpherson-1863",
+      "tom-mcinnes-1873",
+      "john-brodie-nottingham-forest-1865",
+      "william-smith-1868"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XIs v Everton 5 Sep 1893, 19 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Allsopp 1892-1900, Ritchie 1891-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Dan Allsopp (Wikipedia players list, Forest 1892-1900), John Brodie (Wikidata span 1893-94), William Smith (Wikipedia infobox: Nottingham Forest 1890-94; staged as william-smith-1868, same man as william-smith-1868-2 b. 1868-11-10 probable). R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alec-stewart-1865: infobox: Everton 1892-93, Forest 1893-97",
+    "moves": [
+      {
+        "person": "alec-stewart-1865",
+        "from": "everton",
+        "to": "nottingham-forest",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+      }
+    ],
+    "positions": {
+      "dan-allsopp-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "archie-ritchie-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "albert-smith-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alec-stewart-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alex-higgins-1863": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alexander-barbour-1862": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "arthur-shaw-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tom-mcinnes-1873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-brodie-nottingham-forest-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-smith-1868": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "jonathan-staley-1868",
+      "johnny-mcmillan-1871",
+      "john-goodall-1863",
+      "archie-goodall-1865",
+      "fred-forman-1873",
+      "jack-robinson-1870",
+      "jimmy-methven-1868",
+      "john-allan-1872",
+      "john-cox-1870",
+      "steve-bloomer-1874",
+      "thomas-towie-1865",
+      "walter-roulstone-1864",
+      "watty-keay-1865",
+      "jimmy-mclachlan-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Derby XIs v Everton 8 Sep, 13 Nov 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and pages: Staley 1891-1901, McMillan 1890-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "jonathan-staley-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "johnny-mcmillan-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-goodall-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archie-goodall-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fred-forman-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-robinson-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-methven-1868": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-allan-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-cox-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "steve-bloomer-1874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-towie-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "walter-roulstone-1864": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "watty-keay-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-mclachlan-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "jack-reynolds-1865",
+      "john-devey-1866",
+      "dennis-hodgetts-1863",
+      "bob-chatt-1869",
+      "charlie-athersmith-1865",
+      "charlie-hare-1865-2",
+      "howard-spencer-1875",
+      "john-baird-1865",
+      "steve-smith-1874",
+      "will-devey-1866",
+      "willie-groves-1869",
+      "jack-devey-1866"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 and 25 Sep 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Jack Reynolds page: Aston Villa 1893-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-424: Bob Chatt scored for Aston Villa in three league games, 3 Mar, 24 Mar and 14 Apr 1894 (Wikipedia \"1893-94 Aston Villa F.C. season\" matches table) and the Chatt article says he joined Villa in Aug 1893. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-reynolds-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1869",
+    "moves": [
+      {
+        "person": "jack-reynolds-1865",
+        "from": "west-bromwich-albion",
+        "to": "aston-villa",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+      }
+    ],
+    "positions": {
+      "jack-reynolds-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-devey-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "dennis-hodgetts-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bob-chatt-1869": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "charlie-athersmith-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "charlie-hare-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "howard-spencer-1875": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-baird-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "steve-smith-1874": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "will-devey-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "willie-groves-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jack-devey-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "billy-bowes-1865",
+      "tom-nicol-1870",
+      "jimmy-hill-1865",
+      "tom-mclintock-1865",
+      "archie-livingstone-1872",
+      "joe-taylor-1865",
+      "jimmy-crabtree-1871",
+      "arthur-brady-1865",
+      "ezekiel-johnston-1871",
+      "george-king-1870",
+      "jack-hillman-1871",
+      "james-mullineux-1872",
+      "jock-espie-1868",
+      "peter-turnbull-1875",
+      "robert-buchanan-1867",
+      "sandy-lang-1865",
+      "william-mcnab-1865",
+      "william-ryan-1865",
+      "william-smith-1865",
+      "walter-place-1865",
+      "thomas-chambers-1872",
+      "tom-mclintock-burnley-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 9 Oct, 27 Nov 1893, Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list: Bowes 1891-1901, Nicol 1891-96, Hill 1889-97, McLintock 1893-1903, Livingstone 1893-1900); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "billy-bowes-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "tom-nicol-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-hill-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-mclintock-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "archie-livingstone-1872": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joe-taylor-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-crabtree-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "arthur-brady-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ezekiel-johnston-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "george-king-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-hillman-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-mullineux-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jock-espie-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "peter-turnbull-1875": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-buchanan-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sandy-lang-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-mcnab-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-ryan-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-smith-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-place-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-chambers-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-mclintock-burnley-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": "stoney-lane",
+    "players": [
+      "billy-bassett-1869",
+      "tom-pearson-1866",
+      "roddy-mcleod-1865",
+      "joe-reader-1866",
+      "alfred-geddes-1865",
+      "robert-crone-1870",
+      "henry-boyd-1868",
+      "john-banks-1875",
+      "sammy-nicholls-1865",
+      "charlie-perry-1864",
+      "william-neale-1865",
+      "ben-hadley-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 19 Sep 1893, 30 Dec 1893, 1 Jan and 5 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Bassett 1886-99, Pearson 1886-94, McLeod 1891-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "billy-bassett-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "tom-pearson-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roddy-mcleod-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-reader-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alfred-geddes-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "robert-crone-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "henry-boyd-1868": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-banks-1875": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "sammy-nicholls-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "charlie-perry-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-neale-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ben-hadley-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "players": [
+      "jimmy-forrest-1864",
+      "tom-brandon-1867",
+      "geordie-dewar-1867",
+      "henry-chippendale-1870",
+      "george-anderson-1865",
+      "william-townley-1866",
+      "harry-campbell-1867",
+      "adam-ogilvie-1867",
+      "john-winning-murray-1865",
+      "jimmy-whitehead-1870",
+      "coombe-hall-1871"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Blackburn XIs v Everton 16 Oct, 16-18 Dec 1893, 19 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Forrest 1883-95, Brandon 1893-1900, Dewar 1889-97, Chippendale 1891-97, Anderson 1892-97, Townley 1887-92 and 1893-94, Campbell 1889-94, Ogilvie 1893-97, Murray 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-brandon-1867: infobox: Nelson 1893, Blackburn 1893-1900",
+    "moves": [
+      {
+        "person": "tom-brandon-1867",
+        "from": "nelson",
+        "to": "blackburn-rovers",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
+      }
+    ],
+    "positions": {
+      "jimmy-forrest-1864": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "tom-brandon-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "geordie-dewar-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "henry-chippendale-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-anderson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-townley-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-campbell-1867": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "adam-ogilvie-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-winning-murray-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jimmy-whitehead-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "coombe-hall-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "james-trainer-1863",
+      "robert-holmes-1867",
+      "jimmy-ross-1866",
+      "moses-sanders-1873",
+      "frank-becton-1873",
+      "george-drummond-1865",
+      "jack-gordon-1861",
+      "hugh-dunn-1865",
+      "archibald-pinnell-1865",
+      "davie-russell-1871",
+      "james-sharp-1869",
+      "john-cowan-1865",
+      "bob-holmes-1867"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 30 Oct 1893, 15 Jan and 20 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list: Trainer, Holmes, Ross, Sanders, Becton, Drummond, Gordon, Dunn named); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "james-trainer-1863": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-holmes-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-ross-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "moses-sanders-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "frank-becton-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-drummond-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-gordon-1861": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hugh-dunn-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-pinnell-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "davie-russell-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-sharp-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-cowan-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "bob-holmes-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "george-perrins-1873",
+      "fred-erentz-1865",
+      "bob-donaldson-1868",
+      "james-mcnaught-1870",
+      "alf-farman-1869",
+      "jack-peden-1863",
+      "john-graham-1873",
+      "willie-stewart-1870",
+      "billy-hood-1873",
+      "william-davidson-1865-3",
+      "tommy-fitzsimmons-1870",
+      "william-mathieson-1865",
+      "john-clarkin-1865",
+      "william-campbell-1865-3"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Newton Heath XIs v Everton 17 Oct, 2 Dec 1893, 8 and 22 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Manchester United list: Perrins 1892-96, Erentz 1892-1902, Donaldson 1892-97, McNaught 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "george-perrins-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "fred-erentz-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-donaldson-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcnaught-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alf-farman-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-peden-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-graham-1873": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "willie-stewart-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-hood-1873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-davidson-1865-3": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tommy-fitzsimmons-1870": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-mathieson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-clarkin-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-campbell-1865-3": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "small-heath",
+    "ground": "muntz-street",
+    "players": [
+      "caesar-jenkyns-1866",
+      "ted-devey-1871",
+      "arthur-littleford-1868",
+      "bernard-pumfrey-1873",
+      "bill-purves-1865",
+      "billy-walton-1865",
+      "charles-izon-1870",
+      "charlie-partridge-1865",
+      "chris-charsley-1864",
+      "ernie-moore-1869",
+      "frank-mobley-1865",
+      "fred-speller-1863",
+      "george-hollis-1869",
+      "george-short-1866",
+      "gilbert-smith-1869",
+      "jack-hallam-1865",
+      "john-lee-1869",
+      "teddy-jolley-1865",
+      "thomas-farnall-1865",
+      "tommy-hands-1870",
+      "walter-jackson-1870",
+      "billy-ollis-1871",
+      "william-reynolds-1870",
+      "fred-wheldon-1869",
+      "percy-watson-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Small Heath men named v Everton Combination 6 Nov 1893 (Jenkyns, Devey)), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Birmingham City list: Jenkyns 1888-95, Devey 1888-95); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-424: Fred Wheldon printed in the Small Heath XIs of Liverpool v Birmingham 14 Oct 1893 and 23 Sep 1893 (lfchistory.net games 4459, 4477); staged fred-wheldon-1869 reused (same club, Wikipedia: Small Heath 1890-96). The other full names of those XIs were already in the squad. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; not a full squad.",
+    "positions": {
+      "caesar-jenkyns-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ted-devey-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "arthur-littleford-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bernard-pumfrey-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "bill-purves-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "billy-walton-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charles-izon-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "charlie-partridge-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "chris-charsley-1864": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ernie-moore-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frank-mobley-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "fred-speller-1863": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "george-hollis-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-short-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "gilbert-smith-1869": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jack-hallam-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-lee-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "teddy-jolley-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "thomas-farnall-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tommy-hands-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "walter-jackson-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "billy-ollis-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-reynolds-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "fred-wheldon-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "percy-watson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "bill-allan-1865",
+      "harry-brandon-1865",
+      "bob-brown-1870",
+      "alec-brady-1865-2",
+      "fred-spiksley-1870",
+      "jack-earp-1865",
+      "jimmy-jamieson-1865",
+      "albert-mumford-1865",
+      "billy-betts-1864",
+      "jimmy-massey-1869",
+      "john-smith-1866-2",
+      "john-miller-1870"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 6 Nov and 23 Dec 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, Brown 1892-94, Brady 1892-99; Spiksley per his page 1891-1903); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html R-46: list rows 1893-1900 and 1893-1898 (Wednesday list, second half). Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-jamieson-1865: infobox boundary only",
+    "ground": "olive-grove",
+    "moves": [
+      {
+        "person": "jimmy-jamieson-1865",
+        "from": "everton",
+        "to": "sheffield-wednesday",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jamieson"
+      }
+    ],
+    "positions": {
+      "bill-allan-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "harry-brandon-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-brown-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alec-brady-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fred-spiksley-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-earp-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-jamieson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "albert-mumford-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-betts-1864": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jimmy-massey-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-smith-1866-2": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-miller-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [
+      "tommy-clare-1865",
+      "jack-eccles-1865",
+      "davy-brodie-1863",
+      "bill-rowley-1863",
+      "davy-christie-1867",
+      "willie-naughton-1870",
+      "joe-schofield-1865",
+      "billy-dickson-1866",
+      "alf-littlehales-1867",
+      "arthur-evans-1869",
+      "arthur-foster-1869",
+      "william-sawers-1865",
+      "billy-draycott-1865",
+      "billy-heames-1865",
+      "charles-baker-1870",
+      "hughie-clifford-1866",
+      "jimmy-robertson-1865",
+      "lachie-thomson-1865",
+      "peter-dowds-1871",
+      "ted-evans-1865",
+      "thomas-cain-1865",
+      "wally-mcreddie-1871"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Stoke XIs v Everton 29 Jan, 3 Mar, 9 Apr 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Stoke list: Clare 1883-97, Eccles 1890-1900, Brodie 1889-97, Rowley 1887-96, Christie 1889-94, Naughton 1890-95, Schofield 1891-99, W. Dickson 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html, https://www.bluecorrespondent.co.uk/1893-94/april1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-424: Wally McReddie 30 league apps / 10 goals for Stoke in the squad table of the Wikipedia \"1893-94 Stoke F.C. season\" page. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. peter-dowds-1871: infobox boundary",
+    "moves": [
+      {
+        "person": "peter-dowds-1871",
+        "from": "aston-villa",
+        "to": "stoke",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Peter_Dowds"
+      }
+    ],
+    "positions": {
+      "tommy-clare-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jack-eccles-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "davy-brodie-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bill-rowley-1863": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "davy-christie-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "willie-naughton-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-schofield-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "billy-dickson-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alf-littlehales-1867": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "arthur-evans-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "arthur-foster-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-sawers-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "billy-draycott-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-heames-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charles-baker-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "hughie-clifford-1866": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jimmy-robertson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "lachie-thomson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "peter-dowds-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ted-evans-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-cain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "wally-mcreddie-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [
+      "bob-kelso-1863",
+      "alf-milward-1865",
+      "edgar-chadwick-1869",
+      "johnny-holt-1865",
+      "david-jardine-1867",
+      "alex-latta-1867",
+      "charlie-parry-1869",
+      "fred-geary-1868",
+      "jack-bell-1868",
+      "dickie-boyle-1869",
+      "jack-southworth-1866",
+      "richard-williams-1866",
+      "william-stewart-1867",
+      "smart-arridge-1872",
+      "robert-jones-1868",
+      "bob-howarth-1865",
+      "abe-hartley-1865",
+      "billy-lindsay-1865",
+      "bob-kelso-1865",
+      "fred-nidd-1869",
+      "james-mcewen-1872",
+      "john-whitehead-everton-1865",
+      "jack-walker-everton-1865",
+      "david-storrier-1865",
+      "harry-reay-everton-1865",
+      "alan-maxwell-1865",
+      "james-mcmillan-1869",
+      "jack-elliott-1865"
+    ],
+    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth 1893-94 and Williams 1891-94 per list. Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season ; not a full squad. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-southworth-1866: infobox boundary only",
+    "moves": [
+      {
+        "person": "jack-southworth-1866",
+        "from": "blackburn-rovers",
+        "to": "everton",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jack_Southworth"
+      }
+    ],
+    "positions": {
+      "bob-kelso-1863": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alf-milward-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgar-chadwick-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "johnny-holt-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "david-jardine-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alex-latta-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charlie-parry-1869": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "fred-geary-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jack-bell-1868": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dickie-boyle-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-southworth-1866": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "richard-williams-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-stewart-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "smart-arridge-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-jones-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "bob-howarth-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "abe-hartley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "billy-lindsay-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "bob-kelso-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fred-nidd-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-mcewen-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-whitehead-everton-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jack-walker-everton-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-storrier-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-reay-everton-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alan-maxwell-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-mcmillan-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-elliott-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "bury",
+    "ground": "gigg-lane",
+    "players": [
+      "jack-plant-1871",
+      "david-skea-1871",
+      "thomas-wyllie-1872",
+      "leonard-smith-1873",
+      "jonah-james-1868",
+      "benjamin-ward-1872",
+      "george-thompson-1872",
+      "joseph-carter-1870",
+      "philip-morgan-1867",
+      "nicholas-hughes-1871",
+      "archibald-harris-1863"
+    ],
+    "notes": "R-46: Wikipedia list gives Bury 1890-98 (page: signed 1890); the list rows of the 1894 arrivals start 1894, so only Plant is staged for 1893-94. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, https://en.wikipedia.org/wiki/Jack_Plant R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "leonard-smith-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jonah-james-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "benjamin-ward-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-thompson-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joseph-carter-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "philip-morgan-1867": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "nicholas-hughes-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archibald-harris-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jack-plant-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-skea-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-wyllie-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "leonard-smith-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonah-james-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "benjamin-ward-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-thompson-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-carter-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "philip-morgan-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nicholas-hughes-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "archibald-harris-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "harry-daft-1866",
+      "george-toone-1868",
+      "fay-harper-1865",
+      "jack-hendry-1865",
+      "charlie-bramley-1865",
+      "david-calderhead-1864",
+      "alf-shelton-1865",
+      "arthur-watson-1865-2",
+      "sam-donnelly-1865",
+      "james-logan-1865",
+      "daniel-bruce-1865",
+      "elijah-allsopp-1865",
+      "william-burrows-1865",
+      "jimmy-burke-1865",
+      "harry-dixon-1865",
+      "arthur-henfrey-1865",
+      "george-kerr-1865",
+      "louis-king-1865",
+      "john-mabbott-1865",
+      "jimmy-mclachlan-1865",
+      "archie-osborne-1869",
+      "henry-sissons-1865",
+      "george-shepperson-1865",
+      "frank-wilkinson-1865"
+    ],
+    "notes": "R-46: list row 1888-1894. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players R-54: the 11 of the 1894 FA Cup final plus the other 13 named men of the Wikipedia 1893-94 Notts County season table (28 men there; 4 initial-only/surname-only entries Askew, Dean, I. Gadsby, W. L. Murray left out). Second Division, 3rd; FA Cup winners 31 March 1894; lost the 28 April test match 0-4 to Preston. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season ; not a full squad.",
+    "positions": {
+      "harry-daft-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "george-toone-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fay-harper-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-hendry-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "charlie-bramley-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "david-calderhead-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alf-shelton-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "arthur-watson-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "sam-donnelly-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-logan-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-bruce-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "elijah-allsopp-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-burrows-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-burke-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-dixon-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "arthur-henfrey-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-kerr-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "louis-king-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-mabbott-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-mclachlan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "archie-osborne-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "henry-sissons-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "george-shepperson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "frank-wilkinson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "liverpool",
+    "ground": "anfield",
+    "players": [
+      "harry-bradshaw-1873",
+      "gerard-dewhurst-1865",
+      "douglas-dick-1865",
+      "john-givens-1865",
+      "patrick-gordon-1865",
+      "andrew-hannah-1864",
+      "davy-henderson-1865",
+      "james-henderson-1865-3",
+      "abel-hughes-1865",
+      "james-mcbride-1865",
+      "john-mccartney-1865",
+      "duncan-mclean-1868",
+      "billy-mcowen-1871",
+      "joe-mcque-1873",
+      "hugh-mcqueen-1865",
+      "matthew-mcqueen-1865",
+      "malcolm-mcvean-1871",
+      "jimmy-stott-1865",
+      "albert-worgan-1865"
+    ],
+    "notes": "R-54: the 19 men of the Wikipedia 1893-94 Liverpool season squad table (apps and goals there); Second Division champions, unbeaten (22 wins, 6 draws), promoted by the 28 April 1894 test match. Birth years of James Henderson (1870), McCartney (1870), McLean (1868) and Bradshaw (1873) from the page text/titles. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; not a full squad. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "harry-bradshaw-1873",
+        "from": "northwich-victoria",
+        "to": "liverpool",
+        "date": "1893-10",
+        "source": "https://en.wikipedia.org/wiki/Harry_Bradshaw_(footballer,_born_1873)"
+      }
+    ],
+    "positions": {
+      "harry-bradshaw-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "gerard-dewhurst-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "douglas-dick-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-givens-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "patrick-gordon-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "andrew-hannah-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "davy-henderson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "james-henderson-1865-3": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "abel-hughes-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-mcbride-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-mccartney-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "duncan-mclean-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "billy-mcowen-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-mcque-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-mcqueen-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "matthew-mcqueen-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "malcolm-mcvean-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-stott-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "albert-worgan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "players": [
+      "william-lowery-1865",
+      "andrew-ramsay-1865",
+      "joe-ryder-1865",
+      "harry-jeffrey-1865",
+      "james-miller-1865",
+      "thomas-rodgers-1865",
+      "robert-crielly-1865",
+      "willie-graham-1865",
+      "joseph-mckane-1865",
+      "thomas-bartlett-1865",
+      "john-bowman-1865",
+      "thomas-crate-1865",
+      "toby-gillespy-1865",
+      "john-inglis-1865",
+      "matthew-keir-1865",
+      "john-law-1865",
+      "john-patten-1865",
+      "charlie-quinn-1865",
+      "isaac-ryder-1865",
+      "william-simm-1865",
+      "jock-sorley-1865",
+      "willie-thompson-1865",
+      "joseph-wallace-1865",
+      "robert-willis-1865",
+      "ralph-aitken-1863",
+      "thomas-hutchinson-1865"
+    ],
+    "notes": "R-54: Wikipedia 1893-94 Newcastle United season appearance table, 24 men with a first name (J Laverick and J Barr, initial only, left out). Fourth in the Second Division; out of the FA Cup to Bolton (1-2) in the second round. Nationalities from the table flags. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record.",
+    "positions": {
+      "william-lowery-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-ramsay-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-ryder-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-jeffrey-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-miller-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-rodgers-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-crielly-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "willie-graham-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joseph-mckane-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-bartlett-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-bowman-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "thomas-crate-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "toby-gillespy-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-inglis-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "matthew-keir-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-law-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-patten-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charlie-quinn-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "isaac-ryder-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-simm-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jock-sorley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "willie-thompson-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "joseph-wallace-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-willis-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ralph-aitken-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-hutchinson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "burslem-port-vale",
+    "ground": "athletic-ground-cobridge",
+    "players": [
+      "tom-baddeley-1865",
+      "joe-frail-1869",
+      "hugh-mackay-1865-2",
+      "sam-bennion-1865",
+      "william-corfield-1865",
+      "g-s-eccles-1865",
+      "bob-ramsay-1865",
+      "william-rhodes-1865",
+      "george-youds-1865",
+      "joseph-boughey-1865",
+      "john-edwards-1865",
+      "billy-elson-1865",
+      "fred-farrington-1865",
+      "bob-mccrindle-1865",
+      "jimmy-scarratt-1865",
+      "james-smith-1865-2",
+      "alf-wood-1865-2",
+      "billy-beats-1865",
+      "lewis-campbell-1865",
+      "dick-danks-1865",
+      "meshach-dean-1865",
+      "james-clutton-1865",
+      "alex-sands-burslem-port-vale-1865"
+    ],
+    "notes": "R-54: Wikipedia 1893-94 Burslem Port Vale season squad table (21 men; two who left, Clutton and Sands, not added). Nationality guessed from the name where the page shows none (Corfield, Ramsay, Rhodes, Farrington, Smith listed by flag only or \"not listed\"). Seventh in the Second Division. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; not a full squad.",
+    "positions": {
+      "tom-baddeley-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "joe-frail-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-mackay-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "sam-bennion-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-corfield-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "g-s-eccles-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bob-ramsay-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-rhodes-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-youds-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-boughey-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-edwards-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "billy-elson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "fred-farrington-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-mccrindle-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-scarratt-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-smith-1865-2": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alf-wood-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "billy-beats-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "lewis-campbell-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "dick-danks-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "meshach-dean-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-clutton-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alex-sands-burslem-port-vale-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "bolton-wanderers",
+    "ground": "pikes-lane",
+    "players": [
+      "john-sutcliffe-1868",
+      "john-somerville-1865",
+      "di-jones-1867",
+      "alex-paton-1865",
+      "archie-hughes-1865",
+      "harry-gardiner-1865",
+      "jim-wilson-1865",
+      "robert-tannahill-1865",
+      "jim-cassidy-1865",
+      "joe-dickenson-1865",
+      "handel-bentley-1865",
+      "jimmy-turner-1865-2",
+      "john-willie-sutcliffe-1868",
+      "davie-weir-1863"
+    ],
+    "notes": "R-54: only the eleven of the 1894 FA Cup final (Wikipedia 1894 FA Cup final); not a full 1893-94 squad. Nationalities of Paton, Hughes, Tannahill, Dickenson are guesses from the names (flagged placeholders). R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "john-sutcliffe-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-somerville-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "di-jones-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-paton-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "archie-hughes-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "harry-gardiner-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jim-wilson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-tannahill-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jim-cassidy-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joe-dickenson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "handel-bentley-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jimmy-turner-1865-2": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-willie-sutcliffe-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "davie-weir-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "players": [
+      "charles-booth-1865",
+      "james-boyle-1865",
+      "stanley-briggs-1865",
+      "thomas-bryan-1865",
+      "robert-buist-1865",
+      "lycurgus-burrows-1865",
+      "joseph-cooper-1865",
+      "gavin-crawford-1865",
+      "fred-davis-1871",
+      "daniel-devine-1865",
+      "arthur-elliott-1865",
+      "duncan-gemmell-1865",
+      "billy-heath-1865-2",
+      "james-henderson-1865-4",
+      "david-howat-1865",
+      "william-jeffery-1865",
+      "frank-kirk-1865",
+      "william-mcnab-1865",
+      "patrick-obrien-1865",
+      "joe-powell-1870",
+      "walter-shaw-1865-2",
+      "john-storrs-1865",
+      "charlie-williams-1873",
+      "walter-williams-1865",
+      "arthur-worrall-1869",
+      "charles-ambler-1868",
+      "george-groves-1868",
+      "william-jeffrey-1868"
+    ],
+    "notes": "R-54: the named men of the Wikipedia 1893-94 Woolwich Arsenal season table (all-competition apps incl. friendlies; initial-only and no-appearance entries Cook, Watson, C. McGahey, P. Mortimer, W. C. Muir, G. H. Jacques, Robert Buchanan left out). First season in the League, Second Division, 9th. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; not a full squad.",
+    "positions": {
+      "charles-booth-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-boyle-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "stanley-briggs-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-bryan-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "robert-buist-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "lycurgus-burrows-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-cooper-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "gavin-crawford-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fred-davis-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "daniel-devine-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "arthur-elliott-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "duncan-gemmell-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "billy-heath-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-henderson-1865-4": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-howat-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-jeffery-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "frank-kirk-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-mcnab-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "patrick-obrien-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-powell-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "walter-shaw-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-storrs-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "charlie-williams-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "walter-williams-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "arthur-worrall-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charles-ambler-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-groves-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-jeffrey-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "middlesbrough-ironopolis",
+    "ground": "paradise-ground-middlesbrough",
+    "players": [
+      "philip-bach-1865",
+      "thomas-seymour-1865",
+      "archibald-hughes-1865",
+      "tommy-mccairns-1873",
+      "james-nixon-1865",
+      "george-millar-ironopolis-1865",
+      "mark-upton-1865",
+      "donald-mcnair-1865",
+      "henry-allport-1873",
+      "walter-adams-1865",
+      "robert-cooper-grimsby-town-1865",
+      "thomas-hunter-ironopolis-1865",
+      "roger-ord-1865",
+      "jimmy-grewer-1865",
+      "john-oliver-1865",
+      "sandy-wallace-1865"
+    ],
+    "notes": "R-54: the six men of the club article's 1893-94 list that carry a full first name (others G. Watts, J. Elliott, R. Nicholson, J. Hill, P. Coupar are initial-only: not staged). Eleventh in the Second Division; dissolved May 1894. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-420: Ironopolis XIs of Liverpool v Ironopolis 2 Sep and 7 Oct 1893 (lfchistory.net 4462, 4483), full names only; Grewer, Oliver, Wallace and Cooper by Wikipedia infobox 1893-94; Bach, Seymour, McReddie from the club article squad list.",
+    "positions": {
+      "philip-bach-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "thomas-seymour-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-hughes-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tommy-mccairns-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-nixon-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-millar-ironopolis-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mark-upton-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "donald-mcnair-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "henry-allport-1873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "walter-adams-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-cooper-grimsby-town-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "thomas-hunter-ironopolis-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roger-ord-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-grewer-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-oliver-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sandy-wallace-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "harry-fletcher-1865",
+      "jack-l-jones-1869",
+      "james-whitehouse-1865",
+      "john-ackroyd-1868",
+      "tommy-mccairns-1873",
+      "jimmy-lundie-1861",
+      "tom-frith-1866",
+      "sandy-higgins-1865",
+      "harry-rose-1870",
+      "james-graham-grimsby-town-1865",
+      "james-russell-grimsby-town-1865",
+      "dave-riddoch-1865"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Grimsby XIs of Liverpool v Grimsby 30 Dec 1893 and 31 Mar 1894 (lfchistory.net 4481, 4469); existing Grimsby ids reused. R-709: Grimsby moved to Abbey Park in 1889 and left in 1899 (https://en.wikipedia.org/wiki/Grimsby_Town_F.C.; https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)).",
+    "ground": "abbey-park",
+    "positions": {
+      "harry-fletcher-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jack-l-jones-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-whitehouse-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-ackroyd-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "tommy-mccairns-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jimmy-lundie-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-frith-1866": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sandy-higgins-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-rose-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-graham-grimsby-town-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-russell-grimsby-town-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "dave-riddoch-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "billy-bennett-1872",
+      "george-clawley-1865",
+      "harry-stafford-1869",
+      "john-pearson-1868",
+      "joseph-sandham-1865",
+      "alfred-cope-1865",
+      "herbert-crawford-1865",
+      "walter-cartwright-crewe-alexandra-1865",
+      "james-peake-crewe-alexandra-1865",
+      "john-jones-crewe-alexandra-1865",
+      "robert-roberts-1866"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-420: Crewe XIs of Liverpool v Crewe 28 Dec 1893 and 24 Mar 1894 (lfchistory.net 4466, 4478), full names only; initials (E Hickton, J Burrows, S Barnett, A Hall, R Roberts, D McDonald, A Bayman, JB Sproston, J Woolfe, IB Sandham) skipped. R-424: Robert Roberts (Wikipedia: Crewe 1892-94, 38 league apps over the two seasons). Source: https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865) R-709: \"Until 1896, Crewe played at the Alexandra Recreation Ground\" (https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.).",
+    "ground": "alexandra-recreation-ground",
+    "positions": {
+      "billy-bennett-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "george-clawley-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-stafford-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-pearson-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "joseph-sandham-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alfred-cope-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "herbert-crawford-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "walter-cartwright-crewe-alexandra-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-peake-crewe-alexandra-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-jones-crewe-alexandra-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-roberts-1866": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "albert-flewitt-1865",
+      "don-lees-1873",
+      "frank-smallman-1865",
+      "herbert-wiltshire-1871",
+      "jack-chadburn-1873",
+      "joe-raby-1873",
+      "john-irving-1865",
+      "mick-richardson-1874",
+      "ned-mettam-1868",
+      "quentin-neill-1865",
+      "slotch-shaw-1865",
+      "william-graham-1865-2",
+      "william-gresham-1865",
+      "james-stothert-lincoln-city-1865",
+      "fred-jones-lincoln-city-1865",
+      "sandy-mcmillan-lincoln-city-1865"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-424: full-name men printed in the Lincoln XIs of Liverpool v Lincoln 9 Sep 1893 and 17 Mar 1894 (lfchistory.net games 4485, 4461) and not yet in this squad; initial-only W Tice skipped. R-709: Lincoln played at John O'Gaunt's 1884-1895; Sincil Bank opened 1895 (https://en.wikipedia.org/wiki/Sincil_Bank). The top-level 1893-94 row names sincil-bank: replace by hand (the fold keeps the top value). PM (R-709 fold): ground john-o-gaunts — the Sincil Bank page prints John O'Gaunt's 1884-1895 and Sincil Bank opening in 1895.",
+    "ground": "john-o-gaunts",
+    "positions": {
+      "albert-flewitt-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "don-lees-1873": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frank-smallman-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "herbert-wiltshire-1871": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jack-chadburn-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joe-raby-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-irving-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mick-richardson-1874": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ned-mettam-1868": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "quentin-neill-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "slotch-shaw-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-graham-1865-2": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-gresham-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-stothert-lincoln-city-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "fred-jones-lincoln-city-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sandy-mcmillan-lincoln-city-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "bob-milarvie-1864",
+      "david-russell-1862",
+      "james-cairns-1872",
+      "joe-davies-1870",
+      "john-mcvicker-1868",
+      "john-milne-1865",
+      "tom-forrester-1865",
+      "walter-bowman-1865",
+      "william-egan-1872",
+      "wilmot-turner-1865",
+      "hugh-morris-1865",
+      "william-douglas-1865",
+      "fred-steele-1865",
+      "david-robson-1865",
+      "harry-middleton-1865",
+      "danny-whittle-1865",
+      "adam-carson-1865",
+      "robert-robinson-1865",
+      "jimmy-yates-1865-2",
+      "frank-dyer-1865",
+      "alf-edge-1865",
+      "william-hopkins-1865",
+      "james-baker-ardwick-1865",
+      "arnold-bennett-ardwick-1865",
+      "john-hughes-ardwick-1865",
+      "arnold-jones-ardwick-1865",
+      "arthur-mcdowell-ardwick-1865",
+      "joe-obrien-ardwick-1865",
+      "ernie-pickford-ardwick-1865",
+      "douglas-robertson-ardwick-1865",
+      "william-saddington-ardwick-1865",
+      "arthur-spittle-ardwick-1865",
+      "james-stenson-ardwick-1865",
+      "william-willey-ardwick-1865",
+      "eric-regan-1865"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-424: men printed with full names in the squad table of the Wikipedia page https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season (rows read: Baker to Yates; ambiguous \"James/Joshua Hargreaves\" and \"Herbert/Harry Stones\" skipped; Joe Davies, Walter Bowman and others were already staged) and the Liverpool XIs of 16 Sep and 2 Dec 1893 (lfchistory.net games 4460, 4476). Jimmy Yates: Wikipedia places him at Ardwick until Dec 1893, staged id jimmy-yates-1865-2. R-709: Ardwick home matches at Hyde Road (stadium field of the season page https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season; ground opened 1887 for the club).",
+    "ground": "hyde-road",
+    "positions": {
+      "bob-milarvie-1864": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-russell-1862": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-cairns-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-davies-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-mcvicker-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-milne-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-forrester-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "walter-bowman-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-egan-1872": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "wilmot-turner-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-morris-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-douglas-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "fred-steele-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-robson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-middleton-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "danny-whittle-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "adam-carson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-robinson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jimmy-yates-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frank-dyer-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alf-edge-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-hopkins-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-baker-ardwick-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "arnold-bennett-ardwick-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-hughes-ardwick-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "arnold-jones-ardwick-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "arthur-mcdowell-ardwick-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joe-obrien-ardwick-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ernie-pickford-ardwick-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "douglas-robertson-ardwick-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-saddington-ardwick-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "arthur-spittle-ardwick-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-stenson-ardwick-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "william-willey-ardwick-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "eric-regan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "northwich-victoria",
+    "players": [
+      "alf-edge-1865",
+      "billy-meredith-1874",
+      "george-hornby-1865",
+      "william-george-postles-1865",
+      "thomas-scanlan-1865",
+      "gerald-preston-1865",
+      "jack-mates-northwich-victoria-1865",
+      "pat-finnerhan-1872",
+      "george-hatton-1865",
+      "thomas-tierney-1875",
+      "william-almond-tottenham-hotspur-1865"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-420: men printed with full names in the Northwich XIs of Liverpool v Northwich 3 Feb 1894 and 28 Mar 1894 (lfchistory.net game pages 4479, 4467); initial-only entries (W Guest, T Barlow, T Clarke, GA Drinkwater, C Eyres, H Gallimore, T Bailey) skipped. Pat Finnerhan reuses pat-finnerhan-1872. R-424: Tommy Tierney (Wikipedia: Northwich Victoria 1893-94, 4 league apps) and Willie Almond (Wikipedia \"Willie Almond\": Northwich Victoria 1893-94, 5 league apps, then Millwall 1894-95 and Tottenham 1895-97); Almond reuses the staged Tottenham id (the same article places him at Tottenham 1895-97). Sources: https://en.wikipedia.org/wiki/Tommy_Tierney, https://en.wikipedia.org/wiki/Willie_Almond R-429: men printed (full names; surname-only and initial-only entries skipped) in the squad/appearances table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Northwich_Victoria_F.C._season ; not a full squad. R-709: \"return fixture against Liverpool was played on 28 March at the Drill Field\" (https://en.wikipedia.org/wiki/1893%E2%80%9394_Northwich_Victoria_F.C._season); ground 1875-2002. PM (R-709 fold): ground drill-field-northwich — the 1893-94 Northwich Victoria season page names the Drill Field for the 28 March 1894 match (the fold kept the null top-level value).",
+    "ground": "drill-field-northwich",
+    "positions": {
+      "alf-edge-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "billy-meredith-1874": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-hornby-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-george-postles-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thomas-scanlan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "gerald-preston-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-mates-northwich-victoria-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "pat-finnerhan-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-hatton-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-tierney-1875": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-almond-tottenham-hotspur-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "charlie-leatherbarrow-1865",
+      "david-copeland-1865",
+      "jimmy-warner-1865",
+      "joe-lofthouse-1864",
+      "tom-bayley-1868",
+      "tom-hawkins-1865",
+      "robert-smillie-1866",
+      "norman-forsyth-1865",
+      "sammy-holmes-1865",
+      "walter-mcwhinnie-1865",
+      "joe-obrien-walsall-1865",
+      "billy-dunn-1865"
+    ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Walsall XIs of Liverpool v Walsall 11 Nov and 9 Dec 1893 (lfchistory.net 4458, 4484), full names only; Billy Dunn reuses billy-dunn-1865 (Wikidata span Walsall 1893). R-437: Robert Smillie (Walsall Town Swifts 1893-94, 14 apps, last appearance December 1893) added. R-709: the new ground in West Bromwich Road, Walsall 1893-1896 (https://en.wikipedia.org/wiki/Walsall_F.C.); Chuckery used 1875 until 1893.",
+    "moves": [
+      {
+        "person": "robert-smillie-1866",
+        "from": "sunderland",
+        "to": "walsall",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)"
+      }
+    ],
+    "ground": "west-bromwich-road-walsall",
+    "positions": {
+      "charlie-leatherbarrow-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-copeland-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-warner-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-lofthouse-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "tom-bayley-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "tom-hawkins-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-smillie-1866": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "norman-forsyth-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "sammy-holmes-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "walter-mcwhinnie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-obrien-walsall-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "billy-dunn-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "darwen",
+    "ground": "barley-bank",
+    "players": [
+      "allan-maxwell-1870",
+      "david-owen-1865",
+      "james-haddow-1872",
+      "john-leach-1866",
+      "jonty-entwistle-1868",
+      "malcolm-sutherland-darwen-1865",
+      "robert-smith-1865-2",
+      "timothy-marsden-1865",
+      "william-mckennie-1865",
+      "john-mcknight-darwen-1865",
+      "johnny-horne-1862"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Darwen 1891-94 spans (Owen, Sutherland, Smith: Wikidata + Wikipedia), McKnight (Wikipedia, Darwen 1893-94) and John Kay Horne (Wikipedia: Darwen 1893-94, 1 League app).",
+    "positions": {
+      "allan-maxwell-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "david-owen-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-haddow-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-leach-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jonty-entwistle-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "malcolm-sutherland-darwen-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-smith-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "timothy-marsden-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-mckennie-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-mcknight-darwen-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "johnny-horne-1862": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "alf-spouncer-1877",
+      "john-scott-1865-2",
+      "harry-munro-gainsborough-trinity-1865",
+      "lawrence-moore-1871",
+      "adam-baker-1874",
+      "samuel-james-1874",
+      "roger-griffiths-1873",
+      "charles-phillips-1867",
+      "john-shaw-1873",
+      "joseph-watson-1871",
+      "david-taylor-1867"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "lawrence-moore-1871": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "adam-baker-1874": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "samuel-james-1874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roger-griffiths-1873": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "charles-phillips-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-shaw-1873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-watson-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-taylor-1867": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alf-spouncer-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-scott-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-munro-gainsborough-trinity-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "lawrence-moore-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "adam-baker-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "samuel-james-1874": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roger-griffiths-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "charles-phillips-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-shaw-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-watson-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "david-taylor-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "gainsborough-trinity-ground"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "harry-edwards-1870",
+      "harry-bailey-1865",
+      "nathaniel-harrison-1866",
+      "caleb-harris-1868",
+      "gilbert-lewis-1869",
+      "elijah-jones-1861",
+      "dennis-lewis-1866",
+      "joseph-wright-1867",
+      "stephen-walker-1869",
+      "dennis-ward-1871",
+      "robert-phillips-1869"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "nathaniel-harrison-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "caleb-harris-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "gilbert-lewis-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "elijah-jones-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-lewis-1866": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joseph-wright-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "stephen-walker-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dennis-ward-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-phillips-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "harry-edwards-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "harry-bailey-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "nathaniel-harrison-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "caleb-harris-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gilbert-lewis-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "elijah-jones-1861": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-lewis-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-wright-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "stephen-walker-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-ward-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "robert-phillips-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "leicester-fosse-ground"
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "fred-allen-1860",
+      "hugh-galbraith-1866",
+      "jesse-robinson-1866",
+      "nicholas-johnson-1867",
+      "ezra-hill-1865",
+      "fred-thompson-1872",
+      "benjamin-carter-1865",
+      "eli-williams-1865",
+      "frederic-lee-1868",
+      "jonathan-jackson-1867",
+      "tom-ward-1870"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "positions": {
+      "jesse-robinson-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nicholas-johnson-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ezra-hill-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "fred-thompson-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "benjamin-carter-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eli-williams-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frederic-lee-1868": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jonathan-jackson-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-ward-1870": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "fred-allen-1860": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugh-galbraith-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jesse-robinson-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nicholas-johnson-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ezra-hill-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-thompson-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "benjamin-carter-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "eli-williams-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "frederic-lee-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonathan-jackson-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tom-ward-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "luton-town-ground"
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "george-ekins-1871",
+      "jimmy-munro-1870",
+      "walter-perry-1865",
+      "archie-bastock-1869",
+      "alexander-rowan-1865",
+      "arthur-stokes-1865",
+      "tommy-walker-1865",
+      "samuel-jones-burton-swifts-1865",
+      "jack-berry-1865",
+      "john-west-burton-swifts-1865",
+      "william-mason-burton-swifts-1865",
+      "ted-birch-1865",
+      "alex-boggie-burton-swifts-1865",
+      "joseph-dewey-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-420: Burton Swifts XIs of Liverpool v Burton Swifts 21 Oct 1893 and 3 Mar 1894 (lfchistory.net 4463, 4480), full names only; Frederick Ekins (printed) is not merged with George Ekins. Wikipedia infoboxes: Stokes 1893-94 (Burton Swifts), Bastock from 1893, Rowan 1893-94, Walker 1893-95, Perry 1891-94. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alexander-rowan-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1867 R-709: Peel Croft tenancy of Burton Swifts 1890-1901, opened as a football ground 1891 (https://en.wikipedia.org/wiki/Peel_Croft; https://en.wikipedia.org/wiki/Burton_Swifts_F.C.). PM (R-709 fold): ground peel-croft — the Peel Croft page prints Burton Swifts as tenants 1890-1901 (the fold kept the null top-level value).",
+    "ground": "peel-croft",
+    "moves": [
+      {
+        "person": "alexander-rowan-1865",
+        "from": "sheffield-wednesday",
+        "to": "burton-swifts",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Alexander_Rowan"
+      }
+    ],
+    "positions": {
+      "george-ekins-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jimmy-munro-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-perry-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archie-bastock-1869": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alexander-rowan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "arthur-stokes-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tommy-walker-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "samuel-jones-burton-swifts-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jack-berry-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-west-burton-swifts-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-mason-burton-swifts-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ted-birch-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alex-boggie-burton-swifts-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joseph-dewey-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "rotherham-town",
+    "players": [
+      "arthur-wharton-1865",
+      "percy-watson-1865",
+      "walter-hobson-rotherham-town-1865",
+      "charlie-leatherbarrow-1865",
+      "fred-turner-1865",
+      "john-barr-rotherham-town-1865",
+      "horace-simmonite-1865",
+      "bill-longden-1865",
+      "peter-rae-1865",
+      "john-mccormick-1865",
+      "alf-pickering-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-420: Rotherham XIs of Liverpool v Rotherham 6 and 13 Jan 1894 (lfchistory.net 4470, 4473), full names only; Hobson, Longden and Watson also by Wikipedia infobox 1893-94. R-709: the page prints the 1891 move from Clifton Lane to Clifton Grove and no later move (https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)); highest League crowd there 1893 (staged R-23).",
+    "ground": "clifton-grove-rotherham",
+    "positions": {
+      "arthur-wharton-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "percy-watson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-hobson-rotherham-town-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charlie-leatherbarrow-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fred-turner-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-barr-rotherham-town-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "horace-simmonite-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "bill-longden-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "peter-rae-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-mccormick-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alf-pickering-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "reading",
+    "players": [
+      "david-thomas-1865",
+      "herbert-turner-1872",
+      "reuben-watson-1867",
+      "jonathan-thompson-1867",
+      "james-ward-1872",
+      "joseph-cook-1872",
+      "christopher-brown-1864",
+      "emanuel-hughes-1871",
+      "sampson-hill-1866",
+      "enoch-wilson-1867",
+      "albert-walker-1873"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "david-thomas-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "herbert-turner-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "reuben-watson-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jonathan-thompson-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-ward-1872": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joseph-cook-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "christopher-brown-1864": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "emanuel-hughes-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "sampson-hill-1866": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "enoch-wilson-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "albert-walker-1873": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "david-thomas-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "herbert-turner-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "reuben-watson-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonathan-thompson-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "james-ward-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-cook-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "christopher-brown-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "emanuel-hughes-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sampson-hill-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enoch-wilson-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "albert-walker-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "reading-ground"
+  },
+  {
+    "club": "heanor-town",
+    "players": [
+      "hugh-taylor-1874",
+      "phillip-edwards-1868",
+      "george-king-1869",
+      "luke-jones-1865",
+      "edmund-davies-1865",
+      "josiah-lewis-1871",
+      "caleb-brown-1865",
+      "israel-turner-1865",
+      "john-turner-1873",
+      "alexander-king-1866",
+      "martin-brown-1873"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "hugh-taylor-1874": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "phillip-edwards-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-king-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "luke-jones-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "edmund-davies-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "josiah-lewis-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "caleb-brown-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "israel-turner-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-turner-1873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alexander-king-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "martin-brown-1873": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "hugh-taylor-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "phillip-edwards-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-king-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luke-jones-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-davies-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "josiah-lewis-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "caleb-brown-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "israel-turner-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-turner-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alexander-king-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "martin-brown-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "heanor-town-ground"
+  },
+  {
+    "club": "accrington",
+    "players": [
+      "ernest-lee-1864",
+      "robert-wood-1870",
+      "bernard-davis-1871",
+      "david-wood-1866",
+      "isaac-parker-1874",
+      "daniel-allen-1871",
+      "rowland-harrison-1866",
+      "edmund-jones-1875",
+      "jonah-james-1872",
+      "francis-bennett-1872",
+      "ambrose-morgan-1871"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "ernest-lee-1864": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-wood-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bernard-davis-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-wood-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "isaac-parker-1874": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "daniel-allen-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rowland-harrison-1866": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "edmund-jones-1875": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jonah-james-1872": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "francis-bennett-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ambrose-morgan-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ernest-lee-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "robert-wood-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bernard-davis-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "david-wood-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaac-parker-1874": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "daniel-allen-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "rowland-harrison-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-jones-1875": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonah-james-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francis-bennett-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ambrose-morgan-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "accrington-ground"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "adam-cook-1870",
+      "ben-moore-1873",
+      "cornelius-walker-1870",
+      "william-lee-1872",
+      "eli-taylor-1865",
+      "squire-moore-1866",
+      "griffith-griffiths-1867",
+      "sidney-harris-1871",
+      "gilbert-clark-1869",
+      "dan-jackson-1871",
+      "horatio-smith-1863"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "adam-cook-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ben-moore-1873": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "cornelius-walker-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-lee-1872": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "eli-taylor-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "squire-moore-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "griffith-griffiths-1867": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sidney-harris-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "gilbert-clark-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dan-jackson-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "horatio-smith-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "adam-cook-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ben-moore-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "cornelius-walker-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "william-lee-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "eli-taylor-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "squire-moore-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "griffith-griffiths-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sidney-harris-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gilbert-clark-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dan-jackson-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "horatio-smith-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "middlesbrough-ground"
+  },
+  {
+    "club": "south-shore",
+    "players": [
+      "job-moore-1865",
+      "oliver-edwards-1872",
+      "michael-harris-1871",
+      "dennis-carter-1861",
+      "sampson-walker-1867",
+      "joe-moore-1867",
+      "cornelius-ward-1872",
+      "aaron-wilson-1866",
+      "tom-baker-1871",
+      "ben-evans-1867",
+      "peter-green-1865"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "job-moore-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "oliver-edwards-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "michael-harris-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-carter-1861": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sampson-walker-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joe-moore-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "cornelius-ward-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "aaron-wilson-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tom-baker-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ben-evans-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "peter-green-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "job-moore-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oliver-edwards-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "michael-harris-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-carter-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sampson-walker-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joe-moore-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "cornelius-ward-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "aaron-wilson-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tom-baker-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ben-evans-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-green-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "south-shore-ground"
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "frederick-cooper-1873",
+      "horace-allen-1865",
+      "sampson-taylor-1867",
+      "abraham-bennett-1870",
+      "horace-clarke-1871",
+      "alfred-bennett-1861",
+      "thomas-griffiths-1867",
+      "jonathan-parker-1866",
+      "edwin-thompson-1869",
+      "gilbert-jones-1864",
+      "dan-roberts-1871"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "frederick-cooper-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "horace-allen-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "sampson-taylor-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "abraham-bennett-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "horace-clarke-1871": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "alfred-bennett-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-griffiths-1867": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jonathan-parker-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edwin-thompson-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "gilbert-jones-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-roberts-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "frederick-cooper-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "horace-allen-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sampson-taylor-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abraham-bennett-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "horace-clarke-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfred-bennett-1861": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "thomas-griffiths-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonathan-parker-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edwin-thompson-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gilbert-jones-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dan-roberts-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "stockport-county-ground"
+  },
+  {
+    "club": "burton-wanderers",
+    "players": [
+      "phillip-thomas-1873",
+      "frederic-shaw-1865",
+      "elias-watson-1873",
+      "lewis-prince-1873",
+      "isaac-carter-1873",
+      "fred-white-1864",
+      "edwin-cooper-1870",
+      "anthony-wright-1868",
+      "roger-morris-1870",
+      "jacob-wilson-1872",
+      "hugh-harrison-1873"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65).",
+    "positions": {
+      "phillip-thomas-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "frederic-shaw-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "elias-watson-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "lewis-prince-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "isaac-carter-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "fred-white-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edwin-cooper-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "anthony-wright-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roger-morris-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jacob-wilson-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-harrison-1873": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "phillip-thomas-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "frederic-shaw-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "elias-watson-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "lewis-prince-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaac-carter-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-white-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edwin-cooper-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "anthony-wright-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roger-morris-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jacob-wilson-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugh-harrison-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "ground": "burton-wanderers-ground"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bury",
+    "name": "Bury",
+    "fullName": "Bury Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bury_F.C.",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Founded 24 April 1885 from the Bury Wesleyans and Bury Unitarians church teams, professional from the start; Gigg Lane from 1885-86 (first match 12 Sept 1885, 4-3 v Wigan). Lancashire League founder: 2nd 1889-90, champions 1890-91 and 1891-92. Lancashire Cup first won 1891-92; Shakers nickname from the 1892 cup final. Elected to the League 1894."
+  },
+  {
+    "id": "dundee",
+    "name": "Dundee",
+    "fullName": "Dundee Football Club",
+    "founded": 1893,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee_F.C.",
+      "https://londonhearts.com/scores/games/189310211.html",
+      "https://londonhearts.com/scores/games/189312161.html",
+      "https://londonhearts.com/scores/games/189403171.html",
+      "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final"
+    ],
+    "notes": "R-34 minimal record: Founded 1893 by the merger of East End and Our Boys to seek election to the Scottish Football League (first League game 12 Aug 1893). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: Dens Park (dens-park) from 1899; Division One runners-up 1902-03, 1906-07, 1908-09; Scottish Cup winners 1910 (2-1 in the second replay v Clyde). History text added in R-77."
+  },
+  {
+    "id": "gainsborough-trinity",
+    "name": "Gainsborough Trinity",
+    "fullName": "Gainsborough Trinity Football Club",
+    "country": "england",
+    "founded": 1873,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1873 as Trinity Recreationists by the Rev George Langton Hodgkinson of Holy Trinity; the Northolme from 1884. Midland League founder: 7th 1889-90, champions 1890-91 (24 points from 18), runners-up 1891-92."
+  },
+  {
+    "id": "nelson",
+    "name": "Nelson",
+    "fullName": "Nelson Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html",
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read. | R-587: 1932-33 page links Nelson F.C.: founded 23 October 1882 by Nelson Cricket Club members; Football League 1921-31 (voted out, replaced by Chester); the League directors ordered the club closed after a meeting on 17 May 1934, a new company followed, and the club ceased football on 4 August 1936; Nelson Town (1936-39) and the 1946 club are later sides. No 1932-33 cup text printed. Id tied by link and article.",
+    "founded": 1882
+  },
+  {
+    "id": "reading",
+    "name": "Reading",
+    "fullName": "Reading Football Club",
+    "country": "england",
+    "founded": 1871,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C.",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "R-63: founded 25 Dec 1871 at a public meeting at the Bridge Street Rooms, organised by Joseph Edward Sydenham (later secretary). Grounds: Recreation Ground to 1878, Reading Cricket Ground 1878-82, Coley Park 1882-89, Caversham Cricket Ground 1889-96; professional from 1895; Elm Park opened 5 Sep 1896 (v A Roston Bourke's XI), home for 102 years. Founder member of the Southern League 1894 (Division One, fifth in 1894-95)."
+  },
+  {
+    "id": "stockport-county",
+    "name": "Stockport County",
+    "fullName": "Stockport County Football Club",
+    "founded": 1883,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C.",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
+    ],
+    "notes": "R-70 minimal record: formed in 1883 as Heaton Norris Rovers, renamed Stockport County in 1890; admitted to the Football League Second Division in 1900 (the 1900-01 page lists them as a new club, and also marks them re-elected after finishing 17th in 1900-01). Played at the Heaton Norris Recreation Ground, then a park on Green Lane, Heaton Norris from 1889 with the Nursery Inn as base, and at Edgeley Park from 1902. Nickname the Hatters. Original colours uncertain (possibly red and white). R-82: 16th in 1903-04 (27 points) and failed re-election in 1904; a season in the Lancashire Combination; back in the Second Division for 1905-06. Ground Edgeley Park since 1902 (left Green Lane)."
+  }
+]

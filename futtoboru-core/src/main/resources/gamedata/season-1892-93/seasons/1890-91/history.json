@@ -1,0 +1,75 @@
+[
+  {
+    "id": "history-league-table-1890-91",
+    "kind": "other",
+    "date": "1891",
+    "clubs": [
+      "everton",
+      "preston-north-end",
+      "notts-county",
+      "wolverhampton-wanderers",
+      "bolton-wanderers",
+      "blackburn-rovers",
+      "sunderland",
+      "burnley",
+      "aston-villa",
+      "accrington",
+      "derby-county",
+      "west-bromwich-albion"
+    ],
+    "summary": "Final 1890-91 League table (position, club, points): 1 everton 29; 2 preston-north-end 27; 3 notts-county 26; 4 wolverhampton-wanderers 26; 5 bolton-wanderers 25; 6 blackburn-rovers 24; 7 sunderland 23; 8 burnley 21; 9 aston-villa 18; 10 accrington 16; 11 derby-county 15; 12 west-bromwich-albion 12. Champions: Everton.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    ],
+    "notes": "Reference only (D17). Full P/W/D/L/GF/GA in docs/data/league_table_1889-91.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1890-91",
+    "kind": "other",
+    "date": "1891-03-21",
+    "clubs": [
+      "blackburn-rovers",
+      "notts-county"
+    ],
+    "summary": "1890-91 FA Cup winners: Blackburn Rovers 3-1 Notts County, 1891-03-21.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+    ],
+    "notes": "Reference only (D17); docs/data/facup_1890-91.csv."
+  },
+  {
+    "id": "history-adjustment-sunderland-1890-91",
+    "kind": "adjustment",
+    "date": "1891",
+    "clubs": [
+      "sunderland"
+    ],
+    "edition": "football-league-1890-91",
+    "points": -2,
+    "summary": "Sunderland had two League points deducted for fielding an unregistered player; they ended seventh on 23 points (25 won on the field).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    ],
+    "notes": "Reference only. Deduction date and the player's name were not captured in any source reached (docs/data/history/SEASONS_1889-91.md). The 132 results give 25 points; this record reproduces the published 23 (`validate_staging.py --pack-ready`)."
+  },
+  {
+    "id": "history-notts-county-limited-company-1890",
+    "kind": "other",
+    "date": "1890",
+    "clubs": [
+      "notts-county"
+    ],
+    "summary": "Notts County became a limited company in 1890, legal name 'the Notts. Incorporated Football Club'.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: printed year only (no month or day on the page)."
+  }
+]
