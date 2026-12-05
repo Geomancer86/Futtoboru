@@ -1,0 +1,249 @@
+{
+  "id": "1906-07",
+  "name": "1906-07 Season",
+  "description": "Staged pack for the 1906-07 season: First Division and Second Division of 20 clubs each, automatic promotion and relegation of two, re-election of the bottom three of the Second Division (start state stays 1888-89).",
+  "start": "1906-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+    "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex1907.html"
+  ],
+  "countries": [
+    "england",
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1906-07",
+      "competition": "football-league",
+      "name": "1906-07 Football League First Division",
+      "participants": [
+        "newcastle-united",
+        "bristol-city",
+        "everton",
+        "sheffield-united",
+        "aston-villa",
+        "bolton-wanderers",
+        "royal-arsenal",
+        "newton-heath",
+        "small-heath",
+        "sunderland",
+        "middlesbrough",
+        "blackburn-rovers",
+        "sheffield-wednesday",
+        "preston-north-end",
+        "liverpool",
+        "bury",
+        "ardwick",
+        "notts-county",
+        "derby-county",
+        "stoke"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1906-07_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1906-07",
+      "competition": "football-league-second",
+      "name": "1906-07 Football League Second Division",
+      "participants": [
+        "nottingham-forest",
+        "chelsea",
+        "leicester-fosse",
+        "west-bromwich-albion",
+        "bradford-city",
+        "wolverhampton-wanderers",
+        "burnley",
+        "barnsley",
+        "hull-city",
+        "leeds-city",
+        "grimsby-town",
+        "stockport-county",
+        "blackpool",
+        "gainsborough-trinity",
+        "glossop-north-end",
+        "burslem-port-vale",
+        "clapton-orient",
+        "chesterfield-town",
+        "lincoln-city",
+        "burton-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1906-07_second.csv, checked against the 380 results). Glossop is `glossop-north-end`, Chesterfield Town `chesterfield-town`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1906-07",
+      "competition": "fa-cup",
+      "name": "1906-07 FA Cup",
+      "participants": [
+        "bristol-city",
+        "leeds-city",
+        "burnley",
+        "aston-villa",
+        "liverpool",
+        "small-heath",
+        "southampton",
+        "watford",
+        "notts-county",
+        "preston-north-end",
+        "nottingham-forest",
+        "barnsley",
+        "blackburn-rovers",
+        "ardwick",
+        "sheffield-wednesday",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "brighton-and-hove-albion",
+        "grimsby-town",
+        "royal-arsenal",
+        "crewe-alexandra",
+        "accrington-stanley",
+        "middlesbrough",
+        "northampton-town",
+        "west-bromwich-albion",
+        "stoke",
+        "sunderland",
+        "leicester-fosse",
+        "derby-county",
+        "chesterfield-town",
+        "lincoln-city",
+        "chelsea",
+        "burslem-port-vale",
+        "irthlingborough-town",
+        "gainsborough-trinity",
+        "luton-town",
+        "everton",
+        "sheffield-united",
+        "newcastle-united",
+        "crystal-palace",
+        "tottenham-hotspur",
+        "hull-city",
+        "oxford-city",
+        "bury",
+        "fulham",
+        "stockport-county",
+        "brentford",
+        "glossop-north-end",
+        "bristol-rovers",
+        "queens-park-rangers",
+        "portsmouth",
+        "newton-heath",
+        "west-ham-united",
+        "blackpool",
+        "burton-united",
+        "new-brompton",
+        "norwich-city",
+        "hastings-and-st-leonards",
+        "bradford-city",
+        "reading",
+        "millwall-athletic",
+        "plymouth-argyle",
+        "oldham-athletic",
+        "kidderminster-harriers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs: 36 League clubs, 12 qualifiers from the fifth qualifying round and 16 byes (15 Southern League First Division clubs and Oxford City, Amateur Cup holders). Exempt count 52 = 36 + 16 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+        ],
+        "notes": "1906-07: preliminary round Sat 1906-09-22, qualifying rounds 6 Oct, 20 Oct, 3 Nov, 24 Nov and 8 Dec (five; the fifth qualifying round was reintroduced this season and cut the non-League challengers in the main draw from 24 to 12), 304 entrants (six withdrew without playing). Round 1 proper Sat 1907-01-12: 36 League clubs of 40 (Burton United, Burslem Port Vale and Glossop entered at the fifth qualifying round; Clapton Orient entered the preliminary round and withdrew), the 12 qualifiers and 16 byes (15 Southern League First Division clubs plus Oxford City, Amateur Cup holders, whose bye was new this season). Replays 14, 16, 17 and 21 January; R2 02-02 (replays 6, 7, 11 Feb), R3 02-23 (replay 02-27), R4 03-09 (replay 03-13), SF 03-23, F 04-20."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1906-07.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    },
+    {
+      "id": "liga-mexicana-de-football-amateur-association-1906-07",
+      "competition": "liga-mexicana-de-football-amateur-association",
+      "name": "1906-07 Mexico Association Foot-ball League",
+      "participants": [
+        "reforma-athletic-club-mexico-city",
+        "british-club-mexico-city",
+        "puebla-athletic-club",
+        "mexico-country-club",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex1907.html"
+      ],
+      "notes": "Five clubs; Mexico Country Club ground inaugurated 21 October 1906. Two awards (Pachuca dns, Rounds 11 and 19) kept without goals. Puebla dissolved and Mexico Country Club divided afterwards (RSSSF). Mexico is a northern-hemisphere country, so the season uses the YYYY-YY id and no inverted calendar. The England season file keeps its own editions."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+        "notes": "Placeholder opening rule carried from 1904-05. Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Sat 01 September 1906 and Sat 27 April 1907; the season opening and closing days are not printed on the pages read."
+      },
+      "closes": {
+        "onOrBefore": "04-27",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+        "notes": "Last day: not printed; the date is the latest dated league match found (placeholder). Earliest and latest dated league matches in the results CSVs (footballsite.co.uk, weekday checked): Sat 01 September 1906 and Sat 27 April 1907; the season opening and closing days are not printed on the pages read."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+      ],
+      "notes": "R-535: both divisions on one calendar; midweek stays the 1888-89 Wednesday and 12-25 stays barred (placeholders as in 1904-05; real fixtures included 25 and 26 December matches, a reference fact only, D17). Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup",
+          "notes": "Preliminary round played Saturday 1906-09-22 (Wikipedia 1906-07 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-20",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup",
+          "notes": "1906-07 FA Cup final: The Wednesday 2-1 Everton (holders), Crystal Palace, Sat 20 April 1907 (84,584). Semi-finals Sat 23 March 1907 (The Wednesday 3-1 Woolwich Arsenal at St Andrew's, Birmingham; Everton 2-1 West Bromwich Albion at Burnden Park, Bolton). Round 1 proper Sat 12 January 1907 (64 clubs, 32 ties), 2 February, 23 February, 9 March."
+        },
+        "properFrom": "01-12",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+        ],
+        "notes": "R-535: 1906-07: preliminary round Sat 1906-09-22, qualifying rounds 6 Oct, 20 Oct, 3 Nov, 24 Nov and 8 Dec (five; the fifth qualifying round was reintroduced this season and cut the non-League challengers in the main draw from 24 to 12), 304 entrants (six withdrew without playing). Round 1 proper Sat 1907-01-12: 36 League clubs of 40 (Burton United, Burslem Port Vale and Glossop entered at the fifth qualifying round; Clapton Orient entered the preliminary round and withdrew), the 12 qualifiers and 16 byes (15 Southern League First Division clubs plus Oxford City, Amateur Cup holders, whose bye was new this season). Replays 14, 16, 17 and 21 January; R2 02-02 (replays 6, 7, 11 Feb), R3 02-23 (replay 02-27), R4 03-09 (replay 03-13), SF 03-23, F 04-20. Rounds run two weeks apart (kept as a placeholder; printed gaps were three weeks after round 1); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-504: calendar rules of 1904-05 from the dates on the Wikipedia pages read."
+  }
+}

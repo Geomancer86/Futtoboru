@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1906-09-08,cf-pachuca,british-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-09-15,puebla-athletic-club,cf-pachuca,0,0,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-09-16,british-club-mexico-city,mexico-country-club,2,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-09-30,puebla-athletic-club,british-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-10-07,reforma-athletic-club-mexico-city,british-club-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-10-21,mexico-country-club,puebla-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html;inauguration of the Mexico Country Club ground (Churubusco)
+1906-11-01,reforma-athletic-club-mexico-city,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-11-04,puebla-athletic-club,reforma-athletic-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-11-18,reforma-athletic-club-mexico-city,mexico-country-club,4,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-11-25,british-club-mexico-city,puebla-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-12-08,mexico-country-club,cf-pachuca,,,,"SRC:https://www.rsssf.org/tablesm/mex1907.html;award: printed ""awd"" with ""Pachuca dns; awarded match to Mexico CC""; no score printed"
+1906-12-12,cf-pachuca,puebla-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-12-16,mexico-country-club,reforma-athletic-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1906-12-23,reforma-athletic-club-mexico-city,puebla-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1907-01-01,cf-pachuca,mexico-country-club,0,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1907-01-06,british-club-mexico-city,reforma-athletic-club-mexico-city,0,5,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1907-01-13,puebla-athletic-club,mexico-country-club,1,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1907-01-27,mexico-country-club,british-club-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex1907.html
+1907-02-02,british-club-mexico-city,cf-pachuca,,,,"SRC:https://www.rsssf.org/tablesm/mex1907.html;award: printed ""awd"" with ""Pachuca dns; awarded match to British Club""; no score printed"
+1907-02-06,cf-pachuca,reforma-athletic-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1907.html

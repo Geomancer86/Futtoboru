@@ -1,0 +1,23 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1915-10-17,real-club-espana-mexico-city,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-10-31,real-club-espana-mexico-city,rovers-fc-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-11-07,club-mexico-city-1910,deportivo-espanol-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-11-14,deportivo-espanol-mexico-city,junior-club-mexico-city,0,4,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-11-21,cf-pachuca,real-club-espana-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-11-28,junior-club-mexico-city,rovers-fc-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-12-05,deportivo-espanol-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-12-12,real-club-espana-mexico-city,club-mexico-city-1910,0,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-12-19,rovers-fc-mexico-city,club-mexico-city-1910,1,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1915-12-26,real-club-espana-mexico-city,deportivo-espanol-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-01-02,cf-pachuca,club-mexico-city-1910,3,1,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-01-09,junior-club-mexico-city,deportivo-espanol-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-01-16,junior-club-mexico-city,rovers-fc-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-01-23,real-club-espana-mexico-city,deportivo-espanol-mexico-city,8,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-01-30,cf-pachuca,rovers-fc-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-02-06,junior-club-mexico-city,club-mexico-city-1910,0,1,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-02-13,junior-club-mexico-city,real-club-espana-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1916.html
+1916-02-27,junior-club-mexico-city,cf-pachuca,0,1,,"SRC:https://www.rsssf.org/tablesm/mex1916.html;printed match number ""?"""
+1916-03-12,real-club-espana-mexico-city,junior-club-mexico-city,3,0,,"SRC:https://www.rsssf.org/tablesm/mex1916.html;printed match number ""?"""
+1916-03-19,deportivo-espanol-mexico-city,rovers-fc-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex1916.html;printed match number ""?"""
+1916-03-26,real-club-espana-mexico-city,club-mexico-city-1910,2,0,,"SRC:https://www.rsssf.org/tablesm/mex1916.html;printed match number ""?"""
+1916-04-02,real-club-espana-mexico-city,rovers-fc-mexico-city,6,0,,"SRC:https://www.rsssf.org/tablesm/mex1916.html;printed match number ""?"""

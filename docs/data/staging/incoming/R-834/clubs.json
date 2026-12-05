@@ -1,0 +1,134 @@
+[
+  {
+    "id": "san-pedro-golf-club",
+    "name": "San Pedro Golf Club",
+    "fullName": "San Pedro Golf Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1905.html"
+    ],
+    "notes": "R-834: 1904-05 member of the Mexican league (RSSSF 'San Pedro Golf Club'/'San Pedro GC', fourth of five). RSSSF's 1904 page says it emerged with most of the players of the dissolved Mexico Cricket Club; whether it is the same club as the 'Mexico Country Club' printed from 1905-06 is not stated, so the two have separate ids. Nothing else read."
+  },
+  {
+    "id": "puebla-athletic-club",
+    "name": "Puebla AC",
+    "fullName": "Puebla Athletic Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1905.html"
+    ],
+    "notes": "R-834: Puebla AC played the Mexican league 1904-05 to 1906-07 (RSSSF 'Puebla AC'; playing at the Segundo Velodromo; last in every table; did not start several matches; dissolved before 1907-08). Not puebla-fc. Nothing else read."
+  },
+  {
+    "id": "mexico-country-club",
+    "name": "Mexico Country Club",
+    "fullName": "Mexico Country Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1906.html"
+    ],
+    "notes": "R-834: Mexican league 1905-06 and 1906-07 (RSSSF 'Mexico Country Club'/'Mexico CC'; ground at San Pedro, from 21 October 1906 at Churubusco). RSSSF says it divided in 1907 and retired from the league; a new team called Mexico FC emerged. Whether it continues San Pedro Golf Club is not stated. Nothing else read."
+  },
+  {
+    "id": "mexico-fc-mexico-city",
+    "name": "Mexico FC",
+    "fullName": "Mexico FC",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1908.html"
+    ],
+    "notes": "R-834: 'Mexico FC (Churubusco)', league runner-up 1907-08 (4 clubs), formed from the division of the Mexico Country Club (RSSSF) and dissolved at the end of that season. Not club-mexico-city-1910 (which the RSSSF 1914-15 page also prints 'Mexico FC')."
+  },
+  {
+    "id": "british-popo-mexico-city",
+    "name": "British Popo",
+    "fullName": "British Popo",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1911.html"
+    ],
+    "notes": "R-834: merger of Popo FC and British Club (RSSSF 1909-10 'Changes for the next season: Popo Park FC and British Club merged as British-Popo'); Mexican league 1910-11 (third of four, Tower Cup 1911 winners). Nothing else read."
+  },
+  {
+    "id": "lamicale-francaise-mexico-city",
+    "name": "L'Amicale Francaise",
+    "fullName": "L'Amicale Francaise",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1914.html"
+    ],
+    "notes": "R-834: French club of Mexico City that entered the Mexican league in 1913-14 (RSSSF; last of six, did not start one match) and dissolved at the end of 1913-14. Nothing else read."
+  },
+  {
+    "id": "deportivo-espanol-mexico-city",
+    "name": "Deportivo Espanol",
+    "fullName": "Deportivo Espanol",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1916.html"
+    ],
+    "notes": "R-834: joined the Mexican league in 1915-16 (RSSSF 1914-15 page: 'Deportivo Espanol and Junior joined'); played to 1919-20, dissolved before the 1920 Copa Tower. Nothing else read."
+  },
+  {
+    "id": "junior-club-mexico-city",
+    "name": "Junior Club",
+    "fullName": "Junior Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1916.html"
+    ],
+    "notes": "R-834: joined the Mexican league in 1915-16 (RSSSF); withdrew in 1916-17 over disagreements with the league (all its matches annulled), rejoined in 1917-18. Nothing else read."
+  },
+  {
+    "id": "germania-fv-mexico-city",
+    "name": "Germania FV",
+    "fullName": "Germania Fussball-Verein",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mexhist.html"
+    ],
+    "notes": "R-834: German club of Mexico City, Mexican league 1916-17 (third) to 1919-20 (RSSSF 'Germania FV'); withdrew after round 17 of 1917-18 (all its matches annulled). Nothing else read."
+  },
+  {
+    "id": "espana-b-mexico-city",
+    "name": "Espanola B",
+    "fullName": "Club Espana B team",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mexhist.html"
+    ],
+    "notes": "R-834: sixth in the 1916-17 Mexican league as printed 'Espanola B' (RSSSF history table), the second team of Club Espana (the page's note: it left for one season after 1916-17). Whether it is the 'Espana de Veracruz' of 1918-19 is not stated; separate id. Nothing else read."
+  },
+  {
+    "id": "tigres-fc-mexico-city",
+    "name": "Tigres",
+    "fullName": "Tigres Football Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1919.html"
+    ],
+    "notes": "R-834: Mexico City club in the Mexican league 1918-19 (third) and 1919-20, when it was ejected after failing to appear for its last three matches (all matches annulled) (RSSSF 'Tigres'). Not tigres-uanl. Nothing else read."
+  },
+  {
+    "id": "espana-de-veracruz-mexico-city",
+    "name": "Espana de Veracruz",
+    "fullName": "Espana de Veracruz",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1919.html"
+    ],
+    "notes": "R-834: 1918-19 and 1919-20 Mexican league entrant printed 'Espana de Veracruz'/'Espana Veracruz'; the RSSSF page says it 'was really the team B of Club Espana' (called 'Espanita' in the papers) that was admitted instead of Club Asturias. Withdrew in 1919-20 with Club Espana. Nothing else read."
+  }
+]
