@@ -118,6 +118,7 @@ Records later packs held move into it with their numbers, and `season-1892-93` h
 (it carries 1891-92 only). The Irish League is a founded AI league (`irish-league`: 14 March 1890, eight founders,
 Ireland's `countryCalendars` in the 1890-91 season), as the Scottish League; its real table is in the 1890-91
 `history.json`. Rebuild after a later pack changes: restore the later packs, then run the build again.
+**PACK-91 (D61 L1):** `season-1891-92` (block 820 000) the same way (`--season 1891-92 --follow-on`, after `season-1890-91` in `index.txt`): the 14-club League, real calendar (5 Sep 1891 to 30 Apr 1892, Cup final 19 Mar), Scotland's own 1891-92 dates (15 Aug to 21 May), bands/economy, 32-club Cup format, squads, history, 223 results; `season-1892-93` handed 1891-92 over and now carries no history season. A season record's `countryCalendars` entry now keys to the season of the same name (it replaced the year before when the country turns after 1 April), and Ireland's calendars (1890-91, 1891-92) keep England's FA Cup dates free, since Irish clubs enter the FA Cup.
 - **A (rec): 1888-89 only.** `startSeasons: ["1888-89"]`. Later packs need only rules, the newcomer listing, clubs and
   reference; thin squads (1889-90 has 5 empty) cost nothing in play. LOAD-02 stays small (start state = 1888-89).
   `WorldOptions.nonDefaultSeason` is never true; one save fixture line; the playtest script stays one path.

@@ -86,14 +86,14 @@ records when the data is corrected.
 | mod | 100 000-199 999 | third-party mods: `assign_ids.py --mod` gives each the lowest free block of 10 000 (an older mod's 100 000 block still loads) |
 | pack | 200 000-899 999 | season and start packs (in the jar or as mod folders, D56), one block of 10 000 each |
 
-Pack blocks taken: 800 000 season-1889-90, **810 000-819 999 reserved for `season-1890-91` (PACK-90)**,
+Pack blocks taken: 800 000 season-1889-90, **810 000-819 999 reserved for `season-1890-91` (PACK-90)**, 820 000 season-1891-92 (PACK-91),
 700 000 season-1892-93, 600 000 season-1893-94, 500 000 season-1898-99, 400 000 season-1905-06, 300 000
 season-1919-20, 200 000 season-1925-26 (each `x00 000-x09 999`). The English start packs once declared 100 000 each
 and used under 2 000; ID-SPACE cut each range to its first block of 10 000, so no number moved. **Hand-out order** for
 a new pack (`validate.free_block`, used by `assign_ids.py` and `build_start_pack.py`): its reserved block if
 `RESERVED_BLOCKS` names it, else the highest slab of 100 000 first (800 000, 700 000, ... 200 000) and the lowest free
-block of 10 000 inside it, skipping blocks reserved for other packs; so the next pack after PACK-90 gets 820 000. That
-leaves 62 free pack blocks. Reserve a block for a planned pack by adding it to `RESERVED_BLOCKS` in validate.py and to
+block of 10 000 inside it, skipping blocks reserved for other packs; so PACK-91 got 820 000 and the next pack gets 830 000. That
+leaves 61 free pack blocks. Reserve a block for a planned pack by adding it to `RESERVED_BLOCKS` in validate.py and to
 the list above. A pack that would outgrow 10 000 numbers needs a new rule (a second block is not supported).
 - **Checks:** a range crossing a band edge, a non-core pack in the core band, a shipped pack in the mod band or a pack
   in another pack's reserved block is an error; `tools/data/test_id_space.py` diffs every number against the

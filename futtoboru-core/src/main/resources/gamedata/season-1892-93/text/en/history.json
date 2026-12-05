@@ -1,16 +1,5 @@
 {
   "club": {
-    "burton-swifts": {
-      "hook": "A Staffordshire brewing town's club, fifth in the Alliance.",
-      "history": [
-        "Burton Swifts were formed in 1871, played at Peel Croft and were founder members of the Combination in 1890.",
-        "They switched to the Football Alliance after one season and finished fifth in 1891-92 with 26 points. In 1892 they were founder members of the League's Second Division."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-      ]
-    },
     "clyde": {
       "hook": "A Barrowfield members' club that said no to the first League.",
       "history": [
@@ -21,47 +10,6 @@
         "https://en.wikipedia.org/wiki/Clyde_F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
-      ]
-    },
-    "luton-town": {
-      "hook": "The first fully professional club of southern England, playing at Dallow Lane.",
-      "history": [
-        "Luton Town began paying certain players in 1890 and the next year became the first club in southern England to be fully professional. Their first ground was Dallow Lane, the former ground of Luton Excelsior.",
-        "A non-League qualifier for the 1893-94 FA Cup proper, they were founder members of the Southern League in 1894-95 and joined the Football League in 1897."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Luton_Town_F.C."
-      ]
-    },
-    "middlesbrough": {
-      "hook": "Teesside's old club, twice second in the Northern League behind Ironopolis.",
-      "history": [
-        "Middlesbrough began in 1876 and moved to Linthorpe Road in 1882, sharing it with the cricket club. They turned professional in 1889 and in the Northern League they came sixth, then second twice behind Ironopolis.",
-        "In 1892 they gave up professionalism and returned to the amateur game."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
-      ]
-    },
-    "newcastle-east-end": {
-      "hook": "The professionals of Tyneside who took over St James' Park and, in December 1892, became Newcastle United.",
-      "history": [
-        "Newcastle East End turned professional in 1889 and took over the lease of St James' Park in May 1892 after Newcastle West End was dissolved. Invited into the Football League's Second Division, they declined, saying gate money would not cover the travelling, and stayed in the Northern League.",
-        "The name Newcastle United was decided on 9 December 1892 and accepted by the FA on 22 December. Refused entry to the First Division again in 1893, they joined the Second Division that summer."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
-      ]
-    },
-    "northwich-victoria": {
-      "hook": "The Cheshire club that turned professional for the League's second division and went back to the amateur game after two seasons.",
-      "history": [
-        "Northwich Victoria were founded in 1874 and played at the Drill Field in the middle of the town. In 1892 they joined the Football League's Second Division and turned professional; on 19 November 1892 they beat Liverpool 2-1 in the third qualifying round of the FA Cup, the first side to knock Liverpool out of the competition.",
-        "They finished 7th in 1892-93 and bottom the year after, when they beat Newcastle United 5-3 at the Drill Field. The board did not seek re-election and the club returned to strictly amateur football in The Combination."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
       ]
     },
     "stockton": {

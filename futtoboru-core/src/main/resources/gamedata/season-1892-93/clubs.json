@@ -1,29 +1,5 @@
 [
   {
-    "id": "blackpool",
-    "name": "Blackpool",
-    "fullName": "Blackpool Football Club",
-    "country": "england",
-    "sources": [
-      "https://www.rsssf.org/tablese/englancashirehist.html"
-    ],
-    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
-  },
-  {
-    "id": "burton-swifts",
-    "name": "Burton Swifts",
-    "fullName": "Burton Swifts Football Club",
-    "founded": 1871,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
-      "https://en.wikipedia.org/wiki/Burton_United_F.C."
-    ],
-    "notes": "Founded 1871; founder member of the Combination in 1890, then in the Football Alliance (5th in 1891-92); founder member of the League's Second Division in 1892; merged with Burton Wanderers in 1901 to form Burton United. Origin not given by the source. R-75: 18th and last in 1900-01 (20 points); merged with Burton Wanderers in summer 1901 into Burton United (staged as burton-united), which took the Swifts' League place and Peel Croft ground."
-  },
-  {
     "id": "burton-wanderers",
     "name": "Burton Wanderers",
     "fullName": "Burton Wanderers Football Club",
@@ -51,27 +27,6 @@
       "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
     ],
     "notes": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12. | Colours 1877-1898 (R-456): white and blue (undated pattern), from SFA records quoted on the page"
-  },
-  {
-    "id": "heanor-town",
-    "name": "Heanor Town",
-    "fullName": "Heanor Town Football Club",
-    "founded": 1883,
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Heanor_Town_F.C.",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup"
-    ],
-    "nicknames": [
-      {
-        "name": "The Lions",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
-        ]
-      }
-    ],
-    "notes": "CLUB-STAGE (unverified): Heanor, Derbyshire; established 1883 at a meeting at the Rays Arms Hotel. Founder member of the Midland Amateur Alliance in 1890, so an amateur club in this era (the page does not say amateur outright; status unverified). FA Cup first round proper 1891-92 (lost 1-4 at Aston Villa), again 1893-94 (0-1 at Nottingham Forest). Midland Amateur Alliance folded 1893; the club then won the Derbyshire Senior League at the first attempt. Whether the 1891-92 entrant is this club is not stated on the page (same name, same town: taken as the same). Ground in 1891: not found (the modern Town Ground, capacity 2,700, dates from 1953). Colours: black and white stripes known from 1896 only; 1891 not found. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page). Alias check: no staged or core id."
   },
   {
     "id": "liverpool",
@@ -118,18 +73,6 @@
     "notes": "CLUB-STAGE (unverified): Loughborough, Leicestershire; formed 1886 from a merger of Victoria and Athletic, becoming Loughborough Athletic and Football Club after a merger with the local athletics club in November 1887. Midland League from 1891 (3rd of 13 in 1892-93; champions 1894-95, then elected to the Football League Second Division); FA Cup first round proper 1892-93 (lost 1-2 to Northwich Victoria). Amateur or professional in 1892-93: not found on the page (only that the 1900 squad held four professionals and seven amateurs); staged as placeholder professional, to be checked by the fixtures/wage research. Ground: the Athletic Ground (opening year not found, capacity not found). Colours: not described (kit images suggest black stripes). Declared defunct 29 June 1900 after finishing bottom of Division Two in 1899-1900. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
   },
   {
-    "id": "luton-town",
-    "name": "Luton Town",
-    "fullName": "Luton Town Football Club",
-    "country": "england",
-    "founded": 1885,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
-    ],
-    "notes": "Founded 11 April 1885 after a Luton Wanderers player proposed a town club; played at Dallow Lane (former Luton Excelsior ground) until 1897. The Hatters. Paid some players from 1890; in 1891 the first fully professional club in southern England. Lost 7-0 to the 93rd Highland Regiment in the 1890-91 FA Cup qualifying rounds (per the Cup page, not the club page)."
-  },
-  {
     "id": "marlow",
     "name": "Marlow",
     "fullName": "Great Marlow Football Club",
@@ -161,33 +104,6 @@
     "notes": "CLUB-STAGE (unverified): Marlow, Buckinghamshire; founded 22 November 1870 as Great Marlow Football Club (the end year of that name is a placeholder; the page does not date the change). Entered the FA Cup every season since 1871 (first round 1871-72 lost 0-2 to Maidenhead; semi-finalist 1881-82, lost 0-5 to Old Etonians); FA Cup first round proper 1892-93 (lost 1-3 to Middlesbrough Ironopolis). Amateur in this era (placeholder: the page names FA Amateur Cup semi-finals in 1896-97 and 1899-1900 but no 1892 status). Present ground Alfred Davis Memorial Ground (capacity 3,000, 250 seated) is modern; the 1892 ground was not found. Colours not described. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
   },
   {
-    "id": "middlesbrough",
-    "name": "Middlesbrough",
-    "fullName": "Middlesbrough Football Club",
-    "country": "england",
-    "founded": 1876,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League",
-      "https://en.wikipedia.org/wiki/Ayresome_Park"
-    ],
-    "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903. | R-80: moved to Ayresome Park (ayresome-park) for 1903-04, built beside the old Ironopolis Paradise Ground; before that the Linthorpe Road cricket ground. Squads of 1903-04 or later belong at ayresome-park."
-  },
-  {
-    "id": "newcastle-east-end",
-    "name": "Newcastle East End",
-    "fullName": "Newcastle East End Football Club",
-    "country": "england",
-    "founded": 1881,
-    "origin": "cricket",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
-      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
-    ],
-    "notes": "Formed November 1881 as the football section of Stanley Cricket Club; renamed East End in October 1882. Stanley Street (Byker), Chillingham Road (Heaton) from 1884, St James' Park from 1892. Professional 1889, limited company March 1890 (1,000 pounds). Northern League 4th, 6th, 4th. Applied for the League 1892 (one vote). Became Newcastle United in December 1892."
-  },
-  {
     "id": "newcastle-united",
     "name": "Newcastle United",
     "fullName": "Newcastle United Football Club",
@@ -199,19 +115,6 @@
       "https://londonhearts.com/scores/games/189704171.html"
     ],
     "notes": "R-45 minimal record: Wikipedia traces the club to a team formed by Stanley Cricket Club of Byker on 15 November 1881 (renamed Newcastle East End in 1882; staged as newcastle-east-end). West End was dissolved in 1892 and East End took over St James' Park lease in May 1892; the name Newcastle United was agreed in December 1892. Second Division from 1893-94; promoted to the First Division for 1898-99 (elected after the test matches). Opponent in Hearts' friendly of 17 April 1897; ground and history not researched here."
-  },
-  {
-    "id": "northwich-victoria",
-    "name": "Northwich Victoria",
-    "fullName": "Northwich Victoria Football Club",
-    "country": "england",
-    "founded": 1874,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
-      "https://en.wikipedia.org/wiki/The_Combination"
-    ],
-    "notes": "Founded 1874, the Drill Field, Northwich. Requested membership of The Combination 1888-89 (not in the playing list). First Cheshire Senior Cup 1880; Welsh Cup runners-up 1882 and 1889. February 1890 amalgamated with Hartford and Davenham United. Football League Second Division founder 1892."
   },
   {
     "id": "shankhouse",
