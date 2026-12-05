@@ -2,66 +2,35 @@
 
 Claims, file locks and what is ready to take. **Only the PM of each machine edits this file** (R-FUT-5, D33); lanes report to their PM and never edit it. Events go to the machine logs, appended **at the bottom**: [`log/WORKSTATION.md`](log/WORKSTATION.md), [`log/BOOK3PRO.md`](log/BOOK3PRO.md) (`merge=union`, so they never conflict). Format: `YYYY-MM-DD HH:MM · CLAIM|DONE|HANDOVER|BLOCKED|NOTE · item · note`. Claim before you start; never claim an item with an open claim.
 
-
-**Notice to both PMs (D45 + D46, 2026-12-02):** engine freeze lifted (full engine push). Words + 1-5 stars are the rating form for everything judged. No human testing until the playtest Fri 4 Dec: each lane adds unit + headless screen tests. Develop was red on Jenkins #199/#200 (`MenuEntriesTests.managerMenu` not updated for UI-REG's REGISTRATIONS entry): re-pinned by WORKSTATION. A lane that adds a menu entry or screen updates `MenuEntriesTests`.
+**Notice to both PMs (2026-12-05, WS PM tidy):** develop green after FIX-RED460. New Game offers eight start seasons at L2 (1888-89, 1889-90, 1892-93, 1893-94, 1898-99, 1905-06, 1919-20, 1925-26); the Third Division is founded in careers (1920, North/South 1921) with promotion/relegation. D68: core data has no date gate. D57 still stands: no new player lever until sitting 2 (9 Dec), WS feature freeze Sat 12 Dec 20:00, B3 Sun 20 Dec, no sound until after 15 Dec. A lane that adds a menu entry or screen updates `MenuEntriesTests`; a lane that adds a start season re-pins the start-season lists and `NewCareerScreenLayoutTest`.
 
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| STATURE: D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same | WORKSTATION | `ws/STATURE` | 2026-12-04 |
-| CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
-| ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
-| DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
-| FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
-| W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
-| W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
-| RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
-| GATE-GEN: D65 pack_gate counts labelled generated men/births/ratings toward L1/L2, sourced share = L3 (research branch) | WORKSTATION | `ws/GATE-GEN` | 2026-12-04 |
-| CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
-| CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
-| CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
-| GATE-GEN2: D67 generated capacity + inherited/generated wage-min and prize money count at L1/L2 (research) | WORKSTATION | `ws/GATE-GEN2` | 2026-12-04 |
+| SEASON-DEC gameplay + QoL season: plan to 15 Dec (WS) / 23 Dec (B3), PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
+| Research track (D42/D61): research PM folds R-lanes into `research`; holding (free sources exhausted for the shipped packs) | WORKSTATION | `research` | 2026-12-01 |
 | CAREER-10 (SECRETARY_CAREER, WS offered B3): legacy: honours list, longest-serving, testimonial letter | BOOK3PRO | `b3/CAREER-10` | 2026-12-05 |
-## B3 next (BOOK3PRO's own queue, 2026-12-04, producer: B3 pulls without waiting; claim in the table above first)
+
+## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
-Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
-## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
-| Card | Goal | Model | Needs |
+## Ready to take (2026-12-05, WS PM; either machine, claim above first)
+Plan of record stays [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (open cards there come first). Leftovers from 5 Dec:
+| Card | What | Model | Needs / source |
 |---|---|---|---|
-| W-01 (claimed WS) | World mode key and presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | Sonnet | none |
-| W-02 (claimed WS) | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
-| W-07 (merged) | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
-| W-13 (merged) | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
-
-## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
-BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
-| Card | What | Model | Needs |
-|---|---|---|---|
+| RAT-E9 | Division level in ratings from evidence: input or pool split (1898-99 hand review, finding B) | Sonnet | after the 1892-93 pilot review (D62 Q3); `design/RATINGS_FROM_EVIDENCE.md` §9 |
+| W-10b | Hazards: fraud reader (needs an auditor/treasurer quality), accident postponement, riot abandonment, banned official, league-size pressure reader | Sonnet | `design/WORLD_SETTINGS.md` §5; W-10 merge notes |
+| PACK-89 | Scotland 1890-91 pack: the ~19 staged non-founder Scottish clubs (Queen's Park, Hibernian...) without a league | Opus | design choice: league-less clubs in the start world (shifts goldens) |
+| GEN-WAR | Generated squads for wartime 1915-19 history and 1938-39 (squad entries missing) | Sonnet | D65 rule; research list in its R-786 report |
+| Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
-| WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-## Ready to take: December season (2026-12-01, SEASON-DEC)
-**Plan of record:** [`design/SEASON_DEC_2026.md`](design/SEASON_DEC_2026.md) (56 lane cards, dated schedule, sittings, tags), from review FUT-02 ([`analysis/COUNCIL_FUT-02_2026-12-01.md`](analysis/COUNCIL_FUT-02_2026-12-01.md)). **Producer answered 2026-12-01: D41 = R-FUT-D10..D31 all A.** Lanes running. First lanes: WORKSTATION A LP-01b → BUG-01 → DESK-01b/c; WORKSTATION B SAVE-01 → BUG-02 → BUG-03 → BUG-04; BOOK3PRO PT-C02a → TR-2t → FS-01c → BUG-07a. Package ownership until 15 Dec: plan §5.3.
-
-## Ready to take (2026-11-28, PM refresh after D33 lanes)
-Done since DOC-01 (do not take): E-15, E-16b, E-17a, E-17, E-18, E-19a, E-20, E-20b, E-20c, E-DET, E-21f, E-21g, G-10, G-11, G-12, H-05, H-06, INF-01, INF-02, U-13, Q-01 (WORKSTATION). U-20 UI rework, front end + every in-game screen (WORKSTATION, merged fc4e31fa; UI lock released).
-
-**Short term (WORKSTATION, claimed below):** Q-02 "Continue to next match/event" (no 140 clicks before the first match) · D-02 data leftovers (4 placeholder League positions, copied cup rosters review) · E-21j instant goal replay in the watch screen (D24 view buffer).
-**Mid term (v0.6.0):** E-21n viewer bugs, deferred by the producer behind core gameplay (not a D31 exception for anything else): (1) "Skip to result" leaves a black screen while the rest of the match is played (`MatchWatchView.render` skips `drawViewer` when skipping; keep drawing the last frame or a pitch with "Playing the rest of the match..."), (2) player scale wrong in perspective: tiny and huge players at the same depth (check sprite scale vs `ViewTransform` depth in `match/ecs/view`, WORKSTATION lock) · E-19b ECS per-tick cost (AI share) so a season on ECS < 2 min · E-21h pitch wear/marks · E-21e camera director + goal moment · E-06 ECS as default after 7 green nightly soaks (~5 Dec), flipped by the producer (D33-8) · Spanish history texts (`text/es/history.json`).
-**Long term (v0.7+):** Phase 5 season 2 (1889-90) as a release, era rules applied in both engines (1891 penalties/nets/referee), trial scenes on ECS (R-09), in-match commands (shape/style changes), more competitions; marketing only after a full season plays end to end on the shipped build.
-**D36 (play first, 2026-11-28):** BOOK3PRO next, one at a time: PT-01 → LP-01 → FS-01 → CAL-00 → producer plays 1888-89 (four sittings) → G-11 follow-up → G-13 → G-10. Also: GATE-01 (Jenkinsfile + BUILD.md to D36-1), INF-03 daily verdict, PH-01, VISION (producer's ten lines), RF-02 + ORD-01, committee overrule (D36-8), secretary-only roles (D36-9), D19-1 fade (D36-11). WORKSTATION: no new match-view features until E-06 (finish open F-claims; then E-22, E-19, verdict triage, paper/annual pages).
-**BOOK3PRO (their claims/plan D34, after D36):** G-09 training (claimed), G-05, R-03..R-08, G-11 follow-up, G-13, R-02 + R-11a (parked), G1 path-aware gate.
+| WORKSTATION | Engine (ECS) | `match/ecs/**` (WS owns the engine since FUT-03 closed, D57; BOOK3PRO: ask before editing `match/ecs`) |
 
 ## Blocked
 | Item | Blocker |
 |---|---|
-| E-06 switch the game to ECS | E-22 + E-19, 7 consecutive green daily verdicts (D36-1), producer flips (D33-8) |
-| Trial scenes (R-09+) | ECS default in the game |
-| Phase 5 (season 2) | G-05 + a clean season-1 playthrough on the shipped build |
+| (none) | E-06 done (ECS default, D53); season 2 ships as the 1889-90 start pack |
