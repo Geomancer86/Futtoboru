@@ -68,35 +68,31 @@ public class HomeScreenTable extends VisTable {
         title.setFontScale(UiTheme.fontScale("title"));
         add(title).left().colspan(2).padBottom(UiTheme.space("xxs"));
         row();
-        StringBuilder subtitle = new StringBuilder();
+        // QOL2-U7: the date is in the top bar already; the subheader is the manager's name only
         if (dashboard.getManagerName() != null) {
-            subtitle.append(dashboard.getManagerName());
+            VisLabel subtitleLabel = new WrapLabel(dashboard.getManagerName());
+            subtitleLabel.setColor(UiTheme.color("text.secondary"));
+            add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("sm"));
+            row();
         }
-        if (dashboard.getDate() != null) {
-            subtitle.append(subtitle.length() > 0 ? "  -  " : "").append(GameFormat.longDate(dashboard.getDate()));
-        }
-        VisLabel subtitleLabel = new WrapLabel(subtitle.toString());
-        subtitleLabel.setColor(UiTheme.color("text.secondary"));
-        add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("md"));
-        row();
 
         // U-20 polish: cards in a two-column grid that fills the panel's width (two equal columns, the cards of a row
         // as tall as each other), so it never overflows into a sideways scroll bar
         VisTable cards = new VisTable();
         cards.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
         if (dashboard.hasClub()) {
-            cards.add(businessCard(dashboard)).colspan(2); // QOL-01: the first card, across both columns
+            // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
+            cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
+            cards.add(lastResultCard(dashboard));
             cards.row();
             cards.add(messagesCard(dashboard));
             cards.add(balanceCard(dashboard));
-            cards.row();
-            cards.add(lastResultCard(dashboard));
             cards.add();
         } else {
-            cards.add(messagesCard(dashboard));
+            cards.add(messagesCard(dashboard)).colspan(2);
             cards.add(jobsCard(dashboard));
         }
         add(cards).growX().top().colspan(2);
@@ -115,35 +111,92 @@ public class HomeScreenTable extends VisTable {
         java.util.List<DeskData.Item> items = DeskData.of(save, today, retainedCloses(save),
                 DeskData.dayOf(dashboard.getNextFixture()));
         if (items.isEmpty()) {
-            line(card, text("desk_nothing"), "text.muted");
+            line(card, text("desk_nothing_now"), "text.muted");
             return card;
         }
+        int height = com.badlogic.gdx.Gdx.graphics != null ? com.badlogic.gdx.Gdx.graphics.getHeight() : 720;
+        DeskData.Plan plan = DeskData.plan(items, today, DeskData.maxLinesFor(height));
         VisTable rows = new VisTable();
         rows.defaults().left().padBottom(UiTheme.space("xxs"));
-        for (DeskData.Item item : items) {
-            VisLabel what = new WrapLabel(deskLine(item));
+        for (DeskData.Line line : plan.lines()) {
+            String color = line.urgency() == DeskData.Urgency.RED ? "state.negative"
+                    : line.urgency() == DeskData.Urgency.AMBER ? "state.warning" : "text.primary";
+            VisLabel what = new WrapLabel(line.isGroup() ? groupLine(line) : deskLine(line.item()));
             what.setWrap(true);
-            what.setColor(UiTheme.color(item.kind() == DeskData.Kind.SHEET_UNAVAILABLE
-                    || item.kind() == DeskData.Kind.SHEET_EMPTY ? "state.warning" : "text.primary"));
+            what.setColor(UiTheme.color(color));
             rows.add(what).growX().left();
-            VisLabel due = new WrapLabel(dueText(item.due(), today));
+            VisLabel due = new WrapLabel(dueText(line.due(), today));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(due, "tip_ux_desk_due");
-            boolean soon = item.due() != null && today != null && !item.due().isAfter(today.plusDays(1));
-            due.setColor(UiTheme.color(soon ? "state.warning" : "text.secondary"));
+            due.setColor(UiTheme.color(line.urgency() == DeskData.Urgency.NORMAL ? "text.secondary" : color));
             rows.add(due).right().padLeft(UiTheme.space("md"));
-            VisTextButton open = new VisTextButton(text("desk_open"));
+            VisTextButton open = new VisTextButton(openLabel(line));
             open.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    openItem(item);
+                    if (line.isGroup()) {
+                        if (menuManager != null) {
+                            menuManager.openMenuEntry(GameScreenId.INBOX);
+                        }
+                    } else {
+                        openItem(line.item());
+                    }
                 }
             });
             rows.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_ux_desk_open")).right().padLeft(UiTheme.space("sm"));
             rows.row();
         }
+        if (plan.hidden() > 0) {
+            VisLabel more = new WrapLabel(format("desk_more", plan.hidden()));
+            more.setColor(UiTheme.color("text.muted"));
+            rows.add(more).left().colspan(3);
+            rows.row();
+        }
         card.add(rows).growX().left();
         card.row();
         return card;
+    }
+
+    private static String openLabel(DeskData.Line line) {
+        if (line.isGroup()) {
+            return text("desk_open_inbox");
+        }
+        return text("desk_open");
+    }
+
+    private static String kindLabel(String kind) {
+        switch (kind) {
+        case "trial":
+            return text("desk_kind_trial");
+        case "release":
+            return text("desk_kind_release");
+        case "approach":
+            return text("desk_kind_approach");
+        case "offer":
+            return text("desk_kind_offer");
+        case "candidates":
+            return text("desk_kind_candidates");
+        case "invitation":
+            return text("desk_kind_invitation");
+        case "discipline":
+            return text("desk_kind_discipline");
+        case "injury":
+            return text("desk_kind_injury");
+        case "committee":
+            return text("desk_kind_committee");
+        case "club":
+            return text("desk_kind_club");
+        default:
+            return text("desk_kind_other");
+        }
+    }
+
+    /** QOL2-U7: "6 letters to answer (trial day 2, offers 1)" */
+    private static String groupLine(DeskData.Line line) {
+        StringBuilder kinds = new StringBuilder();
+        line.kinds().forEach((kind, n) -> {
+            kinds.append(kinds.length() > 0 ? ", " : "").append(kindLabel(kind)).append(' ').append(n);
+        });
+        return format(line.count() == 1 ? "desk_group_one" : "desk_group_many", line.count(), kinds);
     }
 
     /** the last day of the retained list while it is open, else null */
@@ -261,8 +314,16 @@ public class HomeScreenTable extends VisTable {
             line(card, text("dashboard_no_league"), "text.muted");
         } else {
             line(card, league.league(), "text.primary");
-            line(card, format("dashboard_position", league.position(), league.clubs()),
-                    league.position() == 1 ? "state.winner" : "text.primary");
+            boolean started = false;
+            for (HomeDashboard.TableRow r : slice.rows()) {
+                started |= r.played() > 0;
+            }
+            if (!started) {
+                line(card, text("dashboard_season_not_started"), "text.muted"); // QOL2-U7: no "9 of 12" before a match
+            } else {
+                line(card, format("dashboard_position", league.position(), league.clubs()),
+                        league.position() == 1 ? "state.winner" : "text.primary");
+            }
             // HOME-WIDGETS: a slice of the table a few rows either side of us, our own row picked out
             VisTable rows = new VisTable();
             rows.defaults().left().padBottom(UiTheme.space("xxs"));
@@ -293,6 +354,8 @@ public class HomeScreenTable extends VisTable {
                 dashboard.getUnreadMessages() > 0 ? "text.primary" : "text.muted");
         if (dashboard.getUnreadNeedingAction() > 0) {
             line(card, format("dashboard_action_needed", dashboard.getUnreadNeedingAction()), "state.warning");
+        } else if (dashboard.getUnreadMessages() > 0) {
+            line(card, text("dashboard_unread_none_answer"), "text.secondary"); // QOL2-U7: agrees with the desk's "nothing"
         }
         link(card, "inbox", GameScreenId.INBOX);
         return card;
@@ -310,6 +373,9 @@ public class HomeScreenTable extends VisTable {
                     : text(cue.trendKey());
             line(card, trend, cue.trendSign() > 0 ? "state.positive"
                     : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
+            if (cue.wageBill() != null && cue.wageBill().signum() > 0 && GameOptions.showFigures()) {
+                line(card, format("dashboard_wage_bill", Money.format(cue.wageBill())), "text.secondary");
+            }
             if (cue.wageKey() != null) {
                 line(card, text(cue.wageKey()),
                         "dashboard_wages_over".equals(cue.wageKey()) ? "state.warning" : "text.secondary");
@@ -343,6 +409,12 @@ public class HomeScreenTable extends VisTable {
             String competition = result.competition() != null ? result.competition() : matchType(result.matchType());
             line(card, competition + ", " + text(result.home() ? "dashboard_home" : "dashboard_away") + ", "
                     + GameFormat.weekdayDate(result.date()), "text.secondary");
+            if (result.scorers() != null) {
+                line(card, format("dashboard_scorers", result.scorers()), "text.secondary");
+            }
+            if (result.attendance() > 0) {
+                line(card, format("dashboard_attendance", result.attendance()), "text.secondary");
+            }
         }
         link(card, "match_history", GameScreenId.MATCH_HISTORY);
         return card;
