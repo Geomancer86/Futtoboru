@@ -24,6 +24,7 @@ matches.compute?
 matches.apply
 reserves.play
 era.meetings
+era.hazards
 era.delegate
 era.minutes
 era.announce

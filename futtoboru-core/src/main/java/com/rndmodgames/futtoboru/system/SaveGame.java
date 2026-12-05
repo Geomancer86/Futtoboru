@@ -290,6 +290,11 @@ public class SaveGame implements Serializable {
     /** W-04: the pressure ledger, word to its last monthly levels (0-100, comma separated, oldest first); empty = not written. */
     private java.util.Map<String, String> pressureLedger = new java.util.TreeMap<>();
     /**
+     * W-09: the hazards that fired, "{@code yyyy-mm-dd kind clubId}" to "{@code cause=1.25;dead=3;follow=yyyy-mm-dd}"
+     * (follow becomes {@code done}); empty in Historical and older saves (optional). Read through engine.era.Hazards.
+     */
+    private java.util.Map<String, String> hazardLog = new java.util.TreeMap<>();
+    /**
      * W-05: the meeting log, "{@code yyyy-mm-dd body}" to that meeting's motions ("{@code id=passed 3/4;id=failed
      * 1/4}"); empty in Historical and older saves (optional). Read through {@code engine.era.Meetings}.
      */
@@ -521,6 +526,18 @@ public class SaveGame implements Serializable {
             eraLedger = new java.util.TreeMap<>();
         }
         return eraLedger;
+    }
+
+    /** W-09: the hazard log (never null; empty in Historical and older saves). */
+    public java.util.Map<String, String> getHazardLog() {
+        if (hazardLog == null) {
+            hazardLog = new java.util.TreeMap<>();
+        }
+        return hazardLog;
+    }
+
+    public void setHazardLog(java.util.Map<String, String> hazardLog) {
+        this.hazardLog = hazardLog;
     }
 
     /** W-04: the pressure ledger (never null; empty in Historical and older saves). Read through engine.era.PressureLedger. */

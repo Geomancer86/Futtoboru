@@ -107,6 +107,11 @@ public final class PressureLedger {
             case WAGES -> wages(game, to);
             default -> null;
         };
+        // W-09: a hazard that struck in the window raises the word it feeds (none in Historical: no log)
+        double bump = Hazards.bump(game, word, from, to);
+        if (bump > 0) {
+            return clamp((v == null ? NEUTRAL : v) + bump);
+        }
         return v == null ? NEUTRAL : v;
     }
 
