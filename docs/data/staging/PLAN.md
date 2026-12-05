@@ -780,3 +780,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-829 | Paraguay 1907-1915 results + tables | merged (research) | Paraguay 1907-1915 (1908 no championship, coup): mostly points/order-only tables and partial results (Nacional 1909/1911 checkable); playoffs 1909/1910/1914/1915; mbigua + river-plate-asuncion; PM removed inferred walkover credits (credited side not decided); thin, free-source ceiling |
 | R-830 | Rio 1916-1920 + Sao Paulo 1916-1920 results + tables | running | `ws/R-R-830` 2026-12-05 |
 | R-831 | Peru 1913-1920 + Bolivia 1915-1920 league seasons | running | `ws/R-R-831` 2026-12-05 |
+| R-832 | Argentina 1921-1925 (AAF + AAm) results + tables | running | `ws/R-R-832` 2026-12-05 |
