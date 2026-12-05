@@ -89,7 +89,7 @@ In the game's words: a guess 2444 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1189 marked lines in 366 files.
+1190 marked lines in 367 files.
 
 | File | Lines |
 |---|---|
@@ -112,7 +112,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftLearning.java` | 71, 88 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftRates.java` | 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/club/ClubStature.java` | 31, 45, 71, 130, 141 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeManager.java` | 66, 80, 92, 94, 411, 462, 507, 651 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeManager.java` | 66, 80, 92, 94, 413, 464, 509, 653 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeNight.java` | 27, 56 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/FamousFriendlies.java` | 21 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/Motions.java` | 40, 62, 66, 68, 70, 103, 392 |
@@ -190,6 +190,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/JobManager.java` | 262 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryFame.java` | 16, 143 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryMoves.java` | 39, 43, 45, 47, 49 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/Succession.java` | 39 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/TrainerHiring.java` | 58, 69, 71, 73, 77, 79, 89, 95, 99, 456 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/matchday/OppositionWatch.java` | 31, 43, 45, 47 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/messages/InboxBudget.java` | 40 |

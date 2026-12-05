@@ -1,5 +1,2383 @@
 [
   {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "aston-villa",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "bolton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "darwen",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "everton",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 14000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "newton-heath",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "nottingham-forest",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 11000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "preston-north-end",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-02",
+    "home": "sheffield-wednesday",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-04",
+    "home": "burnley",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 6500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-04",
+    "home": "everton",
+    "away": "nottingham-forest",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-04",
+    "home": "sheffield-united",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 7500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-04",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "blackburn-rovers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "burnley",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 7,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "sheffield-united",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "stoke",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "sunderland",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "west-bromwich-albion",
+    "away": "newton-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-09",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-11",
+    "home": "aston-villa",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "bolton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "darwen",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "derby-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "everton",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "nottingham-forest",
+    "away": "burnley",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "preston-north-end",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-16",
+    "home": "sheffield-wednesday",
+    "away": "newton-heath",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-18",
+    "home": "wolverhampton-wanderers",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "aston-villa",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "newton-heath",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "preston-north-end",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "sheffield-united",
+    "away": "bolton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 6500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "stoke",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "sunderland",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-23",
+    "home": "west-bromwich-albion",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-25",
+    "home": "sheffield-wednesday",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "aston-villa",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "burnley",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "darwen",
+    "away": "newton-heath",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "everton",
+    "away": "sunderland",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 27500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "nottingham-forest",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "sheffield-wednesday",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-09-30",
+    "home": "wolverhampton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-02",
+    "home": "sheffield-united",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-05",
+    "home": "nottingham-forest",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "blackburn-rovers",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "bolton-wanderers",
+    "away": "darwen",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "burnley",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "derby-county",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "nottingham-forest",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "sheffield-united",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 13500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "stoke",
+    "away": "sheffield-wednesday",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-07",
+    "home": "west-bromwich-albion",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "bolton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "darwen",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "newton-heath",
+    "away": "west-bromwich-albion",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "preston-north-end",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "sunderland",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "sheffield-wednesday",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-14",
+    "home": "wolverhampton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-16",
+    "home": "sheffield-united",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 27000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-16",
+    "home": "stoke",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "burnley",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "derby-county",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "everton",
+    "away": "darwen",
+    "homeGoals": 8,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "nottingham-forest",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-21",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 6,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "aston-villa",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "darwen",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 16000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "nottingham-forest",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "sheffield-united",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "stoke",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "sunderland",
+    "away": "derby-county",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-28",
+    "home": "wolverhampton-wanderers",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-10-30",
+    "home": "aston-villa",
+    "away": "sheffield-united",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 9500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "blackburn-rovers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "burnley",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "derby-county",
+    "away": "sheffield-united",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "newton-heath",
+    "away": "darwen",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "sunderland",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "sheffield-wednesday",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-04",
+    "home": "west-bromwich-albion",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-06",
+    "home": "west-bromwich-albion",
+    "away": "bolton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "aston-villa",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "darwen",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "newton-heath",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "preston-north-end",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-11",
+    "home": "stoke",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-13",
+    "home": "stoke",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-13",
+    "home": "sheffield-wednesday",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 13500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-18",
+    "home": "blackburn-rovers",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-18",
+    "home": "bolton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 4500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-18",
+    "home": "derby-county",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 400,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-18",
+    "home": "nottingham-forest",
+    "away": "sheffield-united",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-20",
+    "home": "sheffield-united",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3250,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "aston-villa",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 10300,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "nottingham-forest",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "sheffield-united",
+    "away": "newton-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "sunderland",
+    "away": "west-bromwich-albion",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-27",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 4828,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "blackburn-rovers",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "burnley",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "newton-heath",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "preston-north-end",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "stoke",
+    "away": "darwen",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-02",
+    "home": "sheffield-wednesday",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-04",
+    "home": "west-bromwich-albion",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-04",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-06",
+    "home": "sunderland",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-07",
+    "home": "sheffield-wednesday",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "aston-villa",
+    "away": "sheffield-wednesday",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "bolton-wanderers",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "burnley",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "derby-county",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "sheffield-united",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 9500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "sunderland",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-09",
+    "home": "wolverhampton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-11",
+    "home": "darwen",
+    "away": "sheffield-wednesday",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "blackburn-rovers",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "newton-heath",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "preston-north-end",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "stoke",
+    "away": "sheffield-united",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "sunderland",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-16",
+    "home": "west-bromwich-albion",
+    "away": "darwen",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "burnley",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "darwen",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "derby-county",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "everton",
+    "away": "sheffield-wednesday",
+    "homeGoals": 8,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "preston-north-end",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "west-bromwich-albion",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 7500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-23",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 14000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-25",
+    "home": "blackburn-rovers",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-25",
+    "home": "bolton-wanderers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-25",
+    "home": "burnley",
+    "away": "sheffield-united",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-25",
+    "home": "preston-north-end",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 3500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-26",
+    "home": "aston-villa",
+    "away": "darwen",
+    "homeGoals": 9,
+    "awayGoals": 0,
+    "attendance": 12500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-26",
+    "home": "derby-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 10500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-26",
+    "home": "sheffield-wednesday",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-26",
+    "home": "west-bromwich-albion",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-26",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 15500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-27",
+    "home": "wolverhampton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 8,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-30",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 12000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-30",
+    "home": "nottingham-forest",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-30",
+    "home": "stoke",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-12-30",
+    "home": "sunderland",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-01",
+    "home": "darwen",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-15",
+    "home": "blackburn-rovers",
+    "away": "sheffield-united",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-15",
+    "home": "sheffield-wednesday",
+    "away": "darwen",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-18",
+    "home": "nottingham-forest",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-18",
+    "home": "preston-north-end",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-20",
+    "home": "stoke",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-20",
+    "home": "sunderland",
+    "away": "sheffield-united",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-20",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "aston-villa",
+    "away": "newton-heath",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "blackburn-rovers",
+    "away": "nottingham-forest",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "burnley",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "darwen",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "derby-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "sheffield-united",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-03",
+    "home": "west-bromwich-albion",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-06",
+    "home": "darwen",
+    "away": "burnley",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-06",
+    "home": "sunderland",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-02-06",
+    "home": "sheffield-wednesday",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "aston-villa",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "newton-heath",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "preston-north-end",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "sheffield-united",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-03",
+    "home": "wolverhampton-wanderers",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-15",
+    "home": "nottingham-forest",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-17",
+    "home": "newton-heath",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 6,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-17",
+    "home": "sunderland",
+    "away": "nottingham-forest",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-23",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-23",
+    "home": "bolton-wanderers",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-23",
+    "home": "bolton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-23",
+    "home": "burnley",
+    "away": "sheffield-wednesday",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-23",
+    "home": "newton-heath",
+    "away": "stoke",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "aston-villa",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "everton",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 20000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "newton-heath",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "nottingham-forest",
+    "away": "preston-north-end",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "stoke",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 11000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-24",
+    "home": "west-bromwich-albion",
+    "away": "derby-county",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 15000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "blackburn-rovers",
+    "away": "newton-heath",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "everton",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 25000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "preston-north-end",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "sheffield-united",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 7700,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-26",
+    "home": "west-bromwich-albion",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-27",
+    "home": "sunderland",
+    "away": "darwen",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-31",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-31",
+    "home": "stoke",
+    "away": "newton-heath",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-02",
+    "home": "derby-county",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 2125,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "burnley",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 6,
+    "attendance": 7000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "darwen",
+    "away": "sunderland",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "attendance": 9000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "nottingham-forest",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-07",
+    "home": "preston-north-end",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-14",
+    "home": "aston-villa",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4700,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-14",
+    "home": "blackburn-rovers",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-14",
+    "home": "burnley",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-14",
+    "home": "darwen",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 3000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-14",
+    "home": "newton-heath",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-04-16",
+    "home": "bolton-wanderers",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "blackburn-rovers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "bolton-wanderers",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Burnley.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1893-11-25",
+    "home": "bolton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-10",
+    "home": "burnley",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Burnley.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "darwen",
+    "away": "sheffield-united",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Darwen.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-10",
+    "home": "darwen",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Wolves.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "derby-county",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Preston.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-07",
+    "home": "derby-county",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "everton",
+    "away": "newton-heath",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-12",
+    "home": "newton-heath",
+    "away": "blackburn-rovers",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-10",
+    "home": "newton-heath",
+    "away": "sheffield-united",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.NewtonHeath.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "newton-heath",
+    "away": "sheffield-wednesday",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Newton_Heath_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "nottingham-forest",
+    "away": "sunderland",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 10000,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season att:https://www.bluecorrespondent.co.uk/1893-94/january1894.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-01",
+    "home": "sheffield-united",
+    "away": "nottingham-forest",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "sheffield-united",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Wolves.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-13",
+    "home": "stoke",
+    "away": "bolton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-01",
+    "home": "sunderland",
+    "away": "preston-north-end",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Preston.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Sunderland.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "sheffield-wednesday",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_Aston_Villa_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-03-05",
+    "home": "sheffield-wednesday",
+    "away": "nottingham-forest",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.NottinghamForest.html"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1893-94",
+    "date": "1894-01-06",
+    "home": "wolverhampton-wanderers",
+    "away": "sunderland",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Sunderland.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Wolves.html"
+  },
+  {
     "edition": "football-league-second-1893-94",
     "date": "1893-09-02",
     "home": "burslem-port-vale",

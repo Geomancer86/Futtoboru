@@ -217,9 +217,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1894-04-14,darwen,derby-county,2,3,3000,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html
 1894-04-14,newton-heath,preston-north-end,1,3,4000,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html
 1894-04-16,bolton-wanderers,everton,0,1,1000,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1893-94.html
-,blackburn-rovers,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1894-01-13,blackburn-rovers,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://en.wikipedia.org/wiki/1893%E2%80%9394_West_Bromwich_Albion_F.C._season
 1894-01-06,bolton-wanderers,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Burnley.html
-,bolton-wanderers,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-11-25,bolton-wanderers,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:PLACEHOLDER (no source found; earliest Saturday on which neither club has another dated League match, PACK-92b)
 1894-03-10,burnley,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Burnley.html
 1894-01-06,darwen,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Darwen.html
 1894-03-10,darwen,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1893-94/ClubResults/1893-94.Wolves.html

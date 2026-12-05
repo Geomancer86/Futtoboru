@@ -315,7 +315,7 @@ def league_era_events(staging: Path, root: Path, pack: str, season: str) -> list
     has and whose parameters the core baseline knows. They ride in the start pack (core era is PROMO-LAWS' lane)."""
     base = _read(root / "core" / "era" / "baseline.json") or {}
     params = {f"{g}.{k}" for g, t in (base.get("parameters") or {}).items() for k in t}
-    have = set()
+    have = {e.get("id") for e in _read(root / "core" / "era" / "events.json") or [] if isinstance(e, dict)}
     for p in earlier_packs(root, pack):
         have |= {e.get("id") for e in _read(p / "era" / "events.json") or [] if isinstance(e, dict)}
     end = f"{int(season[:4]) + 1}-06-30"
