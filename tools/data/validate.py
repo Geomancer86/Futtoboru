@@ -301,7 +301,9 @@ SPECS = {
     "season": {"id": ("str", True), "name": ("str", True), "description": ("str", False),
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
-               "countryCalendars": ("list:calendar", False)},
+               "countryCalendars": ("list:calendar", False),
+               # START-89b: men free on the start day (released at the retained lists)
+               "freeAgents": ("refs:person", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),

@@ -591,6 +591,9 @@ public final class NewCareerBuilder {
             throw new IllegalStateException("Clubs by country map is null. Database may not be loaded correctly.");
         }
         NewGameClubs.addTo(currentGame, database.getCompetitions(), selectedCountries);
+        for (com.rndmodgames.futtoboru.data.Player free : startingSeason.getFreeAgents()) {
+            currentGame.getFreeAgents().add(free); // START-89b: the men free on day one
+        }
         Log.info(Log.UI_MENU, TAG, "cups " + currentGame.getAllCups().size() + ", leagues "
                 + currentGame.getAllLeagues().size() + ", clubs " + currentGame.getAllClubs().size());
 

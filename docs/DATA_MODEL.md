@@ -44,6 +44,8 @@ with a number range no loaded pack uses (the next free block of 100 000: `python
 <folder>`). A pack may add seasons (`seasons/<id>/season.json`, rules only unless in `startSeasons`), squads in another
 pack's season (its clubs in the 1888-89 start world), clubs, grounds, people, competitions, era `events.json` (never a
 second `baseline.json`) and `startSeasons` (appended; the first loaded start season stays the default).
+  A start season's `season.json` may list `freeAgents` (person ids, START-89b): men free on its first day, put among the
+  game's free agents (position and tier 2-3 ability given at load); a squad's `balance` is that club's start balance.
 - **Skipped as a whole** (one error in the `DataReport`, the game starts without it): no or invalid `pack.json`, `id`
   not its folder name, a listed file missing or not JSON, no `ids.json`, a range overlapping a loaded pack's. A folder
   without `pack.json` is ignored (warning). **Inside a loaded pack** a broken record is skipped as in core, and a
