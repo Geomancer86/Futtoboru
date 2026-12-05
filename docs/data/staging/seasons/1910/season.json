@@ -37,7 +37,28 @@
     {
       "country": "uruguay",
       "inverted": true,
-      "notes": "Calendar-year season: label 1910, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+      "notes": "Calendar-year season: label 1910, every month in the start year (inverted). Opening and closing are placeholder bounds (no 1910 date printed on any page read).",
+      "league": {
+        "opens": {
+          "onOrAfter": "04-17",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uruhist.html",
+          "notes": "Placeholder bound: no page read prints a 1910 date (RSSSF, es and en Wikipedia print the table only). Set near the printed 1908 opening (19 April 1908, es Wikipedia). Weekday is the calendar day of this date."
+        },
+        "closes": {
+          "onOrBefore": "11-13",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uruhist.html",
+          "notes": "Placeholder bound: no 1910 date printed. Set near the 1908 and 1905 closing dates printed on es Wikipedia (November 1908, October 1905). Weekday is the calendar day of this date."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://en.wikipedia.org/wiki/1910_Uruguayan_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      }
     }
   ]
 }

@@ -486,10 +486,11 @@
     "season": "1901",
     "competition": "uruguayan-primera-division",
     "clubs": [
+      "curcc",
       "albion-uruguay",
       "deutscher-fussball-klub-montevideo"
     ],
-    "reason": "The 19 scored fixture rows (es Wikipedia; C.U.R.C.C. v Albion 11 Aug is a walkover with no score, the footnote gives 1-0) give Albion GF 5 (RSSSF prints 3; the es Wikipedia table also prints 5 with GA 17) and Deutscher GA 21 (both tables print 19). With the 1-0 walkover counted W/D/L and the other columns equal the printed table. RSSSF GF and GA both total 64; es Wikipedia GF totals 66, GA 64. Both kept as printed (RSSSF), neither chosen.",
+    "reason": "The 19 scored fixture rows (es Wikipedia; C.U.R.C.C. v Albion 11 Aug is a walkover with no score, the footnote gives 1-0) give Albion GF 5 (RSSSF prints 3; the es Wikipedia table also prints 5 with GA 17) and Deutscher GA 21 (both tables print 19). With the 1-0 walkover counted W/D/L and the other columns equal the printed table. RSSSF GF and GA both total 64; es Wikipedia GF totals 66, GA 64. Both kept as printed (RSSSF), neither chosen. The C.U.R.C.C. v Albion walkover (11 Aug) is a result row without goals (the footnote gives the victory to C.U.R.C.C. 1-0, the row prints w/o), so the computed C.U.R.C.C. line lacks one played, one win, one goal and two points against the printed 8-7-1-0, 30-4, 15.",
     "sources": [
       "https://www.rsssf.org/tablesu/uruhist.html",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1901"
@@ -517,12 +518,18 @@
     "season": "1908",
     "competition": "uruguayan-primera-division",
     "clubs": [
+      "river-plate-fc-montevideo",
+      "montevideo-wanderers-uruguay",
+      "dublin-montevideo",
+      "curcc",
+      "teutonia-montevideo",
+      "french-montevideo",
       "nacional-uruguay",
       "bristol-montevideo",
       "albion-uruguay",
       "intrepido-montevideo"
     ],
-    "reason": "The 69 scored es Wikipedia rows equal the es Wikipedia table on GF and GA and differ from RSSSF on four clubs: Nacional GF 33 GA 14 (RSSSF 34-16), Bristol GF 34 (RSSSF 33), Albion GF 16 GA 35 (RSSSF 18-36), Intrepido GA 43 (RSSSF 42). All other clubs equal on GF/GA. W/D/L from rows differ from the printed table only by the 20 walkovers and the unplayed CURCC v Nacional (es Wikipedia also warns that circulating tables contain errors). RSSSF totals 259 for and against; both kept, neither chosen; the table CSV keeps RSSSF as printed.",
+    "reason": "The 69 scored es Wikipedia rows equal the es Wikipedia table on GF and GA and differ from RSSSF on four clubs: Nacional GF 33 GA 14 (RSSSF 34-16), Bristol GF 34 (RSSSF 33), Albion GF 16 GA 35 (RSSSF 18-36), Intrepido GA 43 (RSSSF 42). All other clubs equal on GF/GA. W/D/L from rows differ from the printed table only by the 20 walkovers and the unplayed CURCC v Nacional (es Wikipedia also warns that circulating tables contain errors). RSSSF totals 259 for and against; both kept, neither chosen; the table CSV keeps RSSSF as printed. The 20 walkovers (printed w/o, no winner named in the row) and the unplayed CURCC v Nacional are result rows without goals, so the computed played, W/L and points of the clubs in those rows (River Plate, Wanderers, Dublin, CURCC, Montevideo, French and others) lack them; the scored rows equal the printed GF/GA for those six clubs.",
     "sources": [
       "https://www.rsssf.org/tablesu/uruhist.html",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1908"
