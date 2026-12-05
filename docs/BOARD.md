@@ -33,7 +33,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 9 | W-11a/b | Sandbox rule book panel (picks, dates, "ignore floors"); S-class events + Sandbox records list (WS: free) | Sonnet | WORLD_SETTINGS §10, D63 Q6-7 |
 | CAREER-11: D66 Q7 languages now: LanguageSkill 0-4 in play (signing foreign men, posts abroad, tours, classes lever) | WORKSTATION | `ws/CAREER-11` | 2026-12-05 |
 | REF-02: real match officials 1888+ as history (R-789: 136 officials, kinds match_official + official_season), shown on season history and Person pages; played matches keep the REF-01 pool | WORKSTATION | `ws/REF-02` | 2026-12-05 |
-| SCO-SQ: promote the 30 staged 1890-91 Scottish club squads + grounds into core (D68), so Scottish League AI clubs field real men | WORKSTATION | `ws/SCO-SQ` | 2026-12-05 |
 Not here: PT4-FIX (sitting-3 bugs all fixed by WS), W-09/W-10 (WS: after soak green), CAREER-04a+ (after WS DIFF-01), 16 Dec core push (D42).
 
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
