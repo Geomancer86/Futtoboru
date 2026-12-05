@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -134,6 +135,32 @@
         "http://www.rsssfbrasil.com/tablesr/rj1913.htm"
       ],
       "notes": "Merged championship of the Metropolitana (LMSA and AFRJ clubs) after the 1912 split: ten clubs in the first turn (45 rows), seven in the second turn after Mangueira, Bangu and Americano were eliminated, 3 May to 7 Dec 1913 (67 rows, incl. one annulled match). America champions after the title match America 1-0 Sao Cristovao (30 Nov, a replay of the annulled 23 Nov match). Americano did not attend four matches and the printed table does not count the 1-0 scores shown for three of them; five walkovers in all (Americano x4, Paysandu, Rio Cricket) are rows without goals. Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1913",
+      "competition": "football-association-of-chile-championship",
+      "name": "1913 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1913",
+      "competition": "santiago-football-association-league",
+      "name": "1913 Copa Unión (Santiago)",
+      "participants": [
+        "magallanes"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1913"
+      ],
+      "notes": "Champion only, no CSV. Single round-robin; ten clubs started (Arco Iris, Chile-Argentina, Gimnástico, Internado, Magallanes, Morning Star, Santiago, Santiago Badminton, Small Star, Wellington), Santiago and Chile-Argentina withdrew. Printed points only: Magallanes 14, Arco Iris 10, Gimnástico 10, Wellington 10, Morning Star 5, Internado 4, Santiago Badminton 3, Small Star 0. Magallanes champion (its second). Participants lists only the club with a record."
     }
   ],
   "countryCalendars": [
@@ -214,6 +241,34 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1913, every month in the start year (inverted). Two rival leagues ran (LPF and APEA); the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1913",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1913, every month in the start year (inverted)."
     }
   ]
 }

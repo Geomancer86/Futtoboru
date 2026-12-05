@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -91,6 +92,31 @@
         "http://www.rsssfbrasil.com/tablesr/rj1908.htm"
       ],
       "notes": "Six clubs, double round robin, 3 May to 1 Nov 1908 (30 matches), LMSA. Riachuelo abandoned the championship after a protest over a penalty (5 Jul) and lost the rest by walkover; ten walkovers are rows without goals (award to the side opposite the printed WO marker, as RSSSF prints). RSSSF notes a 'score awarded' of 0-2 for Paysandu v Botafogo (9 Aug) that the printed GF/GA do not include. The title match was Fluminense 6-1 Paysandu (4 Oct), although the press reported Paysandu did not attend (RSSSF note). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1908",
+      "competition": "football-association-of-chile-championship",
+      "name": "1908 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "badminton-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Badminton champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1908",
+      "competition": "santiago-football-association-league",
+      "name": "1908 Copa Unión (Santiago)",
+      "participants": [
+        "magallanes"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Magallanes champion, runner-up Santiago National (Asociación de Football de Santiago page list). No table, participants or results read; participants holds the champion only."
     }
   ],
   "countryCalendars": [
@@ -168,6 +194,33 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1908, every month in the start year (inverted)."
     }

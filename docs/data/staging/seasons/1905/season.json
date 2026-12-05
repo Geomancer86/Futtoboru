@@ -10,7 +10,8 @@
   "countries": [
     "argentina",
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -65,6 +66,37 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
       ],
       "notes": "Six clubs, double round-robin, 30 matches from 3 May to 1 November 1905 (pt Wikipedia). Paulistano won the title (first) with no play-off. One match is a walkover to Paulistano v AA das Palmeiras (29 June, page prints WO, Paulistano won 2 points), kept as a row without goals. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1905",
+      "competition": "football-association-of-chile-championship",
+      "name": "1905 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "badminton-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Badminton champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF names Valparaíso FC runner-up."
+    },
+    {
+      "id": "santiago-football-association-league-1905",
+      "competition": "santiago-football-association-league",
+      "name": "1905 Medallas Unión (Santiago)",
+      "participants": [
+        "club-atletico-union-santiago",
+        "thunder-santiago",
+        "magallanes",
+        "coquimbo-santiago",
+        "deutscher-turnverein-santiago",
+        "tucapel-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+      ],
+      "notes": "Six clubs, single round-robin (15 matches, none listed with dates or scores, so the results CSV is header only). Printed standings (El Diario Ilustrado 15 Sep 1905): P/W/D/L/GF/GA/points, points 2 a win, 1 a draw (implied, all rows fit). Printed goals do not balance (GF 46, GA 48); kept as printed, exception conflict. Atlético Unión champion, Thunder second."
     }
   ],
   "countryCalendars": [
@@ -142,6 +174,34 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1905, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1905, every month in the start year (inverted)."
     }

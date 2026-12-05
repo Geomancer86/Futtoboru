@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -85,6 +86,29 @@
         "http://www.rsssfbrasil.com/tablesr/rj1907.htm"
       ],
       "notes": "Four clubs (Fluminense, Botafogo, Internacional, Paysandu), single round each way, 5 May to 27 Oct 1907 (12 matches), LMSA, all matches at the Rua Guanabara ground in Laranjeiras (RSSSF). Two walkovers (29 Sep Botafogo, 6 Oct Fluminense, both over Internacional, who did not appear) are rows without goals. RSSSF prints Botafogo and Fluminense both as champions: they did not agree how to decide the title, the LMSA was dissolved without naming a champion, and the FERJ declared both champions in 1996. Internacional was expelled from the Metropolitana for the 29 Sep walkover; Fluminense, Paysandu and Rio Cricket left in solidarity. Points 2 a win (printed table)."
+    },
+    {
+      "id": "football-association-of-chile-championship-1907",
+      "competition": "football-association-of-chile-championship",
+      "name": "1907 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF names Badminton runner-up."
+    },
+    {
+      "id": "santiago-football-association-league-1907",
+      "competition": "santiago-football-association-league",
+      "name": "1907 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Loma Blanca champion, runner-up English (Asociación de Football de Santiago page list). No table, participants or results read."
     }
   ],
   "countryCalendars": [
@@ -141,6 +165,33 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1907, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1907, every month in the start year (inverted)."
     }

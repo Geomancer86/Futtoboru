@@ -12,7 +12,8 @@
     "bolivia",
     "uruguay",
     "brazil",
-    "argentina"
+    "argentina",
+    "chile"
   ],
   "editions": [
     {
@@ -156,6 +157,32 @@
         "http://www.rsssfbrasil.com/tablesr/rj1914.htm"
       ],
       "notes": "Seven clubs, double round robin (12 each), 3 May to 22 Nov 1914 (42 rows), Metropolitana. Flamengo champions, decided by the title match Flamengo 2-1 Fluminense (15 Nov). One walkover (31 May, Botafogo did not attend America). Paysandu, last, was to meet the second-division champion Bangu in a relegation match; Paysandu withdrew, the match was not played and not recorded as a walkover (RSSSF), so Bangu went up for 1915. Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1914",
+      "competition": "football-association-of-chile-championship",
+      "name": "1914 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1914",
+      "competition": "santiago-football-association-league",
+      "name": "1914 Copa Unión (Santiago)",
+      "participants": [
+        "magallanes"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1914"
+      ],
+      "notes": "Champion only, no CSV. Ten clubs (Arco Iris, Escuela Normal, Gimnástico, Instituto Nacional, Internado, Magallanes, Morning Star, Santiago, Small Star, Wellington). Printed points only: Arco Iris 17, Instituto Nacional 14, Gimnástico 12, Magallanes 10, Morning Star 10, Small Star 10, Internado 6, Wellington 5, Escuela Normal 4, Santiago 2. Arco Iris champion (its first). Participants lists only the club with a record."
     }
   ],
   "countryCalendars": [
@@ -259,6 +286,34 @@
           "https://www.rsssf.org/tablesa/arg14.html"
         ],
         "notes": "Two top leagues this year: the AFA (29 Mar to 8 Nov) and the dissident FAF (5 Apr to 29 Nov). No midweek day or no-match day is printed beyond the dated matches."
+      },
+      "notes": "Calendar-year season: label 1914, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1914",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1914, every month in the start year (inverted)."
     }

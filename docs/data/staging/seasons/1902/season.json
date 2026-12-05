@@ -9,7 +9,8 @@
   "countries": [
     "brazil",
     "argentina",
-    "uruguay"
+    "uruguay",
+    "chile"
   ],
   "editions": [
     {
@@ -63,6 +64,19 @@
         "https://en.wikipedia.org/wiki/1902_Uruguayan_Primera_Divisi%C3%B3n"
       ],
       "notes": "Six clubs (Triunfo new), double round-robin of ten matches each; Nacional won all ten. The pages print the final table only (RSSSF, es and en Wikipedia agree on every figure); no match rows staged. 115 printed goals."
+    },
+    {
+      "id": "football-association-of-chile-championship-1902",
+      "competition": "football-association-of-chile-championship",
+      "name": "1902 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
     }
   ],
   "countryCalendars": [
@@ -121,6 +135,32 @@
       "country": "uruguay",
       "inverted": true,
       "notes": "Calendar-year season: label 1902, every month in the start year (inverted). No match dates read this season (the pages print the final table only), so no opening or closing date is staged."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1902, every month in the start year (inverted)."
     }
   ]
 }

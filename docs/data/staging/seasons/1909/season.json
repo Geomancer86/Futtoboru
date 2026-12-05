@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -92,6 +93,29 @@
         "http://www.rsssfbrasil.com/tablesr/rj1909.htm"
       ],
       "notes": "Six clubs in the printed table (Fluminense, Botafogo, America, Riachuelo, Haddock Lobo, Mangueira), 2 May to 31 Oct 1909, LMSA. Three matches involving Bangu (9 May, 23 May, 6 Jun) are printed 'anulled' and are not in the table (rows without goals, printed score in the note); Haddock Lobo v Mangueira (15 Aug, 2-2) is printed with 'Mangueira abandoned' yet counted in the table; four walkovers over Mangueira and one over Haddock Lobo (10 Oct) are rows without goals. Title match Riachuelo 2-8 Fluminense (26 Sep). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1909",
+      "competition": "football-association-of-chile-championship",
+      "name": "1909 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1909",
+      "competition": "santiago-football-association-league",
+      "name": "1909 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Gimnástico champion, runner-up National Star (Asociación de Football de Santiago page list). No table, participants or results read."
     }
   ],
   "countryCalendars": [
@@ -148,6 +172,33 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
     }

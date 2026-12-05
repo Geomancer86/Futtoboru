@@ -8,3 +8,8 @@ Sources: es Wikipedia (Challenge Cup 1899, Campeonato FAC 1900/1901, Football As
 - 4 new clubs (thunder, coquimbo, deutscher-turnverein, tucapel, all Santiago). Many clubs named in notes have no record yet (Cordillera, Yungai, Scotland, Gimnástico, English, Arco Iris...); participants hold only clubs with records.
 - Calendar: Chile entry added to every 1899-1915 season file; 1899 and 1903 printed, others placeholder.
 - Gaps: awarded 1899 fixtures; all matches of Santiago 1904-1915 and Valparaíso 1900-1915; RSSSF Santiago 1903-1926 page not read (no URL found). Next: memoriachilena/The Chilian Times scans, RSSSF Santiago page.
+
+## Fold (R-827, 2026-12-05)
+- `incoming/R-827/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

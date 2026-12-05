@@ -9,7 +9,8 @@
   ],
   "countries": [
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -46,6 +47,36 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
       ],
       "notes": "Six clubs (AA das Palmeiras new), double round-robin, 30 matches from 3 May to 14 October 1904 (pt Wikipedia). SPAC and Paulistano finished level on 18 points (before the play-off); SPAC won the title play-off 1-0 on 30 October (results_1904_sao-paulo_playoff.csv). The printed final table includes the play-off for both (11 games). Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1904",
+      "competition": "football-association-of-chile-championship",
+      "name": "1904 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1904",
+      "competition": "santiago-football-association-league",
+      "name": "1904 Copa Subercaseaux (Santiago)",
+      "participants": [
+        "club-atletico-union-santiago",
+        "thunder-santiago",
+        "santiago-national",
+        "tucapel-santiago",
+        "deutscher-turnverein-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Subercaseaux_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1904"
+      ],
+      "notes": "Champion only, no CSV: six clubs (Atlético Unión, Deutscher Turnverein, Santiago National, Scotland, Thunder, Tucapel; Scotland has no record yet), round-robin in two rounds. Printed points only (no P/W/D/L/goals, scoring system not stated): Atlético Unión 10, Thunder 8, Santiago National 6, Scotland 4, Tucapel 3, Deutscher Turnverein 1 (The Star of Chile 13 Aug 1904). Atlético Unión champion, keeping the cup."
     }
   ],
   "countryCalendars": [
@@ -97,6 +128,34 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1904, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Subercaseaux_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1904",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1904, every month in the start year (inverted)."
     }

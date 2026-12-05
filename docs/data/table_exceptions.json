@@ -1214,5 +1214,39 @@
       "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
     ],
     "kind": "conflict"
+  },
+  {
+    "season": "1899",
+    "competition": "football-association-of-chile-championship",
+    "kind": "conflict",
+    "clubs": [
+      "victoria-rangers-valparaiso",
+      "valparaiso-fc",
+      "national-valparaiso",
+      "badminton-valparaiso",
+      "valparaiso-wanderers",
+      "escuela-naval-valparaiso"
+    ],
+    "reason": "es Wikipedia prints the 22 played matches and a final table whose played/won/drawn/lost/goals do not equal the rows (8 awarded fixtures are not listed with dates, home sides or scores, and the table still shows draws and goals the rows lack: e.g. Victoria Rangers rows 9P 6W 1D 2L GF11 GA4, printed 10P 8W 0D 2L GF13 GA5; Valparaiso rows 9P 5W 0D 4L GF23 GA11, printed 10P 6W 1D 3L GF22 GA9). The printed table is kept as printed; every club is affected by the awards (Escuela Naval withdrew after three matches, 7 fixtures awarded to its opponents; Badminton v National forfeited, awarded to National).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1899"
+    ]
+  },
+  {
+    "season": "1905",
+    "competition": "santiago-football-association-league",
+    "kind": "conflict",
+    "clubs": [
+      "club-atletico-union-santiago",
+      "thunder-santiago",
+      "magallanes",
+      "coquimbo-santiago",
+      "deutscher-turnverein-santiago",
+      "tucapel-santiago"
+    ],
+    "reason": "es Wikipedia prints standings only (no matches, results CSV header only); printed goals do not balance (GF 46, GA 48); kept as printed. P=W+D+L and points (2 a win, 1 a draw) hold for every row.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ]
   }
 ]

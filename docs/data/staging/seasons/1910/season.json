@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -88,6 +89,32 @@
         "http://www.rsssfbrasil.com/tablesr/rj1910.htm"
       ],
       "notes": "Six clubs, double round robin, 1 May to 30 Oct 1910 (30 matches), LMSA. Five walkovers (Rio Cricket, Riachuelo three times, Haddock Lobo did not attend) are rows without goals. Botafogo champions (18 points). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1910",
+      "competition": "football-association-of-chile-championship",
+      "name": "1910 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1910",
+      "competition": "santiago-football-association-league",
+      "name": "1910 Copa Unión (Santiago)",
+      "participants": [
+        "santiago-national"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1910"
+      ],
+      "notes": "Champion only, no CSV. Single round-robin; nine clubs entered (Alianza, Carlos Walker, Eleuterio Ramírez, English, Gimnástico, London, Magallanes, National Star, Santiago National), Carlos Walker, Magallanes and National Star withdrew. Printed points (system not stated) and played: Gimnástico 9 (5), English 6 (5), Santiago National 5 (5), Eleuterio Ramírez 4 (4), Alianza 3 (4), London 1 (5); no W/D/L or goals. Alianza v Eleuterio Ramírez, 20 November 1910, was not played (neither team appeared); scoring not stated. Gimnástico champion. Participants lists only the club with a record."
     }
   ],
   "countryCalendars": [
@@ -165,6 +192,34 @@
           "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1910"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1910, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1910",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1910, every month in the start year (inverted)."
     }

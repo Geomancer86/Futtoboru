@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -89,6 +90,33 @@
         "http://www.rsssfbrasil.com/tablesr/rj1911.htm"
       ],
       "notes": "LMSA first division, four clubs in the printed table (Fluminense champions, America, Rio Cricket, Paysandu), 7 May to 22 Oct 1911 (15 rows). Botafogo played three matches and one interrupted match (1-1 v America, 25 Jun, after a fight between players) and then withdrew; its results are disregarded in the printed table and the league banned it from 1912. Riachuelo closed on 11 May and abandoned the championship. Paysandu qualified through the April Torneio Seletivo (four rows in results_1911_rio_playoff.csv). RSSSF prints the table with the points LOST (Pps); points here are 12 less points lost. Title match America 0-2 Fluminense, 1 Oct. No second (AFRJ) competition is on the RSSSF page for 1911; the AFRJ first appears in 1912."
+    },
+    {
+      "id": "football-association-of-chile-championship-1911",
+      "competition": "football-association-of-chile-championship",
+      "name": "1911 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "valparaiso-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Valparaíso champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF: eight teams took part."
+    },
+    {
+      "id": "santiago-football-association-league-1911",
+      "competition": "santiago-football-association-league",
+      "name": "1911 Copa Unión (Santiago)",
+      "participants": [
+        "magallanes",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+        "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911"
+      ],
+      "notes": "Champion only, no CSV. Eight clubs, single round-robin (Alianza, Eleuterio Ramírez, English, Gimnástico, London, Magallanes A and B, Santiago National; participants holds the clubs with records, Magallanes A/B not told apart). Printed points only: Eleuterio Ramírez 13, Santiago National 11, Magallanes A 10, Gimnástico 9, English 6, London 4, Magallanes B 3, Alianza 1. Eleuterio Ramírez champion."
     }
   ],
   "countryCalendars": [
@@ -168,6 +196,34 @@
           "http://www.rsssfbrasil.com/tablessz/sp1911.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
     }

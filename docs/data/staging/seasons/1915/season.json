@@ -10,7 +10,8 @@
   "countries": [
     "uruguay",
     "brazil",
-    "argentina"
+    "argentina",
+    "chile"
   ],
   "editions": [
     {
@@ -126,6 +127,29 @@
         "http://www.rsssfbrasil.com/tablesr/rj1915.htm"
       ],
       "notes": "Seven clubs, two turns of six matches each (first-turn champion and overall champion Flamengo), 2 May to 31 Oct 1915 (42 matches) plus a 1 Nov replay of the 18 Jul match America-Fluminense (annulled after a pitch invasion; America won the replay 5-3 per the RSSSF notes). RSSSF prints a first-turn table and a second-turn table that runs over all 12 matches, which is the final table staged. The 2 May Flamengo 2-2 Rio Cricket was awarded to Flamengo (Rio Cricket fielded E. Calvert, not yet 30 days registered); 11 Jul Sao Cristovao did not attend (WO) against Rio Cricket. Rio Cricket, last, lost the relegation play-off to the second-division champion Andarahy (three rows in results_1915_rio_playoff.csv). Points 2 a win, 1 a draw."
+    },
+    {
+      "id": "football-association-of-chile-championship-1915",
+      "competition": "football-association-of-chile-championship",
+      "name": "1915 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Santiago Wanderers champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only."
+    },
+    {
+      "id": "santiago-football-association-league-1915",
+      "competition": "santiago-football-association-league",
+      "name": "1915 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Instituto Nacional champion, runner-up Gimnástico (Asociación de Football de Santiago page list). No table, participants or results read."
     }
   ],
   "countryCalendars": [
@@ -204,6 +228,33 @@
           "https://www.rsssf.org/tablesa/arg15.html"
         ],
         "notes": "Matches on Sundays with midweek rounds (Thursdays in May, Tuesday 29 June, Saturday and Monday dates printed); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
     }

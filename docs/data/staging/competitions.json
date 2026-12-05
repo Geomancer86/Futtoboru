@@ -500,5 +500,16 @@
       "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
     ],
     "notes": "R-824. Rival league to the LMSA in 1912 (Botafogo champions); the clubs rejoined the merged Metropolitana in 1913."
+  },
+  {
+    "id": "santiago-football-association-league",
+    "name": "Asociación de Football de Santiago League",
+    "longName": "Primera División of the Asociación de Football de Santiago (Copa Subercaseaux 1903-05, Copa Unión from 1906 per es Wikipedia)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827. Santiago's top amateur league, from 1903 (knockout in 1903, round-robin from 1904). Name is a series label, not a printed title. The es Wikipedia season pages print standings (points only, mostly) and no match lists."
   }
 ]

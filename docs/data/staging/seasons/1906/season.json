@@ -14,7 +14,8 @@
     "brazil",
     "paraguay",
     "uruguay",
-    "argentina"
+    "argentina",
+    "chile"
   ],
   "editions": [
     {
@@ -111,6 +112,29 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
       ],
       "notes": "Six clubs, 30 listed fixtures from 3 May to 15 November 1906 (pt Wikipedia); 23 have a score, 7 are cancelled with no score printed (Sao Paulo Athletic and Mackenzie withdrew). AA das Palmeiras was disqualified and is last in the final table with 0 points; Germania champions as recognised by the Federacao Paulista (the Liga considered the tournament to have no winner). The final table does not reconcile with the rows (see table_exceptions_R-823.json). The page lists the Paulistano v AA das Palmeiras row (2-5) under 2 July, out of sequence: kept as printed. The Brazil country calendar of this season file is the existing Rio de Janeiro one (3 May to 28 October); no separate Sao Paulo entry is added. Home and away follow the order the page prints (the page does not label them). Single source (pt Wikipedia; RSSSF Brasil and en Wikipedia gave no usable page), so nothing is cross-checked. Dates carry the year of the article title. Points 2 a win, 1 a draw (implied by the printed table). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "football-association-of-chile-championship-1906",
+      "competition": "football-association-of-chile-championship",
+      "name": "1906 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "badminton-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Badminton champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF: Badminton won all four known matches (incl. 12-1 v La Cruz and 12-1 v Santiago Wanderers); results not staged (no dates)."
+    },
+    {
+      "id": "santiago-football-association-league-1906",
+      "competition": "santiago-football-association-league",
+      "name": "1906 Copa Unión (Santiago, unfinished)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "No champion: not finished, suspended after the Valparaíso earthquake; Thunder led (Asociación de Football de Santiago page). No table or results read."
     }
   ],
   "countryCalendars": [
@@ -194,6 +218,33 @@
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1906_(Argentina)"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1906, every month in the start year (inverted)."
     }

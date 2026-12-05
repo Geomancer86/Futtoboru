@@ -11,7 +11,8 @@
     "peru",
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile"
   ],
   "editions": [
     {
@@ -152,6 +153,29 @@
         "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
       ],
       "notes": "AFRJ (Associacao de Football do Rio de Janeiro), six clubs in the printed final table (Botafogo champions), 12 May to 27 Oct 1912. Petropolitano (of Petropolis) played three matches (rows kept) and withdrew; it is in the first-turn table but not in the final table. Two matches are annulled (9 Jun Paulistano v Americano, replayed 11 Aug; 20 Oct Americano v Paulistano, referee added over ten minutes); three walkovers by Cattete and one by Internacional are rows without goals. The 18 Aug Botafogo 2-0 Americano is the only second-turn match tagged as such by RSSSF. Points 2 a win, 1 a draw (PG column)."
+    },
+    {
+      "id": "football-association-of-chile-championship-1912",
+      "competition": "football-association-of-chile-championship",
+      "name": "1912 Football Association of Chile (Valparaíso) league",
+      "participants": [
+        "badminton-valparaiso"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: Badminton champion (es Wikipedia list of champions; RSSSF Liga de Valparaíso 1898-1935 agrees). No table, participants or results found in the pages read; the participants field holds the champion only. RSSSF names Gold Cross runner-up."
+    },
+    {
+      "id": "santiago-football-association-league-1912",
+      "competition": "santiago-football-association-league",
+      "name": "1912 Copa Unión (Santiago)",
+      "participants": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only, no CSV: Gimnástico champion, runner-up not listed (Asociación de Football de Santiago page list). No table, participants or results read."
     }
   ],
   "countryCalendars": [
@@ -258,6 +282,33 @@
           "http://www.rsssfbrasil.com/tablessz/sp1912.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1912, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1898 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://es.wikipedia.org/wiki/Football_Association_of_Chile",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1912, every month in the start year (inverted)."
     }
