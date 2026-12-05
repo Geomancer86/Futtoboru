@@ -76,8 +76,12 @@ public class NegotiationScreenTable extends VisTable {
         this.clear();
 
         if (currentOffer == null) {
-            this.row();
-            this.add(new WrapLabel(LanguageModLoader.getValue("jobs_no_offer_selected")));
+            this.top().left();
+            this.add(new com.rndmodgames.futtoboru.ui.EmptyState(LanguageModLoader.getValue("jobs_no_offer_selected"),
+                    LanguageModLoader.getValue("jobs_no_offer_selected_why"),
+                    menuManager == null ? null : LanguageModLoader.getValue("jobs_offers"),
+                    () -> menuManager.setActiveMainScreen(GameScreenId.JOB_OFFER))).top().left()
+                    .pad(UiTheme.space("sm"));
             return;
         }
         LocalDateTime gameDate = currentGame != null ? currentGame.getGameDate() : null;
@@ -98,11 +102,12 @@ public class NegotiationScreenTable extends VisTable {
         // way, the actions bottom-right (Submit the primary action)
         this.top().left();
         VisTable card = Cards.card();
-        card.add(Cards.heading(club != null ? club.getName() : LanguageModLoader.getValue("jobs_negotiate_offer"),
-                "heading")).colspan(2).left().row();
-        if (profession != null) {
-            card.add(Cards.tinted(profession.getName(), "text.secondary")).colspan(2).left()
-                    .padBottom(UiTheme.space("xs")).row();
+        // QOL2-U6: the title is the breadcrumb's word; the club and the post are the line under it
+        card.add(Cards.heading(LanguageModLoader.getValue("jobs_negotiate_offer"), "heading")).colspan(2).left().row();
+        String post = club != null && profession != null ? club.getName() + " - " + profession.getName()
+                : club != null ? club.getName() : profession != null ? profession.getName() : null;
+        if (post != null) {
+            card.add(Cards.tinted(post, "text.secondary")).colspan(2).left().padBottom(UiTheme.space("xs")).row();
         }
 
         // Current offer
