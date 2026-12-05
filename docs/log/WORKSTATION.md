@@ -1455,3 +1455,4 @@
 - 2026-12-05 · NOTE for B3 RULE-EFF2 · research relabelled all staged press items from kind rule to authority (G3 honest): G3 now 1890-91 50%, 1892-93/1893-94 100%, 1898-99 33.3%, 1905-06 0%. The gaps are real laws without effects: `python tools/data/pack_gate.py --season <s> --json` lists them (needs origin/research staging). 38 rule events remain staged (ifab/fa/football-league + 3 League-regulation press items).
 
 - 2026-12-05 · MERGE · CAL-CAREER @ d9447d6f · FarmBotGuardTest hard green (farm 0 levels above honest over 10 seasons; §2.5 rules 1-8 checked); advisory (not tuned, D67/no early calibration): admin able S3 (target 2), practised S7, master S15; judging slow for a hands-on clerk (technical stuck ~7, few deed kinds); desk preset 15-25% slower; leading club +14..60%; AI out-learns the player on judging/tactics (fixed 30 practice/season) -> producer's call at playtest. Clean merge. Branch deleted.
+- 2026-12-05 · CLAIM · CAREER-05
