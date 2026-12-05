@@ -82367,5 +82367,29 @@
       "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
     ],
     "notes": "R-827: Santiago club, in the Asociación de Football de Santiago 1903 to 1905 (1905 sixth, 1 point). Nothing else read."
+  },
+  {
+    "id": "mbigua-asuncion",
+    "name": "Mbiguá",
+    "fullName": "Club Nacional de Regatas El Mbiguá",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-829: one of the six clubs of the 1909 and 1910 Paraguayan championships (Copa El Diario); 1909 fifth with 6 points, 1910 listed without a rank. Not in the 1911 field (RSSSF); es Wikipedia 1912: Mbiguá allowed to skip the season without losing top-level status (RSSSF). es Wikipedia names the club 'Club Nacional de Regatas El Mbiguá' only as a redlink; no founding data read. Asuncion is the league city, not a printed address."
+  },
+  {
+    "id": "river-plate-asuncion",
+    "name": "River Plate (Asunción)",
+    "fullName": "River Plate",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-829: River Plate of Asuncion, a 1914 and 1915 Primera Division club (1914 third on 9 points, 1915 sixth on 6) that RSSSF also lists in the 1913 qualifying tournament and as the 1913 Segunda Division champion; es Wikipedia names a River Plate in the dissident Liga Centenario of 1911. Not the Buenos Aires or Montevideo club. No founding data read; Asuncion is the league city, not a printed address."
   }
 ]

@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -117,6 +118,24 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1911"
       ],
       "notes": "Champion only, no CSV. Eight clubs, single round-robin (Alianza, Eleuterio Ramírez, English, Gimnástico, London, Magallanes A and B, Santiago National; participants holds the clubs with records, Magallanes A/B not told apart). Printed points only: Eleuterio Ramírez 13, Santiago National 11, Magallanes A 10, Gimnástico 9, English 6, London 4, Magallanes B 3, Alianza 1. Eleuterio Ramírez champion."
+    },
+    {
+      "id": "paraguayan-primera-division-1911",
+      "competition": "paraguayan-primera-division",
+      "name": "1911 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1911"
+      ],
+      "notes": "Six clubs. RSSSF prints only the nine Nacional results (11 Jun to 27 Aug) plus the unplayed Libertad v Nacional of 20 Aug (a row without goals) and a table with played and points; Nacional row 9-6-3-0 28-16 15 equals its nine rows exactly; Libertad 9 played, 0-1-8, 1 point, relegated. Conflict: es Wikipedia says Libertad withdrew/disaffiliated during the season (bubonic plague in the lead, forced to keep playing in the body) and mentions a 3-0 Libertad win over Nacional as a challenge match, not a league row. Presidente Hayes won the Segunda Division and were promoted (RSSSF). The dissident Liga Centenario began in 1911 and is not staged. Season start 1 January is the calendar-year convention."
     }
   ],
   "countryCalendars": [
@@ -226,6 +245,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1911, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 11 June 1911 (Nacional 3-2 Libertad) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 27 August 1911 (Nacional 4-4 Sol de America) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }

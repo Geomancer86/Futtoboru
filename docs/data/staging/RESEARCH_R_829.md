@@ -18,3 +18,8 @@ Sources: RSSSF `tablesp/parahist.html` (K. Stokkermans; read through the fetch t
 
 ## Gaps
 Almost all W-D-L and goals for 1907-1915 (points-only tables), results of 1907, 1910, 1912, most of 1909/1911/1913/1915, dates of 1907/1910/1912; the unscored rows (undefined `w/o`, `lt`, `drw`: the side credited is not decided); calendar `opens`/`closes` of 1907, 1910, 1912, 1913, 1914 are `placeholder`; the Liga Centenario (dissident league 1911-17, not staged), the Segunda Division and the 1913 qualifying tournament; club data of the two new clubs.
+
+## Fold (R-829, 2026-12-05)
+- `incoming/R-829/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

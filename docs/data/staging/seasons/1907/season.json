@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -109,6 +110,23 @@
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
       ],
       "notes": "Champion only, no CSV: Loma Blanca champion, runner-up English (Asociación de Football de Santiago page list). No table, participants or results read."
+    },
+    {
+      "id": "paraguayan-primera-division-1907",
+      "competition": "paraguayan-primera-division",
+      "name": "1907 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907"
+      ],
+      "notes": "Five clubs (RSSSF, es Wikipedia): General Diaz and 14 de Mayo of 1906 did not take part (no reason given). Home-and-away, 10 rounds (es Wikipedia). RSSSF prints only the order Guarani (unbeaten), Olimpia, Libertad and lists Nacional and Atlantida as the other participants; es Wikipedia ranks Nacional 4 and Atlantida 5. No results, points, dates or playoff printed anywhere read; es Wikipedia dates it \"septiembre? de 1907\". Results CSV is header only. Season start 1 January is the calendar-year convention, not a printed date."
     }
   ],
   "countryCalendars": [
@@ -194,6 +212,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1907, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }

@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -116,6 +117,24 @@
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
       ],
       "notes": "Champion only, no CSV: Gimnástico champion, runner-up National Star (Asociación de Football de Santiago page list). No table, participants or results read."
+    },
+    {
+      "id": "paraguayan-primera-division-1909",
+      "competition": "paraguayan-primera-division",
+      "name": "1909 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "atlantida-sport-club-asuncion",
+        "mbigua-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1909"
+      ],
+      "notes": "Six clubs, double round-robin of ten matches each, 2 points a win, 1 a draw (implied by the printed table). RSSSF prints only the ten Nacional matches (4 Jul to 5 Sep; first one awarded 0-2 after Libertad forfeited, one draw without a score) and a table P-W-D-L-Pts without goals; Nacional W-D-L (6-3-1) equals its ten rows. Nacional and Libertad level on 15: playoff 21 Nov Nacional 3-1 Libertad in the playoff CSV. es Wikipedia agrees on the table and the playoff and adds that two matches ended early when the ball burst (not identified). Season start 1 January is the calendar-year convention."
     }
   ],
   "countryCalendars": [
@@ -201,6 +220,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1909, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 4 July 1909 (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Championship playoff 21 Nov 1909 (RSSSF; es Wikipedia 21 de noviembre). Weekday is the calendar day."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }

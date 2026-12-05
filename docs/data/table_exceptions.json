@@ -1248,5 +1248,143 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
     ]
+  },
+  {
+    "season": "1907",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "guarani-asuncion",
+      "olimpia-asuncion",
+      "libertad-asuncion",
+      "nacional-asuncion",
+      "atlantida-sport-club-asuncion"
+    ],
+    "reason": "No results, points or table numbers are printed by RSSSF or es Wikipedia, only an order (Guarani unbeaten, Olimpia, Libertad; es Wikipedia adds Nacional 4, Atlantida 5), so the table cannot be reproduced from rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907"
+    ]
+  },
+  {
+    "season": "1909",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "libertad-asuncion",
+      "olimpia-asuncion",
+      "atlantida-sport-club-asuncion",
+      "mbigua-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints only the ten Nacional matches and a P-W-D-L-Pts table without goals. Nacional 6-3-1 equals its rows (with the awarded 0-2 win and the unscored draw v Mbigua); the other five rows cannot be reproduced from the rows, and no GF-GA is printed for any club.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1909"
+    ]
+  },
+  {
+    "season": "1910",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "libertad-asuncion",
+      "atlantida-sport-club-asuncion",
+      "nacional-asuncion",
+      "olimpia-asuncion",
+      "mbigua-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "No results (except the playoff), points or table numbers printed; positions 3-6 are only the listing order.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1910"
+    ]
+  },
+  {
+    "season": "1911",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "atlantida-sport-club-asuncion",
+      "sol-de-america-asuncion",
+      "guarani-asuncion",
+      "olimpia-asuncion",
+      "libertad-asuncion"
+    ],
+    "reason": "RSSSF prints only the Nacional rows; Nacional 9-6-3-0 28-16 15 equals them exactly. The other five rows give played and points (Libertad also 0-1-8) and cannot be reproduced from rows. Libertad: es Wikipedia says it withdrew/disaffiliated during the season, RSSSF prints it relegated with 1 point.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1911"
+    ]
+  },
+  {
+    "season": "1912",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "olimpia-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "RSSSF prints no match results; the table has played and points, W-D-L for Olimpia only (4-1-1, 9). Nacional did not appear for the final match v Olimpia; Presidente Hayes lost several matches by walkover.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1912"
+    ]
+  },
+  {
+    "season": "1913",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "cerro-porteno",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "olimpia-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints six main-tournament rows only (two walkovers without score); the table gives played and points, W-D-L for Cerro Porteno only (7-1-0). Conflicts kept, none decided: Cerro Porteno 15 points (RSSSF) v 13 (es Wikipedia); Guarani 3 (RSSSF, total noted as missing and computed) v 4; Cerro Porteno v Olimpia 2-2 v 3-1 reported elsewhere.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913"
+    ]
+  },
+  {
+    "season": "1914",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "olimpia-asuncion",
+      "cerro-porteno",
+      "river-plate-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "guarani-asuncion"
+    ],
+    "reason": "RSSSF prints position and points only, plus 33 league rows many without a score (walkovers, \"drw\", abandoned, not played, awarded, annulled), so no table column can be reproduced. The tie playoff is not confirmed by contemporary newspapers (RSSSF).",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1914"
+    ]
+  },
+  {
+    "season": "1915",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "cerro-porteno",
+      "olimpia-asuncion",
+      "guarani-asuncion",
+      "sol-de-america-asuncion",
+      "nacional-asuncion",
+      "river-plate-asuncion"
+    ],
+    "reason": "RSSSF prints played and points only; 14 league rows are known (one \"lt\", one abandoned), so no W-D-L or goals can be reproduced. Conflict kept: playoff replay 7-3 after extra time, 3-3 after 90 (RSSSF) v 7-4 with 3-0 in extra time (es Wikipedia).",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
+    ]
   }
 ]

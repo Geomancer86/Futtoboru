@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -115,6 +116,24 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1910"
       ],
       "notes": "Champion only, no CSV. Single round-robin; nine clubs entered (Alianza, Carlos Walker, Eleuterio Ramírez, English, Gimnástico, London, Magallanes, National Star, Santiago National), Carlos Walker, Magallanes and National Star withdrew. Printed points (system not stated) and played: Gimnástico 9 (5), English 6 (5), Santiago National 5 (5), Eleuterio Ramírez 4 (4), Alianza 3 (4), London 1 (5); no W/D/L or goals. Alianza v Eleuterio Ramírez, 20 November 1910, was not played (neither team appeared); scoring not stated. Gimnástico champion. Participants lists only the club with a record."
+    },
+    {
+      "id": "paraguayan-primera-division-1910",
+      "competition": "paraguayan-primera-division",
+      "name": "1910 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "libertad-asuncion",
+        "atlantida-sport-club-asuncion",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "mbigua-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1910"
+      ],
+      "notes": "Six clubs, two rounds (es Wikipedia). RSSSF and es Wikipedia print no results, points or table numbers; only the championship playoff of 9 Oct 1910 (Libertad 2-1 Atlantida, referee Jose Massi) is known, in the playoff CSV. Positions 1-2 follow the playoff; positions 3-6 are only the listing order (no rank printed). Segunda Division (first Copa Intendencia Municipal): Nacional B champions, Sol de America promoted (RSSSF). Results CSV is header only. Season start 1 January is the calendar-year convention."
     }
   ],
   "countryCalendars": [
@@ -222,6 +241,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1910, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "10-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 9 October 1910 (playoff) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }

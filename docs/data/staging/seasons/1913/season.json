@@ -11,7 +11,8 @@
     "uruguay",
     "argentina",
     "brazil",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -161,6 +162,23 @@
         "https://es.wikipedia.org/wiki/Copa_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1913"
       ],
       "notes": "Champion only, no CSV. Single round-robin; ten clubs started (Arco Iris, Chile-Argentina, Gimnástico, Internado, Magallanes, Morning Star, Santiago, Santiago Badminton, Small Star, Wellington), Santiago and Chile-Argentina withdrew. Printed points only: Magallanes 14, Arco Iris 10, Gimnástico 10, Wellington 10, Morning Star 5, Internado 4, Santiago Badminton 3, Small Star 0. Magallanes champion (its second). Participants lists only the club with a record."
+    },
+    {
+      "id": "paraguayan-primera-division-1913",
+      "competition": "paraguayan-primera-division",
+      "name": "1913 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "sol-de-america-asuncion",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1913"
+      ],
+      "notes": "Five clubs, 8 matches each (a qualifying tournament for aspiring clubs preceded it, won by Cerro Porteno ahead of 10 de Agosto, El Porvenir and River Plate; no results read, not staged). RSSSF prints six main-tournament rows: four dated (3 and 10 Aug, two of them walkovers without score) and two undated (Cerro Porteno 5-0 Nacional; Cerro Porteno 2-2 Olimpia, also reported as 3-1). Conflicts kept: RSSSF Cerro Porteno 7-1-0, 15 points and Guarani 3 points (its note says the Guarani total was missing and computed) v es Wikipedia 13 and 4; es Wikipedia says four teams in its lead and five elsewhere. Segunda Division River Plate; Liga Centenario Libertad (not staged). Season start 1 January is the calendar-year convention."
     }
   ],
   "countryCalendars": [
@@ -269,6 +287,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1913, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 3 August 1913 (Cerro Porteno 5-1 Nacional) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }

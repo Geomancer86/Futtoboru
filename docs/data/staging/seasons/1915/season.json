@@ -11,7 +11,8 @@
     "uruguay",
     "brazil",
     "argentina",
-    "chile"
+    "chile",
+    "paraguay"
   ],
   "editions": [
     {
@@ -150,6 +151,24 @@
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
       ],
       "notes": "Champion only, no CSV: Instituto Nacional champion, runner-up Gimnástico (Asociación de Football de Santiago page list). No table, participants or results read."
+    },
+    {
+      "id": "paraguayan-primera-division-1915",
+      "competition": "paraguayan-primera-division",
+      "name": "1915 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1915"
+      ],
+      "notes": "Six clubs. RSSSF prints 14 league rows (25 Jul to 7 Nov; one \"lt\", one abandoned at 3-0 after 28 minutes) and a table with played and points (Cerro Porteno and Olimpia 12, Guarani 11, Sol de America 10, Nacional 9, River Plate 6), plus a 25 Sep mid-season table with W-D-L (not staged, uncertain entries). Playoff: 25 Nov Cerro Porteno 1-1 Olimpia, replay 5 Dec Cerro Porteno 7-3 after extra time (3-3 after 90); es Wikipedia prints two legs, 1-1 and 7-4 (3-0 in extra time) without dates: conflict kept. Segunda Division Marte Atletico; Liga Centenario Atlantida (not staged). Season start 1 January is the calendar-year convention."
     }
   ],
   "countryCalendars": [
@@ -257,6 +276,31 @@
         "notes": "Dates of most matches not printed in the sources read."
       },
       "notes": "Calendar-year season: label 1915, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-25",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 25 July 1915 (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Printed 5 December 1915 (playoff replay) (RSSSF, no year); weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+      },
+      "notes": "Calendar-year season (DATA_MODEL MC-03)."
     }
   ]
 }
