@@ -16,3 +16,9 @@ Branch `ws/R-R-799b`, 2026-12-05. Output: `proposed/evidence_R-799b.json` (3 row
 - Frank Bowden (Birmingham 1925-26): staged Frederick, Frank=Frederick never. No staged Francis exists at any club whose page was read (Francis men are at Plymouth, Newport County, Rotherham United only; pages not read).
 - Tommy Reid (staged Tom), Tom Cooper (staged Tommy): both diminutives of Thomas, no listed pair; left out.
 - Everything else of the R-799 unmatched list is unchanged.
+
+## Fold (R-799b, 2026-12-05)
+- `incoming/R-799b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-799b.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-799b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
