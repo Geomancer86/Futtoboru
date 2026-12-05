@@ -2223,5 +2223,35 @@
     ],
     "confidence": "unverified",
     "notes": "R-781: reused printed range from the R-760 sidecar: Tenancy printed: Somerton Park (1912-1989, 1990-1992) navbox. Covers 1922-23."
+  },
+  {
+    "season": "1920-21",
+    "club": "crystal-palace",
+    "ground": "the-nest-croydon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from R-782 (Crystal Palace page: took over the Nest in 1917, moved to Selhurst Park in 1924)."
+  },
+  {
+    "season": "1921-22",
+    "club": "crystal-palace",
+    "ground": "the-nest-croydon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from R-782 (Crystal Palace page: took over the Nest in 1917, moved to Selhurst Park in 1924)."
+  },
+  {
+    "season": "1922-23",
+    "club": "crystal-palace",
+    "ground": "the-nest-croydon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from R-782 (Crystal Palace page: took over the Nest in 1917, moved to Selhurst Park in 1924)."
   }
 ]

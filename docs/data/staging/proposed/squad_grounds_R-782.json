@@ -1628,5 +1628,75 @@
     ],
     "confidence": "unverified",
     "notes": "R-782: reused printed range from the R-760 sidecar: Tenancy printed: Merthyr Town F.C. (1908-1934) infobox."
+  },
+  {
+    "season": "1923-24",
+    "club": "durham-city",
+    "ground": "holiday-park-durham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holiday_Park,_Durham",
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Holiday Park page): infobox tenancy Durham City 1923-1939; \"Holiday Park opened in 1923 when Durham City left their Kepier Haughs ground\"; text says be)"
+  },
+  {
+    "season": "1924-25",
+    "club": "durham-city",
+    "ground": "holiday-park-durham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holiday_Park,_Durham",
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Holiday Park page): infobox tenancy Durham City 1923-1939; \"Holiday Park opened in 1923 when Durham City left their Kepier Haughs ground\"; text says be)"
+  },
+  {
+    "season": "1923-24",
+    "club": "aberdare-athletic",
+    "ground": "athletic-ground-aberdare",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare)",
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Athletic Ground Aberdare page): infobox tenants Aberdare Athletic F.C. 1893-1928. Club page: based at the Athletic Ground, League member 1921-1927; Abe)"
+  },
+  {
+    "season": "1924-25",
+    "club": "aberdare-athletic",
+    "ground": "athletic-ground-aberdare",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare)",
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Athletic Ground Aberdare page): infobox tenants Aberdare Athletic F.C. 1893-1928. Club page: based at the Athletic Ground, League member 1921-1927; Abe)"
+  },
+  {
+    "season": "1923-24",
+    "club": "southend-united",
+    "ground": "the-kursaal-southend",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kursaal_(amusement_park)",
+      "https://en.wikipedia.org/wiki/Southend_United_F.C.",
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Kursaal page): the park \"was home to Southend United F.C. between 1919 and 1934\"; club opened its ground there 9 August 1919; moved to Southend Stadium)"
+  },
+  {
+    "season": "1924-25",
+    "club": "southend-united",
+    "ground": "the-kursaal-southend",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kursaal_(amusement_park)",
+      "https://en.wikipedia.org/wiki/Southend_United_F.C.",
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "PM: reused printed range from the R-764 sidecar (Printed (Kursaal page): the park \"was home to Southend United F.C. between 1919 and 1934\"; club opened its ground there 9 August 1919; moved to Southend Stadium)"
   }
 ]
