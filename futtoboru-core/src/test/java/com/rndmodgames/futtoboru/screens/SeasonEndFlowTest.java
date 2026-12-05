@@ -90,7 +90,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * 1 May rollover and the close season, to Preston's first League match of 1889-90, saved and loaded (a Save Game on
  * 30 April 1889 is kept for the next walk);</li>
  * <li>the carried career (CARRY-89: New Game 1889-90, "Carry on my 1888-89 career" from that April save) is played
- * from April 1889 through the 1889-90 season, the 1890 meeting and rollover to its first League match of 1890-91.</li>
+ * from April 1889 through the 1889-90 season, the 1890 meeting and rollover to its first League match of 1890-91,
+ * played on the season-1890-91 pack's calendar, wage bands and money, with the Irish League founded (CARRY-90).</li>
  * </ol>
  * At each day: no {@code Log.error}, no exception, a way forward (INV-01), the player's next fixture and match preview
  * are his own club's. Every letter of a new kind and every letter of the season's end is opened in the Inbox, its
@@ -266,8 +267,23 @@ class SeasonEndFlowTest {
         assertEquals(1889, engine().getContractManager().runningSeason(game), "the carried engagements' season");
         GameInvariants.contracts("the carried start", game, 1889);
         seasonEnd(club, 1889);
+        season1890(club);
         saveAndLoad(club);
         reportFindings();
+    }
+
+    /** CARRY-90: the carried career's 1890-91 is the season-1890-91 pack's (calendar, wages, money, Irish League) */
+    private void season1890(Club club) {
+        LocalDate first = firstLeagueMatch(club, 1890);
+        assertNotNull(first, "the first League match of 1890-91");
+        assertFalse(first.isBefore(LocalDate.of(1890, 9, 6)), "1890-91 opens on the pack's 6 September: " + first);
+        assertEquals(100, com.rndmodgames.futtoboru.data.ContractBand.shillings(
+                ContractManager.bandOf(game, club, 1890).getSeasonWageMax()), "the pack's 1890-91 League top wage");
+        assertEquals(6, com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game, club,
+                game.getGameDate().toLocalDate()).getLeagueAdmissionPence(), "the pack's 1890-91 League admission");
+        League irish = com.rndmodgames.futtoboru.engine.season.Leagues.byDataId(game, "irish-league");
+        assertNotNull(irish, "the Irish League was founded in the carried career");
+        assertEquals(8, irish.getLeagueClubs().size(), "the Irish League's eight founders");
     }
 
     // ========================================================================== one season's end
