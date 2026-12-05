@@ -1584,3 +1584,4 @@
 - 2026-12-05 · MERGE (research) · R-830 (Rio + Sao Paulo 1916-20), R-831 (Peru 1913-20, Bolivia 1915-17), R-833 (Uruguay 1916-20), R-832 (Argentina 1921-22 part); identity-by-position split, table-implied credits undecided; validate 0; research only (freeze). CLAIM R-835.
 - 2026-12-05 · MERGE (research) · R-834 (Mexico 1903-20), R-835 (Argentina 1922 AAm, 1923), R-836 (Rio + SP 1921-25 incl. AMEA), R-837 (Uruguay 1921-24 incl. FUF); inferred values undone; validate 0; research only (freeze). Jenkins controller stop is not this session (told WS PM). CLAIM R-838..R-840.
 - 2026-12-05 · MERGE (research) · R-838 (Argentina 1923 playoffs, 1924, 1925 AAm), R-840 (Uruguay 1926-29), R-839 (Rio + SP 1926-30 incl. LAF); validate 0, tests 378. Freeze lifted (producer via WS PM: Jenkins back, DEV #472).
+- 2026-12-05 · CLAIM · MERGE-ARG3 (research into develop + regenerate foreign/argentina.csv, ws/MERGE-ARG3) and research lanes R-841..R-843.
