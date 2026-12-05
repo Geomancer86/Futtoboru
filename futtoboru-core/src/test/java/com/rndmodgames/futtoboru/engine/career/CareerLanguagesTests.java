@@ -98,6 +98,29 @@ class CareerLanguagesTests extends BaseTest {
         assertNull(free.getGoBetween());
     }
 
+    /**
+     * FIX-SOAK4 (soak #136, GameplayLong seed 101: "an unexplained one-off payment of 2.5000"): the interpreter's and the
+     * classes' fees are tagged administrative one-offs, which the money audit knows, not untagged "other" expenses.
+     */
+    @Test
+    void languageFeesAreTaggedLedgerLinesTheMoneyAuditKnows() {
+        Offer o = new Offer(mine.getId(), 1L, Offer.PROFESSIONAL);
+        o.setGoBetween(CareerLanguages.INTERPRETER);
+        int fee = CareerLanguages.settle(game, mine, o, german, true, NOW);
+        CareerLanguages.setClasses(me, "german");
+        CareerLanguages.weekly(game, NOW.toLocalDate());
+        int tagged = 0;
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : mine.getExpensesHistory()) {
+            if (CareerLanguages.TAG_LANGUAGE.equals(e.getTag())) {
+                tagged++;
+                assertEquals(0, e.getOtherExpenses().signum(), "never an 'other' expense");
+                assertTrue(e.getAdministrativeExpenses().signum() > 0);
+            }
+        }
+        assertEquals(2, tagged, "the interpreter (" + fee + "d) and a week of classes");
+        com.rndmodgames.futtoboru.autotest.GameInvariants.training("FIX-SOAK4", game);
+    }
+
     @Test
     void anAiClubOfTheSameRulesHiresAnInterpreterWhenItCanPay() {
         Club ai = null;

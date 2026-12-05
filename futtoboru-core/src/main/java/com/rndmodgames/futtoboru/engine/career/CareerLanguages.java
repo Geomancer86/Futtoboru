@@ -20,7 +20,6 @@ import com.rndmodgames.futtoboru.data.SecretaryCraft;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
-import com.rndmodgames.futtoboru.engine.travel.Travel;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.LanguageData;
@@ -41,6 +40,12 @@ public final class CareerLanguages {
 
     public static final String INTERPRETER = "interpreter";
     public static final String SECRETARY = "secretary";
+    /**
+     * FIX-SOAK4: the tag of an interpreter's or evening-classes fee in the club's books. Booked as an administrative
+     * one-off (the secretary's office), not as "other" expenses: those the money audit reads as weeks away, travel,
+     * friendlies and bone-setters, and an untagged interpreter's fee there was "an unexplained one-off payment".
+     */
+    public static final String TAG_LANGUAGE = "LANGUAGE";
 
     private static final String FILE = "gamedata/core/career/language_use.json";
     private static final Map<String, Double> FALLBACK = Map.ofEntries(Map.entry("talk.barrier-level", 2.0),
@@ -178,7 +183,7 @@ public final class CareerLanguages {
             offer.setGoBetween(null);
         }
         if (INTERPRETER.equals(offer.getGoBetween())) {
-            Travel.book(club, fee, now);
+            bookFee(club, fee, now);
             return fee;
         }
         return 0;
@@ -292,8 +297,26 @@ public final class CareerLanguages {
             me.getCraft().setClassesLanguage(null);
             return;
         }
-        Travel.book(club, classesFee(), today.atStartOfDay());
+        bookFee(club, classesFee(), today.atStartOfDay());
         credit(me, lang, num("classes.credit-per-week"), "classes", today);
+    }
+
+    /** FIX-SOAK4: books a language fee once: off the balance, a tagged administrative one-off in the expense history. */
+    static void bookFee(Club club, int pence, LocalDateTime now) {
+        if (club == null || pence <= 0) {
+            return;
+        }
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence);
+        com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(club.getId(), now,
+                now, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
+        e.setAdministrativeExpenses(cost);
+        e.setTag(TAG_LANGUAGE);
+        e.calculateTotal();
+        club.addExpense(e);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        club.setClubBalance(balance.subtract(cost));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
     }
 
     public static int classesFee() {

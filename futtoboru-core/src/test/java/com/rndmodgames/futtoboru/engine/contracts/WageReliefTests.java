@@ -133,6 +133,39 @@ class WageReliefTests extends BaseTest {
         assertFalse(Committee.approveSigning(full, club(full), ContractBand.ofShillings(5)).approved());
     }
 
+    /**
+     * FIX-SOAK4 (soak #136: 18 of 35 clubs in debt by April 1890): a short club with no means engages its men as
+     * professionals at the least wage, not at their asking up to the band's maximum.
+     */
+    @Test
+    void aShortClubWithoutMeansEngagesAtTheLeastWageNotHisAsking() {
+        SaveGame g = world(8, -150, new BigDecimal("-50"));
+        Club c = club(g);
+        ContractBand band = new ContractBand();
+        band.setStanding("test");
+        band.setProfessionalShare(1.0);
+        band.setSeasonWageMin(ContractBand.ofShillings(20));
+        band.setSeasonWageMax(ContractBand.ofShillings(50));
+        band.setSummerWageMin(BigDecimal.ZERO);
+        band.setSummerWageMax(BigDecimal.ZERO);
+        band.setAmateurExpenses(ContractBand.ofShillings(2));
+        band.setMinimumSquad(12);
+        band.setSquadSize(16);
+        assertTrue(WageRelief.menShort(g, c, band) > 0);
+        Player p = man(g, "Short", 3);
+        ContractManager.sign(g, c, p, band, 1889, MONDAY, RandomSource.seeded(5L));
+        PlayerContract k = null;
+        for (PlayerContract x : c.getPlayerContracts()) {
+            if (p.getId().equals(x.getPlayerId())) {
+                k = x;
+            }
+        }
+        assertNotNull(k);
+        assertEquals(ContractType.PROFESSIONAL, k.getContractType(), "short of men: still engaged on paid terms");
+        assertEquals(StartingTerms.MIN_WAGE_SHILLINGS, ContractBand.shillings(k.getWeeklyWage()),
+                "the books carry nothing: the least wage, not his asking of 20s or more");
+    }
+
     @Test
     void theCommitteeKeepsTheCheapestUpToTheMinimumOfAProposal() {
         SaveGame g = world(8, -150, new BigDecimal("-50"));
