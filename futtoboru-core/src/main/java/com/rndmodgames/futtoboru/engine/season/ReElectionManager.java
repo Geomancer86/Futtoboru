@@ -356,6 +356,29 @@ public class ReElectionManager {
         return standing >= FIRST_ONLY_STANDING && dice.nextDouble() < FIRST_ONLY_CHANCE;
     }
 
+    /**
+     * FIX-SOAK3: from 1889-90 the League closes before the Cup final (and a drawn final's replay comes later still), so
+     * the holder may be unknown when the vote opens. At the meeting (which waits for the Cup, {@link #waitsForCup}) a
+     * holder among the retiring clubs is excused as {@link #excusedCupHolder} would have done; nobody takes its turn.
+     */
+    private void settleCupHolder(League league, CompetitionEdition season, ReElection vote) {
+        if (vote.getCupHolderExcusedId() != null || season.getStartDate() == null || vote.getRetiringIds().isEmpty()) {
+            return;
+        }
+        int startYear = season.getStartDate().getYear();
+        Divisions split = divisions.apply(league, AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate());
+        if (split == null || !split.cupHolderExempt()) {
+            return;
+        }
+        Long holder = cupHolder.apply(startYear);
+        if (holder == null || !vote.getRetiringIds().remove(holder)) {
+            return;
+        }
+        vote.setCupHolderExcusedId(holder);
+        vote.setPlaces(Math.max(0, vote.getPlaces() - 1));
+        Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": the Cup holder is excused at the meeting");
+    }
+
     /** LG-1892b: the Cup holder when it is among the bottom {@code retiring} clubs, else null. */
     private Long excusedCupHolder(List<Club> standings, int retiring, int startYear) {
         Long holder = cupHolder.apply(startYear);
@@ -731,6 +754,7 @@ public class ReElectionManager {
 
     void hold(League league, CompetitionEdition season, LocalDateTime now) {
         ReElection vote = season.getReElection();
+        settleCupHolder(league, season, vote); // FIX-SOAK3
         settleCandidates(league, season, vote); // ALL-01c
         List<Long> candidates = vote.candidates();
         Map<Long, Club> clubs = new LinkedHashMap<>();
