@@ -1,0 +1,485 @@
+{
+  "economy": {
+    "league": {
+      "startingBalance": {
+        "status": "inherited",
+        "value": 300,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 300
+      },
+      "leagueAdmissionPence": {
+        "status": "inherited",
+        "value": 6,
+        "printed": "6d",
+        "pence": 6,
+        "confidence": "unverified",
+        "inheritedFrom": "1919-20"
+      },
+      "cupAdmissionPence": {
+        "status": "inherited",
+        "value": 4,
+        "confidence": "unverified",
+        "pence": 4,
+        "inheritedFrom": "1888-89"
+      },
+      "friendlyAdmissionPence": {
+        "status": "inherited",
+        "value": 3,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 3
+      },
+      "friendlyCrowd": {
+        "status": "inherited",
+        "value": 0.3,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.3
+      },
+      "friendlyCrowdMax": {
+        "status": "inherited",
+        "value": 5000,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 5000
+      },
+      "subscriptions": {
+        "status": "inherited",
+        "value": 40,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 40
+      },
+      "overheads": {
+        "status": "inherited",
+        "value": 1.0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 1.0
+      },
+      "friendlyChance": {
+        "status": "inherited",
+        "value": 0.7,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.7
+      },
+      "friendlyGuarantee": {
+        "status": "inherited",
+        "value": 60,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 60
+      },
+      "friendlyGateShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "admissionSteps": {
+        "status": "inherited",
+        "value": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder"
+      },
+      "prizeMoneyPence": {
+        "status": "missing",
+        "value": null
+      }
+    },
+    "other": {
+      "startingBalance": {
+        "status": "inherited",
+        "value": 50,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 50
+      },
+      "leagueAdmissionPence": {
+        "status": "inherited",
+        "value": 3,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 3
+      },
+      "cupAdmissionPence": {
+        "status": "inherited",
+        "value": 3,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 3
+      },
+      "friendlyAdmissionPence": {
+        "status": "inherited",
+        "value": 3,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 3
+      },
+      "friendlyCrowd": {
+        "status": "inherited",
+        "value": 0.6,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.6
+      },
+      "friendlyCrowdMax": {
+        "status": "inherited",
+        "value": 1500,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 1500
+      },
+      "subscriptions": {
+        "status": "inherited",
+        "value": 60,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 60
+      },
+      "overheads": {
+        "status": "inherited",
+        "value": 0.25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.25
+      },
+      "friendlyChance": {
+        "status": "inherited",
+        "value": 0.85,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.85
+      },
+      "friendlyGuarantee": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 20
+      },
+      "friendlyGateShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "admissionSteps": {
+        "status": "inherited",
+        "value": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder"
+      },
+      "prizeMoneyPence": {
+        "status": "missing",
+        "value": null
+      }
+    },
+    "amateur": {
+      "startingBalance": {
+        "status": "inherited",
+        "value": 30,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 30
+      },
+      "leagueAdmissionPence": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "cupAdmissionPence": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "friendlyAdmissionPence": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "friendlyCrowd": {
+        "status": "inherited",
+        "value": 0.2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.2
+      },
+      "friendlyCrowdMax": {
+        "status": "inherited",
+        "value": 600,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 600
+      },
+      "subscriptions": {
+        "status": "inherited",
+        "value": 75,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 75
+      },
+      "overheads": {
+        "status": "inherited",
+        "value": 0.1,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.1
+      },
+      "friendlyChance": {
+        "status": "inherited",
+        "value": 0.7,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.7
+      },
+      "friendlyGuarantee": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 10
+      },
+      "friendlyGateShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "admissionSteps": {
+        "status": "inherited",
+        "value": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder"
+      },
+      "prizeMoneyPence": {
+        "status": "missing",
+        "value": null
+      }
+    }
+  },
+  "contracts": {
+    "league": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.85,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.85
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "unverified",
+        "pence": 240,
+        "inheritedFrom": "1888-89"
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 80,
+        "printed": "£4 a week",
+        "pence": 960,
+        "confidence": "unverified",
+        "inheritedFrom": "1919-20"
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 240
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 20
+      }
+    },
+    "other": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 60
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 300
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 24
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.25
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    },
+    "amateur": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    }
+  }
+}

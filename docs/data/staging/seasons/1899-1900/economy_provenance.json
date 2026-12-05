@@ -11,10 +11,10 @@
       "leagueAdmissionPence": {
         "status": "inherited",
         "value": 6,
-        "printed": "6d (League minimum admission rule)",
+        "printed": "6d",
         "pence": 6,
         "confidence": "unverified",
-        "inheritedFrom": "1890-91"
+        "inheritedFrom": "1898-99"
       },
       "cupAdmissionPence": {
         "status": "inherited",

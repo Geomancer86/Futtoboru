@@ -81,3 +81,31 @@ def test_main_writes_files_and_report(tmp_path):
     assert "| 1890-91 |" in (staging / "ECON-01_REPORT.md").read_text(encoding="utf-8")
     assert eb.main(["1895-96", "--staging", str(staging), "--core-root", str(core)]) == 0
     assert eb.main(["1700-01"]) == 2
+
+
+def test_every_economy_sidecar_is_read(tmp_path):
+    """2026-12-04: rows in economy_R-758.json (not only R-704's file) feed the build."""
+    staging, core = _fixture(tmp_path)
+    _w(staging / "proposed" / "economy_R-758.json", [
+        {"season": "1891-92", "club": "league", "item": "wage-max", "amount": "£4", "per": "week", "sources": ["http://w"]}])
+    b = eb.build_all(staging, core)
+    prov = _league(b, "1891-92", "contracts")["provenance"]["seasonWageMax"]
+    assert prov["status"] == "sourced" and prov["value"] == 80 and prov["sources"] == ["http://w"]
+
+
+def test_start_and_staged_seasons_are_built_and_inherit(tmp_path):
+    """2026-12-04: 1905-06, 1919-20, 1925-26 (start seasons) and any staged season folder are built, each inheriting
+    from the season before it; a rule-in-force row for 1925-26 is sourced there."""
+    staging, core = _fixture(tmp_path)
+    (staging / "seasons" / "1910-11").mkdir(parents=True)
+    (staging / "seasons" / "1990-91").mkdir(parents=True)  # outside the pack range: not built
+    _w(staging / "proposed" / "economy_R-758.json", [
+        {"season": "1925-26", "club": "league", "item": "admission", "amount": "6d", "sources": ["http://a"]}])
+    s = eb.seasons(staging)
+    assert {"1905-06", "1910-11", "1919-20", "1925-26"} <= set(s) and s.index("1899-1900") < s.index("1905-06") < s.index("1910-11")
+    assert "1990-91" not in s
+    b = eb.build_all(staging, core)
+    adm = _league(b, "1919-20", "economy")["provenance"]["leagueAdmissionPence"]
+    # inheritedFrom names the season the value was last sourced (the 1890 6d rule), carried through 1910-11
+    assert adm["status"] == "inherited" and adm["inheritedFrom"] == "1890-91" and adm["value"] == 6
+    assert _league(b, "1925-26", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
