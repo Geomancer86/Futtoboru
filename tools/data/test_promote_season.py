@@ -199,3 +199,25 @@ def test_generated_positions_fill_the_2_3_5_and_keep_sourced_ones(tmp_path):
     kinds = [v["position"] for v in pos.values()]
     assert len(pos) == 11 and kinds.count("goalkeeper") == 1 and kinds.count("full-back") == 2
     assert all(v["source"] == "placeholder" for k, v in pos.items() if k != "tiny-man-u")
+
+
+def test_generated_ground_capacity_from_record_never_overwrites_sourced(tmp_path):
+    stg = season_staging(tmp_path)
+    grounds = [{"id": "tiny-park", "name": "Tiny Park", "sources": ["https://example.org/g"]},
+               {"id": "sure-park", "name": "Sure Park", "capacity": 7000, "sources": ["https://example.org/g"]}]
+    put(stg, "grounds.json", grounds)
+    put(stg, "clubs.json", [CLUB, dict(CLUB, id="sure-town", name="Sure Town")])
+    put(stg, "seasons/1889-90/squads.json", [{"club": "tiny-town", "ground": "tiny-park", "players": ["tiny-man-1865"]},
+                                              {"club": "sure-town", "ground": "sure-park", "players": []}])
+    put(stg, "proposed/ground_history_R-1.json", [{"ground": "tiny-park", "season": "1889-90", "capacity": None,
+                                                    "recordGate": [{"crowd": 9000, "date": "1888"}]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.errors == [] and res.generated["capacities"] == 1
+    gs = {g["id"]: g for g in json.loads((out / "core" / "grounds.json").read_text(encoding="utf-8"))}
+    step = gs["tiny-park"]["capacityHistory"][0]
+    assert step["from"] == 1889 and 9000 <= step["capacity"] <= 11500 and step["confidence"] == "placeholder"
+    assert step["notes"].startswith("generated") and "record" in step["notes"]
+    assert gs["sure-park"]["capacity"] == 7000 and "capacityHistory" not in gs["sure-park"]  # sourced kept
+    pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "out2")  # deterministic
+    assert (tmp_path / "out2" / "core" / "grounds.json").read_bytes() == (out / "core" / "grounds.json").read_bytes()

@@ -3,7 +3,7 @@
     "standing": "league",
     "professionalShare": 0.85,
     "seasonWageMin": 20,
-    "seasonWageMax": 100,
+    "seasonWageMax": 80,
     "summerWageMin": 10,
     "summerWageMax": 20,
     "summerPayShare": 0.5,

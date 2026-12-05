@@ -98,8 +98,11 @@
         "inheritedFrom": "core placeholder"
       },
       "prizeMoneyPence": {
-        "status": "missing",
-        "value": null
+        "status": "generated",
+        "value": 2400,
+        "pence": 2400,
+        "confidence": "placeholder",
+        "note": "generated D67: era baseline (placeholder, tools/data/economy_build.py); replace when research finds the figure."
       }
     },
     "other": {

@@ -9,11 +9,11 @@
         "pence": 300
       },
       "leagueAdmissionPence": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 4,
-        "confidence": "unverified",
         "pence": 4,
-        "inheritedFrom": "1888-89"
+        "inheritedFrom": "1888-89",
+        "confidence": "placeholder"
       },
       "cupAdmissionPence": {
         "status": "inherited",
@@ -90,8 +90,11 @@
         "inheritedFrom": "core placeholder"
       },
       "prizeMoneyPence": {
-        "status": "missing",
-        "value": null
+        "status": "generated",
+        "value": 2400,
+        "pence": 2400,
+        "confidence": "placeholder",
+        "note": "generated D67: era baseline (placeholder, tools/data/economy_build.py); replace when research finds the figure."
       }
     },
     "other": {
@@ -293,18 +296,18 @@
         "pence": 0.85
       },
       "seasonWageMin": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 20,
-        "confidence": "unverified",
         "pence": 240,
-        "inheritedFrom": "1888-89"
+        "inheritedFrom": "1888-89",
+        "confidence": "placeholder"
       },
       "seasonWageMax": {
-        "status": "inherited",
+        "status": "inherit-sourced",
         "value": 50,
-        "confidence": "unverified",
         "pence": 600,
-        "inheritedFrom": "1888-89"
+        "inheritedFrom": "1888-89",
+        "confidence": "placeholder"
       },
       "summerWageMin": {
         "status": "inherited",
