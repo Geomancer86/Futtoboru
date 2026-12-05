@@ -42,6 +42,10 @@ public final class ScotchProfessors {
 
     public static final String MSG_OUTCOME = "SCOTPRO_OUTCOME";
     public static final String MSG_NOTICE = "SCOTPRO_NOTICE";
+    /** SCOT-PRO2: the one-time letter that points an English club at the Scots (opens Candidates on Scotland) */
+    public static final String MSG_POINTER = "SCOTPRO_POINTER";
+    /** SCOT-PRO2: the pointer letter comes on the first day of the season of the ban from this day (1890-91 preseason) */
+    static final LocalDate POINTER_FROM = LocalDate.of(1890, 8, 1);
 
     // results of approach()
     public static final String SENT = "sent";
@@ -298,6 +302,7 @@ public final class ScotchProfessors {
     /** The day: approaches due are decided; on Mondays of the season English AI clubs send men north. */
     static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         resolve(game, now, root);
+        pointer(game, now);
         LocalDate day = now.toLocalDate();
         if (day.getDayOfWeek() == DayOfWeek.MONDAY && season(day)) {
             aiApproaches(game, now, root);
@@ -306,6 +311,46 @@ public final class ScotchProfessors {
                 && a.getMade().toLocalDate().plusDays(PRUNE_DAYS).isBefore(day)
                 && !Shortlists.isHuman(game, game.getClubById(a.getClub()))
                 && !Shortlists.isHuman(game, game.getClubById(a.getScotClub())));
+    }
+
+    /**
+     * SCOT-PRO2: once per career, from the 1890-91 preseason while the ban stands (to May 1893), the committee writes to
+     * an English player's club that the Scots are worth a look; the letter's button opens Candidates on a Scottish region.
+     *
+     * @return the letter, or null when none was due
+     */
+    public static Message pointer(SaveGame game, LocalDateTime now) {
+        if (game == null || now == null || game.isScotchPointerSent()) {
+            return null;
+        }
+        LocalDate day = now.toLocalDate();
+        Club club = game.getCurrentClub();
+        String region = scottishRegion();
+        if (day.isBefore(POINTER_FROM) || !openTo(club, day) || region == null) {
+            return null;
+        }
+        game.setScotchPointerSent(true);
+        Message m = Signings.post(game, club, now, MSG_POINTER, LanguageModLoader.getValue("scotpro2_letter_title"),
+                LanguageModLoader.format("scotpro2_letter_body", Signings.money(offerPence(game, club, day)),
+                        Signings.money(EXPENSES_PENCE)));
+        m.setActionScreen(com.rndmodgames.futtoboru.menu.GameScreenId.CANDIDATES);
+        m.setActionData(region);
+        return m;
+    }
+
+    /** @return the first Scottish candidate pool region (the west, where most Scots of class play), or null */
+    public static String scottishRegion() {
+        com.rndmodgames.futtoboru.system.data.RecruitmentData data =
+                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getRecruitmentData();
+        if (data == null || data.getPools() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.recruitment.PoolRegion r : data.getPools().values()) {
+            if (SCOTLAND.equals(r.country())) {
+                return r.dataId();
+            }
+        }
+        return null;
     }
 
     /** D31: an English AI club with room and means sends a man north for one of the best Scots it hears of. */
