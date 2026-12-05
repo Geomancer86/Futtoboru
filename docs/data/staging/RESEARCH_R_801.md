@@ -30,3 +30,9 @@ alf-strange (Port Vale 1924-27; "Alf Strange" redirects to Alfred Strange) 2 Apr
 ## Notes for the PM
 - Staged squads put 9 Newton Heath men and others (Liverpool, Notts County, Royal Arsenal) in 1925-26 with placeholder ids named after pre-1900 clubs; the club ids look like leftovers (Newton Heath was Manchester United from 1902). Not touched.
 - `python tools/data/staging.py validate --incoming R-801` and `squad_age_check.py` results: see the commit message / report.
+
+## Fold (R-801, 2026-12-05)
+- `incoming/R-801/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_births_R-801.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
