@@ -119,18 +119,19 @@ class SandboxRulesTests extends BaseTest {
         SaveGame g = game(WorldMode.SANDBOX);
         SandboxRules.seed(g, new Picks().put(SUBS, Pick.on(day)));
         EraRules.useGame(g);
-        assertEquals(6, EraRules.at(day.minusDays(1)).getInt("rules.restartDistanceYd"), "not before");
-        assertEquals(10, EraRules.at(day).getInt("rules.restartDistanceYd"), "on its date the param changes");
+        assertFalse(EraRules.at(day.minusDays(1)).appliedEvents().contains(SUBS), "not before");
+        assertTrue(EraRules.at(day).appliedEvents().contains(SUBS), "on its date it is applied");
+        assertEquals(10, EraRules.at(day).getInt("rules.restartDistanceYd"), "and the param changes");
         assertTrue(EraRules.profile().announcedBetween(day.minusYears(1), day).stream()
                 .anyMatch(e -> e.id().equals(SUBS)), "announced through the same ledger path");
 
         SaveGame off = game(WorldMode.SANDBOX);
         SandboxRules.seed(off, new Picks());
         EraRules.useGame(off);
-        assertEquals(6, EraRules.at(LocalDate.of(1950, 1, 1)).getInt("rules.restartDistanceYd"), "default never");
+        assertFalse(EraRules.at(LocalDate.of(1950, 1, 1)).appliedEvents().contains(SUBS), "default never");
 
         EraRules.useGame(game(WorldMode.HISTORICAL));
-        assertEquals(6, EraRules.at(LocalDate.of(1950, 1, 1)).getInt("rules.restartDistanceYd"), "hidden in Historical");
+        assertFalse(EraRules.at(LocalDate.of(1950, 1, 1)).appliedEvents().contains(SUBS), "hidden in Historical");
     }
 
     @Test
