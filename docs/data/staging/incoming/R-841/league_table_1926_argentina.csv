@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1926,1,boca-juniors,17,15,2,0,67,4,32,champions,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,2,argentinos-juniors,17,12,4,1,27,11,28,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,3,club-atletico-huracan,17,11,2,4,39,8,24,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,4,sportivo-balcarce,17,10,3,4,29,19,23,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,5,palermo-buenos-aires,17,10,3,4,28,23,23,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,6,argentino-de-banfield,17,9,2,6,31,26,20,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,7,chacarita-juniors,17,7,4,6,18,16,18,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,8,argentino-de-quilmes,17,8,2,7,25,30,18,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,9,club-san-fernando,17,8,1,8,21,24,17,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,10,sportsman-buenos-aires,17,6,4,7,17,22,16,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,11,boca-alumni,17,5,5,7,21,18,15,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,12,club-atletico-alvear,17,5,5,7,13,21,15,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,13,platense-ii-buenos-aires,17,5,4,8,12,36,14,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,14,sportivo-dock-sud,17,5,2,10,22,23,12,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,15,sportivo-villa-urquiza,17,5,2,10,15,24,10,2 points deducted (printed),SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,16,club-atletico-del-plata,17,4,1,12,15,43,9,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,17,club-progresista,17,4,0,13,19,20,8,,SRC:https://www.rsssf.org/tablesa/arg26.html
+1926,18,porteno-athletic-club,17,0,2,15,17,68,2,,SRC:https://www.rsssf.org/tablesa/arg26.html
